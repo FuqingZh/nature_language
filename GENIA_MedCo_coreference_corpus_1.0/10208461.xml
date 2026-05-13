@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10208461">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10208461</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Bcl-6 expression in <coref min="hyperplasia" id="C1">reactive follicular hyperplasia</coref>, <coref min="lymphoma" id="C2">follicular lymphoma</coref>, and <coref min="lymphoma" id="C3">angioimmunoblastic T-cell lymphoma with hyperplastic germinal centers</coref>: heterogeneity of <coref min="t-cells" id="C4">intrafollicular T-cells</coref> and <coref ref="C4" type="PRON" id="C5">their</coref> altered distribution in the pathogenesis of <coref min="lymphoma" id="C6">angioimmunoblastic T-cell lymphoma</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref min="product" id="C7">The Bcl-6 gene product</coref>, <coref ref="C7" min="phosphoprotein" type="APPOS" id="C8">a nuclear phosphoprotein</coref>, is expressed independently of Bcl-6 gene rearrangement.</sentence>
+<sentence id="S3">In lymph nodes, expression of <coref min="protein" id="C9">Bcl-6 protein</coref> is restricted to germinal center (GC) B-cells and 10% to 15% of CD3/CD4+ intrafollicular T cells.</sentence>
+<sentence id="S4">Interfollicular cells are negative for <coref ref="C9" min="protein" type="IDENT" id="C10">Bcl-6 protein</coref>, except for rare CD3+/CD4+ T cells.</sentence>
+<sentence id="S5">Recently, we reported cases of <coref ref="C3" min="lymphoma" type="IDENT" id="C11">angioimmunoblastic T-cell lymphoma (AITL) with hyperplastic GCs (AITL/GC)</coref>, and observed that borders of enlarged GCs were ill defined, with features suggestive of an outward migration of GC cells to surrounding interfollicular zones.</sentence>
+<sentence id="S6">This prompted a study of follicular borders with Bcl-6 staining in <coref ref="C1" min="hyperplasias" type="IDENT" id="C12">reactive follicular hyperplasias</coref> and <coref ref="C2" min="lymphomas" type="IDENT" id="C13">follicular lymphomas</coref> to compare with <coref ref="C11" type="IDENT" id="C14">AITL/GC</coref>.</sentence>
+<sentence id="S7">MATERIALS AND METHODS: Formalin-fixed paraffin sections were used for immunostaining of <coref ref="C10" type="IDENT" id="C15">Bcl-6</coref>.</sentence>
+<sentence id="S8">Six cases of <coref ref="C14" type="IDENT" id="C16">AITL/GC</coref>, 12 nonspecific reactive follicular hyperplasia (FH), 7 HIV adenopathy, 10 follicular lymphoma (FL), and 8 typical AITL (ie, AITL without GC) were studied.</sentence>
+<sentence id="S9">Double staining for Bcl-6/CD20, Bcl-6/CD3, and Bcl-6/CD57 was performed in selected cases.</sentence>
+<sentence id="S10">RESULTS: In <coref id="C17">FH</coref> and HIV adenopathy, <coref min="staining" id="C18">staining for <coref ref="C15" type="IDENT" id="C19">Bcl-6</coref></coref> revealed densely populated GCs with well-defined and regular GC borders, whereas Bcl-6+ cells were rare in <coref min="areas" id="C20">the interfollicular areas</coref>.</sentence>
+<sentence id="S11">An occasional GC with an ill-defined border was invariably surrounded by a broad mantle zone; those with indistinct mantle zones had well-defined, regular borders.</sentence>
+<sentence id="S12">In FL, <coref id="C21">follicles</coref> were densely populated, and <coref ref="C21" type="PRON" id="C22">their</coref> borders were irregular, with some Bcl-6+ cells in <coref ref="C20" min="zones" type="IDENT" id="C23">the interfollicular zones</coref>.</sentence>
+<sentence id="S13">In <coref ref="C16" type="IDENT" id="C24">AITL/GC</coref>, GCs were less dense, GC borders were ill defined and irregular, and the number of interfollicular Bcl-6+ cells was markedly increased.</sentence>
+<sentence id="S14">Double staining revealed that these interfollicular Bcl-6+ cells in <coref ref="C24" type="IDENT" id="C25">AITL/GC</coref> were Bcl6+/CD3+/CD20-/CD57- T cells.</sentence>
+<sentence id="S15">Moreover, <coref min="cells" id="C26">CD3+ intrafollicular T cells</coref> were depleted in <coref ref="C25" type="IDENT" id="C27">AITL/GC</coref>, whereas <coref ref="C26" type="PRON" id="C28">they</coref> were abundant in <coref ref="C17" type="IDENT" id="C29">FH</coref>.</sentence>
+<sentence id="S16"><coref min="cells" id="C30">Intrafollicular CD57+ cells</coref> did not stain for <coref ref="C19" type="IDENT" id="C31">Bcl-6</coref>, and were also depleted in <coref ref="C27" type="IDENT" id="C32">AITL/GC</coref>.</sentence>
+<sentence id="S17">In typical AITL, some neoplastic cells were positive for <coref ref="C31" type="IDENT" id="C33">Bcl-6</coref>, showing variable degrees of staining.</sentence>
+<sentence id="S18">CONCLUSIONS: (1) <coref id="C34">GCs</coref> of <coref ref="C32" type="IDENT" id="C35">AITL/GC</coref> differed from <coref ref="C34" type="PRON" id="C36">those</coref> of other reactive follicular hyperplasias and follicular lymphomas, and <coref ref="C18" min="staining" type="IDENT" id="C37">staining for <coref ref="C33" type="IDENT" id="C38">Bcl-6</coref></coref> was useful to discern them.</sentence>
+<sentence id="S19">(2) <coref ref="C26" min="cells" type="IDENT" id="C39">Intrafollicular CD3+ T cells</coref>, many of <coref ref="C39" type="PRON" id="C40">which</coref> were also positive for <coref ref="C38" type="IDENT" id="C41">Bcl-6</coref>, were markedly depleted in <coref ref="C35" type="IDENT" id="C42">AITL/GC</coref>, with increased interfollicular Bcl-6+/CD3+ cells, suggesting an outward migration of <coref ref="C4" min="cells" type="IDENT" id="C43">intrafollicular T cells</coref> in this condition.</sentence>
+<sentence id="S20">(3) Interfollicular Bcl-6+/CD3+ cells in <coref ref="C42" type="IDENT" id="C44">AITL/GC</coref> were too numerous to be accounted for by migration alone, suggesting local proliferation.</sentence>
+<sentence id="S21">(4) <coref ref="C30" min="cells" type="IDENT" id="C45">Intrafollicular CD57+ cells</coref> were negative for <coref ref="C41" type="IDENT" id="C46">Bcl-6</coref>, indicating heterogeneity of the intrafollicular T-cell population.</sentence>
+<sentence id="S22">(5) Some neoplastic cells in <coref ref="C6" type="IDENT" id="C47">AITL</coref> stained for <coref ref="C46" type="IDENT" id="C48">Bcl-6</coref>, suggesting up-regulation of Bcl-6 expression in this tumor.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9862683">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9862683</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref id="C1">Stat4</coref> in species-specific regulation of Th cell development by <coref min="ifns" id="C2">type I IFNs</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="ifns" type="IDENT" id="C3">Type I IFNs (IFN-alpha/beta)</coref>, in addition to <coref id="C4">IL-12</coref>, have been shown to play an important role in the differentiation of <coref min="cells" id="C5">human, but not mouse, Th cells</coref>.</sentence>
+<sentence id="S3">We show here that <coref id="C6">IFN-alpha/beta</coref> act directly on human T cells to drive Th1 development, bypassing the need for IL-12-induced signaling, whereas <coref id="C7">IFN-alpha</coref> cannot substitute <coref ref="C4" type="IDENT" id="C8">IL-12</coref> for mouse Th1 development.</sentence>
+<sentence id="S4"><coref min="basis" id="C9">The molecular basis for this species specificity</coref> is <coref ref="C9" type="RELAT" id="C10">that</coref> <coref ref="C6" type="IDENT" id="C11">IFN-alpha/beta</coref> activate <coref ref="C1" type="IDENT" id="C12">Stat4</coref> in differentiating <coref ref="C5" min="cells" type="IDENT" id="C13">human, but not mouse, Th cells</coref>.</sentence>
+<sentence id="S5">Unlike <coref ref="C8" type="IDENT" id="C14">IL-12</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> acts only on Th1 cells, <coref ref="C11" type="IDENT" id="C16">IFN-alpha/beta</coref> can activate <coref ref="C12" type="IDENT" id="C17">Stat4</coref> not only in human Th1, but also in Th2 cells.</sentence>
+<sentence id="S6">However, restimulation of human Th2 lines and clones in the presence of <coref ref="C7" type="IDENT" id="C18">IFN-alpha</coref> does not induce the production of IFN-gamma.</sentence>
+<sentence id="S7">These results suggest that <coref min="activation" id="C19">activation of <coref ref="C17" type="IDENT" id="C20">Stat4</coref></coref>, <coref ref="C19" type="RELAT" id="C21">which</coref> is necessary for the differentiation of naive T cells into polarized Th1 cells, is not sufficient to induce phenotype reversal of human Th2 cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

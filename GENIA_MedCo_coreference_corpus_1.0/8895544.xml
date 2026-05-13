@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8895544">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8895544</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C4">Interferons</coref> induce normal and aberrant retinoic-acid receptors type alpha in <coref min="cells" id="C1">acute promyelocytic leukemia cells</coref>: potentiation of the induction of retinoid-dependent differentiation markers.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Treatment of <coref ref="C1" min="cell line" type="IDENT" id="C2">the acute promyelocytic (APL) cell line NB4</coref> with <coref id="C12"><coref ref="C4" type="PART-WHOLE" id="C3">interferon alpha (IFN(alpha))</coref>, as well as IFN(beta) and gamma</coref>, results in an increased expression of the transcripts coding for <coref id="C5">retinoic-acid receptor type alpha (RAR(alpha))</coref> and <coref id="C6">the leukemia-specific retinoic acid receptor PML-RAR</coref>.</sentence>
+<sentence id="S3"><coref min="induction" id="C10">Transcriptional induction of <coref ref="C5" type="IDENT" id="C7">the RAR(alpha)</coref> and PML-RAR mRNAs</coref> is rapid and <coref ref="C10" type="PRON" id="C11">it</coref> is parallelled by an increase in the corresponding proteins.</sentence>
+<sentence id="S4">Up-regulation of RAR(alpha) and PML-RAR gene expression by <coref ref="C12" type="IDENT" id="C13">IFN(alpha)</coref> is accompanied by a strong potentiation in the induction of <coref min="markers" id="C20">2 retinoid-dependent granulocytic markers</coref>, i.e., <coref ref="C20" type="IDENT" id="C21">granulocyte-colony-stimulating factor receptor mRNA and leukocyte alkaline phosphatase</coref>.</sentence>
+<sentence id="S5">However, <coref ref="C13" type="IDENT" id="C14">IFN(alpha)</coref> does not have any effects on the retinoid-dependent regulation of the myeloid surface markers CD11b and CD33.</sentence>
+<sentence id="S6">The IFN-dependent increase in RAR(alpha) levels and the enhancing effect of the cytokine on retinoid-dependent granulocytic markers expression may be a characteristic of PML-RAR positive cells, since the phenomena are not observed in HL-60 promyelocytes.</sentence>
+<sentence id="S7"><coref ref="C4" type="IDENT" id="C15"><coref id="C17">Interferons</coref> as well as retinoids</coref> inhibit the growth of NB4 cells, although <coref ref="C17" min="classes" type="IDENT" id="C18">the 2 classes of compounds</coref> do not significantly interact in terms of anti-proliferative activity.</sentence>
+<sentence id="S8">These results suggest the possible use of combinations between <coref ref="C15" type="IDENT" id="C19">IFNs</coref> and retinoic acid in the cyto-differentiating treatment of APL patients.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

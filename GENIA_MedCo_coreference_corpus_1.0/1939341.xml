@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1939341">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1939341</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of phorbol ester-induced <coref min="differentiation" id="C1">monocytic differentiation</coref> by <coref id="C2">dexamethasone</coref> is associated with down-regulation of <coref id="C3">c-fos and <coref id="C4">c-jun</coref> (AP-1)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previous studies have shown that treatment of <coref id="C5">human myeloid leukemia cells</coref> with <coref id="C6">12-O-tetradecanoylphorbol-13-acetate (TPA)</coref> is associated with induction of <coref ref="C1" min="differentiation" type="IDENT" id="C7">monocytic differentiation</coref> and <coref min="expression" id="C8">expression of the <coref ref="C3" min="early response genes" type="IDENT" id="C9"><coref ref="C4" type="IDENT" id="C10">c-jun</coref> and c-fos early response genes</coref></coref>.</sentence>
+<sentence id="S3">The present work demonstrates that <coref ref="C2" type="IDENT" id="C11">the glucocorticoid dexamethasone</coref> inhibits TPA-induced increases in <coref ref="C10" type="IDENT" id="C12">c-jun</coref> and c-fos mRNA levels in <coref min="leukemia cells" id="C13">U-937 leukemia cells</coref>.</sentence>
+<sentence id="S4">These findings were associated with a block in appearance of the monocytic phenotype, including inhibition of TPA-induced increases in lamin A, lamin C, and vimentin transcripts.</sentence>
+<sentence id="S5">Other studies have demonstrated that <coref ref="C7" min="differentiation" type="IDENT" id="C14">TPA-induced monocytic differentiation</coref> and <coref ref="C8" min="expression" type="IDENT" id="C15">expression of the <coref ref="C9" min="genes" type="IDENT" id="C16"><coref ref="C12" type="IDENT" id="C17">c-jun</coref> and c-fos genes</coref></coref> in <coref ref="C5" type="IDENT" id="C18">myeloid leukemia cells</coref> are regulated by <coref id="C19">protein kinase C (PKC)</coref>.</sentence>
+<sentence id="S6">The finding that <coref ref="C11" type="IDENT" id="C20">dexamethasone</coref> has no effect on TPA-induced activation of <coref ref="C19" type="IDENT" id="C21">PKC</coref> suggests that <coref ref="C20" type="IDENT" id="C22">this glucocorticoid</coref> inhibits signals downstream or parallel to <coref ref="C21" type="IDENT" id="C23">this enzyme</coref>.</sentence>
+<sentence id="S7">Nuclear run-on assays demonstrate that: (1) induction of <coref ref="C15" min="expression" type="IDENT" id="C24"><coref ref="C16" type="IDENT" id="C25"><coref ref="C17" type="IDENT" id="C26">c-jun</coref> and c-fos</coref> expression</coref> by <coref ref="C6" type="IDENT" id="C27">TPA</coref> is regulated by transcriptional mechanisms, (2) <coref ref="C24" min="expression" type="IDENT" id="C28">TPA-induced expression of <coref ref="C25" type="IDENT" id="C29"><coref ref="C26" type="IDENT" id="C30">c-jun</coref> and c-fos</coref></coref> does not require protein synthesis, and (3) <coref ref="C28" min="expression" type="IDENT" id="C31">TPA-induced expression of both genes</coref> is inhibited at the transcriptional level by <coref ref="C20" type="IDENT" id="C32">dexamethasone</coref>.</sentence>
+<sentence id="S8">To further define the effects of <coref ref="C32" type="IDENT" id="C33">dexamethasone</coref> at the molecular level, we prepared a series of deleted c-jun promoter fragments linked to <coref min="gene" id="C34">the chloramphenicol acetyltransferase (CAT) gene</coref>.</sentence>
+<sentence id="S9">Increases in <coref min="activity" id="C35"><coref ref="C34" type="IDENT" id="C36">CAT</coref> activity</coref> during transient expression of these constructs in <coref ref="C13" min="cells" type="OTHER" id="C37">TPA-treated U-937 cells</coref> could be assigned to the region (-97 to -20) of <coref id="C38">the promoter</coref> <coref ref="C38" type="RELAT" id="C39">that</coref> contains <coref min="binding site" id="C40">the AP-1 binding site</coref>.</sentence>
+<sentence id="S10">This induction of <coref ref="C35" min="activity" type="IDENT" id="C41"><coref ref="C36" type="IDENT" id="C42">CAT</coref> activity</coref> was sensitive to <coref ref="C33" type="IDENT" id="C43">dexamethasone</coref>.</sentence>
+<sentence id="S11">These findings suggest that <coref ref="C43" type="IDENT" id="C44">dexamethasone</coref> down-regulates TPA-induced transcription of <coref ref="C30" min="gene" type="IDENT" id="C45">the c-jun gene</coref> during <coref ref="C14" min="differentiation" type="IDENT" id="C46">monocytic differentiation</coref> by inhibiting activation of <coref ref="C40" min="site" type="IDENT" id="C47">the AP-1 site</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

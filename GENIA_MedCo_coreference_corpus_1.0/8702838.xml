@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8702838">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8702838</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="camp" id="C34">Elevated cyclic AMP</coref> inhibits <coref id="C12"><coref min="transcription" id="C32">NF-kappaB-</coref>mediated transcription</coref> in <coref min="cells" id="C28">human monocytic cells and endothelial cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The NF-kappaB/Rel family of transcription factors regulates the inducible expression of many genes in <coref ref="C28" min="cells" type="OTHER" id="C29">activated human monocytes and endothelial cells</coref>.</sentence>
+<sentence id="S3">In this study, we examined <coref min="mechanism" id="C3">the molecular mechanism</coref> by <coref ref="C3" type="RELAT" id="C4">which</coref> <coref id="C5">agents</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> elevate intracellular cAMP inhibit the expression of <coref id="C7">the tumor necrosis factor alpha (TNFalpha)</coref>, tissue factor, endothelial leukocyte adhesion molecule-1, and vascular cell adhesion molecule-1 genes.</sentence>
+<sentence id="S4"><coref min="camp" id="C9">Both forskolin and dibutyryl cAMP</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> elevate intracellular cAMP by independent mechanisms, inhibited <coref ref="C7" type="IDENT" id="C11">TNFalpha</coref> and tissue factor expression at the level of transcription.</sentence>
+<sentence id="S5">Induction of <coref ref="C12" type="IDENT" id="C13">NF-kappaB-</coref>dependent gene expression in transiently transfected human monocytic THP-1 cells and human umbilical vein endothelial cells was inhibited by <coref ref="C34" min="camp" type="OTHER" id="C14">elevated cAMP</coref> and by overexpression of <coref min="subunit" id="C24">the catalytic subunit of <coref id="C22">protein kinase A (PKA)</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C14" min="camp" type="IDENT" id="C15">Elevated cAMP</coref> did not prevent nuclear translocation of p50/p65 and c-Rel/p65 heterodimers, decrease nuclear translocation of <coref id="C17">p65</coref>, or significantly modify <coref ref="C11" type="IDENT" id="C16">TNFalpha-</coref>induced phosphorylation of <coref ref="C17" type="IDENT" id="C18">p65</coref>.</sentence>
+<sentence id="S7">Functional studies demonstrated that transcriptional activation of a plasmid containing multimerized kappaB sites by <coref ref="C18" type="IDENT" id="C19">p65</coref> was inhibited by <coref id="C20">agents</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> elevate cAMP and by overexpression of <coref ref="C24" min="subunit" type="IDENT" id="C25">the catalytic subunit of <coref ref="C22" type="IDENT" id="C23">PKA</coref></coref>.</sentence>
+<sentence id="S8">This study indicates that activation of <coref ref="C23" type="IDENT" id="C26">PKA</coref> reduces the induction of a distinct set of genes in <coref ref="C28" min="cells" type="IDENT" id="C30">monocytes and endothelial cells</coref> by inhibiting <coref ref="C13" type="IDENT" id="C31"><coref ref="C32" min="transcription" type="IDENT" id="C33">NF-kappaB-</coref>mediated transcription</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

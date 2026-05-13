@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8164652">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8164652</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Function of <coref min="sites" id="C1">NF-kappa B/Rel binding sites</coref> in <coref min="promoter" id="C2">the major histocompatibility complex class II invariant chain promoter</coref> is dependent on <coref min="binding" id="C3">cell-specific binding of different NF-kappa B/Rel subunits</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="promoter" type="IDENT" id="C4">The promoter of the human major histocompatibility complex class II-associated invariant-chain gene (Ii)</coref> contains <coref ref="C1" min="sites" type="IDENT" id="C5">two NF-kappa B/Rel binding sites</coref> located at <coref id="C6">-109 to -118 (Ii kappa B-1)</coref> and <coref id="C7">-163 to -172 (Ii kappa B-2)</coref> from the transcription start site.</sentence>
+<sentence id="S3">We report here that the differential function of <coref min="sites" id="C8">each of <coref ref="C5" min="sites" type="IDENT" id="C9">these NF-kappa B/Rel sites</coref></coref> in several distinct cell types depends on <coref ref="C3" min="binding" type="IDENT" id="C10">cell-specific binding of <coref id="C11">NF-kappa B/Rel transcription factors</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C12">Ii kappa B-1</coref> is a positive regulatory element in <coref id="C13">B-cell lines</coref> and in <coref id="C14">the Ii-expressing T-cell line</coref>, <coref ref="C14" type="APPOS" id="C15">H9</coref>, but acts as a negative regulatory element in myelomonocytic and glia cell lines.</sentence>
+<sentence id="S5">In vivo protein-DNA contacts are detectable at <coref id="C16"><coref ref="C12" type="IDENT" id="C17">Ii kappa B-1</coref> in cell lines</coref> in <coref ref="C16" type="RELAT" id="C18">which</coref> <coref ref="C17" min="site" type="IDENT" id="C19">this site</coref> is functional as either a positive or negative regulator.</sentence>
+<sentence id="S6">Electrophoretic mobility supershift assays determine that members of <coref ref="C11" type="IDENT" id="C20">the NF-kappa B/Rel family of transcription factors</coref> can bind to <coref ref="C8" min="site" type="IDENT" id="C21">this site</coref> in vitro and that <coref id="C22">DNA-binding complexes</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> contain <coref id="C24">p50, p52, p65, and cRel</coref> correlate with positive regulation whereas the presence of p50 correlates with negative regulation.</sentence>
+<sentence id="S7"><coref ref="C7" type="IDENT" id="C25">Ii kappa B-2</coref> is a site of positive regulation in <coref ref="C13" min="cell lines" type="IDENT" id="C26">B-cell lines</coref> and a site of negative regulation in H9 T cells, myelomonocytic, and glial cell lines.</sentence>
+<sentence id="S8">In vivo occupancy of <coref ref="C21" min="site" type="IDENT" id="C27">this site</coref> is observed only in the H9 T-cell line.</sentence>
+<sentence id="S9">Again, in vitro supershift studies indicate that the presence of <coref ref="C24" type="IDENT" id="C28">p50, p52, p65, and cRel</coref> correlates with positive function whereas the presence of only p50 and p52 correlates with negative function.</sentence>
+<sentence id="S10"><coref ref="C11" min="binding" type="IDENT" id="C29">This differential binding of specific NF-kappa B/Rel subunits</coref> is likely to mediate the disparate functions of <coref ref="C9" min="sites" type="IDENT" id="C30">these two NF-kappa B/Rel binding sites</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

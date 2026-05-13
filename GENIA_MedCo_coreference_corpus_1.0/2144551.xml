@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2144551">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2144551</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">Induction of <coref id="C2">immediate early response genes</coref></coref> by <coref id="C3">macrophage colony-stimulating factor</coref> in <coref min="monocytes" id="C4">normal human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="30" type="IDENT" id="C5">A group of coordinately induced protooncogenes, cytoskeletal, and extracellular matrix genes</coref> have been termed <coref ref="C5" type="IDENT" id="C6">immediate early response genes</coref>, and <coref ref="C1" min="induction" type="IDENT" id="C7"><coref ref="C6" type="PRON" id="C8">their</coref> induction</coref> has been associated with growth factor-stimulated cell proliferation.</sentence>
+<sentence id="S3">We have investigated <coref ref="C7" min="induction" type="IDENT" id="C9">the induction of <coref ref="C6" min="genes" type="IDENT" id="C10">these genes</coref></coref> by <coref ref="C3" type="IDENT" id="C11">macrophage-CSF (M-CSF)</coref> in <coref min="monocytes" id="C12">human monocytes</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> do not proliferate in response to <coref ref="C11" type="IDENT" id="C14">M-CSF</coref> but require the factor for optimal cell differentiation.</sentence>
+<sentence id="S4"><coref ref="C4" min="monocytes" type="IDENT" id="C15">Normal human monocytes</coref> were isolated, carefully washed, and incubated for 36 to 48 h in fetal bovine serum-containing medium.</sentence>
+<sentence id="S5">At the end of this incubation <coref ref="C15" min="cells" type="IDENT" id="C16">the resting cells</coref> were stimulated with <coref ref="C14" type="IDENT" id="C17">M-CSF</coref>, and <coref id="C18">RNA</coref> was isolated for analysis by Northern blotting.</sentence>
+<sentence id="S6"><coref ref="C18" type="IDENT" id="C19">RNA</coref> from control resting cells contained low to undetectable levels of <coref id="C20">c-jun, fibronectin receptor, and actin mRNA</coref>.</sentence>
+<sentence id="S7">Within 15 to 30 min of addition of <coref ref="C17" type="IDENT" id="C21">M-CSF</coref>, however, there was a dramatic coordinate induction of <coref ref="C20" type="IDENT" id="C22">these genes</coref>.</sentence>
+<sentence id="S8">The c-jun gene expression was very transient and was not detectable by 60 min after <coref ref="C21" type="IDENT" id="C23">M-CSF</coref> addition.</sentence>
+<sentence id="S9">In contrast, <coref min="expression" id="C24">the expression of <coref id="C25">actin and fibronectin receptor mRNA</coref></coref> was more sustained, and <coref ref="C24" min="expression" type="IDENT" id="C26">the expression of <coref ref="C25" min="genes" type="IDENT" id="C27">these genes</coref></coref> remained elevated at 24 to 48 h after M-CSF addition.</sentence>
+<sentence id="S10">We also observed the induction of the myelomonocytic specific tyrosine kinase hck gene simultaneously with <coref min="genes" id="C28">the other immediate early response genes</coref>.</sentence>
+<sentence id="S11">The protein synthesis inhibitor cycloheximide did not block the induction of any of these genes, and in fact, super-induced the expression of c-jun and hck.</sentence>
+<sentence id="S12">Nuclear run on transcription of the c-jun, hck, and actin genes.</sentence>
+<sentence id="S13">Therefore, in <coref ref="C15" min="monocytes" type="IDENT" id="C29">normal human monocytes</coref> <coref ref="C23" type="IDENT" id="C30">M-CSF</coref> induces <coref ref="C28" min="genes" type="IDENT" id="C31">immediate early response genes</coref> without inducing cell proliferation.</sentence>
+<sentence id="S14"><coref ref="C31" min="genes" type="IDENT" id="C32">These genes</coref> may then play a role in altering the physiologic status of the cells in response to CSF.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

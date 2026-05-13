@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8605359">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8605359</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transactivation" id="C1">Transactivation of <coref id="C2">the interleukin-1alpha promoter</coref></coref> by <coref min="proteins" id="C3"><coref id="C4">human T-cell leukemia virus type I</coref> and type II Tax proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cell lines" id="C5"><coref ref="C4" type="IDENT" id="C6">Human T-cell leukemia virus type I (HTLV-I)-</coref>infected T-cell lines</coref> constitutively produce high levels of <coref id="C7">interleukin-1alpha (IL-1alpha)</coref>.</sentence>
+<sentence id="S3">To analyze <coref id="C8">the mechanisms</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> lead to the expression of <coref ref="C7" type="IDENT" id="C10">IL-1alpha</coref> in <coref ref="C6" type="IDENT" id="C11"><coref ref="C5" min="cell lines" type="IDENT" id="C12">HTLV-I-</coref>infected cell lines</coref>, we studied regulatory regions of <coref ref="C2" id="C13">the human IL-1alpha promoter</coref> involved in activation of <coref ref="C10" type="IDENT" id="C14">the IL-1alpha gene</coref>.</sentence>
+<sentence id="S4"><coref ref="C13" type="IDENT" id="C15">IL-1alpha promoter</coref> constructs drive transcription of the chloramphenicol acetyltransferase (CAT) reporter gene in <coref min="cells" id="C16"><coref ref="C11" type="IDENT" id="C17">HTLV-I-</coref>positive MT-2 cells</coref>, <coref ref="C16" type="RELAT" id="C18">which</coref> constitutively produce <coref ref="C10" type="IDENT" id="C19">IL-1alpha</coref>.</sentence>
+<sentence id="S5">In a cotransfection assay, <coref ref="C3" type="IDENT" id="C20">the Tax protein of both HTLV-I and HTLV-II</coref> specifically activated transcription from <coref ref="C15" type="IDENT" id="C21">the IL-1alpha promoter</coref> in an uninfected Jurkat cell line.</sentence>
+<sentence id="S6">A mutant Tax protein deficient in transactivation of genes by <coref min="pathway" id="C22">the nuclear factor (NF)-kappaB pathway</coref> was unable to induce transcriptional activity of <coref ref="C21" type="IDENT" id="C23">IL-1alpha promoter-</coref>CAT constructs, but was rescued by exogenous provision of p65/p50 NF-kappaB.</sentence>
+<sentence id="S7">We found that two IL-1alpha kappaB-like sites (positions -1,065 to -1,056 and +646 to +655) specifically formed a complex with NF-kappaB-containing nuclear extract from <coref id="C24">MT-2 cells</coref> and that NF-kappaB bound with higher affinity to the 3' NF-kappaB binding site than to the 5' NF-kappaB site.</sentence>
+<sentence id="S8">Moreover, deletion of either 5' or 3' NF-kappaB sites reduced IL-1alpha promoter activity in <coref ref="C24" type="IDENT" id="C25">MT-2 cells</coref> and <coref ref="C1" min="transactivation" type="IDENT" id="C26">transactivation of <coref ref="C21" type="IDENT" id="C27">the IL-1alpha promoter</coref></coref> by exogenous NF-kappaB and Tax in Jurkat cells.</sentence>
+<sentence id="S9">These data suggest a general role for Tax induction of IL-1alpha gene transcription by <coref ref="C22" min="pathway" type="IDENT" id="C28">the NF-kappaB pathway</coref>.</sentence>
+<sentence id="S10">Expression of <coref ref="C19" type="IDENT" id="C29">IL-1alpha</coref> by HTLV-I productively infected cells may be important in the hypercalcemia, osteolytic bone lesions, neutrophilia, elevation of C-reactive protein, and fever frequently seen in patients with <coref ref="C11" type="IDENT" id="C30">HTLV-I-</coref>induced adult T-cell leukemia/lymphoma.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

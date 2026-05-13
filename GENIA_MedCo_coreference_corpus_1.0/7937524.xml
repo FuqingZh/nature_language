@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7937524">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7937524</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of rat splenocyte proliferation with <coref id="C1">methylprednisolone</coref>: in vivo <coref id="C2">effect of liposomal formulation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="effect" type="IDENT" id="C3">The effect of a liposomal formulation</coref> of <coref ref="C1" type="IDENT" id="C4">methylprednisolone (MPL)</coref> on the inhibition of lymphocyte proliferation in spleen cells was investigated following IV dosing in <coref id="C5">rats</coref>.</sentence>
+<sentence id="S3">Liposomes do not alter the suppressive action of <coref ref="C4" type="IDENT" id="C6">MPL</coref> when placed in lymphocyte culture.</sentence>
+<sentence id="S4">Rat splenocytes were found to have greater sensitivity to <coref ref="C6" type="IDENT" id="C7">MPL</coref> (EC50 = 7.9 nM) than do human peripheral blood lymphocytes (EC50 = 28 nM).</sentence>
+<sentence id="S5">In vivo studies in <coref ref="C5" type="IDENT" id="C8">rats</coref> utilized 2 mg/kg IV bolus doses of <coref id="C9">liposomal MPL</coref> compared to drug in solution.</sentence>
+<sentence id="S6">Animals were sacrificed at various times post-dosing until 120 h, spleen was excised and, after incubation of lymphocytes with PHA, splenocyte blastogenic responses were assessed by measuring cellular incorporation of 3H-thymidine.</sentence>
+<sentence id="S7">The suppressive effect of <coref ref="C9" type="IDENT" id="C10">liposomal MPL</coref> in comparison with free drug was significantly prolonged (&gt; 120 h vs &lt; 18 h).</sentence>
+<sentence id="S8">Inhibition effects versus time were described by a pharmacodynamic model using MPL concentrations in plasma as an input function.</sentence>
+<sentence id="S9">A nonlinear relationship was found between suppression of splenocyte proliferation and the concentration of bound glucocorticoid receptors in spleen.</sentence>
+<sentence id="S10">Only partial receptor occupancy accompanied complete lymphocyte suppression.</sentence>
+<sentence id="S11">The suppression of endogenous corticosterone in plasma for both treatments was similar with values from L-MPL rats returning to baseline after 24 h.</sentence>
+<sentence id="S12">These results demonstrate enhanced efficacy of local immunosuppression by targeting spleen with <coref ref="C10" type="IDENT" id="C11">liposomal MPL</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

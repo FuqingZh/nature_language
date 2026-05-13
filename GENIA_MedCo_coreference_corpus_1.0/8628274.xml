@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8628274">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8628274</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inactivation of <coref id="C1">IkappaBbeta</coref> by <coref min="protein" id="C2">the tax protein of <coref id="C3">human T-cell leukemia virus type 1</coref></coref>: a potential mechanism for constitutive induction of <coref id="C4">NF-kappaB</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In resting T lymphocytes, <coref ref="C4" type="IDENT" id="C5">the transcription factor NF-kappaB</coref> is sequestered in the cytoplasm via interactions with <coref min="members" id="C6">members of the I kappa B family of inhibitors</coref>, including <coref type="IDENT" id="C7"><coref ref="C6" type="PART-WHOLE" id="C8">IkappaBalpha</coref> and <coref ref="C1" type="IDENT" id="C9">IkappaBbeta</coref></coref>.</sentence>
+<sentence id="S3">During normal T-cell activation, <coref ref="C7" type="IDENT" id="C10">IkappaBalpha</coref> is rapidly phosphorylated, ubiquitinated, and degraded by the 26S proteasome, thus permitting the release of functional NF-kappaB.</sentence>
+<sentence id="S4">In contrast to <coref ref="C12" type="PRON" id="C11">its</coref> transient pattern of nuclear induction during an immune response, <coref ref="C4" type="IDENT" id="C12">NF-kappaB</coref> is constitutively activated in cells expressing <coref ref="C2" min="protein" type="IDENT" id="C13">the Tax transforming protein of <coref ref="C3" type="IDENT" id="C14">human T-cell leukemia virus type I (HTLV-1)</coref></coref>.</sentence>
+<sentence id="S5">Recent studies indicate that <coref ref="C13" type="OTHER" id="C15">HTLV-1 Tax</coref> targets <coref ref="C10" type="IDENT" id="C16">IkappaBalpha</coref> to the ubiquitin-proteasome pathway.</sentence>
+<sentence id="S6">However, it remains unclear how <coref ref="C15" type="IDENT" id="C17">this viral protein</coref> induces a persistent rather than transient NF-kappaB response.</sentence>
+<sentence id="S7">In this report, we provide <coref id="C18">evidence</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> in addition to acting on <coref ref="C16" type="IDENT" id="C20">IkappaBalpha</coref>, <coref ref="C15" type="IDENT" id="C21">Tax</coref> stimulates the turnover Of <coref ref="C9" type="IDENT" id="C22">IkappaBbeta</coref> via a related targeting mechanism.</sentence>
+<sentence id="S8">Like <coref ref="C20" type="IDENT" id="C23">IkappaBalpha</coref>, <coref ref="C21" type="IDENT" id="C24">Tax-</coref>mediated breakdown of <coref ref="C22" type="IDENT" id="C25">IkappaBbeta</coref> in transfected T lymphocytes is blocked either by cell-permeable proteasome inhibitors or by <coref min="mutation" id="C26">mutation Of <coref ref="C25" type="IDENT" id="C27">IkappaBbeta</coref></coref> at two serine residues present within <coref ref="C26" type="PRON" id="C28">its</coref> N-terminal region.</sentence>
+<sentence id="S9">Despite the dual specificity of <coref ref="C15" type="IDENT" id="C29">HTLV-1 Tax</coref> for <coref ref="C23" type="IDENT" id="C30">IkappaBalpha</coref> and <coref ref="C27" type="IDENT" id="C31">IkappaBbeta</coref> at the protein level, <coref ref="C24" type="IDENT" id="C32">Tax</coref> selectively stimulates <coref ref="C12" type="IDENT" id="C33">NF-kappaB-</coref>directed transcription of the IkappaBalpha gene.</sentence>
+<sentence id="S10">Consequently, IkappaBbeta protein expression is chronically downregulated in <coref ref="C14" type="IDENT" id="C34">HTLV-1-</coref>infected T lymphocytes.</sentence>
+<sentence id="S11">These findings with <coref ref="C31" type="IDENT" id="C35">IkappaBbeta</coref> provide a potential mechanism for the constitutive activation of <coref ref="C33" type="IDENT" id="C36">NF-kappaB</coref> in Tax-expressing cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9819382">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9819382</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">TAL1 and LIM-only proteins synergistically induce retinaldehyde dehydrogenase 2 expression in <coref min="leukemia" id="C1">T-cell acute lymphoblastic leukemia</coref> by acting as cofactors for <coref id="C2">GATA3</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previously, we have shown that <coref id="C3">TAL1 and <coref id="C4">the LIM-only protein gene (LMO)</coref></coref> are regularly coactivated in <coref ref="C1" min="leukemia" type="IDENT" id="C5">T-cell acute lymphoblastic leukemia (T-ALL)</coref>.</sentence>
+<sentence id="S3">This observation is likely to relate to <coref id="C6">the findings</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> <coref ref="C3" type="IDENT" id="C8">TAL1 and <coref ref="C4" type="IDENT" id="C9">LMO</coref></coref> are highly synergistic in T-cell tumorigenesis in double-transgenic mice.</sentence>
+<sentence id="S4">To understand the molecular mechanisms of functional synergy between <coref ref="C8" type="IDENT" id="C10">TAL1 and <coref ref="C9" type="IDENT" id="C11">LMO</coref></coref> in tumorigenesis and transcriptional regulation, we tried to identify downstream target genes regulated by <coref ref="C10" type="IDENT" id="C12">TAL1 and <coref ref="C11" type="IDENT" id="C13">LMO</coref></coref> by a subtractive PCR method.</sentence>
+<sentence id="S5"><coref min="one" id="C14">One of the isolated genes</coref>, <coref ref="C14" type="RELAT" id="C15">that</coref> for <coref id="C16">retinaldehyde dehydrogenase 2 (RALDH2)</coref>, was regularly expressed in <coref min="most" id="C17">most of the T-ALL cell lines</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> coexpressed <coref ref="C12" type="IDENT" id="C19">TAL1 and <coref ref="C13" type="IDENT" id="C20">LMO</coref></coref>.</sentence>
+<sentence id="S6">Exogenously transfected <coref ref="C19" type="IDENT" id="C21">TAL1 and <coref ref="C20" type="IDENT" id="C22">LMO</coref></coref>, but not either alone, induced RALDH2 expression in <coref min="cell line" id="C23">a T-ALL cell line</coref>, <coref ref="C23" type="APPOS" id="C24">HPB-ALL</coref>, not expressing endogeneous TAL1 or LMO.</sentence>
+<sentence id="S7"><coref ref="C16" type="IDENT" id="C25">The RALDH2</coref> transcripts in <coref ref="C5" type="IDENT" id="C26">T-ALL</coref> were, however, mostly initiated within <coref min="intron" id="C27">the second intron</coref>.</sentence>
+<sentence id="S8">Promoter analysis revealed that <coref min="site" id="C28">a GATA site in a cryptic promoter in <coref ref="C27" min="intron" type="IDENT" id="C29">the second intron</coref></coref> was essential and sufficient for the TAL1- and LMO-dependent transcriptional activation, and <coref ref="C2" type="IDENT" id="C30">GATA3</coref> binds to <coref ref="C28" min="site" type="IDENT" id="C31">this site</coref>.</sentence>
+<sentence id="S9">In addition, forced expression of <coref ref="C30" type="IDENT" id="C32">GATA3</coref> potentiated the induction of <coref ref="C25" type="IDENT" id="C33">RALDH2</coref> by <coref ref="C21" type="IDENT" id="C34">TAL1 and <coref ref="C22" type="IDENT" id="C35">LMO</coref></coref>, and these three factors formed a complex in vivo.</sentence>
+<sentence id="S10">Furthermore, a TAL1 mutant not binding to DNA also activated <coref min="transcription" id="C36">the transcription of <coref ref="C33" type="IDENT" id="C37">RALDH2</coref></coref> in the presence of <coref ref="C35" type="IDENT" id="C38">LMO</coref> and <coref ref="C32" type="IDENT" id="C39">GATA3</coref>.</sentence>
+<sentence id="S11">Collectively, we have identified the RALDH2 gene as a first example of direct transcriptional target genes regulated by <coref ref="C34" type="IDENT" id="C40">TAL1 and <coref ref="C38" type="IDENT" id="C41">LMO</coref></coref> in <coref ref="C26" type="IDENT" id="C42">T-ALL</coref>.</sentence>
+<sentence id="S12">In this case, <coref ref="C40" type="IDENT" id="C43">TAL1 and <coref ref="C41" type="IDENT" id="C44">LMO</coref></coref> act as cofactors for <coref ref="C39" type="IDENT" id="C45">GATA3</coref> to activate <coref ref="C36" min="trasncription" type="IDENT" id="C46">the transcription of <coref ref="C37" type="IDENT" id="C47">RALDH2</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

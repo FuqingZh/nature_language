@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2123468">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2123468</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Single cell assay of a transcription factor reveals a threshold in transcription activated by signals emanating from <coref id="C1">the T-cell antigen receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of <coref id="C2">T lymphocytes</coref> through <coref ref="C1" min="receptor" type="IDENT" id="C3"><coref ref="C2" type="PRON" id="C4">their</coref> antigen receptor</coref> leads to the appearance of <coref id="C5">several transcription factors</coref>, including NF-AT and <coref id="C6">NF-kappa B</coref>, <coref ref="C5" type="RELAT" id="C7">which</coref> are involved in regulating genes required for immunologic activation.</sentence>
+<sentence id="S3">To investigate the activity of a single transcription factor in individual viable cells, we have applied <coref id="C8">an assay</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> uses the fluorescence-activated cell sorter to quantitate <coref id="C10">beta-galactosidase (beta-gal)</coref>.</sentence>
+<sentence id="S4">We have analyzed the distribution of NF-AT transcriptional activity among T cells undergoing activation by using <coref id="C11">a construct</coref> in <coref ref="C11" type="RELAT" id="C12">which</coref> three tandem copies of the NF-AT-binding site directs transcription of the lacZ gene.</sentence>
+<sentence id="S5">Unexpectedly, stimulation of cloned stably transfected Jurkat T cells leads to <coref id="C13"><coref id="C14">a bimodal pattern of beta-gal expression</coref> in <coref ref="C13" type="RELAT" id="C15">which</coref> some cells express no <coref ref="C10" type="IDENT" id="C16">beta-gal</coref> and others express high levels</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" min="pattern" type="IDENT" id="C17">This expression pattern</coref> cannot be accounted for by cell-cycle position or heritable variation.</sentence>
+<sentence id="S7">Further results, in which beta-gal activity is correlated with NF-AT-binding activity, indicate that the concentration of NF-AT must exceed <coref id="C18">a critical threshold</coref> before transcription initiates.</sentence>
+<sentence id="S8"><coref ref="C18" min="threshold" type="IDENT" id="C19">This threshold</coref> likely reflects the NF-AT concentration-dependent assembly of transcription complexes at the promoter.</sentence>
+<sentence id="S9">Similar constructs controlled by <coref ref="C6" type="IDENT" id="C20">NF-kappa B</coref> or the entire interleukin-2 enhancer show bimodal expression patterns during induction, suggesting that thresholds set by the concentration of transcription factors may be a common property of inducible genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

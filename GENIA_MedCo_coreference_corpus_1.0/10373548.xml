@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10373548">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10373548</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">SOCS-3</coref> is tyrosine phosphorylated in response to <coref id="C2">interleukin-2</coref> and suppresses STAT5 phosphorylation and lymphocyte proliferation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Members of the recently discovered SOCS/CIS/SSI family have been proposed as regulators of cytokine signaling, and while targets and mechanisms have been suggested for <coref min="members" id="C3">some family members</coref>, the precise role of <coref ref="C3" min="proteins" type="IDENT" id="C4">these proteins</coref> remains to be defined.</sentence>
+<sentence id="S3">To date no SOCS proteins have been specifically implicated in interleukin-2 (IL-2) signaling in <coref min="cells" id="C5">T cells</coref>.</sentence>
+<sentence id="S4">Here we report SOCS-3 expression in response to IL-2 in both T-cell lines and human peripheral blood lymphocytes.</sentence>
+<sentence id="S5"><coref ref="C1" min="protein" type="IDENT" id="C6">SOCS-3 protein</coref> was detectable as early as 30 min following IL-2 stimulation, while <coref id="C7">CIS</coref> was seen only at low levels after 2 h.</sentence>
+<sentence id="S6">Unlike <coref ref="C7" type="IDENT" id="C8">CIS</coref>, <coref ref="C6" type="IDENT" id="C9">SOCS-3</coref> was rapidly tyrosine phosphorylated in response to <coref ref="C2" type="IDENT" id="C10">IL-2</coref>.</sentence>
+<sentence id="S7">Tyrosine phosphorylation of <coref ref="C9" type="IDENT" id="C11">SOCS-3</coref> was observed upon coexpression with <coref id="C12">Jak1</coref> and Jak2 but only weakly with Jak3.</sentence>
+<sentence id="S8">In these experiments, <coref ref="C11" type="IDENT" id="C13">SOCS-3</coref> associated with <coref ref="C12" type="IDENT" id="C14">Jak1</coref> and inhibited Jak1 phosphorylation, and this inhibition was markedly enhanced by the presence of IL-2 receptor beta chain (IL-2Rbeta).</sentence>
+<sentence id="S9">Moreover, following IL-2 stimulation of <coref ref="C5" min="cells" type="IDENT" id="C15">T cells</coref>, <coref ref="C13" type="IDENT" id="C16">SOCS-3</coref> was able to interact with the IL-2 receptor complex, and in particular tyrosine phosphorylated Jak1 and IL-2Rbeta.</sentence>
+<sentence id="S10">Additionally, in lymphocytes expressing <coref ref="C16" type="IDENT" id="C17">SOCS-3</coref> but not CIS, IL-2-induced tyrosine phosphorylation of STAT5b was markedly reduced, while there was only a weak effect on IL-3-mediated STAT5b tyrosine phosphorylation.</sentence>
+<sentence id="S11">Finally, proliferation induced by both IL-2- and IL-3 was significantly inhibited in the presence of <coref ref="C17" type="IDENT" id="C18">SOCS-3</coref>.</sentence>
+<sentence id="S12">The findings suggest that when <coref ref="C18" type="IDENT" id="C19">SOCS-3</coref> is rapidly induced by <coref ref="C10" type="IDENT" id="C20">IL-2</coref> in <coref ref="C15" min="cells" type="IDENT" id="C21">T cells</coref>, <coref ref="C19" type="PRON" id="C22">it</coref> acts to inhibit IL-2 responses in a classical negative feedback loop.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

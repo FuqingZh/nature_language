@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1482357">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1482357</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Photoaffinity labeling of <coref min="receptor" id="C1">plasma membrane receptors for <coref min="aldosterone" id="C2">aldosterone from <coref min="mononuclear leukocytes" id="C3">human mononuclear leukocytes</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Non-genomic effects of <coref ref="C2" type="IDENT" id="C4">aldosterone</coref> on the sodium-proton-antiport have been shown in <coref ref="C3" min="mononuclear leukocytes" type="IDENT" id="C5">human mononuclear leukocytes</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> could be related to a new aldosterone membrane receptor.</sentence>
+<sentence id="S3">In the present paper plasma membranes from <coref ref="C5" min="mononuclear leukocytes" type="IDENT" id="C7">human mononuclear leukocytes</coref> were covalently photolabeled with a [125I]-aldosterone derivative.</sentence>
+<sentence id="S4">Sodium dodecyl sulfate-polyacrylamide gel electrophoresis showed significant <coref ref="C4" type="IDENT" id="C8">aldosterone</coref> binding at <coref min="molecular weight" id="C9"><coref min="molecular weight" id="C10">a molecular weight of approximately 50000 Dalton</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> was absent with 1 microM cold aldosterone, but not cortisol in the binding media</coref>.</sentence>
+<sentence id="S5">The presence of the sulfhydryl agent dithiothreitol did not affect results suggesting the absence of disulfide bridges in the steroid binding domain of the receptor.</sentence>
+<sentence id="S6">These data are the first to define <coref ref="C9" min="molecular weight" type="OTHER" id="C12">the molecular weight of <coref ref="C1" min="receptor" type="OTHER" id="C13">the membrane receptor for <coref ref="C8" type="IDENT" id="C14">aldosterone</coref></coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8552097">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8552097</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">E2F-1</coref> blocks <coref id="C2">terminal differentiation</coref> and causes proliferation in <coref id="C3">transgenic megakaryocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">The transcription factor E2F-1</coref> plays a central role in the cell cycle through <coref ref="C4" type="PRON" id="C5">its</coref> ability to activate genes involved in cell division.</sentence>
+<sentence id="S3">E2F-1 activity is regulated by <coref min="proteins" id="C6">a number of proteins</coref>, including <coref ref="C6" type="PART-WHOLE" id="C7">the retinoblastoma susceptibility gene product, <coref id="C8">cyclin-dependent kinases</coref>, and <coref ref="C8" type="PRON" id="C9">their</coref> inhibitors, <coref id="C10">proteins</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> have been implicated in the control of certain developmental processes</coref>.</sentence>
+<sentence id="S4">To investigate a potential role of <coref ref="C4" type="IDENT" id="C12">E2F-1</coref> in differentiation, we assayed the ability of megakaryocytes to form platelets in an in vivo transgenic model.</sentence>
+<sentence id="S5">E2F-1 expression in megakaryocytes blocked differentiation during maturation, resulting in severe thrombocytopenia.</sentence>
+<sentence id="S6">Ultrastructural analysis of megakaryocytes revealed abnormal development characterized by hyperdemarcation of cytoplasmic membranes and reduced numbers of alpha granules.</sentence>
+<sentence id="S7">Administration of megakaryocyte growth and development factor or interleukin 6 could not overcome the differentiation block.</sentence>
+<sentence id="S8">Additionally, <coref ref="C12" type="IDENT" id="C13">E2F-1</coref> caused massive megakaryocyte accumulation in both normal and ectopic sites, first evident in E15 embryonic liver.</sentence>
+<sentence id="S9">Furthermore, significant apoptosis was observed in <coref ref="C3" type="IDENT" id="C14">transgenic megakaryocytes</coref>.</sentence>
+<sentence id="S10">These data indicate that <coref ref="C13" type="IDENT" id="C15">E2F-1</coref> can prevent <coref ref="C2" type="IDENT" id="C16">terminal differentiation</coref>, probably through <coref ref="C15" type="PRON" id="C17">its</coref> cell cycle-stimulatory activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

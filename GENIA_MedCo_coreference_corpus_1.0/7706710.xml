@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7706710">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7706710</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Functional characterization of novel IL-2 transcriptional inhibitors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">IL-2-mediated T cell proliferation is a critical early event in the inflammatory process.</sentence>
+<sentence id="S3">Formation of the NFAT-1 transcriptional complex on the IL-2 promoter is essential for IL-2 transcription.</sentence>
+<sentence id="S4">Using <coref min="line" id="C1">a cell line</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> is stably transfected with a trimer of the NFAT-1 regulatory element linked to a lac-Z reporter gene, we screened for inhibitors of NFAT-1-mediated beta-galactosidase activity.</sentence>
+<sentence id="S5"><coref id="C3">WIN 61058 and WIN 53071</coref> were identified as <coref ref="C3" min="inhibitors" type="IDENT" id="C4">microM inhibitors</coref>.</sentence>
+<sentence id="S6"><coref ref="C3" min="compounds" type="IDENT" id="C5">These compounds</coref> also inhibited beta-galactosidase mRNA levels.</sentence>
+<sentence id="S7">Similar inhibition of NFAT-1-mediated gene expression was observed in <coref min="line" id="C6">a second cell line</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is stably transfected with NFAT-1 regulatory elements linked to the reporter gene for sCD8.</sentence>
+<sentence id="S8">At 10 microM, <coref ref="C5" min="compounds" type="IDENT" id="C8">both compounds</coref> inhibited IL-2 mRNA and protein levels in the NFAT-1-linked lac-Z transfectants, and in human lymphocytes.</sentence>
+<sentence id="S9"><coref ref="C8" min="compounds" type="IDENT" id="C9">Both compounds</coref> inhibited the mixed lymphocyte reaction, and this inhibition was reversed by exogenous IL-2.</sentence>
+<sentence id="S10">WIN 53071 inhibited IL-2 production induced in the calcium-dependent PMA and ionomycin pathway.</sentence>
+<sentence id="S11">Conversely, calcium-independent anti-CD28 Ab and PMA-induced IL-2 production was resistant.</sentence>
+<sentence id="S12"><coref ref="C9" min="compounds" type="IDENT" id="C10">Both compounds</coref> altered <coref min="complex" id="C11">the NFAT-1 transcriptional complex</coref>, causing <coref ref="C11" type="PRON" id="C12">its</coref> retarded mobility on gels.</sentence>
+<sentence id="S13">By these functional criteria, we believe we have identified <coref ref="C3" min="inhibitors" type="IDENT" id="C13">two structurally distinct, novel inhibitors of NFAT-1-mediated transcription</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1989880">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1989880</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Identification</coref> and cloning of <coref id="C2">TCF-1</coref>, <coref ref="C2" min="transcription factor" type="APPOS" id="C3">a T lymphocyte-specific transcription factor containing a sequence-specific HMG box</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">CD3-epsilon expression is controlled by <coref min="enhancer element" id="C4">a downstream T lymphocyte-specific enhancer element</coref>.</sentence>
+<sentence id="S3">We report <coref ref="C1" min="identification" type="OTHER" id="C5">the identification of <coref ref="C7" min="transcription factor" type="APPOS" id="C6">a T cell-specific transcription factor</coref>, <coref ref="C2" type="IDENT" id="C7">TCF-1</coref>, binding to <coref ref="C4" type="IDENT" id="C8">this element</coref></coref>.</sentence>
+<sentence id="S4">The multimerized recognition motif of <coref ref="C7" type="IDENT" id="C9">TCF-1</coref> constituted a T cell-specific enhancer.</sentence>
+<sentence id="S5">Subsequent cloning of <coref ref="C9" type="IDENT" id="C10">TCF-1</coref> identified three splice alternatives.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C11">TCF-1</coref> contained a single DNA-binding HMG box most closely related to similar boxes in the putative mammalian sex-determining gene SRY and in the Schizosaccharomyces pombe Mc mating type gene.</sentence>
+<sentence id="S7">TCF-1 mRNA was expressed uniquely in T lymphocytes.</sentence>
+<sentence id="S8">Upon cotransfection into non-T cells, <coref ref="C11" type="IDENT" id="C12">TCF-1</coref> could transactivate through <coref ref="C12" type="PRON" id="C13">its</coref> cognate motif.</sentence>
+<sentence id="S9">These results identify <coref ref="C12" type="IDENT" id="C14">TCF-1</coref> as <coref ref="C6" min="transcription factor" type="IDENT" id="C15">a T cell-specific transcription factor</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> might play a role in the establishment of the mature T cell phenotype.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7544001">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7544001</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interleukin 2 signaling involves <coref min="physphorylation" id="C1">the phosphorylation of <coref min="proteins" id="C2">Stat proteins</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">One of the most important cytokines involved in immune response regulation is <coref id="C3">interleukin 2 (IL-2)</coref>, <coref ref="C3" min="activator" type="APPOS" id="C4">a potent activator of the proliferation and function of T lymphocytes and natural killer cells</coref>.</sentence>
+<sentence id="S3"><coref id="C5">The mechanisms</coref> by <coref ref="C5" type="RELAT" id="C6">which</coref> the effects of <coref ref="C3" type="IDENT" id="C7">IL-2</coref> are propagated within cells are not understood.</sentence>
+<sentence id="S4">While the binding of <coref ref="C7" type="IDENT" id="C8">IL-2</coref> to <coref min="receptor" id="C9"><coref ref="C8" type="PRON" id="C10">its</coref> receptor</coref> was recently shown to lead to the activation of <coref min="kinases" id="C11">two kinases</coref>, <coref ref="C11" type="APPOS" id="C12">Jak-1 and Jak-3</coref>, subsequent steps in the signaling pathway to <coref id="C13">the nucleus</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> lead to the activation of specific genes had not been characterized.</sentence>
+<sentence id="S5">Since <coref min="cytokines" id="C15">many cytokines</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> activate Jak kinases also lead to the tyrosine phosphorylation and activation of members of the Stat family of transcription factors, the ability of <coref ref="C8" type="IDENT" id="C17">IL-2</coref> to trigger <coref ref="C1" min="phosphorylation" type="IDENT" id="C18">Stat phosphorylation</coref> was examined.</sentence>
+<sentence id="S6">Exposure of activated human T lymphocytes or of a natural killer cell line (NKL) to <coref ref="C17" type="IDENT" id="C19">IL-2</coref> leads to the phosphorylation of <coref ref="C2" type="IDENT" id="C20">Stat1 alpha, Stat1 beta, and Stat3</coref>, as well as of <coref min="proteins" id="C21">two Stat-related proteins</coref>, <coref ref="C21" type="APPOS" id="C22">p94 and p95</coref>.</sentence>
+<sentence id="S7"><coref ref="C22" type="IDENT" id="C23">p94 and p95</coref> share homology with <coref id="C24">Stat1</coref> at the phosphorylation site and in the Src homology 2 (SH2) domain, but otherwise are immunologically distinct from <coref ref="C24" type="IDENT" id="C25">Stat1</coref>.</sentence>
+<sentence id="S8"><coref ref="C20" min="proteins" type="IDENT" id="C26">These Stat proteins</coref> were found to translocate to the nucleus and to bind to a specific DNA sequence.</sentence>
+<sentence id="S9">These findings suggest <coref id="C27">a mechanism</coref> by <coref ref="C27" type="RELAT" id="C28">which</coref> <coref ref="C19" type="IDENT" id="C29">IL-2</coref> binding to <coref ref="C9" min="receptor" type="IDENT" id="C30"><coref ref="C29" type="PRON" id="C31">its</coref> receptor</coref> may activate specific genes involved in immune cell function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

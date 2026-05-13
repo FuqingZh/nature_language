@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8096519">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8096519</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription factor" id="C1">The Sp1 transcription factor</coref> binds <coref min="promoter" id="C2"><coref id="C3">the CD11b</coref> promoter</coref> specifically in <coref min="cells" id="C4">myeloid cells in vivo</coref> and is essential for myeloid-specific promoter activity.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C5">The myeloid integrin CD11b</coref> is expressed selectively on the surface of mature macrophages, monocytes, neutrophils, and natural killer cells.</sentence>
+<sentence id="S3">Lineage-specific expression is controlled at the level of mRNA transcription.</sentence>
+<sentence id="S4">Recent isolation of <coref ref="C2" type="IDENT" id="C6"><coref ref="C5" min="promoter" type="IDENT" id="C7">the CD11b</coref> promoter</coref> shows that <coref id="C8">92 base pairs (bp)</coref> of 5'-flanking DNA are sufficient to direct <coref min="expression" id="C9">myeloid-specific expression</coref> of a reporter gene.</sentence>
+<sentence id="S5">To characterize regulatory sequences important for promoter activity, we performed linker scanning analysis of the <coref ref="C8" type="IDENT" id="C10">92-bp</coref> <coref ref="C6" min="promoter" type="IDENT" id="C11"><coref ref="C7" type="IDENT" id="C12">CD11b</coref> promoter</coref> and demonstrate that <coref min="sequence" id="C13">a sequence at bp -60</coref> is essential for <coref ref="C6" type="IDENT" id="C14"><coref ref="C7" min="promoter" type="IDENT" id="C15">CD11b</coref> promoter</coref> activity.</sentence>
+<sentence id="S6">We show that <coref ref="C13" type="IDENT" id="C16">this sequence</coref> binds <coref ref="C1" min="transcription factor" type="IDENT" id="C17">the transcription factor Sp1</coref> in vitro and in vivo.</sentence>
+<sentence id="S7">In vivo <coref id="C18">the Sp1 site</coref> is bound only in <coref ref="C4" min="cells" type="OTHER" id="C19">myeloid (U937) cells</coref>, not in cervical carcinoma (HeLa) cells.</sentence>
+<sentence id="S8">In addition, <coref min="transcription factor" id="C20">the macrophage transcription factor PU.1</coref> binds <coref ref="C6" min="promoter" type="IDENT" id="C21"><coref ref="C7" type="IDENT" id="C22">the CD11b</coref> promoter</coref> in vitro and in vivo close to <coref ref="C18" type="IDENT" id="C23">the Sp1 site</coref>.</sentence>
+<sentence id="S9">We propose <coref id="C24">a model</coref> in <coref ref="C24" type="RELAT" id="C25">which</coref> binding of <coref ref="C20" type="IDENT" id="C26">a myeloid-specific factor (PU.1)</coref> allows <coref ref="C17" min="factor" type="IDENT" id="C27">a general factor (Sp1)</coref> to bind in a tissue-specific fashion thereby contributing to <coref ref="C9" min="expression" type="IDENT" id="C28">the myeloid-specific expression</coref> of <coref ref="C22" type="IDENT" id="C29">CD11b</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8038234">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8038234</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">IL-4</coref> down-regulates <coref min="expression" id="C2">IL-2-, IL-3-, and GM-CSF-induced cytokine gene expression in <coref min="monocytes" id="C3">peripheral blood monocytes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">IL-4</coref>, <coref ref="C4" min="product" type="APPOS" id="C5">a product of the T-helper 0 (Th0) and 2 (Th2) subset</coref>, was originally described as a B-cell stimulatory factor and has subsequently been found to suppress IL-1 alpha, IL-1 beta, IL-6, IL-8, and TNF-alpha gene expression in monocytes stimulated with LPS, and to upregulate IL-1 receptor antagonist (IL1-RA) gene expression.</sentence>
+<sentence id="S3">In this study we investigated the effect of <coref ref="C4" type="IDENT" id="C6">IL-4</coref> on <coref ref="C2" min="expression" type="IDENT" id="C7">the expression of cytokine genes in <coref ref="C3" min="monocytes" type="IDENT" id="C8">monocytes</coref></coref> evoked by <coref min="cytokines" id="C9">other T-helper cell cytokines: IL-2, IL-3, and GM-CSF</coref>.</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C10">IL-4</coref> down-regulated mRNA accumulation of the proinflammatory cytokines IL-1 beta, IL-8, and TNF-alpha in <coref ref="C8" type="IDENT" id="C11">monocytes</coref> stimulated with <coref ref="C9" type="IDENT" id="C12">IL-2, IL-3, and GM-CSF</coref>.</sentence>
+<sentence id="S5"><coref ref="C10" type="IDENT" id="C13">IL-4</coref> also suppressed the IL-2-induced IL-6 mRNA expression.</sentence>
+<sentence id="S6">Temporal analysis of the IL-4 down-regulatory effect on <coref ref="C7" min="expression" type="RELAT" id="C14">the IL-2-, IL-3-, or GM-CSF-induced proinflammatory cytokine gene expression in <coref ref="C11" type="IDENT" id="C15">monocytes</coref></coref> provided <coref id="C16">evidence</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> <coref ref="C13" type="IDENT" id="C18">IL-4</coref> acts predominantly on the post-transcriptional level.</sentence>
+<sentence id="S7">This was supported by <coref id="C19">the observation</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> the down-regulatory capacity of <coref ref="C18" type="IDENT" id="C21">IL-4</coref> appeared to be dependent on de novo protein synthesis.</sentence>
+<sentence id="S8"><coref ref="C21" type="IDENT" id="C22">IL-4</coref> did not exert significant influence on the induction of expression of IL-1-RA or various CSFs by <coref ref="C12" type="IDENT" id="C23">IL-2, IL-3, and GM-CSF</coref>.</sentence>
+<sentence id="S9">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

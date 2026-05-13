@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8511519">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8511519</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Glucocorticoid receptors</coref> in mononuclear cells of <coref min="PATIENTS" id="C2">patients with sepsis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Glucocorticoid receptor (GR)</coref> hormone-binding activity was studied by a whole-cell method in <coref id="C4">mononuclear cells (MNC)</coref> from peripheral blood of <coref min="PATIENTS" id="C5">7 patients</coref> during <coref min="PHASE" id="C6">the hemodynamic compensatory phase of sepsis</coref>.</sentence>
+<sentence id="S3">4 patients were receiving <coref id="C7">dopamine</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> did not affect the <coref ref="C3" type="IDENT" id="C9">GR</coref> count.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C10">The patients'</coref> plasma cortisol concentrations were normal or slightly elevated.</sentence>
+<sentence id="S5">Despite a wide range, the mean <coref ref="C9" type="IDENT" id="C11">GR</coref> count and affinity in <coref ref="C4" type="IDENT" id="C12">MNC</coref> from <coref ref="C2" min="PATIENTS" type="IDENT" id="C13">septic patients</coref> did not differ from those in normal controls, suggesting that glucocorticoids could still be effective in <coref ref="C6" min="PHASE" type="IDENT" id="C14">the hemodynamic compensatory phase of sepsis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

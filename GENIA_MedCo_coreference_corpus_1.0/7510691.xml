@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7510691">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7510691</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="sites" id="C1">The interleukin-8 AP-1 and kappa B-like sites</coref> are genetic end targets of <coref min="pathway" id="C2">FK506-sensitive pathway</coref> accompanied by calcium mobilization.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">FK506</coref>, <coref ref="C3" type="APPOS" id="C4">an immunosuppressant</coref>, inhibits the production of several cytokines in T lymphocytes.</sentence>
+<sentence id="S3">We observed that <coref ref="C3" type="IDENT" id="C5">FK506</coref> suppressed the transcription of <coref min="cytokine" id="C6">a chemotactic cytokine</coref>, <coref ref="C6" type="APPOS" id="C7">interleukin-8 (IL-8)</coref> in <coref min="cell line" id="C8">a human T cell line</coref>, <coref ref="C8" min="cells" type="APPOS" id="C9">Jurkat cells</coref>, activated by <coref id="C10">phorbol 12-myristate 13-acetate (PMA) and calcium (Ca2+) ionophore (ionomycin)</coref>.</sentence>
+<sentence id="S4">By deleted and mutated analysis of the IL-8 promoters, <coref ref="C1" min="sites" type="IDENT" id="C11">the AP-1 and kappa B-like sites</coref> were identified as the responsive elements for <coref ref="C10" type="IDENT" id="C12">PMA and ionomycin</coref>.</sentence>
+<sentence id="S5"><coref ref="C5" type="IDENT" id="C13">FK506</coref> suppressed <coref min="transcriptions" id="C14">the transcriptions through <coref ref="C11" min="sites" type="IDENT" id="C15">the AP-1 or kappa B-like sites</coref></coref> induced by PMA plus Ca(2+)-mobilizing agents, but not <coref ref="C14" type="PRON" id="C16">those</coref> induced by Ca(2+)-independent stimuli.</sentence>
+<sentence id="S6">In gel retardation analysis, <coref ref="C13" type="IDENT" id="C17">FK506</coref> had little effect on the binding to the AP-1 site of <coref min="nuclear factors" id="C18">PMA/ionomycin-induced nuclear factors</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> were recognized with anti-JunD or c-Fos antibody.</sentence>
+<sentence id="S7">In contrast, <coref ref="C17" type="IDENT" id="C20">FK506</coref> or EGTA (Ca2+ chelator) similarly affected the formation of <coref min="complexes" id="C21">kappa B-like site binding complexes</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> were not recognized by any antibodies against the human Rel family proteins (c-Rel, p65, p50, and p49).</sentence>
+<sentence id="S8">Furthermore, we confirmed the previous report that <coref ref="C20" type="IDENT" id="C23">FK506</coref> suppressed the PMA/ionomycin-induced activation through <coref id="C24">authentic kappa B site of immunoglobulin (Ig) gene</coref>, to <coref ref="C24" type="RELAT" id="C25">which</coref> NF-kappa B binding was also decreased by <coref ref="C23" type="IDENT" id="C26">FK506</coref>, indicating that both IL-8 kappa B-like site and Ig kappa B site are FK506-sensitive in spite of the difference of binding factors.</sentence>
+<sentence id="S9">Our results indicate that not only the reported IL-2 NF-AT and NFIL-2A sites and Ig kappa B site, but also <coref ref="C15" min="sites" type="IDENT" id="C27">the IL-8 AP-1 and kappa B-like sites</coref> are terminals of <coref ref="C2" min="pathway" type="IDENT" id="C28">FK506-sensitive pathway</coref> involving Ca2+ mobilization.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

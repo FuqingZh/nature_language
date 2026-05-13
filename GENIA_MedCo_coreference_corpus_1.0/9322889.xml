@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9322889">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9322889</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The A-myb transcription factor</coref> in neoplastic and normal B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="family" id="C2">The myb family of <coref id="C3">transcription factors</coref></coref> has been strongly implicated in <coref min="regulation" id="C4">the regulation of cell growth and differentiation in the haematopoietic system</coref>.</sentence>
+<sentence id="S3"><coref min="oncogene" id="C5">The v-myb oncogene</coref>, carried by avian defective retroviruses, causes leukaemias in the chicken and transforms <coref min="cells" id="C6">haematopoietic cells</coref> in vitro.</sentence>
+<sentence id="S4"><coref min="equivalent" id="C7"><coref ref="C5" type="PRON" id="C8">Its</coref> normal cellular equivalent</coref> <coref ref="C7" type="APPOS" id="C9">c-myb</coref>, has been shown to promote the proliferation and block the differentiation of <coref ref="C6" min="cells" type="IDENT" id="C10">haematopoietic cells</coref> in several experimental models and is required for fetal haematopoiesis.</sentence>
+<sentence id="S5"><coref min="members" id="C11">Two other members of <coref ref="C2" type="IDENT" id="C12">the family</coref></coref> have been cloned more recently, <coref ref="C11" type="APPOS" id="C13"><coref ref="C1" type="IDENT" id="C14">A-myb</coref> and <coref id="C15">B-myb</coref></coref>, <coref ref="C11" type="RELAT" id="C16">which</coref> show sequence homology with <coref ref="C7" type="IDENT" id="C17">c-myb</coref> in <coref min="domains" id="C18">several domains</coref>, of <coref ref="C18" type="RELAT" id="C19">which</coref> the DNA binding domain as well as other regulatory domains.</sentence>
+<sentence id="S6"><coref ref="C11" type="PRON" id="C20">Both</coref> have been shown to be <coref ref="C3" type="IDENT" id="C21">transcription factors</coref>.</sentence>
+<sentence id="S7"><coref ref="C15" type="IDENT" id="C22">B-myb</coref> is also involved in <coref ref="C4" min="control" type="IDENT" id="C23">the control of proliferation and differentiation</coref>, but, unlike <coref ref="C17" type="IDENT" id="C24">c-myb</coref>, <coref ref="C22" type="PRON" id="C25">it</coref> is expressed in many cell types.</sentence>
+<sentence id="S8"><coref ref="C14" min="member" type="IDENT" id="C26">The third member of <coref ref="C12" type="IDENT" id="C27">the family</coref></coref>, <coref ref="C26" type="APPOS" id="C28">A-myb</coref>, shows the most restricted pattern of expression, suggesting a very specific role for <coref ref="C26" min="transcription factor" type="IDENT" id="C29">this transcription factor</coref>.</sentence>
+<sentence id="S9"><coref ref="C29" type="IDENT" id="C30">A-myb</coref> is expressed in a subpopulation of normal B lymphocytes activated in vivo and localised in the germinal center of peripheral lymphoid organs and is not detected at significant levels in all other mature or immature haematopoietic populations studied, including bone marrow cells, T lymphocytes, granulocytes, monocytes, either at rest or after in vitro activation.</sentence>
+<sentence id="S10">These studies indicate that <coref ref="C30" type="IDENT" id="C31">A-myb</coref> plays a role during a narrow window of normal B cell differentiation.</sentence>
+<sentence id="S11">A-myb expression has also been studied in a wide range of neoplastic B cells, representing the whole spectrum of B cell differentiation.</sentence>
+<sentence id="S12"><coref ref="C31" type="IDENT" id="C32">A-myb</coref> is strongly expressed in <coref min="lymphomas" id="C33">Burkitt's lymphomas (BL)</coref> and <coref min="leukaemias" id="C34">slg+ B-acute lymphoblastic leukaemias (B-ALL)</coref> and not in all other leukaemias/lymphomas tested, with the exception of a subset of CLL (about 25% of cases).</sentence>
+<sentence id="S13">It is intriguing that the A-myb genome has been localised relatively close to the c-myc gene on chromosome 8, suggesting that the c-myc translocation in <coref ref="C33" type="IDENT" id="C35">BL</coref> and <coref ref="C34" type="IDENT" id="C36">B-ALL</coref> may affect A-myb transcription.</sentence>
+<sentence id="S14">Studies are in progress to investigate the functional relationship between <coref ref="C32" type="IDENT" id="C37">A-myb</coref> and c-myc, particularly in the context of <coref min="cells" id="C38">BL cells</coref> and to determine whether <coref ref="C37" type="IDENT" id="C39">A-myb</coref> is deregulated in <coref ref="C38" min="cells" type="IDENT" id="C40">these cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

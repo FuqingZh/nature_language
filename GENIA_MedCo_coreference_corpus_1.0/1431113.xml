@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1431113">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1431113</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="redox status" id="C1">Redox status of cells</coref> influences <coref min="translocation" id="C2">constitutive or induced <coref id="C3">NF-kappa B</coref> translocation</coref> and HIV long terminal repeat activity in <coref min="cell lines" id="C4">human T and monocytic cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have tested <coref id="C5">the hypothesis</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> cellular activation events occurring in <coref ref="C4" type="OTHER" id="C7">T lymphocytes and monocytes</coref> and mediated through <coref ref="C2" min="translocation" type="OTHER" id="C8">translocation of <coref ref="C3" type="IDENT" id="C9">the transcription factor NF-kappa B</coref></coref> are dependent upon <coref ref="C1" min="redox status" type="OTHER" id="C10">the constitutive redox status of <coref ref="C7" min="cells" type="IDENT" id="C11">these cells</coref></coref>.</sentence>
+<sentence id="S3">We used phenolic, lipid-soluble, chain-breaking antioxidants (<coref id="C12">butylated hydroxyanisole (BHA)</coref>, nordihydroquairetic acid, or alpha-tocopherol (vitamin E) to show that peroxyl radical scavenging in unstimulated and PMA- or TNF-stimulated cells blocks the functions depending on <coref min="activation" id="C13"><coref ref="C9" type="IDENT" id="C14">NF-kappa B</coref> activation</coref>.</sentence>
+<sentence id="S4"><coref ref="C12" type="IDENT" id="C15">BHA</coref> was found to suppress not only PMA- or TNF-induced, but also constitutive, HIV-enhancer activity concomitant to an inhibition of <coref ref="C14" type="IDENT" id="C16">NF-kappa B</coref> binding activity in <coref min="cell lines" id="C17">both lymphoblastoid T (J.Jhan) and monocytic (U937) cell lines</coref>.</sentence>
+<sentence id="S5">This was also true for KBF (p50 homodimer) binding activity in U937 cells.</sentence>
+<sentence id="S6">Secretion of <coref id="C18">TNF</coref>, <coref ref="C18" min="product" type="APPOS" id="C19">the product of <coref min="gene" id="C20">another NF-kappa B-dependent gene</coref></coref>, was abolished by <coref ref="C15" type="IDENT" id="C21">BHA</coref> in PMA-stimulated U937 cells.</sentence>
+<sentence id="S7">The anti-oxidative effect of <coref ref="C21" type="IDENT" id="C22">BHA</coref> was accompanied by an increase in <coref id="C23">thiol</coref>, but not glutathione, content in stimulated and unstimulated T cell, whereas <coref min="stimulation" id="C24"><coref ref="C18" type="IDENT" id="C25">TNF</coref> stimulation</coref> <coref ref="C24" type="PRON" id="C26">itself</coref> barely modified the cellular <coref ref="C23" type="IDENT" id="C27">thiol</coref> level.</sentence>
+<sentence id="S8"><coref min="oxidative stress" id="C28">Oxidative stress obtained by the addition of H2O2 to the culture medium of <coref ref="C17" min="cells" type="OTHER" id="C29">J.Jhan or U937 cells</coref></coref> could not by <coref ref="C28" type="PRON" id="C30">itself</coref> induce <coref ref="C13" min="activation" type="IDENT" id="C31"><coref ref="C16" type="IDENT" id="C32">NF-kappa B</coref> activation</coref>.</sentence>
+<sentence id="S9">These observations suggest that <coref ref="C25" type="IDENT" id="C33">TNF</coref> and <coref id="C34">PMA</coref> do not lead to <coref ref="C31" min="activation" type="IDENT" id="C35"><coref ref="C32" type="IDENT" id="C36">NF-kappa B</coref> activation</coref> through induction of changes in <coref ref="C10" min="redox status" type="OTHER" id="C37">the cell redox status</coref>.</sentence>
+<sentence id="S10">Rather, <coref id="C38"><coref ref="C33" type="IDENT" id="C39">TNF</coref> and <coref ref="C34" type="IDENT" id="C40">PMA</coref></coref> can exert <coref ref="C38" type="PRON" id="C41">their</coref> effect only if cells are in <coref ref="C37" min="redox status" type="OTHER" id="C42">an appropriate redox status</coref>, because prior modification toward reduction with <coref ref="C22" type="IDENT" id="C43">BHA</coref> treatment prevents <coref ref="C35" min="activation" type="IDENT" id="C44">this activation</coref>.</sentence>
+<sentence id="S11">It appears that a basal redox equilibrium tending toward oxidation is a prerequisite for full activation of transduction pathways regulating the activity of <coref ref="C20" min="genes" type="OTHER" id="C45">NF-kappa B-dependent genes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1782151">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1782151</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stimulation of <coref min="transcription" id="C1"><coref id="C2">interferon beta gene</coref> transcription</coref> in vitro by purified NF-kappa B and a novel TH protein.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="regulatory element" type="IDENT" id="C3">The human interferon beta (IFN-beta) regulatory element</coref> consists of <coref min="domains" id="C4">multiple enhanson domains</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> are targets for transcription factors involved in inducible expression of the promoter.</sentence>
+<sentence id="S3">To further characterize the protein-DNA interactions mediating IFN-beta induction, <coref min="binding proteins" id="C6">positive regulatory domain (PRD) II binding proteins</coref> were purified from phorbol ester induced <coref min="T-cells" id="C7">Jurkat T-cells</coref> and from <coref min="HeLa S3 cells" id="C8">IFN primed, cycloheximide/polyinosinic-polycytidylic acid treated HeLa S3 cells</coref>.</sentence>
+<sentence id="S4">From <coref ref="C8" type="IDENT" id="C9">HeLa cells</coref>, two major proteins of 52 and 45 kilodaltons (kD) copurified with DNA binding activity, whereas from <coref ref="C7" type="IDENT" id="C10">T-cells</coref>, <coref id="C11">four proteins</coref>--<coref ref="C11" min="protein" type="APPOS" id="C12">a major protein of 52 kD and three minor proteins of 82, 67, and 43-47 kD</coref>--were purified.</sentence>
+<sentence id="S5">Also, <coref min="binding protein" id="C13">an induction specific DNA binding protein</coref> was purified from <coref ref="C9" type="IDENT" id="C14">HeLa cells</coref> <coref ref="C12" type="RELAT" id="C15">that</coref> interacted with the (AAGTGA)4 tetrahexamer sequence and <coref min="domain" id="C16">the PRDI domain</coref>.</sentence>
+<sentence id="S6"><coref ref="C13" type="IDENT" id="C17">This protein</coref> is immunologically distinct from IRF-1/ISGF2.</sentence>
+<sentence id="S7">Uninduced or <coref min="HeLa extracts" id="C18">Sendai virus induced HeLa extracts</coref> were used to examine <coref ref="C1" type="IDENT" id="C19">transcription</coref> in vitro using a series of IFN beta promoter deletions.</sentence>
+<sentence id="S8">Deletions upstream of <coref ref="C6" min="element" type="OTHER" id="C20">the PRDII element</coref> increased <coref ref="C19" type="IDENT" id="C21">transcription</coref> in the uninduced extract, indicating predominantly negative regulation of the promoter.</sentence>
+<sentence id="S9">A 2-4-fold increase in <coref ref="C21" min="transcription" type="OTHER" id="C22"><coref ref="C3" type="IDENT" id="C23">IFN-beta</coref> promoter transcription</coref> was observed in <coref ref="C18" min="extracts" type="IDENT" id="C24">Sendai virus induced extracts</coref>, and deletion of <coref ref="C16" type="OTHER" id="C25">PRDI</coref> and <coref ref="C20" min="elements" type="IDENT" id="C26">PRDII elements</coref> decreased this induced level of <coref ref="C22" type="IDENT" id="C27">transcription</coref>.</sentence>
+<sentence id="S10">When <coref ref="C26" type="OTHER" id="C28">purified PRDII</coref> and tetrahexamer binding proteins were added to <coref ref="C24" min="extract" type="IDENT" id="C29">the induced extract</coref>, a 4-fold increase in <coref ref="C27" type="IDENT" id="C30">transcription</coref> was observed.</sentence>
+<sentence id="S11">These experiments demonstrate that it is possible to modulate <coref ref="C30" min="transcription" type="IDENT" id="C31"><coref ref="C23" type="IDENT" id="C32">IFN-beta</coref> transcription</coref> in vitro but indicate that additional proteins may be required to fully activate <coref ref="C31" min="transcription" type="IDENT" id="C33"><coref ref="C32" type="IDENT" id="C34">IFN-beta</coref> transcription</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

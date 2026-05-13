@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7641903">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7641903</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Flutamide</coref> in the treatment of <coref id="C2">hirsutism</coref>: <coref id="C3">long-term clinical effects, endocrine changes, and <coref min="behavior" id="C4">androgen receptor behavior</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: To investigate <coref ref="C3" min="effects" type="IDENT" id="C5">the long-term effects of treatment with low doses of <coref ref="C1" type="IDENT" id="C6">flutamide</coref> on clinical and hormonal parameters, as well as on <coref ref="C4" min="status" type="IDENT" id="C7">the androgen receptor status</coref></coref>, in hirsute women.</sentence>
+<sentence id="S3">DESIGN: <coref min="patients" id="C8">Eighteen hirsute patients with regular menses</coref> were studied basally and during treatment with 125 mg flutamide, three times per day for 12 months.</sentence>
+<sentence id="S4">Barrier or intrauterine contraception was used during the study in sexually active women.</sentence>
+<sentence id="S5">Safety parameters were assessed throughout the study.</sentence>
+<sentence id="S6"><coref ref="C2" type="IDENT" id="C9">Hirsutism</coref>, graded by the modified Ferriman-Gallwey score, and hormonal parameters were evaluated basally and at 4-month intervals during treatment.</sentence>
+<sentence id="S7">Gonadotropin-releasing hormone and ACTH stimulation tests were performed before and after 3 to 4 months of therapy.</sentence>
+<sentence id="S8">In addition, the concentration of <coref min="receptors" id="C10">androgen receptors</coref> in mononuclear leukocytes was measured, in both the follicular and luteal phases of <coref min="cycle" id="C11">the menstrual cycle</coref>, basally and after 4 months of flutamide treatment.</sentence>
+<sentence id="S9">RESULTS: <coref ref="C6" type="IDENT" id="C12">Flutamide</coref> was well tolerated in <coref ref="C8" min="women" type="IDENT" id="C13">all women</coref>, with the noticeable exception of one patient who presented increased serum transaminase after 8 months of therapy.</sentence>
+<sentence id="S10"><coref ref="C9" type="IDENT" id="C14">Hirsutism</coref> markedly improved in <coref ref="C8" min="women" type="IDENT" id="C15">all women</coref> during the treatment (Ferriman-Gallwey score after 1 year: 4.1 +/- 0.5 versus 14.1 +/- 0.9).</sentence>
+<sentence id="S11"><coref min="reduction" id="C16">A reduction of serum androgens</coref> was found, whereas no change was observed in either basal or GnRH-stimulated gonadotropins or in the cortisol and 17 alpha-hydroxyprogesterone response to ACTH.</sentence>
+<sentence id="S12">Cycles remained ovulatory.</sentence>
+<sentence id="S13">Before treatment, the number of <coref ref="C10" min="receptors" type="IDENT" id="C17">androgen receptors</coref> was higher in the luteal than in the follicular phase.</sentence>
+<sentence id="S14">This rhythmic differentiation disappeared after <coref ref="C8" type="IDENT" id="C18">the patients</coref> had been given the antiandrogen drug.</sentence>
+<sentence id="S15">CONCLUSIONS: <coref ref="C12" type="IDENT" id="C19">Flutamide</coref> is effective in the treatment of <coref ref="C14" type="IDENT" id="C20">hirsutism</coref> but requires constant surveillance of liver function.</sentence>
+<sentence id="S16">Androgen receptor blockade might be potentiated by <coref ref="C16" min="reduction" type="IDENT" id="C21">a reduction of serum androgens</coref>.</sentence>
+<sentence id="S17"><coref ref="C19" type="IDENT" id="C22">Flutamide</coref> affects <coref ref="C4" min="behavior" type="IDENT" id="C23">androgen receptor behavior</coref> during <coref ref="C11" min="cycle" type="IDENT" id="C24">the menstrual cycle</coref>.</sentence>
+<sentence id="S18">The meaning of this finding remains to be elucidated .</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

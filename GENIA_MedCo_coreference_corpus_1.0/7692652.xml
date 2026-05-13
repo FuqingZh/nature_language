@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7692652">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7692652</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">FK506 and ciclosporin: molecular probes for studying intracellular signal transduction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The immunosuppressants ciclosporin and FK506 block the Ca(2+)-dependent signal-transduction pathway emanating from the T-cell receptor, thereby inhibiting the activation of helper T cells.</sentence>
+<sentence id="S3">Using these drugs as probes, chemists and biologists have uncovered <coref min="molecules" id="C1">several intracellular signalling molecules bridging the generation of second-messenger Ca2+ ions and the transcriptional activation of IL-2</coref>, among <coref ref="C1" type="RELAT" id="C2">which</coref> are calmodulin, calcineurin and <coref id="C3">the nuclear factor of activated T cells (NF-AT)</coref>.</sentence>
+<sentence id="S4">Hence, Ca2+ binds to <coref id="C4">calmodulin</coref>, leading to the binding of <coref ref="C4" type="IDENT" id="C5">calmodulin</coref> to <coref id="C6">calcineurin</coref>; the activated calcineurin, in turn, may dephosphorylate <coref min="subunit" id="C7">the cytoplasmic subunit of <coref ref="C3" type="IDENT" id="C8">NF-AT</coref></coref>, resulting in <coref ref="C7" type="PRON" id="C9">its</coref> translocation from the cytoplasm into the nucleus to form a competent transcriptional activator.</sentence>
+<sentence id="S5">As described by Jun Liu, <coref id="C10">these drugs</coref> manifest <coref ref="C10" type="PRON" id="C11">their</coref> effects in an unprecedented fashion.</sentence>
+<sentence id="S6"><coref ref="C10" type="PRON" id="C12">They</coref> do not directly intercept intracellular signalling molecules.</sentence>
+<sentence id="S7">Instead, <coref ref="C10" type="PRON" id="C13">they</coref> form tight complexes with <coref min="classes" id="C14">two different classes of abundant cytosolic receptors called immunophilins upon entering the cell</coref>, and consequently inhibit <coref ref="C14" type="PRON" id="C15">their</coref> peptidyl prolyl cis-trans isomerase activities.</sentence>
+<sentence id="S8"><coref ref="C14" min="complexes" type="IDENT" id="C16">The two structurally distinct immunophilin-drug complexes</coref> bind to, and inhibit, the phosphatase activity of <coref ref="C6" type="IDENT" id="C17">calcineurin</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

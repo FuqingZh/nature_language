@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10322160">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10322160</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Control of lymphocyte development by the Ikaros gene family.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Lymphoid cell differentiation relies on precisely orchestrated gene activation and repression events.</sentence>
+<sentence id="S3">Gene targeting studies have demonstrated crucial roles for <coref id="C1">the transcription factors Ikaros and Aiolos</coref> in regulating multiple stages of B and T cell development.</sentence>
+<sentence id="S4">Recent experiments suggest that <coref ref="C1" type="IDENT" id="C2">Ikaros and Aiolos</coref> set B cell antigen-receptor (BCR)- and TCR-mediated signaling thresholds and that the molecules exist within T cells in <coref min="complexes" id="C3">nuclear complexes</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> contain nucleosome remodeling and histone deacetylase activities.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

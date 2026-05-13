@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8959239">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8959239</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Dexamethasone suppression test</coref>: corticosteroid receptors regulation in mononuclear leukocytes of <coref min="subjects" id="C10">young and aged subjects</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">The dexamethasone suppression test (DST)</coref> is considered an indicator of the function of the adrenal pituitary axis.</sentence>
+<sentence id="S3">The effect of <coref id="C3">the steroid</coref> is mediated by <coref ref="C3" type="PRON" id="C4">its</coref> binding to <coref id="C5">corticosteroid receptors</coref>.</sentence>
+<sentence id="S4">We previously suggested that the measurement of <coref ref="C5" type="IDENT" id="C6">corticosteroid receptors</coref> in lymphocytes is an index of an analogous pattern in brain.</sentence>
+<sentence id="S5">In the present study, <coref min="receptors" id="C7">corticosteroid Type I and Type II receptors in mononuclear leukocytes</coref> were measured in <coref ref="C10" type="IDENT" id="C9">10 elderly subjects and in 9 young adults</coref>, before and after overnight DST (1 mg).</sentence>
+<sentence id="S6"><coref ref="C7" type="IDENT" id="C8">Receptors</coref> were measured by radioreceptor assay.</sentence>
+<sentence id="S7">In <coref ref="C9" type="IDENT" id="C11">all the subjects</coref>, <coref id="C16">dexamethasone</coref> was able to suppress <coref id="C29">plasma cortisol</coref>.</sentence>
+<sentence id="S8">The number of <coref ref="C7" min="receptors" type="IDENT" id="C12">Type I and Type II receptors</coref> before the test was lower in <coref ref="C9" min="subjects" type="PART-WHOLE" id="C14">elderly subjects</coref> than in <coref ref="C9" type="PART-WHOLE" id="C15">adults</coref>.</sentence>
+<sentence id="S9">In the control group, <coref ref="C16" type="IDENT" id="C17">dexamethasone</coref> produced <coref min="depression" id="C18">a significant depression of <coref ref="C12" min="receptors" type="PART-WHOLE" id="C20">Type I receptors</coref> (from 267 +/- 72 to 169 +/- 71 receptors per cell)</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> can be interpreted as a primary involvement of <coref ref="C20" min="receptors" type="IDENT" id="C21">Type I receptors</coref> in the response to <coref ref="C17" type="IDENT" id="C22">dexamethasone;</coref> <coref ref="C12" min="receptors" type="PART-WHOLE" id="C23">Type II receptors</coref> decreased in half the subjects (from 2849 +/- 703 to 2345 +/- 569 receptors per cell).</sentence>
+<sentence id="S10">In elderly healthy subjects, <coref ref="C23" min="receptors" type="IDENT" id="C24">Type II receptors</coref> were also significantly decreased (from 1796 +/- 671 to 720 +/- 345).</sentence>
+<sentence id="S11">We suggest that in <coref ref="C15" min="subjects" type="IDENT" id="C26">young subjects</coref> <coref ref="C24" min="receptors" type="IDENT" id="C25">Type II receptors</coref> are initially up-regulated by <coref ref="C22" type="IDENT" id="C27">dexamethasone</coref>, and then down-regulated, while in <coref ref="C14" min="subjects" type="IDENT" id="C28">aged subjects</coref> an up-regulation cannot be achieved, as suggested by the higher values of <coref ref="C29" type="IDENT" id="C30">plasma cortisol</coref> usually found in <coref ref="C28" min="subjects" type="OTHER" id="C31">aging subjects</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9237759">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9237759</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="homologue" id="C1">A human homologue of the Drosophila Toll protein</coref> signals activation of adaptive immunity [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Induction of the adaptive immune response depends on <coref min="expression" id="C2">the expression of co-stimulatory molecules and cytokines</coref> by antigen-presenting cells.</sentence>
+<sentence id="S3"><coref id="C3">The mechanisms</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> control the initial induction of these signals upon infection are poorly understood.</sentence>
+<sentence id="S4">It has been proposed that <coref ref="C2" type="PRON" id="C5">their</coref> expression is controlled by the non-clonal, or innate, component of <coref id="C6">immunity</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> preceded in evolution the development of an adaptive immune system in vertebrates.</sentence>
+<sentence id="S5">We report here the cloning and characterization of <coref ref="C1" min="homologue" type="IDENT" id="C8">a human homologue of <coref min="protein" id="C9">the Drosophila toll protein (Toll)</coref></coref> <coref ref="C9" type="RELAT" id="C10">which</coref> has been shown to induce the innate immune response in adult Drosophila.</sentence>
+<sentence id="S6">Like <coref ref="C9" type="IDENT" id="C11">Drosophila Toll</coref>, human Toll is a type I transmembrane protein with an extracellular domain consisting of a leucine-rich repeat (LRR) domain, and a cytoplasmic domain homologous to the cytoplasmic domain of <coref min="receptor" id="C12">the human interleukin (IL)-1 receptor</coref>.</sentence>
+<sentence id="S7">Both <coref ref="C11" type="IDENT" id="C13">Drosophila Toll</coref> and <coref ref="C12" min="receptor" type="IDENT" id="C14">the IL-1 receptor</coref> are known to signal through the NF-kappaB pathway.</sentence>
+<sentence id="S8">We show that a constitutively active mutant of human Toll transfected into human cell lines can induce the activation of NF-kappaB and the expression of NF-kappaB-controlled genes for the inflammatory cytokines IL-1, IL-6 and IL-8, as well as the expression of <coref min="molecule" id="C15">the co-stimulatory molecule B7.1</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> is required for the activation of naive T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

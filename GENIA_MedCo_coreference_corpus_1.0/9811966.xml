@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9811966">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9811966</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Promoter sequence, exon:intron structure, and synteny of genetic location show that <coref min="cytokine" id="C1">a chicken cytokine with T-cell proliferative activity</coref> is <coref id="C2"><coref id="C3">IL2</coref> and not IL15</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The gene encoding <coref ref="C1" min="cytokine" type="IDENT" id="C4">a chicken cytokine with T-cell proliferative activity</coref> was cloned, sequenced, and mapped.</sentence>
+<sentence id="S3">The results show that <coref ref="C4" min="cytokine" type="IDENT" id="C5">this cytokine</coref> is <coref ref="C2" type="IDENT" id="C6">chicken IL2 and not IL15</coref>.</sentence>
+<sentence id="S4"><coref min="structure" id="C7">The exon:intron structure</coref> of <coref ref="C3" min="il2" type="IDENT" id="C8">chicken IL2</coref> corresponds almost exactly to <coref ref="C7" type="PRON" id="C9">those</coref> of mammalian IL2s with the exceptions of <coref id="C10">exon 2 and introns 2 and 3</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> are shorter.</sentence>
+<sentence id="S5"><coref ref="C8" min="il2" type="IDENT" id="C12">Chicken IL2</coref> contains five repeats of the "instability" motif ATTTA in the 3'untranslated region in exon 4.</sentence>
+<sentence id="S6"><coref ref="C12" type="PRON" id="C13">It</coref> is a single-copy gene, with neither structural (amino acid) nor promoter sequence polymorphisms identified.</sentence>
+<sentence id="S7">Analysis of the predicted amino acid sequence suggests that overall protein structure is conserved, but the receptor binding sites are not.</sentence>
+<sentence id="S8"><coref min="number" id="C14"><coref min="number" id="C15">A number of potential regulatory sequences</coref> similar to <coref ref="C15" type="PRON" id="C16">those</coref> found in mammals</coref> have been identified in <coref id="C17">the promoter</coref>.</sentence>
+<sentence id="S9"><coref ref="C14" type="PRON" id="C18">These</coref> include (5'-3') a composite NF-AT/ "AP-1" element, a CD28 response element, an AP-1 element, an NF-AT element, and the AP-1 part of an AP-1/octamer composite element.</sentence>
+<sentence id="S10">The mammalian NF-kappaB and octamer binding sites seem to be absent, although there are alternative potential NF-kappaB and octamer-binding elements in <coref ref="C17" min="promoter" type="IDENT" id="C19">the chicken IL2 promoter</coref>, in close proximity to <coref ref="C19" type="PRON" id="C20">their</coref> mammalian homologues.</sentence>
+<sentence id="S11">Sequence comparisons also predict other potential transcription factor binding sites as yet undescribed in mammalian IL2 promoters.</sentence>
+<sentence id="S12"><coref min="polymorphism" id="C21">A Taq I polymorphism</coref> was identified <coref ref="C21" type="RELAT" id="C22">which</coref> enabled <coref ref="C12" min="il2" type="IDENT" id="C23">chicken IL2</coref> to be mapped to chromosome 4, linked to ANX5, with synteny with mouse chromosome 3 and human chromosome 4.</sentence>
+<sentence id="S13">This is <coref ref="C23" min="cytokine" type="IDENT" id="C24">the first non-mammalian cytokine</coref> gene to be mapped.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

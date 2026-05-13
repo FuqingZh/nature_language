@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9261367">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9261367</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of human immunodeficiency virus type 1 replication in vitro by a novel combination of anti-Tat single-chain intrabodies and NF-kappa B antagonists.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Human immunodeficiency virus type 1 (HIV-1) Tat</coref>, <coref ref="C1" min="protein" type="APPOS" id="C2"><coref min="protein" id="C3">an early regulatory protein</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> is critical for viral gene expression and replication</coref>, transactivates the HIV-1 long terminal repeat (LTR) via <coref ref="C1" type="PRON" id="C5">its</coref> binding to the transactivation response element (TAR) and, along with other cellular factors, increases viral transcription initiation and elongation.</sentence>
+<sentence id="S3"><coref id="C6">Tat</coref> also superactivates the HIV-1 promoter through a TAR-independent mechanism, including tumor necrosis factor alpha-induced and protein kinase C (PKC)-dependent activation of NF-kappa B, and inhibitors of <coref ref="C6" type="IDENT" id="C7">Tat</coref> and NF-kappa B cooperatively down-regulate this Tat-mediated LTR superactivation.</sentence>
+<sentence id="S4">In this study, <coref min="strategy" id="C8">a combined pharmacologic and genetic strategy using <coref min="inhibitors" id="C9">two PKC (NF-kappa B) inhibitors</coref>, <coref id="C10">pentoxifylline (PTX) and Go-6976</coref>, and a stably expressed anti-Tat single-chain intracellular antibody (sFv intrabody)</coref> was employed to obtain <coref min="inhibition" id="C11">cooperative inhibition of both HIV-1 LTR-driven gene expression and <coref min="replication" id="C12">HIV-1 replication</coref></coref>.</sentence>
+<sentence id="S5">Treatment of cells with <coref ref="C10" type="IDENT" id="C13">PTX and Go-6976</coref> resulted in <coref ref="C11" min="inhibition" type="IDENT" id="C14">cooperative inhibition of both HIV-1 LTR-driven gene expression and <coref ref="C12" min="replication" type="IDENT" id="C15">HIV-1 replication</coref></coref>.</sentence>
+<sentence id="S6">In addition, the combined use of <coref min="intrabodies" id="C16">anti-Tat sFv intrabodies</coref> and <coref ref="C9" min="inhibitors" type="IDENT" id="C17">the two NF-kappa B inhibitors</coref> retained the virus in the latent state for as long as 45 days.</sentence>
+<sentence id="S7">The combined treatment resulted in more durable inhibition of <coref ref="C15" min="replication" type="IDENT" id="C18">HIV-1 replication</coref> than was seen with <coref ref="C17" min="inhibitors" type="IDENT" id="C19">the NF-kappa B inhibitors</coref> alone or <coref ref="C16" min="intrabodies" type="IDENT" id="C20">the anti-Tat sFv intrabodies</coref> alone.</sentence>
+<sentence id="S8">Together, these results suggest that in future clinical gene therapy trials, <coref ref="C8" min="strategy" type="IDENT" id="C21">a combined pharmacologic and genetic strategy like the one reported here</coref> may improve the survival of transduced cells and prolong clinical benefit.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

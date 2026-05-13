@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7565722">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7565722</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A central role for <coref min="site" id="C1">a single c-Myb binding site</coref> in <coref min="region" id="C2">a thymic locus control region</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="regions" id="C3">Locus control regions (LCRs)</coref> are powerful assemblies of <coref min="elements" id="C4">cis elements</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> organize the actions of cell-type-specific trans-acting factors.</sentence>
+<sentence id="S3"><coref ref="C2" min="lcr" type="IDENT" id="C6">A 2.3-kb LCR in the human adenosine deaminase (ADA) gene first intron</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> controls expression in thymocytes, is composed of <coref min="domain" id="C8">a 200-bp enhancer domain</coref> and <coref min="sequences" id="C9">extended flanking sequences</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> facilitate activation from within chromatin.</sentence>
+<sentence id="S4">Prior analyses have demonstrated that <coref ref="C8" type="IDENT" id="C11">the enhancer</coref> contains <coref min="region" id="C12">a 28-bp core region</coref> and local adjacent augmentative cis elements.</sentence>
+<sentence id="S5">We now show that <coref ref="C12" type="IDENT" id="C13">the core</coref> contains <coref ref="C1" min="site" type="IDENT" id="C14">a single critical c-Myb binding site</coref>.</sentence>
+<sentence id="S6">In both transiently cotransfected human cells and stable chromatin-integrated yeast cells, <coref id="C15">c-Myb</coref> strongly transactivated <coref min="constructs" id="C16">reporter constructs</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> contained polymerized core sequences.</sentence>
+<sentence id="S7">c-Myb protein was strongly evident in <coref min="lymphoblasts" id="C18">T lymphoblasts</coref> in <coref ref="C18" type="RELAT" id="C19">which</coref> <coref ref="C11" type="IDENT" id="C20">the enhancer</coref> was active and was localized within discrete nuclear structures.</sentence>
+<sentence id="S8">Fetal murine thymus exhibited a striking <coref id="C21">concordance</coref> of endogenous c-myb expression with <coref ref="C21" type="PRON" id="C22">that</coref> of mouse ADA and human ADA LCR-directed transgene expression.</sentence>
+<sentence id="S9">Point mutation of <coref ref="C14" min="site" type="IDENT" id="C23">the c-Myb site</coref> within <coref ref="C6" min="lcr" type="IDENT" id="C24">the intact 2.3-kb LCR</coref> severely attenuated enhancer activity in transfections and LCR activity in transgenic thymocytes.</sentence>
+<sentence id="S10">Within the context of a complex enhancer and <coref ref="C3" type="IDENT" id="C25">LCR</coref>, <coref ref="C15" type="IDENT" id="C26">c-Myb</coref> can act as an organizer of thymocyte-specific gene expression via a single binding site.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

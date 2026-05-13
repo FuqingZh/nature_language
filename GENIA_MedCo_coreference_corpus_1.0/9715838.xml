@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9715838">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9715838</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="replication" id="C1">HIV-1 replication</coref> by combination of a novel inhibitor of TNF-alpha with <coref id="C2">AZT</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="molecule" id="C3">The small molecule S9a</coref> was derived from an established <coref min="inhibitor" id="C4">tumor necrosis factor-alpha (TNF-alpha) inhibitor (Canventol)</coref> by replacement of the isopropylidine group with a phenyl ring.</sentence>
+<sentence id="S3">S9a at 10 to 100 nM inhibited HIV production as potently as <coref ref="C2" type="IDENT" id="C5">3'-azido-3'-deoxythymidine (AZT)</coref>, <coref ref="C5" min="inhibitor" type="APPOS" id="C6">an inhibitor of viral reverse transcriptase</coref>.</sentence>
+<sentence id="S4">Furthermore, S9a and AZT in combination, at noncytoxic concentrations strongly inhibited <coref ref="C1" min="replication" type="IDENT" id="C7">HIV-1 replication</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> was more than additive and substantially prolonged the appearance of virus both in acutely infected CD4+ lymphocytes (SupT) in culture and in peripheral blood mononuclear cells (PBMCs) infected with a primary HIV-1 isolate.</sentence>
+<sentence id="S5"><coref ref="C3" type="IDENT" id="C9">S9a</coref> inhibited TNF-alpha promoter-driven reporter gene activity.</sentence>
+<sentence id="S6">It was proposed that the mechanism of antiviral action of <coref ref="C9" type="IDENT" id="C10">S9a</coref> was on the host cell, by blocking TNF-alpha transcription via <coref min="loop" id="C11">a Tat-induced tar-independent loop</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> decreases downstream NF-kappaB activation of HIV-1 long terminal repeat (LTR).</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C13">S9a</coref> was superior to <coref ref="C4" min="compound" type="IDENT" id="C14">the first generation compound Canventol</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> was superior to the natural compound sarcophytol A, demonstrating that further structure-based enhancement of potency of these compounds is feasible.</sentence>
+<sentence id="S8">This study suggests a therapeutic approach against AIDS by <coref min="application" id="C16">application of two drugs</coref>, <coref ref="C16" type="APPOS" id="C17">one against a cellular and the other a viral target</coref>, <coref ref="C16" type="RELAT" id="C18">which</coref> may provide an approach to the problem of frequent emergence of resistant variants to <coref min="combinations" id="C19">combinations of drugs</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> target only HIV genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

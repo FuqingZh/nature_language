@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8896247">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8896247</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Susceptibility to <coref id="C13">natural killer cells</coref> and down regulation of MHC class I expression in adenovirus 12 transformed cells are regulated by different E1A domains.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">All human adenoviruses transform rodent cells in vitro, but <coref min="cells" id="C1">only cells transformed by serotypes belonging to subgroups A (Ad12) and B (Ad3)</coref> are tumorigenic for immunocompetent animals.</sentence>
+<sentence id="S3">In <coref ref="C1" type="IDENT" id="C2">these cells</coref>, <coref min="expression" id="C5">the expression of MHC-class I antigens</coref> is repressed and might allow <coref ref="C2" type="PRON" id="C3">them</coref> to escape from recognition by cytotoxic T lymphocytes (CTL) and to develop in tumor.</sentence>
+<sentence id="S4">Furthermore, <coref ref="C2" type="IDENT" id="C4">these cell lines</coref> appear resistant to lysis by <coref ref="C13" type="IDENT" id="C9">natural killer (NK) cells</coref>.</sentence>
+<sentence id="S5">To determine the E1A domain(s) responsible for these properties several cell lines were created by transforming baby rat kidney (BRK) cells with a set of plasmids expressing different Ad2/Ad12 hybrid E1A gene products.</sentence>
+<sentence id="S6"><coref ref="C5" min="expression" type="OTHER" id="C6">The MHC class 1 gene expression</coref> was inhibited in cells expressing the Ad12 13S mRNA product and in <coref min="cells" id="C7">cells transformed with Ad2/Ad12 hybrid E1A gene product harboring the C-terminal part of the conserved region (CR) 3 of Ad12</coref>.</sentence>
+<sentence id="S7">Susceptibility of <coref ref="C7" min="cell lines" type="IDENT" id="C8">these transformed cell lines</coref> to <coref ref="C9" type="IDENT" id="C10">NK cells</coref> was determined by cytolytic assays.</sentence>
+<sentence id="S8">The results obtained suggest that two Ad12 E1A domains are required to induce resistance of <coref ref="C8" type="IDENT" id="C12">the cell lines</coref> to <coref ref="C10" type="IDENT" id="C11">NK cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

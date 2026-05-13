@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2039752">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2039752</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Cortivazol</coref> mediated induction of glucocorticoid receptor messenger ribonucleic acid in wild-type and dexamethasone-resistant <coref id="C2">human leukemic (CEM) cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Cortivazol</coref> is a phenylpyrazolo glucocorticoid of high potency and unusual structure.</sentence>
+<sentence id="S3">In both <coref min="clones" id="C4">wild-type and <coref min="clones" id="C5">highly dexamethasone(dex)-resistant clones</coref> of <coref ref="C2" type="IDENT" id="C6">the human leukemic cell line CEM</coref></coref>, exposure to <coref ref="C3" type="IDENT" id="C7">cortivazol</coref> leads to cell death.</sentence>
+<sentence id="S4">It has been shown recently that in <coref ref="C6" type="OTHER" id="C8">wild-type <coref ref="C6" type="IDENT" id="C9">CEM cells</coref></coref> but not in a dex-resistant, glucocorticoid receptor(GR)-defective clone ICR-27 TK-3, dex induces <coref id="C10">GR mRNA</coref>.</sentence>
+<sentence id="S5">To test the hypothesis that <coref ref="C7" type="IDENT" id="C11">cortivazol</coref> acts in <coref min="cells" id="C12">dex-resistant cells</coref> by making use of the residual GR found there, <coref ref="C4" min="clones" type="IDENT" id="C13">wild-type and <coref ref="C5" type="IDENT" id="C14">dex-resistant clones</coref></coref> were treated with various concentrations of <coref ref="C11" type="IDENT" id="C15">cortivazol</coref> and induction of <coref ref="C10" type="IDENT" id="C16">GR mRNA</coref> was studied.</sentence>
+<sentence id="S6"><coref ref="C15" type="IDENT" id="C17">Cortivazol</coref> significantly induced <coref ref="C16" type="IDENT" id="C18">GR mRNA</coref> in the normal CEM-C7 as well as in <coref ref="C14" min="clones" type="IDENT" id="C19">two classes of dex-resistant clones</coref>, although <coref ref="C19" min="clones" type="IDENT" id="C20">the dex-resistant clones</coref> needed at least 10 times more <coref ref="C17" type="IDENT" id="C21">cortivazol</coref> than the normal cells for significant <coref ref="C18" type="IDENT" id="C22">GR mRNA</coref> induction.</sentence>
+<sentence id="S7">Increased levels of <coref ref="C22" type="IDENT" id="C23">GR mRNA</coref> were noticed as early as 3 h after treatment.</sentence>
+<sentence id="S8">A general correlation between induction of <coref ref="C23" type="IDENT" id="C24">GR mRNA</coref> and <coref min="lysis" id="C25">lysis of the normal and <coref ref="C12" min="cells" type="IDENT" id="C26">dex-resistant cells</coref></coref> was found.</sentence>
+<sentence id="S9">Positive induction of <coref ref="C24" type="IDENT" id="C27">GR mRNA</coref> might be one of the earliest crucial steps in <coref ref="C25" min="lysis" type="IDENT" id="C28">the lysis of normal and dex-resistant <coref ref="C9" type="IDENT" id="C29">CEM cells</coref></coref>, or might serve as a marker for the process.</sentence>
+<sentence id="S10">However, the lysis pathway in <coref ref="C26" min="cells" type="IDENT" id="C30">the dex-resistant cells</coref> is defective in that <coref ref="C20" min="clones" type="IDENT" id="C31">dex-resistant clones</coref> needed significantly more <coref ref="C21" type="IDENT" id="C32">cortivazol</coref> than the normal cells for <coref ref="C28" min="lysis" type="IDENT" id="C33">lysis of the cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

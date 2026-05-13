@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1679576">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1679576</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">NF-kappa B activity in <coref id="C1">T cells</coref> stably expressing <coref min="protein" id="C2">the Tax protein</coref> of human T cell lymphotropic virus type I.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The effect of constitutive <coref min="expression" id="C3">Tax expression</coref> on the interaction of <coref id="C4">NF-kappa B</coref> with <coref ref="C4" type="PRON" id="C5">its</coref> recognition sequence and on NF-kappa B-dependent gene expression was examined in <coref min="cell lines" id="C6">T lymphoid <coref ref="C1" type="IDENT" id="C7">Jurkat cell</coref> lines (19D and 9J)</coref> stably transformed with a Tax expression vector.</sentence>
+<sentence id="S3">Tax expressing <coref ref="C6" min="cell lines" type="IDENT" id="C8"><coref ref="C7" type="IDENT" id="C9">T cell</coref> lines</coref> contained a constitutive level of NF-kappa B binding activity, detectable by mobility shift assay and uv cross-linking using a palindromic NF-kappa B probe homologous to the interferon beta PRDII site.</sentence>
+<sentence id="S4">In Jurkat and NC2.10 induction with phorbol esters resulted in the appearance of new DNA binding proteins of 85, 75, and 54 kDa, whereas in Tax expressing cells the 85-kDa protein and a 92-kDa DNA binding protein were constitutively induced.</sentence>
+<sentence id="S5">Expression of <coref ref="C2" min="protein" type="IDENT" id="C10">Tax protein</coref> in <coref ref="C6" type="IDENT" id="C11">19D and 9J</coref> resulted in transcription of the endogenous NF-kappa B-dependent granulocyte-macrophage colony stimulating factor gene and increased basal level expression of transfected <coref min="promoters" id="C12">NF-kappa B-regulated promoters</coref>.</sentence>
+<sentence id="S6">Nonetheless transcription of both the endogenous and the transfected gene was inducible by PMA treatment.</sentence>
+<sentence id="S7"><coref ref="C3" min="expression" type="IDENT" id="C13">Tax expression</coref> in <coref ref="C9" type="IDENT" id="C14">Jurkat T cells</coref> may alter the stoichiometry of NF-kappa B DNA binding proteins and thus change the expression of <coref ref="C12" min="promoters" type="IDENT" id="C15">NF-kappa B-regulated promoters</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

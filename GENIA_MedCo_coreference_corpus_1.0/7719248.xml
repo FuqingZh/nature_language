@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7719248">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7719248</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">A newly established megakaryoblastic/erythroid cell line</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> differentiates to <coref id="C3">red cells</coref> in the presence of <coref id="C4">erythropoietin</coref> and produces <coref id="C5">platelet-like particles</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In August, 1992, we established <coref id="C6">a leukemic cell line (NS-Meg)</coref> from a patient in megakaryoblastic transformation of Philadelphia chromosome-positive chronic myeloid leukemia.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C7">The NS-Meg cells</coref> were positive for alpha-naphthyl acetate esterase and periodic acid-Schiff (PAS) staining and for surface CD4, CD7, CD13, CD34, CD41a, and glycophorin A antigens.</sentence>
+<sentence id="S4">Ultrastructurally, <coref ref="C7" min="cells" type="IDENT" id="C8">the cells</coref> had <coref id="C9">alpha-granules</coref>, demarcation membranes, and platelet peroxidase activity.</sentence>
+<sentence id="S5"><coref ref="C8" min="cells" type="IDENT" id="C10">The NS-Meg cells</coref> spontaneously produced <coref ref="C5" min="particles" type="IDENT" id="C11">platelet-like particles</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> contained <coref ref="C9" type="IDENT" id="C13">alpha-granules</coref>, mitochondria and dense bodies, strongly suggesting platelet production.</sentence>
+<sentence id="S6"><coref ref="C4" type="IDENT" id="C14">Erythropoietin (Epo)</coref>, granulocyte/macrophage colony stimulating factor(GM-CSF), and interleukin 3 (IL-3) promoted the growth of <coref ref="C10" min="cells" type="IDENT" id="C15">NS-Meg cells</coref>.</sentence>
+<sentence id="S7">Phorbol-12-myristate-13-acetate increased the expression of both CD41a and CD61 antigens.</sentence>
+<sentence id="S8">Ten-day exposure to <coref ref="C14" type="IDENT" id="C16">Epo</coref> induced mature erythroblasts and <coref ref="C3" min="cells" type="IDENT" id="C17">red cells</coref>.</sentence>
+<sentence id="S9">These benzidine-positive cells were positive for hemoglobin F staining.</sentence>
+<sentence id="S10">Untreated NS-Meg cells expressed mRNA for the Epo receptor (EpoR), for GATA-1, and for alpha 1, alpha 2 and gamma globin genes.</sentence>
+<sentence id="S11">These results indicate that <coref ref="C15" min="cells" type="IDENT" id="C18">NS-Meg cells</coref> undergo terminal differentiation of both megakaryocytic and erythroid lineages.</sentence>
+<sentence id="S12"><coref ref="C6" min="cell line" type="IDENT" id="C19">This cell line</coref> should be a very useful tool for the investigation of both megakaryocytic and erythroid maturation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

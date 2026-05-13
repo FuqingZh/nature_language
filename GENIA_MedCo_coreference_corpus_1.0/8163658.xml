@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8163658">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8163658</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Hypoxic induction of interleukin-8 gene expression in <coref id="C1">human endothelial cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Because leukocyte-mediated tissue damage is an important component of the pathologic picture in ischemia/reperfusion, we have sought <coref id="C2">mechanisms</coref> by <coref ref="C2" type="RELAT" id="C3">which</coref> <coref id="C4">PMNs</coref> are directed into hypoxic tissue.</sentence>
+<sentence id="S3">Incubation of <coref ref="C1" min="cells" type="IDENT" id="C5">human endothelial cells (ECs)</coref> in <coref id="C6">hypoxia</coref>, PO2 approximately 14-18 Torr, led to time-dependent release of <coref id="C7">IL-8 antigen</coref> into the conditioned medium; this was accompanied by increased chemotactic activity for <coref ref="C4" type="IDENT" id="C8">PMNs</coref>, blocked by antibody to <coref id="C9">IL-8</coref>.</sentence>
+<sentence id="S4">Production of <coref ref="C9" type="IDENT" id="C10">IL-8</coref> by <coref id="C11">hypoxic ECs</coref> occurred concomitantly with both increased levels of IL-8 mRNA, based on polymerase chain reaction analysis, and increased IL-8 transcription, based on nuclear run-on assays.</sentence>
+<sentence id="S5">Northern analysis of mRNA from <coref ref="C11" type="IDENT" id="C12">hypoxic ECs</coref> also demonstrated increased levels of mRNA for <coref id="C13">macrophage chemotactic protein-1</coref>, <coref ref="C13" type="APPOS" id="C14">another member of the chemokine superfamily of proinflammatory cytokines</coref>.</sentence>
+<sentence id="S6">IL-8 gene induction was associated with the presence of increased binding activity in nuclear extracts from <coref ref="C12" type="IDENT" id="C15">hypoxic ECs</coref> for the NF-kB site.</sentence>
+<sentence id="S7">Studies with human umbilical vein segments exposed to <coref ref="C6" type="IDENT" id="C16">hypoxia</coref> also demonstrated increased elaboration of <coref ref="C7" min="antigen" type="IDENT" id="C17">IL-8 antigen</coref> compared with normoxic controls.</sentence>
+<sentence id="S8">In mice exposed to <coref ref="C16" type="IDENT" id="C18">hypoxia</coref> (PO2 approximately 30-40 Torr), there was increased pulmonary leukostasis, as evidenced by increased myeloperoxidase activity in tissue homogenates.</sentence>
+<sentence id="S9">In parallel, increased levels of transcripts for <coref id="C19">IP-10</coref>, <coref ref="C19" type="APPOS" id="C20">a murine homologue in the chemokine family related to IL-8</coref>, were observed in hypoxic lung tissue.</sentence>
+<sentence id="S10">Taken together, these data suggest that <coref ref="C18" type="IDENT" id="C21">hypoxia</coref> constitutes a stimulus for leukocyte chemotaxis and tissue leukostasis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

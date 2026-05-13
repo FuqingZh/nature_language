@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8392092">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8392092</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Minimally modified low density lipoprotein-induced inflammatory responses in endothelial cells are mediated by cyclic adenosine monophosphate.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously shown that <coref min="cells" id="C1">minimally oxidized LDL (MM-LDL) activated endothelial cells</coref> to increase <coref ref="C1" type="PRON" id="C2">their</coref> interaction with monocytes but not neutrophils, inducing monocyte but not neutrophil binding and synthesis of monocyte chemotactic protein-1 and monocyte colony-stimulating factor (M-CSF).</sentence>
+<sentence id="S3">In the present studies we have examined <coref min="pathways" id="C3">the signaling pathways</coref> by <coref ref="C3" type="RELAT" id="C4">which</coref> this monocyte-specific response is induced.</sentence>
+<sentence id="S4">Both induction of monocyte binding and mRNA levels for M-CSF by <coref id="C5">MM-LDL</coref> were not inhibited in protein kinase C-depleted endothelial cells.</sentence>
+<sentence id="S5">A number of our studies indicate that <coref id="C6">cAMP</coref> is <coref ref="C6" type="IDENT" id="C7">the second messenger for the effects of MM-LDL cited above</coref>.</sentence>
+<sentence id="S6">Incubation of endothelial cells with <coref ref="C5" type="IDENT" id="C8">MM-LDL</coref> caused a 173% increase in intracellular cAMP levels.</sentence>
+<sentence id="S7"><coref id="C9">Agents</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> increased <coref ref="C6" type="IDENT" id="C11">cAMP</coref> levels, including cholera toxin, pertussis toxin, dibutyryl cAMP, and isoproterenol mimicked the actions of <coref ref="C8" type="IDENT" id="C12">MM-LDL</coref>.</sentence>
+<sentence id="S8"><coref id="C13"><coref min="agents" id="C14">Agents</coref> <coref ref="C13" type="RELAT" id="C15">which</coref> elevated <coref ref="C11" type="IDENT" id="C16">cAMP</coref></coref> were also shown to activate <coref id="C17">NF kappa B</coref>, suggesting a role for <coref ref="C17" type="IDENT" id="C18">this transcription factor</coref> in activation of monocyte-endothelial interactions.</sentence>
+<sentence id="S9">Although <coref id="C19">endothelial leukocyte adhesion molecule (ELAM) mRNA</coref> synthesis can be regulated by <coref ref="C17" type="IDENT" id="C20">NF kappa B</coref>, ELAM was not expressed and <coref ref="C19" type="IDENT" id="C21">ELAM mRNA</coref> was only slightly elevated in response to <coref ref="C12" type="IDENT" id="C22">MM-LDL</coref>.</sentence>
+<sentence id="S10">We present evidence that induction of neutrophil binding by LPS is actually suppressed by <coref ref="C14" min="agents" type="IDENT" id="C23">agents that elevated cAMP levels</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

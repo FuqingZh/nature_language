@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9339356">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9339356</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular characterization and pattern of tissue expression of the gene for neutrophil gelatinase-associated lipocalin from humans.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="lipocalin" type="IDENT" id="C1">Neutrophil gelatinase-associated lipocalin (NGAL)</coref> is a 25-kDa lipocalin first identified as a protein stored in specific granules of the human neutrophil.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">The protein</coref> is believed to bind small lipophilic substances such as bacterial derived formylpeptides and lipopolysaccharides (LPS) and might function as a modulator of inflammation.</sentence>
+<sentence id="S4">To characterize the regulation of <coref ref="C2" type="IDENT" id="C3">NGAL</coref> further, we have cloned and sequenced a 5869-bp region of <coref min="gene" id="C4">the NGAL gene</coref> including 1695 bp of the 5' nontranscribed region and a 3696-bp coding region encompassing seven exons and six introns.</sentence>
+<sentence id="S5">The transcriptional start sites were identified by an RNase protection assay.</sentence>
+<sentence id="S6"><coref ref="C4" min="gene" type="IDENT" id="C5">The NGAL gene</coref> is highly homologous to the mouse gene 24p3.</sentence>
+<sentence id="S7"><coref ref="C3" type="IDENT" id="C6">NGAL</coref> was expressed in bone marrow and in <coref id="C7">tissues</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> are prone to exposure to microorganisms.</sentence>
+<sentence id="S8">Potential cis-acting elements were identified in the promoter region of <coref ref="C5" min="gene" type="IDENT" id="C9">the NGAL gene</coref> by computer analysis and include binding sites for CTF/CBP, the hematopoietic transcription factors GATA-1 and PU.1, and the LPS-inducible factor NF-kappa B.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

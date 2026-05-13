@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1930693"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>1930693</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="gene" id="C1">A human putative lymphocyte <coref min="switch" id="C2">G0/G1 switch</coref> gene</coref> containing <coref min="island" id="C3">a CpG-rich island</coref> encodes <coref min="protein" id="C4">a small basic protein</coref> with the potential to be phosphorylated.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="Genes" ref="C1" id="C5" type="IDENT">Genes actively involved in <coref min="switch" ref="C2" id="C6" type="IDENT">the G0/G1 switch</coref> (G0S genes)</coref> may be differentially expressed during the lectin-induced switch of lymphocytes from the G0 to the G1 phases of the cell cycle.</sentence>
+<sentence id="S3">This paper presents studies of <coref id="C7">G0S2</coref>, <coref min="member" ref="C7" id="C8" type="APPOS">a member of a set of <coref min="genes" ref="C5" id="C9" type="IDENT">putative G0S genes</coref></coref>, <coref ref="C9" id="C10" type="RELAT">for which</coref> cDNAs were cloned and selected on the basis of differential cDNA hybridization.</sentence>
+<sentence id="S4">G0S2 mRNA increases transiently within 1-2 hr of the addition of lectin or cycloheximide to cultured blood mononuclear cells.</sentence>
+<sentence id="S5">Comparison of a nearly full-length cDNA sequence with the corresponding genomic sequence reveals one small intron and an open reading frame in the second exon.</sentence>
+<sentence id="S6"><coref min="protein" ref="C4" id="C11" type="IDENT">The derived 103-amino-acid basic protein</coref> has two potential alpha-helical domains separated by a hydrophobic region with the potential to generate turns and assume a beta-sheet conformation.</sentence>
+<sentence id="S7">Consistent with involvement in <coref min="switch" ref="C6" id="C12" type="IDENT">the G0/G1 switch</coref>, <coref ref="C11" id="C15" type="IDENT">the protein</coref> contains potential sites for phosphorylation by protein kinase C and casein kinase II.</sentence>
+<sentence id="S8"><coref ref="C1" id="C13" type="IDENT">The gene</coref> contains <coref min="island" ref="C3" id="C14" type="IDENT">a CpG-rich island</coref> suggesting expression in the germ line.</sentence>
+<sentence id="S9">An upstream segment contains tandem dinucleotide repeats (CT)19/(CA)16.</sentence>
+<sentence id="S10">There is a suitably located TATA box, but potential sites for CCAAT-box binding factors are far upstream, embedded in a 42-nucleotide repeat element.</sentence>
+<sentence id="S11">Potential sites for transcription factors AP1, AP2, and AP3 are consistent with rapid transcriptional activation in response to inducing agents.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

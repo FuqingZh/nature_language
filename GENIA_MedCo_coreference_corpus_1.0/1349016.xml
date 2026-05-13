@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1349016">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1349016</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stable expression of <coref id="C1">HB24</coref>, <coref ref="C1" min="homeobox gene" type="APPOS" id="C2">a diverged human homeobox gene</coref>, in <coref id="C3">T lymphocytes</coref> induces genes involved in <coref id="C4">T cell activation and growth</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="homeobox gene" type="IDENT" id="C5">A diverged homeobox gene</coref>, <coref ref="C5" type="APPOS" id="C6">HB24</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is known to be induced following lymphocyte activation, was introduced into <coref ref="C3" type="OTHER" id="C8">Jurkat T cells</coref> under the control of a constitutive promoter.</sentence>
+<sentence id="S3"><coref min="transfectants" id="C9">Stable transfectants of <coref ref="C6" type="IDENT" id="C10">HB24</coref></coref> were established that expressed <coref min="levels" id="C11">high levels of HB24 mRNA</coref> and possessed an altered phenotype suggestive of activated T cells.</sentence>
+<sentence id="S4">A number of genes known to be induced following T cell activation and associated with cell growth were increased in <coref ref="C9" type="IDENT" id="C12">the transfectants</coref>, including c-fos, c-myc, c-myb, HLA-DR, lck, NF-kappa B, interleukin-2 and <coref id="C13">interleukin-2 receptor alpha (IL-2R alpha)</coref>.</sentence>
+<sentence id="S5">Analysis of <coref ref="C13" min="expression" type="OTHER" id="C14">IL-2R alpha expression</coref> by transient transfection of <coref min="promoter constructs" id="C15">IL-2R alpha promoter constructs</coref> into <coref ref="C12" min="transfectants" type="IDENT" id="C16">the HB24 transfectants</coref> revealed constitutive expression (about 60% of phytohemagglutinin- and phorbol ester-activated Jurkat cells) that was dependent on the kappa B site in <coref ref="C15" min="promoter" type="OTHER" id="C17">the IL-2R alpha promoter</coref>.</sentence>
+<sentence id="S6">Furthermore, as a consequence of <coref ref="C11" min="levels" type="OTHER" id="C18">the increased HB24 mRNA levels</coref>, <coref ref="C16" min="transfectants" type="OTHER" id="C19">the Jurkat HB24 transfectants</coref> proliferated more rapidly than control cell lines.</sentence>
+<sentence id="S7">Thus, stable expression of <coref ref="C10" type="IDENT" id="C20">HB24</coref> confers an activation phenotype on a human T cell line, implicating <coref ref="C20" min="gene" type="IDENT" id="C21">this gene</coref> as an important transcriptional factor during <coref ref="C4" type="IDENT" id="C22">T cell activation and growth</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

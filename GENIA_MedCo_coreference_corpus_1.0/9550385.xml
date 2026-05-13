@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9550385">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9550385</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Pharmacological control of antigen responsiveness in <coref min="lymphocytes" id="C1">genetically modified T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A chimeric TCR gene, comprising an anti-hapten single-chain Ab variable fragment fused to the transmembrane and cytoplasmic regions of the human TCR zeta-chain, was used to determine whether the tetracycline-regulatable system could be used to regulate gene expression in <coref min="cells" id="C2">T cells</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" min="cells" type="IDENT" id="C3">Jurkat T cells</coref> were stably transfected with a single vector encoding the tetracycline trans-activator protein, controlled by a constitutive promoter, and the chimeric TCR, under the control of a trans-activator protein-responsive promoter.</sentence>
+<sentence id="S4">In the absence of <coref id="C4">tetracyclines</coref>, <coref ref="C1" min="cells" type="IDENT" id="C5">the transfected T cells</coref> were shown to express <coref min="receptor" id="C6">the chimeric receptor</coref> on the cell surface and could be activated by <coref min="ag" id="C7"><coref ref="C6" type="PRON" id="C8">its</coref> cognate Ag</coref>, leading to the secretion of IL-2.</sentence>
+<sentence id="S5">When <coref ref="C5" type="IDENT" id="C9">the cells</coref> were exposed to increasing concentrations of <coref ref="C4" type="IDENT" id="C10">tetracyclines</coref>, <coref min="expression" id="C11">surface expression of the chimeric receptor</coref> was suppressed in a dose-dependent manner, and this suppression was sufficient to result in complete loss of responsiveness to <coref ref="C7" min="ag" type="IDENT" id="C12">the targeted Ag</coref>.</sentence>
+<sentence id="S6">Prolonged suppression of <coref min="expression" id="C13">trans-gene expression</coref> for up to 7 days was observed after <coref id="C14">doxycycline</coref> was removed from the cultures, but eventual recovery of <coref ref="C11" min="expression" type="IDENT" id="C15">surface expression</coref> was complete, and the absolute time to recovery was directly proportional to the initial concentration of <coref ref="C14" type="IDENT" id="C16">the drug</coref>.</sentence>
+<sentence id="S7">Pharmacologic control of <coref ref="C13" min="expression" type="IDENT" id="C17">trans-gene expression</coref> in <coref ref="C9" min="cells" type="IDENT" id="C18">gene-modified T cells</coref> will not only facilitate new approaches to the study of different aspects of T cell biology, but will also provide the basis for new gene therapy strategies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1541828">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1541828</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">T cell-specific negative regulation of transcription of <coref min="human cytokine" id="C1">the human cytokine IL-4</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">IL-4</coref> secreted by <coref min="T cells" id="C3">activated T cells</coref> is a pleiotropic cytokine affecting growth and differentiation of diverse cell types such as <coref ref="C3" type="OTHER" id="C4">T cells</coref>, B cells, and mast cells.</sentence>
+<sentence id="S3">We investigated the upstream regulatory elements of the human IL-4 promoter.</sentence>
+<sentence id="S4"><coref min="negative regulatory element" id="C5">A novel T cell-specific negative regulatory element (NRE)</coref> composed of two protein-binding sites were mapped in the 5' flanking region of <coref ref="C2" min="gene" type="IDENT" id="C6">the IL-4 gene</coref>: -311CTCCCTTCT-303 <coref id="C7">(NRE-I)</coref> and -288CTTTTTGCTT-TGC-300 <coref id="C8">(NRE-II)</coref>.</sentence>
+<sentence id="S5">A T cell-specific protein Neg-1 and a ubiquitous protein Neg-2 binding to <coref ref="C7" type="IDENT" id="C9">NRE-I</coref> and <coref ref="C8" type="IDENT" id="C10">NRE-II</coref>, respectively, were identified.</sentence>
+<sentence id="S6">Furthermore, <coref id="C11">a positive regulatory element</coref> was found 45 bp downstream of <coref ref="C5" type="IDENT" id="C12">the NRE</coref>.</sentence>
+<sentence id="S7">The enhancer activity of <coref ref="C11" type="IDENT" id="C13">the PRE</coref> was completely suppressed when <coref ref="C12" type="IDENT" id="C14">the NRE</coref> was present.</sentence>
+<sentence id="S8">These data suggest that IL-4 promoter activity is normally down-regulated by <coref ref="C14" type="IDENT" id="C15">an NRE</coref> via repression of <coref ref="C13" min="positive regulatory element" type="IDENT" id="C16">the enhancer positive regulatory element</coref>.</sentence>
+<sentence id="S9">These data may have implications for the stringent control of IL-4 expression in <coref ref="C4" type="IDENT" id="C17">T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

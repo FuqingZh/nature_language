@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10330274">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10330274</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Paradoxical priming effects of <coref id="C1">IL-10</coref> on <coref min="production" id="C2">cytokine production</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">IL-10</coref> is a well-known immunosuppressive and/or anti-inflammatory cytokine.</sentence>
+<sentence id="S3">However, we report <coref min="studies" id="C4">in vitro experimental studies</coref> in <coref ref="C4" type="RELAT" id="C5">which</coref> <coref ref="C3" type="IDENT" id="C6">IL-10</coref> primed leukocytes and led to an enhanced production of <coref id="C7">tumor necrosis factor (TNF)</coref> upon further stimulation by <coref id="C8">lipopolysaccharide (LPS)</coref>.</sentence>
+<sentence id="S4">Monocytes and peripheral blood mononuclear cells (PBMC) prepared from whole blood maintained for 20 h at 37 degrees C in the presence of recombinant human IL-10 had an enhanced capacity to produce <coref ref="C7" type="IDENT" id="C9">TNF</coref> in response to <coref ref="C8" type="IDENT" id="C10">LPS</coref>.</sentence>
+<sentence id="S5">In addition to <coref ref="C9" type="IDENT" id="C11">TNF</coref>, LPS-induced IL-6 and spontaneous IL-1ra production were also enhanced.</sentence>
+<sentence id="S6">When isolated PBMC were first cultured for 20 h in the presence of <coref min="il-10" id="C12">IL-10 on <coref id="C13">Teflon</coref></coref> to prevent adherence, washed to remove <coref ref="C6" type="IDENT" id="C14">IL-10</coref> and then further cultured in plastic dishes for an additional 20 h in the presence of <coref ref="C10" type="IDENT" id="C15">LPS</coref> or IL-1beta, an enhanced release of <coref ref="C11" type="IDENT" id="C16">TNF</coref> was observed.</sentence>
+<sentence id="S7">This was not the case when <coref id="C17">PBMC</coref> were pre-cultured in plastic multidishes in <coref min="presence" id="C18">the presence of <coref ref="C14" type="IDENT" id="C19">IL-10</coref></coref>.</sentence>
+<sentence id="S8">TNF mRNA expression induced by <coref ref="C15" type="IDENT" id="C20">LPS</coref> was decreased when the pre-treatment of <coref ref="C17" type="IDENT" id="C21">PBMC</coref> with <coref ref="C19" type="IDENT" id="C22">IL-10</coref> was performed on <coref id="C23">plastic</coref>, whereas this was not the case when cells were pre-cultured with <coref ref="C12" min="il-10" type="IDENT" id="C24">IL-10 on <coref ref="C13" type="IDENT" id="C25">Teflon</coref></coref>.</sentence>
+<sentence id="S9">Furthermore, NFkappaB translocation following LPS activation was higher after IL-10 pre-treatment on <coref ref="C25" type="IDENT" id="C26">Teflon</coref> than on <coref ref="C23" type="IDENT" id="C27">plastic</coref>.</sentence>
+<sentence id="S10">Interestingly, an enhanced frequency of CD16 and CD68(+) cells among the CD14(+) cells was observed in <coref ref="C18" min="presence" type="IDENT" id="C28">the presence of <coref ref="C22" type="IDENT" id="C29">IL-10</coref></coref>, independently of the pre-culture conditions of <coref ref="C21" type="IDENT" id="C30">the PBMC</coref>.</sentence>
+<sentence id="S11">Altogether, these results indicate that the IL-10-induced up-regulation of <coref ref="C2" min="production" type="IDENT" id="C31">cytokine production</coref> depends on the prevention of monocyte adherence by red cells in the whole blood assays or by cultures of <coref ref="C30" type="IDENT" id="C32">PBMC</coref> on <coref ref="C26" type="IDENT" id="C33">Teflon</coref>.</sentence>
+<sentence id="S12">In contrast, the adherence parameter has no effect on the IL-10-induced modulation of some monocyte surface markers.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

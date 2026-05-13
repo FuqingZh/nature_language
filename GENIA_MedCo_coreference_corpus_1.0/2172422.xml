@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2172422">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2172422</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immunohistochemical study of <coref id="C1">steroid hormones</coref> and an estrogen binding assay in <coref id="C2">malignant soft tissue tumors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Immunohistochemically, the immunoreaction against 5 steroid hormone anti-sera (estradiol, estriol, cortisol, progesterone and testosterone) was examined in <coref id="C3">39 cases with <coref ref="C2" min="tumors" type="IDENT" id="C4">the malignant soft tissue tumors</coref> (fibrosarcoma: 8, malignant fibrous histiocytoma: 6, rhabdomyosarcoma: 10, leiomyosarcoma: 10, liposarcoma: 5)</coref>.</sentence>
+<sentence id="S3">Seventeen cases revealed distinct immunostaining against at least 1 of the 5 steroid hormones.</sentence>
+<sentence id="S4">Immunostained tumor cells were more frequently distributed <coref id="C5">in the area</coref> <coref ref="C5" type="RELAT" id="C6">where</coref> tumor cell infiltration was more invasive.</sentence>
+<sentence id="S5">The majority of the positive cases occurred in female cases.</sentence>
+<sentence id="S6">Furthermore, <coref id="C7">the existence of estrogen receptor (estrogen binding activity)</coref> was examined histochemically in <coref ref="C3" min="cases" type="IDENT" id="C8">39 cases</coref> and <coref ref="C7" type="PRON" id="C9">it</coref> was detected in 8.</sentence>
+<sentence id="S7">We concluded that <coref ref="C1" min="hormones" type="IDENT" id="C10">steroid hormones</coref> might be closely related to tumor cell infiltration of some malignant soft tissue tumors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

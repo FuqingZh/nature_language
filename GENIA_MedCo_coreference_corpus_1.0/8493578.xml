@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8493578">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8493578</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref min="transcription factor" id="C1">the Ets-related transcription factor Elf-1</coref> by binding to the retinoblastoma protein.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The retinoblastoma gene product (Rb)</coref> is a nuclear phosphoprotein that regulates <coref id="C3">cell cycle progression</coref>.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C4">Elf-1</coref> is <coref min="transcription factor" id="C5">a lymphoid-specific Ets transcription factor</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> regulates inducible gene expression during <coref id="C7">T cell activation</coref>.</sentence>
+<sentence id="S4">In this report, it is demonstrated that <coref ref="C4" type="IDENT" id="C8">Elf-1</coref> contains <coref id="C9">a sequence motif</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> is highly related to the <coref ref="C2" type="IDENT" id="C11">Rb</coref> binding sites of several viral oncoproteins and binds to the pocket region of <coref ref="C2" type="IDENT" id="C12">Rb</coref> both in vitro and in vivo.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C13">Elf-1</coref> binds exclusively to the underphosphorylated form of <coref ref="C2" type="IDENT" id="C14">Rb</coref> and fails to bind to <coref ref="C2" type="IDENT" id="C15">Rb</coref> mutants derived from patients with retinoblastoma.</sentence>
+<sentence id="S6">Co-immunoprecipitation experiments demonstrated an association between <coref ref="C13" type="IDENT" id="C16">Elf-1</coref> and <coref ref="C2" type="IDENT" id="C17">Rb</coref> in resting normal human T cells.</sentence>
+<sentence id="S7">After <coref ref="C7" type="IDENT" id="C18">T cell activation</coref>, the phosphorylation of <coref ref="C2" type="IDENT" id="C19">Rb</coref> results in <coref min="release" id="C20">the release of <coref ref="C16" type="IDENT" id="C21">Elf-1</coref></coref>, <coref ref="C20" type="RELAT" id="C22">which</coref> is correlated temporally with the activation of <coref ref="C16" type="IDENT" id="C23">Elf-1-</coref>mediated transcription.</sentence>
+<sentence id="S8">Overexpression of a phosphorylation-defective form of <coref ref="C19" type="IDENT" id="C24">Rb</coref> inhibited <coref ref="C23" type="IDENT" id="C25">Elf-1-</coref>dependent transcription during <coref ref="C18" type="IDENT" id="C26">T cell activation</coref>.</sentence>
+<sentence id="S9">These results demonstrate that <coref ref="C24" type="IDENT" id="C27">Rb</coref> interacts specifically with a lineage-restricted Ets transcription factor.</sentence>
+<sentence id="S10">This regulated interaction may be important for the coordination of lineage-specific effector functions such as lymphokine production with <coref ref="C3" min="cell cycle progession" type="OTHER" id="C28">cell cycle progression in activated T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

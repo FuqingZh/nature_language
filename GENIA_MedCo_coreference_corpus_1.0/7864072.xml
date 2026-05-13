@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7864072">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7864072</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of <coref id="C1">glucocorticoids</coref> on transcription factor activation in <coref min="cells" id="C2">human peripheral blood mononuclear cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Glucocorticoids</coref> have <coref min="effect" id="C4">an inhibitory effect on inflammatory and immune responses</coref>, and <coref ref="C4" type="PRON" id="C5">this</coref> may be through the modulation of transcription factor binding to DNA.</sentence>
+<sentence id="S3">The interaction of <coref min="factors" id="C6">the transcription factors</coref>, <coref ref="C6" type="APPOS" id="C7">activator protein-1 (AP-1), nuclear factor kappa B (NF kappa B), and cAMP-responsive element binding protein (CREB) with DNA and <coref min="receptors" id="C8">glucocorticoid receptors (GR)</coref></coref> was analyzed in <coref ref="C2" min="cells" type="IDENT" id="C9">human peripheral blood mononuclear cells</coref> by gel mobility shift assays.</sentence>
+<sentence id="S4">TNF-alpha, IL-1 beta and phorbol myristate acetate (PMA) treatment increased <coref min="binding" id="C10">AP-1 and NF kappa B DNA binding</coref> by up to 200% but decreased CREB binding (38%) over a 60-min time course.</sentence>
+<sentence id="S5">Dexamethasone produced a rapid and sustained increase in glucocorticoid response element binding and a concomitant 40-50% decrease in <coref ref="C10" min="binding" type="IDENT" id="C11">AP-1, NF kappa B, and CREB DNA binding</coref> <coref ref="C11" min="binding" type="RELAT" id="C12">that</coref> was blocked by combined dexamethasone and cytokine or PMA treatment.</sentence>
+<sentence id="S6">These latter effects were due to increases in the nuclear localization of <coref ref="C8" type="IDENT" id="C13">GR</coref>, not to reduced amounts of the other transcription factors.</sentence>
+<sentence id="S7">This suggests that in <coref ref="C9" min="cells" type="IDENT" id="C14">these cells</coref> <coref ref="C13" type="IDENT" id="C15">GR</coref> within the nucleus interacts with cytokine-stimulated transcription factors by the process of cross coupling.</sentence>
+<sentence id="S8">This may be an important molecular site of steroid action.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

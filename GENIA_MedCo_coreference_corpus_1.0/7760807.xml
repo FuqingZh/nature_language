@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7760807">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7760807</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">MIP1 alpha nuclear protein (MNP)</coref>, <coref min="transcription factor" id="C2"><coref ref="C1" min="transcription factor" type="APPOS" id="C4">a novel transcription factor expressed in hematopoietic cells</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> is crucial for transcription of the human MIP-1 alpha gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="protein" id="C5">Murine macrophage inflammatory protein 1 alpha (MIP-1 alpha)</coref> and <coref min="equivalent" id="C15"><coref ref="C5" type="PRON" id="C6">its</coref> human equivalent (GOS19, LD78, or AT464)</coref> are <coref ref="C5 C15" min="members" type="WHOLE-PART" id="C16">members of the -C-C family of low-molecular-weight chemokines</coref>.</sentence>
+<sentence id="S3">Secreted from activated T cells and macrophages, <coref min="mip-1 alpha/gos19" id="C7">bone marrow-derived MIP-1 alpha/GOS19</coref> inhibits primitive hematopoietic stem cells and appears to be involved in the homeostatic control of stem cell proliferation.</sentence>
+<sentence id="S4"><coref ref="C7" type="PRON" id="C8">It</coref> also induces chemotaxis and inflammatory responses in mature cell types.</sentence>
+<sentence id="S5">Therefore, it is important to understand <coref id="C9">the mechanisms</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> control the expression of <coref ref="C7" type="IDENT" id="C11">MIP-1 alpha/GOS19</coref>.</sentence>
+<sentence id="S6">Previous work has shown that in Jurkat T cells, <coref min="set" id="C12">a set of widely expressed transcription factors (the ICK-1 family)</coref> affect the GOS19 promoter.</sentence>
+<sentence id="S7"><coref ref="C12" min="member" type="PART-WHOLE" id="C13">One member</coref>, <coref ref="C13" type="APPOS" id="C14">ICK-1A</coref>, behaves as a strong negative regulator.</sentence>
+<sentence id="S8">In this communication, we provide <coref id="C17">evidence</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref min="pathway" id="C20">the pathway of induction</coref> in <coref min="cell line" id="C22">the macrophage cell line U937</coref> is different from <coref ref="C20" type="PRON" id="C21">that</coref> in <coref min="cells" id="C36">Jurkat cells</coref>.</sentence>
+<sentence id="S9">Furthermore, we show that <coref min="binding site" id="C27">the ICK-1 binding site</coref> does not confer negative regulation in <coref ref="C22" min="cells" type="IDENT" id="C23">U937 cells</coref>.</sentence>
+<sentence id="S10">We provide evidence for <coref min="binding site" id="C24">an additional binding site</coref>, <coref ref="C24" min="site" type="APPOS" id="C25">the MIP-1 alpha nuclear protein (MNP) site</coref>, <coref ref="C25" type="RELAT" id="C26">which</coref> overlaps <coref ref="C27" min="site" type="IDENT" id="C28">the ICK-1 site</coref>.</sentence>
+<sentence id="S11">Interaction of nuclear extracts from various cell lines and tissue with <coref ref="C25" min="site" type="IDENT" id="C29">the MNP site</coref> leads to the formation of fast-migrating protein-DNA complexes with similar but distinct electrophoretic mobilities.</sentence>
+<sentence id="S12"><coref min="mutation" id="C31">A mutation of <coref ref="C29" min="site" type="IDENT" id="C30">the MNP site</coref></coref> <coref ref="C31" type="RELAT" id="C32">which</coref> does not abrogate ICK-1 binding inactivates <coref min="promoter" id="C34">the GOS19.1 promoter in <coref ref="C23" min="cells" type="IDENT" id="C33">U937 cells</coref></coref> and reduces <coref ref="C34" type="PRON" id="C35">its</coref> activity by fourfold in <coref ref="C36" min="cells" type="IDENT" id="C37">Jurkat cells</coref>.</sentence>
+<sentence id="S13">We propose that the MNP protein(s) binding at <coref ref="C30" min="site" type="IDENT" id="C38">the MNP site</coref> constitutes a novel transcription factor(s) expressed in hematopoietic cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

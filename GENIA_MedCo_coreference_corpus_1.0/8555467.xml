@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8555467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8555467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Distinctive expression pattern of <coref min="bcl-6 protein" id="C1">the BCL-6 protein in nodular lymphocyte predominance Hodgkin's disease</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The BCL-6 gene encoding a nuclear-located Kruppel-type zinc finger protein is rearranged in about 30% diffuse large B-cell lymphomas and is expressed predominantly in <coref min="b cells" id="C2">normal germinal center B cells</coref> and related lymphomas.</sentence>
+<sentence id="S3">These findings suggest that <coref id="C3">BCL-6</coref> may play a role in regulating differentiation of <coref ref="C2" min="b cells" type="IDENT" id="C4">normal germinal center B cells</coref> and that <coref ref="C3" type="PRON" id="C5">its</coref> deregulated expression caused by rearrangements may contribute to lymphomagenesis.</sentence>
+<sentence id="S4">This prompted us to investigate the expression of <coref ref="C1" min="bcl-6 protein" type="OTHER" id="C6">the BCL-6 protein in <coref id="C7">Hodgkin's disease (HD)</coref></coref>, focusing on <coref id="C8">the nodular lymphocyte predominance subtype (NLPHD)</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> differs from <coref id="C10">classical HD</coref> by virtue of the B-cell nature of <coref id="C11">the malignant cell population (so-called L&amp;H cells)</coref> and <coref ref="C8" type="PRON" id="C12">its</coref> relationship with germinal centers.</sentence>
+<sentence id="S5">Forty-one HD samples (19 NLPHD, 12 nodular sclerosis, and 10 mixed cellularity) were immunostained with <coref min="antibodies" id="C13">the monoclonal antibodies PG-B6 and PG-B6p</coref> <coref ref="C13" type="IDENT" id="C14">that</coref> react with a fixative-sensitive and a formalin-resistant epitope on the aminoterminal region of the BCL-6 gene product, respectively.</sentence>
+<sentence id="S6">Strong nuclear positivity for <coref ref="C6" type="IDENT" id="C15">the BCL-6 protein</coref> was detected in tumor (L&amp;H) cells in all cases of <coref ref="C8" type="IDENT" id="C16">NLPHD</coref>.</sentence>
+<sentence id="S7">In contrast, <coref ref="C3" type="IDENT" id="C17">BCL-6</coref> was expressed only in a small percentage of Hodgkin and Reed-Sternberg cells in about 30% of classical HD cases.</sentence>
+<sentence id="S8">Notably, the nuclei of reactive CD3+/CD4+ T cells nearby to and rosetting around <coref ref="C11" type="IDENT" id="C18">L&amp;H cells</coref> in <coref ref="C16" type="IDENT" id="C19">NLPHD</coref> were also strongly BCL-6+, but lacked CD40 ligand (CD40L) expression.</sentence>
+<sentence id="S9"><coref min="pattern" id="C20">This staining pattern</coref> clearly differed from <coref ref="C20" type="PRON" id="C21">that</coref> of <coref ref="C10" type="IDENT" id="C22">classical HD</coref>, <coref ref="C22" type="RELAT" id="C23">whose</coref> cellular background was made up of CD3+/CD4+ T cells showing the BCL-6-/CD40L+ phenotype.</sentence>
+<sentence id="S10">These results further support <coref id="C24">the concept</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> <coref ref="C19" type="IDENT" id="C26">NLPHD</coref> is an histogenetically distinct, B-cell-derived subtype of <coref ref="C7" type="IDENT" id="C27">HD</coref> and suggest a role for <coref ref="C17" type="IDENT" id="C28">BCL-6</coref> in <coref ref="C26" type="IDENT" id="C29">its</coref> development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

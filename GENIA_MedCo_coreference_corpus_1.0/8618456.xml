@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8618456">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8618456</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A new variant translocation in <coref id="C1">acute promyelocytic leukaemia</coref>: molecular characterization and clinical correlation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Translocation t(15;17)(q22;q21)</coref> is an acquired clonal cytogenetic change present in almost all cases of <coref ref="C1" type="IDENT" id="C3">acute promelocytic leukemia (APL)</coref>.</sentence>
+<sentence id="S3">The molecular genetic basis of <coref ref="C2" type="IDENT" id="C4">the translocation</coref> supports <coref ref="C4" type="PRON" id="C5">its</coref> integral role in pathogenesis.</sentence>
+<sentence id="S4">We describe <coref min="patient" id="C6">a patient with <coref ref="C3" type="IDENT" id="C7">APL</coref></coref> in <coref ref="C6" type="RELAT" id="C8">whom</coref> the leukaemic clone was characterized by a true variant of <coref ref="C2" type="IDENT" id="C9">the classical t(15;17)</coref>.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C10">The patient</coref> <coref ref="C10" type="RELAT" id="C11">whose</coref> disease had numerous atypical clinical features, had t(11;17)(q13;121).</sentence>
+<sentence id="S6">The chromosome 17 breakpoint was localized to intron 2 of <coref id="C12">RARA</coref> by Southern blotting, and there was no evidence at the molecular level for rearrangement at PML locus.</sentence>
+<sentence id="S7">These data, along with previous reports of rare variant translocations in <coref ref="C7" type="IDENT" id="C13">APL</coref>, indicate that while dysregulation of <coref ref="C12" type="IDENT" id="C14">RARA</coref> by gene fusion may be essential for the APL phenotype, the particular fusion partner may determine clinicopathological aspects, including presentation, response to treatment with all-trans retinoic acid (ATRA), and prognosis.</sentence>
+<sentence id="S8">This heterogeneity suggests that the variant fusion partners of <coref ref="C14" type="IDENT" id="C15">RARA</coref> in <coref ref="C13" type="IDENT" id="C16">APL</coref> encode <coref id="C17"><coref min="factors" id="C18">factors</coref> with <coref id="C19">properties</coref> both common to and distinct from <coref ref="C19" type="PRON" id="C20">those</coref> of PML</coref>.</sentence>
+<sentence id="S9">Investigation of <coref ref="C18" type="IDENT" id="C21">these factors</coref> promises to shed light on the complex development pathways involved in the regulation of haematopoiesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

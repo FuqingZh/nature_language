@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1836958">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1836958</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">TCF-1</coref>, <coref ref="C1" min="transcription factor" type="APPOS" id="C2">a T cell-specific transcription factor of the <coref id="C3">HMG box</coref> family</coref>, interacts with sequence motifs in <coref min="enhancers" id="C4">the TCR beta and <coref min="enhancers" id="C5">TCR delta enhancers</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have recently identified and cloned <coref ref="C1" type="IDENT" id="C6">TCF-1</coref>, <coref ref="C6" min="transcription factor" type="APPOS" id="C7">a T cell-specific transcription factor with specificity for the AACAAAG motif in the CD3 epsilon enhancer and for the TTCAAAG motif in the TCR alpha enhancer</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C8">TCF-1</coref> belongs to <coref min="transcription-regulating proteins" id="C9">the family of transcription-regulating proteins</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> share a region of homology termed the <coref ref="C3" type="IDENT" id="C11">HMG-box</coref>.</sentence>
+<sentence id="S4">Here, we show by gel retardation analysis that <coref ref="C8" type="IDENT" id="C12">TCF-1</coref> specifically recognizes <coref min="element" id="C13">the T beta 5 element of <coref ref="C4" min="enhancer" type="OTHER" id="C14">the TCR beta enhancer</coref> and the T delta 7 element of <coref ref="C5" min="enhancer" type="IDENT" id="C15">the TCR delta enhancer</coref></coref>.</sentence>
+<sentence id="S5">Comparison of the sequences of <coref ref="C13" type="IDENT" id="C16">all elements</coref> recognized by <coref ref="C12" type="IDENT" id="C17">TCF-1</coref> defines a consensus motif A/T A/T C A A/G A G.</sentence>
+<sentence id="S6">These observations imply that <coref ref="C17" type="IDENT" id="C18">TCF-1</coref> is involved in the control of several T cell-specific genes and might thus play an important role in the establishment and maintenance of the mature T cell phenotype.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

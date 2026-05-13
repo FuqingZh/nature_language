@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10221250">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10221250</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Leukocyte populations, hormone receptors and apoptosis in eutopic and ectopic first trimester human pregnancies.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The implantation of trophoblast cells at extrauterine sites still results in decidualization.</sentence>
+<sentence id="S3">The objective of the present study was to compare decidualization at eutopic and ectopic implantation sites.</sentence>
+<sentence id="S4">Tissues from women undergoing elective termination of <coref min="pregnancy" id="C1">uterine pregnancy</coref> and from women with <coref min="pregnancy" id="C2">ectopic pregnancy</coref> were used to detect the presence of cells important for the maintenance of pregnancy, such as BCL-2+, CD56+, CD3+, CD8+ and CD68+ cells, and the presence of oestrogen (ER) and <coref min="receptors" id="C3">progesterone receptors (PR)</coref> by immunohistochemistry.</sentence>
+<sentence id="S5">In-situ detection of fragmented DNA was performed to identify apoptotic cells.</sentence>
+<sentence id="S6">The percentage of CD3+ cells among all immunocompetent cells in the tubal epithelium was 46.6% (39.9% of CD3+ were also CD8+); the other 53.4% were CD68+ cells.</sentence>
+<sentence id="S7">CD56+ cells were undetectable in ectopic decidua at the feto-maternal interface in ectopic tissue.</sentence>
+<sentence id="S8">In uterine decidua, we found 29.9% CD3+ cells (2.2% of CD3+ were CD8+), 51.6% CD56+ cells and 18.5% CD68+ cells.</sentence>
+<sentence id="S9">The ratio of BCL2+ to CD3+ cells in <coref ref="C2" min="pregnancy" type="IDENT" id="C4">ectopic pregnancy</coref> was 0.41.</sentence>
+<sentence id="S10">In <coref ref="C1" min="pregnancy" type="IDENT" id="C5">uterine pregnancy</coref>, the ratio of BCL-2 to CD3 was 0.44 and 0.39 for CD56.</sentence>
+<sentence id="S11">Tissues from both ectopic and uterine pregnancies were positive for <coref ref="C3" type="IDENT" id="C6">PR</coref>.</sentence>
+<sentence id="S12">Fewer apoptotic cell bodies were present in <coref ref="C4" min="pregnancy" type="IDENT" id="C7">ectopic pregnancy</coref>.</sentence>
+<sentence id="S13">The use of tissue obtained from <coref ref="C7" min="pregnancy" type="IDENT" id="C8">ectopic pregnancy</coref> may become an excellent model to identify the mechanism of trophoblast invasion in eutopic pregnancies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

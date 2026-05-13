@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7680653">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7680653</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cell type- and stage-specific expression of <coref min="ANTIGEN" id="C1">the CD20/B1 antigen</coref> correlates with the activity of a diverged octamer DNA motif present in <coref ref="C1" type="PRON" id="C2">its</coref> promoter.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="GENE" type="OTHER" id="C3">The CD20(B1) gene</coref> encodes a B cell-specific protein involved in the regulation of <coref id="C4">human B cell</coref> proliferation and differentiation.</sentence>
+<sentence id="S3">Studies with 5' deletion <coref min="CONSTRUCTS" id="C5"><coref id="C6">CD20</coref> promoter-CAT constructs</coref> have previously revealed two regions of the promoter between bases -186 and -280 and between bases -280 and -454 which contained positive regulatory elements.</sentence>
+<sentence id="S4">In this study we identified <coref min="SEQUENCE ELEMENT" id="C7"><coref min="SEQUENCE ELEMENT" id="C8">a sequence element present in the most proximal region located between bases -214 and -201</coref>, <coref ref="C8" type="APPOS" id="C9">TTCTTCTAATTAA</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> is important in the high constitutive expression of <coref ref="C6" type="IDENT" id="C11">CD20</coref> in <coref ref="C4" type="OTHER" id="C12">mature B cells</coref> and the induction of <coref ref="C11" type="IDENT" id="C13">CD20</coref> in <coref id="C14">pre-B cells</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C15">This sequence element</coref> was referred to as <coref ref="C15" type="IDENT" id="C16">the BAT box</coref> and <coref ref="C16" type="PRON" id="C17">its</coref> deletion significantly reduced the activity of <coref ref="C5" min="CONSTRUCT" type="OTHER" id="C18">a <coref ref="C13" type="IDENT" id="C19">CD20</coref> promoter-CAT construct</coref> in <coref ref="C4" type="IDENT" id="C20">B cells</coref>.</sentence>
+<sentence id="S6"><coref min="MOBILITY SHIFT ASSAYS" id="C21">Mobility shift assays with various mutant probes and <coref ref="C4" type="IDENT" id="C22">B cell</coref> nuclear extracts</coref> demonstrated that the core sequence TAAT was essential for binding to <coref ref="C21" type="IDENT" id="C23">this site</coref>.</sentence>
+<sentence id="S7">Cross competition experiments with <coref min="OCTAMER SEQUENCE" id="C24">an octamer sequence from the Ig heavy chain promoter</coref>, <coref ref="C16" type="IDENT" id="C25">the BAT box</coref>, and a TA-rich sequence present in the <coref id="C26">CD21</coref> promoter revealed that all three sequences bound the same nuclear proteins suggesting that <coref min="BINDING PROTEINS" id="C27"><coref ref="C25" type="IDENT" id="C28">the BAT box</coref> binding proteins</coref> were <coref id="C29">Oct-1 and <coref id="C30">Oct-2</coref></coref>.</sentence>
+<sentence id="S8">Southwestern blotting and UV cross-linking studies confirmed that <coref ref="C27" min="BINDING PROTEINS" type="IDENT" id="C31"><coref ref="C28" type="IDENT" id="C32">the BAT box</coref> binding proteins</coref> were <coref ref="C29" type="IDENT" id="C33">Oct-1 and <coref ref="C30" type="IDENT" id="C34">Oct-2</coref></coref>.</sentence>
+<sentence id="S9"><coref min="AFFINITY" id="C35">The affinity of <coref ref="C31" min="BINDING PROTEINS" type="IDENT" id="C36"><coref ref="C32" type="IDENT" id="C37">the BAT box</coref> binding proteins</coref> for <coref ref="C37" type="IDENT" id="C38">the BAT box</coref></coref> was approximately 25-fold less than for <coref ref="C24" type="OTHER" id="C39">the octamer sequence</coref> and <coref ref="C36" min="BINDING PROTEINS" type="IDENT" id="C40"><coref ref="C38" type="IDENT" id="C41">the BAT box</coref> binding proteins</coref> dissociated from <coref ref="C41" type="IDENT" id="C42">the BAT box</coref> 10-fold more rapidly than from <coref ref="C39" type="IDENT" id="C43">the octamer sequence</coref>.</sentence>
+<sentence id="S10">Despite <coref ref="C35" min="AFFINITY" type="IDENT" id="C44">this lower affinity</coref>, a trimer of <coref ref="C42" type="IDENT" id="C45">the BAT box</coref> sequence was as efficiently transactivated by an <coref ref="C34" type="IDENT" id="C46">Oct-2</coref> expression vector as was a trimer of <coref ref="C43" type="IDENT" id="C47">the octamer sequence</coref> in HeLa cells.</sentence>
+<sentence id="S11"><coref ref="C45" type="IDENT" id="C48">The BAT box</coref> and <coref ref="C46" type="IDENT" id="C49">Oct-2</coref> were also implicated in the induction of <coref ref="C19" type="IDENT" id="C50">CD20</coref> in <coref ref="C14" type="OTHER" id="C51">the pre-B cell line</coref>, <coref ref="C51" type="APPOS" id="C52">PB-697</coref>, via <coref id="C53">phorbol esters</coref>.</sentence>
+<sentence id="S12">The induction of <coref ref="C50" type="IDENT" id="C54">CD20</coref> mRNA was temporally associated with induction of <coref ref="C49" type="IDENT" id="C55">Oct-2</coref> mRNA and a BAT box-deleted CD20-CAT construct, in contrast to the wild type, was poorly induced by <coref ref="C53" type="IDENT" id="C56">phorbol esters</coref>.</sentence>
+<sentence id="S13">Together these results suggest that <coref ref="C40" min="BINDING PROTEINS" type="IDENT" id="C57"><coref ref="C48" type="IDENT" id="C58">the BAT box</coref> binding proteins</coref> are important in the <coref ref="C4" type="IDENT" id="C59">B cell</coref> specific expression of <coref ref="C54" type="IDENT" id="C60">CD20</coref> and perhaps <coref ref="C26" type="IDENT" id="C61">CD21</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8760309">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8760309</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="abnormalities" id="C4">Abnormalities of <coref id="C1"><coref min="genes" id="C20">p16</coref>, <coref id="C2">p15</coref> and <coref id="C3">CDK4</coref> genes</coref></coref> in recurrent malignant astrocytomas.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" min="abnormalities" type="IDENT" id="C5">Abnormalities in <coref ref="C20" min="genes" type="IDENT" id="C9">the <coref ref="C1" type="IDENT" id="C6">p16</coref>, <coref ref="C2" type="IDENT" id="C7">p15</coref> and <coref ref="C3" type="IDENT" id="C8">CDK4</coref> genes</coref></coref> <coref ref="C9" type="RELAT" id="C10">that</coref> regulate transition through the G1 phase of the cell cycle have been implicated in the malignant progression of astrocytomas.</sentence>
+<sentence id="S3">The results of the present study demonstrate that <coref ref="C5" min="dysfunction" type="IDENT" id="C12">dysfunction of <coref ref="C9" type="IDENT" id="C11">these genes</coref></coref> also occurs during recurrence of <coref id="C13">glial tumors</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> were highly malignant at first presentation.</sentence>
+<sentence id="S4">Analysis of <coref min="pairs" id="C15">10 matched pairs of high grade malignant astrocytomas</coref> and <coref ref="C15" type="PRON" id="C16">their</coref> subsequent recurrences identified <coref min="groups" id="C17">three distinct groups</coref>.</sentence>
+<sentence id="S5">The primary and recurrent tumors in <coref ref="C17" type="PART-WHOLE" id="C18">Group A</coref> did not show structural alterations in <coref ref="C9" type="IDENT" id="C19">the <coref ref="C6" type="IDENT" id="C21">p16</coref>, <coref ref="C7" type="IDENT" id="C22">p15</coref> or <coref ref="C8" type="IDENT" id="C23">CDK4</coref> genes</coref>, whereas homozygous codeletion of <coref ref="C21" type="IDENT" id="C24">p16</coref> and <coref ref="C22" type="IDENT" id="C25">p15</coref> was observed in both primary and recurrent tumors in <coref ref="C17" type="PART-WHOLE" id="C26">Group B</coref>.</sentence>
+<sentence id="S6"><coref min="tumors" id="C31">The primary tumors in <coref ref="C17" type="PART-WHOLE" id="C27">Group C</coref></coref> had a normal profile of <coref ref="C24" type="IDENT" id="C28">p16</coref>, <coref ref="C25" type="IDENT" id="C29">p15</coref> and <coref ref="C23" type="IDENT" id="C30">CDK4</coref> at presentation.</sentence>
+<sentence id="S7">Upon recurrence, however, <coref ref="C31" type="IDENT" id="C32">the tumors</coref> sustained either deletion of <coref ref="C28" type="IDENT" id="C33">p16</coref> alone or codeletion of both <coref ref="C33" type="IDENT" id="C34">p16</coref> and <coref ref="C29" type="IDENT" id="C35">p15</coref> or amplification of <coref ref="C30" type="IDENT" id="C36">CDK4</coref>.</sentence>
+<sentence id="S8">Analysis of the molecular differences between <coref min="astrocytomas/glioblastomas" id="C37">primary anaplastic astrocytomas/glioblastomas</coref> and <coref min="recurrences" id="C39"><coref ref="C37" type="PRON" id="C38">their</coref> subsequent recurrences</coref>, <coref ref="C39" type="RELAT" id="C40">which</coref> are clinically indistinguishable, may provide better therapeutic options for treatment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

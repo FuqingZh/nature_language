@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7683692">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7683692</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A mutation of <coref id="C1">the glucocorticoid receptor</coref> in <coref id="C2">primary cortisol resistance</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="abnormalities" id="C3">The precise molecular abnormalities</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> cause primary cortisol resistance have not been completely described.</sentence>
+<sentence id="S3">In <coref min="subject" id="C5">a subject with <coref ref="C2" type="IDENT" id="C6">primary cortisol resistance</coref></coref> we have observed <coref ref="C1" type="IDENT" id="C7">glucocorticoid receptors (hGR)</coref> with a decreased affinity for dexamethasone.</sentence>
+<sentence id="S4">We hypothesize that a mutation of the <coref ref="C7" type="IDENT" id="C8">hGR</coref> glucocorticoid-binding domain is the cause of cortisol resistance.</sentence>
+<sentence id="S5">Total RNA isolated from <coref ref="C5" type="IDENT" id="C9">the index subject's</coref> mononuclear leukocytes was used to produce <coref min="hgr cdnas" id="C10">first strand hGR cDNAs</coref>, and <coref ref="C10" min="hgr cdna" type="WHOLE-PART" id="C11">the entire hGR cDNA</coref> was amplified in segments and sequenced.</sentence>
+<sentence id="S6">At nucleotide 2,317 we identified <coref min="mutation" id="C12">a homozygous A for G point mutation</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> predicts an isoleucine (ATT) for valine (GTT) substitution at amino acid 729.</sentence>
+<sentence id="S7">When <coref id="C14">the wild-type hGR and <coref id="C15">hGR-Ile 729</coref></coref> were expressed in COS-1 cells and assayed for [3H]-Dexamethasone binding, the dissociation constants were 0.799 +/- 0.068 and 1.54 +/- 0.06 nM (mean +/- SEM) (P &lt; 0.01), respectively.</sentence>
+<sentence id="S8">When <coref ref="C14" type="IDENT" id="C16">the wild-type hGR and <coref ref="C15" type="IDENT" id="C17">hGR-Ile 729</coref></coref> were expressed in CV-1 cells that were cotransfected with the mouse mammary tumor virus long terminal repeat fused to <coref id="C18">the chloramphenicol acetyl transferase (CAT) gene</coref>, <coref ref="C17" type="IDENT" id="C19">the hGR-Ile 729</coref> conferred a fourfold decrease in apparent potency on dexamethasone stimulation of <coref ref="C18" type="IDENT" id="C20">CAT</coref> activity.</sentence>
+<sentence id="S9">The isoleucine for valine substitution at amino acid 729 impairs the function of <coref ref="C8" type="IDENT" id="C21">the hGR</coref> and is the likely cause of <coref ref="C6" type="IDENT" id="C22">primary cortisol resistance</coref> in <coref ref="C5" type="IDENT" id="C23">this subject</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

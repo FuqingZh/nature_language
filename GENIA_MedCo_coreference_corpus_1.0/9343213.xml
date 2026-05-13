@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9343213">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9343213</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Epstein-Barr virus EBNA3C</coref> represses <coref id="C2">Cp</coref>, <coref ref="C2" min="promoter" type="APPOS" id="C3">the major promoter for <coref min="expression" id="C4">EBNA expression</coref></coref>, but has no effect on <coref min="promoter" id="C5">the promoter of <coref id="C6">the cell gene CD21</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C7">EBNA3C</coref> is a potent repressor of transcription when bound to <coref id="C8">DNA</coref> as <coref min="fusion" id="C9">a fusion with the DNA binding domain (DBD) of GALA</coref>.</sentence>
+<sentence id="S3">A survey of promoters has revealed that the wild-type, unfused EBNA3C can specifically repress expression from reporter plasmids containing <coref ref="C2" min="promoter" type="IDENT" id="C10">the Epstein-Barr virus Cp latency-associated promoter</coref>.</sentence>
+<sentence id="S4">Repression of Cp activity required <coref min="acids" id="C11">amino acids 207 to 368</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> encompasses a region resembling a basic DBD adjacent to a leucine zipper DNA binding motif and <coref id="C13">a site</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> binds to <coref id="C15">the cellular factor CBF1/RBP-Jkappa</coref>.</sentence>
+<sentence id="S5">However, <coref ref="C11" min="acids" type="IDENT" id="C16">amino acids 207 to 368</coref> are dispensable when <coref ref="C7" type="IDENT" id="C17">the protein</coref> is bound to <coref ref="C8" type="IDENT" id="C18">DNA</coref> as <coref ref="C9" min="fusion" type="IDENT" id="C19">a fusion with the GAL4 DBD</coref>, thus implicating this region in DNA binding.</sentence>
+<sentence id="S6">Mutation of the CBF1/RBP-Jkappa binding site in <coref ref="C17" type="IDENT" id="C20">EBNA3C</coref> abrogated repression, strongly suggesting that <coref ref="C15" type="IDENT" id="C21">CBF1/RBP-Jkappa</coref> is necessary for targeting <coref ref="C20" min="protein" type="IDENT" id="C22">the viral protein</coref> to <coref ref="C10" type="IDENT" id="C23">Cp</coref>.</sentence>
+<sentence id="S7">Consistent with this result, mutation of the EBNA2 response element (a CBF1/RBP-Jkappa binding site) in <coref ref="C23" type="IDENT" id="C24">Cp</coref> also prevented significant repression.</sentence>
+<sentence id="S8">In addition, <coref min="acids" id="C25">amino acids 346 to 543</coref>, <coref ref="C25" type="RELAT" id="C26">which</coref> were previously defined as important for the repressor activity of the GAL4-EBNA3C fusion proteins, also appear to be necessary for the repression of <coref ref="C24" type="IDENT" id="C27">Cp</coref>.</sentence>
+<sentence id="S9">Since repression by these fusions was not observed in all cell types, it seems likely that <coref ref="C22" type="IDENT" id="C28">EBNA3C</coref> either depends on <coref id="C29">a corepressor</coref> <coref ref="C29" type="RELAT" id="C30">which</coref> may interact with <coref ref="C25" min="amino acids" type="IDENT" id="C31">amino acids 346 to 543</coref> or is modified in a cell-specific manner in order to repress.</sentence>
+<sentence id="S10">These data are consistent with <coref ref="C28" type="IDENT" id="C32">EBNA3C</coref> contributing to the regulation of <coref ref="C4" min="expression" type="IDENT" id="C33">EBNA expression</coref> in latently infected B cells through <coref ref="C21" type="IDENT" id="C34">CBF1/RBP-Jkappa</coref> and another factor, but this need not directly involve EBNA2.</sentence>
+<sentence id="S11">Finally, although it has been reported that <coref ref="C32" type="IDENT" id="C35">EBNA3C</coref> can upregulate <coref ref="C6" type="IDENT" id="C36">CD21</coref> in some B cells, we were unable to demonstrate any effect of <coref ref="C35" type="IDENT" id="C37">EBNA3C</coref> on <coref min="plasmids" id="C38">reporter plasmids</coref> <coref ref="C38" type="RELAT" id="C39">which</coref> contain <coref ref="C5" min="promoter" type="IDENT" id="C40">the CD21 promoter</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

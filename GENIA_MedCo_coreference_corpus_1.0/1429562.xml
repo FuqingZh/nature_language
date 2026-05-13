@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1429562">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1429562</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The regulation of <coref min="region" id="C1">the human <coref id="C2">tumor necrosis factor</coref> alpha promoter region</coref> in <coref min="cell lines" id="C3">macrophage, T cell, and B cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="region" type="IDENT" id="C4">The 1311-base pair human <coref ref="C2" type="IDENT" id="C5">tumor necrosis factor (TNF)</coref> alpha promoter region</coref> was fused to the luciferase (Luc) reporter gene and studied in a transient transfection system in <coref ref="C3" min="cell lines" type="IDENT" id="C6">three <coref ref="C5" type="IDENT" id="C7">TNF</coref> producing cell lines</coref>, <coref ref="C6" type="APPOS" id="C8">the U937 macrophage cell line, the MLA 144 T cell line, and the 729-6 B cell line</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="construct" type="IDENT" id="C9">This full length promoter construct</coref> can be induced by <coref id="C10">phorbol 13-myristate acetate (PMA)</coref> in each of <coref ref="C6" min="cell types" type="OTHER" id="C11">these cell types</coref>.</sentence>
+<sentence id="S4">Analysis of a series of 5'-truncations showed several peaks of <coref min="activity" id="C12">basal and <coref ref="C10" type="IDENT" id="C13">PMA</coref> induced activity</coref> suggesting the presence of several positive and negative regulatory elements.</sentence>
+<sentence id="S5">A <coref ref="C13" type="IDENT" id="C14">PMA</coref> responsive element was localized to <coref min="region" id="C15">a region between -95 and -36 bp relative to the transcription start site</coref>.</sentence>
+<sentence id="S6">Within <coref ref="C15" min="region" type="IDENT" id="C16">this region</coref>, <coref min="sequences" id="C17">single AP-2- and AP-1- like consensus sequences</coref> were noted.</sentence>
+<sentence id="S7"><coref ref="C17" min="sites" type="IDENT" id="C18">These AP-2 and AP-1 sites</coref> were each modified with a double point mutation.</sentence>
+<sentence id="S8">A modest (20-50%) reduction in <coref ref="C7" type="IDENT" id="C19">TNF</coref> promoter activity was observed with the AP-2 site mutation.</sentence>
+<sentence id="S9">However, mutation of the AP-1 site markedly diminished <coref ref="C12" min="activity" type="IDENT" id="C20">both the basal and PMA-activated promoter activity</coref>.</sentence>
+<sentence id="S10">Also co-transfections of the wild-type promoter construct with an AP-1/c-jun expression vector resulted in <coref ref="C20" min="activity" type="OTHER" id="C21">augmented basal and PMA-induced promoter activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

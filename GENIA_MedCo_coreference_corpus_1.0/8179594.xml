@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8179594">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8179594</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="effects" id="C1">Effects of <coref min="acid" id="C2">alpha-lipoic acid</coref> and <coref min="acid" id="C3">dihydrolipoic acid</coref> on <coref min="expression" id="C4">expression of proto-oncogene c-fos</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The transcription factor AP-1 is an important human mediator of the cellular response to serum, growth factors, and phorbol esters such as 12-O-tetradecanoyl-phorbol-13 acetate (TPA).</sentence>
+<sentence id="S3">The AP-1 complex consists of distinct protein heterodimers encoded by <coref id="C5">the proto-oncogene c-fos and c-jun mRNA</coref> <coref ref="C5" type="RELAT" id="C6">whose</coref> gene expression can be induced by <coref id="C7">TPA</coref>, cyclic AMP and growth factors.</sentence>
+<sentence id="S4">Recent findings suggest an involvement of <coref min="species" id="C8">reactive oxygen species</coref> in the pathway of <coref ref="C7" type="IDENT" id="C9">TPA</coref> and protein kinase C leading to expression of c-fos and c-jun mRNA.</sentence>
+<sentence id="S5">To investigate the role of <coref ref="C8" min="species" type="IDENT" id="C10">reactive oxygen species</coref> we studied <coref ref="C1" min="effects" type="IDENT" id="C11">the effects of <coref ref="C2" min="acid" type="IDENT" id="C12">alpha-lipoic acid</coref> and <coref ref="C3" min="acid" type="IDENT" id="C13">dihydrolipoic acid (natural thiol antioxidants)</coref> on <coref ref="C4" min="expression" type="IDENT" id="C14">the expression of c-fos mRNA</coref></coref> in <coref min="cells" id="C15">human Jurkat T cells</coref>.</sentence>
+<sentence id="S6">When <coref ref="C15" min="cells" type="IDENT" id="C16">cells</coref> were preincubated with <coref ref="C13" min="acid" type="IDENT" id="C17">dihydrolipoic acid</coref> (0.2 mM) <coref ref="C14" min="expression" type="IDENT" id="C18">the expression of c-fos mRNA</coref> was suppressed at 30 min after stimulation of <coref ref="C9" type="IDENT" id="C19">TPA</coref> (0.5 microM) whereas in the case of preincubation of <coref ref="C12" min="acid" type="IDENT" id="C20">alpha-lipoic acid</coref> (0.2 microM), <coref ref="C18" min="expression" type="IDENT" id="C21">the expression</coref> was enhanced at 30 min.</sentence>
+<sentence id="S7">These studies support <coref id="C22">the idea</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> superoxide anion radical plays a role in <coref ref="C18" min="expression" type="IDENT" id="C24">the expression of c-fos mRNA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

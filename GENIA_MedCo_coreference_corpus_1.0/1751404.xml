@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1751404">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1751404</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref min="members" id="C1">jun and fos gene family members</coref> in <coref min="differentiation" id="C2"><coref id="C3">12-O-tetradecanoylphorbol-13-acetate</coref> induced hemopoietic differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="differentiation" type="OTHER" id="C4">Terminal differentiation of the leukemic cell lines U-937 and HL-60 by <coref ref="C3" type="IDENT" id="C5">12-O-tetradecanoylphorbol-13-acetate</coref></coref> is accompanied by marked changes in <coref id="C6">gene expression</coref>.</sentence>
+<sentence id="S3">In this study, we demonstrate that <coref ref="C6" min="expression" type="OTHER" id="C7">the expression of <coref ref="C1" min="members" type="IDENT" id="C8">jun and fos gene family members</coref></coref> is induced with variable kinetics during <coref ref="C4" min="differentiation" type="OTHER" id="C9"><coref ref="C5" type="IDENT" id="C10">12-O-tetradecanoylphorbol-13-acetate</coref> induced differentiation</coref>, with <coref ref="C7" min="expression" type="OTHER" id="C11"><coref id="C12">c-jun</coref> expression</coref> best paralleling <coref ref="C9" type="OTHER" id="C13">differentiation</coref>.</sentence>
+<sentence id="S4">The generation of <coref min="complexes" id="C14"><coref id="C15">AP-1</coref> complexes</coref>, as measured by DNA binding activity, closely parallels <coref ref="C13" min="differentiation" type="OTHER" id="C16">morphological differentiation</coref>.</sentence>
+<sentence id="S5">Furthermore, the ability of <coref ref="C14" min="complexes" type="IDENT" id="C17">these complexes</coref> to regulate <coref ref="C6" type="OTHER" id="C18">gene expression</coref> is demonstrated by increased transcription from an <coref ref="C15" type="IDENT" id="C19">AP-1</coref> driven reporter construct and marked increases in <coref ref="C18" min="expression" type="OTHER" id="C20">the expression of endogenous <coref ref="C19" type="IDENT" id="C21">AP-1</coref> regulated genes</coref>.</sentence>
+<sentence id="S6">Differentiation assays using water soluble phorbol esters reveal that <coref ref="C13" type="IDENT" id="C22">differentiation</coref> becomes irreversible soon after <coref ref="C21" type="IDENT" id="C23">AP-1</coref> appears.</sentence>
+<sentence id="S7">This tight correlation between <coref ref="C11" min="expression" type="IDENT" id="C24"><coref ref="C12" type="IDENT" id="C25">c-jun</coref> expression</coref>, the generation of <coref ref="C23" type="IDENT" id="C26">AP-1</coref> activity, and <coref ref="C22" type="IDENT" id="C27">differentiation</coref> suggests a critical role for <coref ref="C25" min="gene" type="IDENT" id="C28">this gene</coref> and <coref ref="C17" min="complex" type="OTHER" id="C29">transcriptional complex</coref> during <coref ref="C27" min="process" type="IDENT" id="C30">this process</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

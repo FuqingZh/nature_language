@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8529108">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8529108</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="switching" id="C1">Hemoglobin switching</coref> in humans is accompanied by changes in the ratio of <coref min="factors" id="C2">the transcription factors</coref>, <coref ref="C2" type="APPOS" id="C3">GATA-1 and SP1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: Understanding the mechanism of developmental regulation of <coref ref="C1" min="switching" type="IDENT" id="C4">hemoglobin switching</coref> has scientific as well as clinical relevance because of the influence of fetal hemoglobin (HbF) production in adulthood on the clinical manifestation of thalassemia and sickle cell anemia.</sentence>
+<sentence id="S3">We have previously found that the normal developmental patterns of globin gene expression are recapitulated in an experimental system of <coref min="cultures" id="C5">primary cultures</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> support differentiation of erythroid progenitors.</sentence>
+<sentence id="S4">We further found that high activities of <coref ref="C2" min="activators" type="IDENT" id="C7">the transcriptional activators</coref>, <coref ref="C7" type="APPOS" id="C8">GATA-1 and SP1</coref>, are associated with normal adult erythroid differentiation.</sentence>
+<sentence id="S5">MATERIALS AND METHODS: In the present work, we have studied, <coref min="activities" id="C9">the activities of <coref ref="C7" type="IDENT" id="C10">GATA-1 and SP1</coref></coref> during differentiation of cultured erythroid progenitors derived from cord blood and from fetal livers, as well as from beta zero-thalassemia patients.</sentence>
+<sentence id="S6">RESULTS: The results showed high GATA-1 binding activity and very low SP1 activity in the fetal liver cultures.</sentence>
+<sentence id="S7"><coref min="pattern" id="C11">This pattern</coref> was in contrast to <coref min="cultures" id="C12">cultures derived from normal adult peripheral blood</coref>, in <coref ref="C12" type="RELAT" id="C13">which</coref> <coref ref="C9" min="activities" type="IDENT" id="C14">both GATA-1 and SP1 activities</coref> were high.</sentence>
+<sentence id="S8">Cord blood cultures showed an additive combination of "adult" and "fetal" patterns.</sentence>
+<sentence id="S9">The progenitors derived from a beta zero-thalassemia patient with high HbF production showed "<coref ref="C11" min="pattern" type="IDENT" id="C15">fetal" pattern</coref>.</sentence>
+<sentence id="S10">On the other hand, in cultures of 2 beta zero-thalassemia patients without high HbF, "adult" pattern was observed.</sentence>
+<sentence id="S11">CONCLUSIONS: In the present work, we show that <coref min="progenitors" id="C16">human fetal and adult erythroid progenitors</coref> are distinct in <coref ref="C16" min="progenitors" type="PRON" id="C17">their</coref> transcription factors, and that the commitment to fetal or adult program occurs at a very early differentiation stage.</sentence>
+<sentence id="S12">Our studies also demonstrate that under anemic stress, recruitment of fetal progenitors may occur in adulthood.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

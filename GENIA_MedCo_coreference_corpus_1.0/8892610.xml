@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8892610">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8892610</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Isolation and characterization of <coref id="C2">murine fra-1</coref>: induction mediated by <coref id="C4">CD40</coref> and <coref id="C6">surface Ig</coref> is protein kinase C dependent.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C1">The murine fra-1 gene</coref>, encoding Fos-related Ag 1, was isolated from a splenic cDNA library and sequenced.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C3">Murine fra-1</coref> was highly homologous to rat and human fra-1.</sentence>
+<sentence id="S4">Oligonucleotide primers based on the murine sequence were used to construct a quantitative reverse transcription-PCR assay for gene expression.</sentence>
+<sentence id="S5">B lymphocyte stimulation via <coref min="receptors" id="C8">both CD40 and surface Ig (sIg) receptors</coref> substantially induced fra-1 expression, and for <coref ref="C8" type="IDENT" id="C9">both receptors</coref>, induction was protein kinase C (PKC) dependent.</sentence>
+<sentence id="S6">This contrasts with <coref min="induction" id="C12">induction of c-fos by both <coref ref="C4" type="IDENT" id="C10">CD40</coref> and <coref ref="C6" type="IDENT" id="C11">sIg</coref></coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> is PKC independent and indicates that <coref ref="C10" type="IDENT" id="C14">CD40</coref> is capable of signaling through <coref id="C22">PKC</coref> or a closely related kinase.</sentence>
+<sentence id="S7">Induction of <coref ref="C3" type="IDENT" id="C15">fra-1</coref> following engagement of <coref ref="C14" type="IDENT" id="C16">CD40</coref> did not require protein synthesis, suggesting that the PKC-dependent linkage between <coref ref="C16" type="IDENT" id="C17">CD40</coref> and <coref ref="C15" type="IDENT" id="C18">fra-1</coref> is direct.</sentence>
+<sentence id="S8"><coref ref="C17" type="IDENT" id="C19">CD40-</coref>mediated fra-1 induction did require tyrosine kinase activity.</sentence>
+<sentence id="S9">These results demonstrate that <coref ref="C19" type="IDENT" id="C20">CD40</coref>, like <coref ref="C11" type="IDENT" id="C21">sIg</coref>, may employ <coref ref="C22" type="IDENT" id="C23">PKC</coref> in producing select outcomes, that individual B cell receptors may signal downstream events via both PKC-dependent and PKC-independent pathways, and that multiple signal transduction pathways may be used to activate the expression of closely related genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

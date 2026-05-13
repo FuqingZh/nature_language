@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10395652">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10395652</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signaling events induced by lipopolysaccharide-activated toll-like receptor 2.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Human Toll-like receptor 2 (TLR2)</coref> is <coref min="receptor" id="C2">a signaling receptor</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> responds to <coref id="C4">LPS</coref> and activates NF-kappaB.</sentence>
+<sentence id="S3">Here, we investigate further the events triggered by <coref ref="C1" type="IDENT" id="C5">TLR2</coref> in response to <coref ref="C4" type="IDENT" id="C6">LPS</coref>.</sentence>
+<sentence id="S4">We show that <coref ref="C5" type="IDENT" id="C7">TLR2</coref> associates with the high-affinity LPS binding protein membrane CD14 to serve as an LPS receptor complex, and that LPS treatment enhances the oligomerization of <coref ref="C7" type="IDENT" id="C8">TLR2</coref>.</sentence>
+<sentence id="S5">Concomitant with receptor oligomerization, <coref min="kinase" id="C9">the IL-1R-associated kinase (IRAK)</coref> is recruited to the TLR2 complex.</sentence>
+<sentence id="S6"><coref min="variants" id="C10">Intracellular deletion variants of <coref ref="C8" type="IDENT" id="C11">TLR2</coref> lacking C-terminal 13 or 141 aa</coref> fail to recruit <coref ref="C9" type="IDENT" id="C12">IRAK</coref>, which is consistent with the inability of <coref ref="C10" min="mutants" type="IDENT" id="C13">these mutants</coref> to transmit LPS cellular signaling.</sentence>
+<sentence id="S7">Moreover, both deletion mutants could still form complexes with wild-type TLR2 and act in a dominant-negative (DN) fashion to block TLR2-mediated signal transduction.</sentence>
+<sentence id="S8">DN constructs of myeloid differentiation protein, <coref ref="C12" type="IDENT" id="C14">IRAK</coref>, TNF receptor-associated factor 6, and NF-kappaB-inducing kinase, when coexpressed with <coref ref="C11" type="IDENT" id="C15">TLR2</coref>, abrogate TLR2-mediated NF-kappaB activation.</sentence>
+<sentence id="S9">These results reveal a conserved signaling pathway for <coref ref="C15" type="IDENT" id="C16">TLR2</coref> and IL-1Rs and suggest a molecular mechanism for the inhibition of <coref ref="C16" type="IDENT" id="C17">TLR2</coref> by DN variants.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10195428">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10195428</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The Epstein-Barr virus nuclear antigen 2 (EBNA2)</coref>, <coref ref="C1" min="protein" type="APPOS" id="C2">a protein required for B lymphocyte immortalization</coref>, induces the synthesis of type I interferon in <coref min="cell lines" id="C3">Burkitt's lymphoma cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Epstein-Barr virus nuclear antigen 2 (EBNA2)</coref>, <coref ref="C4" min="protein" type="APPOS" id="C5">a protein involved in cell transformation</coref>, interferes with the cellular response to type I interferons (IFN-alpha/beta).</sentence>
+<sentence id="S3">We investigated the function of conditionally expressed EBNA2 in the context of the IFN response in <coref ref="C3" min="cell lines" type="IDENT" id="C6">Burkitt's lymphoma cell lines</coref>.</sentence>
+<sentence id="S4">Expression of <coref ref="C4" type="IDENT" id="C7">EBNA2</coref> led to the transcriptional activation of <coref min="genes" id="C8">both endogenous or transfected IFN-stimulated genes (ISGs)</coref>, <coref ref="C8" min="genes" type="APPOS" id="C9"><coref id="C10">genes</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> contain within <coref ref="C8" type="PRON" id="C12">their</coref> promoters either the interferon-stimulated response element (ISRE) or the gamma interferon activation site (GAS)</coref>.</sentence>
+<sentence id="S5">In search of a molecular mechanism for the transcriptional induction of <coref ref="C9" type="IDENT" id="C13">ISGs</coref>, we observed an EBNA2-dependent synthesis of IFN-beta mRNA at low levels and the secretion of low amounts of IFN.</sentence>
+<sentence id="S6"><coref min="promoter" id="C14">A transfected IFN-beta promoter</coref> responded to EBNA2 activation, and a sequence closely resembling a RBP-Jkappa binding site was pinpointed as a potential target of EBNA2 activity.</sentence>
+<sentence id="S7">EBNA2-dependent transcriptional induction of <coref ref="C14" min="promoter" type="IDENT" id="C15">the IFN-beta promoter</coref> occurred in EBV-negative Burkitt's lymphoma cells, indicating that other EBV genes were not required for the induction of IFN-beta synthesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

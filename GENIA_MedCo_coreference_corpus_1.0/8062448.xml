@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8062448">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8062448</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Superantigens</coref> activate <coref min="expression" id="C2">HIV-1 gene expression in monocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Binding of <coref ref="C1" type="IDENT" id="C3">superantigens</coref> to <coref min="molecules" id="C4">MHC class II molecules</coref> results in transduction of biochemical signals leading to cellular activation and gene expression.</sentence>
+<sentence id="S3">We demonstrate that the staphylococcal superantigens toxic shock syndrome toxin-1 (TSST-1) and staphylococcal enterotoxin A (SEA) activate HIV-1-LTR-driven transcription of chloramphenicol acetyl transferase in <coref min="line" id="C5">the human monocytic cell line THP-1</coref>.</sentence>
+<sentence id="S4">Induction of HIV-1-LTR-driven transcription in <coref ref="C5" min="cells" type="IDENT" id="C6">THP-1 cells</coref> by <coref ref="C3" type="IDENT" id="C7">superantigens</coref> was associated with the induction of nuclear factor-kappa B DNA-binding activity.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C8">Superantigens</coref> also increased viral protein secretion from the granulocyte-macrophage colony-stimulating factor-pretreated chronically infected human monocytic cell line U1.</sentence>
+<sentence id="S6">Induction of <coref ref="C2" min="expression" type="IDENT" id="C9">HIV-1 gene expression in monocytic cells</coref> by <coref ref="C8" type="IDENT" id="C10">superantigens</coref> occurred via tumor necrosis factor-alpha-dependent and -independent mechanisms.</sentence>
+<sentence id="S7">Our results suggest that <coref ref="C10" type="IDENT" id="C11">superantigens</coref> and <coref ref="C4" min="ligands" type="IDENT" id="C12">other MHC class II ligands</coref> may activate <coref ref="C9" min="expression" type="IDENT" id="C13">HIV-1 gene expression in monocytes/macrophages</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8707445">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8707445</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activity" id="C1">Cytokine-modulating activity of <coref id="C2">tepoxalin</coref>, <coref ref="C2" min="antirheumatic" type="APPOS" id="C3">a new potential antirheumatic</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">Tepoxalin</coref> is a new dual cyclooxygenase/5-lipoxygenase anti-inflammatory compound currently under clinical investigation.</sentence>
+<sentence id="S3"><coref ref="C4" type="PRON" id="C5">It</coref> has been shown to possess anti-inflammatory activity in a variety of animal models and more recently to inhibit IL-2 induced signal transduction.</sentence>
+<sentence id="S4">The current study was conducted to evaluate <coref ref="C1" min="activity" type="IDENT" id="C6">the cytokine modulating activity of <coref ref="C4" type="IDENT" id="C7">tepoxalin</coref></coref> and the role of <coref id="C8">iron</coref> in these effects.</sentence>
+<sentence id="S5">In human peripheral blood mononuclear cells (PBMC) stimulated with OKT3/PMA, <coref ref="C7" type="IDENT" id="C9">tepoxalin</coref> inhibited lymphocyte proliferation with an IC50 of 6 microM.</sentence>
+<sentence id="S6">Additionally, <coref ref="C9" type="PRON" id="C10">it</coref> inhibited the production of <coref id="C11">LTB4 (IC50 = 0.5 microM)</coref> and the cytokines IL-2, IL-6 and TNF alpha (IC50 = 10-12 microM).</sentence>
+<sentence id="S7">Cytotoxicity was not demonstrated at these concentrations.</sentence>
+<sentence id="S8">Add-back experiments with either cytokines (IL-2 or IL-6), <coref ref="C11" type="IDENT" id="C12">LTB4</coref> or conditioned media failed to restore the proliferative response in the presence of <coref ref="C9" type="IDENT" id="C13">tepoxalin</coref>.</sentence>
+<sentence id="S9">However, the concurrent addition of <coref ref="C8" type="IDENT" id="C14">iron (in the form of ferrous or ferric chloride and other iron salts)</coref> reversed the inhibition of proliferation caused by <coref ref="C13" type="IDENT" id="C15">tepoxalin</coref>.</sentence>
+<sentence id="S10"><coref ref="C15" type="IDENT" id="C16">Tepoxalin</coref> also inhibits the activation of <coref id="C17">NF kappa B</coref>, <coref ref="C17" min="factor" type="APPOS" id="C18"><coref min="factor" id="C19">a transcription factor</coref> <coref ref="C19" type="RELAT" id="C20">which</coref> acts on several cytokine genes</coref>.</sentence>
+<sentence id="S11"><coref ref="C16" type="IDENT" id="C21">Tepoxalin</coref>'s effect on <coref ref="C17" type="IDENT" id="C22">NF kappa B</coref> is also reversed by the addition of <coref ref="C14" min="salts" type="IDENT" id="C23">iron salts</coref>.</sentence>
+<sentence id="S12">These data suggest that the action of <coref ref="C21" type="IDENT" id="C24">tepoxalin</coref> to inhibit proliferation in PBMC may be at least in part due to <coref ref="C24" type="PRON" id="C25">its</coref> ability to reduce the amount of available iron resulting in decreased activation of <coref ref="C22" type="IDENT" id="C26">NF kappa B</coref> and subsequent inhibition of cytokine production.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

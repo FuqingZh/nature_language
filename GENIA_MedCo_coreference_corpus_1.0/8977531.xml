@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8977531">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8977531</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref min="activation" id="C6">nuclear factor-kappa B activation</coref> in <coref min="ige synthesis" id="C9">IgE synthesis in <coref min="b cells" id="C7">human B cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Nuclear factor-kappa B (NF-kappa B)</coref> is <coref id="C2">a transcription factor</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> binds to the consensus DNA sequence in the cis-acting elements of various genes.</sentence>
+<sentence id="S3">Although <coref ref="C1" type="IDENT" id="C4">NF-kappa B</coref> activates the expression of many genes involved in immune and inflammatory responses, little is known about the role of <coref ref="C6" min="activation" type="IDENT" id="C5">NF-kappa B activation</coref> in the induction of <coref ref="C9" min="ige synthesis" type="IDENT" id="C10">IgE synthesis in <coref ref="C7" min="b cells" type="IDENT" id="C8">human B cells</coref></coref>.</sentence>
+<sentence id="S4">Therefore we first examined the participation of <coref ref="C4" type="IDENT" id="C11">NF-kappa B</coref> in germline C epsilon transcription in <coref min="b cell line" id="C12">a human Burkitt lymphoma B cell line</coref>, <coref ref="C12" type="APPOS" id="C13">DND39</coref>.</sentence>
+<sentence id="S5">Stimulation of <coref ref="C13" type="IDENT" id="C14">DND39 cells</coref> with <coref id="C23">IL-4</coref> or <coref min="antibody" id="C24">anti-CD40 monoclonal antibody (mAb)</coref> activated phosphatidylinositol 3-kinase and subsequently induced <coref min="expression" id="C16">nuclear expression of <coref ref="C11" type="IDENT" id="C15">NF-kappa B</coref></coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> was identified by electrophoretic mobility shift assays.</sentence>
+<sentence id="S6"><coref id="C18">n-Acetyl-L-cysteine (NAC)</coref>, <coref ref="C18" min="antioxidant" type="APPOS" id="C19">a potent antioxidant</coref>, blocked <coref ref="C5" min="activation" type="IDENT" id="C20">NF-kappa B activation</coref> caused by <coref ref="C23" type="IDENT" id="C25">IL-4</coref> and by <coref ref="C24" type="IDENT" id="C26">anti-CD40 mAb</coref>.</sentence>
+<sentence id="S7">Although inhibition of <coref ref="C25" type="IDENT" id="C27">IL-4-</coref>driven germline C epsilon transcription by <coref ref="C18" type="IDENT" id="C29">NAC</coref> was not sufficient, the agent remarkably diminished <coref ref="C26" type="IDENT" id="C28">anti-CD40 mAb-</coref>mediated up-regulation of germline C epsilon transcription.</sentence>
+<sentence id="S8">Second, we studied the effect of <coref ref="C29" type="IDENT" id="C30">NAC</coref> on <coref ref="C10" min="ige synthesis" type="IDENT" id="C34">IgE synthesis in <coref ref="C8" min="b cells" type="IDENT" id="C31">human normal B cells</coref></coref> costimulated with <coref ref="C25" type="IDENT" id="C32">IL-4</coref> and <coref ref="C26" type="IDENT" id="C33">anti-CD40 mAb</coref>.</sentence>
+<sentence id="S9"><coref ref="C30" type="IDENT" id="C35">NAC</coref> was effective in inhibiting mature C epsilon transcription and IgE synthesis in the T cell-independent culture system.</sentence>
+<sentence id="S10">However, <coref ref="C35" type="IDENT" id="C36">NAC</coref> did not significantly affect the spontaneous production of IgE by atopic B cells.</sentence>
+<sentence id="S11">These results indicate that NF-kappa B activity is commonly inducible in <coref ref="C14" type="IDENT" id="C37">DND39 cells</coref> by <coref ref="C32" type="IDENT" id="C38">IL-4</coref> and <coref ref="C33" type="IDENT" id="C39">anti-CD40 mAb</coref> and suggest that NF-kappa B sensitive to <coref ref="C36" type="IDENT" id="C41">NAC</coref> may play a role in regulating <coref ref="C34" min="ige synthesis" type="IDENT" id="C43">IgE synthesis in <coref ref="C31" type="IDENT" id="C42">B cells</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

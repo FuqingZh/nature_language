@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8015553">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8015553</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nonpituitary human prolactin gene transcription is independent of <coref id="C1">Pit-1</coref> and differentially controlled in lymphocytes and in endometrial stroma.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="expression" id="C2">Expression of the human PRL (hPRL) gene</coref> in extrapituitary sites such as the uterus (decidualized endometrial stroma and myometrium) and cells of the hematopoietic lineage is directed by <coref min="promoter" id="C3">an alternative promoter</coref> <coref ref="C3" type="RELAT" id="C4">which</coref> is located approximately 6 kilobases (kb) upstream of the pituitary-specific start site.</sentence>
+<sentence id="S3">In order to delineate the tissue-specific mechanisms governing the control of nonpituitary PRL gene expression, we have cloned and sequenced 3 kb 5'-flanking DNA of <coref min="promoter" id="C5">the upstream decidual/lymphoid (dPRL) promoter</coref>.</sentence>
+<sentence id="S4">Based on sequence homology we identified two binding motifs for <coref ref="C1" type="IDENT" id="C6">Pit-1</coref> and seven half-sites for glucocorticoid receptor/progesterone receptor (PR) binding.</sentence>
+<sentence id="S5">We focused our studies on the role of <coref ref="C6" type="IDENT" id="C7">Pit-1</coref> and of PR as potential transcriptional regulators, since <coref ref="C7" min="protein" type="IDENT" id="C8">the POU domain protein Pit-1</coref> is essential in the control of pituitary PRL expression, and progesterone induces <coref id="C9">decidual transformation of the endometrial stroma</coref>, <coref ref="C9" min="process" type="APPOS" id="C10">a <coref min="process" id="C11">differentiation process</coref> during <coref ref="C11" type="RELAT" id="C12">which</coref> the decidual PRL gene is activated</coref>.</sentence>
+<sentence id="S6">We demonstrate in <coref min="types" id="C13">a variety of cell types</coref>, including lymphocytes and endometrial stroma, <coref ref="C13" type="RELAT" id="C14">that</coref> <coref ref="C7" type="IDENT" id="C15">Pit-1</coref> is not involved in the regulation of <coref ref="C5" min="promoter" type="IDENT" id="C16">dPRL promoter</coref>/reporter gene constructs carrying <coref id="C17">3 kb 5'-flanking DNA</coref>.</sentence>
+<sentence id="S7">Our experiments also show that activated PR does not confer direct transcriptional control on <coref ref="C16" min="promoter" type="IDENT" id="C18">the dPRL promoter</coref>.</sentence>
+<sentence id="S8">When we compared the activity of the transfected dPRL promoter in PRL-secreting and nonsecreting lymphoid cells, we found that the 3 kb 5'-flanking region of <coref ref="C18" min="promoter" type="IDENT" id="C19">the dPRL promoter</coref> did not contain elements restricting expression to only <coref id="C20">those lymphocytes</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> produce PRL but allowed expression of fusion reporter genes irrespective of the status of the endogenous PRL gene.</sentence>
+<sentence id="S9">This was in sharp contrast to <coref min="cells" id="C22">endometrial cells</coref> <coref ref="C22" type="RELAT" id="C23">where</coref> <coref ref="C17" type="IDENT" id="C24">3 kb 5'-flanking DNA</coref> conferred strong transcriptional activation on <coref ref="C19" min="promoter" type="IDENT" id="C25">the dPRL promoter</coref> in decidualized endometrial stromal cells actively secreting PRL, but did not allow transcription in <coref id="C26">undifferentiated non-PRL-secreting endometrial stromal cells</coref>.</sentence>
+<sentence id="S10">Activation of the dPRL promoter construct in <coref ref="C26" min="cells" type="IDENT" id="C27">these undifferentiated cells</coref> could however be induced by the addition of cAMP, in the absence of progesterone, suggesting that a signal transduced through the cAMP signaling pathway is a primary inducer of <coref ref="C2" min="expression" type="IDENT" id="C28">decidual PRL gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

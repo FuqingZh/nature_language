@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8307982">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8307982</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">G(Anh)MTetra</coref>, <coref ref="C1" min="product" type="APPOS" id="C2">a natural bacterial cell wall breakdown product</coref>, induces <coref min="expression" id="C3"><coref id="C4">interleukin-1 beta</coref> and interleukin-6 expression in human monocytes</coref>.</sentence>
+<sentence id="S2">A study of the molecular mechanisms involved in inflammatory cytokine expression [published erratum appears in J Biol Chem 1994 Jun 17;269(24):16983]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">It is believed that induction of <coref id="C5">cytokine expression</coref> by bacterial cell wall components plays a role in the development and course of <coref id="C6">sepsis</coref>.</sentence>
+<sentence id="S4">However, most attention has been focused on <coref id="C7">lipopolysaccharide (LPS)</coref>.</sentence>
+<sentence id="S5">We studied the ability of <coref ref="C1" type="IDENT" id="C8">N-acetylglucosaminyl-1,6-anhydro-N-acetylmuramyl-L-alanyl-D- isoglutamyl-m-diaminopimelyl-D-alanine (G(Anh)MTetra)</coref>, <coref ref="C8" min="product" type="APPOS" id="C9">a naturally occurring breakdown product of peptidoglycan</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> is produced by soluble lytic transglycosylase of Escherichia coli, to induce <coref ref="C5" min="cytokine expression" type="IDENT" id="C11">cytokine expression in human monocytes</coref>.</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C12">G(Anh)MTetra</coref> was found to strongly induce <coref ref="C4" type="IDENT" id="C13">interleukin (IL)-1 beta</coref> and IL-6 mRNA expression after 2 h and <coref ref="C13" type="IDENT" id="C14">IL-1 beta</coref> and IL-6 protein secretion after 48 h of activation.</sentence>
+<sentence id="S7">The increase in mRNA accumulation was at least partly due to an increase in the transcription rates of the respective genes and was accompanied by a strong induction of nuclear factor-kappa B and activator protein-1 transcription factor expression.</sentence>
+<sentence id="S8">Experiments using inhibitors of protein kinase C, protein kinase A, and tyrosine kinase-dependent pathways revealed that <coref ref="C12" type="IDENT" id="C15"><coref min="expression" id="C16">G(Anh)MTetra-</coref>induced IL-1 beta and IL-6 mRNA expression</coref> involves activation of an H7-inhibitable pathway.</sentence>
+<sentence id="S9">By using the protein synthesis inhibitor cycloheximide, it was shown that <coref ref="C15" type="IDENT" id="C17"><coref ref="C16" min="expression" type="PART-WHOLE" id="C18">G(Anh)MTetra-</coref>induced IL-6 mRNA expression</coref> depends on the synthesis of new protein, whereas <coref ref="C17" type="IDENT" id="C19">G(Anh)MTetra-</coref>induced IL-1 beta mRNA accumulation does not.</sentence>
+<sentence id="S10">When <coref id="C20">responses</coref> to <coref ref="C19" type="IDENT" id="C21">G(Anh)MTetra</coref> were compared with <coref ref="C20" type="PRON" id="C22">those</coref> to <coref ref="C7" type="IDENT" id="C23">LPS</coref> and <coref id="C24">muramyldipeptide (MDP)</coref>, it was found that <coref min="response" id="C25">the optimal response</coref> to G(Anh)MTetra induction was similar to <coref ref="C25" type="PRON" id="C26">that</coref> of <coref ref="C23" type="IDENT" id="C27">LPS</coref> but significantly higher than the response to <coref ref="C24" type="IDENT" id="C28">MDP</coref>.</sentence>
+<sentence id="S11">Furthermore, <coref ref="C16" min="expression" type="OTHER" id="C29">maximal <coref ref="C21" type="IDENT" id="C30">G(Anh)MTetra-</coref>induced IL-1 beta and IL-6 mRNA expression</coref> could be enhanced by co-stimulation with <coref ref="C27" type="IDENT" id="C31">LPS</coref> or <coref ref="C28" type="IDENT" id="C32">MDP</coref>, suggesting that different receptors and/or transduction pathways were involved.</sentence>
+<sentence id="S12">These results indicate that <coref ref="C21" type="IDENT" id="C33">G(Anh)MTetra</coref> induces <coref ref="C13" type="IDENT" id="C34"><coref ref="C3" min="expression" type="IDENT" id="C35">IL-1 beta</coref> and IL-6 expression in human monocytes</coref> suggesting a possible role for <coref ref="C33" type="IDENT" id="C36">G(Anh)MTetra</coref> in the release of cytokines during <coref ref="C6" type="IDENT" id="C37">sepsis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

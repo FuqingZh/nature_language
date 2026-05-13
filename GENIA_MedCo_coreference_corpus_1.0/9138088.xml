@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9138088">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9138088</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of TPA, bryostatin 1, and retinoic acid on PO-B, AP-1, and AP-2 DNA binding during <coref min="differentiation" id="C1">HL-60 differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">PO-B</coref> was originally characterized as a transcriptional regulatory factor of the pro-opiomelanocortin (POMC) gene; however, it has become increasingly clear that <coref ref="C2" min="protein" type="IDENT" id="C3">this protein</coref> may be active in tissues outside the pituitary, since <coref ref="C3" type="PRON" id="C4">it</coref> is present in diverse cell types, including differentiated HL-60 promyelocytic leukemia cells.</sentence>
+<sentence id="S3">We previously showed that <coref min="binding" id="C5">PO-B DNA-binding</coref> is progressively induced during <coref min="differentiation" id="C6">differentiation of <coref min="cells" id="C7">promyelomonocytic leukemic HL-60 cells</coref> to the macrophage-like lineage</coref> (with phorbol esters).</sentence>
+<sentence id="S4">We now report that <coref ref="C5" min="binding" type="IDENT" id="C8">PO-B DNA-binding</coref> in <coref ref="C7" min="cells" type="IDENT" id="C9">HL-60 cells</coref> is similarly induced during <coref min="differentiation" id="C10">differentiation to the granulocytic lineage</coref> (with either retinoic acid or dimethylsulfoxide).</sentence>
+<sentence id="S5">Either a genetic or pharmacologic blockade of <coref ref="C1" min="differentiation" type="IDENT" id="C11">HL-60 differentiation</coref> prohibited these inductive effects.</sentence>
+<sentence id="S6">These studies have prompted our interest in the dynamics of other transcription factor changes during <coref ref="C11" min="differentiation" type="IDENT" id="C12">HL-60 differentiation</coref>.</sentence>
+<sentence id="S7">Of these, we observed that <coref id="C13">another transcription factor (AP-1)</coref> is also robustly induced at the DNA-binding level during <coref ref="C6" min="differentiation" type="IDENT" id="C14">macrophage-like HL-60 differentiation</coref>, but not during <coref ref="C10" min="differentiation" type="IDENT" id="C15">granulocytic differentiation</coref>.</sentence>
+<sentence id="S8">Conversely, the DNA-binding of the transcription factor AP-2 was slightly reduced by TPA-induced HL-60 differentiation but unchanged during <coref ref="C15" min="differentiation" type="IDENT" id="C16">granulocyte differentiation</coref>.</sentence>
+<sentence id="S9">From these data, we conclude that the induction of <coref ref="C8" min="binding" type="IDENT" id="C17">PO-B DNA binding</coref> is a general marker of HL-60 myelomonocytic differentiation, but that qualitative aspects of the induction of additional distinct transcription factors, such as <coref ref="C13" type="IDENT" id="C18">AP-1</coref>, may contribute to lineage-specific determinants of cell fate.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

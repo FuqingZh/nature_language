@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10233947">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10233947</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immortalization of CD4(+) and CD8(+) T lymphocytes by human T-cell leukemia virus type 1 Tax mutants expressed in a functional molecular clone.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The human T-cell leukemia virus type 1 (HTLV-1) transcriptional trans-activator Tax</coref> has been demonstrated to have transforming activity in multiple cell culture and transgenic-mouse models.</sentence>
+<sentence id="S3">In addition to activating transcription from the viral long terminal repeat (LTR) through the cyclic AMP response element binding protein/activating transcription factor (CREB/ATF) family of transcription factors, <coref ref="C1" type="IDENT" id="C2">Tax</coref> activates the expression of multiple cellular promoters through the NF-kappaB pathway of transcriptional activation.</sentence>
+<sentence id="S4">The Tax mutants M22 and M47 have previously been demonstrated to selectively abrogate the ability of <coref ref="C2" type="IDENT" id="C3">Tax</coref> to activate transcription through the NF-kappaB or CREB/ATF pathway, respectively.</sentence>
+<sentence id="S5">These mutations were introduced in the tax gene of the ACH functional molecular clone of <coref id="C4">HTLV-1</coref>, and virus produced from the mutant ACH clones was examined for the ability to replicate and immortalize primary human lymphocytes.</sentence>
+<sentence id="S6">While virus derived from the clone containing the M47 mutation retained the ability to immortalize <coref min="lymphocytes" id="C5">T lymphocytes</coref>, the M22 mutant lost the ability to immortalize infected cells.</sentence>
+<sentence id="S7">These results indicate that activation of the CREB/ATF pathway by <coref ref="C3" type="IDENT" id="C6">Tax</coref> is dispensable for the immortalization of <coref ref="C5" min="cells" type="IDENT" id="C7">T cells</coref> by <coref ref="C4" type="IDENT" id="C8">HTLV-1</coref>, whereas activation of the NF-kappaB pathway may be critical.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

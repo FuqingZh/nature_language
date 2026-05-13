@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9882624">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9882624</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mildly oxidized low-density lipoproteins decrease early production of interleukin 2 and nuclear factor kappaB binding to <coref id="C1">DNA</coref> in <coref min="t-lymphocytes" id="C2">activated T-lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="t- lymphocytes" type="IDENT" id="C3">Activated T-lymphocytes</coref> are found early in <coref min="lesions" id="C4">atherosclerosis lesions</coref>, but little is known about <coref ref="C3" type="PRON" id="C5">their</coref> role.</sentence>
+<sentence id="S3"><coref id="C6">Oxidized low-density lipoproteins (oxLDLs)</coref> are considered to be involved in the pathogenesis of <coref ref="C4" type="IDENT" id="C7">the lesions</coref>, and we have previously demonstrated that <coref ref="C6" type="IDENT" id="C8">oxLDLs</coref> inhibit not only <coref min="expression" id="C9">interleukin (IL)-2-receptor expression</coref> on the surface of in vitro-activated T-lymphocytes but also <coref ref="C9" type="PRON" id="C10">their</coref> proliferation.</sentence>
+<sentence id="S4">We have now investigated the effect of <coref ref="C8" type="IDENT" id="C11">oxLDLs</coref> on blast differentiation, on IL-2 synthesis and on the activation of the nuclear factor kappaB (NF-kappaB) system in <coref ref="C3" min="lymphocytes" type="IDENT" id="C12">activated lymphocytes</coref>.</sentence>
+<sentence id="S5">Mildly oxLDLs (50 and 100 microgram/ml) decreased the number of lymphoblasts and the level of IL-2 concentration in the culture supernatants after activation of lymphocytes by phytohaemagglutinin and <coref id="C13">PMA+ionomycin</coref>.</sentence>
+<sentence id="S6">The inhibition of IL-2 production was observed in the CD3(+) T-lymphocyte cytoplasm as early as 4 h after activation by <coref ref="C13" type="IDENT" id="C14">PMA+ionomycin</coref>.</sentence>
+<sentence id="S7">The study of NF-kappaB showed that <coref ref="C11" type="IDENT" id="C15">oxLDLs</coref> led to a decrease of activation-induced p65/p50 NF-kappaB heterodimer binding to <coref ref="C1" type="IDENT" id="C16">DNA</coref>, whereas the presence of the constitutive nuclear form of p50 dimer was unchanged.</sentence>
+<sentence id="S8">This was correlated with an unchanged level of the active form of the cytosolic inhibitor protein IkappaB-alpha.</sentence>
+<sentence id="S9">Taken together, these observations suggest that the immunosuppressive effect of <coref ref="C15" type="IDENT" id="C17">oxLDLs</coref> might operate via a dysregulation of the T-lymphocyte activation mechanisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9804806">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9804806</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of IKK1 and IKK2 in lipopolysaccharide signaling in <coref min="cells" id="C1">human monocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Mononuclear phagocytes play a major role in immune and inflammatory responses.</sentence>
+<sentence id="S3"><coref id="C2">Bacterial lipopolysaccharide (LPS)</coref> induces <coref id="C3">monocytes</coref> to express a variety of genes by activating the NF-kappaB/Rel transcription factor family.</sentence>
+<sentence id="S4">Recently, we have reported that the tumor necrosis factor and interleukin 1 signaling pathways activate <coref min="kinases" type="IDENT" id="C4">two kinases</coref>, <coref ref="C4" type="APPOS" id="C5">IKK1 and <coref type="IDENT" id="C6">IKK2</coref></coref>.</sentence>
+<sentence id="S5">Phosphorylation of <coref min="inhibitors" id="C7">the IkappaB cytoplasmic inhibitors</coref>, <coref ref="C7" type="APPOS" id="C8">IkappaBalpha, IkappaBbeta, and IkappaBepsilon</coref>, by <coref ref="C4" min="kinases" type="IDENT" id="C9">these kinases</coref> triggers proteolytic degradation and the release of NF-kappaB/Rel proteins into the nucleus.</sentence>
+<sentence id="S6">At present, the role of the IKKs in LPS signaling has not been investigated.</sentence>
+<sentence id="S7">Here, we report that <coref ref="C2" type="IDENT" id="C10">LPS</coref> induces <coref min="activity" id="C11">IKK activity</coref> in <coref ref="C3" min="monocytes" type="IDENT" id="C12">human monocytes</coref> and THP-1 monocytic cells.</sentence>
+<sentence id="S8">The kinetics of activation of <coref ref="C11" min="activity" type="IDENT" id="C13">kinase activity</coref> in <coref ref="C1" min="cells" type="IDENT" id="C14">monocytic cells</coref> are relatively slow with <coref min="activity" id="C15">maximal activity observed at 60 min</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> coincides with the degradation of <coref ref="C7" type="IDENT" id="C17">IkappaBs</coref> and the nuclear translocation of NF-kappaB.</sentence>
+<sentence id="S9">In transfection experiments, overexpression of wild type IKK1, a dominant negative mutant IKK1 (K44M), or wild type IKK2 did not affect LPS-induced kappaB-dependent transcription in <coref ref="C14" min="cells" type="IDENT" id="C18">monocytic cells</coref>.</sentence>
+<sentence id="S10">In contrast, a dominant negative mutant of <coref ref="C6" type="IDENT" id="C19">IKK2</coref> inhibited LPS induction of kappaB-dependent transcription in a dose-dependent manner.</sentence>
+<sentence id="S11">These results indicate that LPS induction of kappaB-dependent gene expression in <coref ref="C18" min="cells" type="IDENT" id="C20">human monocytic cells</coref> requires activation of <coref ref="C19" type="IDENT" id="C21">IKK2</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

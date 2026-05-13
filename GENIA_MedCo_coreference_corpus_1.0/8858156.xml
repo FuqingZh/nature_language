@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8858156">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8858156</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="tafii 105" id="C1">Human TAFII 105</coref> is a cell type-specific TFIID subunit related to <coref type="IDENT" id="C5">hTAFII130</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We previously characterized Drosophila and <coref id="C2">human TAF subunits</coref> <coref ref="C2" min="subunits" type="RELAT" id="C3">that</coref> make up the core TFIID complex found in all cells.</sentence>
+<sentence id="S3">Here, we report that differentiated B cells contain a novel substoichiometric TAF of 105 kDa not found associated with TFIID isolated from other cell types.</sentence>
+<sentence id="S4">The cDNA encoding <coref ref="C1" type="IDENT" id="C4">hTAFII105</coref> reveals a highly conserved C-terminal domain shared by <coref ref="C5" type="IDENT" id="C6">hTAFII130</coref> and oTAFII110, while the N-terminal coactivator domain has diverged significantly.</sentence>
+<sentence id="S5">All cells tested express TAFII105 mRNA, but only <coref id="C8">B cells</coref> contain significant levels of protein associated with <coref id="C11">TFIID</coref>.</sentence>
+<sentence id="S6">Transient overexpression of <coref ref="C4" type="IDENT" id="C7">hTAFII105</coref> selectively squelches the transcription of some genes in <coref ref="C8" type="IDENT" id="C9">B cells</coref>.</sentence>
+<sentence id="S7">These properties suggest that <coref ref="C1" type="IDENT" id="C10">TAFII105</coref> is <coref min="subunit" id="C13">a cell type-specific subunit of <coref ref="C11" type="IDENT" id="C12">TFIID</coref></coref> <coref ref="C13" type="RELAT" id="C14">that</coref> may be responsible for mediating transcription by a subset of activators in <coref ref="C9" type="IDENT" id="C15">B cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

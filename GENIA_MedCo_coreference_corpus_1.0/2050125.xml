@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2050125">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2050125</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human erythroid <coref id="C2">5-aminolevulinate synthase</coref></coref>: promoter analysis and identification of an iron-responsive element in the mRNA.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">5-Aminolevulinate synthase (ALAS)</coref> catalyzes the first step of the heme biosynthetic pathway.</sentence>
+<sentence id="S3">cDNA clones for <coref min="isozyme" id="C4">the human erythroid <coref ref="C3" type="IDENT" id="C5">ALAS</coref> isozyme</coref> were isolated from a fetal liver library.</sentence>
+<sentence id="S4">It can be deduced that the erythroid <coref ref="C5" type="IDENT" id="C6">ALAS</coref> precursor protein has a molecular weight of 64.6 kd, and is similar in size to the previously isolated <coref id="C7">human housekeeping <coref ref="C6" type="IDENT" id="C8">ALAS</coref></coref> precursor of molecular weight 70.6 kd.</sentence>
+<sentence id="S5">The mature mitochondrial forms of <coref min="isozymes" id="C9">the erythroid and housekeeping <coref ref="C8" type="IDENT" id="C10">ALAS</coref> isozymes</coref> are predicted to have molecular weights of 59.5 kd and 64.6 kd, respectively.</sentence>
+<sentence id="S6"><coref ref="C9" min="isozymes" type="IDENT" id="C11">The two isozymes</coref> show little amino acid identity in their N-terminal signal sequences but have considerable sequence identity in the C-terminal two-thirds of <coref ref="C11" type="PRON" id="C12">their</coref> proteins.</sentence>
+<sentence id="S7">An analysis of the immediate promoter of <coref ref="C4" min="gene" type="IDENT" id="C13">the human erythroid <coref ref="C10" type="IDENT" id="C14">ALAS</coref> gene</coref> revealed several putative erythroid-specific cis-acting elements including both a GATA-1 and an NF-E2 binding site.</sentence>
+<sentence id="S8"><coref min="motif" id="C15">An iron-responsive element (IRE) motif</coref> has been identified in the 5'-untranslated region of <coref ref="C13" type="OTHER" id="C16">the human erythroid <coref ref="C14" type="IDENT" id="C17">ALAS</coref> mRNA</coref>, but is not present in <coref ref="C7" type="OTHER" id="C18">the housekeeping <coref ref="C17" type="IDENT" id="C19">ALAS</coref> mRNA</coref>.</sentence>
+<sentence id="S9">Gel retardation experiments established that <coref ref="C15" min="motif" type="IDENT" id="C20">this IRE motif</coref> formed a protein - RNA complex with cytosolic extracts from human K562 cells and this binding was strongly competed with <coref ref="C20" min="transcripts" type="OTHER" id="C21">IRE transcripts</coref> from ferritin or transferrin receptor mRNAs.</sentence>
+<sentence id="S10">A transcript of the <coref ref="C19" type="IDENT" id="C22">ALAS</coref> IRE, mutated in the conserved loop of the IRE, did not readily form this protein - RNA complex.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C20" min="motif" type="IDENT" id="C23">the IRE motif</coref> in <coref ref="C16" type="OTHER" id="C24">the <coref ref="C22" type="IDENT" id="C25">ALAS</coref> mRNA</coref> is functional and imply that translation of <coref ref="C24" type="IDENT" id="C26">the mRNA</coref> is controlled by cellular iron availability during erythropoiesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10359012">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10359012</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="differentiation" id="C1">Phorbol ester-induced mononuclear cell differentiation</coref> is blocked by <coref id="C2">the mitogen-activated protein kinase kinase (MEK) inhibitor PD98059</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The purpose of this study was to evaluate whether the mitogen-activated protein kinase (MAPK) signaling pathway contributes to <coref ref="C1" min="differentiation" type="IDENT" id="C3">12-O-tetradecanoylphorbol-13-acetate (TPA)-induced mononuclear differentiation in <coref min="cells" id="C4">the human myeloblastic leukemia ML-1 cells</coref></coref>.</sentence>
+<sentence id="S3">Upon TPA treatment, the activity of ERK1 and ERK2 rapidly increased, with maximal induction between 1 and 3 h, while ERK2 protein levels remained constant.</sentence>
+<sentence id="S4">The activity of JNK1 was also significantly induced, with JNK1 protein levels increasing moderately during exposure to TPA.</sentence>
+<sentence id="S5">Treatment of cells with <coref ref="C2" type="IDENT" id="C5">PD98059</coref>, <coref ref="C5" min="inhibitor" type="APPOS" id="C6">a specific inhibitor of mitogen-activated protein kinase kinase (MEK)</coref>, inhibited TPA-induced ERK2 activity.</sentence>
+<sentence id="S6">Furthermore, <coref ref="C5" type="IDENT" id="C7">PD98059</coref> completely blocked <coref ref="C3" min="differentiation" type="IDENT" id="C8">the TPA-induced differentiation of <coref ref="C4" min="cells" type="IDENT" id="C9">ML-1 cells</coref></coref>, as assessed by a number of features associated with mononuclear differentiation including changes in morphology, nonspecific esterase activity, phagocytic ability, NADPH oxidase activity, mitochondrial respiration, and c-jun mRNA inducibility.</sentence>
+<sentence id="S7">We conclude that activation of the MEK/ERK signaling pathway is necessary for <coref ref="C8" min="differentiation" type="IDENT" id="C10">TPA-induced mononuclear cell differentiation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

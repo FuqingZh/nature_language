@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2374935">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2374935</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[The inhibitory effect of hydrocortisone on <coref id="C1">the chemotactic migration of <coref id="C2">human leukocytes</coref></coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Random migration (RM) and <coref ref="C1" min="migration" type="IDENT" id="C4">chemotactic migration (ChtM)</coref> of <coref ref="C2" min="leukocytes" type="IDENT" id="C5">human leukocytes</coref></coref> to yeast activated serum were studied with the modified Boyden chamber method.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C6">Both RM and ChtM</coref> showed circadian rhythm.</sentence>
+<sentence id="S4"><coref ref="C5" min="leukocytes" type="IDENT" id="C7">Leukocytes</coref> migrated most rapidly at night.</sentence>
+<sentence id="S5">The difference between the peak (0:00) and trough values (8:00) of <coref ref="C6" type="IDENT" id="C8">RM and ChtM</coref> was significant statistically (P less than 0.01).</sentence>
+<sentence id="S6"><coref id="C9">ChtM</coref> was inhibited by <coref id="C10">hydrocortisone (F) of physiological concentration (10(-9)-10(-7) mol/L)</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> was dose-dependent and completely antagonized by <coref id="C12">the competitive antagonist</coref>, <coref ref="C12" type="APPOS" id="C13">RU38486</coref>.</sentence>
+<sentence id="S7"><coref id="C14">The inhibitory effect</coref> was much more evident with higher dose (more than 10(-5) mol/L) and <coref ref="C14" type="PRON" id="C15">it</coref> was also reversed by <coref ref="C13" type="IDENT" id="C16">RU38486</coref>, but only partially.</sentence>
+<sentence id="S8">It is suggested that <coref id="C17">glucocorticoids (GC)</coref> may be a physiological regulator of the activity of <coref ref="C7" type="IDENT" id="C18">leukocytes</coref> and <coref ref="C17" type="PRON" id="C19">its</coref> inhibitory action on <coref ref="C9" type="IDENT" id="C20">ChtM</coref> may be involved in antiinflammatory mechanisms of <coref ref="C17" type="IDENT" id="C21">GC</coref> of pharmacological doses.</sentence>
+<sentence id="S9">The action of physiological and pharmacological concentration of <coref ref="C21" type="IDENT" id="C22">GC</coref> may be mediated by low affinity specific binding sites of glucocorticoid receptors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

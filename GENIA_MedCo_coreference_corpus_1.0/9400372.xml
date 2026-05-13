@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9400372">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9400372</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular mechanisms of anoxia/reoxygenation-induced neutrophil adherence to cultured endothelial cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The objectives of this study were to (1) determine the time course of neutrophil adhesion to <coref min="monolayers" id="C1">monolayers of <coref id="C2">human umbilical vein endothelial cells (HUVECs)</coref></coref> <coref ref="C1" type="RELAT" id="C3">that</coref> were exposed to 60 minutes of anoxia followed by 30 to 600 minutes of <coref id="C4">reoxygenation</coref> and (2) define the mechanisms responsible for both the early (minutes) and late (hours) hyperadhesivity of postanoxic HUVECs to human neutrophils.</sentence>
+<sentence id="S3">The results clearly demonstrate that <coref id="C5">anoxia/reoxygenation (A/R)</coref> leads to a biphasic increase in neutrophil adhesion to <coref ref="C2" type="IDENT" id="C6">HUVECs</coref>, with peak responses occurring at <coref id="C7">30 minutes (phase 1) and 240 minutes (phase 2)</coref> after <coref ref="C4" type="IDENT" id="C8">reoxygenation</coref>.</sentence>
+<sentence id="S4">Oxypurinol and catalase inhibited phase-1 adhesion, suggesting a role for xanthine oxidase and H2O2.</sentence>
+<sentence id="S5">In comparison, platelet activating factor (PAF) contributed to <coref ref="C7" min="phases" type="IDENT" id="C9">both phases of neutrophil adhesion</coref>.</sentence>
+<sentence id="S6">Anti-intercellular adhesion molecule-1 (ICAM-1) and anti-P-selectin antibodies (monoclonal antibodies [mAbs]) attenuated phase-1 neutrophil adhesion, consistent with roles for constitutively expressed ICAM-1 and enhanced surface expression of preformed P-selectin.</sentence>
+<sentence id="S7">Phase-2 neutrophil adhesion was attenuated by <coref id="C10">an anti-E-selectin mAb</coref>, indicating a dominant role of <coref ref="C10" min="molecule" type="IDENT" id="C11">this adhesion molecule</coref> in the late phase response.</sentence>
+<sentence id="S8">Pretreatment with actinomycin D and cycloheximide or with competing ds-oligonucleotides containing the nuclear factor-kappa B or activator protein-1 cognate DNA sequences significantly attenuated phase-2 response, suggesting a role for de novo macromolecule synthesis.</sentence>
+<sentence id="S9">Surface expression of ICAM-1, P-selectin, and E-selectin on <coref ref="C6" type="IDENT" id="C12">HUVECs</coref> correlated with the phase-1 and -2 neutrophil adhesion responses.</sentence>
+<sentence id="S10">Collectively, these findings indicate that <coref ref="C5" type="IDENT" id="C13">A/R</coref> elicits <coref min="response" id="C14">a two-phase neutrophil-endothelial cell adhesion response</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> involves transcription-independent and transcription-dependent surface expression of different endothelial cell adhesion molecules.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10372271">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10372271</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Novel therapies for <coref min="disease" id="C1">inflammatory bowel disease</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Looking back at successes and failures in newer approaches to treating <coref ref="C1" type="IDENT" id="C2">IBD</coref>, it is tempting--although still difficult--to draw conclusions about pathogenesis.</sentence>
+<sentence id="S3">When <coref id="C3">a therapy</coref> proves effective, do <coref id="C4">clinicians</coref> truly know how <coref ref="C3" type="PRON" id="C5">it</coref> works?</sentence>
+<sentence id="S4">Even with a therapy as specific as anti-TNF antibody, it is not clear if the benefit is attributable to simple binding and clearance of TNF-alpha or to binding on the cell surface and subsequent deletion of the activated macrophage.</sentence>
+<sentence id="S5">When a drug appears to be less effective than <coref min="models" id="C6">preclinical models</coref> suggest, can failures in effectiveness from delivery or dosing be differentiated?</sentence>
+<sentence id="S6">The disappointing results of clinical trials with IL-10--so at odds with the prediction of benefit from animal models--bring into question the validity of <coref ref="C6" min="models" type="IDENT" id="C7">those models</coref> as well as the soundness of <coref min="design" id="C8">design of the clinical trials</coref> on <coref ref="C8" type="RELAT" id="C9">which</coref> efficacy of IL-10 is judged.</sentence>
+<sentence id="S7">The variability of response even to the most narrowly targeted agents suggests that these diseases are far more heterogeneous in <coref id="C10">humans</coref> than in <coref ref="C10" type="PRON" id="C11">their</coref> murine counterparts.</sentence>
+<sentence id="S8"><coref ref="C4" type="IDENT" id="C12">Clinicians</coref> are only just beginning to recognize subclinical markers of response, and it may soon be possible to predict response on the basis of genetic composition.</sentence>
+<sentence id="S9">For the moment, however, the field of pharmacogenetics is embryonic.</sentence>
+<sentence id="S10">Challenges in developing new therapeutic strategies include not only identifying novel agents, but also improving the definitions of clinical endpoints and defining efficacy at the biologic level.</sentence>
+<sentence id="S11">Only through considered evaluation of clinical evidence may <coref ref="C12" type="IDENT" id="C13">clinicians</coref> determine which therapies should remain novelties and which should become an accepted part of the armamentarium.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

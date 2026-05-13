@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7981444">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7981444</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Prevalence of aneuploidy, overexpressed ER, and overexpressed EGFR in random breast aspirates of women at high and low risk for <coref id="C1">breast cancer</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="biomarkers" id="C2">Breast tissue biomarkers</coref> <coref ref="C2" type="RELAT" id="C3">which</coref> accurately predict <coref min="development" id="C4">breast cancer development</coref> within a 10 year period in <coref min="women" id="C5">high risk women</coref> are needed but currently not available.</sentence>
+<sentence id="S3">We initiated this study to determine 1) the prevalence of one or more breast tissue abnormalities in <coref ref="C5" min="group" type="IDENT" id="C6">a group of women at high risk for <coref ref="C1" type="IDENT" id="C7">breast cancer</coref></coref>, and 2) if the prevalence of biomarker abnormalities is greater in high risk than in <coref min="women" id="C8">low risk women</coref>.</sentence>
+<sentence id="S4">Eligible high risk women were those with <coref min="relative" id="C9">a first degree relative with <coref ref="C7" type="IDENT" id="C10">breast cancer</coref>, prior breast cancer, or precancerous mastopathy</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" min="women" type="IDENT" id="C11">Low risk women</coref> were those without <coref ref="C9" type="PRON" id="C12">these</coref> or other major identifiable risk factors.</sentence>
+<sentence id="S6">Ductal cells were obtained via random fine needle aspirations and cytologically classified.</sentence>
+<sentence id="S7">Biomarkers included DNA ploidy, <coref id="C13">estrogen receptor (ER)</coref>, and <coref id="C14">epidermal growth factor receptor (EGFR)</coref>.</sentence>
+<sentence id="S8">The prevalence of DNA aneuploidy was 30%, overexpression of <coref ref="C13" type="IDENT" id="C15">ER</coref> 10%, and overexpression of <coref ref="C14" type="IDENT" id="C16">EGFR</coref> 35%, in <coref min="women" id="C17">the 206 high risk women</coref> <coref ref="C17" type="RELAT" id="C18">whose</coref> <coref min="gail risk" id="C19">median 10 year Gail risk (projected probability) of</coref> developing <coref ref="C10" type="IDENT" id="C20">breast cancer</coref> was 4.5%.</sentence>
+<sentence id="S9">The prevalence of aneuploidy and overexpressed EGFR was significantly higher in <coref ref="C17" min="women" type="IDENT" id="C21">the high risk women</coref> than in <coref min="controls" id="C22">the 25 low risk controls (p &lt; 0.002)</coref>, <coref ref="C22" type="RELAT" id="C23">whose</coref> <coref ref="C19" min="gail risk" type="IDENT" id="C24">median 10 year Gail risk</coref> was 0.7%.</sentence>
+<sentence id="S10">The difference in the prevalence of ER overexpression between high and low risk groups was not statistically significant (p = 0.095).</sentence>
+<sentence id="S11">This may be due to the low prevalence of overexpressed ER and the small number of controls.</sentence>
+<sentence id="S12">A significant difference was noted in the prevalence of <coref min="biomarkers" id="C25">one or more abnormal biomarkers</coref> between <coref ref="C21" type="IDENT" id="C26">the high risk</coref> and <coref ref="C22" min="women" type="IDENT" id="C27">low risk women</coref> (p &lt; 0.001).</sentence>
+<sentence id="S13">A large prospective trial is needed to determine if one or more of <coref ref="C25" type="IDENT" id="C28">these biomarkers</coref>, is predictive of <coref ref="C4" min="development" type="IDENT" id="C29">breast cancer development</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

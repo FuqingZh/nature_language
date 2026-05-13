@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9665460">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9665460</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Macrophages in human atheroma contain <coref id="C1">PPARgamma</coref>: differentiation-dependent peroxisomal proliferator-activated receptor gamma(PPARgamma) expression and reduction of <coref min="activity" id="C2">MMP-9 activity</coref> through PPARgamma activation in <coref min="phagocytes" id="C3">mononuclear phagocytes</coref> in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="phagocytes" type="IDENT" id="C4">Mononuclear phagocytes</coref> play an important role in <coref id="C5">atherosclerosis</coref> and <coref ref="C5" type="PRON" id="C6">its</coref> sequela plaque rupture in part by <coref ref="C4" type="PRON" id="C7">their</coref> secretion of matrix metalloproteinases (MMPs), including <coref id="C8">MMP-9</coref>.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C9">Peroxisomal proliferator-activated receptor gamma (PPARgamma)</coref>, <coref ref="C9" min="transcription factor" type="APPOS" id="C10">a transcription factor in the nuclear receptor superfamily</coref>, regulates gene expression in response to various activators, including <coref id="C11">15-deoxy-delta12,14-prostaglandin J2</coref> and <coref id="C12">the antidiabetic agent troglitazone</coref>.</sentence>
+<sentence id="S4">The role of <coref ref="C9" type="IDENT" id="C13">PPARgamma</coref> in human atherosclerosis is unexplored.</sentence>
+<sentence id="S5">We report here that monocytes/macrophages in <coref min="lesions" id="C14">human atherosclerotic lesions</coref> (n = 12) express immunostainable PPARgamma.</sentence>
+<sentence id="S6">Normal artery specimens (n = 6) reveal minimal immunoreactive PPARgamma.</sentence>
+<sentence id="S7">Human monocytes and monocyte-derived macrophages cultured for 6 days in 5% human serum expressed PPARgamma mRNA and protein by reverse transcription-polymerase chain reaction and <coref min="blotting" id="C15">Western blotting</coref>, respectively.</sentence>
+<sentence id="S8">In addition, PPARgamma mRNA expression in U937 cells increased during phorbol 12-myristate 13 acetate-induced differentiation.</sentence>
+<sentence id="S9">Stimulation of <coref ref="C13" type="IDENT" id="C16">PPARgamma</coref> with <coref ref="C12" type="IDENT" id="C17">troglitazone</coref> or <coref ref="C11" type="IDENT" id="C18">15-deoxy-delta12,14-prostaglandin J2</coref> in human monocyte-derived macrophages inhibited <coref ref="C2" min="activity" type="IDENT" id="C19">MMP-9 gelatinolytic activity</coref> in a concentration-dependent fashion as revealed by zymography.</sentence>
+<sentence id="S10">This inhibition correlates with decreased MMP-9 secretion as determined by <coref ref="C15" min="blotting" type="IDENT" id="C20">Western blotting</coref>.</sentence>
+<sentence id="S11">Thus, <coref ref="C16" type="IDENT" id="C21">PPARgamma</coref> is present in macrophages in <coref ref="C14" min="lesions" type="IDENT" id="C22">human atherosclerotic lesions</coref> and may regulate expression and activity of <coref ref="C8" type="IDENT" id="C23">MMP-9</coref>, <coref ref="C23" min="enzyme" type="APPOS" id="C24">an enzyme implicated in plaque rupture</coref>.</sentence>
+<sentence id="S12"><coref ref="C21" type="IDENT" id="C25">PPARgamma</coref> is likely to be an important regulator of monocyte/macrophage function with relevance for human atherosclerotic disease.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

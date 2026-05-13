@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1380242">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1380242</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">SRC-related proto-oncogenes and <coref id="C1">transcription factors</coref> in <coref min="T cells" id="C2">primary human T cells</coref>: modulation by <coref id="C3">cyclosporin A</coref> and <coref id="C4">FK506</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of <coref ref="C2" type="OTHER" id="C5">T lymphocytes</coref> induces transcription of genes encoding for lymphokines.</sentence>
+<sentence id="S3"><coref id="C6">Interleukin-2 (IL-2)</coref> gene expression is controlled transcriptionally by the cooperative activity of <coref ref="C1" min="factors" type="OTHER" id="C7">specific trans-activating factors</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> bind to <coref min="enhancer" id="C9">the IL-2 enhancer</coref>.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C10">Cyclosporin A (CsA)</coref> and <coref ref="C4" type="IDENT" id="C11">FK506</coref> inhibit the production of <coref ref="C6" type="IDENT" id="C12">IL-2</coref> in <coref ref="C5" type="IDENT" id="C13">T lymphocytes</coref> at the level of gene transcription.</sentence>
+<sentence id="S5"><coref min="member" id="C14">A member of the src gene family</coref>, <coref ref="C14" min="tyrosine kinase" type="APPOS" id="C15">the lymphocyte-specific protein tyrosine kinase</coref>, <coref ref="C15" type="APPOS" id="C16">p56lck</coref>, has been implicated in <coref min="production" id="C17">IL-2 production</coref>.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C18">CsA</coref> was found not to inhibit lck gene expression, nor the activity of the lck gene product.</sentence>
+<sentence id="S7">However, <coref ref="C18" type="IDENT" id="C19">CsA</coref> and <coref ref="C11" type="IDENT" id="C20">FK506</coref> inhibit the appearance of DNA binding activity of <coref ref="C7" type="OTHER" id="C21">factors</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> bind to the NF-AT and AP-1 sites in <coref ref="C9" min="enhancer" type="IDENT" id="C23">the IL-2 enhancer</coref>.</sentence>
+<sentence id="S8">Since the induction of NF-AT and AP-1 is induced by <coref min="stimuli" id="C24">the same stimuli</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> stimulate <coref ref="C17" min="production" type="IDENT" id="C26">IL-2 production</coref>, these results indicate that the immunosuppressant action of <coref ref="C19" type="IDENT" id="C27">CsA</coref> and <coref ref="C20" type="IDENT" id="C28">FK506</coref> is exerted at the level of <coref ref="C21" min="factors" type="OTHER" id="C29">these trans-activating factors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9111081">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9111081</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Human neutrophil elastase proteolytically activates <coref id="C1">the platelet integrin alphaIIbbeta3</coref> through cleavage of <coref min="terminus" id="C2">the carboxyl terminus of <coref id="C3">the alphaIIb subunit heavy chain</coref></coref>.</sentence>
+<sentence id="S2">Involvement in <coref min="potentiation" id="C4">the potentiation of platelet aggregation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref id="C5">Neutrophil elastase (NE)</coref> and <coref id="C6">cathepsin G</coref> are two serine proteinases released concomitantly by stimulated polymorphonuclear neutrophils.</sentence>
+<sentence id="S4">We previously demonstrated that while <coref ref="C5" type="IDENT" id="C7">NE</coref> by <coref ref="C7" type="PRON" id="C8">itself</coref> does not activate human platelets, <coref ref="C7" type="PRON" id="C9">it</coref> strongly enhances <coref min="aggregation" id="C10">the weak aggregation induced by <coref min="concentration" id="C11">a threshold concentration of <coref ref="C6" type="IDENT" id="C12">cathepsin G</coref> (threshold of cathepsin G) (</coref></coref>Renesto, P., and Chignard, M. (1993) Blood 82, 139-144).</sentence>
+<sentence id="S5">The aim of this study was to delineate the molecular mechanisms involved in this potentiation process.</sentence>
+<sentence id="S6">Two main pieces of data prompted us to focus on the activation of <coref ref="C1" min="receptor" type="IDENT" id="C13">the platelet fibrinogen receptor</coref>, <coref ref="C13" type="APPOS" id="C14">the alphaIIbbeta3 integrin</coref>.</sentence>
+<sentence id="S7">First, previous studies have shown <coref ref="C13" min="integrin" type="IDENT" id="C15">this integrin</coref> to be particularly prone to proteolytic regulation of <coref ref="C15" type="PRON" id="C16">its</coref> function.</sentence>
+<sentence id="S8">Second, we found that the potentiating activity of <coref ref="C7" type="IDENT" id="C17">NE</coref> on <coref ref="C10" min="aggregation" type="IDENT" id="C18">the threshold of <coref ref="C12" type="IDENT" id="C19">cathepsin G-</coref>induced platelet aggregation</coref> was strictly dependent on the presence of exogenous fibrinogen.</sentence>
+<sentence id="S9">Using flow cytometry analysis, <coref ref="C17" type="IDENT" id="C20">NE</coref> was shown to trigger a time-dependent binding of <coref id="C21">PAC-1 and AP-5</coref>, <coref ref="C21" min="antibodies" type="APPOS" id="C22">two monoclonal antibodies specific for the activated and ligand-occupied conformers of <coref ref="C15" type="IDENT" id="C23">alphaIIbbeta3</coref></coref>.</sentence>
+<sentence id="S10">Furthermore, the potentiated aggregation was shown to result from an increased capacity of platelets to bind fibrinogen.</sentence>
+<sentence id="S11">Indeed, the combination of <coref ref="C20" type="IDENT" id="C24">NE</coref> and <coref ref="C11" min="threshold" type="IDENT" id="C25">threshold of <coref ref="C19" type="IDENT" id="C26">cathepsin G</coref></coref> increased <coref min="binding" id="C27">the binding of <coref ref="C21" type="IDENT" id="C28">PAC-1</coref></coref> approximately 5.5-fold over basal values measured on nontreated platelets, whereas <coref ref="C27" min="binding" type="IDENT" id="C29">this binding</coref> raised only by approximately 3-fold in threshold of <coref ref="C26" type="IDENT" id="C30">cathepsin G-</coref>stimulated platelets (p &lt; 0.05).</sentence>
+<sentence id="S12">By contrast, <coref id="C31">phosphatidic acid accumulation, pleckstrin phosphorylation, and calcium mobilization</coref> produced by the combination of <coref ref="C24" type="IDENT" id="C32">NE</coref> and <coref ref="C25" min="threshold" type="IDENT" id="C33">threshold of <coref ref="C26" type="IDENT" id="C34">cathepsin G</coref></coref> were not significantly different from <coref ref="C31" type="PRON" id="C35">those</coref> measured with <coref ref="C33" min="threshold" type="IDENT" id="C36">threshold of <coref ref="C34" type="IDENT" id="C37">cathepsin G</coref></coref> alone (p &gt; 0.05), indicating that the phospholipase C/protein kinase C pathway is not involved in <coref ref="C4" min="potentiation" type="IDENT" id="C38">the potentiation of aggregation</coref>.</sentence>
+<sentence id="S13">The foregoing data, as well as the requirement of catalytically active NE to trigger alphaIIbbeta3 activation and potentiate <coref ref="C18" min="aggregation" type="IDENT" id="C39">threshold of <coref ref="C37" type="IDENT" id="C40">cathepsin G-</coref>initiated platelet aggregation</coref>, led us to examine whether the structure of <coref ref="C23" min="integrin" type="IDENT" id="C41">this integrin</coref> was affected by <coref ref="C32" type="IDENT" id="C42">NE</coref>.</sentence>
+<sentence id="S14">Immunoblot and flow cytometry analysis revealed a limited proteolysis of <coref ref="C2" min="terminus" type="IDENT" id="C43">the carboxyl terminus of <coref ref="C3" type="IDENT" id="C44">the alphaIIb subunit heavy chain (alphaIIbH)</coref></coref>, as judged by the disappearance of the epitope for the monoclonal antibody PMI-1.</sentence>
+<sentence id="S15">Mass spectrometry studies performed on a synthetic peptide mapping over the cleavage domain of <coref ref="C44" type="IDENT" id="C45">alphaIIbH</coref> predicted the site of proteolysis as located between Val837 and Asp838.</sentence>
+<sentence id="S16">Treatment by <coref ref="C42" type="IDENT" id="C46">NE</coref> of ATP-depleted platelets or Chinese hamster ovary cells expressing human recombinant alphaIIbbeta3 clearly established that activation of <coref ref="C41" type="IDENT" id="C47">the integrin</coref> was independent of signal transduction events and was concomitant with the proteolysis of <coref ref="C45" type="IDENT" id="C48">alphaIIbH</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

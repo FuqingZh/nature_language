@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8566951">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8566951</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Translocation breakpoints in three patients with <coref id="C1">campomelic dysplasia</coref> and <coref id="C2">autosomal sex reversal</coref> map more than 130 kb from <coref id="C3">SOX9</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Campomelic dysplasia (CMPD1)</coref> and <coref ref="C2" type="IDENT" id="C5">autosomal XY sex reversal (SRA1)</coref> are caused by mutations in <coref ref="C3" min="gene" type="IDENT" id="C6">the SRY-related gene SOX9 on <coref id="C7">17q</coref></coref>.</sentence>
+<sentence id="S3">Unexpectedly, <coref min="breakpoints" id="C8">the 17q breakpoints in four CMPD1 translocation cases previously analyzed by us and others</coref> map <coref id="C9">50 kb or more from <coref ref="C6" type="IDENT" id="C10">SOX9</coref></coref>.</sentence>
+<sentence id="S4">Here, we present clinical, cytogenetic, and molecular data from <coref min="patient" id="C11">a new CMPD1/SRA1 patient with t(6;17)(q14;q24)</coref>.</sentence>
+<sentence id="S5">Fluorescence in situ hybridization has shown that the 17q breakpoint in <coref ref="C11" type="IDENT" id="C12">this case</coref> maps to <coref ref="C9" type="IDENT" id="C13">the same region</coref> as <coref ref="C8" min="breakpoints" type="IDENT" id="C14">the breakpoints in the other translocation cases</coref>, at least 130 kb from <coref ref="C10" type="IDENT" id="C15">SOX9</coref>.</sentence>
+<sentence id="S6">Likewise, the breakpoints in two of the previously described cases also map more than 130 kb and, as shown by pulsed field gel electrophoresis analysis, at most 400 kb or 690 kb from <coref ref="C15" type="IDENT" id="C16">SOX9</coref>.</sentence>
+<sentence id="S7">By using a SOX9 coding sequence polymorphism, expression of both SOX9 alleles has been demonstrated by the reverse transcriptase polymerase chain reaction in lymphoblastoid cells from one of the translocation cases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

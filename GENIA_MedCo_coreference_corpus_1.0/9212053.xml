@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9212053">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9212053</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Increased expression of <coref id="C1">Gs(alpha)</coref> enhances activation of <coref min="cascade" id="C2">the adenylyl cyclase signal transduction cascade</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="expression" type="IDENT" id="C3">Expression of <coref ref="C1" type="IDENT" id="C4">the stimulatory G protein</coref>, <coref ref="C4" type="APPOS" id="C5">G(S)alpha</coref></coref>, can vary over a 3-fold range in <coref min="tissues" id="C6">human tissues</coref> and in rodent central nervous system.</sentence>
+<sentence id="S3">In fact, the offspring of alcoholics have higher levels of <coref ref="C3" min="expression" type="IDENT" id="C7">G(S)alpha expression</coref> in certain tissues compared with the offspring of nonalcoholics.</sentence>
+<sentence id="S4">The aim of this research was to test <coref id="C8">the hypothesis</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> a causal relationship exists between the level of <coref ref="C7" min="expression" type="IDENT" id="C10">expression of G(S)alpha</coref> and induction of <coref ref="C2" min="cascade" type="IDENT" id="C11">the adenylyl cyclase (AC) cascade</coref>.</sentence>
+<sentence id="S5">The methodology employed transient transfection of HEK 293 cells with a cDNA for the 52-kDa form of <coref ref="C4" type="IDENT" id="C12">G(S)alpha</coref> under regulation by inducible metallothionein promoters.</sentence>
+<sentence id="S6">Transfectants were exposed to <coref min="concentrations" id="C13">varying concentrations (0-125 microM) of zinc sulfate</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> produced a 3-fold range of membrane <coref ref="C10" min="expression" type="IDENT" id="C15">G(S)alpha expression</coref>.</sentence>
+<sentence id="S7">The range of <coref ref="C15" min="expression" type="IDENT" id="C16">G(S)alpha expression</coref> produced was found to mimic a physiologically relevant spectrum of <coref ref="C16" min="expression" type="IDENT" id="C17">G(S)alpha expression</coref> in membranes derived from <coref ref="C6" min="tissues" type="IDENT" id="C18">human tissues</coref> and rat brain.</sentence>
+<sentence id="S8">It was observed that <coref min="induction" id="C19">induction of <coref ref="C17" min="expression" type="IDENT" id="C20">G(S)alpha expression</coref></coref> increased constitutive as well as stimulated <coref min="accumulation" id="C21">cAMP accumulation</coref>.</sentence>
+<sentence id="S9">Moreover, <coref ref="C19" min="induction" type="IDENT" id="C22">induction of <coref ref="C20" min="expression" type="IDENT" id="C23">G(S)alpha expression</coref></coref> increased events distal to <coref ref="C21" min="accumulation" type="IDENT" id="C24">the accumulation of cAMP</coref> including the phosphorylation of the transcription factor, cAMP response element binding protein and transcriptional activation of <coref min="genes" id="C25">cAMP-dependent reporter genes</coref>.</sentence>
+<sentence id="S10">In summary, these studies show that the amount of <coref ref="C23" min="expression" type="IDENT" id="C26">G(S)alpha expression</coref> has a marked impact on the level of activity of <coref ref="C11" min="cascade" type="IDENT" id="C27">the AC cascade</coref> from the membrane through to the nucleus.</sentence>
+<sentence id="S11">It is hypothesized that individuals who differ in <coref ref="C26" min="expression" type="IDENT" id="C28">G(S)alpha expression</coref> may also differ in the expression of <coref ref="C25" min="genes" type="IDENT" id="C29">certain cAMP-dependent genes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

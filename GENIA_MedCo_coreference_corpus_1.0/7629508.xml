@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7629508">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7629508</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Functional roles of <coref id="C1">the transcription factor Oct-2A</coref> and <coref id="C2">the high mobility group protein I/Y</coref> in <coref min="expression" id="C3">HLA-DRA gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">The class II major histocompatibility complex gene HLA-DRA</coref> is expressed in B cells, activated T lymphocytes, and in antigen-presenting cells.</sentence>
+<sentence id="S3">In addition, <coref ref="C3" min="expression" type="IDENT" id="C5">HLA-DRA gene expression</coref> is inducible in a variety of cell types by interferon-gamma (IFN-gamma).</sentence>
+<sentence id="S4">Here we show that <coref ref="C1" type="IDENT" id="C6">the lymphoid-specific transcription factor Oct-2A</coref> plays a critical role in <coref ref="C5" min="expression" type="IDENT" id="C7">HLA-DRA gene expression</coref> in class II-positive B cell lines, and that <coref ref="C2" type="IDENT" id="C8">the high mobility group protein (HMG) I/Y</coref> binds to multiple sites within <coref min="promoter" id="C9">the DRA promoter</coref>, including the Oct-2A binding site.</sentence>
+<sentence id="S5">Coexpression of <coref ref="C8" type="IDENT" id="C10">HMG I/Y</coref> and <coref id="C11">Oct-2</coref> in cell lines lacking <coref ref="C11" type="IDENT" id="C12">Oct-2</coref> results in high levels of <coref ref="C7" min="expression" type="IDENT" id="C13">HLA-DRA gene expression</coref>, and in vitro DNA-binding studies reveal that <coref ref="C10" type="IDENT" id="C14">HMG I/Y</coref> stimulates Oct-2A binding to <coref ref="C9" min="promoter" type="IDENT" id="C15">the HLA-DRA promoter</coref>.</sentence>
+<sentence id="S6">Thus, <coref ref="C6" type="IDENT" id="C16">Oct-2A</coref> and <coref ref="C14" type="IDENT" id="C17">HMG I/Y</coref> may synergize to activate <coref min="expression" id="C18">HLA-DRA expression</coref> in B cells.</sentence>
+<sentence id="S7">By contrast, <coref ref="C16" type="IDENT" id="C19">Oct-2A</coref> is not involved in <coref min="induction" id="C20">the IFN-gamma induction of <coref ref="C4" min="gene" type="IDENT" id="C21">the HLA-DRA gene</coref></coref> in HeLa cells, but antisense HMG I/Y dramatically decreases the level of <coref ref="C20" type="IDENT" id="C22">induction</coref>.</sentence>
+<sentence id="S8">We conclude that distinct sets of transcription factors are involved in the two modes of <coref ref="C18" min="expression" type="IDENT" id="C23">HLA-DRA expression</coref>, and that <coref ref="C17" type="IDENT" id="C24">HMG I/Y may</coref> be important for B cell-specific expression, and is essential for <coref ref="C20" min="induction" type="IDENT" id="C25">IFN-gamma induction</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

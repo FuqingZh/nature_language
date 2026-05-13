@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7981603">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7981603</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Glucocorticoid-induced apoptosis</coref> of <coref id="C2">lymphoid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The induction of cell death in <coref ref="C2" min="cells" type="IDENT" id="C3">lymphoid cells</coref> by <coref id="C4">glucocorticoids</coref> is one of the earliest and most thoroughly studied models of <coref id="C5">apoptosis</coref>.</sentence>
+<sentence id="S3">Although <coref id="C6">the exact mechanism</coref> by <coref ref="C6" type="RELAT" id="C7">which</coref> <coref ref="C5" type="IDENT" id="C8">apoptosis</coref> occurs in <coref id="C9">lymphocytes</coref> is unknown many biochemical and molecular changes have been shown to occur in <coref ref="C9" type="IDENT" id="C10">these cells</coref> in response to <coref ref="C4" type="IDENT" id="C11">glucocorticoids</coref>.</sentence>
+<sentence id="S4">The role of chromatin degradation and endonucleases in <coref ref="C8" type="IDENT" id="C12">the apoptotic process</coref> has been closely studied, as well as the involvement of several oncogenes in glucocorticoid-induced cell lysis.</sentence>
+<sentence id="S5">In addition, the clinical importance of <coref ref="C1" min="apoptosis" type="IDENT" id="C13">glucocorticoid-induced apoptosis</coref> in the treatment of lymphoid neoplasms has recently received increased attention.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

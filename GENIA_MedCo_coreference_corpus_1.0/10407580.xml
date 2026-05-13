@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10407580">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10407580</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Clonality analysis of <coref id="C1"><coref id="C2">granulocytes</coref> and <coref min="lymphocytes" id="C3">T lymphocytes</coref></coref> in healthy females by the PCR-based HUMARA method.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Clonality analysis utilizing X-chromosome inactivation has been used in the study of various diseases, including hematological malignancies.</sentence>
+<sentence id="S3"><coref min="assay" id="C4">The human androgen receptor gene (HUMARA) assay</coref> is the newest of such methods, and the majority of the female population can be assessed by this relatively simple procedure.</sentence>
+<sentence id="S4">One problem in using these clonality analysis methods, however, is that there may be significant variation in <coref id="C5">Lyonization</coref> in blood cells in normal individuals.</sentence>
+<sentence id="S5">To determine the diversity in <coref min="patterns" id="C6">X-chromosome methylation patterns</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> reflect <coref ref="C5" type="IDENT" id="C8">Lyonization</coref>, assessed by <coref ref="C4" min="assay" type="IDENT" id="C9">the HUMARA assay</coref> in the supposedly normal population, we analyzed granulocytes and T cells from 97 relatively young (18- to 35-year-old) healthy female volunteers.</sentence>
+<sentence id="S6">We found that the methylation patterns in the two HUMARA alleles were distributed even more widely, both in <coref ref="C2" type="IDENT" id="C10">granuloctyes</coref> and in <coref ref="C3" min="cells" type="IDENT" id="C11">T cells</coref>, than previously reported with other methods.</sentence>
+<sentence id="S7">We also found that the deviation of methylation in <coref ref="C1" type="IDENT" id="C12"><coref ref="C10" type="IDENT" id="C13">granulocytes</coref> and <coref ref="C11" min="cells" type="IDENT" id="C14">T cells</coref></coref> was well correlated.</sentence>
+<sentence id="S8">Thus, we conclude that appropriate controls from the same individuals, such as <coref ref="C14" min="cells" type="IDENT" id="C15">T cells</coref> in the case of stem cell disorders, should always be employed to conclusively determine whether certain cells of hematopoietic origin are clonal.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

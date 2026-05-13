@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10049048">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10049048</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Clonality analysis of <coref min="anemia" id="C1">refractory anemia with ring sideroblasts</coref>: simultaneous study of clonality and cytochemistry of bone marrow progenitors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">X chromosome inactivation and polymorphism of <coref min="gene" id="C2">the human androgen receptor (HUMARA) gene</coref> has been applied for analyzing the clonality of blood cells.</sentence>
+<sentence id="S3">In the present study, the clonal relationship was investigated between <coref min="cells" id="C3">peripheral blood polymorphonuclear cells (PMNCs)</coref> and marrow progenitor cells and the origin of <coref min="sideroblasts" id="C4">ringed sideroblasts</coref> in <coref min="patients" id="C5">patients with <coref ref="C1" min="anemia" type="IDENT" id="C6">refractory anemia with ring sideroblasts (RARS)</coref></coref> by polymerase chain reaction (PCR) of <coref ref="C2" min="gene" type="IDENT" id="C7">HUMARA gene</coref>.</sentence>
+<sentence id="S4">The X-inactivation patterns of circulating PMNCs and T lymphocytes as well as <coref min="colonies" id="C8">individual granulocyte colonies grown in vitro from bone marrow cells</coref> were analyzed.</sentence>
+<sentence id="S5">The development of <coref ref="C4" min="sideroblasts" type="IDENT" id="C9">ringed sideroblasts</coref> in erythroid colonies by iron staining and <coref ref="C9" type="PRON" id="C10">their</coref> X-inactivation pattern were also examined.</sentence>
+<sentence id="S6"><coref ref="C5" min="patients" type="IDENT" id="C11">All three RARS patients</coref> showed monoclonal PMNCs.</sentence>
+<sentence id="S7">In <coref ref="C8" min="colonies" type="IDENT" id="C12">granulocyte colonies</coref>, however, two different X-inactivation patterns were observed in <coref ref="C11" min="patients" type="IDENT" id="C13">all patients</coref>, indicating that <coref min="cells" id="C14">non-clonal progenitor cells</coref> remained in the bone marrow.</sentence>
+<sentence id="S8">All erythroid colonies consisted of <coref ref="C9" min="sideroblasts" type="IDENT" id="C15">ringed sideroblasts</coref> exclusively showed one pattern dominant in those of <coref ref="C3" type="IDENT" id="C16">PMNCs</coref>.</sentence>
+<sentence id="S9">Our findings suggest that <coref ref="C14" min="cells" type="IDENT" id="C17">non-clonal progenitor cells</coref> persist in some RARS cases, that erythroid progenitors show mosaicism, and that <coref ref="C15" min="sideroblasts" type="IDENT" id="C18">ringed sideroblasts</coref> may be derived from an abnormal clone involved in the pathogenesis of <coref ref="C6" min="disease" type="IDENT" id="C19">this disease</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

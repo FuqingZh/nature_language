@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1670606">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1670606</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Activation of human CD4 T lymphocytes</coref>.</sentence>
+<sentence id="S2"><coref id="C2">Interaction of <coref id="C3">fibronectin</coref> with VLA-5 receptor</coref> on <coref id="C4">CD4 cells</coref> induces <coref id="C5">the AP-1 transcription factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C6">Fibronectin</coref> synergized with anti-CD3 antibody to promote CD4 cell proliferation in a serum-free culture system whereas no proliferation was observed when <coref ref="C4" min="cells" type="IDENT" id="C7">CD4 cells</coref> were cultured with <coref id="C8">anti-CD3 alone</coref> or <coref ref="C6" type="IDENT" id="C9">fibronectin</coref> alone.</sentence>
+<sentence id="S4">In addition, anti-CD29 (integrin beta 1) as well as anti-VLA-5 (human fibronectin receptor) antibodies blocked <coref ref="C1" min="activation" type="IDENT" id="C10">this CD4 cell activation</coref> in this system.</sentence>
+<sentence id="S5">Although <coref ref="C8" type="IDENT" id="C11">anti-CD3 alone</coref> or <coref ref="C9" type="IDENT" id="C12">fibronectin</coref> alone cannot induce <coref id="C13">IL-2 message</coref> by <coref ref="C7" min="cells" type="IDENT" id="C14">CD4 cells</coref>, the combination of <coref ref="C11" type="IDENT" id="C15">anti-CD3</coref> plus <coref ref="C12" type="IDENT" id="C16">fibronectin</coref> induced <coref ref="C13" min="message" type="IDENT" id="C17">IL-2 message</coref> by <coref ref="C14" min="cells" type="IDENT" id="C18">CD4 cells</coref>.</sentence>
+<sentence id="S6">In <coref id="C19">an analysis of the molecular mechanism</coref> <coref ref="C19" type="RELAT" id="C20">by which</coref> <coref ref="C17" type="IDENT" id="C21">IL-2 message</coref> was generated, we showed that <coref ref="C2" min="interaction" type="IDENT" id="C22">a fibronectin-VLA-5 fibronectin receptor interaction</coref> may contribute an independent signal distinct from the CD3 pathway of activation by the induction of <coref ref="C5" min="transcription factor" type="IDENT" id="C23">an AP-1 transcriptional factor</coref>.</sentence>
+<sentence id="S7">Thus <coref id="C24">the VLA-5 fibronectin receptor</coref> on <coref ref="C18" min="cells" type="IDENT" id="C25">CD4 cells</coref> can play a complementary role in CD3-TCR-mediated signal transduction through <coref ref="C24" type="PRON" id="C26">its</coref> interaction with <coref ref="C16" type="IDENT" id="C27">fibronectin</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1493333">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1493333</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">I kappa B/MAD-3</coref> masks <coref min="signal" id="C2">the nuclear localization signal of <coref id="C3">NF-kappa B p65</coref></coref> and requires the <coref id="C4">transactivation domain</coref> to inhibit <coref min="DNA binding" id="C5"><coref ref="C3" type="IDENT" id="C6">NF-kappa B p65</coref> DNA binding</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The active nuclear form of <coref min="complex" id="C7">the <coref id="C8">NF-kappa B transcription factor</coref> complex</coref> is composed of <coref min="subunits" id="C9">two DNA binding subunits</coref>, <coref ref="C9" type="APPOS" id="C10"><coref ref="C6" type="IDENT" id="C11">NF-kappa B p65</coref> and <coref id="C12">NF-kappa B p50</coref></coref>, both of <coref ref="C9" type="RELAT" id="C13">which</coref> share extensive N-terminal sequence homology with the v-rel oncogene product.</sentence>
+<sentence id="S3"><coref ref="C11" min="subunit" type="IDENT" id="C14">The NF-kappa B p65 subunit</coref> provides the transactivation activity in <coref ref="C7" min="complex" type="IDENT" id="C15">this complex</coref> and serves as an intracellular receptor for <coref min="inhibitor" id="C16">a cytoplasmic inhibitor of <coref ref="C8" type="IDENT" id="C17">NF-kappa B</coref></coref>, termed <coref ref="C16" type="IDENT" id="C18">I kappa B</coref>.</sentence>
+<sentence id="S4">In contrast, <coref ref="C12" type="IDENT" id="C19">NF-kappa B p50</coref> alone fails to stimulate kappa B-directed transcription, and based on prior in vitro studies, is not directly regulated by <coref ref="C18" type="IDENT" id="C20">I kappa B</coref>.</sentence>
+<sentence id="S5">To investigate the molecular basis for the critical regulatory interaction between <coref ref="C17" type="IDENT" id="C21">NF-kappa B</coref> and <coref ref="C1" type="IDENT" id="C22">I kappa B/MAD-3</coref>, <coref min="series" id="C23">a series of human <coref ref="C14" type="IDENT" id="C24">NF-kappa B p65</coref> mutants</coref> was identified that functionally segregated DNA binding, I kappa B-mediated inhibition, and I kappa B-induced nuclear exclusion of <coref ref="C21" min="transcription factor" type="IDENT" id="C25">this transcription factor</coref>.</sentence>
+<sentence id="S6">Results from in vivo expression studies performed with <coref ref="C23" min="mutants" type="IDENT" id="C26">these <coref ref="C24" type="IDENT" id="C27">NF-kappa B p65</coref> mutants</coref> revealed the following: 1) <coref ref="C22" type="IDENT" id="C28">I kappa B/MAD-3</coref> completely inhibits NF-kappa B p65-dependent transcriptional activation mediated through the human immunodeficiency virus type 1 kappa B enhancer in human T lymphocytes, 2) the binding of <coref ref="C28" type="IDENT" id="C29">I kappa B/MAD-3</coref> to <coref ref="C27" type="IDENT" id="C30">NF-kappa B p65</coref> is sufficient to retarget <coref ref="C30" type="IDENT" id="C31">NF-kappa B p65</coref> from <coref id="C32">the nucleus</coref> to <coref id="C33">the cytoplasm</coref>, 3) selective deletion of <coref ref="C2" min="signal" type="OTHER" id="C34">the functional nuclear localization signal present in the Rel homology domain of <coref ref="C31" type="IDENT" id="C35">NF-kappa B p65</coref></coref> disrupts <coref ref="C35" type="PRON" id="C36">its</coref> ability to engage <coref ref="C29" type="IDENT" id="C37">I kappa B/MAD-3</coref>, and 4) the unique C-terminus of <coref ref="C35" type="IDENT" id="C38">NF-kappa B p65</coref> attenuates <coref ref="C38" type="PRON" id="C39">its</coref> own nuclear localization and contains <coref id="C40">sequences</coref> <coref ref="C40" type="RELAT" id="C41">that</coref> are required for I kappa B-mediated inhibition of <coref ref="C5" min="activity" type="IDENT" id="C42"><coref ref="C38" type="IDENT" id="C43">NF-kappa B p65</coref> DNA binding activity</coref>.</sentence>
+<sentence id="S7">Together, these findings suggest that <coref ref="C34" min="signal" type="IDENT" id="C44">the nuclear localization signal</coref> and <coref ref="C4" min="transactivation domain" type="IDENT" id="C45">transactivation domain of <coref ref="C43" type="IDENT" id="C46">NF-kappa B p65</coref></coref> constitute <coref id="C47">a bipartite system</coref> <coref ref="C47" type="RELAT" id="C48">that</coref> is critically involved in the inhibitory function of <coref ref="C37" type="IDENT" id="C49">I kappa B/MAD-3</coref>.</sentence>
+<sentence id="S8">Unexpectedly, our in vivo studies also demonstrate that <coref ref="C49" type="IDENT" id="C50">I kappa B/MAD-3</coref> binds directly to <coref ref="C19" type="IDENT" id="C51">NF-kappa B p50</coref>.</sentence>
+<sentence id="S9"><coref min="interaction" id="C52">This interaction</coref> is functional as <coref ref="C52" type="PRON" id="C53">it</coref> leads to retargeting of <coref ref="C51" type="IDENT" id="C54">NF-kappa B p50</coref> from <coref ref="C32" type="IDENT" id="C55">the nucleus</coref> to <coref ref="C33" type="IDENT" id="C56">the cytoplasm</coref>.</sentence>
+<sentence id="S10">However, no loss of DNA binding activity is observed, presumably reflecting <coref min="domain" id="C57">the unique C-terminal domain</coref> <coref ref="C57" type="RELAT" id="C58">that</coref> is distinct from <coref ref="C57" type="PRON" id="C59">that</coref> present in <coref ref="C46" type="IDENT" id="C60">NF-kappa B p65</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

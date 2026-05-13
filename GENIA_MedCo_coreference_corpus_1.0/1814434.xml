@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1814434">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1814434</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C1"><coref id="C2">Protein kinase C</coref> activation</coref> and protooncogene expression in differentiation/retrodifferentiation of <coref min="leukemia cells" id="C3">human U-937 leukemia cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="leukemia cells" type="IDENT" id="C4">Human U-937 leukemia cells</coref> differentiate along the monocytic lineage following 3-day exposures to <coref id="C5">12-O-tetradecanoylphorbol-13-acetate (TPA)</coref>.</sentence>
+<sentence id="S3">This induction of differentiation is accompanied by adherence and loss of proliferation, as well as expression/repression of differentiation-associated genes.</sentence>
+<sentence id="S4">Long term culture of <coref ref="C4" min="cells" type="OTHER" id="C6"><coref ref="C5" type="IDENT" id="C7">TPA</coref>-differentiated U-937 cells</coref> in the absence of phorbol ester for 32-36 days resulted in a process of retrodifferentiation.</sentence>
+<sentence id="S5">The retrodifferentiated cells detached from the substrate and reinitiated proliferation.</sentence>
+<sentence id="S6">Other cellular parameters, such as glycosidase activities, cytokine release, and filament expression, returned to <coref id="C8">levels</coref> similar to <coref ref="C8" type="PRON" id="C9">that</coref> observed in uninduced cells.</sentence>
+<sentence id="S7">Treatment of <coref ref="C4" min="cells" type="IDENT" id="C10">U-937 cells</coref> with <coref ref="C7" type="IDENT" id="C11">TPA</coref> resulted in a rapid translocation of <coref ref="C2" type="IDENT" id="C12">protein kinase C (PKC)</coref> from the cytosol to cell membrane fractions within 2-8 min.</sentence>
+<sentence id="S8">Increased levels of membrane-associated <coref ref="C12" type="IDENT" id="C13">PKC</coref> activity persisted until 17-29 days.</sentence>
+<sentence id="S9">However, longer periods of incubation were associated with a return to the distribution of <coref ref="C13" type="IDENT" id="C14">PKC</coref> in <coref min="cells" id="C15">control cells</coref>.</sentence>
+<sentence id="S10"><coref ref="C1" min="activation" type="IDENT" id="C16">Activation of <coref ref="C14" type="IDENT" id="C17">PKC</coref></coref> has been implicated in the regulation of certain immediate early response genes, and in the present studies, <coref ref="C11" type="IDENT" id="C18">TPA</coref> rapidly induced <coref min="gene expression" id="C19">c-fos and c-jun gene expression</coref>.</sentence>
+<sentence id="S11">Levels of c-fos and c-jun transcripts remained elevated during periods of <coref ref="C16" min="activation" type="IDENT" id="C20"><coref ref="C17" type="IDENT" id="C21">PKC</coref> activation</coref> and also returned to levels observed in <coref ref="C15" min="cells" type="IDENT" id="C22">control cells</coref> by 30-36 days, when <coref ref="C22" type="IDENT" id="C23">the cells</coref> entered retrodifferentiation.</sentence>
+<sentence id="S12"><coref id="C24">Staurosporine</coref>, <coref ref="C24" min="inhibitor" type="APPOS" id="C25">a nonspecific inhibitor of <coref ref="C21" type="IDENT" id="C26">PKC</coref></coref>, partially blocked <coref ref="C18" type="IDENT" id="C27">TPA</coref>-induced adherence and growth inhibition and concomitantly prevented <coref ref="C19" min="gene expression" type="IDENT" id="C28"><coref ref="C27" type="IDENT" id="C29">TPA</coref>-induced c-fos and c-jun gene expression</coref>.</sentence>
+<sentence id="S13">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

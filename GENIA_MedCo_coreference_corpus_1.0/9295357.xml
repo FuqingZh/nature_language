@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9295357">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9295357</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Sp3</coref> mediates transcriptional activation of <coref min="genes" id="C2">the leukocyte integrin genes CD11C and CD11B</coref> and cooperates with <coref id="C3">c-Jun</coref> to activate <coref id="C4">CD11C</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="genes" type="IDENT" id="C5">The leukocyte integrin genes CD11c and CD11b</coref> are expressed predominately in myelomonocytic cells.</sentence>
+<sentence id="S3">In previous experiments, <coref id="C6"><coref min="regions" id="C7">the -70 to -65 and -121 to -103 regions of <coref min="promoter" id="C8">the CD11c promoter</coref></coref> and <coref min="region" id="C9">the -66 to -59 region of the CD11b promoter</coref></coref> were shown to be essential for Sp1- mediated activation of <coref ref="C5" min="genes" type="IDENT" id="C10">these genes</coref>.</sentence>
+<sentence id="S4">In vivo genomic footprinting had also revealed cell-specific binding of <coref id="C11">protein</coref>, presumably <coref ref="C11" type="APPOS" id="C12">Sp1</coref>, to <coref ref="C6" min="regions" type="IDENT" id="C13">these regions</coref>.</sentence>
+<sentence id="S5">In this study, electrophoretic mobility shift analysis showed that <coref ref="C1" min="factor" type="IDENT" id="C14">the Sp1-related factor</coref>, <coref ref="C14" type="APPOS" id="C15">Sp3</coref>, also binds at or near <coref ref="C6" min="regions" type="IDENT" id="C16">these same regions</coref>.</sentence>
+<sentence id="S6">Cotransfection of <coref ref="C14" type="IDENT" id="C17">Sp3</coref> along with CD11c promoter-luciferase constructs into <coref min="cells" id="C18">Sp-deficient Drosophila Schneider 2 cells</coref> showed that <coref ref="C17" type="IDENT" id="C19">Sp3</coref> could activate <coref ref="C8" min="promoter" type="IDENT" id="C20">the CD11c promoter</coref>.</sentence>
+<sentence id="S7">Deletion of <coref ref="C7" min="regions" type="IDENT" id="C21">both the -70 to -65 and -121 to -103 regions of <coref ref="C20" min="promoter" type="IDENT" id="C22">the CD11c promoter</coref></coref> resulted in the loss of activation by <coref ref="C19" type="IDENT" id="C23">Sp3</coref>.</sentence>
+<sentence id="S8"><coref ref="C21" min="sites" type="IDENT" id="C24">Both sites</coref> showed activation by <coref ref="C23" type="IDENT" id="C25">Sp3;</coref> however, the -70 to -65 region was more responsive to <coref ref="C25" type="IDENT" id="C26">Sp3</coref> than to <coref ref="C11" type="IDENT" id="C27">Sp1</coref>.</sentence>
+<sentence id="S9">Similar transfection analysis of <coref ref="C9" min="region" type="IDENT" id="C28">the -66 to -59 region of the CD11b promoter</coref> showed Sp3-dependent expression.</sentence>
+<sentence id="S10">Further, cotransfection analysis in <coref ref="C18" min="cells" type="IDENT" id="C29">Drosophila cells</coref> showed that <coref ref="C26" type="IDENT" id="C30">Sp3</coref>, as was previously shown for <coref ref="C27" type="IDENT" id="C31">Sp1</coref>, also synergizes with <coref ref="C3" type="IDENT" id="C32">c-Jun</coref> to activate <coref ref="C4" type="IDENT" id="C33">CD11c</coref>.</sentence>
+<sentence id="S11"><coref min="experiments" id="C34">Antisense experiments</coref> <coref ref="C34" type="RELAT" id="C35">that</coref> knocked out endogenous Sp3 expression in <coref min="cell line" id="C36">the myelomocytic cell line</coref>, <coref ref="C36" type="APPOS" id="C37">HL60</coref>, revealed that <coref ref="C30" type="IDENT" id="C38">Sp3</coref> participates in activation of the CD11c and CD11b promoters in vivo.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

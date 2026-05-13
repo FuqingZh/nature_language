@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7848921">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7848921</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Overexpression of <coref id="C1">protein kinase C-zeta</coref> stimulates leukemic cell differentiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A function for <coref ref="C1" type="IDENT" id="C2">protein kinase C-zeta (PKC-zeta)</coref>, <coref ref="C2" type="APPOS" id="C3">a member of the phorbol ester nonresponsive atypical protein kinase C subfamily</coref>, in modulating differentiation was examined in the leukemic U937 cell.</sentence>
+<sentence id="S3">Transfected U937 cells stably overexpressing <coref ref="C2" type="IDENT" id="C4">PKC-zeta</coref> displayed a longer doubling time, lower saturation density at confluency, and an increase in adherence to plastic as compared to control cells.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C5">PKC-zeta cells</coref> expressed a more differentiated phenotype as assessed by changes in morphology, surface antigen expression, and lysosomal enzyme activities and were distinct from <coref min="cells" id="C6">parental U937 cells</coref> stimulated to differentiate by exposure to phorbol esters.</sentence>
+<sentence id="S5">In contrast to <coref ref="C6" min="cells" type="IDENT" id="C7">parental U937 cells</coref>, <coref ref="C5" min="cells" type="IDENT" id="C8">PKC-zeta cells</coref> constitutively expressed mRNA transcripts for <coref id="C9">c-jun</coref> and a low mobility AP-1 binding activity.</sentence>
+<sentence id="S6">Thus, PKC-zeta overexpression stimulates <coref id="C10">a type of phenotypic differentiation</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> differs significantly from maturation occurring upon activation of other PKC subfamilies induced by phorbol ester treatment.</sentence>
+<sentence id="S7">Increased expression of <coref ref="C9" type="IDENT" id="C12">the c-jun protooncogene</coref> and an increase in AP-1 binding activity in <coref ref="C8" min="cells" type="IDENT" id="C13">PKC-zeta cells</coref> provides a potential mechanism for explaining the altered differentiation status of <coref ref="C13" type="IDENT" id="C14">this cell</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

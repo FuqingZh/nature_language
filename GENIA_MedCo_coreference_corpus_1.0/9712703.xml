@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9712703">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9712703</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="ligand" id="C1">The peroxisome proliferator-activated receptor alpha (PPARalpha) ligand WY 14,643</coref> does not interfere with leukotriene B4 induced adhesion of <coref id="C2">neutrophils</coref> to <coref min="cells" id="C3">endothelial cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Peroxisome proliferator-activated receptors (PPAR)</coref> control discrete genes involved in fatty acid and lipid metabolism.</sentence>
+<sentence id="S3">Recently, it was suggested that activation of the alpha isoform of <coref ref="C4" type="IDENT" id="C5">PPAR</coref> by <coref min="mediator" type="IDENT" id="C6">the potent proinflammatory mediator leukotriene B4 (LTB4)</coref> enhanced degradation of this eicosanoid, offersuggesting a new aspect of down-regulation of inflammation.</sentence>
+<sentence id="S4">Here, we studied whether PPARalpha activation (by means of the selective agonist WY 14,643) of <coref ref="C3" min="cells" type="IDENT" id="C7">endothelial cells</coref>, pivotal in the regulation of inflammatory responses, interfered with <coref ref="C6" type="IDENT" id="C8">LTB4</coref> induced adhesion of PMN neutrophil granulocytes in vitro.</sentence>
+<sentence id="S5">When <coref ref="C7" min="cells" type="IDENT" id="C9">endothelial cells</coref> were treated with <coref ref="C1" type="IDENT" id="C10">WY 14,643</coref> prior to activation with <coref ref="C8" type="IDENT" id="C11">LTB4</coref> (or fMLP, IL-1beta or TNFalpha, as controls) we could not document any effect on the number of adhering PMN or duration of the response.</sentence>
+<sentence id="S6">Thus, this study provides no evidence indicating a regulatory function of PPARalpha in <coref ref="C11" type="IDENT" id="C12">LTB4</coref> induced adhesive interactions between <coref ref="C9" min="cells" type="IDENT" id="C13">endothelial cells</coref> and <coref ref="C2" type="IDENT" id="C14">neutrophils</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

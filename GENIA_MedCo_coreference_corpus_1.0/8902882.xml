@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8902882">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8902882</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulatory effects of glucocorticoids and catecholamines on <coref id="C1"><coref min="production" id="C9">human interleukin-12</coref> and interleukin-10 production</coref>: clinical implications.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Interleukin-12 (IL-12)</coref> is a key inducer of differentiation of uncommitted T helper (TH) cells toward <coref id="C3">the TH1 phenotype</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref> regulates cellular immunity, whereas <coref id="C5">IL-10</coref> inhibits TH1 functions and potentiates TH2-regulated responses (i.e., humoral immunity).</sentence>
+<sentence id="S3">To examine the potential effects of <coref id="C26">stress</coref> on TH1/TH2 balance, we studied the ability of three prototype stress hormones-dexamethasone (a synthetic glucocorticoid) and the catecholamines norepinephrine and epinephrine-to alter <coref ref="C9" min="production" id="C8">the production of <coref ref="C2" type="IDENT" id="C6">IL-12 (p70)</coref> and <coref ref="C5" type="IDENT" id="C7">IL-10</coref> induced by bacterial lipopolysaccharide (LPS) in human whole blood</coref>.</sentence>
+<sentence id="S4"><coref id="C10">Dexamethasone</coref> inhibited LPS-induced bioactive IL-12 production in a dose-dependent fashion and at physiologically relevant concentrations; <coref ref="C10" type="PRON" id="C11">it</coref> had no effect on IL-10 secretion.</sentence>
+<sentence id="S5"><coref min="reduction" id="C14">The glucocorticoid-induced reduction of <coref min="production" id="C16">IL-12 production</coref></coref> was antagonized by <coref id="C12">RU 486</coref>, <coref ref="C12" min="antagonist" type="APPOS" id="C13">a glucocorticoid-receptor antagonist</coref>, suggesting that <coref ref="C14" type="PRON" id="C15">it</coref> was mediated by the glucocorticoid receptor.</sentence>
+<sentence id="S6">Norepinephrine and epinephrine also suppressed <coref ref="C16" min="production" type="IDENT" id="C17">IL-12 production</coref> in a dose-dependent fashion and at physiological concentrations; both catecholamines, however, dose-dependently increased the production of <coref ref="C7" type="IDENT" id="C18">IL-10</coref>.</sentence>
+<sentence id="S7"><coref min="effects" id="C23">The effects of either catecholamine on <coref ref="C6" type="IDENT" id="C19"><coref min="secretion" id="C24">IL-12</coref> or IL-10 secretion</coref></coref> were blocked completely by <coref id="C20">propranolol</coref>, <coref ref="C20" min="antagonist" type="APPOS" id="C21">a beta-adrenoreceptor antagonist</coref>, indicating that <coref ref="C23" type="PRON" id="C22">they</coref> were mediated by the beta-adrenergic receptor.</sentence>
+<sentence id="S8">These findings suggest that the central nervous system may regulate <coref ref="C24" min="secretion" type="IDENT" id="C25">IL-12 and IL-10 secretion</coref> and, hence, TH1/TH2 balance via the peripheral end-effectors of <coref id="C29">the stress system</coref>.</sentence>
+<sentence id="S9">Thus, <coref ref="C26" type="IDENT" id="C27">stress</coref> may cause a selective suppression of TH1 functions and a shift toward a TH2 cytokine pattern rather than generalized TH suppression.</sentence>
+<sentence id="S10"><coref min="shift" id="C31">The TH1-to-TH2 shift</coref> may be responsible for <coref ref="C27" type="IDENT" id="C28">the stress-</coref>induced susceptibility of the organism to certain infections.</sentence>
+<sentence id="S11">Through <coref ref="C31" min="mechanism" type="OTHER" id="C32">the same or a reciprocal mechanism</coref>, states associated with chronic hyperactivity or hypoactivity of <coref ref="C29" type="IDENT" id="C30">the stress system</coref> might influence the susceptibility of an individual to certain autoimmune, allergic, infectious, or neoplastic diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

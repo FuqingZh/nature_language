@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2216722">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2216722</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Astrocytes and glioblastoma cells express novel octamer-DNA binding proteins distinct from <coref id="C1">the ubiquitous Oct-1</coref> and <coref id="C2">B cell type Oct-2 proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The 'octamer' sequence</coref>, <coref ref="C3" type="APPOS" id="C4">ATGCAAAT</coref> or <coref ref="C3" type="PRON" id="C5">its</coref> complement ATTTGCAT, is a key element for the transcriptional regulation of immunoglobulin genes in B-lymphocytes as well as a number of housekeeping genes in all cell types.</sentence>
+<sentence id="S3">In lymphocytes, <coref ref="C2" min="proteins" type="IDENT" id="C6">the octamer-binding protein Oct-2A</coref> and variants thereof are thought to contribute to the B-cell specific gene expression, while <coref ref="C1" type="IDENT" id="C7">the ubiquitous protein Oct-1</coref> seems to control general octamer site-dependent transcription.</sentence>
+<sentence id="S4">Various other genes, for example interleukin-1 and MHC class II genes, contain an octamer sequence in the promoter and are expressed in cells of both the immune and nervous systems.</sentence>
+<sentence id="S5">This prompted us to analyze the octamer-binding proteins in <coref min="cells" id="C8">the latter cells</coref>.</sentence>
+<sentence id="S6">Using the electrophoretic mobility shift assay, <coref min="proteins" id="C9">at least six novel octamer binding proteins</coref> were detected in nuclear extracts of cultured mouse astrocytes.</sentence>
+<sentence id="S7"><coref ref="C9" min="proteins" type="IDENT" id="C10">These proteins</coref> are differentially expressed in human glioblastoma and neuroblastoma cell lines.</sentence>
+<sentence id="S8"><coref id="C11">The nervous system-derived (N-Oct) proteins</coref> bound to <coref ref="C3" min="sequence" type="IDENT" id="C12">the octamer DNA sequence</coref> in <coref id="C13">a manner</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> is indistinguishable from <coref min="proteins" id="C15">the Oct-1 and Oct-2A proteins</coref>.</sentence>
+<sentence id="S9">The relationship of the <coref ref="C11" min="proteins" type="IDENT" id="C16">N-Oct proteins</coref> to <coref ref="C15" type="IDENT" id="C17">Oct-1 and Oct-2A</coref> was analyzed by <coref id="C18">proteolytic clipping bandshift assays</coref> and by <coref ref="C16" type="PRON" id="C19">their</coref> reactivity towards antisera raised against <coref ref="C15" type="IDENT" id="C20">recombinant Oct-1 and Oct-2A proteins</coref>.</sentence>
+<sentence id="S10">On the basis of <coref ref="C18" min="assays" type="IDENT" id="C21">these assays</coref>, <coref ref="C16" type="IDENT" id="C22">all N-Oct-factors</coref> were found to be distinct from <coref ref="C20" min="proteins" type="IDENT" id="C23">the ubiquitous Oct-1 and the lymphoid-specific Oct-2A proteins</coref>.</sentence>
+<sentence id="S11">In <coref id="C24">melanoma cells</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> contain the N-Oct-3 factor, <coref min="promoter" id="C26">a transfected lymphocyte-specific promoter</coref> was neither activated nor was <coref ref="C26" type="PRON" id="C27">it</coref> repressed upon contransfection with an Oct-2A expression vector.</sentence>
+<sentence id="S12">We therefore speculate that N-Oct-3 and other N-Oct factors have a specific role in gene expression in <coref ref="C8" min="cells" type="IDENT" id="C28">cells of the nervous system</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

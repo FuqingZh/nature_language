@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9819390">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9819390</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="protein" id="C1">The T-cell oncogenic protein HOX11</coref> activates <coref min="expression" id="C2">Aldh1 expression</coref> in <coref min="cells" id="C3">NIH 3T3 cells</coref> but represses <coref ref="C2" min="expression" type="IDENT" id="C4">its expression</coref> in mouse spleen development.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5">Hox11</coref> is a homeobox gene essential for spleen formation in mice, since atrophy of the anlage of a developing spleen occurs in early embryonic development in <coref min="mice" id="C6">Hox11 null mice</coref>.</sentence>
+<sentence id="S3"><coref ref="C5" type="IDENT" id="C7">HOX11</coref> is also expressed in a subset of T-cell acute leukemias after specific chromosomal translocations.</sentence>
+<sentence id="S4">Since <coref ref="C7" type="IDENT" id="C8">the protein</coref> has a homeodomain and can activate transcription, <coref ref="C8" type="PRON" id="C9">it</coref> probably exerts at least some of <coref ref="C8" type="PRON" id="C10">its</coref> effects in vivo by regulation of target genes.</sentence>
+<sentence id="S5">Representational difference analysis has been used to isolate cDNA clones corresponding to mRNA species activated following stable expression of <coref ref="C8" type="IDENT" id="C11">HOX11</coref> in <coref ref="C3" min="cells" type="IDENT" id="C12">NIH 3T3 cells</coref>.</sentence>
+<sentence id="S6">The gene encoding <coref id="C13">the retinoic acid-synthesizing enzyme aldehyde dehydrogenase 1 (Aldh1)</coref>, initially called Hdg-1, was found to be ectopically activated by <coref ref="C11" type="IDENT" id="C14">HOX11</coref> in this system.</sentence>
+<sentence id="S7">Study of Aldh1 gene expression during spleen development showed that the presence of <coref id="C15">Aldh1 mRNA</coref> inversely correlated with <coref ref="C14" type="IDENT" id="C16">Hox11</coref>.</sentence>
+<sentence id="S8">Hox11 null mouse embryos have elevated <coref ref="C15" type="IDENT" id="C17">Aldh1 mRNA</coref> in spleen primordia prior to atrophy, while <coref ref="C13" type="IDENT" id="C18">Aldh1</coref> seems to be repressed by <coref ref="C16" type="IDENT" id="C19">Hox11</coref> during organogenesis of the spleens of wild-type mice.</sentence>
+<sentence id="S9">This result suggests that expression of Aldh1 protein is negatively regulated by <coref ref="C19" type="IDENT" id="C20">Hox11</coref> and that abnormal expression of <coref ref="C18" type="IDENT" id="C21">Aldh1</coref> in <coref ref="C6" min="mice" type="IDENT" id="C22">Hox11 null mice</coref> may cause loss of splenic precursor cells by aberrant retinoic acid metabolism.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

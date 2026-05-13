@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7964483">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7964483</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">One gene, two transcripts: isolation of an alternative transcript encoding for <coref min="autoantigen" id="C1">the autoantigen La/SS-B</coref> from <coref min="library" id="C2">a cDNA library of <coref min="patient" id="C3">a patient with primary Sjogrens' syndrome</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="library" type="IDENT" id="C4">A cDNA library</coref> was prepared from peripheral blood lymphocytes of <coref ref="C3" min="patient" type="IDENT" id="C5">an autoimmune patient with primary Sjogrens' syndrome</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="library" type="IDENT" id="C6">The cDNA library</coref> was screened with <coref ref="C5" min="patients" type="IDENT" id="C7">the patients</coref> own autoimmune serum being monospecific for <coref ref="C1" min="autoantigen" type="IDENT" id="C8">the nuclear autoantigen La/SS-B</coref>.</sentence>
+<sentence id="S4">Thereby <coref min="type" id="C9">an alternative type of La mRNA</coref> was identified that differed from the known La mRNA due to an exchange of <coref id="C10">the exon 1</coref>.</sentence>
+<sentence id="S5">Sequencing of the genomic region between the exons 1 and 2 showed that the alternative 5'-end is a part of the intron.</sentence>
+<sentence id="S6">In addition, the presence of <coref min="site" id="C11">an alternative promoter site</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> exists within <coref min="intron" id="C13">the intron downstream of <coref ref="C10" type="IDENT" id="C14">the exon 1</coref></coref>, became evident.</sentence>
+<sentence id="S7">In consequence, <coref ref="C9" min="alternative" type="IDENT" id="C15">the alternative La mRNA</coref> is the result of a promoter switching combined with an alternative splicing mechanism.</sentence>
+<sentence id="S8">In <coref ref="C13" min="intron" type="IDENT" id="C16">the intron</coref>, further transcription factor binding sites, including a NF-kappa B element, were identified leading to the suggestion that the expression of the gene encoding for <coref ref="C8" min="autoantigen" type="IDENT" id="C17">the nuclear autoantigen La/SS-B</coref> alters in dependence on disease conditions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

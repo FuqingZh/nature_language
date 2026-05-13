@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1650477">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1650477</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Enhancement of <coref min="replication" id="C1"><coref id="C2">human immunodeficiency virus 1</coref> replication</coref> in monocytes by <coref id="C3">1,25-dihydroxycholecalciferol</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Human immunodeficiency virus (HIV) expression and replication are under tight regulatory control.</sentence>
+<sentence id="S3">We demonstrate that <coref ref="C3" type="IDENT" id="C4">1,25-dihydroxycholecalciferol [1,25-(OH)2D3]</coref> enhances the replication of monocyte- and lymphocyte-tropic strains of <coref ref="C2" type="IDENT" id="C5">HIV-1</coref> up to 10,000-fold in monocyte cell lines, peripheral blood monocytes, and unfractionated peripheral blood mononuclear cells.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C6">1,25(OH)2D3</coref> is therefore one of the most potent regulators of HIV-1 replication described to date.</sentence>
+<sentence id="S5">Precursors of <coref ref="C6" type="IDENT" id="C7">1,25(OH)2D3</coref> enhance <coref ref="C1" min="replication" type="IDENT" id="C8"><coref ref="C5" type="IDENT" id="C9">HIV-1</coref> replication</coref> in proportion to <coref ref="C8" type="PRON" id="C10">their</coref> affinity for <coref min="receptor" id="C11">the <coref ref="C7" type="IDENT" id="C12">1,25(OH)2D3</coref> intracellular receptor</coref>, suggesting that <coref ref="C12" type="IDENT" id="C13">1,25(OH)2D3</coref> influences <coref ref="C8" min="replication" type="IDENT" id="C14"><coref ref="C9" type="IDENT" id="C15">HIV-1</coref> replication</coref> by mechanisms involving <coref ref="C11" type="IDENT" id="C16">this receptor</coref>.</sentence>
+<sentence id="S6">These studies may have important implications for the design of effective therapy of <coref ref="C15" type="IDENT" id="C17">HIV-1</coref> infection.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

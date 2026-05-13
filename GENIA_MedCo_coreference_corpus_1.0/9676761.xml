@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9676761">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9676761</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Peripheral blood T cells and monocytes</coref> and B cell lines derived from <coref min="patients" id="C2">patients with lupus</coref> express <coref min="transcripts" id="C3">estrogen receptor transcripts</coref> similar to <coref ref="C3" type="PRON" id="C4">those</coref> of normal cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: To identify and characterize <coref ref="C3" min="transcripts" type="IDENT" id="C5">estrogen receptor (ER) transcripts</coref> expressed in immune cells of <coref ref="C2" min="patients" type="IDENT" id="C6">patients with systemic lupus erythematosus (SLE)</coref> and <coref min="donors" id="C7">healthy donors</coref>.</sentence>
+<sentence id="S3">METHODS: <coref ref="C1" type="IDENT" id="C8">Peripheral blood monocytes and T cells</coref> were prepared from <coref ref="C6" min="patients" type="IDENT" id="C9">patients with SLE</coref> (n = 6) and <coref ref="C7" min="donors" type="IDENT" id="C10">healthy donors</coref> (n = 8).</sentence>
+<sentence id="S4"><coref min="cells" id="C11">T cells</coref> were separated into CD4 and CD8.</sentence>
+<sentence id="S5">Some monocytes and <coref ref="C11" min="cells" type="IDENT" id="C12">T cells</coref> were stimulated with estradiol, PMA, and ionomycin.</sentence>
+<sentence id="S6"><coref id="C13">Epstein-Barr virus-transformed B cell lines (n = 7) and B cell hybridomas (n = 2) established from <coref ref="C9" min="patients" type="IDENT" id="C14">patients with SLE</coref> and a healthy individual</coref> were used as a B cell source.</sentence>
+<sentence id="S7"><coref ref="C13" min="cells" type="IDENT" id="C15">These cells</coref> were examined for <coref min="mrna" id="C16">ER mRNA</coref> by reverse transcription nested polymerase chain reaction.</sentence>
+<sentence id="S8">Amplified cDNA were sequenced by standard methods.</sentence>
+<sentence id="S9">RESULTS: In all cells tested, <coref ref="C16" min="mrna" type="IDENT" id="C17">ER mRNA</coref> was expressed without prior <coref min="stimulation" id="C18">in vitro stimulation</coref>.</sentence>
+<sentence id="S10">Partial sequences from exons 1-8 were nearly identical to the published sequence of <coref ref="C17" min="mrna" type="IDENT" id="C19">the human ER mRNA</coref>.</sentence>
+<sentence id="S11">There were no notable differences in <coref ref="C5" min="transcripts" type="IDENT" id="C20">the ER transcripts</coref> between <coref ref="C14" type="IDENT" id="C21">patients</coref> and <coref ref="C10" min="controls" type="IDENT" id="C22">healthy controls</coref>.</sentence>
+<sentence id="S12">Variant receptor transcripts lacking <coref id="C23">exon 5 or exon 7</coref>, <coref ref="C23" type="RELAT" id="C24">which</coref> encodes the hormone binding domain, were identified in the majority of the cells.</sentence>
+<sentence id="S13">Precise deletion of <coref ref="C23" type="IDENT" id="C25">the exons</coref> suggests that <coref ref="C25" type="PRON" id="C26">they</coref> are alternatively spliced transcripts.</sentence>
+<sentence id="S14">Whether the detected transcripts are translated into functional receptor proteins remains to be determined.</sentence>
+<sentence id="S15"><coref ref="C18" min="stimulation" type="IDENT" id="C27">In vitro stimulation</coref> did not affect ER mRNA expression.</sentence>
+<sentence id="S16">The presence of variants did not correlate with disease activity or medication.</sentence>
+<sentence id="S17">CONCLUSION: Monocytes, T cells, and B cells in <coref ref="C21" type="IDENT" id="C28">patients</coref> express transcripts of the normal wild type ER and the hormone binding domain variants in vivo.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

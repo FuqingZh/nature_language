@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9550426">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9550426</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref id="C2">IFN-gamma</coref> and <coref id="C3">IL-10</coref></coref> inhibit induction of <coref min="expression" id="C4">IL-1 receptor type I and type II gene expression</coref> by <coref id="C5">IL-4 and IL-13</coref> in <coref min="monocytes" id="C6">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" min="cytokines" type="IDENT" id="C7">The Th2-type cytokines IL-4 and IL-13</coref> induce expression of a distinct subset of genes in <coref ref="C6" min="monocytes" type="IDENT" id="C8">human monocytes</coref>.</sentence>
+<sentence id="S3">These include Fc epsilonRII (CD23), 15-lipoxygenase, IL-1 receptor antagonist (IL-1ra), and type I and type II IL-1 receptors (IL-1R).</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C9">IFN-gamma</coref> has been shown to inhibit induction of CD23 and 15-lipoxygenase in <coref type="IDENT" id="C10">monocytes;</coref> however, the effects of <coref ref="C9" type="IDENT" id="C11">IFN-gamma</coref> on <coref ref="C4" min="expression" type="IDENT" id="C12">type I and type II IL-1R gene expression</coref> have not been defined.</sentence>
+<sentence id="S5">We examined the effects of <coref ref="C11" type="IDENT" id="C13">IFN-gamma</coref> on both basal and IL-4/IL-13-induced IL-1R gene expression in primary monocytes.</sentence>
+<sentence id="S6">IL-4 and IL-13 induced dose- and time-dependent increases in <coref min="levels" id="C14">IL-1RI and IL-1RII mRNA levels</coref>.</sentence>
+<sentence id="S7"><coref ref="C13" type="IDENT" id="C15">IFN-gamma</coref> decreased basal expression as well as the induction of these genes by <coref ref="C7" type="IDENT" id="C16">IL-4 and IL-13</coref>.</sentence>
+<sentence id="S8">Inhibition of <coref ref="C14" min="levels" type="IDENT" id="C17">IL-1RI and IL-1RII mRNA levels</coref> by <coref ref="C15" type="IDENT" id="C18">IFN-gamma</coref> was transcriptionally mediated, and correlated directly with decreased production of soluble IL-1RII.</sentence>
+<sentence id="S9">Furthermore, the ability to suppress <coref ref="C17" min="levels" type="IDENT" id="C19">IL-1RI and IL-1RII mRNA levels</coref> was not unique to <coref ref="C18" type="IDENT" id="C20">IFN-gamma</coref> because <coref ref="C3" type="IDENT" id="C21">IL-10</coref> also inhibited expression of these genes in IL-4/IL-13-stimulated monocytes.</sentence>
+<sentence id="S10">Inhibition of <coref ref="C12" min="expression" type="IDENT" id="C22">IL-1R gene expression</coref> by <coref ref="C1" type="IDENT" id="C23"><coref ref="C20" type="IDENT" id="C24">IFN-gamma</coref> and IL-10</coref> was not due to down-regulation of surface IL-4R because pretreatment with <coref ref="C23" min="these" type="IDENT" id="C25">these cytokines</coref> did not decrease the number of IL-4 binding sites per cell.</sentence>
+<sentence id="S11">However, suppression of <coref ref="C22" min="expression" type="IDENT" id="C26">IL-1R gene expression</coref> by <coref ref="C25" type="IDENT" id="C27"><coref ref="C24" type="IDENT" id="C28">IFN-gamma</coref> and <coref ref="C21" type="IDENT" id="C29">IL-10</coref></coref> was associated with decreased tyrosine phosphorylation and nuclear translocation of <coref min="transcription factor" id="C30">the IL-4/IL-13-inducible transcription factor</coref>, <coref ref="C30" type="APPOS" id="C31">Stat6</coref>, suggesting <coref min="mechanism" id="C32">a potential mechanism</coref> by <coref ref="C32" type="RELAT" id="C33">which</coref> <coref ref="C27" type="IDENT" id="C34"><coref ref="C28" type="IDENT" id="C35">IFN-gamma</coref> and <coref ref="C29" type="IDENT" id="C36">IL-10</coref></coref> may mediate <coref ref="C34" type="PRON" id="C37">their</coref> suppressive effects.</sentence>
+<sentence id="S12">These findings demonstrate that certain cytokines, including <coref ref="C34" type="IDENT" id="C38"><coref ref="C35" type="IDENT" id="C39">IFN-gamma</coref> and <coref ref="C36" type="IDENT" id="C40">IL-10</coref></coref>, antagonize the ability of <coref ref="C16" type="IDENT" id="C41">IL-4 and IL-13</coref> to induce <coref ref="C26" min="expression" type="IDENT" id="C42">increased expression of the IL-1RI and IL-1RII genes</coref> in <coref ref="C10" type="IDENT" id="C43">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

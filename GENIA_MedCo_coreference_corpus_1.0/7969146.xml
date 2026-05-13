@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7969146">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7969146</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="region" id="C1">a region</coref> <coref ref="C1" type="RELAT" id="C2">which</coref> directs the monocytic activity of the colony-stimulating factor 1 (macrophage colony-stimulating factor) receptor promoter and binds PEBP2/CBF (AML1).</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="receptor" id="C3">The receptor for the macrophage colony-stimulating factor (or colony-stimulating factor 1 [CSF-1])</coref> is expressed from different promoters in <coref min="cells" id="C4">monocytic cells</coref> and placental trophoblasts.</sentence>
+<sentence id="S3">We have demonstrated that <coref min="expression" id="C5">the monocyte-specific expression of <coref ref="C3" min="receptor" type="IDENT" id="C6">the CSF-1 receptor</coref></coref> is regulated at the level of transcription by <coref min="promoter" id="C7">a tissue-specific promoter</coref> <coref ref="C7" type="RELAT" id="C8">whose</coref> activity is stimulated by <coref min="factor" id="C9">the monocyte/B-cell-specific transcription factor PU.1</coref> (D.-E.Zhang, C.J.Hetherington, H.-M.Chen, and D.G.Tenen, Mol.Cell. Biol.14:373-381, 1994).</sentence>
+<sentence id="S4">Here we report that the tissue specificity of <coref ref="C7" min="promoter" type="IDENT" id="C10">this promoter</coref> is also mediated by sequences in <coref id="C11">a region II (bp -88 to - 59)</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> lies 10 bp upstream from the PU.1-binding site.</sentence>
+<sentence id="S5">When analyzed by DNase footprinting, <coref ref="C11" type="IDENT" id="C13">region II</coref> was protected preferentially in <coref ref="C4" min="cells" type="IDENT" id="C14">monocytic cells</coref>.</sentence>
+<sentence id="S6">Electrophoretic mobility shift assays confirmed that <coref ref="C13" type="IDENT" id="C15">region II</coref> interacts specifically with nuclear proteins from <coref ref="C14" min="cells" type="IDENT" id="C16">monocytic cells</coref>.</sentence>
+<sentence id="S7"><coref min="complexes" id="C17">Two gel shift complexes (Mono A and Mono B)</coref> were formed with <coref id="C18">separate sequence elements within <coref ref="C15" min="region" type="IDENT" id="C19">this region</coref></coref>.</sentence>
+<sentence id="S8">Competition and supershift experiments indicate that Mono B contains a member of <coref id="C20">the polyomavirus enhancer-binding protein 2/core-binding factor (PEBP2/CBF) family</coref>, <coref ref="C20" type="RELAT" id="C21">which</coref> includes the AML1 gene product, while Mono A is a distinct complex preferentially expressed in <coref ref="C16" min="cells" type="IDENT" id="C22">monocytic cells</coref>.</sentence>
+<sentence id="S9">Promoter constructs with mutations in <coref ref="C18" min="elements" type="IDENT" id="C23">these sequence elements</coref> were no longer expressed specifically in monocytes.</sentence>
+<sentence id="S10">Furthermore, multimerized region II sequence elements enhanced the activity of a heterologous thymidine kinase promoter in <coref ref="C22" min="cells" type="IDENT" id="C24">monocytic cells</coref> but not other cell types tested.</sentence>
+<sentence id="S11">These results indicate that <coref ref="C9" min="factor" type="IDENT" id="C25">the monocyte/B-cell-specific transcription factor PU.1</coref> and <coref ref="C17" min="complexes" type="IDENT" id="C26">the Mono A and Mono B protein complexes</coref> act in concert to regulate <coref ref="C5" min="transcription" type="IDENT" id="C27">monocyte-specific transcription of <coref ref="C6" min="receptor" type="IDENT" id="C28">the CSF-1 receptor</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

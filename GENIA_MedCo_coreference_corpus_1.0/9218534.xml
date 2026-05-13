@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9218534">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9218534</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of <coref min="box" id="C1">the X2 box</coref> in activated transcription from <coref min="promoter" id="C2">the DRA promoter</coref> in B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We investigated the function of the evolutionary conserved X2 box in <coref ref="C2" min="promoter" type="IDENT" id="C3">the promoter of the HLA-DRA gene from the human major histocompatibility complex (MHC)</coref> in resting and activated B cells.</sentence>
+<sentence id="S3"><coref id="C4">NF-X2</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> contains members of the AP-1/ATF/CREB families of transcription factors, interacts with <coref ref="C1" min="box" type="IDENT" id="C6">the X2 box (5'-TGCGTCA-3')</coref> from positions -97 to -91 in <coref ref="C3" min="promoter" type="IDENT" id="C7">the DRA promoter</coref>.</sentence>
+<sentence id="S4">In resting Raji cells, little to no binding to <coref ref="C6" min="box" type="IDENT" id="C8">the X2 box</coref> was observed.</sentence>
+<sentence id="S5">In sharp contrast, in B cells treated with <coref id="C9">the phorbol ester 12-O-tetradecanoylphorbol-13-acetate (TPA)</coref>, strong interactions between <coref ref="C8" min="box" type="IDENT" id="C10">the X2 box</coref> and <coref min="c-fos" id="C11">NF-X2 containing c-Fos</coref> were observed.</sentence>
+<sentence id="S6">As determined by transient expression and RNA analyses, the activation of protein kinase C (PKC) also increased rates of transcription from the wild-type DRA promoter but not from a DRA promoter bearing clustered point mutations in <coref ref="C10" min="box" type="IDENT" id="C12">the X2 box</coref>.</sentence>
+<sentence id="S7">Since the co-expression with a dominant negative c-Fos abolished the responsiveness to <coref ref="C9" type="IDENT" id="C13">TPA</coref>, we conclude that activated transcription of the DRA gene depends on interactions between <coref ref="C12" min="box" type="IDENT" id="C14">the X2 box</coref> and <coref ref="C11" type="IDENT" id="C15"><coref ref="C4" type="IDENT" id="C16">NF-X2</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> contains c-Fos</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

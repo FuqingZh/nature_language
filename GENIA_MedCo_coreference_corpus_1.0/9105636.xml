@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9105636">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9105636</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Requirement of <coref min="cells" id="C1">prestimulated THP-1 monocytic cells</coref> for endothelial cell activation.</sentence>
+<sentence id="S2">Involvement of <coref id="C2">TNF alpha</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Blood monocytes spontaneously activate <coref min="cells" id="C3">endothelial cells</coref> in culture, leading to adhesion of monocytic cells onto the endothelial surface and overproduction of endothelial proteins such as <coref id="C4">von Willebrand factor (vWf)</coref> and <coref id="C5">plasminogen activator inhibitor type 1 (PAI-1)</coref>.</sentence>
+<sentence id="S4">To overcome the difficulty in obtaining quiescent monocytes, we studied the ability of <coref min="cells" id="C6">promonocytic THP-1 cells</coref> to activate <coref ref="C3" min="cells" type="IDENT" id="C7">endothelial cells</coref>.</sentence>
+<sentence id="S5">Lipopolysaccharide (LPS)-prestimulated and untreated THP-1 cells were cocultured with <coref min="cells" id="C8">resting human umbilical vein endothelial cells (HUVEC)</coref> for 3 and 24 h in the presence of colimycin to neutralize LPS traces.</sentence>
+<sentence id="S6">Addition of untreated THP-1 cells had little effect on HUVEC adhesiveness.</sentence>
+<sentence id="S7">Addition of <coref ref="C1" min="cells" type="IDENT" id="C9">prestimulated THP-1 cells</coref> was followed by <coref min="adhesion" id="C10">a noticeable adhesion</coref> after 3 h <coref ref="C10" type="RELAT" id="C11">which</coref> reversed to basal values within 24 h.</sentence>
+<sentence id="S8">Under these conditions HUVEC adhesion molecules, E-selectin, VCAM-1 and <coref id="C12">ICAM-1</coref>, were increased at 3 h with only <coref ref="C12" type="IDENT" id="C13">ICAM-1</coref> remaining overexpressed at 24 h.</sentence>
+<sentence id="S9">Diffusible endothelial proteins such as soluble E-selectin, <coref ref="C5" type="IDENT" id="C14">PAI-1</coref> and <coref ref="C4" type="IDENT" id="C15">vWf</coref> to a minimal extent, increased in supernatants from <coref ref="C8" type="IDENT" id="C16">HUVEC</coref> cocultured for 24 h with <coref ref="C9" min="cells" type="IDENT" id="C17">prestimulated THP-1 cells</coref>.</sentence>
+<sentence id="S10">In those cocultures, TNF alpha concentrations peaked at 3 h whereas IL-1 beta levels progressively rose until 24 h.</sentence>
+<sentence id="S11">Addition of an anti-TNF alpha antibody decreased by 40% E-selectin and ICAM-1 induction and suppressed PAI-1 overproduction with a weak effect on <coref ref="C15" type="IDENT" id="C18">vWf</coref>.</sentence>
+<sentence id="S12">An anti-IL-1 beta antibody had negligible effects on HUVEC adhesion molecules, PAI-1 or vWf production.</sentence>
+<sentence id="S13">These results provide evidence that <coref ref="C6" min="cells" type="IDENT" id="C19">promonocytic THP-1 cells</coref> require prestimulation in order to activate <coref ref="C16" type="IDENT" id="C20">HUVEC</coref> and that <coref ref="C2" type="IDENT" id="C21">TNF alpha</coref> contributes to this phenomenon.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

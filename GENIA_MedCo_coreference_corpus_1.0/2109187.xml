@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2109187">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2109187</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="factor" id="C1"><coref min="factor" id="C2">a novel factor</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> interacts with <coref id="C4">an immunoglobulin heavy-chain promoter</coref> and stimulates transcription in conjunction with the lymphoid cell-specific factor OTF2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The tissue-specific expression of <coref min="gene" id="C5">the MOPC 141 immunoglobulin heavy-chain gene</coref> was studied by using in vitro transcription.</sentence>
+<sentence id="S3">B-cell-specific transcription of <coref ref="C5" min="gene" type="IDENT" id="C6">this gene</coref> was dependent on the octamer element 5'-ATGCAAAG-3', located in the upstream region of <coref ref="C4" min="promoter" type="IDENT" id="C7">this promoter</coref> and in the promoters of all other immunoglobulin heavy- and light-chain genes.</sentence>
+<sentence id="S4">The interaction of <coref id="C8">purified octamer transcription factors 1 and 2 (OTF1 and OTF2)</coref> with <coref ref="C7" min="promoter" type="IDENT" id="C9">the MOPC 141 promoter</coref> was studied by using electrophoretic mobility shift assays and DNase I footprinting.</sentence>
+<sentence id="S5">Purified OTF1 from HeLa cells and OTF1 and OTF2 from B cells bound to identical sequences within <coref ref="C9" min="promoter" type="IDENT" id="C10">the heavy-chain promoter</coref>.</sentence>
+<sentence id="S6">The OTF interactions we observed extended over <coref id="C11">the heptamer element 5'-CTCAGGA-3'</coref>, and it seems likely that the binding of <coref ref="C8" min="factors" type="IDENT" id="C12">the purified factors</coref> involves cooperation between octamer and heptamer sites in <coref ref="C10" min="promoter" type="IDENT" id="C13">this promoter</coref>.</sentence>
+<sentence id="S7">In addition to these elements, we identified <coref min="element" id="C14">a second regulatory element</coref>, <coref ref="C14" type="APPOS" id="C15">the N element with the sequence 5'-GGAACCTCCCCC-3</coref>'.</sentence>
+<sentence id="S8">The N element could independently mediate low levels of transcription in both B-cell and HeLa-cell extracts, and, in conjunction with the octamer element, it can promote high levels of transcription in B-cell extracts.</sentence>
+<sentence id="S9"><coref ref="C15" min="element" type="IDENT" id="C16">The N element</coref> bound <coref ref="C1" type="IDENT" id="C17">a transcription factor</coref>, <coref ref="C17" type="APPOS" id="C18">NTF</coref>, <coref ref="C17" type="RELAT" id="C19">that</coref> is ubiquitous in cell-type distribution, and <coref ref="C17" type="IDENT" id="C20">NTF</coref> was distinct from <coref id="C21">any of the previously described proteins</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> bind to similar sequences.</sentence>
+<sentence id="S10">Based on these results, we propose that <coref id="C23">NTF and OTF2 interactions</coref> (<coref ref="C23" type="PRON" id="C24">both</coref> with <coref ref="C23" type="PRON" id="C25">their</coref> cognate DNA elements and possibly at the protein-protein level) may be critical to B-cell-specific expression and that <coref ref="C23" min="interactions" type="IDENT" id="C26">these interactions</coref> provide additional pathways for regulating gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

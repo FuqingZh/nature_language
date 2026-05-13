@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9728057">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9728057</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interleukin-6 production in <coref id="C1">hemorrhagic shock</coref> is accompanied by <coref min="recruitment" id="C2">neutrophil recruitment</coref> and lung injury.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Hemorrhagic shock (HS)</coref> initiates <coref min="cascade" id="C4">an inflammatory cascade</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> includes the production of cytokines and <coref ref="C2" min="recruitment" type="IDENT" id="C6">recruitment of neutrophils (PMN)</coref> and may progress to organ failure, inducing <coref id="C7">acute respiratory distress syndrome (ARDS)</coref>.</sentence>
+<sentence id="S3">To examine <coref id="C8">the hypothesis</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> <coref id="C10">interleukin-6 (IL-6)</coref> contributes to PMN infiltration and lung damage in <coref ref="C3" type="IDENT" id="C11">HS</coref>, we examined the lungs of rats subjected to unresuscitated and resuscitated HS for the <coref id="C12"><coref min="production" id="C13">production of <coref ref="C10" type="IDENT" id="C14">IL-6</coref></coref> and <coref min="activation" id="C15">activation of Stat3</coref></coref>.</sentence>
+<sentence id="S4">Using semiquantitative RT-PCR, we found a striking increase in IL-6 mRNA levels only in resuscitated HS, with peak levels observed 1 h after initiation of resuscitation.</sentence>
+<sentence id="S5">Increased IL-6 protein expression was localized to bronchial and alveolar cells.</sentence>
+<sentence id="S6">Electrophoretic mobility shift assay of protein extracts from shock lungs exhibited an increase in <coref ref="C15" min="activation" type="IDENT" id="C16">Stat3 activation</coref> with kinetics similar to IL-6 mRNA.</sentence>
+<sentence id="S7">In situ DNA binding assay determined <coref ref="C16" min="activation" type="IDENT" id="C17">Stat3 activation</coref> predominantly within <coref id="C18">alveoli</coref>.</sentence>
+<sentence id="S8">Intratracheal instillation of <coref ref="C14" type="IDENT" id="C19">IL-6</coref> alone into normal rats resulted in PMN infiltration into lung interstitium and <coref ref="C18" type="IDENT" id="C20">alveoli</coref>, marked elevation of bronchoalveolar lavage cellularity, and increased wet-to-dry ratio.</sentence>
+<sentence id="S9">These findings indicate that <coref ref="C12" type="IDENT" id="C21"><coref ref="C13" min="production" type="IDENT" id="C22">IL-6 production</coref> and <coref ref="C17" min="activation" type="IDENT" id="C23">Stat3 activation</coref></coref> occur early in <coref ref="C11" type="IDENT" id="C24">HS</coref> and may contribute to PMN-mediated lung injury, including <coref ref="C7" type="IDENT" id="C25">ARDS</coref> after <coref ref="C24" type="IDENT" id="C26">HS</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

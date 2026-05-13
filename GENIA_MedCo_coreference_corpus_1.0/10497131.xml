@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10497131">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10497131</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Affinity-driven peptide selection of an NFAT inhibitor more selective than cyclosporin A [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The flow of information from calcium-mobilizing receptors to <coref id="C10">nuclear factor of activated T cells (NFAT)-</coref>dependent genes is critically dependent on interaction between the phosphatase calcineurin and <coref ref="C10" type="IDENT" id="C12">the transcription factor NFAT</coref>.</sentence>
+<sentence id="S3"><coref min="peptide" id="C27">A high-affinity calcineurin-binding peptide</coref> was selected from combinatorial peptide libraries based on the calcineurin docking motif of <coref ref="C12" id="C3">NFAT</coref>.</sentence>
+<sentence id="S4"><coref ref="C27" type="IDENT" id="C25">This peptide</coref> potently inhibited NFAT activation and <coref ref="C3" type="IDENT" id="C13">NFAT-</coref>dependent expression of endogenous cytokine genes in T cells, without affecting the expression of <coref id="C28">other cytokines</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> require calcineurin but not <coref ref="C3" type="IDENT" id="C6">NFAT</coref>.</sentence>
+<sentence id="S5">Substitution of the optimized peptide sequence into the natural calcineurin docking site increased the calcineurin responsiveness of <coref ref="C6" type="IDENT" id="C7">NFAT</coref>.</sentence>
+<sentence id="S6"><coref id="C30">Compounds</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> interfere selectively with the calcineurin-NFAT interaction without affecting calcineurin phosphatase activity may be useful as <coref min="agents" id="C32">therapeutic agents</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> are less toxic than current drugs.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

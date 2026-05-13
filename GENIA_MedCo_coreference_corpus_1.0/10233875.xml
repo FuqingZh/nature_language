@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10233875">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10233875</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C1">NF-kappaB activation</coref> is required for C5a-induced interleukin-8 gene expression in mononuclear cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">C5a</coref>, <coref ref="C2" type="APPOS" id="C3">a potent peptide chemoattractant</coref>, stimulates <coref min="secretion" id="C4">interleukin-8 (IL-8) secretion</coref> from peripheral blood mononuclear cells (PBMC).</sentence>
+<sentence id="S3">Experiments were conducted to understand the mechanisms for <coref min="production" id="C5">C5a-induced IL-8 production</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> was 14-fold greater than that in unstimulated cells by 2 hours.</sentence>
+<sentence id="S4"><coref ref="C4" min="secretion" type="IDENT" id="C7">IL-8 secretion</coref> was accompanied by accumulation of IL-8 mRNA in the cytosol and by nuclear expression of a kappaB DNA binding activity within 30 minutes.</sentence>
+<sentence id="S5"><coref min="activity" id="C8">AP-1 but not NF-IL-6 DNA binding activity</coref> was also detected in C5a-stimulated PBMC; however, <coref ref="C8" type="PRON" id="C9">its</coref> delayed expression (maximal at 4 hours) suggested a less important role in the rapid production of IL-8.</sentence>
+<sentence id="S6">The correlation between C5a-induced kappaB binding activity and IL-8 gene expression was examined in <coref min="cells" id="C10">the RAW264.7 macrophage cells</coref> using reporter genes directed by the kappaB sequence from IkappaBalpha and IL-8 promoter regions.</sentence>
+<sentence id="S7">C5a-induced reporter gene expression was abolished by introducing mutations into the kappaB sites and by coexpression of a dominant negative IkappaBalpha construct resistant to agonist-induced phosphorylation.</sentence>
+<sentence id="S8"><coref min="toxin" id="C11">Pertussis toxin</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> ADP-ribosylates the Gi proteins known to couple to the C5a receptor, produced minimal inhibition of C5a-induced IL-8 expression and had little effect on C5a-induced calcium mobilization in <coref ref="C10" min="cells" type="IDENT" id="C13">RAW264.7 cells</coref>.</sentence>
+<sentence id="S9">These results suggest that <coref ref="C1" min="activation" type="IDENT" id="C14">NF-kappaB activation</coref> is required for C5a-induced IL-8 gene expression and that this response is mediated primarily through a pertussis toxin-insensitive pathway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

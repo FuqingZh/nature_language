@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2172166">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2172166</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of defensin resistance phenotypes associated with mutations in the phoP virulence regulon of <coref id="C1">Salmonella typhimurium</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The defensin sensitivities of <coref ref="C1" min="strains" type="IDENT" id="C2">Salmonella typhimurium strains with <coref min="mutations" id="C3">mutations in <coref id="C4">the phoP/phoQ two-component virulence regulon</coref></coref></coref> were tested by using purified defensins NP-1 and NP-2.</sentence>
+<sentence id="S3"><coref min="strains" id="C5">Strains with <coref ref="C3" min="mutations" type="IDENT" id="C6">mutations in either gene of the regulatory pair (<coref id="C7">phoP [transcriptional activator]</coref> or <coref id="C8">phoQ [membrane sensor kinase]</coref>)</coref></coref> had increased sensitivities to defensin.</sentence>
+<sentence id="S4">The predicted periplasmic domain of <coref ref="C8" min="protein" type="IDENT" id="C9">the PhoQ protein</coref> contained <coref min="domain" id="C10"><coref min="domain" id="C11">a markedly anionic domain</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> could interact with cationic proteins</coref> and <coref ref="C10" type="PRON" id="C13">that</coref> could be responsible for <coref min="resistance" id="C14">resistance to defensin</coref>.</sentence>
+<sentence id="S5">Because insertion mutations in <coref ref="C7" type="IDENT" id="C15">phoP</coref> are polar on <coref ref="C9" type="IDENT" id="C16">phoQ</coref>, we constructed <coref id="C17">strains</coref> <coref ref="C17" type="IDENT" id="C18">that</coref> expressed <coref ref="C16" min="protein" type="IDENT" id="C19">the PhoQ protein</coref> in the absence of <coref ref="C15" type="IDENT" id="C20">PhoP</coref> to test whether <coref ref="C14" min="resistance" type="IDENT" id="C21">resistance to defensin</coref> requires only the phoQ gene product.</sentence>
+<sentence id="S6">We found that <coref ref="C21" min="resistance" type="IDENT" id="C22">resistance to defensin</coref> requires the function of both components of this regulatory system, because <coref ref="C5" min="strains" type="IDENT" id="C23">strains expressing <coref ref="C19" type="IDENT" id="C24">PhoQ</coref> without <coref ref="C15" type="IDENT" id="C25">PhoP</coref></coref> were still markedly sensitive to defensins.</sentence>
+<sentence id="S7">This implied that a pag (phoP-activated gene) product is responsible for <coref ref="C22" min="resistance" type="IDENT" id="C26">defensin resistance</coref>.</sentence>
+<sentence id="S8">We also tested for the ability of <coref id="C27">defensins NP-1, NP-5, and HNP-1</coref> to activate pag expression and found that <coref ref="C27" min="peptides" type="IDENT" id="C28">these peptides</coref> have no effect.</sentence>
+<sentence id="S9"><coref ref="C26" min="resistance" type="IDENT" id="C29">Defensin resistance</coref> is not the only virulence characteristic controlled by <coref ref="C4" min="regulon" type="IDENT" id="C30">the PhoP-PhoQ regulon</coref> because <coref id="C31">mutations in pagC, as well as <coref min="ones" id="C32">ones in the phoP locus</coref></coref> <coref ref="C32" type="RELAT" id="C33">that</coref> resulted in constitutive pag activation (phenotype PhoPc), had no effect on <coref ref="C26" min="resistance" type="IDENT" id="C34">defensin resistance</coref>, even though <coref ref="C31" type="PRON" id="C35">they</coref> rendered the organism avirulent and deficient in survival within macrophages.</sentence>
+<sentence id="S10">The virulence defect conferred by <coref ref="C6" min="mutations" type="IDENT" id="C36">mutations in the phoP-phoQ two-component regulatory system</coref> is not completely explained by alterations in resistance to cationic proteins and involves the control of other proteins necessary for S. typhimurium survival within macrophages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

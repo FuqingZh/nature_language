@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2159684">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2159684</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Type II estrogen binding sites</coref> in <coref id="C2">human peripheral blood mononuclear cells</coref>: variations during <coref min="cycle" id="C3">the menstrual cycle</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously reported that <coref ref="C2" min="cells" type="IDENT" id="C4">human peripheral blood mononuclear cells (PBMC)</coref> contain <coref ref="C1" min="binding sites" type="IDENT" id="C5">type II estrogen binding sites (type II EBS)</coref>.</sentence>
+<sentence id="S3">In this study, the fluctuations of <coref ref="C5" type="IDENT" id="C6">type II EBS</coref> during <coref ref="C3" min="cycle" type="IDENT" id="C7">the menstrual cycle</coref> were analyzed in 6 normally menstruating women.</sentence>
+<sentence id="S4">Approximately 3 times higher levels of <coref ref="C6" type="IDENT" id="C8">type II EBS</coref> were found in the periovulatory period with respect to both follicular and luteal phases.</sentence>
+<sentence id="S5">In postmenopausal women <coref min="levels" id="C9">the mean type II EBS levels</coref> were similar to <coref ref="C9" type="PRON" id="C10">those</coref> observed in the follicular phase of <coref ref="C7" type="IDENT" id="C11">the cycle</coref>.</sentence>
+<sentence id="S6">However, in 3 postmenopausal patients a short course of estrogen or <coref id="C12">tamoxifen</coref> resulted in a marked increase of type II EBS levels.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C13">Tamoxifen</coref> was also found to compete with 17 beta-estradiol for <coref ref="C8" type="IDENT" id="C14">type II EBS</coref> in <coref ref="C4" type="IDENT" id="C15">PBMC</coref>, although to a lesser extent than diethylstilbestrol.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

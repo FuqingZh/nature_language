@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7590666">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7590666</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Vitamin E therapy of acute CCl4-induced hepatic injury in <coref id="C1">mice</coref> is associated with inhibition of <coref min="binding" id="C2">nuclear factor kappa B binding</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Oxidative stress</coref>, with reactive oxygen intermediate formation, may represent <coref min="mechanism" id="C4">a common mechanism</coref> by <coref ref="C4" type="RELAT" id="C5">which</coref> <coref min="injury" id="C6">liver injury</coref> is induced by diverse etiologies.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C7">Oxidative stress</coref> enhances <coref min="activity" id="C8">nuclear factor kappa B (NF-kappa B) activity</coref>, and <coref ref="C8" min="activity" type="IDENT" id="C9">NF-kappa B activity</coref> has been shown to enhance the expression of cytotoxic cytokines.</sentence>
+<sentence id="S4"><coref min="injury" id="C10">Acute hepatic injury caused by reactive oxygen intermediate production</coref> was induced by an intraperitoneal injection of <coref id="C11">CCl4</coref> in <coref ref="C1" type="IDENT" id="C12">mice</coref>.</sentence>
+<sentence id="S5"><coref ref="C10" min="injury" type="IDENT" id="C13">This injury</coref> was significantly inhibited by intravenous pretreatment of <coref ref="C12" type="IDENT" id="C14">the mice</coref> with a water-soluble emulsion of <coref id="C15">alpha-tocopherol</coref>.</sentence>
+<sentence id="S6">Alpha-tocopherol treatment of <coref ref="C14" min="mice" type="IDENT" id="C16">the mice given the <coref ref="C11" type="IDENT" id="C17">CCl4</coref></coref> also reduced <coref ref="C2" min="binding" type="IDENT" id="C18">the NF-kappa B binding</coref> to <coref id="C19">levels</coref> approaching <coref ref="C19" type="PRON" id="C20">those</coref> found in normal mice.</sentence>
+<sentence id="S7">In vitro treatment of a monocyte/macrophage cell line with <coref ref="C17" type="IDENT" id="C21">CCl4</coref> led to enhanced NF-kappa B binding and an increase in tumor necrosis factor-alpha (TNF-alpha) messenger RNA levels.</sentence>
+<sentence id="S8">Liver specimens taken from patients with acute fulminant hepatitis had markedly increased NF-kappa B binding activity in comparison with the binding of normal livers.</sentence>
+<sentence id="S9">These data demonstrate that abolishing acute hepatic injury with <coref ref="C15" type="IDENT" id="C22">alpha-tocopherol</coref>, <coref ref="C22" min="scavenger" type="APPOS" id="C23">a free radical scavenger</coref>, also eliminated increased NF-kappa B binding.</sentence>
+<sentence id="S10">It is tempting to speculate that enhanced NF-kappa B expression caused by free radical production/oxidative stress may modulate <coref ref="C6" min="injury" type="IDENT" id="C24">liver injury</coref>, perhaps through an effect on cytotoxic cytokine synthesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

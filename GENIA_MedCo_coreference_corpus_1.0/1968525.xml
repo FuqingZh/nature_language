@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1968525">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1968525</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="lysis" id="C1">Steroid mediated lysis of lymphoblasts</coref> requires the DNA binding region of <coref min="receptor" id="C2">the steroid hormone receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Glucocorticoids kill certain types of lymphoblasts, but the mechanisms are unknown.</sentence>
+<sentence id="S3">It is clear that sufficient numbers of <coref min="receptors" id="C3">functional glucocorticoid receptors</coref> are required to mediate <coref id="C4">lysis</coref>, but whether <coref ref="C3" type="PRON" id="C5">they</coref> do so through the classical model of steroid hormone activation and modulation of gene expression has not been established.</sentence>
+<sentence id="S4">In this report we have asked which region(s) of <coref ref="C2" min="receptor" type="IDENT" id="C6">the steroid receptor</coref> are important for mediating lysis in leukemic T lymphoblasts.</sentence>
+<sentence id="S5"><coref min="lymphoblasts" id="C7">CEM-ICR 27 leukemic lymphoblasts</coref>, <coref ref="C7" min="clone" type="APPOS" id="C8">a clone of <coref min="cells" id="C9">CEM cells</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> lack <coref ref="C3" min="receptors" type="IDENT" id="C11">functional glucocorticoid receptors</coref> and therefore are neither lysed by dexamethasone nor capable of showing <coref min="induction" id="C12">glutamine synthetase induction</coref></coref>, were provided with <coref ref="C6" min="receptors" type="IDENT" id="C13">steroid receptors</coref> by DNA transfections of various receptor gene constructs.</sentence>
+<sentence id="S6">We measured <coref ref="C1" min="lysis" type="IDENT" id="C14">steroid mediated lysis</coref>, <coref min="number" id="C15">receptor number</coref> and <coref ref="C12" min="induction" type="IDENT" id="C16">induction of glutamine synthetase</coref> in the transfected cells.</sentence>
+<sentence id="S7"><coref min="results" id="C17">Our results</coref> provide <coref id="C18">evidence</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> the lysis mechanism in <coref ref="C7" min="lymphoblasts" type="IDENT" id="C20">the ICR27 lymphoblasts</coref> is restored when <coref ref="C15" min="number" type="IDENT" id="C21">functional receptor number</coref> is restored.</sentence>
+<sentence id="S8"><coref min="region" id="C22">The DNA binding region specifying high affinity for GRE sites</coref> is required.</sentence>
+<sentence id="S9"><coref ref="C4" type="IDENT" id="C23">Lysis</coref> is mediated by <coref id="C24">any steroid</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> allows for activation of the receptor containing <coref ref="C22" min="region" type="IDENT" id="C26">such a region</coref>.</sentence>
+<sentence id="S10"><coref ref="C17" min="data" type="IDENT" id="C27">Our data</coref> support <coref id="C28">the view</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> <coref ref="C14" min="cell death" type="IDENT" id="C30">steroid-mediated cell death</coref> occurs by a process requiring direct interaction of steroid-receptor complexes with the genome.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

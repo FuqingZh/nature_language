@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8067997">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8067997</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of activation of <coref id="C1">transcription factor AP-1</coref> by <coref id="C2">CD28</coref> signalling in <coref id="C3">human T-cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Co-stimulation of <coref ref="C3" type="IDENT" id="C4">T-lymphocytes</coref> by T-cell receptor (TcR) occupancy and activation of the CD28 surface molecule results in enhanced proliferation and interleukin 2 (IL-2) production.</sentence>
+<sentence id="S3">The increase in IL-2 gene expression triggered by <coref ref="C2" type="IDENT" id="C5">CD28</coref> involves <coref id="C6">a kappa B-like sequence in the 5'-regulatory region of the IL-2 promoter</coref>, called <coref ref="C6" type="IDENT" id="C7">CD28-responsive element</coref>.</sentence>
+<sentence id="S4">Stimulation of <coref ref="C4" type="IDENT" id="C8">T-cells</coref> by <coref id="C9">agonistic anti-CD28 antibodies</coref> in conjunction with <coref id="C10">phorbol 12-myristate 13-acetate (PMA)-</coref> or TcR-derived signals induces the enhanced activation of <coref id="C11">the transcription factor NF-kappa B</coref>.</sentence>
+<sentence id="S5">Here we report that CD28 engagement, however, exerts opposite effects on <coref ref="C1" min="factor" type="IDENT" id="C12">the transcription factor AP-1</coref>.</sentence>
+<sentence id="S6">Whereas <coref ref="C9" type="IDENT" id="C13">anti-CD28</coref> together with <coref ref="C10" type="IDENT" id="C14">PMA</coref> increased the DNA binding and trans-activation activity of <coref ref="C11" type="IDENT" id="C15">NF-kappa B</coref>, PMA-induced activation of <coref ref="C12" type="IDENT" id="C16">AP-1</coref> was significantly suppressed.</sentence>
+<sentence id="S7">The inhibitory effect exerted by <coref ref="C13" type="IDENT" id="C17">anti-CD28</coref> was observed at the level of DNA binding as well as in functional reporter-gene assays.</sentence>
+<sentence id="S8">These results suggest that the two transcription factors are independently regulated and may perform different functions during T-cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

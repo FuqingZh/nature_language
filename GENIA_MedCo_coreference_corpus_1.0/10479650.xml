@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10479650">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10479650</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activators" id="C27">Peroxisome proliferator-activated receptor activators</coref> target <coref min="cells" id="C30">human endothelial cells</coref> to inhibit leukocyte-endothelial cell interaction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">An early event in <coref min="diseases" id="C28">acute and chronic inflammation and associated diseases</coref> such as <coref ref="C28" type="PART-WHOLE" id="C29">atherosclerosis and rheumatoid arthritis</coref> is the induced expression of specific adhesion molecules on the surface of <coref ref="C30" type="IDENT" id="C3">endothelial cells (ECs)</coref>, <coref ref="C3" type="RELAT" id="C31">which</coref> subsequently bind leukocytes.</sentence>
+<sentence id="S3"><coref min="receptors" id="C1">Peroxisome proliferator-activated receptors (PPARs)</coref>, <coref ref="C1" min="members" type="APPOS" id="C32">members of the nuclear receptor superfamily of transcription factors</coref>, are activated by fatty acid metabolites, peroxisome proliferators, and thiazolidinediones and are now recognized as important mediators in <coref min="response" id="C33">the inflammatory response</coref>.</sentence>
+<sentence id="S4">Whether <coref ref="C27" min="activators" id="C14"><coref ref="C1" type="IDENT" id="C2">PPAR</coref> activators</coref> influence <coref ref="C33" min="response" type="IDENT" id="C34">the inflammatory responses of <coref ref="C3" type="IDENT" id="C4">ECs</coref></coref> is unknown.</sentence>
+<sentence id="S5">We show that <coref ref="C14" min="activators" type="OTHER" id="C16">the PPAR activators 15-deoxy-Delta(12,14)-prostaglandin J(2) (15d-PGJ(2))</coref>, Wyeth 14643, ciglitazone, and troglitazone, but not BRL 49653, partially inhibit the induced expression of <coref id="C20">vascular cell adhesion molecule-1 (VCAM-1)</coref>, as measured by ELISA, and monocyte binding to <coref min="cells" type="IDENT" id="C10">human aortic endothelial cells (HAECs) activated by <coref min="pma" id="C7">phorbol 12-myristate 13-acetate (PMA)</coref> or</coref> lipopolysaccharide.</sentence>
+<sentence id="S6"><coref ref="C16" min="activators" type="IDENT" id="C35">The "natural" PPAR activator 15d-PGJ(2)</coref> had the greatest potency and was the only tested molecule capable of partially inhibiting the induced expression of E-selectin and neutrophil-like HL60 cell binding to <coref ref="C10" min="haecs" type="IDENT" id="C17"><coref ref="C7" min="pma" type="IDENT" id="C8">PMA-</coref>activated HAECs</coref>.</sentence>
+<sentence id="S7">Intracellular adhesion molecule-1 induction by <coref ref="C8" type="IDENT" id="C9">PMA</coref> was unaffected by any of the molecules tested.</sentence>
+<sentence id="S8">Both PPAR-alpha and PPAR-gamma mRNAs were detected in <coref ref="C17" type="IDENT" id="C18">HAECs</coref> by using reverse transcription-polymerase chain reaction and a ribonuclease protection assay; however, we have yet to determine which, if any, of <coref ref="C1" type="IDENT" id="C19">the PPARs</coref> are mediating this process.</sentence>
+<sentence id="S9">These results suggest that <coref ref="C14" min="activators" type="OTHER" id="C13">certain PPAR activators</coref> may help limit chronic inflammation mediated by <coref ref="C20" type="IDENT" id="C21">VCAM-1</coref> and monocytes without affecting acute inflammation mediated by E-selectin and neutrophil binding.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

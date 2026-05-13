@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10235509">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10235509</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HIV-1 reactivation in resting peripheral blood mononuclear cells of infected adults upon in vitro CD4 cross-linking by ligands of <coref id="C1">the CDR2-loop</coref> in <coref id="C2">extracellular domain 1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">HIV-1</coref> infects resting peripheral blood mononuclear cells (PBMCs) but remains inactive state until subsequent cell activation.</sentence>
+<sentence id="S3">We have demonstrated that the cross-linking of cell surface CD4 by gp120-anti-gp120 immune complexes or <coref id="C4">heat-inactivated HIV-1 (iHIV-1)</coref> is sufficient to trigger activation signals leading to <coref id="C5">virus reactivation (9)</coref>.</sentence>
+<sentence id="S4">In this study, we demonstrate that NF-kappaB nuclear translocation and stimulation of virus production by <coref ref="C4" type="IDENT" id="C6">iHIV-1</coref> were strictly linked to the concentrations of viral proteins used as exogenous stimuli.</sentence>
+<sentence id="S5">Moreover, we further investigated the physiologic relevance of these observations.</sentence>
+<sentence id="S6">When submitted to an in vitro CD4 cross-linking by <coref ref="C6" type="IDENT" id="C7">iHIV-1</coref>, <coref min="pbmcs" id="C8">PBMCs from HIV-1-infected patients</coref> were found to produce virus.</sentence>
+<sentence id="S7"><coref ref="C5" min="reactivation" type="IDENT" id="C9">This viral reactivation</coref> was associated with increased NF-kappaB nuclear translocation in <coref ref="C8" min="pbmcs" type="IDENT" id="C10">patients' PBMCs</coref>.</sentence>
+<sentence id="S8">Additionally, virus reactivation in resting PBMCs infected in vitro with <coref ref="C3" type="IDENT" id="C11">HIV-1</coref> was found to be specifically induced by ligands of <coref ref="C1" type="IDENT" id="C12">the CDR2-loop</coref> in domain 1 (D1) of <coref id="C13">CD4</coref> (virus envelope and anti-CD4 monoclonal antibodies).</sentence>
+<sentence id="S9">In contrast, virus reactivation was not observed following CD4 oligomerization by <coref id="C14">antibodies</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> bind other epitopes in <coref ref="C2" type="IDENT" id="C16">D1</coref>, including the D1/CDR3-loop.</sentence>
+<sentence id="S10">Finally, soluble CD4 (sCD4) prevented virus reactivation by D1/CDR2-loop ligands.</sentence>
+<sentence id="S11">Our results indicate that the signaling events initiated in PBMCs by oligomerization of <coref ref="C13" type="IDENT" id="C17">CD4</coref> at the D1/CDR2-loop can trigger HIV-1 upregulation in infected individuals.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

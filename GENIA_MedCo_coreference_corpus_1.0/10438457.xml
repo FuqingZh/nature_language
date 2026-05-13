@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10438457">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10438457</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Protein kinase C and calcineurin</coref> synergize to activate <coref id="C2">IkappaB kinase</coref> and <coref id="C3">NF-kappaB</coref> in <coref min="lymphocytes" id="C4">T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C5">The nuclear factor of kappaB (NF-kappaB)</coref> is <coref min="transcription factor" id="C6">a ubiquitous transcription factor</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> is key in the regulation of the immune response and inflammation.</sentence>
+<sentence id="S3">T cell receptor (TCR) cross-linking is in part required for <coref min="activation" id="C8">activation of <coref ref="C5" type="IDENT" id="C9">NF-kappaB</coref></coref>, <coref ref="C8" type="RELAT" id="C10">which</coref> is dependent on the phosphorylation and degradation of <coref id="C11">IkappaBalpha</coref>.</sentence>
+<sentence id="S4">By using Jurkat and primary human T lymphocytes, we demonstrate that <coref min="activation" id="C12">the simultaneous activation of <coref ref="C1" min="messengers" type="IDENT" id="C13">two second messengers of the TCR-initiated signal transduction</coref>, <coref ref="C13" type="APPOS" id="C14">protein kinase C (PKC) and calcineurin</coref></coref>, results in the synergistic activation of <coref ref="C2" min="complex" type="IDENT" id="C15">the IkappaBalpha kinase (IKK) complex</coref> but not of <coref min="kinase" id="C16">another putative IkappaBalpha kinase</coref>, <coref ref="C16" type="APPOS" id="C17">p90(rsk)</coref>.</sentence>
+<sentence id="S5">We also demonstrate that <coref ref="C15" min="complex" type="IDENT" id="C18">the IKK complex</coref>, but not <coref ref="C16" type="IDENT" id="C19">p90(rsk)</coref>, is responsible for <coref min="phosphorylation" id="C20">the in vivo phosphorylation of <coref ref="C11" type="IDENT" id="C21">IkappaBalpha</coref> mediated by <coref ref="C12" min="co-activation" type="IDENT" id="C22">the co-activation of <coref id="C23">PKC and calcineurin</coref></coref></coref>.</sentence>
+<sentence id="S6">Each second messenger is necessary, as inhibition of either one reverses the activation of <coref ref="C18" min="complex" type="IDENT" id="C24">the IKK complex</coref> and <coref ref="C20" min="phosphorylation" type="IDENT" id="C25">IkappaBalpha phosphorylation in vivo</coref>.</sentence>
+<sentence id="S7">Overexpression of dominant negative forms of IKKalpha and -beta demonstrates that only IKKbeta is the target for <coref ref="C23" type="IDENT" id="C26">PKC and calcineurin</coref>.</sentence>
+<sentence id="S8">These results indicate that within the TCR/CD3 signal transduction pathway <coref ref="C26" type="IDENT" id="C27">both PKC and calcineurin</coref> are required for the effective activation of <coref ref="C24" min="complex" type="IDENT" id="C28">the IKK complex</coref> and <coref ref="C9" type="IDENT" id="C29">NF-kappaB</coref> in <coref ref="C4" min="lymphocytes" type="IDENT" id="C30">T lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

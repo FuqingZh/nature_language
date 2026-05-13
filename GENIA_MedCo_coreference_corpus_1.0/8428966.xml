@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8428966">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8428966</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="components" id="C1">the nuclear and cytoplasmic components of <coref min="complex" id="C2">the lymphoid-specific nuclear factor of activated T cells (NF-AT) complex</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="complex" type="IDENT" id="C3">The lymphoid-specific transcription complex</coref>, <coref ref="C3" type="APPOS" id="C4">NF-AT</coref>, is involved in early gene activation in <coref id="C5">T cells</coref> and is assembled from <coref ref="C1" type="OTHER" id="C6"><coref min="factor" id="C7">a pre-existing, <coref ref="C5" type="IDENT" id="C8">T cell</coref> restricted cytoplasmic factor</coref> and <coref min="component" id="C9">an inducible ubiquitous nuclear component</coref></coref> within 30 min after activation through the antigen receptor.</sentence>
+<sentence id="S3">Recent studies have implicated <coref min="family" id="C10">the family of AP1 factors</coref> as components of <coref ref="C3" min="complex" type="OTHER" id="C11">the murine NF-AT complex</coref>.</sentence>
+<sentence id="S4">Evidence is provided here that <coref ref="C9" min="component" type="OTHER" id="C12">the nuclear component of <coref ref="C3" min="NF-AT" type="OTHER" id="C13">human NF-AT</coref></coref> contains <coref id="C14">the phorbol ester-inducible transcription factor AP1 (Jun/Fos)</coref>.</sentence>
+<sentence id="S5">We further characterize which <coref ref="C10" min="family" type="IDENT" id="C15">AP1 family</coref> members can assume this role.</sentence>
+<sentence id="S6">Antisera to <coref id="C16">Fos</coref> inhibits <coref min="DNA binding" id="C17"><coref ref="C13" type="IDENT" id="C18">NF-AT</coref> DNA binding</coref> as does an oligonucleotide containing a binding site for <coref ref="C14" type="OTHER" id="C19">AP1</coref>.</sentence>
+<sentence id="S7">Constitutive expression in vivo of <coref ref="C16" type="IDENT" id="C20">Fos</coref>, and to a lesser extent Fra-1, eliminates the requirement for <coref id="C21">phorbol 12-myristate 13-acetate (PMA)</coref> stimulation, leaving <coref min="transcription" id="C22">NF-AT-directed transcription</coref> responsive to calcium ionophore alone.</sentence>
+<sentence id="S8">Overexpression of cJun or JunD, but not <coref id="C23">JunB</coref>, also eliminates the requirement for <coref ref="C21" type="IDENT" id="C24">PMA</coref>, indicating that many but not all Jun- and Fos-related proteins functionally activate <coref ref="C22" min="transcription" type="OTHER" id="C25">NF-AT-dependent transcription</coref> in the presence of <coref ref="C7" min="component" type="IDENT" id="C26">the cytoplasmic component</coref>.</sentence>
+<sentence id="S9"><coref ref="C17" min="DNA binding" type="IDENT" id="C27"><coref ref="C18" type="IDENT" id="C28">NF-AT</coref> DNA binding</coref> can be reconstituted in vitro using semi-purified <coref ref="C19" type="IDENT" id="C29">AP1</coref> proteins mixed with cytosol from T lymphocytes.</sentence>
+<sentence id="S10"><coref ref="C20" type="IDENT" id="C30">Fos</coref> proteins are not needed for this reconstitution, and although <coref ref="C23" type="IDENT" id="C31">JunB</coref> is not functional, <coref ref="C31" type="PRON" id="C32">it</coref> can participate in the <coref ref="C27" min="DNA binding" type="IDENT" id="C33"><coref ref="C28" type="IDENT" id="C34">NF-AT</coref> DNA binding</coref> complex.</sentence>
+<sentence id="S11">Finally, we have partially purified <coref ref="C26" min="component" type="IDENT" id="C35">the cytoplasmic component of <coref ref="C34" type="IDENT" id="C36">NF-AT</coref></coref> and show by elution and renaturation from SDS-polyacrylamide gel electrophoresis gels that <coref ref="C35" type="PRON" id="C37">it</coref> has a molecular mass between 94 and 116 kDa and may have multiple differentially modified forms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9052839">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9052839</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">TRAMP</coref>, <coref ref="C1" min="receptor" type="APPOS" id="C2">a novel apoptosis-mediating receptor with sequence homology to <coref id="C3">tumor necrosis factor receptor 1 and</coref> Fas(Apo-1/CD95)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="member" type="IDENT" id="C4">A novel member of the tumor necrosis factor (TNF) receptor family</coref>, designated <coref ref="C4" type="IDENT" id="C5">TRAMP</coref>, has been identified.</sentence>
+<sentence id="S3">The structural organization of the 393 amino acid long human TRAMP is most homologous to <coref ref="C3" type="IDENT" id="C6">TNF receptor 1</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C7">TRAMP</coref> is abundantly expressed on thymocytes and lymphocytes.</sentence>
+<sentence id="S5"><coref ref="C7" type="PRON" id="C8">Its</coref> extracellular domain is composed of four cysteine-rich domains, and the cytoplasmic region contains a death domain known to signal apoptosis.</sentence>
+<sentence id="S6">Overexpression of <coref ref="C7" type="IDENT" id="C9">TRAMP</coref> leads to <coref min="responses" id="C10">two major responses</coref>, <coref ref="C10" type="APPOS" id="C11">NF-kappaB activation and apoptosis</coref>.</sentence>
+<sentence id="S7">TRAMP-induced cell death is inhibited by an inhibitor of ICE-like proteases, but not by Bcl-2.</sentence>
+<sentence id="S8">In addition, <coref ref="C9" type="IDENT" id="C12">TRAMP</coref> does not appear to interact with any of the known apoptosis-inducing ligands of the TNF family.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

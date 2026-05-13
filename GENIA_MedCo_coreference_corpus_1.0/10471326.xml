@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10471326">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10471326</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">E1A oncogene induction of cellular susceptibility to killing by <coref min="lymphocytes" id="C3">cytolytic lymphocytes</coref> through target cell sensitization to apoptotic injury.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">E1A oncogene expression increases mammalian cell susceptibility to lysis by <coref ref="C3" min="lymphocytes" type="IDENT" id="C4">cytolytic lymphocytes (CLs)</coref> at a stage in <coref min="interaction" id="C27">this intercellular interaction</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> is independent of cell surface recognition events.</sentence>
+<sentence id="S3">Since <coref ref="C4" type="IDENT" id="C5">CLs</coref> can induce either apoptotic or necrotic cell death, we asked whether E1A sensitization to <coref min="apoptosis" id="C23">injury-induced apoptosis</coref> is sufficient to explain <coref min="susceptibility" id="C32"><coref id="C8">E1A-</coref>induced cytolytic susceptibility</coref>.</sentence>
+<sentence id="S4"><coref min="cells" id="C29">Mouse, rat, hamster, and human cells</coref> <coref ref="C29" type="RELAT" id="C30">that</coref> were rendered cytolytic susceptible by <coref ref="C8" type="IDENT" id="C9">E1A</coref> were also sensitized to CL-induced and <coref min="apoptosis" id="C15">chemically induced apoptosis</coref>.</sentence>
+<sentence id="S5">In contrast, <coref ref="C9" type="IDENT" id="C19">E1A-</coref>positive cells were no more susceptible to injury-induced necrosis than <coref ref="C19" type="IDENT" id="C31">E1A-</coref>negative cells.</sentence>
+<sentence id="S6">Similar to induction of <coref ref="C32" min="susceptibility" type="OTHER" id="C13">cytolytic susceptibility</coref> and in contrast to other E1A activities, cellular sensitization to <coref ref="C15" min="apoptosis" type="IDENT" id="C16">chemically induced apoptosis</coref> depended on high-level E1A oncoprotein expression.</sentence>
+<sentence id="S7">Loss of both cytolytic susceptibility and sensitization to <coref ref="C16" min="apoptosis" type="IDENT" id="C18">chemically induced apoptosis</coref> was coselected during in vivo selection of <coref ref="C31" type="IDENT" id="C20">E1A-</coref>positive sarcoma cells for increased tumorigenicity.</sentence>
+<sentence id="S8">Furthermore, <coref min="proteins" id="C21">E1A mutant proteins</coref> <coref ref="C21" type="RELAT" id="C33">that</coref> cannot bind <coref min="coactivator" id="C34">the cellular transcriptional coactivator</coref>, <coref ref="C34" type="APPOS" id="C35">p300</coref>, and <coref ref="C21" type="RELAT" id="C36">that</coref> fail to induce <coref min="susceptibility" type="IDENT" id="C22">cytolytic susceptibility</coref> also failed to sensitize cells to <coref ref="C23" min="apoptosis" type="IDENT" id="C24">injury-induced apoptosis</coref>.</sentence>
+<sentence id="S9">These data indicate that <coref ref="C20" type="IDENT" id="C25">E1A</coref> induces susceptibility to killer cell-induced lysis through sensitization of cells to <coref ref="C24" min="apoptosis" type="IDENT" id="C26">injury-induced apoptosis</coref>.</sentence>
+<sentence id="S10">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

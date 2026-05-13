@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8901569">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8901569</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Silencing of human fetal globin expression is impaired in the absence of <coref id="C11">the adult beta-globin gene activator protein EKLF</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Globin genes are subject to tissue-specific and developmental stage-specific regulation.</sentence>
+<sentence id="S3">A switch from human fetal (gamma)-to adult (beta)-globin expression occurs within erythroid precursor cells of the adult lineage.</sentence>
+<sentence id="S4">Previously we and others showed by targeted gene disruption that <coref ref="C11" type="IDENT" id="C1">the zinc finger gene</coref>, <coref ref="C1" type="APPOS" id="C2">erythroid Kruppel-like factor (EKLF)</coref>, is required for expression of the beta-globin gene in mice, presumably through interaction with a high-affinity binding site in the proximal promoter.</sentence>
+<sentence id="S5">To examine the role of <coref ref="C2" type="IDENT" id="C3">EKLF</coref> in the developmental regulation of <coref id="C4">the human gamma-globin gene</coref> we interbred EKLF heterozygotes (+/-) with mice harboring a human beta-globin yeast artificial chromosome transgene.</sentence>
+<sentence id="S6">We find that in the absence of <coref ref="C3" type="IDENT" id="C5">EKLF</coref>, while human beta-globin expression is dramatically reduced, gamma-globin transcripts are elevated approximately 5-fold.</sentence>
+<sentence id="S7">Impaired silencing of gamma-globin expression identifies <coref ref="C5" type="IDENT" id="C7">EKLF</coref> as the first transcription factor participating quantitatively in the gamma-globin to beta-globin switch.</sentence>
+<sentence id="S8">Our findings are compatible with <coref min="model" id="C8">a competitive model of switching</coref> in <coref ref="C8" type="RELAT" id="C9">which</coref> <coref ref="C7" type="IDENT" id="C10">EKLF</coref> mediates an adult stage-specific interaction between the beta-globin gene promoter and <coref min="region" id="C12">the locus control region</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> excludes <coref ref="C4" type="IDENT" id="C6">the gamma-globin gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

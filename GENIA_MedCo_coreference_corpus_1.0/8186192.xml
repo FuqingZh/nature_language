@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8186192">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8186192</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Some antioxidants</coref> inhibit, in a co-ordinate fashion, <coref id="C2">the production of tumor necrosis factor-alpha, IL-beta, and IL-6 by <coref id="C3">human peripheral blood mononuclear cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="antioxidants" type="IDENT" id="C4">Some antioxidants</coref>, including butylated hydroxyanisole (BHA), tetrahydropapaveroline (THP), nordihydroguiauretic acid, and 10,11-dihydroxyaporphine (DHA), were found to be potent inhibitors of <coref ref="C2" min="production" type="IDENT" id="C5">the production of tumor necrosis factor (TNF)-alpha, IL-1 beta, and IL-6 by <coref ref="C3" min="cells" type="IDENT" id="C6">human peripheral blood mononuclear cells (PBMC)</coref></coref> stimulated by <coref id="C7">lipopolysaccharide (LPS)</coref> (IC50s in the low micromolar range).</sentence>
+<sentence id="S3"><coref id="C8">Inhibition of <coref id="C9">cytokine production</coref></coref> was gene selective and not due to general effects on protein synthesis.</sentence>
+<sentence id="S4"><coref ref="C8" min="inhibition" type="IDENT" id="C10">Inhibition of <coref ref="C9" min="production" type="IDENT" id="C11">cytokine production</coref></coref> by <coref ref="C6" type="IDENT" id="C12">PBMC</coref> was observed also when other inducers were used (staphylococci, silica, zymosan).</sentence>
+<sentence id="S5">Much higher concentrations of other antioxidants--including ascorbic acid, trolox, alpha-tocopherol, butylated hydroxytoluene, and the 5-lipoxygenase inhibitor zileuton--did not affect <coref ref="C11" min="production" type="IDENT" id="C13">the production of these cytokines</coref>.</sentence>
+<sentence id="S6">The active compounds did not inhibit IL-1-induced production of IL-6 in fibroblasts, showing the cell selectivity of the effect.</sentence>
+<sentence id="S7">Antioxidant-mediated inhibition of <coref ref="C13" min="production" type="IDENT" id="C14">cytokine production</coref> was correlated with low levels of the corresponding messenger RNAs.</sentence>
+<sentence id="S8">Nuclear run-on experiments showed that THP inhibited transcription of the IL-1 beta gene.</sentence>
+<sentence id="S9">THP decreased the concentration of the transcription factors NF-kappa B and AP-1 detected in nuclear extracts of <coref ref="C12" type="IDENT" id="C15">PBMC</coref> cultured in the presence or absence of <coref ref="C7" type="IDENT" id="C16">LPS</coref>.</sentence>
+<sentence id="S10">THP and DHA markedly decreased the levels of TNF-alpha and IL-1 beta in the circulation of mice following LPS injection.</sentence>
+<sentence id="S11">Thus antioxidants vary widely in potency as inhibitors of the activation of transcription factors and of the transcription of genes for pro-inflammatory cytokines.</sentence>
+<sentence id="S12">Coordinate inhibition of the transcription of genes for inflammatory cytokines could provide a strategy for therapy of diseases with inflammatory pathogenesis and for septic shock.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

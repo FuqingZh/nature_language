@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9663467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9663467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Thrombopoietin</coref> supports in vitro erythroid differentiation via <coref ref="C1" type="PRON" id="C2">its</coref> specific receptor c-Mpl in <coref min="cell line" id="C3">a human leukemia cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Thrombopoietin (TPO)</coref> acts on megakaryopoiesis and <coref id="C5">erythropoiesis</coref> in vitro and in vivo.</sentence>
+<sentence id="S3">We isolated a <coref min="subline" id="C6">novel subline</coref>, <coref ref="C6" type="APPOS" id="C7">UT-7/GMT</coref>, from <coref ref="C3" type="IDENT" id="C8">the human leukemia cell line UT-7/GM</coref> (N. Komatsu, et al., Blood, 89: 4021-4033, 1997).</sentence>
+<sentence id="S4">A small population of <coref min="cells" id="C9">UT-7/GM cells</coref> positively stained for <coref id="C10">hemoglobin (Hb)</coref> after a 7-day exposure to <coref ref="C4" type="IDENT" id="C11">TPO</coref>.</sentence>
+<sentence id="S5">More than 50% of TPO-treated UT-7/GMT cells positively stained for <coref ref="C10" type="IDENT" id="C12">Hb</coref>.</sentence>
+<sentence id="S6">Using <coref ref="C9" min="cells" type="IDENT" id="C13">UT-7/GMT cells</coref>, we examined how <coref ref="C11" type="IDENT" id="C14">TPO</coref> promotes hemoglobinization.</sentence>
+<sentence id="S7"><coref ref="C14" type="IDENT" id="C15">TPO</coref> induced tyrosine phosphorylation of the TPO receptor but not <coref min="receptor" id="C16">the erythropoietin (EPO) receptor</coref>.</sentence>
+<sentence id="S8">There was no competition between <coref ref="C15" type="IDENT" id="C17">TPO</coref> and EPO for binding to <coref ref="C16" min="receptor" type="IDENT" id="C18">EPO receptor</coref>.</sentence>
+<sentence id="S9">These findings suggest that <coref ref="C17" type="IDENT" id="C19">TPO</coref> has a direct effect on hemoglobinization via a specific receptor on <coref ref="C13" min="cells" type="IDENT" id="C20">UT-7/GMT cells</coref>.</sentence>
+<sentence id="S10">Isoelectric focusing demonstrated that <coref ref="C19" type="IDENT" id="C21">TPO</coref> induced fetal and adult Hb synthesis, whereas EPO induced embryonic, fetal, and adult Hb synthesis.</sentence>
+<sentence id="S11">Thus, our data suggest that <coref ref="C21" type="IDENT" id="C22">TPO</coref> has a distinct action on <coref ref="C5" type="IDENT" id="C23">erythropoiesis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

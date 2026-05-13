@@ -1,0 +1,280 @@
+amyloid	relation	tau	Abeta	streptozotocin	STZ	formalin	Tau	aMCI	FDG	aducanumab	ThT	protein
+tau	relation	threonine	P301L	LRP1	apoE	AbetaPP	Tau	protein	CMBs	PRNP	Akt	beta	Abeta	GSH	IAPP	BPSD	NSE	NFL	Thr181	TDP-43	MCI	age	MARK4	Abeta42	MAPT	CSF	copper	amyloid	rTg4510	AlCl3	phosphate	Ca2	glutamate	ALA	urea	Ser262	TrkB	AChE	Zn	PTI-125	rapamycin	K18	cysteine	GSK3beta	NfL	PrP	CMKLR1	interleukin	superoxide
+PINK1	relation	PTEN	cholesterol
+OPTN	relation	cholesterol
+Abeta	relation	protein	Ca2	taurine	tau	BDNF	neprilysin	IDE	Tau	miR-146a	Abeta42	iron	MTT	AbetaO	APN	MDA	fibrinogen	thrombin	hIAPP	BV2	PS1	ethanol	APOE	HDAC1	PSD-95	interleukin	CSF	serine	FDG	APOE4	TREM2	caspase	R47H	Drp1	CREB	IL-1beta	age	nAChR	Glu	ThT	caspase-1	mTOR	Cu	flortaucipir	REDD1	BACE1	p53	calcium	IAPP	Iba1	RAGE	ER	p75NTR	TRPM2	LRP1	Ng	LPS	TNFAIP1	PrPC	GPx-1	caspase-3	crocin	florbetapir	amyloid	GSH	CU	GFAP	ROS	AQP4	EAAC1	tPA	AbetaPP	insulin	Cx43	BaP	serum	GM1	ganglioside	CMKLR1	IL-34
+norepinephrine	relation	tau	Tau
+AChE	relation	quercetin	ACh	memantine	galantamine	donepezil	Abeta	H2O2	Donepezil	BChE
+LRP1	relation	tau	Abeta
+acetylcholinesterase	relation	tacrine	lipid	acetylcholine	Abeta	DPPH	tau
+RSV	relation	SIRT1	DAPK1
+protein	relation	fructose	tau	phospholipids	Tg2576	GO	Abeta	Abeta42	acetylcholine	cysteine	rapamycin	heparin	beta	BACE1	lipid	calcium	glucose	cholesterol	Aggregatin	glutamate	alcohol	Fe	CSF	PSEN1
+Melatonin	relation	SIRT1	CSF	beta
+malondialdehyde	relation	JNK
+galantamine	relation	AChE	BChE	acetylcholinesterase	hAChE
+PrPC	relation	Abeta	copper
+mTOR	relation	rapamycin	CCH
+Hcy	relation	MCI	serum
+calcium	relation	tau	Abeta42	NMDAR
+tyrosine	relation	Ang	beta
+beta	relation	Abeta	Ca2	calcium	tau	serine	Bcl-2	Tau	phosphate	CU	AChE	curcumin
+ApoE4	relation	ApoE3	Tau	Abeta
+adenosine	relation	protein
+age	relation	tau	Abeta	benzoate	donepezil	purine	eosin	SDs	ADP	LRP	WMH	beta	triglycerides	protein	lipids	levodopa	PA	Fe
+WMH	relation	MCI
+CMBs	relation	NFL	age
+GB	relation	SOD	MDA
+Abeta42	relation	tau	neprilysin	CSF	lactate	Ng	CHI3L1	serum	protein	PS2	PS1	amyloid	acetylcholine	cholinesterase	acetylcholinesterase	CCL2	Abeta	RAGE	PrPC	BDNF	age	Tau	MCI	MoCA	IL-34
+H2O2	relation	thrombin	Abeta
+artemisinin	relation	gephyrin	beta	CREB
+donepezil	relation	acetylcholinesterase	butyrylcholinesterase	AChE	protein	CYP2D6	Ca2
+glucose	relation	insulin	protein	TXNIP	TNFalpha	Abeta	age	BV-2	MCI	tau	beta	AMPK
+acetylcholine	relation	protein	ACh	acetylcholinesterase	choline
+ROS	relation	age	NOX4	acetylcholinesterase	TXN2	RAGE
+methionine	relation	PRNP
+AMPK	relation	resveratrol	tau
+resveratrol	relation	protein	DAPK1
+serum	relation	EVOO	tau	Abeta42	serine
+memantine	relation	AChE	Amyloid	Ca2	TNF	TREM2	interleukin
+heme	relation	bilirubin	iron
+TREM2	relation	lipids	amyloid	tau	Abeta
+hTau	relation	tau
+pTau	relation	Abeta
+iron	relation	beta	serum	CSF	Abeta	tau	heme	metal	Nrf2	protein
+nicotine	relation	Akt
+flavonoids	relation	Abeta	BDNF
+NQO1	relation	glucose
+NOX4	relation	ROS
+Scopolamine	relation	butyrylcholinesterase	serum
+Curcumin	relation	ApoE4	Abeta	AMPK
+kaempferol	relation	ER	ERK
+ApoE	relation	tau	iron	age
+alcohol	relation	Abeta
+ADAM10	relation	Abeta	BACE1	protein
+Tau	relation	ALA	tau	heparin	Nrf2	LC3	PPA	threonine	CSF	beta	protein	apoE	AKT	Abeta	Ser262	Thr181	MCI	CX3CR1	GSK3beta	ERK
+ALA	relation	Tau	protein	tau	insulin
+MTT	relation	BMP4	protein	calmodulin	tau	CaM
+donanemab	relation	tau
+CR	relation	Abeta	MCI	Tau
+IL-1beta	relation	LPS	ATP	Abeta
+SST14	relation	Abeta42	Abeta
+p53	relation	SIRT1	nicotinamide
+cholesterol	relation	protein	DHCR24	serum	amyloid	tau	threonine	Abeta	ER	beta
+Ca2	relation	Abeta	ATP	glutamate	ROS
+PS1	relation	Abeta	protein
+genistein	relation	protein	HO-1	Tau	ERK	insulin	amyloid
+crocin	relation	Abeta
+butyrylcholinesterase	relation	BChE	acetylcholine	alkaloids	acetylcholinesterase
+transthyretin	relation	anthocyanins	Abeta
+NfL	relation	tau	Ng	Abeta42	Tau	CSF
+APOE	relation	lipids	Abeta	CU	tau
+choline	relation	APOE4	TMAO
+alkaloids	relation	acetylcholinesterase	AChE	BChE
+purine	relation	acetylcholinesterase
+CU	relation	amyloid	CSF
+E2	relation	beta	COX-2	insulin	ER	age
+NAC	relation	protein
+glutathione	relation	malondialdehyde	MDA	catalase
+fibrinogen	relation	Abeta
+lipids	relation	beta	MCI	cholesterol	tau	TREM2	DAP12
+VA	relation	Abeta
+BV-2	relation	LPS	lipopolysaccharide	ALA	iNOS
+TDP-43	relation	Abeta	tau
+STZ	relation	insulin	mTOR
+glutamate	relation	CSF	IGF-1
+hIAPP	relation	Abeta
+ABCA1	relation	cholesterol	phospholipid
+Age	relation	Abeta	age
+cannabidiol	relation	CBD	interleukin	BACH1	NRF2
+HIF-1alpha	relation	Abeta
+N2a	relation	Abeta42
+IL-6	relation	LPS	rapamycin
+LPS	relation	p65	apoE	Abeta	tau	Ca2	BV-2	Trem2	AKT
+fluorodeoxyglucose	relation	amyloid
+FDG	relation	ATP	Abeta
+ATP	relation	Abeta	Ca2	NLRP3	protein	tau
+APOE4	relation	Abeta	Abeta42
+oligosaccharides	relation	Abeta	protein
+GSDMD	relation	Tau
+tacrine	relation	AChE	BChE
+MCI	relation	Abeta42	tau	threonine	aMCI	Abeta	CU	WMH
+fingolimod	relation	CA1	protein
+nAChR	relation	Abeta
+Metformin	relation	tau	Abeta
+oil	relation	acetylcholinesterase
+GSK-3beta	relation	tau	water	glucose
+SOD1	relation	Cu	Zn
+Cu	relation	protein	Abeta
+PS2	relation	calcium
+BDNF	relation	Abeta42	ethanol	cortisol
+NCAM1	relation	Glu
+aMCI	relation	age	MCI	serum	CA3
+Donepezil	relation	AChE	acetylcholinesterase
+CCH	relation	mTOR	protein
+heparin	relation	protein	PHF6
+DAPK1	relation	RSV
+B12	relation	lipids
+N	relation	Abeta	BACE1	Mfn2
+melatonin	relation	MCI	Abeta
+selenium	relation	serum
+Se	relation	serum
+GSK-3	relation	adenosine	glycogen	glucose
+ILEI	relation	Abeta
+Iron	relation	amyloid	tau	protein
+GSH	relation	Abeta	protein	noradrenaline
+ThT	relation	tau
+ADP	relation	LRP
+miR-155	relation	lipopolysaccharide
+BACE1	relation	Abeta	resveratrol	protein
+PGE2	relation	glucose	glycogen
+ACE	relation	florbetapir
+cannabinoids	relation	acetylcholinesterase
+p62	relation	rapamycin
+rapamycin	relation	protein	insulin	mTOR	serum
+Resveratrol	relation	protein
+Fe	relation	serum
+Zn	relation	serum
+ALK	relation	tau
+presenilin	relation	Abeta
+indole	relation	AChE
+sevoflurane	relation	age
+CSF	relation	Abeta42	tau
+AQP4	relation	age	tau	Tau
+GFAP	relation	Abeta
+H2S	relation	Tau
+bexarotene	relation	beta
+sodium	relation	water	age
+MK6240	relation	tau
+mercury	relation	tau
+benzoate	relation	MCI
+JNK	relation	tau	Abeta
+CSF1R	relation	Abeta
+neprilysin	relation	Abeta	Abeta42
+Congo	relation	curcumin
+Tacrine	relation	acetylcholinesterase
+DYRK1A	relation	serine	tau
+DHA	relation	MCI	NeuN	caspase-3	BDNF
+arginine	relation	age
+anthocyanins	relation	Abeta
+CHRFAM7A	relation	Abeta	nAChR
+CS	relation	tau	oligosaccharides
+PBM	relation	JNK3	ERK
+ERK	relation	PBM
+lipid	relation	age	ABCA7
+graphene	relation	beta	protein
+AEP	relation	Tau
+triggering	relation	resveratrol
+PSEN1	relation	Abeta
+curcumin	relation	amyloid	protein	Abeta	AChE
+emodin	relation	protein
+iNOS	relation	tau
+riluzole	relation	beta	age
+Dex	relation	Abeta
+Neurogranin	relation	calmodulin	calcium	tau
+IAPP	relation	Abeta
+BPA	relation	PDI	arginine
+PDI	relation	BPA
+lipopolysaccharides	relation	Tau
+ChAT	relation	SA
+CLU	relation	tau	Abeta
+ER	relation	Abeta	cholesterol
+Transthyretin	relation	Abeta	amyloid
+TTR	relation	Abeta
+AbetaPP	relation	aducanumab
+Ng	relation	heparin
+TTBK1	relation	tau
+glycogen	relation	lactate
+metformin	relation	tau
+Nrf2	relation	genistein	Abeta	tau	flavonoids
+quercetin	relation	cholinesterase
+netrin-1	relation	MTT
+Rivastigmine	relation	acetylcholinesterase	the
+TLX	relation	CCH	SIRT1
+PDE4D	relation	tau	serine
+carotenoids	relation	age
+NFL	relation	Tau
+GO	relation	mTOR
+piperine	relation	acetylcholinesterase
+CBD	relation	protein
+rosiglitazone	relation	hAChE
+BMAA	relation	NLRP3
+SOD	relation	phospholipids
+polyphenols	relation	amyloid	beta
+ABCG4	relation	cholesterol	oxysterols
+streptozotocin	relation	Drp1
+HDAC6	relation	tau	NMDAR	memantine
+P301S	relation	tau
+Iba1	relation	Abeta
+YKL-40	relation	tau
+RAGE	relation	N	Abeta	Abeta42
+aid	relation	DMF
+lysine	relation	protein
+MAPT	relation	tau
+cysteine	relation	PP2A
+PP2A	relation	cysteine	tau
+orexin	relation	MTT
+benfotiamine	relation	MCI
+APOE2	relation	cholesterol
+KIF1A	relation	Ser	GSK3beta
+CYP2D6	relation	donepezil
+synaptophysin	relation	Tau	GSK-3beta	ERK
+GPx-1	relation	Abeta	ERK
+adiponectin	relation	DNP	APN
+APN	relation	DNP
+saponins	relation	protein
+DAP12	relation	lipopolysaccharide	LPS	TREM2
+AbetaO	relation	STAT3
+dopamine	relation	CA1
+EVOO	relation	MCI
+GA	relation	age	ADAM10
+CDK5	relation	glutamate
+eIF2alpha	relation	Abeta
+bilirubin	relation	serum
+Iba-1	relation	protein	Abeta
+klotho	relation	Abeta	FGF21
+PiB	relation	age
+gantenerumab	relation	Abeta
+nitrogen	relation	age	transthyretin
+mammalian	relation	rapamycin
+thiol	relation	protein
+sEH	relation	urea
+caffeine	relation	Abeta	tau
+cortisol	relation	MCI
+taurine	relation	age
+amide	relation	beta
+water	relation	CSF
+AKT	relation	rapamycin
+GSK3beta	relation	acetylcholine
+insulin	relation	Abeta
+PPAR&gamma	relation	serine
+IGF-1	relation	tau	PA
+tPA	relation	Abeta	PAI-1	acetylcholine
+glutamine	relation	hTau
+aluminum	relation	beta	tau	glutathione
+TXN2	relation	ROS
+GM1	relation	Abeta	ganglioside
+TMAO	relation	PERK
+PTEN	relation	Abeta
+apoE4	relation	urea
+DMF	relation	protein	Bax
+DL0410	relation	BDNF
+Genistein	relation	amyloid	ChAT	NR2B
+miR-129	relation	Dex
+EAAC1	relation	glutamate
+hAPP	relation	Abeta
+Amyloid	relation	tau
+GnRH	relation	Abeta
+MTHFR	relation	homocysteine
+Keap1	relation	Nrf2	MDA	SOD
+polysaccharides	relation	acetylcholinesterase	Zn
+Presenilin	relation	Abeta
+MMP-2	relation	Abeta
+PA	relation	serum
+copper	relation	serum
+serine	relation	Abeta
+FUS	relation	tau
+phospholipids	relation	Ca2
+CREB	relation	artemisinin
+IL-34	relation	Abeta42	CSF	Abeta
+CaM	relation	tau
+RAB39B	relation	Abeta

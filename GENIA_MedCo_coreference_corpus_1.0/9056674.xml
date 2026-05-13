@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9056674">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9056674</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">AML1a</coref> but not <coref id="C2">AML1b</coref> inhibits erythroid differentiation induced by sodium butyrate and enhances the megakaryocytic differentiation of <coref min="cells" id="C3">K562 leukemia cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">AML1 may play a role in growth and differentiation of <coref min="cells" id="C4">cells along erythroid and/or megakaryocytic lineages</coref>, because a significant level of the AML1 gene is expressed in <coref ref="C4" min="cells" type="IDENT" id="C5">these cells</coref>.</sentence>
+<sentence id="S3">We overexpressed <coref min="proteins" id="C6">AML1a (without the transcription-activating domain) and AML1b (with the domain) proteins</coref> in <coref ref="C3" min="cells" type="IDENT" id="C7">K562 leukemia cells</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> can be induced to differentiate into hemoglobin-producing cells and megakaryocytes.</sentence>
+<sentence id="S4">The AML1a-transfected K562 cells had a reduced capacity to differentiate in the presence of sodium n-butyrate but not in the presence of other inducers, such as hemin, 1-beta-D-arabinofuranosylcytosine, and herbimycin A.</sentence>
+<sentence id="S5">The AML1 antisense oligodeoxynucleotide but not the sense oligomer recovered <coref ref="C1" type="PRON" id="C9">its</coref> differentiation-inducing capacity in the presence of butyrate.</sentence>
+<sentence id="S6">On the other hand, <coref ref="C2" type="IDENT" id="C10">AML1b</coref> conferred a similar differentiation-inducing capacity upon K562 cells transfected with vector alone.</sentence>
+<sentence id="S7">AML1a expression was associated with enhanced sensitivity to megakaryocytic differentiation induced by phorbol ester.</sentence>
+<sentence id="S8">These results provide evidence that <coref ref="C6" min="proteins" type="IDENT" id="C11">AML1 proteins</coref> play a role in erythroid and megakaryocytic differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

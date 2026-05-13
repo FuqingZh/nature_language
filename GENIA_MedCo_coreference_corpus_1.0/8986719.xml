@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8986719">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8986719</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="signaling" id="C12">Signaling via <coref id="C1">IL-2</coref> and <coref id="C2">IL-4</coref></coref> in <coref id="C3">JAK3-</coref>deficient severe combined immunodeficiency lymphocytes: <coref ref="C3" type="IDENT" id="C4">JAK3-</coref>dependent and independent pathways.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Both <coref ref="C1" type="IDENT" id="C5">IL-2</coref> and <coref ref="C2" type="IDENT" id="C6">IL-4</coref> bind to receptors containing the common gamma chain and <coref ref="C4" type="IDENT" id="C7">JAK3</coref>.</sentence>
+<sentence id="S3">Although <coref ref="C7" type="IDENT" id="C8">JAK3</coref> is required for proper lymphoid development, the precise roles of this kinase in <coref ref="C12" min="signaling" type="IDENT" id="C11">IL-2 and IL-4 signaling</coref> in lymphocytes have not been defined.</sentence>
+<sentence id="S4">Here, we have studied <coref ref="C5" type="IDENT" id="C13"><coref ref="C11" min="signaling" type="IDENT" id="C28">IL-2</coref> and <coref ref="C6" type="IDENT" id="C14">IL-4</coref> signaling</coref> in B cell lines lacking <coref ref="C8" type="IDENT" id="C29">JAK3</coref>.</sentence>
+<sentence id="S5">Although <coref ref="C13" type="IDENT" id="C15">IL-2-</coref>induced phosphorylation of IL-2R beta, <coref id="C18">JAK1</coref>, and STAT5 all required the presence of <coref ref="C29" type="IDENT" id="C16">JAK3</coref>, <coref ref="C14" type="IDENT" id="C17">IL-4-</coref>mediated phosphorylation of <coref ref="C18" type="IDENT" id="C19">JAK1</coref>, STAT6, and insulin receptor substrates 1 and 2 did not.</sentence>
+<sentence id="S6">However, <coref ref="C17" type="IDENT" id="C20">IL-4-</coref>induced effects were clearly improved following JAK3 expression.</sentence>
+<sentence id="S7">These data indicate that <coref ref="C11" min="signaling" type="PART-WHOLE" id="C21"><coref ref="C20" type="IDENT" id="C22">IL-4</coref> signaling</coref> occurs in the absence of of <coref ref="C16" type="IDENT" id="C23">JAK3</coref>, but is comparatively inefficient.</sentence>
+<sentence id="S8">These findings may help in understanding the pathogenesis of <coref id="C24">the immunodeficiency</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> occurs with mutations of <coref ref="C23" type="IDENT" id="C26">JAK3</coref> and may suggest a mechanism for the pleiotropic effects of <coref ref="C22" type="IDENT" id="C27">IL-4</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

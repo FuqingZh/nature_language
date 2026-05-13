@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8573381">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8573381</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="variant a" id="C1">Human herpesvirus 6 variant A</coref>, but not <coref id="C2">variant B</coref>, infects EBV-positive B lymphoid cells, activating the latent EBV genome through a BZLF-1-dependent mechanism.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Human herpesvirus 6</coref>, <coref ref="C3" type="APPOS" id="C4">a predominantly T lymphotropic virus</coref>, has been recently shown to infect <coref min="B cell lines" id="C5">some EBV-positive B cell lines</coref>, and to induce in <coref ref="C5" type="PRON" id="C6">them</coref> the activation of the EBV lytic cycle.</sentence>
+<sentence id="S3">Here we have confirmed and extended such observations, showing that (1) this phenomenon is restricted to <coref ref="C1" min="variant a" type="IDENT" id="C7">the variant A of <coref ref="C3" type="IDENT" id="C8">HHV-6</coref></coref>: in fact two isolates belonging to <coref ref="C2" min="variant b" type="IDENT" id="C9">the HHV-6 variant B</coref> (BA92 and Z29) were neither able to infect any B cell line, independently of the EBV status, nor to induce the EBV genome expression.</sentence>
+<sentence id="S4">The only exception is represented by <coref min="cells" id="C10">the P3HR1 cells</coref>, in <coref ref="C10" type="RELAT" id="C11">which</coref>, however, the infection by <coref ref="C9" type="IDENT" id="C12">the variant B</coref> does not determine induction of EBV antigens; (2) the presence of the EBV genome contributes to the susceptibility of the B cell lines to HHV-6 infection, increasing the binding sites and the percentage of infectable cells, as detected by immunoelectron microscopy; and (3) HHV-6 infected T cells, transfected with plasmids bearing <coref min="regions" id="C13">the promoter regions of the EBV early genes BZLF1 and BMRF1</coref>, show a strong transactivation of <coref ref="C13" min="promoters" type="IDENT" id="C14">these promoters</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

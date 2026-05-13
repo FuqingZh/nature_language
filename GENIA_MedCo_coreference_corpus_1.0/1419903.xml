@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1419903">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1419903</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="regulation" id="C1">Regulation of c-jun expression during <coref min="induction" id="C2">induction of <coref id="C3">monocytic differentiation</coref></coref></coref> by <coref id="C4">okadaic acid</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The present work has examined the effects of <coref ref="C4" type="IDENT" id="C5">okadaic acid</coref>, <coref ref="C5" min="inhibitor" type="APPOS" id="C6">an inhibitor of type 1 and 2A protein phosphatases</coref>, on <coref ref="C1" min="regulation" type="IDENT" id="C7">the regulation of c-jun expression during <coref ref="C3" min="monocytic differentiation" type="OTHER" id="C8">monocytic differentiation of <coref min="cells" id="C9">U-937 leukemia cells</coref></coref></coref>.</sentence>
+<sentence id="S3">The results demonstrate that <coref ref="C5" type="IDENT" id="C10">okadaic acid</coref> treatment is associated with <coref ref="C2" min="induction" type="OTHER" id="C11">induction of a differentiated monocyte phenotype</coref> characterized by: (a) growth arrest; (b) increases in Mac-1 cell surface antigen expression; (c) down-regulation of c-myc transcripts; and (d) induction of tumor necrosis factor gene expression.</sentence>
+<sentence id="S4"><coref ref="C11" min="induction" type="IDENT" id="C12">This induction of <coref ref="C8" type="OTHER" id="C13">monocytic differentiation</coref></coref> was associated with transient increases in <coref min="levels" id="C14"><coref id="C15">c-jun mRNA</coref> levels</coref>, <coref ref="C14" type="RELAT" id="C16">which</coref> were maximal at 6 h.</sentence>
+<sentence id="S5">Similar effects were obtained for the c-fos gene.</sentence>
+<sentence id="S6">Run-on analysis demonstrated <coref min="levels" id="C17">detectable levels of <coref min="transcription" id="C18">c-jun transcription</coref></coref> in <coref ref="C9" min="cells" type="OTHER" id="C19">U-937 cells</coref> and that <coref ref="C17" min="rate" type="OTHER" id="C20">this rate</coref> is increased approximately 40-fold following <coref ref="C10" type="IDENT" id="C21">okadaic acid</coref> exposure.</sentence>
+<sentence id="S7"><coref ref="C14" min="levels" type="IDENT" id="C22"><coref ref="C15" type="IDENT" id="C23">c-jun mRNA</coref> levels</coref> were superinduced in cells treated with both <coref ref="C21" type="IDENT" id="C24">okadaic acid</coref> and <coref id="C25">cycloheximide</coref>, whereas inhibition of protein synthesis had little, if any, effect on <coref ref="C18" min="transcription" type="OTHER" id="C26">okadaic acid-induced c-jun transcription</coref>.</sentence>
+<sentence id="S8">The half-life of <coref ref="C23" type="IDENT" id="C27">c-jun mRNA</coref> was similar (45-50 min) in both untreated and okadaic acid-induced cells.</sentence>
+<sentence id="S9">In contrast, treatment with both <coref ref="C24" type="IDENT" id="C28">okadaic acid</coref> and <coref ref="C25" type="IDENT" id="C29">cycloheximide</coref> was associated with stabilization (t 1/2 = 90 min) of c-jun transcripts.</sentence>
+<sentence id="S10">Taken together, these findings indicate that the induction of <coref ref="C26" min="transcription" type="OTHER" id="C30">c-jun transcription</coref> by <coref ref="C28" type="IDENT" id="C31">okadaic acid</coref> is controlled primarily by a transcriptional mechanism.</sentence>
+<sentence id="S11">Since previous studies have demonstrated that the c-jun gene is autoinduced by Jun/AP-1, we also studied transcription of c-jun promoter (positions -132/+170)-reporter gene constructs with and without a mutated AP-1 element.</sentence>
+<sentence id="S12">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

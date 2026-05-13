@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1527859">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1527859</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="Nef protein" id="C1"><coref id="C2">Human immunodeficiency virus type 1</coref> Nef protein</coref> inhibits <coref min="induction" id="C3"><coref id="C4">NF-kappa B</coref> induction</coref> in <coref min="T cells" id="C5">human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C6">Human immunodeficiency virus type 1 (HIV-1)</coref> can establish a persistent and latent infection in <coref ref="C5" min="T lymphocytes" type="OTHER" id="C7">CD4+ T lymphocytes</coref> (W.C.Greene, N.Engl.J. Med.324:308-317, 1991; S.M.Schnittman, M.C.Psallidopoulos, H.C. Lane, L.Thompson, M.Baseler, F.Massari, C.H.Fox, N.P.Salzman, and A.S.Fauci, Science 245:305-308, 1989).</sentence>
+<sentence id="S3">Production of <coref ref="C6" type="IDENT" id="C8">HIV-1</coref> from latently infected cells requires <coref min="activation" id="C9">host cell activation by <coref id="C10">T-cell mitogens</coref></coref> (T.Folks, D.M.Powell, M.M.Lightfoote, S.Benn, M.A. Martin, and A.S.Fauci, Science 231:600-602, 1986; D.Zagury, J. Bernard, R.Leonard, R.Cheynier, M.Feldman, P.S.Sarin, and R.C. Gallo, Science 231:850-853, 1986).</sentence>
+<sentence id="S4"><coref ref="C9" min="activation" type="IDENT" id="C11">This activation</coref> is mediated by <coref ref="C4" type="OTHER" id="C12">the host transcription factor NF-kappa B</coref> [G.Nabel and D.Baltimore, Nature (London) 326:711-717, 1987].</sentence>
+<sentence id="S5">We report here that <coref ref="C1" min="Nef protein" type="OTHER" id="C13">the HIV-1-encoded Nef protein</coref> inhibits <coref ref="C3" min="induction" type="OTHER" id="C14">the induction of <coref ref="C12" type="IDENT" id="C15">NF-kappa B</coref> DNA-binding activity by <coref ref="C10" type="IDENT" id="C16">T- cell mitogens</coref></coref>.</sentence>
+<sentence id="S6">However, <coref ref="C13" type="IDENT" id="C17">Nef</coref> does not affect the DNA-binding activity of other transcription factors implicated in <coref ref="C8" type="IDENT" id="C18">HIV-1</coref> regulation, including SP-1, USF, URS, and NF-AT.</sentence>
+<sentence id="S7">Additionally, <coref ref="C17" type="IDENT" id="C19">Nef</coref> inhibits the induction of HIV-1- and interleukin 2-directed gene expression, and the effect on <coref ref="C18" type="IDENT" id="C20">HIV-1</coref> transcription depends on an intact NF-kappa B-binding site.</sentence>
+<sentence id="S8">These results indicate that defective recruitment of <coref ref="C15" type="IDENT" id="C21">NF-kappa B</coref> may underlie <coref ref="C19" type="IDENT" id="C22">Nef</coref>'s negative transcriptional effects on the <coref ref="C20" type="IDENT" id="C23">HIV-1</coref> and interleukin 2 promoters.</sentence>
+<sentence id="S9">Further evidence suggests that <coref ref="C22" type="IDENT" id="C24">Nef</coref> inhibits <coref ref="C14" min="induction" type="OTHER" id="C25"><coref ref="C21" type="IDENT" id="C26">NF-kappa B</coref> induction</coref> by interfering with a signal derived from the T-cell receptor complex.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

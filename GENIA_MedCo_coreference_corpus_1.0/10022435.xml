@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10022435">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10022435</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glucocorticoid resistance in <coref min="monkey" id="C1">the squirrel monkey</coref> is associated with overexpression of <coref min="immunophilin" id="C2">the immunophilin FKBP51</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="monkeys" type="IDENT" id="C3">Squirrel monkeys</coref> are <coref min="primates" id="C4">neotropical primates</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> have high circulating cortisol to compensate for expression of <coref min="receptors" id="C6">glucocorticoid receptors (GRs)</coref> with reduced affinity.</sentence>
+<sentence id="S3">The low binding affinity of <coref min="gr" id="C7">squirrel monkey GR</coref> does not result from substitutions in <coref ref="C6" type="IDENT" id="C8">the receptor</coref>, because <coref ref="C7" min="gr" type="IDENT" id="C9">squirrel monkey GR</coref> expressed in vitro exhibits high affinity.</sentence>
+<sentence id="S4">Rather, <coref ref="C3" min="monkeys" type="IDENT" id="C10">squirrel monkeys</coref> express <coref min="factor" id="C11"><coref min="factor" id="C12">a soluble factor</coref> <coref ref="C12" type="RELAT" id="C13">that</coref>, in mixing studies of <coref min="cytosol" id="C14">cytosol from <coref min="lymphocytes" id="C15">squirrel monkey lymphocytes (SML)</coref> and mouse L929 cells</coref>, reduced GR binding affinity by 11-fold</coref>.</sentence>
+<sentence id="S5">In an effort to identify <coref ref="C11" min="factor" type="IDENT" id="C16">this factor</coref>, the cellular levels of components of the GR heterocomplex in <coref ref="C15" type="IDENT" id="C17">SML</coref> and human lymphocytes (HL) were compared.</sentence>
+<sentence id="S6"><coref ref="C2" min="immunophilin" type="IDENT" id="C18">The immunophilin FKBP51</coref> was 13-fold higher in <coref ref="C17" type="IDENT" id="C19">SML</coref> than in <coref min="cytosol" id="C20">HL cytosol;</coref> <coref id="C21">FKBP52</coref> in <coref ref="C19" type="IDENT" id="C22">SML</coref> was 42% of <coref ref="C21" type="PRON" id="C23">that</coref> in <coref ref="C20" min="cytosol" type="IDENT" id="C24">HL cytosol</coref>.</sentence>
+<sentence id="S7">A role for changes in <coref id="C25">immunophilins</coref>, causing glucocorticoid resistance in neotropical primates, is supported by the following: the changes in <coref ref="C25" type="IDENT" id="C26"><coref ref="C18" type="IDENT" id="C27">FKBP51</coref> and <coref ref="C21" type="IDENT" id="C28">FKBP52</coref></coref> were observed in cells from other neotropical primates with glucocorticoid resistance; the elevated level of <coref ref="C27" type="IDENT" id="C29">FKBP51</coref> was reflected in an abundance of <coref ref="C29" type="IDENT" id="C30">FKBP51</coref> in heat shock protein 90 complexes in <coref ref="C22" type="IDENT" id="C31">SML;</coref> when <coref ref="C14" min="cytosols" type="IDENT" id="C32">cytosols of <coref ref="C31" type="IDENT" id="C33">SML</coref> and L929 cells</coref> were mixed, the decrease in <coref min="binding" id="C34">GR binding</coref> was associated with incorporation of <coref ref="C30" type="IDENT" id="C35">FKBP51</coref> into <coref min="heterocomplexes" id="C36">GR heterocomplexes;</coref> the effect of <coref min="cytosol" id="C37">SML cytosol on <coref ref="C34" min="binding" type="IDENT" id="C38">GR binding</coref></coref> was reproduced with cytosol from COS cells expressing <coref ref="C35" min="fkbp51" type="IDENT" id="C39">squirrel monkey FKBP51;</coref> and both the effect of <coref ref="C37" min="cytosol" type="IDENT" id="C40">SML cytosol on <coref ref="C38" min="binding" type="IDENT" id="C41">GR binding</coref></coref> and the incorporation of <coref ref="C39" type="IDENT" id="C42">FKBP51</coref> into <coref ref="C36" min="heterocomplexes" type="IDENT" id="C43">GR heterocomplexes</coref> were blocked by FK506.</sentence>
+<sentence id="S8">Regulation of <coref ref="C41" min="binding" type="IDENT" id="C44">GR binding</coref> by <coref ref="C42" type="IDENT" id="C45">FKBP51</coref> represents a previously unrecognized mechanism for regulating glucocorticoid sensitivity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

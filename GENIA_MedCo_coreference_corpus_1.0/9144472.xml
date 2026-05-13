@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9144472">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9144472</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref min="expression" id="C1">CD95 (Fas) ligand expression</coref> by TCR-mediated signaling events.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of mature peripheral T cells by <coref min="engagement" id="C2">TCR engagement</coref> results in activation of <coref id="C3">signals</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> drive induction of cytokine gene expression and clonal expansion.</sentence>
+<sentence id="S3">However, under some conditions, <coref ref="C2" min="engagement" type="IDENT" id="C5">engagement of the TCR</coref> leads instead to apoptosis.</sentence>
+<sentence id="S4">Recent studies demonstrate that <coref min="apoptosis" id="C6">TCR-stimulated apoptosis</coref> requires <coref ref="C1" min="expression" type="IDENT" id="C7">expression of <coref min="ligand" id="C8">CD95 ligand</coref></coref> on <coref min="cells" id="C9">activated T cells</coref> followed by an interaction between <coref ref="C8" min="ligand" type="IDENT" id="C10">CD95 ligand</coref> and the CD95 receptor also expressed on <coref ref="C9" min="population" type="IDENT" id="C11">this population</coref>.</sentence>
+<sentence id="S5">The experiments reported in this study were designed to address <coref min="events" id="C12">the signaling events triggered by <coref ref="C5" min="engagement" type="IDENT" id="C13">TCR engagement</coref></coref> <coref ref="C12" type="RELAT" id="C14">that</coref> are important for regulating CD95 ligand gene expression.</sentence>
+<sentence id="S6">To approach this, we generated a luciferase reporter construct containing elements of the CD95 ligand promoter.</sentence>
+<sentence id="S7">Using a previously described mutant of the Jurkat T cell line, we show that proximal signaling events dependent on the presence of the CD45 tyrosine phosphatase are required for TCR-stimulated CD95 ligand expression.</sentence>
+<sentence id="S8">Transient transfection studies demonstrate further that TCR-stimulated activation of the Ras signaling pathway is required for optimal activation of <coref ref="C10" min="ligand" type="IDENT" id="C15">CD95 ligand</coref>.</sentence>
+<sentence id="S9">Next, in an effort to determine <coref min="transcription factors" id="C16">critical transcription factors</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> regulate <coref ref="C7" min="expression" type="IDENT" id="C18">CD95 ligand expression</coref>, we demonstrate <coref min="element" id="C19">a cyclosporin A-sensitive nuclear factor-AT response element in the promoter region of this gene</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> is critical for optimal CD95 ligand reporter activity in stimulated T cells.</sentence>
+<sentence id="S10">Together, these studies begin a dissection of <coref min="events" id="C21">the biochemical events</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> lead to <coref ref="C18" min="expression" type="IDENT" id="C23">expression of <coref ref="C15" min="ligand" type="IDENT" id="C24">CD95 ligand</coref></coref>, <coref ref="C23" min="step" type="APPOS" id="C25">a required step for <coref ref="C6" min="apoptosis" type="IDENT" id="C26">TCR-induced apoptosis</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

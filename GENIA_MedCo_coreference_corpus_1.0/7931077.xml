@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7931077">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7931077</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A family of serine proteases expressed exclusively in <coref id="C1">myelo-monocytic cells</coref> specifically processes the nuclear factor-kappa B subunit p65 in vitro and may impair <coref id="C2">human immunodeficiency virus replication</coref> in <coref ref="C1" min="cells" type="IDENT" id="C3">these cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Two groups of U937 promonocytic cells</coref> were obtained by limiting <coref id="C5">dilution cloning</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> differed strikingly in <coref ref="C4" type="PRON" id="C7">their</coref> ability to support <coref ref="C2" min="replication" type="IDENT" id="C8">human immunodeficiency virus 1 (HIV-1) replication</coref>.</sentence>
+<sentence id="S3"><coref id="C9">"Plus" clones</coref> replicated the virus efficiently, whereas <coref id="C10">"minus" clones</coref> did not.</sentence>
+<sentence id="S4">We examined these clones for <coref id="C11">differences in nuclear factor (NF)-kappa B activity</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> might account for the observed phenomenon.</sentence>
+<sentence id="S5">Stimulation of <coref ref="C9" min="clones" type="IDENT" id="C13">plus clones</coref> liberated the classical p50-p65 complex from cytoplasmic pools, whereas <coref ref="C10" min="clones" type="IDENT" id="C14">minus clones</coref> produced an apparently novel, <coref id="C15">faster-migrating complex</coref>, as judged by electrophoretic mobility shift assays.</sentence>
+<sentence id="S6">It is surprising that <coref ref="C15" min="complex" type="IDENT" id="C16">the faster-migrating complex</coref> was composed also of p50 and p65.</sentence>
+<sentence id="S7">However, <coref min="subunit" id="C17">the p65 subunit</coref> was COOH-terminally truncated, as shown by immunoprecipitation.</sentence>
+<sentence id="S8">The truncation resulted from <coref id="C18">limited proteolysis of <coref ref="C17" type="IDENT" id="C19">p65</coref> during cellular extraction</coref> <coref ref="C18" type="RELAT" id="C20">which</coref> released particular lysosomal serine proteases, such as <coref id="C21">elastase, cathepsin G, and proteinase 3</coref>.</sentence>
+<sentence id="S9"><coref ref="C21" type="IDENT" id="C22">These specific proteases</coref> are coordinately expressed and were present exclusively in <coref ref="C14" min="clones" type="IDENT" id="C23">the minus U937 clones</coref>, but not in <coref ref="C13" min="clones" type="IDENT" id="C24">the plus clones</coref>, as demonstrated in the case of cathepsin G.</sentence>
+<sentence id="S10">In addition, <coref ref="C22" min="proteases" type="IDENT" id="C25">these proteases</coref> were detected in certain subclones of THP-1 and HL-60 cells and in primary monocytes, in each case correlating with the truncated from of <coref ref="C19" type="IDENT" id="C26">p65</coref>.</sentence>
+<sentence id="S11">We demonstrate in vitro cleavage of <coref ref="C26" type="IDENT" id="C27">p65</coref> by purified elastase and cathepsin G.</sentence>
+<sentence id="S12">It is possible that particular serine proteases may have inhibiting effects on <coref ref="C8" min="replication" type="IDENT" id="C28">the replication of HIV-1</coref> in <coref ref="C3" min="cells" type="IDENT" id="C29">myelo-monocytic cells</coref>.</sentence>
+<sentence id="S13">The data also demonstrate that special precautions must be taken when making extracts from <coref ref="C29" min="cells" type="IDENT" id="C30">myelo-monocytic cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

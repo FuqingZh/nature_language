@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10384153">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10384153</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Altered memory T cell differentiation in patients with early rheumatoid arthritis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The chronic immune response in <coref min="arthritis" id="C1">rheumatoid arthritis (RA)</coref> might be driven by activated Th1 cells without sufficient <coref min="differentiation" id="C2">Th2 cell differentiation</coref> to down-modulate inflammation.</sentence>
+<sentence id="S3">To test whether disordered memory T cell differentiation contributes to the typical Th1-dominated chronic inflammation in <coref ref="C1" type="IDENT" id="C3">RA</coref> we investigated differentiation of resting CD4+ memory T cells in <coref min="patients" id="C4">patients with early (6 wk to 12 mo) untreated RA</coref> and in <coref min="controls" id="C5">age- and sex-matched healthy controls</coref> in vitro.</sentence>
+<sentence id="S4">No difference in cytokine secretion profiles of freshly isolated memory T cells was detected between <coref ref="C4" type="IDENT" id="C6">patients</coref> and <coref ref="C5" type="IDENT" id="C7">controls</coref>.</sentence>
+<sentence id="S5"><coref min="system" id="C8">A cell culture system</coref> was then employed <coref ref="C8" type="PRON" id="C9">that</coref> permitted the differentiation of Th effectors from resting memory T cells by short term priming.</sentence>
+<sentence id="S6">Marked differences were found in response to priming.</sentence>
+<sentence id="S7">Th2 cells could be induced in <coref ref="C7" min="controls" type="IDENT" id="C10">all healthy controls</coref> by priming with <coref id="C11">anti-CD28</coref> in the absence of TCR ligation.</sentence>
+<sentence id="S8">By contrast, priming under those conditions resulted in <coref ref="C2" min="differentiation" type="IDENT" id="C12">Th2 differentiation</coref> in only 9 of 24 RA patients.</sentence>
+<sentence id="S9">Exogenous IL-4 could overcome the apparent Th2 differentiation defect in seven patients but was without effect in the remaining eight patients.</sentence>
+<sentence id="S10">In <coref ref="C6" min="patients" type="IDENT" id="C13">all patients</coref> a marked decrease in IL-2-producing cells and a significant increase in <coref min="cells" id="C14">well-differentiated Th1 cells</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> produced IFN-gamma but not IL-2 were evident after priming with anti-CD3 and <coref ref="C11" type="IDENT" id="C16">anti-CD28</coref>.</sentence>
+<sentence id="S11">The data suggest that <coref min="cells" id="C17">CD4+ memory T cells from <coref ref="C13" min="patients" type="IDENT" id="C18">patients with early untreated RA</coref></coref> manifest an intrinsic abnormality in <coref ref="C17" type="RELAT" id="C19">their</coref> ability to differentiate into <coref min="cells" id="C20">specific cytokine-producing effector cells</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> might contribute to the characteristic Th1-dominated chronic (auto)immune inflammation in <coref ref="C3" type="IDENT" id="C22">RA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

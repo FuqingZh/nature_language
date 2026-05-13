@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7707514">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7707514</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional activity of core binding factor-alpha (AML1) and beta subunits on murine leukemia virus enhancer cores.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="factor" id="C1">Core binding factor (CBF)</coref>, <coref ref="C1" type="APPOS" id="C2">also known as polyomavirus enhancer-binding protein 2 and SL3 enhancer factor 1</coref>, is <coref min="factor" id="C3">a mammalian transcription factor</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> binds to an element termed the core within the enhancers of the murine leukemia virus family of retroviruses.</sentence>
+<sentence id="S3"><coref min="elements" id="C5">The core elements of <coref min="virus" id="C6">the SL3 virus</coref></coref> are important genetic determinants of the ability of <coref ref="C6" min="virus" type="IDENT" id="C7">this virus</coref> to induce T-cell lymphomas and the transcriptional activity of the viral long terminal repeat in <coref min="lymphocytes" id="C8">T lymphocytes</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C9">CBF</coref> consists of <coref min="subunits" id="C10">two subunits</coref>, <coref ref="C10" type="APPOS" id="C11"><coref min="subunit" id="C12">a DNA binding subunit</coref>, <coref ref="C12" type="APPOS" id="C13">CBF alpha</coref>, and <coref min="subunit" id="C14">a second subunit</coref>, <coref ref="C14" type="APPOS" id="C15">CBF beta</coref>, <coref ref="C15" type="RELAT" id="C16">that</coref> stimulates the DNA binding activity of <coref ref="C13" type="IDENT" id="C17">CBF alpha</coref></coref>.</sentence>
+<sentence id="S5"><coref id="C18">One of the genes</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> encodes <coref ref="C13" min="subunit" type="IDENT" id="C20">a CBF alpha subunit</coref> is <coref id="C21">AML1</coref>, also called <coref ref="C21" type="IDENT" id="C22">Cbf alpha 2</coref>.</sentence>
+<sentence id="S6">This locus is rearranged by chromosomal translocations in human myeloproliferative disorders and leukemias.</sentence>
+<sentence id="S7">An exogenously expressed <coref min="subunit" id="C23">Cbf alpha 2-encoded subunit (CBF alpha 2-451)</coref> stimulated transcription from <coref min="enhancer" id="C24">the SL3 enhancer</coref> in <coref id="C25">P19</coref> and <coref min="cells" id="C26">HeLa cells</coref>.</sentence>
+<sentence id="S8">Activity was mediated through <coref ref="C5" min="elements" type="IDENT" id="C27">the core elements</coref>.</sentence>
+<sentence id="S9">Three different isoforms of <coref ref="C15" type="IDENT" id="C28">CBF beta</coref> were also tested for transcriptional activity on <coref ref="C24" min="enhancer" type="IDENT" id="C29">the SL3 enhancer</coref>.</sentence>
+<sentence id="S10"><coref min="form" id="C30">The longest form</coref>, <coref ref="C30" type="APPOS" id="C31">CBF beta-187</coref>, increased the transcriptional stimulation by <coref ref="C23" type="IDENT" id="C32">CBF alpha 2-451</coref> twofold in <coref ref="C26" min="cells" type="IDENT" id="C33">HeLa cells</coref>, although <coref ref="C31" type="PRON" id="C34">it</coref> had no effect in <coref ref="C25" type="IDENT" id="C35">P19 cells</coref>.</sentence>
+<sentence id="S11">Transcriptional activation by <coref ref="C28" type="IDENT" id="C36">CBF beta</coref> required binding to <coref ref="C17" type="IDENT" id="C37">the CBF alpha subunit</coref>, as <coref min="form" id="C38"><coref min="form" id="C39">a form of <coref ref="C36" type="IDENT" id="C40">CBF beta</coref></coref> <coref ref="C39" type="RELAT" id="C41">that</coref> lacked binding ability</coref>, <coref ref="C38" type="APPOS" id="C42">CBF beta-148</coref>, failed to increase activity.</sentence>
+<sentence id="S12"><coref id="C43">These results</coref> indicated that at least in certain cell types, the maximum activity of <coref ref="C9" type="IDENT" id="C44">CBF</coref> required <coref min="subunits" id="C45">both subunits</coref>.</sentence>
+<sentence id="S13"><coref ref="C43" type="PRON" id="C46">They</coref> also provided support for <coref id="C47">the hypothesis</coref> <coref ref="C47" type="RELAT" id="C48">that</coref> <coref ref="C44" type="IDENT" id="C49">CBF</coref> is <coref min="factor" id="C50">a factor in T lymphocytes</coref> <coref ref="C50" type="RELAT" id="C51">that</coref> is responsible for recognition of <coref id="C52">the SL3 cores</coref>.</sentence>
+<sentence id="S14">We also examined whether <coref ref="C49" type="IDENT" id="C53">CBF</coref> could distinguish <coref id="C54">a 1-bp difference</coref> between <coref ref="C52" min="core" type="IDENT" id="C55">the enhancer core of <coref id="C56">SL3</coref></coref> and <coref min="core" id="C57">the core of the nonleukemogenic virus</coref>, <coref ref="C57" type="APPOS" id="C58">Akv</coref>.</sentence>
+<sentence id="S15">This difference strongly affects transcription in <coref ref="C8" min="cells" type="IDENT" id="C59">T cells</coref> and leukemogenicity of <coref ref="C56" type="IDENT" id="C60">SL3</coref>.</sentence>
+<sentence id="S16">However, <coref min="combination" id="C61">no combination of <coref ref="C45" min="subunits" type="IDENT" id="C62">CBF alpha and CBF beta subunits</coref></coref> <coref ref="C61" type="RELAT" id="C63">that</coref> we tested was able to distinguish <coref ref="C54" min="difference" type="IDENT" id="C64">the 1-bp difference</coref> in transcription assays.</sentence>
+<sentence id="S17">Thus, a complete understanding of how <coref ref="C59" min="cells" type="IDENT" id="C65">T cells</coref> recognize <coref ref="C52" min="core" type="IDENT" id="C66">the SL3 core</coref> remains to be elucidated.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

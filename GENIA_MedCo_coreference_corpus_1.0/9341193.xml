@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9341193">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9341193</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="protein" id="C1">The tax protein of <coref id="C2">human T-cell leukemia virus type 1</coref></coref> mediates the transactivation of <coref min="promoter" id="C3">the c-sis/platelet-derived growth factor-B promoter</coref> through interactions with the zinc finger transcription factors Sp1 and NGFI-A/Egr-1.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Transcriptional up-regulation of <coref min="proto-oncogene" id="C4">the c-sis/platelet-derived growth factor-B (PDGF-B) proto-oncogene</coref> by <coref ref="C1" min="protein" type="IDENT" id="C5">the Tax protein of <coref ref="C2" type="IDENT" id="C6">human T-cell leukemia virus type 1</coref></coref> has been implicated as one possible mechanism of cellular transformation by <coref ref="C6" type="IDENT" id="C7">human T-cell leukemia virus type 1</coref>.</sentence>
+<sentence id="S3">In previous work, we identified <coref min="site" id="C8">an essential site in <coref ref="C3" min="promoter" type="IDENT" id="C9">the c-sis/PDGF-B promoter</coref></coref>, <coref ref="C8" type="APPOS" id="C10">Tax-responsive element 1 (TRE1)</coref>, necessary for transactivation by <coref type="IDENT" id="C11">Tax</coref>.</sentence>
+<sentence id="S4">We also identified Sp1, Sp3, and <coref type="IDENT" id="C12">NGFI-A/Egr-1</coref> as <coref min="transcription factors" id="C13">the primary nuclear transcription factors binding to <coref ref="C8" type="IDENT" id="C14">TRE1</coref></coref> <coref ref="C13" type="RELAT" id="C15">which</coref> mediate Tax responsiveness.</sentence>
+<sentence id="S5">In the present work, we have investigated <coref id="C16">the mechanism(s)</coref> <coref ref="C16" type="RELAT" id="C17">whereby</coref> <coref ref="C11" type="IDENT" id="C18">Tax</coref> transactivates <coref ref="C4" min="proto-oncogene" type="IDENT" id="C19">the c-sis/PDGF-B proto-oncogene</coref>.</sentence>
+<sentence id="S6">In vitro transcription assays showed that <coref ref="C18" type="IDENT" id="C20">Tax</coref> was able to significantly increase the transcriptional activity of a template containing the -257 to +74 region of <coref ref="C9" min="promoter" type="IDENT" id="C21">the c-sis/PDGF-B promoter</coref>.</sentence>
+<sentence id="S7">Electrophoretic mobility shift assay analysis showed that <coref ref="C20" type="IDENT" id="C22">Tax</coref> increased the DNA binding activity of <coref id="C23">both Sp1 and NGFI-A/Egr-1</coref> using a TRE1 probe.</sentence>
+<sentence id="S8">Analysis of Tax mutants showed that <coref min="mutants" id="C24">two mutants</coref>, <coref ref="C24" type="APPOS" id="C25"><coref id="C26">IEXC29S</coref> and <coref id="C27">IEXL320G</coref></coref>, were unable to significantly transactivate <coref ref="C21" min="promoter" type="IDENT" id="C28">the c-sis/PDGF-B promoter</coref>.</sentence>
+<sentence id="S9">Finally, <coref min="analysis" id="C29">co-immunoprecipitation analysis</coref> revealed that <coref ref="C22" type="IDENT" id="C30">Tax</coref> is able to stably bind to <coref ref="C23" type="IDENT" id="C31">both Sp1 and NGFI-A/Egr-1</coref>.</sentence>
+<sentence id="S10">Interestingly, <coref ref="C29" min="analysis" type="IDENT" id="C32">co-immunoprecipitation analysis</coref> also revealed that <coref ref="C26" type="IDENT" id="C33">Tax mutant IEXC29S</coref> is unable to interact with <coref ref="C12" type="IDENT" id="C34">NGFI-A/Egr-1</coref>, whereas <coref ref="C27" type="IDENT" id="C35">Tax mutant IEXL320G</coref> is able to interact with <coref ref="C34" type="IDENT" id="C36">NGFI-A/Egr-1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

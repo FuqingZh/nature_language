@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1813169">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1813169</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[<coref min="concentration" id="C1">Plasma cortisol concentration</coref> and <coref min="content" id="C2">blood leukocyte content of glucocorticoid receptors</coref> in <coref min="patients" id="C3">patients with <coref min="syndromes" id="C4">deficiency-cold vs deficiency-heat syndromes</coref></coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="concentration" type="IDENT" id="C5">Plasma cortisol concentration</coref> and <coref ref="C2" min="content" type="IDENT" id="C6">blood leukocyte content of glucocorticoid receptors (GCR)</coref> were assayed in <coref ref="C3" min="patients" type="OTHER" id="C7">20 patients with <coref ref="C4" min="syndromes" type="OTHER" id="C8">deficiency syndromes</coref></coref>, 10 cold in property (deficiency-cold), the other 10 hot in property (deficiency-heat), and also in <coref min="individuals" id="C9">10 healthy individuals as normal control</coref> for the purpose of investigating the nature of <coref ref="C8" min="syndromes" type="OTHER" id="C10">cold and heat syndromes</coref>.</sentence>
+<sentence id="S3">As a result, the cases of <coref id="C11">deficiency-cold syndrome (DCS)</coref> had <coref ref="C5" min="concentration" type="OTHER" id="C12">a normal concentration of plasma cortisol</coref> but <coref ref="C6" min="content" type="OTHER" id="C13">a lowered content of GCR in leukocytes</coref> when compared with <coref ref="C9" type="IDENT" id="C14">the normal control</coref> (P less than 0.05); the cases of <coref id="C15">deficiency-heat syndrome (DHS)</coref> had <coref ref="C12" min="concentration" type="OTHER" id="C16">a higher concentration of plasma cortisol</coref> than <coref ref="C14" type="IDENT" id="C17">the normal control</coref> (P less than 0.05) and <coref ref="C13" min="content" type="OTHER" id="C18">a slightly higher content of GCR in leukocytes</coref>.</sentence>
+<sentence id="S4">It was concluded that <coref ref="C11" type="IDENT" id="C19">the DCS</coref> is characterized by <coref min="biological effects" id="C20">diminished biological effects of adrenocortical activity</coref>, while <coref ref="C15" type="IDENT" id="C21">the DHS</coref>, by <coref ref="C20" min="biological effects" type="OTHER" id="C22">augmented biological effects of adrenocortical activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

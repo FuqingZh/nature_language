@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7542286">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7542286</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Nitric oxide</coref> decreases <coref id="C6">cytokine-</coref>induced endothelial activation.</sentence>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Nitric oxide</coref> selectively reduces endothelial expression of adhesion molecules and proinflammatory cytokines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">To test <coref id="C3">the hypothesis</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C2" type="IDENT" id="C5">nitric oxide (NO)</coref> limits <coref min="activation" id="C20">endothelial activation</coref>, we treated <coref ref="C6" type="IDENT" id="C7">cytokine-</coref>stimulated human saphenous vein endothelial cells with <coref min="donors" id="C9">several NO donors</coref> and assessed <coref ref="C9" type="PRON" id="C10">their</coref> effects on the inducible expression of <coref id="C11">vascular cell adhesion molecule-1 (VCAM-1)</coref>.</sentence>
+<sentence id="S4">In a concentration-dependent manner, <coref ref="C5" type="IDENT" id="C12">NO</coref> inhibited <coref id="C13">interleukin (IL)-1 alpha-</coref>stimulated VCAM-1 expression by 35-55% as determined by cell surface enzyme immunoassays and flow cytometry.</sentence>
+<sentence id="S5">This inhibition was paralleled by reduced monocyte adhesion to endothelial monolayers in nonstatic assays, was unaffected by cGMP analogues, and was quantitatively similar after stimulation by either <coref ref="C13" type="IDENT" id="C14">IL-1 alpha</coref>, IL-1 beta, IL-4, tumor necrosis factor (TNF alpha), or bacterial lipopolysaccharide.</sentence>
+<sentence id="S6"><coref ref="C12" type="IDENT" id="C15">NO</coref> also decreased the endothelial expression of other leukocyte adhesion molecules (E-selectin and to a lesser extent, intercellular adhesion molecule-1) and secretable cytokines (IL-6 and IL-8).</sentence>
+<sentence id="S7">Inhibition of endogenous NO production by L-N-monomethyl-arginine also induced the expression of <coref ref="C11" type="IDENT" id="C16">VCAM-1</coref>, but did not augment <coref ref="C7" type="IDENT" id="C17">cytokine-</coref>induced VCAM-1 expression.</sentence>
+<sentence id="S8">Nuclear run-on assays, transfection studies using various VCAM-1 promoter reporter gene constructs, and electrophoretic mobility shift assays indicated that <coref ref="C15" type="IDENT" id="C18">NO</coref> represses VCAM-1 gene transcription, in part, by inhibiting NF-kappa B.</sentence>
+<sentence id="S9">We propose that <coref ref="C18" type="IDENT" id="C19">NO's</coref> ability to limit <coref ref="C20" min="activation" type="IDENT" id="C21">endothelial activation</coref> and inhibit monocyte adhesion may contribute to some of <coref ref="C19" type="PRON" id="C22">its</coref> antiatherogenic and antiinflammatory properties within the vessel wall.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

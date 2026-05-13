@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9852070">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9852070</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The involvement of multiple tumor necrosis factor receptor (TNFR)-associated factors in the signaling mechanisms of <coref id="C1">receptor activator of NF-kappaB</coref>, <coref ref="C1" min="member" type="APPOS" id="C2">a member of <coref min="superfamily" id="C3">the TNFR superfamily</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Receptor activator of NF-kappaB (RANK)</coref> is a recently identified member of <coref ref="C3" min="superfamily" type="IDENT" id="C5">the tumor necrosis factor receptor superfamily</coref> and is expressed on activated T cells and dendritic cells.</sentence>
+<sentence id="S3"><coref ref="C4" type="PRON" id="C6">Its</coref> cognate ligand (RANKL) plays significant roles in the activation of dendritic cell function and osteoclast differentiation.</sentence>
+<sentence id="S4">We demonstrate here the interaction of <coref ref="C4" type="IDENT" id="C7">RANK</coref> with tumor necrosis factor receptor-associated factors (TRAFs) 1, 2, 3, 5, and 6 both in vitro and in cells.</sentence>
+<sentence id="S5">Mapping of the structural requirements for TRAF/RANK interaction revealed <coref min="sites" id="C8">multiple TRAF binding sites clustered in two distinct domains in the RANK cytoplasmic tail</coref>.</sentence>
+<sentence id="S6">These TRAF binding domains were shown to be functionally important for the RANK-dependent induction of NF-kappaB and c-Jun NH2-terminal kinase activities.</sentence>
+<sentence id="S7">Site-directed mutagenesis demonstrated that <coref ref="C8" min="sites" type="IDENT" id="C9">these TRAF binding sites</coref> exhibited selective binding for different TRAF proteins.</sentence>
+<sentence id="S8">In particular, <coref id="C10">TRAF6</coref> interacted with membrane-proximal determinants distinct from those binding TRAFs 1, 2, 3, and 5.</sentence>
+<sentence id="S9">When this membrane-proximal TRAF6 interaction domain was deleted, RANK-mediated NF-kappaB signaling was completely inhibited while c-Jun NH2-terminal kinase activation was partially inhibited.</sentence>
+<sentence id="S10">An NH2-terminal truncation mutant of <coref ref="C10" type="IDENT" id="C11">TRAF6</coref> inhibited RANKL-mediated NF-kappaB activation, but failed to affect constitutive signaling induced by receptor overexpression, revealing a selective role for TRAF6 in ligand-induced activation events.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

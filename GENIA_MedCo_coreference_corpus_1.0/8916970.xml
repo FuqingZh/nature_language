@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8916970">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8916970</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Generation of <coref id="C44">CD1+RelB+ dendritic cells</coref> and <coref id="C45">tartrate-resistant acid phosphatase-positive osteoclast-like multinucleated giant cells</coref> from <coref min="monocytes" id="C2">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We previously showed that <coref id="C10">granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref> and <coref id="C1">macrophage colony-stimulating factor (M-CSF)</coref> stimulate <coref min="differentiation" id="C4">the differentiation of <coref ref="C2" min="monocytes" type="IDENT" id="C3">human monocytes</coref></coref> into two phenotypically distinct types of <coref id="C23">macrophages</coref>.</sentence>
+<sentence id="S3">However, in vivo, not only CSF but also <coref min="cytokines" id="C7">many other cytokines</coref> are produced under various conditions.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C6">Those cytokines</coref> may modulate <coref ref="C4" min="differentiation" type="IDENT" id="C5">the differentiation of monocytes</coref> by CSFs.</sentence>
+<sentence id="S5">In the present study, we showed that <coref min="monocytes" id="C8">CD14+ adherent human monocytes</coref> can differentiate into <coref ref="C44" id="C38">CD1+relB+ dendritic cells (DC)</coref> by <coref min="combination" id="C29">the combination of <coref ref="C10" type="IDENT" id="C11">GM-CSF</coref> plus <coref id="C12">interleukin-4 (IL-4)</coref></coref> and that <coref ref="C8" type="PRON" id="C9">they</coref> differentiate into <coref ref="C45" type="IDENT" id="C40">tartrate-resistant acid phosphatase (TRAP)-positive osteoclast-like multinucleated giant cells (MGC)</coref> by <coref min="combination" id="C31">the combination of <coref ref="C1" type="IDENT" id="C13">M-CSF</coref> plus <coref ref="C12" type="IDENT" id="C14">IL-4</coref></coref>.</sentence>
+<sentence id="S6">However, <coref min="dc" id="C15">the monocyte-derived DC</coref> were not terminally differentiated cells; <coref ref="C15" type="PRON" id="C16">they</coref> could still convert to <coref ref="C23" type="IDENT" id="C21">macrophages</coref> in response to <coref ref="C13" type="IDENT" id="C17">M-CSF</coref>.</sentence>
+<sentence id="S7">Tumor necrosis factor-alpha (TNF-alpha) stimulated the terminal differentiation of <coref ref="C15" type="IDENT" id="C18">the DC</coref> by downregulating <coref min="expression" id="C19">the expression of the M-CSF receptor</coref>, <coref ref="C19" type="APPOS" id="C20">cfms mRNA</coref>, and aborting the potential to convert to <coref ref="C21" type="IDENT" id="C22">macrophages</coref>.</sentence>
+<sentence id="S8">In contrast to <coref ref="C14" type="IDENT" id="C24">IL-4</coref>, <coref id="C25">interferon-gamma (IFN-gamma)</coref> had no demonstrable effect on the differentiation of monocytes.</sentence>
+<sentence id="S9">Rather, <coref ref="C25" type="IDENT" id="C26">IFN-gamma</coref> antagonized the effect of <coref ref="C24" type="IDENT" id="C27">IL-4</coref> and suppressed <coref ref="C18" type="IDENT" id="C28">the DC</coref> and MGC formation induced by <coref ref="C29" type="IDENT" id="C30">GM-CSF + IL-4</coref> and <coref ref="C31" type="IDENT" id="C32">M-CSF + IL-4</coref>, respectively.</sentence>
+<sentence id="S10">Taken together, these results provide a new aspect to our knowledge of <coref min="differentiation" id="C42">monocyte differentiation</coref> and provide <coref id="C33">evidence</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> <coref ref="C3" min="monocytes" type="IDENT" id="C35">human monocytes</coref> are flexible in <coref ref="C35" type="PRON" id="C36">their</coref> differentiation potential and are precursors not only of <coref ref="C22" type="IDENT" id="C37">macrophages</coref> but also of <coref ref="C38" type="IDENT" id="C39">CD1+relB+DC</coref> and <coref ref="C40" type="IDENT" id="C41">TRAP-positive MGC</coref>.</sentence>
+<sentence id="S11">Such a diverse pathway of <coref ref="C42" type="IDENT" id="C43">monocyte differentiation</coref> may constitute one of the basic mechanisms of immune regulation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8122364">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8122364</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">trans-activation of <coref id="C1">the HIV promoter</coref> by <coref id="C2">a cDNA</coref> and <coref ref="C2" type="PRON" id="C3">its</coref> genomic clones of <coref id="C4">human herpesvirus-6</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" type="IDENT" id="C5">Human herpesvirus 6 (HHV-6)</coref> is <coref id="C6">a lymphotropic herpesvirus</coref>, and in vitro, <coref ref="C6" type="PRON" id="C7">it</coref> can productively infect human CD4+ T cells as <coref id="C8">HIV-1</coref>.</sentence>
+<sentence id="S3">Co-infection of T cells by <coref ref="C8" type="IDENT" id="C9">HIV-1</coref> and <coref ref="C5" type="IDENT" id="C10">HHV-6</coref> can lead to both activation of <coref ref="C1" min="promoter" type="IDENT" id="C11">the HIV-1 promoter</coref> and acceleration of the cytopathic effects.</sentence>
+<sentence id="S4"><coref id="C12">An HHV-6 (GS) cDNA clone</coref>, <coref ref="C12" type="APPOS" id="C13">pCD41</coref>, encoding for <coref id="C14">a 41-kDa nuclear protein</coref> was identified and characterized previously (Chang and Balachandran, J. Virol. 65, 2884-2894 and 7085, 1991).</sentence>
+<sentence id="S5">Sequence analyses show that <coref ref="C14" min="protein" type="IDENT" id="C15">this protein</coref> has significant homology with the human cytomegalovirus UL44 gene coding for the ICP36 family of early-late-class phosphoprotein.</sentence>
+<sentence id="S6">Using <coref ref="C12" type="IDENT" id="C16">this cDNA</coref> as the probe, a 3.8-kb EcoRI genomic fragment encoding <coref ref="C12" type="IDENT" id="C17">the HHV-6(GS)P41</coref> was cloned and designated as <coref id="C18">pGD41</coref>.</sentence>
+<sentence id="S7">When cotransfected with the HIV LTR CAT into CV-1 cells, both the pCD41 and pGD41 clones trans-activated the HIV LTR.</sentence>
+<sentence id="S8">Sequence analyses of <coref ref="C13" type="IDENT" id="C19">pCD41</coref> indicate that there are <coref id="C20">two potential open reading frames (ORFs)</coref>, <coref ref="C20" type="APPOS" id="C21">A and B</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> are homologous to <coref ref="C20" type="IDENT" id="C23">the ORFs</coref> found in <coref ref="C18" type="IDENT" id="C24">the genomic clone pGD41</coref>.</sentence>
+<sentence id="S9">Deletion constructs of <coref ref="C19" type="IDENT" id="C25">the pCD41 clone</coref> demonstrated that <coref id="C26">ORF-A</coref> was critical for the HIV LTR activation.</sentence>
+<sentence id="S10">Deletion analyses of <coref ref="C26" type="IDENT" id="C27">the pCD41 ORF-A</coref> and the use of promoter constructs further mapped an internal functional promoter within <coref id="C28">the pCD41 sequence</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> can direct the synthesis of the trans-activating protein.</sentence>
+<sentence id="S11">By using HIV LTR deletion mutants, the NF-kappa B binding sites were found to be critical for response to the pCD41 trans-activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

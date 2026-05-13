@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10090338">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10090338</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The relationship between Ca2+-ATPase and <coref id="C1">freely exchangeable Ca2+ in the dense tubules</coref>: a study in <coref min="platelets" id="C2">platelets from <coref id="C3">women</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The main aims of this work were to examine in <coref ref="C3" type="IDENT" id="C4">women</coref>: the relationship between <coref ref="C1" min="feca2+" type="IDENT" id="C5">the freely exchangeable Ca2+ (FECa2+) in the dense tubules</coref> and the activity of <coref id="C6">the sarco(endo)plasmic reticulum (SER) Ca2+-ATPase (SERCA)</coref> in platelets, and the relationship of these parameters with <coref id="C7"><coref min="pressure" id="C8">blood pressure</coref> and <coref min="lipoproteins" id="C9">serum lipoproteins</coref></coref>.</sentence>
+<sentence id="S3">Platelets from 14 white and 13 black women in good health were studied.</sentence>
+<sentence id="S4"><coref id="C10">The FECa2+</coref> was measured as the ionomycin-evoked Ca2+ release (in the presence of thapsigargin) in Ca2+-free medium.</sentence>
+<sentence id="S5">SERCA activity was measured as the thapsigargin sensitive, Ca2+ dependent and ouabain resistant, ATP hydrolyses in <coref min="membranes" id="C11">platelet membranes</coref>.</sentence>
+<sentence id="S6">Relative expressions of SERCA 2 and 3 isoforms and Ras-related protein (Rap) 1 in <coref ref="C11" min="membranes" type="IDENT" id="C12">platelet membranes</coref> were determined by Western immunoblots.</sentence>
+<sentence id="S7">Highly significant correlations were observed for <coref ref="C5" min="feca2+" type="IDENT" id="C13">FECa2+ in the dense tubules</coref> with: 1) <coref min="vmax" id="C14">the maximal reaction velocity (Vmax) of <coref ref="C6" type="IDENT" id="C15">the SERCA</coref></coref> (r = 0.592, P = .0014), and 2) Rapl (r = 0.551, P = .0035).</sentence>
+<sentence id="S8">In addition, negative correlations were observed between FECa2+ in the dense tubules and age.</sentence>
+<sentence id="S9">No correlations were observed for these variables with <coref ref="C8" min="pressure" type="IDENT" id="C16">blood pressure</coref> or <coref ref="C9" min="lipoproteins" type="IDENT" id="C17">serum lipoproteins</coref>.</sentence>
+<sentence id="S10">We conclude <coref ref="C10" type="IDENT" id="C18">the FECa2+</coref> and <coref ref="C14" min="vmax" type="IDENT" id="C19">the Vmax of the SERCA</coref> are reliable indicators of Ca2+ load in <coref ref="C2" min="platelets" type="IDENT" id="C20">platelets from <coref ref="C4" type="IDENT" id="C21">women</coref></coref>.</sentence>
+<sentence id="S11">However, in <coref ref="C21" type="IDENT" id="C22">women</coref>, unlike previous observations in men, these platelet parameters are not correlated with <coref ref="C7" type="IDENT" id="C23"><coref ref="C16" min="pressure" type="IDENT" id="C24">blood pressure</coref> and <coref ref="C17" min="lipoproteins" type="IDENT" id="C25">serum lipoproteins</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

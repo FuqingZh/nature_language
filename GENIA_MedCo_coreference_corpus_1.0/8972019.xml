@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8972019">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8972019</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Acetylsalicylic acid</coref> and <coref id="C3">sodium salicylate</coref> inhibit <coref id="C5">LPS-</coref>induced NF-kappa B/c-Rel nuclear translocation, and synthesis of tissue factor (TF) and tumor necrosis factor alfa (TNF-alpha) in <coref min="monocytes" id="C7">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have investigated <coref min="effects" id="C13">the effects of <coref ref="C1" type="IDENT" id="C2">acetylsalicylic acid</coref> and <coref ref="C3" type="IDENT" id="C4">sodium salicylate</coref> on the <coref ref="C5" type="IDENT" id="C6">LPS-</coref>induced synthesis of the pro-coagulant protein tissue factor (TF) and the pro-inflammatory protein tumor necrosis factor-alpha (TNF-alpha), as well as the prostaglandin PGE2 in <coref ref="C7" min="monocytes" type="IDENT" id="C8">human monocytes</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C2 C4" type="WHOLE-PART" id="C10">Both drugs</coref> dose-dependently inhibited <coref ref="C6" type="IDENT" id="C9">LPS-</coref>induced TF and TNF-alpha synthesis at the mRNA and the protein level, and reduced PGE2 production.</sentence>
+<sentence id="S4">As evidenced by electro mobility shift assay (EMSA) and the use of a NF-kappa B prototypic probe, <coref ref="C10" type="IDENT" id="C11">these drugs</coref> probably exert <coref ref="C11" type="IDENT" id="C12"><coref ref="C13" min="effects" type="IDENT" id="C14">their</coref> inhibitory effects</coref> by interference with the nuclear translocation of NF-kappa B/c-Rel proteins.</sentence>
+<sentence id="S5">These data may expand the understanding of the anti-thrombotic and anti-inflammatory effects of <coref ref="C11" type="IDENT" id="C15">these drugs</coref> when activation of <coref ref="C8" type="IDENT" id="C16">monocytes</coref> occurs.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

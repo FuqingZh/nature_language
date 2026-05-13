@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10078502">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10078502</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Abnormalities of <coref min="signaling" id="C1">cyclic adenosine monophosphate signaling</coref> in platelets from untreated patients with <coref min="disorder" id="C2">bipolar disorder</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: Abnormalities in the cyclic adenosine monophosphate (cAMP)-dependent phosphorylation system have been recently reported in <coref min="patients" id="C3">patients with <coref ref="C2" min="disorder" type="IDENT" id="C4">bipolar disorder</coref></coref>.</sentence>
+<sentence id="S3">We evaluated the immunoreactivity of the regulatory and catalytic subunits of <coref id="C5"><coref min="kinase" id="C6">cAMP-dependent protein kinase (protein kinase A)</coref> and <coref min="1" id="C7">1 of <coref ref="C6" type="PRON" id="C8">its</coref> substrates</coref>, <coref ref="C7" type="APPOS" id="C9">Rap1</coref></coref>, in platelets from <coref id="C10"><coref min="patients" type="IDENT" id="C11">untreated euthymic, manic, and depressed patients with <coref ref="C4" min="disorder" type="IDENT" id="C12">bipolar disorder</coref></coref> and <coref min="subjects" id="C13">healthy subjects</coref></coref>.</sentence>
+<sentence id="S4">METHODS: Platelets were collected from <coref ref="C10" type="IDENT" id="C14"><coref ref="C11" min="patients" type="IDENT" id="C15">112 drug-free patients with <coref ref="C12" min="disorder" type="IDENT" id="C16">bipolar disorder</coref> (52 euthymic, 29 depressed, and 31 manic)</coref> and <coref ref="C13" min="subjects" type="IDENT" id="C17">62 healthy subjects</coref></coref>.</sentence>
+<sentence id="S5">The levels of <coref ref="C5" type="IDENT" id="C18"><coref ref="C6" min="kinase" type="IDENT" id="C19">cAMP-dependent protein kinase</coref> and <coref ref="C7" type="IDENT" id="C20">Rap1</coref></coref> were assessed by Western blot analysis, immunostaining, and computer-assisted imaging.</sentence>
+<sentence id="S6">RESULTS: The immunolabeling of <coref min="subunit" id="C21">the catalytic subunit of <coref ref="C19" min="kinase" type="IDENT" id="C22">cAMP-dependent protein kinase</coref></coref> was significantly different among groups (P&lt;.001), with higher values in untreated depressed and manic patients with <coref ref="C16" min="disorder" type="IDENT" id="C23">bipolar disorder</coref> compared with untreated euthymic patients with <coref ref="C23" min="disorder" type="IDENT" id="C24">bipolar disorder</coref> and <coref ref="C17" min="subjects" type="IDENT" id="C25">healthy subjects</coref>.</sentence>
+<sentence id="S7">No significant differences were found in the immunolabeling of the regulatory subunits (type I and type II) of <coref ref="C22" min="kinase" type="IDENT" id="C26">cAMP-dependent protein kinase</coref>.</sentence>
+<sentence id="S8">The immunolabeling of <coref ref="C20" type="IDENT" id="C27">Rap1</coref> was significantly higher (P&lt;.001) in <coref ref="C15" min="patients" type="IDENT" id="C28">untreated euthymic, depressed, and manic patients</coref> than in <coref ref="C25" min="persons" type="IDENT" id="C29">healthy persons</coref>.</sentence>
+<sentence id="S9">CONCLUSIONS: Levels of <coref ref="C27" type="IDENT" id="C30">Rap1</coref> and <coref ref="C21" min="subunit" type="IDENT" id="C31">the catalytic subunit of <coref ref="C26" min="kinase" type="IDENT" id="C32">cAMP-dependent protein kinase</coref></coref> are altered in the platelets of <coref ref="C3" min="patients" type="IDENT" id="C33">bipolar patients</coref>.</sentence>
+<sentence id="S10">These findings may provide clues toward understanding the involvement of <coref ref="C1" min="signaling" type="IDENT" id="C34">cAMP signaling</coref> in the pathogenesis of <coref ref="C24" min="disorder" type="IDENT" id="C35">bipolar disorder</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

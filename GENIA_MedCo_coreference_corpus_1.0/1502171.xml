@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1502171">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1502171</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo footprint analysis of <coref min="gene promoter" id="C1">the HLA-DRA gene promoter</coref>: cell-specific interaction at <coref id="C2">the octamer site</coref> and up-regulation of X box binding by <coref id="C3">interferon gamma</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Analysis of <coref ref="C1" type="OTHER" id="C4">the major histocompatibility complex class II gene promoter DRA</coref> has previously identified at least five cis-acting regions required for maximal expression.</sentence>
+<sentence id="S3">We have examined <coref ref="C4" type="IDENT" id="C5">the DRA promoter</coref> for <coref min="interactions" id="C6">protein-DNA interactions in the intact cell</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> may mediate transcriptional activation.</sentence>
+<sentence id="S4">Using in vivo genomic footprinting we identified <coref ref="C6" type="OTHER" id="C8">interactions</coref> in <coref id="C9">B-cell lines</coref> at <coref ref="C2" type="IDENT" id="C10">the octamer site</coref> and the Y, <coref id="C11">X1, and X2 boxes</coref>.</sentence>
+<sentence id="S5">Class II antigen expressing T-cell lines maintained contacts identical to <coref ref="C9" type="IDENT" id="C12">B-cell lines</coref>, while class II-negative T-cell lines exhibited no <coref ref="C6" type="OTHER" id="C13">interactions</coref>.</sentence>
+<sentence id="S6">In lymphoid cell lines, <coref ref="C10" type="IDENT" id="C14">the octamer site</coref> is occupied and required for maximal expression.</sentence>
+<sentence id="S7">This is most likely due to the presence of the lymphoid-specific OTF-2 factor.</sentence>
+<sentence id="S8">In contrast, <coref min="glioblastoma cell line" id="C15">the class II-positive nonlymphoid glioblastoma cell line</coref> does not exhibit <coref ref="C6" type="OTHER" id="C16">interactions</coref> at <coref ref="C14" type="IDENT" id="C17">the octamer site</coref> despite the presence of <coref min="QTF-1 factor" id="C18">the ubiquitous OTF-1 factor</coref> and an open binding site.</sentence>
+<sentence id="S9">Thus, <coref ref="C5" type="IDENT" id="C19">the DRA promoter</coref> discriminates against <coref ref="C18" type="IDENT" id="C20">OTF-1</coref> activation at the level of DNA binding in <coref ref="C15" type="IDENT" id="C21">the glioblastoma line</coref>.</sentence>
+<sentence id="S10"><coref ref="C3" type="OTHER" id="C22">Interferon gamma</coref> induces class II expression in <coref ref="C21" min="glioblastoma cell line" type="IDENT" id="C23">this glioblastoma cell line</coref> and, in parallel, up-regulates <coref ref="C6" min="interaction" type="OTHER" id="C24">X1 and X2 box protein-DNA interactions</coref>, while all other interactions remain unchanged.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C22" type="IDENT" id="C25">interferon gamma</coref> functions on a poised promoter by altering weak, nonproductive interactions at <coref ref="C11" type="OTHER" id="C26">the X boxes</coref> to strong interactions.</sentence>
+<sentence id="S12">These findings provide direct in vivo evidence to strongly suggest that the modulation of <coref ref="C24" min="interaction" type="IDENT" id="C27">X1 and X2 interactions</coref> is an important constituent of the <coref ref="C25" type="IDENT" id="C28">interferon gamma</coref> induction pathway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

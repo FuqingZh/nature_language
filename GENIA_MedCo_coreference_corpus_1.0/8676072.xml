@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8676072">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8676072</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Binding and cooperative interactions between <coref min="coactivators" id="C1">two B cell-specific transcriptional coactivators</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="PART-WHOLE" id="C3">The class II transactivator (CIITA)</coref> and <coref ref="C1" type="PART-WHOLE" id="C4">B cell octamer-binding protein 1/octamer-binding factor 1/Oct coactivator from B cells (Bob1/OBF-1/OCA-B)</coref> represent <coref ref="C1" min="coactivators" type="IDENT" id="C2">two B cell-specific transcriptional coactivators</coref>.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C5">CIITA</coref> and <coref ref="C4" type="IDENT" id="C6">Bob1</coref> interact with <coref id="C7">proteins</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> bind to conserved upstream sequences in promoters of class II major histocompatibility genes and octamer-binding transcription factors Oct-1 and Oct-2, respectively.</sentence>
+<sentence id="S4">Both <coref ref="C5" type="IDENT" id="C9">CIITA</coref> and <coref ref="C6" type="IDENT" id="C10">Bob1</coref> increase the expression from <coref id="C11">the DRA promoter</coref>, <coref ref="C11" type="IDENT" id="C12">which</coref> is a prototypic class II promoter.</sentence>
+<sentence id="S5">Moreover, in the presence of <coref ref="C9" type="IDENT" id="C13">CIITA</coref>, interactions between <coref min="promoters" id="C18">class II promoters</coref> and <coref ref="C10" type="IDENT" id="C14">Bob1</coref> are independent of the octamer-binding site.</sentence>
+<sentence id="S6">Using in vivo and in vitro binding assays, we confirm that <coref ref="C14" type="IDENT" id="C15">Bob1</coref> binds to <coref ref="C13" type="IDENT" id="C16">CIITA</coref>.</sentence>
+<sentence id="S7">Thus, <coref ref="C16" type="IDENT" id="C17">CIITA</coref> not only activates the expression of class II genes but recruits another B cell-specific coactivator to increase transcriptional activity of <coref ref="C18" min="promoters" type="IDENT" id="C19">class II promoters in B cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

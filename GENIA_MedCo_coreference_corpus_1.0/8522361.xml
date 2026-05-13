@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8522361">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8522361</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Synergy between signal transduction pathways</coref> is obligatory for <coref min="expression" id="C2">expression of <coref id="C3">c-fos</coref></coref> in B and T cell lines: implication for <coref min="control" id="C4">c-fos control</coref> via <coref min="receptors" id="C5">surface immunoglobulin and T cell antigen receptors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="expression" type="IDENT" id="C6">Expression of <coref ref="C3" min="protooncogene" type="IDENT" id="C7">the protooncogene c-fos</coref></coref> is controlled by <coref min="pathways" id="C8">three main regulatory pathways involving <coref id="C9">kinase C</coref>, <coref id="C10">cAMP, and calcium</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C9" type="IDENT" id="C11">Kinase C</coref> mediates <coref ref="C11" type="PRON" id="C12">its</coref> effects via phosphorylation of <coref min="factor" id="C13">serum response factor (SRF)</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> interacts with the serum response element (SRE); <coref ref="C10" type="IDENT" id="C15">cAMP and calcium</coref> mediate <coref ref="C15" type="PRON" id="C16">their</coref> effects via phosphorylation of CREB (cAMP regulatory element binding protein) presumably by activation of a protein kinase A or calmodulin-regulated kinase.</sentence>
+<sentence id="S4">We have examined the function of these elements in <coref id="C17">Burkitt's lymphoma cells (Ramos and Daudi)</coref> as well as <coref min="line" id="C18">a T lymphocytic cell line (Jurkat)</coref>.</sentence>
+<sentence id="S5">We have found that stimulation of any one of <coref ref="C8" min="pathways" type="IDENT" id="C19">these pathways</coref> alone has little or no effect on <coref min="induction" id="C20">c-fos induction</coref>.</sentence>
+<sentence id="S6">However, <coref min="activation" id="C21">kinase C activation (PMA stimulation)</coref> combined with either cAMP (forskolin plus MIX) or calcium stimulation (ionophore) leads to greatly enhanced c-fos induction.</sentence>
+<sentence id="S7">By contrast, <coref id="C22">cAMP</coref> in the presence of <coref id="C23">calcium</coref> shows no synergy in <coref ref="C20" min="induction" type="IDENT" id="C24">c-fos induction</coref>.</sentence>
+<sentence id="S8"><coref min="acid" id="C25">Okadaic acid</coref> augments PMA- as well as calcium-mediated activation of <coref ref="C7" type="IDENT" id="C26">c-fos</coref>, and has little or no effect when combined with <coref ref="C22" type="IDENT" id="C27">cAMP</coref>.</sentence>
+<sentence id="S9">The main difference between <coref ref="C17" type="IDENT" id="C28">Ramos (B cells)</coref> and <coref ref="C18" type="IDENT" id="C29">Jurkat (T cells)</coref> in the regulation of <coref ref="C2" type="IDENT" id="C30">c-fos</coref> is that <coref ref="C27" type="IDENT" id="C31">cAMP</coref> plus <coref ref="C23" type="IDENT" id="C32">calcium</coref> is strongly synergistic in <coref ref="C29" type="IDENT" id="C33">Jurkat</coref> and is without effect in <coref ref="C28" type="IDENT" id="C34">Ramos</coref>.</sentence>
+<sentence id="S10">Analysis of AP-1 activity using gel mobility shift assays confirms that the requirements for synergy in <coref min="induction" id="C35">c-fos mRNA induction</coref> are paralleled by requirements for synergy in induction of AP-1 activity.</sentence>
+<sentence id="S11">Signaling in <coref ref="C28" min="cells" type="IDENT" id="C36">B cells</coref> due to anti-Ig stimulation involves both <coref ref="C21" min="activation" type="IDENT" id="C37">kinase C activation</coref> and release of intracellular calcium, and results in <coref ref="C35" min="induction" type="IDENT" id="C38">c-fos mRNA induction</coref>.</sentence>
+<sentence id="S12">Our results indicate that <coref min="synergy" id="C39">synergy between <coref ref="C37" min="activation" type="IDENT" id="C40">the kinase C activation</coref> and <coref ref="C32" type="IDENT" id="C41">calcium</coref></coref> is needed for <coref min="induction" id="C42">efficient c-fos induction</coref> since neither of these two alone induces <coref ref="C30" type="IDENT" id="C43">c-fos</coref> well.</sentence>
+<sentence id="S13">That <coref ref="C1" min="synergy" type="IDENT" id="C44">synergy of signaling pathways</coref> is relevant for <coref min="induction" id="C45">the anti-Ig induction of <coref ref="C43" type="IDENT" id="C46">c-fos</coref></coref> is supported by <coref id="C47">the fact</coref> <coref ref="C47" type="RELAT" id="C48">that</coref> cAMP-inducing agents and <coref ref="C25" min="acid" type="IDENT" id="C49">okadaic acid</coref> further enhance <coref ref="C45" min="induction" type="IDENT" id="C50">anti-Ig induction of <coref ref="C46" type="IDENT" id="C51">c-fos</coref></coref>.</sentence>
+<sentence id="S14">These results suggest that cell-specific patterns of synergy are an essential feature for <coref ref="C42" min="induction" type="IDENT" id="C52">c-fos induction</coref> and may be relevant for <coref ref="C4" min="control" type="IDENT" id="C53">c-fos control</coref> through <coref ref="C5" min="receptors" type="IDENT" id="C54">B and T cell antigen receptors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

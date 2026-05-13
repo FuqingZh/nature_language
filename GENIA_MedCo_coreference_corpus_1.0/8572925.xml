@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8572925">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8572925</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="drugs" id="C1">Aspirin-like drugs</coref> can protect <coref min="lymphocytes" id="C2">human T lymphocytes</coref> against <coref min="cytotoxicity" id="C3">benzoquinone cytotoxicity</coref>: evidence for a NAD(P)H:quinone reductase-dependent mechanism.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Benzene toxicity towards <coref id="C4">lymphocytes</coref> is thought to be mediated by metabolites of benzene including <coref id="C5">benzoquinone (BQ)</coref>.</sentence>
+<sentence id="S3"><coref id="C6">NAD(P)H:quinone reductase (QR)</coref> is known to protect against <coref min="toxicity" id="C7">BQ toxicity</coref>.</sentence>
+<sentence id="S4">The expression of the QR gene is regulated by <coref id="C8">the transcription factor AP-1</coref>.</sentence>
+<sentence id="S5">We had previously found that <coref ref="C1" type="IDENT" id="C9">aspirin-like drugs (ALD)</coref> induce <coref ref="C8" type="IDENT" id="C10">AP-1</coref> in <coref ref="C2" min="lymphocytes" type="IDENT" id="C11">human T lymphocytes</coref>.</sentence>
+<sentence id="S6">It was therefore hypothesized that <coref ref="C9" type="IDENT" id="C12">ALD</coref> would protect <coref ref="C4" type="IDENT" id="C13">lymphocytes</coref> against <coref ref="C7" min="toxicity" type="IDENT" id="C14">BQ toxicity</coref> by inducing <coref ref="C6" type="IDENT" id="C15">QR</coref>.</sentence>
+<sentence id="S7"><coref id="C16">Molt-4 cells (M4)</coref>, <coref ref="C16" min="cell line" type="APPOS" id="C17">a human T lymphocyte cell line</coref>, were incubated with different concentrations of <coref min="ald" id="C18">two ALD</coref>, <coref ref="C18" type="APPOS" id="C19">flurbiprofen and sodium diclofenac</coref>, and then exposed to <coref ref="C5" type="IDENT" id="C20">BQ</coref>.</sentence>
+<sentence id="S8">Toxicity was measured by viability (trypan blue exclusion).</sentence>
+<sentence id="S9"><coref ref="C18" min="drugs" type="IDENT" id="C21">Both drugs</coref> protected <coref ref="C16" type="IDENT" id="C22">the cells</coref> against <coref ref="C3" min="cytotoxicity" type="IDENT" id="C23">BQ cytotoxicity</coref> in a dose-dependent manner, e.g., sodium diclofenac at 15 microM reduced the fraction of BQ-treated dead cells by 70%.</sentence>
+<sentence id="S10"><coref ref="C21" type="IDENT" id="C24">ALDs</coref> induced <coref min="activity" id="C25">QR activity</coref> in <coref ref="C22" min="cells" type="IDENT" id="C26">the M4 cells</coref> in <coref min="range" id="C27">the same range of concentrations</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> protected <coref ref="C26" type="IDENT" id="C29">the cells</coref> against <coref ref="C14" min="toxicity" type="IDENT" id="C30">BQ toxicity</coref>.</sentence>
+<sentence id="S11">The protective effect of <coref ref="C24" type="IDENT" id="C31">ALD</coref> was significantly reduced by <coref id="C32">dicoumarol</coref>, <coref ref="C32" min="inhibitor" type="APPOS" id="C33">a QR-specific inhibitor</coref>.</sentence>
+<sentence id="S12">Since human T cells and T cell lines do not metabolize arachidonic acid, our data suggest that <coref ref="C31" type="IDENT" id="C34">ALD</coref> can protect <coref ref="C11" min="lymphocytes" type="IDENT" id="C35">human T lymphocytes</coref> against <coref ref="C20" min="metabolite" type="IDENT" id="C36">a metabolite of benzene</coref> by induction of <coref ref="C25" min="activity" type="IDENT" id="C37">QR activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

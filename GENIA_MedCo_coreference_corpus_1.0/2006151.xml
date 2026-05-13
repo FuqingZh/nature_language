@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2006151"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>2006151</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Comparison of constitutive and inducible transcriptional enhancement mediated by <coref min="sequences" id="C1">kappa B-related sequences</coref>: modulation of activity in <coref id="C2">B cells</coref> by <coref min="tax gene" id="C3"><coref id="C4">human T-cell leukemia virus type I</coref> tax gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The kappa B sequence (GGGACTTTCC) binds <coref ref="C6" id="C5" type="APPOS">a factor</coref>, <coref id="C6">NF-kappa B</coref>, <coref ref="C6" id="C7" type="RELAT">that</coref> is constitutively found in <coref ref="C6" id="C8" type="PRON">its</coref> functional, DNA binding form only in <coref ref="C2" id="C9" type="IDENT">B lymphocytes</coref>.</sentence>
+<sentence id="S3"><coref min="factor" id="C10">A factor with apparently indistinguishable sequence specificity</coref> can be induced in <coref min="cell types" id="C11">many other cell types</coref>, <coref ref="C11" id="C12" type="RELAT">where</coref> <coref ref="C10" id="C13" type="PRON">it</coref> is used to regulate inducible gene expression.</sentence>
+<sentence id="S4">For example, <coref min="sequences" ref="C1" id="C14" type="IDENT">kappa B-related sequences</coref> have been shown to be important for the transcription of <coref min="genes" id="C15">a few inducible genes, such as the interleukin 2 receptor alpha-chain gene and the beta-interferon gene</coref>.</sentence>
+<sentence id="S5">However, <coref min="genes" ref="C15" id="C16" type="IDENT">these genes</coref> are not constitutively active in <coref ref="C9" id="C30" type="IDENT">B lymphocytes</coref>, suggesting that other regulatory mechanisms must play a role in determining the patterns of expression.</sentence>
+<sentence id="S6">We have investigated the constitutive and inducible transcriptional activity mediated by <coref min="sequence elements" ref="C14" id="C17" type="OTHER">five kappa B-related sequence elements in two different cell types</coref>.</sentence>
+<sentence id="S7">We show that in <coref id="C18">S194 plasma cells</coref> the activity of <coref min="element" id="C19">each element</coref> correlates well with the relative affinity of B-cell-derived NF-kappa B for <coref min="element" ref="C19" id="C20" type="IDENT">that element</coref>.</sentence>
+<sentence id="S8">This leads to significantly lower transcription enhancement by sites derived from the interleukin 2 receptor or T-cell receptor genes in <coref ref="C18" id="C21" type="IDENT">S194 cells</coref>.</sentence>
+<sentence id="S9">However, in either EL-4 (T) cells or <coref ref="C21" id="C22" type="IDENT">S194 cells</coref>, both lower-affinity sites can be significantly induced by <coref min="tax gene product" ref="C3" id="C23" type="IDENT">the tax gene product of <coref ref="C4" id="C24" type="IDENT">human T-cell leukemia virus type I</coref></coref>, showing that <coref min="activity" id="C25"><coref ref="C5" id="C26" type="IDENT">NF-kappa B</coref> activity</coref> can be modulated even in <coref id="C27">a B-cell line</coref> <coref ref="C27" id="C28" type="RELAT">that</coref> constitutively expresses <coref ref="C25" id="C29" type="IDENT">this factor</coref>.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

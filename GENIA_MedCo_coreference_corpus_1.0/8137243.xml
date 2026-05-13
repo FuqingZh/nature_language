@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8137243">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8137243</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Hypoxia</coref> causes <coref id="C2">the activation of nuclear factor kappa B</coref> through the phosphorylation of <coref id="C3">I kappa B alpha</coref> on tyrosine residues.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The response of mammalian cells to stress is controlled by transcriptional regulatory proteins such as <coref id="C4">nuclear factor kappa B (NF-kappa B)</coref> to induce a wide variety of early response genes.</sentence>
+<sentence id="S3">In this report, we show that exposure of cells to <coref ref="C1" type="IDENT" id="C5">hypoxia (0.02% O2)</coref> results in <coref id="C6">I kappa B alpha degradation</coref>, increased NF-kappa B DNA binding activity, and <coref id="C7">transactivation of a reporter gene construct</coref> containing two NF-kappa B DNA binding sites.</sentence>
+<sentence id="S4">Pretreatment of cells with protein tyrosine kinase inhibitors and the dominant negative allele of c-Raf-1 (Raf 301) inhibited <coref ref="C6" min="degradation" type="IDENT" id="C8">I kappa B alpha degradation</coref>, <coref id="C9">NF-kappa B binding</coref>, and <coref ref="C7" min="transactivation" type="IDENT" id="C10">transactivation of kappa B reporter constructs</coref> by <coref ref="C5" type="IDENT" id="C11">hypoxia</coref>.</sentence>
+<sentence id="S5">To demonstrate a direct link between changes in the phosphorylation pattern of <coref ref="C3" type="IDENT" id="C12">I kappa B alpha</coref> with <coref ref="C2" min="activation" type="IDENT" id="C13">NF-kappa B activation</coref>, we immunoprecipitated <coref ref="C12" type="IDENT" id="C14">I kappa B alpha</coref> after varying times of <coref id="C15">hypoxic exposure</coref> and found that <coref ref="C14" type="PRON" id="C16"><coref id="C17">its</coref> tyrosine phosphorylation status</coref> increased during <coref ref="C15" min="exposure" type="IDENT" id="C18">hypoxic exposure</coref>.</sentence>
+<sentence id="S6">Inhibition of the transfer of tyrosine phosphoryl groups onto <coref ref="C14" type="IDENT" id="C19">I kappa B alpha</coref> prevented <coref ref="C8" min="degradation" type="IDENT" id="C20">I kappa B alpha degradation</coref> and <coref ref="C9" min="binding" type="IDENT" id="C21">NF-kappa B binding</coref>.</sentence>
+<sentence id="S7">In comparison to other activators of <coref ref="C4" type="IDENT" id="C22">NF-kappa B</coref> such as phorbol myristate acetate or tumor necrosis factor, we did not detect changes in <coref ref="C17" min="status" type="IDENT" id="C23">the tyrosine phosphorylation status of <coref ref="C19" type="IDENT" id="C24">I kappa B alpha</coref></coref> following treatment with either of these agents.</sentence>
+<sentence id="S8">These results suggest that tyrosine phosphorylation of <coref ref="C24" type="IDENT" id="C25">I kappa B alpha</coref> during <coref ref="C11" type="IDENT" id="C26">hypoxia</coref> is <coref id="C27">an important proximal step</coref> <coref ref="C27" type="IDENT" id="C28">which</coref> precedes <coref ref="C25" type="PRON" id="C29">its</coref> dissociation and degradation from <coref ref="C22" type="IDENT" id="C30">NF-kappa B</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9858241">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9858241</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="promoter" id="C1">the human delta-globin gene promoter</coref> in primary adult erythroid cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Restoration of <coref min="box" id="C2">the CCAAT box</coref> or insertion of <coref min="site" id="C3">an erythroid Kruppel-like factor (EKLF) binding site</coref> in <coref ref="C1" min="promoter" type="IDENT" id="C4">the delta promoter</coref> activates <coref ref="C4" type="PRON" id="C5">its</coref> expression in several erythroid cell lines.</sentence>
+<sentence id="S3">We extended these studies using <coref min="system" id="C6">a novel primary human adult erythroid cell (hAEC) system</coref> to investigate these effects at the late erythroblast stage.</sentence>
+<sentence id="S4">Restoration of <coref ref="C2" min="box" type="IDENT" id="C7">the CCAAT box</coref> at -70 bp, or insertion of <coref ref="C3" min="site" type="IDENT" id="C8">an EKLF binding site</coref> at -85 bp or -95 bp in <coref ref="C4" type="IDENT" id="C9">the promoter</coref> significantly increased delta globin gene expression in hAEC.</sentence>
+<sentence id="S5">Our results demonstrate that the altered CCAAT box (CCAAC) and the lack of an EKLF binding site in delta-globin contribute to its low level of expression in <coref ref="C6" min="model" type="IDENT" id="C10">the hAEC model</coref> as well.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

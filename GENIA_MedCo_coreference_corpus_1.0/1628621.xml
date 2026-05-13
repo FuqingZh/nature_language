@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1628621">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1628621</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Transcription factor AP-2</coref> activates <coref min="gene expression" id="C2">gene expression of <coref id="C3">HTLV-I</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="OTHER" id="C4">The HTLV-I LTR</coref> contains <coref min="regulatory elements" id="C5">three conserved regulatory elements</coref> known as <coref ref="C5" type="IDENT" id="C6">21 base pair repeats</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> are required for stimulation of gene expression by <coref id="C8">the transactivator protein tax</coref>.</sentence>
+<sentence id="S3">Mutagenesis indicates that <coref ref="C6" type="IDENT" id="C9">the 21 bp repeats</coref> can be subdivided into <coref min="motifs" id="C10">three motifs</coref>, <coref id="C11">A</coref>, B and C, each of <coref ref="C10" type="RELAT" id="C12">which</coref> influences the level of <coref ref="C8" type="IDENT" id="C13">tax</coref> activation.</sentence>
+<sentence id="S4"><coref ref="C11" type="IDENT" id="C14">The A site in <coref ref="C9" type="OTHER" id="C15">the 21 bp repeat</coref></coref> has strong homology with previously described binding sites for <coref ref="C1" type="IDENT" id="C16">the transcription factor AP-2</coref>.</sentence>
+<sentence id="S5">We demonstrated that <coref ref="C16" type="IDENT" id="C17">AP-2</coref> mRNA was present in <coref id="C18">T-lymphocytes</coref> and that cellular factors from <coref ref="C18" min="T-lymphocytes" type="OTHER" id="C19">both non-transformed and transformed T-lymphocytes</coref> specifically bound to the consensus motif for <coref ref="C16" type="IDENT" id="C20">AP-2</coref> in <coref ref="C15" type="OTHER" id="C21">each 21 bp</coref>.</sentence>
+<sentence id="S6">To determine the role of <coref ref="C20" type="IDENT" id="C22">AP-2</coref> in the regulation of <coref ref="C2" min="gene expression" type="OTHER" id="C23">the <coref ref="C4" type="IDENT" id="C24">HTLV-I LTR</coref> gene expression</coref>, we used an <coref ref="C22" type="IDENT" id="C25">AP-2</coref> cDNA in DNA binding and transient expression assays.</sentence>
+<sentence id="S7">Gel retardation and methylation interference studies revealed that <coref ref="C22" min="AP-2" type="OTHER" id="C26">bacterially produced AP-2</coref> bound specifically and with high affinity to <coref ref="C9" min="21 bp repeats" type="IDENT" id="C27">all three 21 bp repeats</coref>, and that <coref ref="C26" type="PRON" id="C28">it</coref> required the core sequence AGGC for specific binding.</sentence>
+<sentence id="S8">Binding of <coref ref="C26" type="OTHER" id="C29">AP-2</coref> prevented the subsequent binding of members of the CREB/ATF family to an adjacent regulatory motif in <coref ref="C27" type="OTHER" id="C30">the 21 bp repeat</coref>.</sentence>
+<sentence id="S9">Transfection of an <coref ref="C29" type="IDENT" id="C31">AP-2</coref> expression construct into <coref ref="C19" type="OTHER" id="C32">T-lymphocytes</coref> activated <coref ref="C23" min="gene expression" type="IDENT" id="C33">gene expression from <coref ref="C24" type="IDENT" id="C34">the HTLV-I LTR</coref></coref>.</sentence>
+<sentence id="S10"><coref ref="C30" min="21 bp repeats" type="OTHER" id="C35">At least two 21 bp repeats</coref> were required for high levels of <coref min="activation" id="C36"><coref ref="C31" type="IDENT" id="C37">AP-2</coref> activation</coref> and mutagenesis of the <coref ref="C37" type="IDENT" id="C38">AP-2</coref> consensus binding sequences in <coref ref="C35" type="IDENT" id="C39">the 21 bp repeats</coref> eliminate <coref ref="C36" min="activation" type="IDENT" id="C40">this activation</coref>.</sentence>
+<sentence id="S11">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10487715">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10487715</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Increased IkappaB expression and diminished nuclear NF-kappaB in human mononuclear cells following <coref min="injection" id="C36">hydrocortisone injection</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have recently demonstrated that <coref id="C9">hydrocortisone</coref> and other glucocorticoids inhibit <coref min="generation" id="C2">reactive oxygen species (ROS) generation</coref> by <coref id="C14">mononuclear (MNC)</coref> and polymorphonuclear leucocytes (PMNL).</sentence>
+<sentence id="S3">Since NF-kappaB/IkappaB system regulates the transcription of proinflammatory genes, including those responsible for <coref ref="C2" min="generation" type="IDENT" id="C3">ROS generation</coref>, we tested <coref id="C34">the hypothesis</coref> <coref ref="C34" type="RELAT" id="C35">that</coref> <coref ref="C9" type="IDENT" id="C7">hydrocortisone</coref> may stimulate IkappaB production thus inhibiting NF-kappaB translocation from the cytosol into the nucleus in <coref ref="C14" type="IDENT" id="C31">MNC</coref>, in vivo.</sentence>
+<sentence id="S4">One hundred milligram of <coref ref="C7" type="IDENT" id="C22">hydrocortisone</coref> was injected intravenously into 4 normal subjects.</sentence>
+<sentence id="S5">Blood samples were obtained prior to <coref ref="C36" type="IDENT" id="C37">the injection</coref> and at 1, 2, 4, 8 and 24 hr after <coref ref="C37" type="IDENT" id="C38">the injection</coref>.</sentence>
+<sentence id="S6"><coref min="extracts" id="C32">Nuclear extracts</coref> and total cell lysates were prepared from <coref ref="C31" type="IDENT" id="C13">MNC</coref> by standard techniques.</sentence>
+<sentence id="S7">IkappaB levels in MNC homogenates increased at 1 hr, peaked at 2-4 hr, started to decrease at 8 hr, and returned to baseline levels at 24 hr.</sentence>
+<sentence id="S8">NF-kappaB in <coref ref="C32" min="extracts" type="IDENT" id="C33">MNC nuclear extracts</coref> decreased at 1 hr, reached a nadir at 4 hr, gradually increased at 8 hr and returned back to baseline levels at 24 hr.</sentence>
+<sentence id="S9">The total protein content of NF-kappaB subunit (P65) in MNC lysates also showed <coref min="decrease" id="C39">a decrease following <coref ref="C38" min="injection" type="IDENT" id="C21">hydrocortisone injection</coref></coref>.</sentence>
+<sentence id="S10"><coref ref="C39" type="IDENT" id="C40">This decrease</coref> was observed at 2 hr, reached a nadir at 4 hr, and returned to baseline levels at 24 hr.</sentence>
+<sentence id="S11">ROS generation inhibition paralleled NF-kappaB levels in <coref id="C42">the nucleus</coref>.</sentence>
+<sentence id="S12">It was inhibited at 1 hr, reached a nadir at 2-4 hr, started to increase at 8 hr, and returned to basal levels at 24 hr.</sentence>
+<sentence id="S13">Our data demonstrate that <coref ref="C7" type="IDENT" id="C25">hydrocortisone</coref> induces <coref id="C26">IkappaB</coref> and suppresses NF-kappaB expression in <coref ref="C13" type="IDENT" id="C28">MNC</coref> in parallel.</sentence>
+<sentence id="S14"><coref ref="C26" type="IDENT" id="C29">IkappaB</coref> further reduces the translocation of NF-kappaB into <coref ref="C42" type="IDENT" id="C43">the nucleus</coref> thus preventing the expression of proinflammatory genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

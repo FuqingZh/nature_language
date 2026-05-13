@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10217534">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10217534</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cellular disposition of <coref id="C1"><coref id="C2">sulphamethoxazole</coref> and <coref ref="C2" type="PRON" id="C3">its</coref> metabolites</coref>: implications for hypersensitivity.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">1. Bioactivation of <coref ref="C2" type="IDENT" id="C4">sulphamethoxazole (SMX)</coref> to chemically-reactive metabolites and subsequent protein conjugation is thought to be involved in SMX hypersensitivity.</sentence>
+<sentence id="S3">We have therefore examined the cellular metabolism, disposition and conjugation of <coref ref="C1" type="IDENT" id="C5"><coref ref="C4" type="IDENT" id="C6">SMX</coref> and <coref ref="C6" type="PRON" id="C7">its</coref> metabolites</coref> in vitro.</sentence>
+<sentence id="S4">2. Flow cytometry revealed binding of <coref id="C8">N-hydroxy (SMX-NHOH) and nitroso (SMX-NO) metabolites of <coref ref="C6" type="IDENT" id="C9">SMX</coref></coref>, but not of <coref ref="C9" min="smx" type="IDENT" id="C10">SMX itself</coref>, to the surface of viable white blood cells.</sentence>
+<sentence id="S5">Cellular haptenation by <coref id="C11">SMX-NO</coref> was reduced by <coref id="C12">exogenous glutathione (GSH)</coref>.</sentence>
+<sentence id="S6">3. <coref ref="C8" type="IDENT" id="C13"><coref id="C14">SMX-NHOH</coref> and <coref ref="C11" type="IDENT" id="C15">SMX-NO</coref></coref> were rapidly reduced back to the parent compound by cysteine (CYS), <coref ref="C12" type="IDENT" id="C16">GSH</coref>, human peripheral blood cells and <coref id="C17">plasma</coref>, suggesting that this is an important and ubiquitous bioinactivation mechanism.</sentence>
+<sentence id="S7">4. Fluorescence HPLC showed that <coref ref="C13" type="IDENT" id="C18"><coref ref="C14" type="IDENT" id="C19">SMX-NHOH</coref> and <coref ref="C15" type="IDENT" id="C20">SMX-NO</coref></coref> depleted CYS and GSH in buffer, and to a lesser extent, in cells and <coref ref="C17" type="IDENT" id="C21">plasma</coref>.</sentence>
+<sentence id="S8">5. Neutrophil apoptosis and inhibition of neutrophil function were induced at lower concentrations of <coref ref="C18" type="IDENT" id="C22"><coref ref="C19" type="IDENT" id="C23">SMX-NHOH</coref> and <coref ref="C20" type="IDENT" id="C24">SMX-NO</coref></coref> than those inducing loss of membrane viability, with SMX having no effect.</sentence>
+<sentence id="S9">Lymphocytes were significantly (P&lt;0.05) more sensitive to the direct cytotoxic effects of <coref ref="C24" type="IDENT" id="C25">SMX-NO</coref> than neutrophils.</sentence>
+<sentence id="S10">6. Partitioning of <coref ref="C23" type="IDENT" id="C26">SMX-NHOH</coref> into red blood cells was significantly (P&lt;0.05) lower than with the hydroxylamine of dapsone.</sentence>
+<sentence id="S11">7. Our results suggest that the balance between oxidation of <coref ref="C10" type="IDENT" id="C27">SMX</coref> to <coref min="metabolites" id="C28"><coref ref="C27" type="PRON" id="C29">its</coref> toxic metabolites</coref> and <coref ref="C28" type="PRON" id="C30">their</coref> reduction is an important protective cellular mechanism.</sentence>
+<sentence id="S12">If an imbalance exists, haptenation of <coref ref="C28" min="metabolites" type="IDENT" id="C31">the toxic metabolites</coref> to bodily proteins including the surface of viable cells can occur, and may result in drug hypersensitivity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

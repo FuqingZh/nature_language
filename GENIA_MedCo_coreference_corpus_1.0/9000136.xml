@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9000136">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9000136</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref id="C1">Bcd</coref>, <coref ref="C1" type="APPOS" id="C2">a novel proto-oncogene expressed in B-cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">A novel B-cell derived (Bcd) oncogene</coref> has been isolated from the peripheral blood lymphocytes of one B-cell chronic lymphocytic leukemia (B-CLL) patient using DNA transfer and a mouse tumorigenicity assay.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">The Bcd proto-oncogene</coref> was activated by a truncation in the 5' UTR.</sentence>
+<sentence id="S4"><coref ref="C4" type="PRON" id="C5">It</coref> predicts for <coref min="frames" id="C6">two open reading frames (ORFs)</coref>.</sentence>
+<sentence id="S5"><coref ref="C6" type="PART-WHOLE" id="C7">ORF1</coref> consists of <coref id="C8">240 bp</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> would encode 80 amino acids, while the major ORF2 consists of 648 bp capable of coding for 216 amino acids.</sentence>
+<sentence id="S6">Predicted peptide sequence of <coref ref="C6" type="PART-WHOLE" id="C10">ORF2</coref> contained <coref min="domain" id="C11">a zinc finger domain</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> showed significant homology to GC box binding proteins BTEB2 and SP1.</sentence>
+<sentence id="S7">Transfection of an expression vector containing <coref ref="C10" type="IDENT" id="C13">ORF2</coref> but not full length cDNA was able to transform NIH3T3 cells and induce tumors in nude mice.</sentence>
+<sentence id="S8">Bcd mRNA transcripts of &lt; or = 2.6 kb were selectively expressed in PBL and testis of healthy individuals.</sentence>
+<sentence id="S9">Within the PBL, <coref min="expression" id="C18">Bcd gene expression</coref> was restricted to CD19+ B-cells and absent from CD14+ monocytes and T-cells.</sentence>
+<sentence id="S10">Bcd transcripts were detected in all normal PBL samples tested but not in several malignant human B-cell lines and not in 50% of B-cells from <coref min="patients" id="C14">B-CLL patients</coref>.</sentence>
+<sentence id="S11">However, stimulation of B-cells from <coref ref="C14" min="patients" type="IDENT" id="C15">B-CLL patients</coref> under <coref id="C16">conditions</coref> <coref ref="C16" type="RELAT" id="C17">which</coref> induced differentiation into plasma cells was associated with induction of <coref ref="C18" min="expression" type="IDENT" id="C19">Bcd gene expression</coref>.</sentence>
+<sentence id="S12"><coref ref="C4" type="IDENT" id="C20">The Bcd gene</coref> may therefore play an important role in B-cell growth and development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7500040">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7500040</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Anti-immunoglobulin M</coref> activates <coref id="C2">nuclear calcium/calmodulin-dependent protein kinase II</coref> in human B lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We and others have previously shown that <coref min="protein" id="C3">the nuclear protein</coref>, <coref ref="C3" type="APPOS" id="C4">Ets-1</coref>, is phosphorylated in a calcium-dependent manner after ligation of immunoglobulin (Ig) M on <coref min="lymphocytes" id="C5">B lymphocytes</coref>.</sentence>
+<sentence id="S3">As this phosphorylation was independent of protein kinase C activity, we tested whether <coref id="C6">a calcium/calmodulin-dependent protein kinase (CaM kinase)</coref> might phosphorylate <coref ref="C3" min="protein" type="IDENT" id="C7">the Ets-1 protein</coref> after elevation of intracellular free calcium concentrations.</sentence>
+<sentence id="S4">The dephosphorylated form of <coref ref="C7" type="IDENT" id="C8">Ets-1</coref> has been shown to bind to chromatin, suggesting that the operative kinase should be detectable in the nucleus.</sentence>
+<sentence id="S5">We prepared nuclear extracts from <coref min="B cell lines" id="C9">two human B cell lines</coref> in <coref ref="C9" type="RELAT" id="C10">which</coref> increased intracellular free calcium levels correlated with increased phosphorylation of <coref ref="C8" min="protein" type="IDENT" id="C11">the Ets-1 protein</coref>.</sentence>
+<sentence id="S6">Activity of <coref ref="C6" min="kinases" type="IDENT" id="C12">the CaM kinases</coref> was determined using a synthetic peptide substrate both in the absence and presence of <coref min="inhibitor" id="C13">an inhibitor specific for the CaM kinase family</coref>, <coref ref="C13" type="APPOS" id="C14">KN-62</coref>.</sentence>
+<sentence id="S7">Stimulation of cells with <coref ref="C1" type="IDENT" id="C15">anti-IgM</coref> led to <coref min="activity" id="C16">increased activity of <coref ref="C2" min="kinase" type="IDENT" id="C17"><coref min="kinase" id="C18">a nuclear kinase</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> could phosphorylate the peptide</coref></coref>, and <coref ref="C16" min="activity" type="IDENT" id="C20">this activity</coref> was reduced by 10 microM KN-62.</sentence>
+<sentence id="S8"><coref ref="C20" min="activity" type="IDENT" id="C21">Kinase activity</coref> was reduced in lysates preadsorbed using an antibody specific for <coref ref="C17" type="IDENT" id="C22">CaM kinase II</coref>.</sentence>
+<sentence id="S9">Two-dimensional phosphopeptide maps of <coref ref="C11" min="protein" type="IDENT" id="C23">the Ets-1 protein</coref> from cells incubated with <coref id="C24">ionomycin</coref> or <coref ref="C15" type="IDENT" id="C25">anti-IgM</coref> contained <coref min="phosphopeptides" id="C26">two unique phosphopeptides</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> were absent in untreated cells.</sentence>
+<sentence id="S10">Incubation of isolated Ets-1 protein with <coref ref="C22" min="cam kinase ii" type="IDENT" id="C28">purified CaM kinase II</coref> produced phosphorylation of <coref id="C29">peptides</coref> <coref ref="C29" type="RELAT" id="C30">that</coref> migrated identically to <coref ref="C29" type="PRON" id="C31">those</coref> found in cells incubated with either <coref ref="C25" type="IDENT" id="C32">anti-IgM</coref> or <coref ref="C24" type="IDENT" id="C33">ionomycin</coref>.</sentence>
+<sentence id="S11">These data suggest <coref min="model" id="C34">a model of signal transduction by the antigen receptor on <coref ref="C5" min="lymphocytes" type="IDENT" id="C35">B lymphocytes</coref></coref> in <coref ref="C34" type="RELAT" id="C36">which</coref> increased intracellular free calcium can rapidly activate <coref ref="C22" type="IDENT" id="C37">nuclear CaM kinase II</coref>, potentially resulting in phosphorylation and regulation of DNA-binding proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

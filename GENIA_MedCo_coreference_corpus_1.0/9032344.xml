@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032344">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032344</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive expression of <coref min="homodimer" id="C1">p50 homodimer</coref> in <coref min="monocytes" id="C2">freshly isolated human monocytes</coref> decreases with in vitro and in vivo differentiation: a possible mechanism influencing human immunodeficiency virus replication in <coref id="C3">monocytes</coref> and mature macrophages.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Human immunodeficiency virus type 1 (HIV-1) replicates more efficiently in vitro in differentiated macrophages than in <coref ref="C2" min="monocytes" type="IDENT" id="C4">freshly isolated monocytes</coref>.</sentence>
+<sentence id="S3">We investigated whether this may be partly explained by changes in expression of <coref id="C5">NF-kappaB</coref> with monocyte differentiation.</sentence>
+<sentence id="S4">We demonstrated that constitutive expression of <coref ref="C5" type="IDENT" id="C6">NF-kappaB</coref> in primary human monocytes changed significantly with differentiation in vitro to <coref id="C7">monocyte-derived macrophages (MDMs)</coref> and <coref min="differentiation" id="C8">differentiation in vivo</coref> to <coref id="C9">alveolar macrophages (AMs)</coref>.</sentence>
+<sentence id="S5"><coref ref="C4" min="monocytes" type="IDENT" id="C10">Freshly isolated monocytes</coref> constitutively expressed <coref min="levels" id="C11">high levels of transcriptionally inactive p50 homodimer</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> decreased with time in culture in favor of the transcriptionally active p50/p65 and p50/RelB heterodimers.</sentence>
+<sentence id="S6">As in <coref ref="C7" type="IDENT" id="C13">MDMs</coref>, <coref ref="C9" type="IDENT" id="C14">AMs</coref> constitutively expressed <coref id="C15">p50/p65</coref> and p50/RelB although at lower levels.</sentence>
+<sentence id="S7">HIV infection of <coref ref="C10" min="monocytes" type="IDENT" id="C16">fresh monocytes</coref> failed to induce <coref ref="C15" type="IDENT" id="C17">p50/p65</coref> as seen in <coref ref="C13" type="IDENT" id="C18">MDMs</coref>.</sentence>
+<sentence id="S8">The replacement of <coref ref="C1" min="homodimers" type="IDENT" id="C19">p50 homodimers</coref> with transcriptionally active heterodimers following time in culture may partially explain the progressive increase in susceptibility of <coref ref="C3" type="IDENT" id="C20">monocytes</coref> to HIV infection during in vitro culture.</sentence>
+<sentence id="S9">The change in NF-kappaB components with <coref ref="C8" min="differentiation" type="IDENT" id="C21">monocyte differentiation in vivo</coref> may also explain the different transcriptional activities of these cell populations in HIV-infected individuals.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

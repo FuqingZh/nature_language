@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2077396">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2077396</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Estrogen receptor concentration</coref> and social factors as predictors of <coref id="C2">natural killer cell activity</coref> in early-stage breast cancer patients.</sentence>
+<sentence id="S2">Confirmation of <coref id="C3">a model</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Previous work of ours has demonstrated that a significant amount of natural killer (NK) activity variance after surgery in stage I and II breast cancer patients could be accounted for by both the estrogen receptor (ER) status of the tumor and by social factors, namely, perceived social support and seeking social support as a general coping strategy.</sentence>
+<sentence id="S4">As considerable evidence has accumulated that social support in both animal and human populations may have survival value, we sought to test the reliability of this regression model, using coping and perceived support factor values obtained at 3 months after surgery to account for concurrent follow-up NK activity in this serially assessed group of patients.</sentence>
+<sentence id="S5">It was found that the most significant variable predicting <coref ref="C2" min="activity" type="IDENT" id="C4">NK activity</coref> at follow-up was <coref ref="C1" min="concentration" type="IDENT" id="C5">tumor ER concentration</coref>, with higher NK activity associated with ER- status.</sentence>
+<sentence id="S6">In addition, seeking social support as a coping strategy, as well as the perceived quality of support, also entered <coref ref="C3" min="model" type="IDENT" id="C6">the model</coref> to account for a significant amount of NK activity variance (multivariate F = 5.25, p less than 0.001).</sentence>
+<sentence id="S7">If, as the literature suggests, <coref ref="C4" min="activity" type="IDENT" id="C7">NK activity</coref> is relevant to breast cancer control, and since <coref id="C8">ER- tumors</coref> have a worse prognosis, we suggest here that perhaps <coref ref="C8" min="tumors" type="IDENT" id="C9">such tumors</coref> are resistant to control by NK cells because <coref ref="C9" type="PRON" id="C10">they</coref> lack the ability to attract an accumulation of effector cells to <coref min="site" id="C11">the tumor site</coref>, or because blocking factors at <coref ref="C11" min="site" type="IDENT" id="C12">the site of the tumor</coref> prevent local tumor control at <coref ref="C12" min="site" type="IDENT" id="C13">the site of action</coref>.</sentence>
+<sentence id="S8">The finding related to <coref id="C14">social support</coref> also replicates results from an independent sample of breast cancer patients.</sentence>
+<sentence id="S9">This finding, taken together with <coref id="C15">other evidence</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> <coref ref="C14" type="IDENT" id="C17">this social variable</coref> is associated with longer survival in <coref id="C18">breast cancer populations</coref>, underscores the potential importance of <coref ref="C17" min="variable" type="IDENT" id="C19">this social support variable</coref>.</sentence>
+<sentence id="S10">Our findings also suggest one possible immunological variable involved, with potential clinical significance, for <coref ref="C18" min="population" type="IDENT" id="C20">this patient population</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

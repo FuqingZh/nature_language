@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9442377">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9442377</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">NF-kappa B/Rel family members regulating the ICAM-1 promoter in <coref min="cells" id="C1">monocytic THP-1 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A kappa B-site was identified in <coref min="promoter" id="C2">the promoter of the intercellular adhesion molecule-1 (ICAM-1) gene</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> is involved in regulation of ICAM-1 expression by <coref min="alpha" id="C4">tumor necrosis factor alpha (TNF-alpha)</coref> and glucocorticoids.</sentence>
+<sentence id="S3">We now report on <coref min="transcription factors" id="C5">the transcription factors</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> bind and transactivate this enhancer sequence.</sentence>
+<sentence id="S4">In vitro, <coref min="site" id="C7">the ICAM-1 kappa B site</coref> appeared to bind RelA and c-Rel homodimers as well as heterodimers with <coref id="C8">NF-kappa B1</coref>, but weakly NF-kappa B1 homodimers.</sentence>
+<sentence id="S5">In addition, both <coref id="C9">RelA</coref> and c-Rel, but not <coref ref="C8" type="IDENT" id="C10">NF-kappa B1</coref>, were shown to transactivate an ICAM-1 kappa B-reporter construct.</sentence>
+<sentence id="S6">In <coref ref="C1" min="cells" type="IDENT" id="C11">monocytic THP-1 cells</coref> <coref ref="C4" min="alpha" type="IDENT" id="C12">TNF-alpha</coref> induced <coref min="complexes" id="C13"><coref min="complexes" id="C14">two nuclear complexes</coref> <coref ref="C14" type="RELAT" id="C15">which</coref> in vitro bound to <coref ref="C7" min="site" type="IDENT" id="C16">the ICAM-1 kappa B site</coref></coref>.</sentence>
+<sentence id="S7">Using antibodies in an electrophoretic mobility supershift assay, one of <coref ref="C13" min="complexes" type="IDENT" id="C17">these complexes</coref> was shown to contain <coref ref="C10" type="IDENT" id="C18">NF-kappa B1</coref> and <coref ref="C9" type="IDENT" id="C19">RelA</coref>, and to bind with higher affinity to the consensus kappa B site in the HIV long terminal repeat.</sentence>
+<sentence id="S8">The second complex contained <coref ref="C19" type="IDENT" id="C20">RelA</coref>, and exhibited higher affinity towards <coref ref="C16" type="IDENT" id="C21">the ICAM-1 kappa B</coref> than to the HIV kappa B site.</sentence>
+<sentence id="S9">The glucocorticoid receptor was shown to repress activity of both the RelA homodimer and the NF-kappa B1/RelA heterodimer.</sentence>
+<sentence id="S10">We argue that in vivo RelA homodimers are likely to play a dominant role in TNF-alpha-induced ICAM-1 transcription in monocytic cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

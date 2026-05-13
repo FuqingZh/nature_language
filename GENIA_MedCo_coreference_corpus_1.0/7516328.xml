@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7516328">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7516328</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tolerance to <coref id="C1">lipopolysaccharide</coref> involves <coref id="C2">mobilization of nuclear factor kappa B</coref> with predominance of <coref id="C3">p50 homodimers</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of <coref id="C4">the human monocytic cell line Mono Mac 6</coref> with <coref ref="C1" type="IDENT" id="C5">lipopolysaccharide (LPS)</coref> leads to rapid and transient expression of cytokines like <coref id="C6">tumor necrosis factor (TNF)</coref>.</sentence>
+<sentence id="S3">When <coref ref="C4" type="IDENT" id="C7">such cells</coref> are precultured for 2 days with a low dose of <coref ref="C5" type="IDENT" id="C8">LPS</coref> (20 ng/ml) followed by stimulation with a high dose of <coref ref="C5" type="IDENT" id="C9">LPS</coref> (1 microgram/ml), expression of <coref ref="C6" type="IDENT" id="C10">the TNF gene</coref> is minimal, i.e. <coref ref="C7" min="cells" type="IDENT" id="C11">the cells</coref> are tolerant.</sentence>
+<sentence id="S4">In nuclear run-on analysis, <coref ref="C11" min="cells" type="IDENT" id="C12">such tolerant cells</coref> show only a low degree of transcription, indicating that tolerance operates at or upstream of the transcription level.</sentence>
+<sentence id="S5">The CD14 LPS receptor is, however, up-regulated (not down-regulated) in <coref ref="C12" min="cells" type="IDENT" id="C13">tolerant cells</coref>, and <coref ref="C8" type="IDENT" id="C14">LPS</coref> can, in fact, still lead to activation of <coref ref="C13" min="cells" type="IDENT" id="C15">tolerant cells</coref> as evidenced by <coref ref="C2" min="mobilization" type="IDENT" id="C16">mobilization of <coref id="C17">the transcription factor nuclear factor kappa B (NF-kappa B)</coref></coref>.</sentence>
+<sentence id="S6">Resolution of <coref id="C18">the NF-kappa B complex</coref> in gel shift analysis shows that the binding protein, mobilized in naive <coref ref="C4" type="IDENT" id="C19">Mono Mac 6 cells</coref>, consists mainly of p50-p65 heterodimers, while in <coref ref="C15" min="cells" type="IDENT" id="C20">tolerant cells</coref>, <coref ref="C3" min="homodimers" type="IDENT" id="C21">the p50 homodimer</coref> is predominant.</sentence>
+<sentence id="S7">This increase in <coref min="homodimers" id="C22">p50 homodimers</coref> coincides with an increase in p105 mRNA, suggestive of a transcriptional up-regulation of p50.</sentence>
+<sentence id="S8">Reporter gene analysis reveals that <coref ref="C18" min="complex" type="IDENT" id="C23">the NF-kappa B complex</coref> mobilized in <coref ref="C20" min="cells" type="IDENT" id="C24">tolerant cells</coref> is functionally inactive in that NF-kappa B-dependent luciferase constructs containing the human immunodeficiency virus long terminal repeat or the TNF 5'-region show only minimal transactivation after <coref id="C25">LPS stimulation</coref>.</sentence>
+<sentence id="S9">Similar to <coref ref="C19" min="cells" type="IDENT" id="C26">Mono Mac 6 cells</coref>, primary blood monocytes, when precultured with a low dose of <coref ref="C14" type="IDENT" id="C27">LPS</coref>, also become tolerant and produce little TNF after <coref ref="C25" min="stimulation" type="IDENT" id="C28">LPS stimulation</coref>.</sentence>
+<sentence id="S10"><coref id="C29">The tolerant blood monocytes</coref> also up-regulate CD14, and <coref ref="C29" type="PRON" id="C30">they</coref> mobilize <coref ref="C17" type="IDENT" id="C31">NF-kappa B</coref> with a predominance of <coref ref="C22" min="homodimers" type="IDENT" id="C32">p50 homodimers</coref>.</sentence>
+<sentence id="S11">Taken together, these results demonstrate that tolerance to <coref ref="C27" type="IDENT" id="C33">LPS</coref> is determined by <coref id="C34">post-receptor mechanisms</coref> <coref ref="C34" type="RELAT" id="C35">that</coref> involve an altered composition of <coref ref="C23" min="complex" type="IDENT" id="C36">the NF-kappa B complex</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

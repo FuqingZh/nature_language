@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10402173">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10402173</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Suppression of NF-kappaB activation in <coref min="cells" id="C1">normal T cells</coref> by supernatant fluid from <coref id="C2">human renal cell carcinomas</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="lymphocytes" id="C3">T lymphocytes from <coref min="patients" id="C4">patients with <coref ref="C2" type="IDENT" id="C5">renal cell carcinoma (RCC)</coref></coref></coref> show reduced immune function and <coref min="activation" id="C6">impaired activation of <coref id="C7">the transcription factor</coref>, <coref ref="C7" type="APPOS" id="C8">NF-kappaB</coref></coref>.</sentence>
+<sentence id="S3">We determined the mechanism of <coref min="suppression" id="C9">NF-kappaB suppression</coref> in <coref ref="C3" min="cells" type="IDENT" id="C10">T cells of <coref ref="C4" min="patient" type="IDENT" id="C11">RCC patient</coref></coref> and determined whether supernatant fluid from <coref min="explants" id="C12">RCC explants (RCC-S)</coref> induced the same phenotype of <coref ref="C9" min="suppression" type="IDENT" id="C13">NF-kappaB suppression</coref> in <coref min="cells" type="IDENT" id="C14">normal T cells</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> is observed in <coref ref="C10" min="cells" type="IDENT" id="C16">patient T cells</coref>.</sentence>
+<sentence id="S4"><coref min="pattern" id="C17">The pattern of <coref min="activity" id="C18">kappaB-binding activity</coref></coref> in <coref ref="C16" min="cells" type="IDENT" id="C19">T cells of <coref ref="C11" min="patient" type="IDENT" id="C20">RCC patient</coref></coref> was altered as compared to <coref ref="C17" type="PRON" id="C21">that</coref> seen in T cells obtained from normal volunteers.</sentence>
+<sentence id="S5">In some patients, no activation of RelA/NFkappaB1-binding activity was detectable, while in others <coref ref="C18" min="activity" type="IDENT" id="C22">kappaB-binding activity</coref> was modestly induced but the duration was reduced.</sentence>
+<sentence id="S6">IkappaBalpha was degraded normally following stimulation in both normal controls and T cells from <coref ref="C20" min="patients" type="IDENT" id="C23">RCC patients</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C24">RCC-S</coref> did not alter the cytoplasmic levels of RelA and NF-kappaB1 but did suppress <coref ref="C24" type="PRON" id="C25">their</coref> nuclear localization and inhibited the activation of RelA/NF-kappaB1 binding complexes.</sentence>
+<sentence id="S8">These results show that <coref ref="C24" type="IDENT" id="C26">RCC-S</coref> can induce in <coref ref="C1" min="cells" type="IDENT" id="C27">normal T cells</coref> <coref min="phenotype" id="C28">the same phenotype of <coref ref="C6" min="activation" type="IDENT" id="C29">impaired NF-kappaB activation</coref></coref> <coref ref="C28" type="RELAT" id="C30">that</coref> is detected in <coref ref="C19" min="cells" type="IDENT" id="C31">T cells of <coref ref="C23" min="patient" type="IDENT" id="C32">RCC patient</coref></coref>.</sentence>
+<sentence id="S9">It also appears that <coref ref="C13" min="suppression" type="IDENT" id="C33">NF-kappaB suppression</coref> by <coref ref="C26" type="IDENT" id="C34">RCC-S</coref> may contribute to the immunosuppression of host immunity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

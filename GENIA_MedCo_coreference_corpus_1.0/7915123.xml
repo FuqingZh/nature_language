@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7915123">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7915123</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Appraisal of potential therapeutic index of <coref id="C1">antioxidants</coref> on the basis of <coref ref="C1" type="PRON" id="C2">their</coref> in vitro effects on <coref min="replication" id="C3">HIV replication</coref> in <coref id="C4">monocytes</coref> and <coref min="proliferation" id="C5">interleukin 2-induced lymphocyte proliferation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Antioxidant molecules have been suggested to be of therapeutic value in the treatment of HIV-infected patients.</sentence>
+<sentence id="S3">To evaluate this possibility, we examined in vitro the effects of two types of antioxidant molecules in terms of inhibition of <coref ref="C3" min="replication" type="IDENT" id="C6">HIV replication</coref> in <coref ref="C4" type="IDENT" id="C7">monocytes</coref>, <coref ref="C7" min="reservoirs" type="APPOS" id="C8">one of the main reservoirs of HIV</coref>, and also in terms of modulation of the immune competence as measured by PBMC proliferation.</sentence>
+<sentence id="S4">We tested the effects of <coref id="C9">BHA</coref>, <coref ref="C9" min="antioxidant" type="APPOS" id="C10">a phenolic, lipid-soluble, chain-breaking antioxidant</coref>, and <coref id="C11">NAC</coref>, <coref ref="C11" min="precursor" type="APPOS" id="C12">a known glutathione precursor with some direct free-radical scavenging properties</coref> as well, on the regulation of HIV-1 expression in latently infected U1 cells and in <coref min="cells" id="C13">productively and chronically infected U937 cells</coref>.</sentence>
+<sentence id="S5">Both antioxidants inhibited TNF- or PMA-induced NF-kappa B activity in U1 cells, as well as the sustained NF-kappa B activity permanently induced by the virus itself in <coref ref="C13" min="cells" type="IDENT" id="C14">chronically HIV-infected U937 cells</coref>.</sentence>
+<sentence id="S6">This resulted in only a partial inhibition of TNF- or PMA- induced HIV replication in U1 cells, and no detectable effect on HIV replication in chronically infected U937 cells.</sentence>
+<sentence id="S7">This may be the first limitation to potential antiviral effects of <coref min="therapies" id="C15">antioxidant therapies</coref>.</sentence>
+<sentence id="S8">Another limitation is that antioxidant concentrations high enough to block NK-kappa B activation were shown to have a suppressive effect on immune functions in vitro, because NAC and BHA blocked <coref ref="C5" min="proliferation" type="IDENT" id="C16">IL-2-induced PBMC proliferation</coref>.</sentence>
+<sentence id="S9">These data warrant prudence in the design of <coref ref="C15" min="therapies" type="IDENT" id="C17">antioxidant-based therapies</coref> aimed at suppressing <coref ref="C6" min="replication" type="IDENT" id="C18">HIV replication</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

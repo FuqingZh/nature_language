@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9065812">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9065812</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="alterations" id="C1">sequence alterations in <coref min="region" id="C2">the upstream regulatory region of the estrogen receptor gene</coref></coref> in an ER-negative breast cancer cell line.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Given the important role of <coref id="C3">the estrogen receptor (ER)</coref> in the development and physiology of the breast, it is essential to delineate the mechanisms responsible for <coref ref="C3" type="PRON" id="C4">its</coref> failed expression in some breast tumors.</sentence>
+<sentence id="S3">We have cloned and sequenced a portion of <coref ref="C2" min="region" type="IDENT" id="C5">the ER upstream regulatory region</coref> from the ER-positive MCF-7 and the ER-negative MDA-MB-231 breast cancer cell lines to determine if <coref ref="C1" min="alterations" type="IDENT" id="C6">sequence alterations in <coref ref="C5" min="region" type="IDENT" id="C7">this region</coref></coref> account for the ER-negative phenotype of some tumors.</sentence>
+<sentence id="S4">From this, we identified <coref min="number" id="C8">a number of variations between the sequences</coref>, two of <coref ref="C8" type="RELAT" id="C9">which</coref> were determined to be associated with a 50% decrease in CAT activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

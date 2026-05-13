@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9679829">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9679829</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Suppression of human anti-porcine T-cell immune responses by major histocompatibility complex class II transactivator constructs lacking the amino terminal domain.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: The class II transactivator (CIITA) is <coref min="protein" id="C1">a bi- or multifunctional domain protein</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> acts as a transcriptional activator and plays a critical role in <coref min="expression" id="C3">the expression of MHC class II genes</coref>.</sentence>
+<sentence id="S3">We have previously demonstrated that <coref min="gene" id="C4">a mutated form of the human CIITA gene</coref>, coding for a protein lacking the amino terminal 151 amino acids, acts as a potent dominant-negative suppressor of HLA class II expression.</sentence>
+<sentence id="S4">Porcine MHC class II antigens are potent stimulators of direct T-cell recognition by human CD4+ T cells and are, therefore, likely to play an important role in the rejection responses to transgenic pig donors in clinical xenotransplantation.</sentence>
+<sentence id="S5">We were, therefore, interested in examining <coref ref="C4" min="constructs" type="IDENT" id="C5">mutated CIITA constructs</coref> for <coref ref="C5" type="PRON" id="C6">their</coref> effect on <coref ref="C3" min="expression" type="IDENT" id="C7">porcine MHC class II expression</coref>.</sentence>
+<sentence id="S6">METHODS: Stable transfectants of <coref min="cell line" id="C8">the porcine vascular endothelial cell line PIEC</coref> with <coref ref="C5" min="constructs" type="IDENT" id="C9">mutated CIITA constructs</coref> were tested for SLA-DR and SLA-DQ induction by recombinant porcine interferon-gamma.</sentence>
+<sentence id="S7">Transient transfectants of <coref id="C10">the porcine B-cell line L23</coref> with <coref ref="C9" min="constructs" type="IDENT" id="C11">the mutated CIITA constructs</coref> were tested for <coref min="suppression" id="C12">the suppression of constitutive SLA-DR and SLA-DQ expression</coref>.</sentence>
+<sentence id="S8">T-cell proliferation studies were performed using <coref min="cells" id="C13">highly purified human CD4+ T cells</coref>.</sentence>
+<sentence id="S9">RESULTS: In preliminary studies, we demonstrated that transfection of the PIEC line with full-length human CIITA constructs resulted in strong expression of SLA-DR and SLA-DQ antigens, thus establishing the cross-species effectiveness of human CIITA in <coref id="C14">the pig</coref>.</sentence>
+<sentence id="S10"><coref ref="C11" min="constructs" type="IDENT" id="C15">The mutated human CIITA constructs</coref> were, therefore, tested in <coref ref="C14" type="IDENT" id="C16">the pig</coref>.</sentence>
+<sentence id="S11"><coref ref="C8" min="clones" type="IDENT" id="C17">PIEC clones</coref> stably transfected with <coref ref="C15" min="constructs" type="IDENT" id="C18">one of these constructs</coref> showed up to 99% suppression of SLA-DR and SLA-DQ antigen induction and marked suppression of SLA-DRA mRNA induction.</sentence>
+<sentence id="S12">Moreover, transient transfection of <coref ref="C10" type="IDENT" id="C19">the porcine B-cell line L23</coref> showed up to 90% <coref ref="C12" min="suppression" type="IDENT" id="C20">suppression of constitutive SLA-DR and SLA-DQ antigen expression</coref> in 5-8 days.</sentence>
+<sentence id="S13">In functional studies, interferon-gamma-stimulated PIEC clones transfected with <coref ref="C18" min="construct" type="IDENT" id="C21">this mutated CIITA construct</coref> failed to stimulate <coref ref="C13" min="lymphocytes" type="IDENT" id="C22">purified human CD4+ T lymphocytes</coref>.</sentence>
+<sentence id="S14">CONCLUSION: <coref ref="C21" min="constructs" type="IDENT" id="C23">Mutated human CIITA constructs</coref> are potent suppressors of <coref ref="C7" min="expression" type="IDENT" id="C24">porcine MHC class II expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

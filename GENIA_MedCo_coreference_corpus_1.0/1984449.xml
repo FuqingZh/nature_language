@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1984449">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1984449</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">Induction of <coref id="C2">NF-KB</coref></coref> during monocyte differentiation by <coref id="C3">HIV type 1</coref> infection.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The production of <coref ref="C3" type="IDENT" id="C4">human immunodeficiency virus type 1 (HIV-1)</coref> progeny was followed in the U937 promonocytic cell line after stimulation either with retinoic acid or <coref id="C5">PMA</coref>, and in purified human monocytes and macrophages.</sentence>
+<sentence id="S3">Electrophoretic mobility shift assays and Southwestern blotting experiments were used to detect the binding of <coref ref="C2" min="NF-KB" type="IDENT" id="C6">cellular transactivation factor NF-KB</coref> to the double repeat-KB enhancer sequence located in the long terminal repeat.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C7">PMA</coref> treatment, and not retinoic acid treatment of <coref min="cells" id="C8">the U937 cells</coref> acts in inducing <coref min="NF-KB expression" id="C9"><coref ref="C2" type="IDENT" id="C10">NF-KB</coref> expression in the nuclei</coref>.</sentence>
+<sentence id="S5">In nuclear extracts from monocytes or macrophages, <coref ref="C1" min="induction" type="IDENT" id="C11">induction of <coref ref="C10" type="IDENT" id="C12">NF-KB</coref></coref> occurred only if <coref ref="C8" type="OTHER" id="C13">the cells</coref> were previously infected with <coref ref="C4" type="IDENT" id="C14">HIV-1</coref>.</sentence>
+<sentence id="S6">When <coref ref="C13" type="OTHER" id="C15">U937 cells</coref> were infected with <coref ref="C14" type="IDENT" id="C16">HIV-1</coref>, no induction of <coref min="factor" id="C17"><coref ref="C12" type="IDENT" id="C18">NF-KB</coref> factor</coref> was detected, whereas high level of progeny virions was produced, suggesting that <coref ref="C17" type="IDENT" id="C19">this factor</coref> was not required for viral replication.</sentence>
+<sentence id="S7">These results indicate that in monocytic cell lineage, <coref ref="C16" type="IDENT" id="C20">HIV-1</coref> could mimic some differentiation/activation stimuli allowing <coref ref="C9" min="NF-KB expression" type="OTHER" id="C21">nuclear <coref ref="C18" type="IDENT" id="C22">NF-KB</coref> expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

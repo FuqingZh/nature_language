@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9792294">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9792294</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of transcription factors expressed during ATRA-induced neutrophil differentiation of HL60 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A recent clinical therapeutic initiative has been the use of <coref min="agents" id="C1">chemical agents</coref> <coref ref="C1" type="RELAT" id="C2">which</coref> induce the leukaemic cells to overcome <coref min="block" id="C3"><coref ref="C1" type="PRON" id="C4">their</coref> block in differentiation</coref>.</sentence>
+<sentence id="S3">In order to understand <coref ref="C3" min="block" type="IDENT" id="C5">this block</coref> the cascade of molecular events needs to be characterized.</sentence>
+<sentence id="S4">Haemopoietic differentiation is ultimately controlled at the level of <coref min="transcription" id="C6">gene transcription</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> is mediated by an array of transcription factors.</sentence>
+<sentence id="S5">Many transcription factors contain similar structural protein sequences, and we have used an RT-PCR-based approach to isolate sequences, from <coref min="families" id="C8">transcription factor gene families</coref> <coref ref="C8" type="RELAT" id="C9">which</coref> share similar domains.</sentence>
+<sentence id="S6"><coref min="primers" id="C10">Degenerate primers corresponding to the TFIIIA zinc-finger consensus amino acid sequences and to the POU-homeodomain and POU-specific domain</coref> were used to amplify genes on <coref id="C11">the basis</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> <coref ref="C10" type="PRON" id="C13">they</coref> contained similarities in structural motifs shared within these families of transcription factors.</sentence>
+<sentence id="S7">A serum-independent HL60 cell line was induced towards <coref min="lineage" id="C14">the neutrophil lineage</coref> by treatment with all-trans retinoic acid (ATRA) for 24 h.</sentence>
+<sentence id="S8"><coref min="cells" id="C15">CD38+ cells committed towards <coref ref="C14" min="lineage" type="IDENT" id="C16">this lineage</coref></coref> were enriched and a population of <coref ref="C15" min="cells" type="IDENT" id="C17">these cells</coref> treated with dihydroxyvitamin D3 to induce neutrophil maturation.</sentence>
+<sentence id="S9">RNA extracted from uninduced, ATRA-induced CD38+ cells, and vitamin D3 treated maturing cell cultures were amplified using <coref ref="C10" min="primers" type="IDENT" id="C18">the degenerate primers</coref>.</sentence>
+<sentence id="S10">PCR fragments were cloned, sequenced, clustered into homologous groups, and the group sequences searched on the GenBank database.</sentence>
+<sentence id="S11">The Oct 1 transcription factor, and <coref min="homologue" id="C19">a very close homologue</coref>, <coref ref="C19" type="APPOS" id="C20">KIAA0144</coref>, was identified using the POU family primers.</sentence>
+<sentence id="S12">The zinc-finger primers identified <coref min="genes" id="C21">three zinc-finger genes</coref>.</sentence>
+<sentence id="S13">The pattern of gene expression was suggested from the number of clones in each group at neutrophil commitment and maturation.</sentence>
+<sentence id="S14">The differential expression of <coref ref="C21" min="genes" type="IDENT" id="C22">the genes in the zinc finger</coref> and POU families will lead to a better understanding of <coref min="cascade" id="C23">the cascade of gene expression</coref> <coref ref="C23" type="RELAT" id="C24">which</coref> occurs following ATRA-induced differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

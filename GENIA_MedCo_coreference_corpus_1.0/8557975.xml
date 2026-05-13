@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8557975">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8557975</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">MEK1</coref> and the extracellular signal-regulated kinases are required for the stimulation of <coref min="transcription" type="IDENT" id="C2">IL-2 gene transcription in T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">TCR engagement stimulates the activation of <coref min="raf-1" id="C3">the protein kinase Raf-1</coref>.</sentence>
+<sentence id="S3"><coref min="raf-1" id="C4">Active Raf-1</coref> phosphorylates and activates <coref ref="C1" type="IDENT" id="C5">the mitogen-activated protein (MAP) kinase/extracellular signal-regulated kinase kinase 1 (MEK1)</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> in turn phosphorylates and activates <coref id="C7">the MAP kinases/extracellular signal regulated kinases</coref>, <coref ref="C7" type="APPOS" id="C8">ERK1 and ERK2</coref>.</sentence>
+<sentence id="S4">Raf-1 activity promotes IL-2 production in <coref min="t lymphocytes" id="C9">activated T lymphocytes</coref>.</sentence>
+<sentence id="S5">Therefore, we sought to determine whether <coref ref="C5" type="IDENT" id="C10">MEK1</coref> and ERK activities also stimulate <coref ref="C2" min="transcription" type="IDENT" id="C11">IL-2 gene transcription</coref>.</sentence>
+<sentence id="S6">Expression of <coref ref="C4" min="raf-1" type="OTHER" id="C12">constitutively active Raf-1</coref> or <coref ref="C10" type="IDENT" id="C13">MEK1</coref> in Jurkat T cells enhanced <coref min="stimulation" id="C14">the stimulation of <coref min="transcription" id="C15">IL-2 promoter-driven transcription</coref></coref> stimulated by a calcium ionophore and <coref id="C16">PMA</coref>, and together with a calcium ionophore the expression of each protein was sufficient to stimulate <coref id="C17">NF-AT activity</coref>.</sentence>
+<sentence id="S7">Expression of <coref ref="C13" type="IDENT" id="C18">MEK1-</coref>interfering mutants inhibited <coref ref="C14" min="stimulation" type="IDENT" id="C19">the stimulation of <coref ref="C15" min="transcription" type="IDENT" id="C20">IL-2 promoter-driven transcription</coref></coref> and blocked the ability of constitutively active Ras and <coref ref="C3" type="IDENT" id="C21">Raf-1</coref> to costimulate <coref ref="C17" type="IDENT" id="C22">NF-AT activity</coref> with a calcium ionophore.</sentence>
+<sentence id="S8">Expression of <coref id="C23">the MAP kinase-specific phosphatase</coref>, <coref ref="C23" type="APPOS" id="C24">MKP-1</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> blocks ERK activation, inhibited IL-2 promoter and NF-AT-driven transcription stimulated by a calcium ionophore and <coref ref="C16" type="IDENT" id="C26">PMA</coref>, and in addition, <coref ref="C24" type="IDENT" id="C27">MKP-1</coref> neutralized the transcriptional enhancement caused by <coref ref="C4" min="raf-1" type="IDENT" id="C28">active Raf-1</coref> and MEK1 expression.</sentence>
+<sentence id="S9">We conclude that the MAP kinase signal transduction pathway consisting of <coref ref="C3" type="IDENT" id="C29">Raf-1</coref>, <coref ref="C5" type="IDENT" id="C30">MEK1</coref>, and <coref ref="C8" type="IDENT" id="C31">ERK1 and ERK2</coref> functions in the stimulation <coref ref="C11" min="transcription" type="OTHER" id="C32">IL-2 gene transcription in <coref ref="C9" min="t lymphocytes" type="IDENT" id="C33">activated T lymphocytes</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

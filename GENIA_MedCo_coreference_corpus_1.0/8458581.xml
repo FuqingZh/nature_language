@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8458581"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>8458581</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="proteins" id="C1">p105 and p98 precursor proteins</coref> play an active role in <coref id="C2">NF-kappa B-</coref>mediated signal transduction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="family" id="C3">The Rel/NF-kappa B family</coref> of transcription factors is composed of <coref min="subgroups" id="C4">two distinct subgroups</coref>, <coref ref="C4" id="C5" type="APPOS"><coref id="C6">proteins</coref> <coref ref="C6" id="C7" type="RELAT">that</coref> undergo proteolytic processing and contain <coref min="repeats" id="C8">SWI6/ankyrin repeats</coref> in <coref ref="C6" id="C9" type="PRON">their</coref> carboxyl termini (p105, p98), and <coref min="those" id="C10"><coref ref="C6" id="C11" type="PRON">those</coref> without <coref min="repeats" ref="C8" id="C12" type="IDENT">such repeats</coref></coref> <coref ref="C10" id="C13" type="RELAT">that</coref> do not require processing (p65, c-Rel, RelB, and Dorsal)</coref>.</sentence>
+<sentence id="S3">We demonstrate that <coref ref="C1" id="C14" type="IDENT">the p105 and p98 precursors</coref> share functional properties with <coref min="proteins" id="C15">the I kappa B proteins</coref>, <coref ref="C15" id="C16" type="RELAT">which</coref> also contain <coref min="repeats" ref="C8" id="C17" type="IDENT">SWI6/ankyrin repeats</coref>.</sentence>
+<sentence id="S4"><coref ref="C14" id="C18" type="IDENT">Both p105 and p98</coref> were found to form <coref min="complexes" id="C19">stable complexes</coref> with <coref min="members" id="C20">other Rel/NF-kappa B family members</coref>, including <coref ref="C20" id="C21" type="PART-WHOLE">p65</coref> and <coref ref="C20" id="C22" type="PART-WHOLE">c-Rel</coref>.</sentence>
+<sentence id="S5">Association with <coref ref="C18" id="C23" type="IDENT">the precursors</coref> is sufficient for cytoplasmic retention of either <coref ref="C21" id="C24" type="IDENT">p65</coref> or <coref ref="C22" id="C25" type="IDENT">c-Rel</coref>, <coref ref="C24 C25" id="C26" type="WHOLE-PART">both</coref> of <coref ref="C24 C25" id="C27" type="RELAT">which</coref> are otherwise nuclear.</sentence>
+<sentence id="S6"><coref min="complexes" ref="C19" id="C28" type="IDENT">These complexes</coref> undergo stimulus-responsive processing to produce active p50/c-Rel and p55/c-Rel complexes.</sentence>
+<sentence id="S7">These observations suggest <coref min="pathway" id="C29">a second pathway leading to <coref ref="C2" id="C30" type="IDENT">NF-kappa B</coref> induction</coref>, in <coref ref="C29" id="C31" type="RELAT">which</coref> processing of <coref ref="C14" id="C32" type="IDENT">the precursors</coref> rather than phosphorylation of <coref ref="C15" id="C33" type="IDENT">I kappa B</coref> plays a major role.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10485906">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10485906</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="ifns" id="C2">Interferons</coref> inhibit activation of <coref id="C41">STAT6</coref> by <coref id="C42">interleukin 4</coref> in <coref min="monocytes" id="C16">human monocytes</coref> by inducing <coref min="expression" id="C39">SOCS-1 gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="ifns" type="IDENT" id="C1">Interferons (IFNs)</coref> inhibit induction by <coref ref="C42" type="IDENT" id="C4">IL-4</coref> of multiple genes in <coref ref="C16" min="monocytes" type="IDENT" id="C15">human monocytes</coref>.</sentence>
+<sentence id="S3">However, <coref id="C43">the mechanism</coref> by <coref ref="C43" type="RELAT" id="C44">which</coref> <coref ref="C1" type="IDENT" id="C3">IFNs</coref> mediate this inhibition has not been defined.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C5">IL-4</coref> activates gene expression by inducing tyrosine phosphorylation, homodimerization, and nuclear translocation of the latent transcription factor, <coref ref="C41" type="IDENT" id="C7">STAT6 (signal transducer and activator of transcription-6)</coref>.</sentence>
+<sentence id="S5"><coref ref="C7" type="OTHER" id="C8">STAT6-</coref>responsive elements are characteristically present in the promoters of <coref ref="C5" type="OTHER" id="C9">IL-4-</coref>inducible genes.</sentence>
+<sentence id="S6">Because STAT6 activation is essential for <coref ref="C9" type="OTHER" id="C11">IL-4-</coref>induced gene expression, we examined the ability of <coref ref="C1" min="ifns" type="PART-WHOLE" id="C46">type I and type II IFNs</coref> to regulate activation of <coref ref="C8" type="IDENT" id="C13">STAT6</coref> by <coref ref="C11" type="IDENT" id="C14">IL-4</coref> in <coref ref="C15" min="monocytes" type="PART-WHOLE" id="C17">primary human monocytes</coref>.</sentence>
+<sentence id="S7">Pretreatment of monocytes with IFN-beta or <coref id="C27">IFN-gamma</coref>, but not IL-1, IL-2, macrophage colony-stimulating factor, granulocyte/macrophage colony-stimulating factor, <coref id="C51">IL-6</coref>, or transforming growth factor beta suppressed activation of <coref ref="C13" type="IDENT" id="C18">STAT6</coref> by <coref ref="C14" type="IDENT" id="C19">IL-4</coref>.</sentence>
+<sentence id="S8">This inhibition was associated with decreased tyrosine phosphorylation and nuclear translocation of <coref ref="C18" type="IDENT" id="C20">STAT6</coref> and was not evident unless the cells were preincubated with <coref id="C32">IFN</coref> for at least 1 hr before IL-4 stimulation.</sentence>
+<sentence id="S9">Furthermore, inhibition by <coref ref="C32" type="IDENT" id="C23">IFN</coref> could be blocked by cotreatment with actinomycin D and correlated temporally with induction of <coref min="gene" id="C24">the JAK/STAT inhibitory gene</coref>, <coref ref="C24" type="APPOS" id="C48">SOCS-1</coref>.</sentence>
+<sentence id="S10">Forced expression of <coref ref="C48" min="socs1" type="IDENT" id="C25">SOCS-1</coref> in <coref min="cell line" id="C49">a macrophage cell line</coref>, <coref ref="C49" type="APPOS" id="C50">RAW264</coref>, markedly suppressed trans-activation of an <coref ref="C19" type="OTHER" id="C26">IL-4-</coref>inducible reporter as well as <coref ref="C51" type="IDENT" id="C52">IL-6-</coref> and <coref ref="C27" type="OTHER" id="C28">IFN-gamma-</coref>induced reporter gene activity.</sentence>
+<sentence id="S11">These findings demonstrate that <coref ref="C3" type="IDENT" id="C30">IFNs</coref> inhibit <coref ref="C26" type="OTHER" id="C33">IL-4-</coref>induced activation of <coref ref="C20" type="IDENT" id="C34">STAT6</coref> and <coref ref="C34" type="OTHER" id="C35">STAT6-</coref>dependent gene expression, at least in part, by inducing <coref ref="C39" min="expression" type="IDENT" id="C45">expression of <coref ref="C25" min="socs1" type="IDENT" id="C36">SOCS-1</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

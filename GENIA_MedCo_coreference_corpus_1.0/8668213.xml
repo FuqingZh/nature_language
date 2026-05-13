@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8668213">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8668213</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="nfat1" id="C5">Recombinant NFAT1 (NFATp)</coref> is regulated by calcineurin in <coref id="C29">T cells</coref> and mediates transcription of several cytokine genes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Transcription factors of the NFAT family play a key role in the transcription of cytokine genes and other genes during the immune response.</sentence>
+<sentence id="S3">We have identified <coref min="isoforms" id="C3">two new isoforms of <coref id="C17">the transcription factor NFAT1 (previously termed NFATp)</coref></coref> <coref ref="C3" type="RELAT" id="C4">that</coref> are <coref ref="C3" min="isoforms" type="IDENT" id="C7">the predominant isoforms expressed in murine and human T cells</coref>.</sentence>
+<sentence id="S4">When expressed in <coref id="C11">Jurkat T cells</coref>, <coref ref="C5" min="nfat1" type="IDENT" id="C6">recombinant NFAT1</coref> is regulated, as expected, by the calmodulin-dependent phosphatase calcineurin, and <coref ref="C6" type="IDENT" id="C8">its</coref> function is inhibited by <coref id="C9">the immunosuppressive agent cyclosporin A (CsA)</coref>.</sentence>
+<sentence id="S5">Transactivation by <coref ref="C6" min="nfat1" type="IDENT" id="C10">recombinant NFAT1 in <coref ref="C11" type="IDENT" id="C12">Jurkat T cells</coref></coref> requires <coref min="stimulation" id="C27">dual stimulation with <coref id="C22">ionomycin</coref> and <coref id="C24">phorbol 12-myristate 13-acetate;</coref></coref> this activity is potentiated by coexpression of constitutively active calcineurin and is inhibited by <coref ref="C9" type="IDENT" id="C13">CsA</coref>.</sentence>
+<sentence id="S6">Immunocytochemical analysis indicates that <coref ref="C10" min="nfat1" type="IDENT" id="C14">recombinant NFAT1</coref> localizes in the cytoplasm of transiently transfected T cells and translocates into the nucleus in a <coref ref="C13" type="IDENT" id="C15">CsA-</coref>sensitive manner following ionomycin stimulation.</sentence>
+<sentence id="S7">When expressed in <coref id="C20">COS cells</coref>, however, <coref ref="C17" type="IDENT" id="C16">NFAT1</coref> is capable of transactivation, but <coref ref="C16" type="PRON" id="C18">it</coref> is not regulated correctly: <coref ref="C16" type="PRON" id="C19">its</coref> subcellular localization and transcriptional function are not affected by <coref ref="C27" min="stimulation" type="IDENT" id="C26">stimulation of <coref ref="C20" type="IDENT" id="C21">the COS cells</coref> with <coref ref="C22" type="IDENT" id="C23">ionomycin</coref> and <coref ref="C24" type="IDENT" id="C25">phorbol 12-myristate 13-acetate</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C28">Recombinant NFAT1</coref> can mediate transcription of <coref id="C33">the interleukin-2, interleukin-4, tumor necrosis factor alpha, and granulocyte-macrophage colony-stimulating factor promoters in <coref ref="C29" type="IDENT" id="C30">T cells</coref></coref>, suggesting that <coref ref="C16" type="IDENT" id="C31">NFAT1</coref> contributes to the <coref ref="C15" type="IDENT" id="C32">CsA-</coref>sensitive transcription of <coref ref="C33" type="IDENT" id="C34">these genes</coref> during the immune response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

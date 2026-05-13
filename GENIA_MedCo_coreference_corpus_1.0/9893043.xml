@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9893043">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9893043</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">CD2 signalling induces <coref min="phosphorylation" id="C1">phosphorylation of CREB</coref> in primary lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Promoter sequences responsive to <coref id="C2">cyclic AMP (cAMP)</coref> are found in a number of cellular genes, and bind <coref min="transcription factors" id="C3">transcription factors of the cAMP response element binding protein (CREB)/activating transcription factor-1 (ATF-1) family</coref>.</sentence>
+<sentence id="S3">We have used a human T-lymphotropic virus type 1 (HTLV-1) model of cAMP response element (CRE) transcription to investigate the influence of lymphocyte activation on transcription from homologous regions in the viral promoter.</sentence>
+<sentence id="S4">We previously demonstrated <coref min="transcription" id="C4">increased HTLV-1 transcription</coref> following CD2 but not CD3 receptor cross-linking.</sentence>
+<sentence id="S5">We hypothesized that <coref ref="C4" min="transcription" type="IDENT" id="C5">this increased viral transcription</coref> was mediated, in part, through <coref ref="C1" min="phosphorylation" type="IDENT" id="C6">the phosphorylation of CREB</coref>.</sentence>
+<sentence id="S6">Therefore, we investigated CD2 and CD3 receptor-mediated signalling in primary human peripheral blood mononuclear cells (PBMC).</sentence>
+<sentence id="S7">CD2, but not CD3, cross-linking increased <coref ref="C2" type="IDENT" id="C7">cAMP</coref> detected by competitive enzyme-linked immunosorbent assay (ELISA) approximately fourfold.</sentence>
+<sentence id="S8">CD2 cross-linking concurrently increased <coref ref="C6" min="phosphorylation" type="IDENT" id="C8">phosphorylation of CREB</coref> detected by immunoblot assay eightfold.</sentence>
+<sentence id="S9">Consistent with post-translational regulation, no change in total level of CREB protein was observed.</sentence>
+<sentence id="S10"><coref ref="C8" min="phosphorylation" type="IDENT" id="C9">Phosphorylation of CREB</coref> occurred through a herbimycin A and Rp-cAMP- sensitive pathway, suggesting phosphorylation required antecedent activation of both protein tyrosine kinases (PTK) and protein kinase A (PKA).</sentence>
+<sentence id="S11">Both CD2 and CD3 cross-linking increased binding of nuclear proteins to a radiolabelled CRE oligonucleotide probe in electrophoretic mobility shift assays suggesting that lymphocyte activation enhances binding independently of <coref ref="C9" min="phosphorylation" type="IDENT" id="C10">phosphorylation of CREB</coref> at serine 133.</sentence>
+<sentence id="S12">These data indicate specific modulation of <coref ref="C3" min="transcription factors" type="IDENT" id="C11">the CREB/ATF-1 family of transcription factors</coref> by the CD2 signalling pathway and suggest CD2 receptor modulation of CRE-mediated transcription following ligand engagement (e.g. cell-to-cell contact).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1516825">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1516825</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Pax-5</coref> encodes <coref id="C2">the transcription factor BSAP</coref> and is expressed in <coref id="C3">B lymphocytes</coref>, <coref id="C4">the developing CNS</coref>, and <coref min="testis" id="C5">adult testis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C6">BSAP</coref> has been identified previously as <coref id="C7">a transcription factor</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> is expressed at early, but not late, stages of <coref min="differentiation" id="C9">B-cell differentiation</coref>.</sentence>
+<sentence id="S3">Biochemical purification and cDNA cloning has now revealed that <coref ref="C6" type="IDENT" id="C10">BSAP</coref> belongs to the family of paired domain proteins.</sentence>
+<sentence id="S4"><coref ref="C10" type="IDENT" id="C11">BSAP</coref> is encoded by <coref ref="C1" type="IDENT" id="C12">the Pax-5 gene</coref> and has been highly conserved between human and mouse.</sentence>
+<sentence id="S5">An intact paired domain was shown to be both necessary and sufficient for DNA binding of <coref ref="C11" type="IDENT" id="C13">BSAP</coref>.</sentence>
+<sentence id="S6">Binding studies with several <coref ref="C13" type="IDENT" id="C14">BSAP</coref> recognition sequences demonstrated that <coref id="C15">the sequence specificity</coref> of <coref ref="C14" type="IDENT" id="C16">BSAP</coref> differs from <coref ref="C15" type="PRON" id="C17">that</coref> of the distantly related paired domain protein Pax-1.</sentence>
+<sentence id="S7">During embryogenesis, <coref min="gene" id="C18">the <coref ref="C16" type="IDENT" id="C19">BSAP</coref> gene</coref> is transiently expressed in the mesencephalon and spinal cord with <coref min="pattern" id="C20">a spatial and temporal expression pattern</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> is distinct from <coref ref="C20" type="PRON" id="C22">that</coref> of other Pax genes in <coref ref="C4" type="IDENT" id="C23">the developing central nervous system (CNS)</coref>.</sentence>
+<sentence id="S8">Later, <coref min="expression" id="C24">the expression of <coref ref="C18" min="gene" type="IDENT" id="C25">the <coref ref="C19" type="IDENT" id="C26">BSAP</coref> gene</coref></coref> shifts to <coref min="liver" id="C27">the fetal liver</coref> <coref ref="C27" type="RELAT" id="C28">where</coref> <coref ref="C24" type="PRON" id="C29">it</coref> correlates with the onset of B lymphopoiesis.</sentence>
+<sentence id="S9"><coref ref="C24" min="expression" type="IDENT" id="C30"><coref ref="C26" type="IDENT" id="C31">BSAP</coref> expression</coref> persists in <coref ref="C3" type="IDENT" id="C32">B lymphocytes</coref> and is also seen in <coref ref="C5" min="testis" type="OTHER" id="C33">the testis of the adult mouse</coref>.</sentence>
+<sentence id="S10">All of this evidence indicates that <coref ref="C31" type="OTHER" id="C34">the transcription factor BSAP</coref> may not only play an important role in <coref ref="C9" min="differentiation" type="IDENT" id="C35">B-cell differentiation</coref> but also in neural development and spermatogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

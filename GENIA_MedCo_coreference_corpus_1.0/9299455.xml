@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9299455">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9299455</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1">Vitamin D receptor</coref>: no evidence for allele-specific mRNA stability in <coref id="C2">cells</coref> <coref ref="C2" type="RELAT" id="C3">which</coref> are heterozygous for the Taq I restriction enzyme polymorphism.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Allelic variations of the vitamin D receptor (VDR) gene have been associated with the risk of developing prostate cancer in men and osteoporosis in postmenopausal women.</sentence>
+<sentence id="S3"><coref min="rflps" id="C4">Three RFLPs (TaqI, ApaI, BsmI)</coref> define <coref min="haplotypes" id="C5">two common haplotypes</coref>: <coref ref="C5" type="APPOS" id="C6">BAt and baT</coref>.</sentence>
+<sentence id="S4">None of <coref ref="C4" min="polymorphisms" type="IDENT" id="C7">these polymorphisms</coref> change the translated protein.</sentence>
+<sentence id="S5">Since sequence variations in the 3' UTR of <coref ref="C1" type="IDENT" id="C8">VDR</coref> have been linked to the different haplotypes, investigators have proposed that the stability of VDR mRNA is influenced by allelic variations.</sentence>
+<sentence id="S6">Indirect evidence suggested that allele T is less stable than allele t.</sentence>
+<sentence id="S7">In this study, we used a RT-PCR based approach to compare the stability of <coref min="allele" id="C9">the big T and small t allele</coref> in <coref id="C10">normal heterozygous lymphocytes and the heterozygous cell lines NB4 (myeloid leukemia) and PC-3 and DU 145 (prostate cancers)</coref>.</sentence>
+<sentence id="S8">In <coref ref="C10" min="cases" type="IDENT" id="C11">all three cases</coref>, we did not find a significant difference in stability.</sentence>
+<sentence id="S9">Interestingly, we consistently observed 30% less RT-PCR product derived from <coref id="C12">the small t allele mRNA</coref> in steady state, <coref id="C13">a finding</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> also speaks against a higher stability of <coref ref="C12" type="IDENT" id="C15">the small t allele mRNA</coref>.</sentence>
+<sentence id="S10">These results indicate a variation in transcriptional regulation rather than mRNA stability between <coref ref="C9" type="IDENT" id="C16">the alleles</coref>.</sentence>
+<sentence id="S11">We hypothesize that an unknown gene or genes in linkage with <coref ref="C7" type="IDENT" id="C17">the polymorphisms</coref> is (are) responsible for the relationship between risk of prostate cancer and VDR polymorphisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

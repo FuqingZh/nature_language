@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10426996">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10426996</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cell activation and <coref id="C7">apoptosis</coref> by <coref id="C1">bacterial lipoproteins</coref> through <coref id="C14">toll-like receptor-2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C7" type="IDENT" id="C8">Apoptosis</coref> is implicated in the generation and resolution of inflammation in response to <coref id="C12">bacterial pathogens</coref>.</sentence>
+<sentence id="S3"><coref ref="C12" min="PATHOGENS" type="OTHER" id="C13">All bacterial pathogens</coref> produce <coref ref="C1" type="IDENT" id="C2">lipoproteins (BLPs)</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> trigger the innate immune response.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C4">BLPs</coref> were found to induce <coref ref="C8" type="IDENT" id="C9">apoptosis</coref> in THP-1 monocytic cells through <coref ref="C14" type="OTHER" id="C15">human Toll-like receptor-2 (hTLR2)</coref>.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C5">BLPs</coref> also initiated <coref ref="C9" type="IDENT" id="C10">apoptosis</coref> in an epithelial cell line transfected with <coref ref="C15" type="IDENT" id="C16">hTLR2</coref>.</sentence>
+<sentence id="S6">In addition, <coref ref="C5" type="IDENT" id="C6">BLPs</coref> stimulated nuclear factor-kappaB, a transcriptional activator of multiple host defense genes, and activated the respiratory burst through <coref ref="C16" type="IDENT" id="C17">hTLR2</coref>.</sentence>
+<sentence id="S7">Thus, <coref ref="C17" type="IDENT" id="C18">hTLR2</coref> is a molecular link between microbial products, <coref ref="C10" type="IDENT" id="C11">apoptosis</coref>, and host defense mechanisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

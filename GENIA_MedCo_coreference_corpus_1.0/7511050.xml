@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7511050">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7511050</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Retinoic acid-induced expression of <coref min="antigen" id="C2">CD38 antigen</coref> in <coref min="cells" id="C3">myeloid cells</coref></coref> is mediated through <coref id="C4">retinoic acid receptor-alpha</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="expression" type="IDENT" id="C5">CD38</coref> is <coref ref="C5" min="antigen" type="IDENT" id="C6">a leukocyte differentiation antigen</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> has been thought to be a phenotypic marker of different subpopulations of T- and B- lymphocytes.</sentence>
+<sentence id="S3">In <coref ref="C3" min="cells" type="IDENT" id="C8">myeloid cells</coref>, <coref ref="C5" type="IDENT" id="C9">CD38</coref> is expressed during early stages of differentiation.</sentence>
+<sentence id="S4">Virtually no information is available on regulation and functions of <coref ref="C9" type="IDENT" id="C10">CD38</coref>.</sentence>
+<sentence id="S5">Recently we reported that <coref min="acid" id="C11">all-trans-retinoic acid (ATRA)</coref> is a potent and highly specific inducer of <coref ref="C1" min="expression" type="IDENT" id="C12">CD38 expression in <coref ref="C8" min="cells" type="IDENT" id="C13">human promyelocytic leukemia cells</coref></coref>.</sentence>
+<sentence id="S6">Here we report that ATRA-induced expression of <coref ref="C10" min="antigen" type="IDENT" id="C14">CD38 antigen</coref> in <coref ref="C13" min="cells" type="IDENT" id="C15">myeloid cells</coref> is mediated through <coref ref="C4" type="IDENT" id="C16">retinoic acid-alpha receptor (RAR alpha)</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" type="IDENT" id="C17">ATRA</coref> failed to induce <coref min="expression" id="C18">CD38 expression</coref> in <coref min="subclone" id="C19">a mutant subclone of the HL-60 myeloid leukemia cell line (designated HL-60R)</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> is relatively resistant to ATRA-induced granulocytic differentiation.</sentence>
+<sentence id="S8">Retroviral vector-mediated transduction of <coref ref="C16" min="receptor" type="IDENT" id="C21">RA receptor (RAR alpha)</coref> into <coref ref="C19" min="subclone" type="IDENT" id="C22">this HL-60R subclone</coref> completely restored the sensitivity of <coref min="cells" id="C23">these cells</coref> to <coref ref="C17" type="IDENT" id="C24">ATRA</coref> in terms of <coref ref="C23" type="PRON" id="C25">their</coref> ability to express <coref ref="C10" type="IDENT" id="C26">CD38</coref>.</sentence>
+<sentence id="S9">In contrast, <coref ref="C18" min="expression" type="IDENT" id="C27">CD38 expression</coref> was not inducible by <coref ref="C24" type="IDENT" id="C28">ATRA</coref> in <coref min="cells" id="C29">HL-60R cells</coref>, transfected with a functional RAR beta, RAR gamma, or RXR alpha receptor.</sentence>
+<sentence id="S10">Induction of <coref ref="C26" type="IDENT" id="C30">CD38</coref> in <coref ref="C13" min="cells" type="OTHER" id="C31">acute promyelocytic and acute myeloblastic leukemia cells</coref> was independent of ATRA-induced cytodifferentiation.</sentence>
+<sentence id="S11">Following culture with <coref ref="C28" type="IDENT" id="C32">ATRA</coref>, increased CD38 protein levels were also observed in <coref min="cells" id="C33">normal CD34+ bone marrow cells</coref>, but not on normal circulating granulocytes.</sentence>
+<sentence id="S12">From these results, we conclude that <coref ref="C26" type="IDENT" id="C34">CD38</coref> is ATRA inducible in <coref ref="C15" min="cells" type="IDENT" id="C35">myeloid leukemia cells</coref> and <coref ref="C33" min="cells" type="IDENT" id="C36">normal CD34+ bone marrow cells</coref>.</sentence>
+<sentence id="S13">This effect is independent of differentiation and is mediated by <coref ref="C21" type="IDENT" id="C37">RAR alpha</coref> in <coref ref="C29" min="cells" type="IDENT" id="C38">HL-60 cells</coref>, suggesting a similar role for <coref ref="C37" type="IDENT" id="C39">RAR alpha</coref> in <coref ref="C27" min="expression" type="IDENT" id="C40">CD38 expression</coref> in other hematopoietic cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

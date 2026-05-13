@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7545467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7545467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of granulocyte-macrophage colony-stimulating factor and E-selectin expression in <coref min="cells" id="C1">endothelial cells</coref> by <coref id="C2">cyclosporin A</coref> and <coref id="C3">the T-cell transcription factor NFAT</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">Nuclear factor of activated T cells (NFAT)</coref> was originally described as <coref min="transcription factor" id="C5">a T-cell-specific transcription factor</coref> <coref ref="C5" type="RELAT" id="C6">athat</coref> supported the activation of cytokine gene expression and mediated the immunoregulatory effects of <coref ref="C2" type="IDENT" id="C7">cyclosporin A (CsA)</coref>.</sentence>
+<sentence id="S3">As we observed that <coref min="cells" id="C8">activated endothelial cells</coref> also expressed <coref ref="C4" type="IDENT" id="C9">NFAT</coref>, we tested the antiinflammatory properties of <coref ref="C7" type="IDENT" id="C10">CsA</coref> in <coref ref="C1" min="cells" type="IDENT" id="C11">endothelial cells</coref>.</sentence>
+<sentence id="S4">Significantly, <coref ref="C10" type="IDENT" id="C12">CsA</coref> completely suppressed the induction of <coref ref="C9" type="IDENT" id="C13">NFAT</coref> in <coref ref="C11" min="cells" type="IDENT" id="C14">endothelial cells</coref> and inhibited the activity of <coref min="elements" id="C15">granulocyte-macrophage colony-stimulating factor (GM-CSF) gene regulatory elements</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> use <coref ref="C13" type="IDENT" id="C17">NFAT</coref> by 60%.</sentence>
+<sentence id="S5"><coref ref="C12" type="IDENT" id="C18">CsA</coref> similarly mediated a reduction of up to 65% in GM-CSF mRNA and protein expression in <coref ref="C8" min="cells" type="IDENT" id="C19">activated endothelial cells</coref>.</sentence>
+<sentence id="S6"><coref ref="C18" type="IDENT" id="C20">CsA</coref> also suppressed E-selectin, but not vascular cell adhesion molecule-1 (VCAM-1) expression in <coref ref="C14" min="cells" type="IDENT" id="C21">endothelial cells</coref>, even though <coref min="promoter" id="C22">the E-selectin promoter</coref> is activated by NF-kappa B rather than <coref ref="C17" type="IDENT" id="C23">NFAT</coref>.</sentence>
+<sentence id="S7">Hence, induction of cell surface expression of this leukocyte adhesion molecule by tumor necrosis factor (TNF)-alpha was reduced by 40% in the presence of <coref ref="C20" type="IDENT" id="C24">CsA</coref>, and this was reflected by a 29% decrease in neutrophil adhesion.</sentence>
+<sentence id="S8">The effects of <coref ref="C24" type="IDENT" id="C25">CsA</coref> on <coref ref="C21" min="cells" type="IDENT" id="C26">endothelial cells</coref> were also detected at the chromatin structure level, as DNasel hypersensitive sites within both the GM-CSF enhancer and <coref ref="C22" min="promoter" type="IDENT" id="C27">the E-selectin promoter</coref> were suppressed by <coref ref="C25" type="IDENT" id="C28">CsA</coref>.</sentence>
+<sentence id="S9">This represents the first report of <coref ref="C23" type="IDENT" id="C29">NFAT</coref> in <coref ref="C26" min="cells" type="IDENT" id="C30">endothelial cells</coref> and suggests <coref id="C31">mechanisms</coref> by <coref ref="C31" type="RELAT" id="C32">which</coref> <coref ref="C28" type="IDENT" id="C33">CsA</coref> could function as an antiinflammatory agent.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

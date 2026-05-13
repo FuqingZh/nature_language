@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1386811">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1386811</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Age-related changes in <coref min="receptors" id="C1">glucocorticoid and <coref min="recpetors" id="C2">mineralocorticoid receptors</coref></coref> in <coref id="C3">lymphocytes</coref> of <coref min="persons" id="C4">healthy persons</coref> and <coref min="patients" id="C5">patients with <coref id="C6">hypertension</coref></coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It has been found that the number of <coref ref="C1" min="receptors" type="OTHER" id="C7">glucocorticoid receptors</coref> in <coref ref="C3" type="OTHER" id="C8">lymphocytes</coref> of the peripheral blood of <coref ref="C4" min="subjects" type="OTHER" id="C9">healthy elderly subjects</coref> increases, while the number of <coref ref="C2" min="receptors" type="IDENT" id="C10">mineralocorticoid receptors</coref> decreases.</sentence>
+<sentence id="S3">The mechanisms of hormone-receptor interactions in <coref ref="C6" type="IDENT" id="C11">hypertension</coref> are activated: the number of glucocorticoid and mineralocorticoid binding sites grows in <coref ref="C5" min="patients" type="IDENT" id="C12">hypertensive patients</coref>.</sentence>
+<sentence id="S4">Still a more essential rise in the number of receptors is observed in <coref ref="C12" min="patients" type="OTHER" id="C13">mid-age hypertensive patients</coref> than in <coref ref="C12" min="ones" type="OTHER" id="C14">elderly ones</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

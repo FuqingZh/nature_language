@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1734946">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1734946</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Influence of <coref id="C1">estradiol</coref> and <coref id="C2">tamoxifen</coref> on susceptibility of <coref min="cell lines" id="C3"><coref id="C4">human breast cancer</coref> cell lines</coref> to <coref id="C5">lysis</coref> by <coref min="cells" id="C6">lymphokine-activated killer cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The design of combination hormonal and immunotherapeutic protocols for <coref min="patients" id="C7"><coref ref="C4" type="IDENT" id="C8">breast cancer</coref> patients</coref> may be facilitated by analysis of preclinical in vitro model systems.</sentence>
+<sentence id="S3">Estrogen receptor positive (ER+: MCF-7) and <coref ref="C3" min="cell lines" type="OTHER" id="C9">negative <coref id="C10">(ER-: MDA-MB-231)</coref> <coref ref="C8" type="IDENT" id="C11">human breast cancer</coref> cell lines</coref> were utilized to evaluate the effects of <coref ref="C2" type="IDENT" id="C12">tamoxifen (TAM)</coref> and <coref ref="C1" type="IDENT" id="C13">estradiol (E2)</coref> on modulation of breast cancer target susceptibility to <coref ref="C5" type="IDENT" id="C14">lysis</coref> by <coref ref="C6" min="cells" type="IDENT" id="C15">lymphokine-activated killer (LAK) cells</coref>.</sentence>
+<sentence id="S4">E2-stimulated ER+ cells were more susceptible to <coref ref="C14" type="IDENT" id="C16">lysis</coref> by <coref ref="C15" min="cells" type="IDENT" id="C17">LAK cells</coref> than corresponding TAM-treated or control cells, while treatment of <coref ref="C10" min="cells" type="IDENT" id="C18">ER- cells</coref> with either <coref ref="C13" type="IDENT" id="C19">E2</coref> or <coref ref="C12" type="IDENT" id="C20">TAM</coref> alone did not alter from <coref id="C21">control</coref> <coref ref="C21" type="PRON" id="C22">their</coref> susceptibility to this <coref ref="C16" min="lysis" type="OTHER" id="C23">immune-mediated lysis</coref>.</sentence>
+<sentence id="S5"><coref min="cells" id="C24">All ER+ and <coref ref="C18" min="cells" type="IDENT" id="C25">ER- cells</coref></coref> tested remained sensitive after treatment with <coref ref="C20" type="IDENT" id="C26">TAM</coref> to <coref ref="C16" type="IDENT" id="C27">lysis</coref> by <coref ref="C17" min="cells" type="IDENT" id="C28">LAK cells</coref>.</sentence>
+<sentence id="S6">In addition, an adenocarcinoma reactive human-mouse chimeric monoclonal antibody (ING-1) was able to significantly boost in vivo generated <coref ref="C27" min="lysis" type="OTHER" id="C29">LAK cell-mediated lysis</coref> of control, E2-treated, and <coref ref="C24" min="cells" type="OTHER" id="C30">TAM-treated ER+ and <coref ref="C25" min="cells" type="IDENT" id="C31">ER- cells</coref></coref>.</sentence>
+<sentence id="S7">These in vitro results provide a preclinical rationale for in vivo testing of <coref ref="C26" type="IDENT" id="C32">TAM</coref>, interleukin-2 (IL-2), and breast cancer reactive antibody-dependent cellular cytotoxicity facilitating antibody in <coref ref="C7" min="patients" type="IDENT" id="C33">patients with refractory or high risk <coref ref="C11" type="IDENT" id="C34">breast cancer</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

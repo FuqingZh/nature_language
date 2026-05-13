@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9616159">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9616159</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="inhibition" id="C1">Inhibition of <coref min="activation" id="C2">nuclear factor kappaB activation</coref></coref> attenuates apoptosis resistance in lymphoid cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="ligands" id="C3">Death-inducing ligands (DILs)</coref> such as <coref id="C4">tumor necrosis factor alpha (TNFalpha)</coref> or <coref id="C5">the cytotoxic drug doxorubicin</coref> have been shown to activate <coref min="program" id="C6">a nuclear factor kappaB (NFkappaB)-dependent program</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> may rescue cells from <coref min="induction" id="C8">apoptosis induction</coref>.</sentence>
+<sentence id="S3">We demonstrate here that <coref type="IDENT" id="C9">TRAIL (TNF-related apoptosis-inducing ligand)</coref>, <coref ref="C9" type="APPOS" id="C10">a recently identified DIL</coref>, also activates NFkappaB in lymphoid cell lines in a kinetic similar to <coref ref="C4" type="IDENT" id="C11">TNFalpha</coref>.</sentence>
+<sentence id="S4">NFkappaB activity is independent from FADD, caspases, and <coref ref="C8" min="induction" type="IDENT" id="C12">apoptosis induction</coref>.</sentence>
+<sentence id="S5">To study the influence of <coref min="activity" id="C13">NFkappaB activity</coref> on apoptosis mediated by <coref ref="C10" type="IDENT" id="C14">TRAIL</coref>, CD95, <coref ref="C11" type="IDENT" id="C15">TNFalpha</coref>, or <coref ref="C5" type="IDENT" id="C16">doxorubicin</coref>, <coref ref="C2" min="activation" type="IDENT" id="C17">NFkappaB activation</coref> was inhibited using the proteasome inhibitor N-acetyl-L-leucinyl-L-leucinyl-L-norleucinal or transient overexpression of mutant IkappaBalpha.</sentence>
+<sentence id="S6">Sensitivity for <coref ref="C12" min="induction" type="IDENT" id="C18">induction of apoptosis</coref> was markedly increased by these treatments in apoptosis sensitive cell lines.</sentence>
+<sentence id="S7">Moreover, <coref id="C19">both in cell lines and in primary leukemia cells</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> are resistant towards <coref ref="C18" min="induction" type="IDENT" id="C21">induction of apoptosis by <coref ref="C3" type="IDENT" id="C22">DILs</coref> and <coref ref="C16" type="IDENT" id="C23">doxorubicin</coref></coref>, antagonization of <coref ref="C13" min="activity" type="IDENT" id="C24">NFkappaB activity</coref> partially restored <coref min="sensitivity" id="C25">apoptosis sensitivity</coref>.</sentence>
+<sentence id="S8">These data suggest that <coref ref="C1" min="inhibition" type="IDENT" id="C26">inhibition of <coref ref="C17" min="activation" type="IDENT" id="C27">NFkappaB activation</coref></coref> may provide a molecular approach to increase <coref ref="C25" min="sensitivity" type="IDENT" id="C28">apoptosis sensitivity</coref> in anticancer treatment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

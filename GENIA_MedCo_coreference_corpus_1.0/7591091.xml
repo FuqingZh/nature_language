@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7591091">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7591091</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Attenuation of gamma interferon-induced tyrosine phosphorylation in <coref min="phagocytes" id="C1">mononuclear phagocytes infected with <coref id="C2">Leishmania donovani</coref></coref>: selective inhibition of signaling through Janus kinases and <coref id="C3">Stat1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The induction of gene transcription in response to <coref id="C4">gamma interferon</coref> is impaired in <coref ref="C1" min="phagocytes" type="IDENT" id="C5">mononuclear phagocytes infected with <coref ref="C2" type="IDENT" id="C6">Leishmania donovani</coref></coref>, and the mechanisms involved are not fully understood.</sentence>
+<sentence id="S3">The changes in gene expression brought about by <coref ref="C4" type="IDENT" id="C7">gamma interferon</coref> are thought to involve transient increases in the activities of cellular protein tyrosine kinases, including <coref id="C8">the Janus kinases Jak1 and Jak2</coref>, leading to <coref min="phosphorylation" id="C9">tyrosine phosphorylation of <coref ref="C3" type="IDENT" id="C10">the transcription factor Stat1</coref></coref>.</sentence>
+<sentence id="S4">To investigate the mechanisms accounting for the impaired responses to <coref ref="C7" type="IDENT" id="C11">gamma interferon</coref>, a model system for examining overall changes in protein tyrosine phosphorylation, activation of <coref ref="C8" type="IDENT" id="C12">Jak1 and Jak2</coref> and <coref ref="C9" min="phosphorylation" type="IDENT" id="C13">phosphorylation of <coref ref="C10" type="IDENT" id="C14">Stat1</coref></coref> was developed in phorbol 12-myristate 13-acetate-differentiated U-937 cells.</sentence>
+<sentence id="S5">Analysis of whole-cell lysates by antiphosphotyrosine immunoblotting showed that incubation with <coref ref="C11" type="IDENT" id="C15">gamma interferon</coref> brought about specific increases in phosphotyrosine labeling of <coref min="proteins" id="C16">several proteins</coref>.</sentence>
+<sentence id="S6">Increased labeling of <coref ref="C16" min="proteins" type="IDENT" id="C17">these proteins</coref> occurred to similar extents in control cells and in <coref min="cells" id="C18"><coref id="C19">cells</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> had been infected with <coref ref="C6" type="IDENT" id="C21">L. donovani</coref> for 16 h</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C22">Jak1, Jak2</coref>, and <coref ref="C14" type="IDENT" id="C23">Stat1</coref> were immunoprecipitated from control and interferon-treated cells, and <coref min="phosphorylation" id="C24">tyrosine phosphorylation of <coref min="proteins" id="C25">these proteins</coref></coref>, detected by antiphosphotyrosine immunoblotting was used to measured <coref ref="C25" type="PRON" id="C26">their</coref> activation.</sentence>
+<sentence id="S8"><coref ref="C24" min="phosphorylation" type="IDENT" id="C27">Tyrosine phosphorylation of <coref ref="C25" type="IDENT" id="C28">Jak1, Jak2, and Stat1</coref></coref> increased markedly, in a dose-dependent manner, in U-937 cells incubated with <coref ref="C15" type="IDENT" id="C29">gamma interferon</coref>.</sentence>
+<sentence id="S9">In contrast, in <coref ref="C18" min="cells" type="IDENT" id="C30">cells infected with <coref ref="C21" type="IDENT" id="C31">L. donovani</coref></coref>, <coref ref="C27" min="phosphorylation" type="IDENT" id="C32">tyrosine phosphorylation of <coref ref="C28" type="IDENT" id="C33">Jak1, Jak2, and Stat1</coref></coref> was markedly impaired.</sentence>
+<sentence id="S10">This effect was dependent upon the duration of exposure to <coref ref="C31" type="IDENT" id="C34">L. donovani</coref> and was maximal and complete at 16 h.</sentence>
+<sentence id="S11"><coref id="C35">Results</coref> similar to <coref ref="C35" type="PRON" id="C36">those</coref> observed with U-937 cells were also obtained with human peripheral blood monocytes.</sentence>
+<sentence id="S12">These findings indicate that infection of human mononuclear phagocytes with <coref ref="C34" type="IDENT" id="C37">L. donovani</coref> leads to impaired gamma interferon-mediated tyrosine phosphorylation and selective effects on <coref min="pathway" id="C38">the Jak-Stat1 pathway</coref>.</sentence>
+<sentence id="S13">Unresponsiveness to <coref ref="C29" type="IDENT" id="C39">gamma interferon</coref> for activation of <coref ref="C38" min="pathway" type="IDENT" id="C40">this pathway</coref> may explain impaired transcriptional responses in <coref ref="C30" min="cells" type="IDENT" id="C41">leishmania-infected cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

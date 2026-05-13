@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7590249">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7590249</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive NF-kappa B activation, enhanced granulopoiesis, and neonatal lethality in <coref min="mice" id="C1">I kappa B alpha-deficient mice</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Transcription factors belonging to the NF-kappa B family are controlled by <coref min="proteins" id="C2">inhibitory I kappa B proteins</coref>, mainly <coref id="C3">I kappa B alpha</coref> and <coref id="C4">I kappa B beta</coref>.</sentence>
+<sentence id="S3">Apparently normal at birth, <coref ref="C1" min="mice" type="IDENT" id="C5">I kappa B alpha-/- mice</coref> exhibit <coref id="C6">severe runting, skin defects, and extensive granulopoiesis postnatally</coref>, typically dying by 8 days.</sentence>
+<sentence id="S4">Hematopoietic tissues from <coref ref="C5" min="mice" type="IDENT" id="C7">these mice</coref> display elevated levels of both nuclear NF-kappa B and mRNAs of some, but not all, genes thought to be regulated by <coref id="C8">NF-kappa B</coref>.</sentence>
+<sentence id="S5">NF-kappa B elevation results in <coref ref="C6" min="abnormalities" type="IDENT" id="C9">these phenotypic abnormalities</coref> because mice lacking both <coref ref="C3" type="IDENT" id="C10">I kappa B alpha</coref> and the p50 subunit of <coref ref="C8" type="IDENT" id="C11">NF-kappa B</coref> show a dramatically delayed onset of abnormalities.</sentence>
+<sentence id="S6">In contrast to hematopoietic cells, <coref min="fibroblasts" id="C12">I kappa B alpha-/- embryonic fibroblasts</coref> show minimal constitutive NF-kappa B, as well as <coref min="activation" id="C13">normal signal-dependent NF-kappa B activation</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> is concomitant with I kappa B beta degradation.</sentence>
+<sentence id="S7">Our results indicate that <coref ref="C4" type="IDENT" id="C15">I kappa b beta</coref>, but not <coref ref="C10" type="IDENT" id="C16">I kappa B alpha</coref>, is required for the signal-dependent activation of <coref ref="C11" type="IDENT" id="C17">NF-kappa B</coref> in <coref ref="C12" type="IDENT" id="C18">fibroblasts</coref>.</sentence>
+<sentence id="S8">However, <coref ref="C16" type="IDENT" id="C19">I kappa B alpha</coref> is required for the postinduction repression of <coref ref="C17" type="IDENT" id="C20">NF-kappa B</coref> in <coref ref="C18" type="IDENT" id="C21">fibroblasts</coref>.</sentence>
+<sentence id="S9">These results define distinct roles for the two forms of <coref ref="C2" type="IDENT" id="C22">I kappa B</coref> and demonstrate the necessity for stringent control of <coref ref="C20" type="IDENT" id="C23">NF-kappa B</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9144496">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9144496</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HLA-DMA and HLA-DMB gene expression functions through <coref min="region" id="C1">the conserved S-X-Y region</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The MHC class II homologous proteins HLA-DMA and HLA-DMB function in the loading of peptides onto class II molecules.</sentence>
+<sentence id="S3">Like <coref min="genes" id="C2">the class II genes</coref>, <coref min="genes" id="C3">the HLA-DM genes</coref> contain upstream regulatory sequences similar to <coref ref="C1" min="region" type="IDENT" id="C4">the S-X-Y regulatory region</coref> as well as additional putative regulatory sites.</sentence>
+<sentence id="S4">To determine whether <coref ref="C3" min="genes" type="IDENT" id="C5">the DM genes</coref> are regulated in a similar manner as <coref ref="C2" min="genes" type="IDENT" id="C6">class II genes</coref>, a series of in vivo and in vitro analyses was performed.</sentence>
+<sentence id="S5">Deletion analysis showed that expression from <coref min="promoters" id="C7">the DM promoters</coref> is dependent on <coref ref="C4" min="region" type="IDENT" id="C8">the conserved S-X-Y region</coref>.</sentence>
+<sentence id="S6"><coref id="C9">The class II-specific transcription factors RFX and CIITA</coref> are also required for expression, as cell lines deficient in <coref ref="C9" min="factors" type="IDENT" id="C10">these factors</coref> failed to allow transcription from <coref ref="C7" min="promoters" type="IDENT" id="C11">the DM promoters</coref>.</sentence>
+<sentence id="S7">In addition, in vivo footprint analysis showed the putative X and Y boxes to be occupied by transcription factors in wild-type B cells, but not in RFX-deficient B cells.</sentence>
+<sentence id="S8">In astrocytes, IFN-gamma treatment induced increased occupancy of these sites.</sentence>
+<sentence id="S9">None of <coref min="sites" id="C12">the other putative regulatory sites</coref> was occupied in vivo, indicating that <coref ref="C12" type="PRON" id="C13">they</coref> may not be functional.</sentence>
+<sentence id="S10">Finally, gel shift analysis showed synergistic complex formation between <coref id="C14">proteins</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> bind to the putative X boxes of <coref ref="C5" min="genes" type="IDENT" id="C16">the DM genes</coref>, as is found for the DRA gene.</sentence>
+<sentence id="S11">Therefore, <coref ref="C16" min="genes" type="IDENT" id="C17">the DM genes</coref> share a common mechanism of regulation with <coref ref="C6" min="genes" type="IDENT" id="C18">the class II genes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

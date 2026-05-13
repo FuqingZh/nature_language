@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10455128">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10455128</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential effects of <coref id="C42">lipopolysaccharide</coref> and <coref id="C43">tumor necrosis factor</coref> on monocytic IkappaB kinase signalsome activation and IkappaB proteolysis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C42" id="C1">The inflammatory mediators lipopolysaccharide (LPS)</coref> and <coref ref="C43" id="C6">tumor necrosis factor (TNF)</coref> are potent activators of <coref id="C44">NF-kappaB</coref>.</sentence>
+<sentence id="S3">This study compared the effect of these stimuli on endogenous IkappaB kinase (IKK) signalsome activation and IkappaB phosphorylation/proteolysis in human monocytic cells and investigated the role of the signalsome proteins <coref id="C18">IKK-alpha</coref>, <coref id="C20">IKK-beta</coref>, <coref ref="C44" type="IDENT" id="C10"><coref id="C49">NF-kappaB-</coref>inducing kinase (NIK)</coref>, <coref id="C41">IKK-gamma (NF-kappaB essential modulator)</coref>, and IKK complex-associated protein.</sentence>
+<sentence id="S4">Kinase assays showed that <coref ref="C6" type="IDENT" id="C7">TNF</coref> elicited a rapid but short-lived induction of IKK activity with a 3-fold greater effect on <coref ref="C18" type="IDENT" id="C4">IKK-alpha</coref> than on <coref ref="C20" type="IDENT" id="C19">IKK-beta</coref>, peaking at 5 min.</sentence>
+<sentence id="S5">In contrast, <coref ref="C1" type="IDENT" id="C2">LPS</coref> predominantly stimulated <coref min="activity" id="C45">IKK-beta activity</coref>, <coref ref="C45" type="RELAT" id="C46">which</coref> slowly increased, peaking at 30 min.</sentence>
+<sentence id="S6">A second peak was observed at a later time point following <coref min="stimulation" id="C47">LPS stimulation</coref>, <coref ref="C47" type="RELAT" id="C48">which</coref> consisted of both <coref ref="C45" min="activity" type="WHOLE-PART" id="C17">IKK-alpha and -beta activity</coref>.</sentence>
+<sentence id="S7">The endogenous levels of the signalsome components were unaffected by stimulation.</sentence>
+<sentence id="S8">Furthermore, our studies showed association of the IKK-alpha/beta heterodimer with <coref ref="C49" type="IDENT" id="C11">NIK</coref>, <coref id="C22">IkappaB-alpha</coref> and <coref id="C24">-epsilon</coref> in unstimulated cells.</sentence>
+<sentence id="S9">Exposure to <coref ref="C2" type="IDENT" id="C8">LPS</coref> or <coref ref="C7" type="IDENT" id="C9">TNF</coref> led to differential patterns of <coref ref="C22" type="IDENT" id="C23">IkappaB-alpha</coref> and <coref ref="C24" type="IDENT" id="C25">IkappaB-epsilon</coref> disappearance from and reassembly with the signalsome, whereas <coref ref="C18" type="IDENT" id="C27">IKK-alpha</coref>, <coref ref="C20" type="IDENT" id="C29">IKK-beta</coref>, and <coref ref="C11" type="IDENT" id="C15">NIK</coref> remained complex-associated.</sentence>
+<sentence id="S10"><coref ref="C15" type="IDENT" id="C16">NIK</coref> cannot phosphorylate <coref ref="C23" type="IDENT" id="C33">IkappaB-alpha</coref> directly, but <coref ref="C16" type="PRON" id="C50">it</coref> appears to be a functionally important subunit, because mutated NIK inhibited stimulus-induced kappaB-dependent transcription more effectively than mutated IKK-alpha or -beta.</sentence>
+<sentence id="S11">Overexpression of IKK complex-associated protein inhibited <coref min="transcription" id="C39">stimulus-mediated transcription</coref>, whereas <coref ref="C41" min="modulator" type="IDENT" id="C38">NF-kappaB essential modulator</coref> enhanced <coref ref="C39" type="PRON" id="C40">it</coref>.</sentence>
+<sentence id="S12">The understanding of <coref ref="C8" type="IDENT" id="C51">LPS-</coref> and <coref ref="C9" type="IDENT" id="C52">TNF-</coref>induced signaling may allow the development of specific strategies to treat sepsis-associated disease.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

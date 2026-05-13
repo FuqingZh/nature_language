@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7996058">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7996058</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Influence of age on the production of <coref id="C1">Fos and Jun</coref> by <coref id="C2">influenza virus-exposed T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">This study investigated age-related T cell responses after in vitro exposure to <coref min="virus" id="C3">influenza A virus</coref>.</sentence>
+<sentence id="S3">Mononuclear leukocytes from young or elderly persons were sham-exposed or exposed to <coref ref="C3" min="virus" type="IDENT" id="C4">influenza virus</coref> for 1, 24, and 72 h.</sentence>
+<sentence id="S4">Immunofluorescent staining and flow cytometric analysis were then used to detect T cells producing <coref ref="C1" type="IDENT" id="C5">the transcriptional regulating proteins Fos and Jun</coref>.</sentence>
+<sentence id="S5">Fewer virus-exposed cells from <coref id="C6">elderly donors</coref> stained for <coref ref="C5" type="IDENT" id="C7">Fos and Jun</coref> at each data point compared with cells from young donors.</sentence>
+<sentence id="S6">Flow cytometric analysis also showed that at 72 h of virus exposure fewer T cells from <coref ref="C6" type="IDENT" id="C8">the elderly</coref> produced interferon-gamma (IFN-gamma), suggesting a link between the magnitude of <coref ref="C7" type="IDENT" id="C9">the Fos and Jun</coref> and IFN-gamma responses.</sentence>
+<sentence id="S7">Thus, failure of <coref ref="C2" min="cells" type="IDENT" id="C10">virus-exposed T cells</coref> to produce <coref ref="C9" type="IDENT" id="C11">Fos and Jun</coref> could contribute to the increase in illness due to <coref ref="C4" min="virus" type="IDENT" id="C12">influenza virus</coref> in <coref ref="C8" type="IDENT" id="C13">the elderly</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

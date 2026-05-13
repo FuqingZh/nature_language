@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9731697">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9731697</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Retinoid X receptor</coref> and <coref id="C2">c-cerbA/thyroid hormone receptor</coref> regulate <coref id="C3">erythroid cell growth and differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Nuclear receptors are important regulators of <coref min="development" id="C4">erythroid cell development</coref>.</sentence>
+<sentence id="S3">Here we investigated the impact of <coref ref="C1" type="IDENT" id="C5">retinoid X receptor (RXR)</coref>, retinoic acid receptor (RAR), and of <coref ref="C2" type="IDENT" id="C6">the c-erbA/thyroid hormone (T3) receptor (c-erbA/TR)</coref> on <coref ref="C3" type="IDENT" id="C7">growth and differentiation of <coref min="cells" id="C8">erythroid cells</coref></coref> using an in vitro culture system of stem cell factor-dependent erythroid progenitors.</sentence>
+<sentence id="S4">RXR, RAR, and c-erbA/TR-specific ligands were found to induce erythroid-specific gene expression and to accelerate <coref min="differentiation" id="C9">erythroid differentiation in <coref id="C10">culture</coref></coref>, with T3 being most effective.</sentence>
+<sentence id="S5">Furthermore, while <coref min="c-erba/tr" id="C11">ligand-activated c-erbA/TR</coref> accelerated <coref ref="C9" type="IDENT" id="C12">differentiation</coref>, <coref min="c-erba/tr" id="C13">unliganded c-erbA/TR</coref> effectively blocked <coref ref="C12" type="IDENT" id="C14">differentiation</coref> and supported sustained progenitor growth in <coref ref="C10" type="IDENT" id="C15">culture</coref>.</sentence>
+<sentence id="S6">Thus, <coref ref="C6" type="IDENT" id="C16">c-erbA/TR</coref> appears to act as a binary switch affecting erythroid cell fate: <coref ref="C13" min="c-erba/tr" type="IDENT" id="C17">unliganded c-erbA/TR</coref> supports growth while <coref ref="C11" min="c-erba/tr" type="IDENT" id="C18">ligand-activated c-erbA/TR</coref> induces <coref ref="C14" type="IDENT" id="C19">differentiation</coref>.</sentence>
+<sentence id="S7">Additionally, to determine the impact of <coref ref="C5" type="IDENT" id="C20">RXR</coref> for <coref ref="C4" min="development" type="IDENT" id="C21">erythroid cell development</coref>, dominant interfering mutant RXRs, lacking the transcriptional activator functions AF-1 and AF-2, or <coref type="IDENT" id="C22">AF-2</coref> only, or <coref min="domain" id="C23">the entire DNA-binding domain</coref>, were introduced into erythroid progenitor cells via recombinant retrovirus vectors and analyzed for RXR-specific effects.</sentence>
+<sentence id="S8">It was found that expression of wild-type RXR and of the RXR mutants devoid of AF-1 and/or <coref ref="C22" type="IDENT" id="C24">AF-2</coref> supported a transient outgrowth of <coref ref="C8" min="cells" type="IDENT" id="C25">erythroid cells</coref>.</sentence>
+<sentence id="S9">In marked contrast, expression of the dominant interfering deltaDNA-binding domain RXR, containing a deletion of <coref ref="C23" min="domain" type="IDENT" id="C26">the entire DNA-binding domain</coref>, was incompatible with erythroid cell growth in vitro, suggesting a pivotal role of <coref ref="C20" type="IDENT" id="C27">RXR</coref> for <coref ref="C21" min="development" type="IDENT" id="C28">erythroid cell development</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

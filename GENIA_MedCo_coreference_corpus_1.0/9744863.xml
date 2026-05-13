@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9744863">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9744863</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Altered DNA-binding specificity mutants of <coref id="C1"><coref id="C2">EKLF</coref> and <coref id="C3">Sp1</coref></coref> show that <coref ref="C2" type="IDENT" id="C4">EKLF</coref> is an activator of <coref min="region" id="C5">the beta-globin locus control region</coref> in vivo.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" min="region" type="IDENT" id="C6">The locus control region of the beta-globin cluster</coref> contains five DNase I hypersensitive sites (5'HS1-5) required for locus activation.</sentence>
+<sentence id="S3"><coref id="C7">5'HS3</coref> contains <coref min="motifs" id="C8"><coref min="motifs" id="C9">six G-rich motifs</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> are essential for <coref ref="C7" type="PRON" id="C11">its</coref> activity</coref>.</sentence>
+<sentence id="S4">Members of a protein family, characterized by three zinc fingers highly homologous to those found in <coref ref="C3" type="IDENT" id="C12">transcription factor Sp1</coref>, interact with <coref ref="C8" min="motifs" type="IDENT" id="C13">these motifs</coref>.</sentence>
+<sentence id="S5">Because point mutagenesis cannot distinguish between family members, it is not known which protein activates <coref ref="C7" type="IDENT" id="C14">5'HS3</coref>.</sentence>
+<sentence id="S6">We show that the function of such closely related proteins can be distinguished in vivo by matching point mutations in <coref ref="C14" type="IDENT" id="C15">5'HS3</coref> with amino acid changes in the zinc fingers of <coref ref="C1" type="IDENT" id="C16"><coref ref="C12" type="IDENT" id="C17">Sp1</coref> and <coref ref="C4" type="IDENT" id="C18">EKLF</coref></coref>.</sentence>
+<sentence id="S7">Testing <coref ref="C16" type="PRON" id="C19">their</coref> activity in transgenic mice shows that <coref ref="C18" type="IDENT" id="C20">EKLF</coref> is a direct activator of <coref ref="C15" type="IDENT" id="C21">5'HS3</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

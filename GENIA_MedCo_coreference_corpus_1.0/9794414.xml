@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9794414">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9794414</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of protein kinase C signaling in activated DRA transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Expression of human MHC HLA-DRA class II gene can be up-regulated in B cells by Ig cross-linking as well as by phorbol esters such as 12-O-tetradecanoyl phorbol 13-acetate (TPA).</sentence>
+<sentence id="S3">Induced DRA expression involves <coref min="activation" id="C1">activation of restricted protein kinase C (PKC) isoforms</coref>, resulting in activated activator protein-1-dependent transcription.</sentence>
+<sentence id="S4">In this report expression profiles and <coref ref="C1" min="activation" type="IDENT" id="C2">activation of <coref id="C3">PKC</coref></coref> were analyzed in <coref min="cells" id="C4">human Raji B lymphoblastoid cells</coref>.</sentence>
+<sentence id="S5">Transient transfection analysis with target plasmids containing either <coref min="promoter" id="C5">DRA promoter (wild-type or mutated)</coref> or TPA response elements demonstrated that <coref min="pretreatment" id="C6">pretreatment with the selective PKC inhibitor GF 109203X</coref> repressed TPA-mediated activation.</sentence>
+<sentence id="S6">Western analysis performed on cellular fractions of resting cells and of TPA-activated cells revealed abundant expression of classical PKC-alpha (cPKC-alpha), cPKC-betaII, and atypical PKC-zeta isoforms and identified a sustained translocation of <coref id="C7">cPKC-alpha and cPKC-betaII</coref> from the cytosolic compartment to <coref id="C8">membranes</coref>.</sentence>
+<sentence id="S7">As expected, the distribution of atypical PKC-zeta was unaffected by <coref min="treatment" id="C9">TPA treatment</coref> and displayed an even distribution between cytosol and <coref ref="C8" type="IDENT" id="C10">membranes</coref>.</sentence>
+<sentence id="S8">This finding was confirmed by immunofluorescence microscopy.</sentence>
+<sentence id="S9">The TPA-mediated translocation of <coref ref="C7" type="IDENT" id="C11">cPKC-alpha and cPKC-betaII</coref> was not influenced by <coref ref="C6" min="pretreatment" type="IDENT" id="C12">pretreatment with GF 109203X</coref>.</sentence>
+<sentence id="S10">Finally, functional activation and translocation of <coref ref="C3" type="IDENT" id="C13">PKC</coref> were investigated with a selective in vitro kinase assay.</sentence>
+<sentence id="S11">Together, these results show that activated HLA-DRA expression in response to <coref ref="C9" min="treatment" type="IDENT" id="C14">TPA treatment</coref> is strictly dependent on PKC activation acting on the X2 box of <coref ref="C5" min="promoter" type="IDENT" id="C15">the DRA promoter</coref> and that selective inhibition of PKC enzymatic activity does not influence subcellular localization of expressed PKC isoenzymes.</sentence>
+<sentence id="S12">Thus, the translocation event per se occurs independently of PKC activation in <coref ref="C4" min="cells" type="IDENT" id="C16">these cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

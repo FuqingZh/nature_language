@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2139896">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2139896</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human immunodeficiency virus vpr product</coref> is a virion-associated regulatory protein.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="product" type="IDENT" id="C2">The vpr product of the human immunodeficiency virus type 1 (HIV-1)</coref> acts in trans to accelerate virus replication and cytopathic effect in T cells.</sentence>
+<sentence id="S3">Here it is shown that <coref id="C3">the HIV-1 viral particle</coref> contains multiple copies of <coref id="C4">the vpr protein</coref>.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C5">The vpr product</coref> is <coref ref="C2" type="IDENT" id="C6">the first regulatory protein of HIV-1</coref> to be found in <coref ref="C3" min="particle" type="IDENT" id="C7">the virus particle</coref>.</sentence>
+<sentence id="S5">This observation raises <coref id="C8">the possibility</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> <coref ref="C4" type="IDENT" id="C10">vpr</coref> acts to facilitate the early steps of infection before de novo viral protein synthesis occurs.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

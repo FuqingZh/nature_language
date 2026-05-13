@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7524519">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7524519</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">MHC class II signaling</coref> in <coref id="C2">B-cell activation</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The cognate interaction between T cells and <coref id="C3">antigen-presenting cells (APCs)</coref>, mediated by <coref id="C4">major histocompatibility complex (MHC) class II molecules</coref>, results in the delivery of <coref id="C5">activation signals to <coref ref="C3" type="IDENT" id="C6">the APC</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C5" min="signals" type="IDENT" id="C7">These signals</coref> contribute to the expression of co-stimulatory activity by <coref ref="C6" type="IDENT" id="C8">APCs</coref> and have important consequences for cell effector function.</sentence>
+<sentence id="S4"><coref ref="C4" min="molecules" type="IDENT" id="C9">MHC class II molecules</coref> also serve as receptors for B-cell stimulation by microbial superantigens.</sentence>
+<sentence id="S5">In this review, Paul Scholl and Raif Geha discuss recent advances in our understanding of mechanisms of <coref ref="C1" min="signaling" type="IDENT" id="C10">MHC class II signaling</coref> and analyse <coref ref="C10" type="PRON" id="C11">their</coref> role in <coref ref="C2" min="activation" type="IDENT" id="C12">human B-cell activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

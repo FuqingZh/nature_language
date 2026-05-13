@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7559881">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7559881</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Evidence for normal vitamin D receptor messenger ribonucleic acid and genotype in <coref id="C1">absorptive hypercalciuria</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Absorptive hypercalciuria (a stone-forming condition)</coref> is characterized by <coref id="C3">gut hyperabsorption of calcium, hypercalciuria, and reduced bone density</coref>.</sentence>
+<sentence id="S3">Inasmuch as <coref ref="C3" min="features" type="IDENT" id="C4">these features</coref> implicate enhanced calcitriol action in gut and bone, we analyzed <coref min="gene" id="C5">the vitamin D receptor (VDR) gene</coref> to ascertain whether an abnormality of <coref ref="C5" min="gene" type="IDENT" id="C6">this gene</coref> marks patients with <coref min="hyperabsorption" id="C7">intestinal hyperabsorption of calcium</coref>.</sentence>
+<sentence id="S4">We have compared the frequency of a restriction fragment length polymorphism (Bsm I) associated with <coref min="alleles" id="C8">different alleles of <coref ref="C6" min="gene" type="IDENT" id="C9">the VDR gene</coref></coref> in <coref min="patients" id="C10">a group of 33 well characterized absorptive hypercalciuric patients</coref> and <coref min="group" id="C11">a group of 36 normal race- and age-matched control subjects</coref>.</sentence>
+<sentence id="S5">There was no difference between the distribution of <coref ref="C8" min="alleles" type="IDENT" id="C12">the VDR alleles</coref> in <coref ref="C10" min="population" type="IDENT" id="C13">the patient population</coref> when compared with <coref ref="C11" min="population" type="IDENT" id="C14">the normal population</coref>.</sentence>
+<sentence id="S6">The coding region of VDR messenger RNA was also normal, as determined by both DNA sequence analysis and chemical mismatch cleavage analysis of copy DNA from 11 index absorptive hypercalciuric patients.</sentence>
+<sentence id="S7">On the basis of these results, we propose that <coref ref="C7" min="absorption" type="IDENT" id="C15">the enhanced intestinal calcium absorption</coref> invariably seen in <coref ref="C2" type="IDENT" id="C16">absorptive hypercalciuria</coref> and attendant symptoms of <coref ref="C16" min="disorder" type="IDENT" id="C17">this disorder</coref> are not attributable to mutations of the VDR and are not linked to a common VDR genotype.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8617244">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8617244</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">C-terminal activating and inhibitory domains determine the transactivation potential of BSAP (Pax-5), Pax-2 and Pax-8.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Pax-5 encodes <coref id="C1">the transcription factor BSAP</coref> <coref ref="C1" type="RELAT" id="C2">which</coref> plays an essential role in early B cell development and midbrain patterning.</sentence>
+<sentence id="S3">In this study we have analysed the structural requirements for transcriptional activation by <coref ref="C1" type="IDENT" id="C3">BSAP</coref>.</sentence>
+<sentence id="S4">In vitro mutagenesis and transient transfection experiments indicate that the C-terminal serine/threonine/proline-rich region of <coref ref="C3" type="IDENT" id="C4">BSAP</coref> contains <coref min="domain" id="C5">a potent transactivation domain of 55 amino acids</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> is active from promoter and enhancer positions.</sentence>
+<sentence id="S5"><coref ref="C5" min="domain" type="IDENT" id="C7">This transactivation domain</coref> was found to be inactivated by a naturally occurring frameshift mutation in one PAX-5 allele of the acute lymphoblastic leukemia cell line REH.</sentence>
+<sentence id="S6">The function of <coref ref="C7" min="domain" type="IDENT" id="C8">the transactivation domain</coref> is negatively regulated by adjacent sequences from the extreme C-terminus.</sentence>
+<sentence id="S7">The activating and inhibitory domains function together as an independent regulatory module in different cell types as shown by fusion to the GAL4 DNA binding domain.</sentence>
+<sentence id="S8">The same arrangement of positively and negatively acting sequences has been conserved in the mammalian Pax-2 and Pax-8, the zebrafish Pax-b as well as the sea urchin Pax-258 proteins.</sentence>
+<sentence id="S9">These data demonstrate that the transcriptional competence of a subfamily of Pax proteins is determined by a C-terminal regulatory module composed of activating and inhibitory sequences.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8787953">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8787953</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Quantitation of <coref id="C1">beta 1 triiodothyronine receptor mRNA in human tissues</coref> by <coref min="reaction" id="C2">competitive reverse transcription polymerase chain reaction</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="hormones" id="C3">Thyroid hormones</coref> act by binding to <coref min="proteins" id="C4">nuclear receptor proteins</coref>, <coref ref="C4" min="receptors" type="APPOS" id="C5">the thyroid hormone receptors (TR) alpha and beta</coref>.</sentence>
+<sentence id="S3">Data from cell culture and animal studies indicate that <coref min="expression" id="C6">TR expression</coref> may be regulated to modulate target organ responsiveness to <coref ref="C3" min="hormone" type="IDENT" id="C7">thyroid hormone</coref>.</sentence>
+<sentence id="S4">To investigate whether such adaptive changes in <coref ref="C6" min="expression" type="IDENT" id="C8">TR expression</coref> occur in humans, we determined <coref min="levels" id="C9">the mRNA levels of <coref ref="C1" type="IDENT" id="C10">the hTR beta 1</coref></coref> in various thyroid states.</sentence>
+<sentence id="S5">Patients with overt hypo- or hyperthyroidism were enrolled in the study.</sentence>
+<sentence id="S6">Total RNA was isolated from peripheral blood mononuclear cells and <coref ref="C9" min="levels" type="IDENT" id="C11">hTR beta 1 mRNA levels</coref> determined by <coref ref="C2" min="pcr" type="IDENT" id="C12">quantitative competitive reverse transcription PCR</coref>.</sentence>
+<sentence id="S7">For comparison, <coref ref="C11" min="levels" type="IDENT" id="C13">hTR beta 1 mRNA levels</coref> were determined in lymphocytes and normal thyroid tissue of <coref min="patients" id="C14">euthyroid patients</coref>.</sentence>
+<sentence id="S8"><coref ref="C13" min="levels" type="IDENT" id="C15">Human TR beta 1 mRNA levels</coref> in lymphocytes were 1.8 +/- 0.4, 1.9 +/- 0.5, 1.1 +/- 0.4 10(-18) mol/microgram RNA in hypo-, eu- and hyperthyroid patients, respectively, corresponding to an estimated 0.5 -2 molecules per cell.</sentence>
+<sentence id="S9">Although the mean hTR beta 1 mRNA levels were 40% lower in hyperthyroid than in <coref ref="C14" min="subjects" type="IDENT" id="C16">euthyroid subjects</coref>, this difference did not reach statistical significance.</sentence>
+<sentence id="S10">Similar levels of <coref ref="C15" min="levels" type="IDENT" id="C17">hTR beta 1 mRNA levels</coref> were detected in thyroid gland from <coref ref="C14" min="patients" type="IDENT" id="C18">euthyroid patients</coref>.</sentence>
+<sentence id="S11">In summary, we developed an assay for the quantitative determination of <coref ref="C17" min="levels" type="IDENT" id="C19">hTR beta 1 mRNA levels</coref> in small human tissue samples, containing as little as 50 ng of total RNA.</sentence>
+<sentence id="S12">Absolute hTR beta 1 mRNA levels are very low with an estimated one molecule of mRNA being present in a mononuclear blood cell or thyrocyte.</sentence>
+<sentence id="S13">No up-regulation of <coref ref="C10" type="IDENT" id="C20">hTR beta 1</coref> was seen in hypothyroid relative to <coref ref="C18" min="patients" type="IDENT" id="C21">euthyroid patients</coref>.</sentence>
+<sentence id="S14">However, there is a non-significant trend towards a down-regulation of <coref ref="C17" min="levels" type="IDENT" id="C22">hTR beta 1 mRNA levels</coref> in hyperthyroid patients.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

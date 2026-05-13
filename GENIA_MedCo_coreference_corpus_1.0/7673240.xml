@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7673240">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7673240</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="element" id="C1">A regulatory element in <coref min="promoter" id="C2">the human interleukin 2 gene promoter</coref></coref> is <coref min="site" id="C3">a binding site for <coref id="C4">the zinc finger proteins Sp1 and EGR-1</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of the interleukin 2 (IL-2) gene after antigen recognition is a critical event for T cell proliferation and effector function.</sentence>
+<sentence id="S3">Prior studies have identified <coref min="transcription factors" id="C5">several transcription factors</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> contribute to the activity of <coref ref="C2" min="promoter" type="IDENT" id="C7">the IL-2 promoter</coref> in stimulated T lymphocytes.</sentence>
+<sentence id="S4">Here we describe <coref ref="C1" min="element" type="IDENT" id="C8">a novel regulatory element within <coref ref="C7" min="promoter" type="IDENT" id="C9">the IL-2 promoter</coref> located immediately upstream of the nuclear factor of activated T cell (NFAT) domain</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" min="region" type="IDENT" id="C10">This region (termed the zinc finger protein binding region (ZIP))</coref> serves as <coref ref="C3" min="site" type="IDENT" id="C11">binding site for <coref ref="C4" min="proteins" type="IDENT" id="C12">two differently regulated zinc finger proteins</coref></coref>: <coref ref="C12" type="IDENT" id="C13">the constitutively expressed transcription factor Sp1 and the inducible early growth response protein EGR-1</coref>.</sentence>
+<sentence id="S6">In <coref min="cells" id="C14">unstimulated cells</coref> <coref ref="C14" type="RELAT" id="C15">which</coref> do not secrete IL-2, only Sp1 binds to <coref ref="C10" min="region" type="IDENT" id="C16">this region</coref>, while in stimulated IL-2 secreting cells the inducible EGR-1 protein recognizes <coref ref="C16" min="element" type="IDENT" id="C17">this element</coref>.</sentence>
+<sentence id="S7">In Jurkat T cells, <coref ref="C17" min="site" type="IDENT" id="C18">the ZIP site</coref> serves as an activator for IL-2 gene expression, and a combination of ZIP and NFAT binding sites is required for maximal IL-2 promoter activity.</sentence>
+<sentence id="S8">These results suggest a critical role of <coref ref="C18" min="site" type="IDENT" id="C19">the ZIP site</coref> for IL-2 promoter activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

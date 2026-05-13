@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8157663">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8157663</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref id="C1">the human gene encoding <coref id="C2">LBR</coref></coref>, <coref ref="C2" type="APPOS" id="C3">an integral protein of the nuclear envelope inner membrane</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have characterized <coref ref="C1" min="gene" type="IDENT" id="C4">the human gene encoding <coref ref="C2" type="IDENT" id="C5">LBR</coref></coref>, <coref ref="C5" type="APPOS" id="C6">an integral protein of the nuclear envelope inner membrane</coref>.</sentence>
+<sentence id="S3">Restriction mapping shows that the transcription unit spans approximately 35 kilobases.</sentence>
+<sentence id="S4"><coref id="C7">A transcription start site</coref> is located approximately 4 kilobases 5' to the translation initiation codon, and an RNA splice of 3863 bases occurs in the 5'-untranslated region to generate mature HeLa cell mRNA.</sentence>
+<sentence id="S5">5' to <coref ref="C7" min="site" type="IDENT" id="C8">the identified transcription start site</coref> are two CCAAT sequences and potential recognition sites for several transcription factors including Sp1, AP-1, AP-2, and NF-kB.</sentence>
+<sentence id="S6">There are 13 protein coding exons in <coref ref="C5" type="IDENT" id="C9">the LBR gene</coref>.</sentence>
+<sentence id="S7"><coref ref="C9" type="IDENT" id="C10">LBR</coref>'s nucleoplasmic domain is encoded by exons 1-4, and <coref ref="C10" type="PRON" id="C11"><coref id="C12">its</coref> hydrophobic domain</coref>, with eight putative transmembrane segments, is encoded by exons 5-13.</sentence>
+<sentence id="S8"><coref ref="C12" min="domain" type="IDENT" id="C13">The hydrophobic domain</coref> is homologous to three yeast polypeptides, suggesting that this higher eukaryotic gene could have evolved from recombination between <coref id="C14">a gene</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> encoded a soluble nuclear protein and <coref id="C16">a membrane protein gene</coref> similar to <coref ref="C16" type="PRON" id="C17">those</coref> in yeast.</sentence>
+<sentence id="S9">These results are the first to demonstrate the structural organization of a vertebrate gene encoding <coref id="C18">an integral membrane protein of the nuclear envelope</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> may be a member of a family of polypeptides conserved in evolution.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

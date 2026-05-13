@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7525701">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7525701</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cross-linking <coref id="C1">CD40</coref> on <coref id="C2">B cells</coref> rapidly activates <coref id="C3">nuclear factor-kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The B cell-associated surface molecule CD40 functions to regulate B cell responses.</sentence>
+<sentence id="S3">Cross-linking <coref ref="C1" type="IDENT" id="C4">CD40</coref> on <coref ref="C2" min="cells" type="IDENT" id="C5">B cells</coref> can lead to homotypic cell adhesion, IL-6 production, and, in combination with cytokines, to Ig isotype switching.</sentence>
+<sentence id="S4">Tyrosine kinase activity is increased shortly after engagement of this receptor.</sentence>
+<sentence id="S5">Little is known about how the very early events induced by <coref id="C6">CD40 cross-linking</coref> link to cellular responses.</sentence>
+<sentence id="S6">In this study, we demonstrate that <coref ref="C3" type="IDENT" id="C7">nuclear factor (NF)-kappa B</coref> and NF-kappa B-like transcription factors are activated after cross-linking <coref ref="C4" type="IDENT" id="C8">CD40</coref> on resting human tonsillar B cells and on <coref ref="C5" type="IDENT" id="C9">B cell lines</coref>.</sentence>
+<sentence id="S7">The activation is rapid and is mediated through a tyrosine kinase-dependent pathway.</sentence>
+<sentence id="S8">The complexes detected in electrophoretic mobility shift assays contain p50, p65 (RelA), c-Rel, and most likely other components.</sentence>
+<sentence id="S9">By using transient transfection assays, we found that <coref ref="C6" min="linking" type="IDENT" id="C10">cross-linking CD40</coref> supports NF-kappa B-dependent gene expression.</sentence>
+<sentence id="S10">Our results define the NF-kappa B system as an intermediate event in CD40 signaling and suggest that the CD40 pathway can influence the expression of B cell-associated genes with NF-kappa B consensus sites.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

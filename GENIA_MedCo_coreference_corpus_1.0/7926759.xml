@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7926759">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7926759</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="kinase" id="C1">An active v-abl protein tyrosine kinase</coref> blocks <coref min="rearrangement" id="C2">immunoglobulin light-chain gene rearrangement</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C3">Lymphoid cells transformed by <coref min="virus" id="C4">Abelson murine leukemia virus</coref></coref> have provided one of the classic models for study of early B-cell development and <coref ref="C2" min="rearrangement" type="IDENT" id="C5">immunoglobulin rearrangement</coref>.</sentence>
+<sentence id="S3">Most of <coref ref="C3" min="cells" type="IDENT" id="C6">these cells</coref> have rearranged <coref ref="C6" type="PRON" id="C7">their</coref> heavy-chain locus but not <coref ref="C6" type="PRON" id="C8">their</coref> light chain genes, suggesting that <coref ref="C1" min="protein" type="IDENT" id="C9">an active v-abl protein</coref> interferes with this differentiation step.</sentence>
+<sentence id="S4">To test this hypothesis, light-chain gene structure was examined in pre-B cells transformed by temperature-sensitive mutants of <coref ref="C4" min="virus" type="IDENT" id="C10">the Abelson virus</coref> and in <coref id="C11">derivatives</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> survive at the nonpermissive temperature because <coref ref="C11" type="PRON" id="C13">they</coref> express a human BCL-2 gene.</sentence>
+<sentence id="S5">Our studies reveal that <coref min="inactivation" id="C14">inactivation of the v-abl protein tyrosine kinase</coref> triggers high-frequency rearrangement of kappa and lambda light-chain genes.</sentence>
+<sentence id="S6">These events are accompanied by marked increases in the expression of RAG-1 and RAG-2 RNAs.</sentence>
+<sentence id="S7">These increases occur in the absence of protein synthesis but are dependent on <coref ref="C14" min="inactivation" type="IDENT" id="C15">inactivation of <coref ref="C9" min="kinase" type="IDENT" id="C16">the v-abl protein tyrosine kinase</coref></coref>.</sentence>
+<sentence id="S8">As documented in the accompanying paper (Klug et al., this issue), <coref ref="C9" min="protein" type="IDENT" id="C17">an active v-abl protein</coref> also suppresses the activity of NF-kappa B/rel and expression controlled by the kappa intron enhancer.</sentence>
+<sentence id="S9">Together these data demonstrate that <coref ref="C16" min="protein" type="IDENT" id="C18">the v-abl protein</coref> specifically interferes with <coref ref="C2" min="rearrangement" type="IDENT" id="C19">light-chain gene rearrangement</coref> by suppressing at least two pathways essential for this stage of B-cell differentiation and suggest that tyrosine phosphorylation is important in regulating RAG gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

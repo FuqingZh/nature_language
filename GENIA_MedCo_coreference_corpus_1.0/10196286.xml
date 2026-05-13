@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10196286">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10196286</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of <coref id="C1">cellular tumor necrosis factor receptor-associated factors</coref> in NF-kappaB activation and lymphocyte transformation by herpesvirus Saimiri STP.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The STP oncoproteins of the herpesvirus saimiri (HVS) subgroup A strain 11 and subgroup C strain 488 are now found to be stably associated with tumor necrosis factor receptor-associated factor (TRAF) 1, 2, or 3.</sentence>
+<sentence id="S3"><coref min="analyses" id="C2">Mutational analyses</coref> identified residues of PXQXT/S in STP-A11 as critical for <coref min="association" id="C3">TRAF association</coref>.</sentence>
+<sentence id="S4">In addition, a somewhat divergent region of <coref id="C4">STP-C488</coref> is critical for <coref ref="C3" min="association" type="IDENT" id="C5">TRAF association</coref>.</sentence>
+<sentence id="S5"><coref ref="C2" min="analysis" type="IDENT" id="C6">Mutational analysis</coref> also revealed that <coref ref="C4" type="IDENT" id="C7">STP-C488</coref> induced <coref min="activation" id="C8">NF-kappaB activation</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> was correlated with <coref ref="C7" type="PRON" id="C10">its</coref> ability to associate with <coref ref="C1" type="IDENT" id="C11">TRAFs</coref>.</sentence>
+<sentence id="S6">The HVS STP-C488 P10--&gt;R mutant was deficient in human T-lymphocyte transformation to interleukin-2-independent growth but showed wild-type phenotype for marmoset T-lymphocyte transformation in vitro and in vivo.</sentence>
+<sentence id="S7">The STP-C488 P10--&gt;R mutant was also defective in Rat-1 fibroblast transformation, and fibroblast cell transformation was blocked by a TRAF2 dominant-negative mutant.</sentence>
+<sentence id="S8">These data implicate TRAFs in STP-C488-mediated transformation of <coref id="C12">human lymphocytes and rodent fibroblasts</coref>.</sentence>
+<sentence id="S9">Other factors are implicated in immortalization of common marmoset T lymphocytes and may also be critical in the transformation of <coref ref="C12" type="IDENT" id="C13">human lymphocytes and rodent fibroblasts</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

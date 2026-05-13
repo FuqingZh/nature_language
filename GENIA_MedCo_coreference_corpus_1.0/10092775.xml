@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092775">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10092775</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Evidence for distinct intracellular signaling pathways in CD34+ progenitor to dendritic cell differentiation from a human cell line model.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="signals" id="C1">Intracellular signals</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> mediate differentiation of pluripotent hemopoietic progenitors to dendritic cells (DC) are largely undefined.</sentence>
+<sentence id="S3">We have previously shown that protein kinase C (PKC) activation (with phorbol ester (PMA) alone) specifically induces differentiation of primary human CD34+ hemopoietic progenitor cells (HPC) to mature DC.</sentence>
+<sentence id="S4">We now find that cytokine-driven (granulocyte-macrophage CSF and TNF-alpha) CD34+ HPC--&gt;DC differentiation is preferentially blocked by inhibitors of PKC activation.</sentence>
+<sentence id="S5">To further identify intracellular signals and downstream events important in <coref id="C3">CD34+ HPC--&gt;DC differentiation</coref> we have characterized a human leukemic cell line model of this process.</sentence>
+<sentence id="S6"><coref min="cell line" id="C4">The CD34+ myelomonocytic cell line KG1</coref> differentiates into dendritic-like cells in response to granulocyte-macrophage CSF plus TNF-alpha, or PMA (with or without the calcium ionophore ionomycin, or TNF-alpha), with different stimuli mediating different aspects of the process.</sentence>
+<sentence id="S7">Phenotypic DC characteristics of KG1 dendritic-like cells include morphology (loosely adherent cells with long neurite processes), MHC I+/MHC IIbright/CD83+/CD86+/CD14- surface Ag expression, and RelB and DC-CK1 gene expression.</sentence>
+<sentence id="S8">Functional DC characteristics include fluid phase macromolecule uptake (FITC-dextran) and activation of resting T cells.</sentence>
+<sentence id="S9">Comparison of <coref ref="C4" type="IDENT" id="C5">KG1</coref> to the PMA-unresponsive subline KG1a reveals differences in <coref id="C6">expression of TNF receptors 1 and 2; PKC isoforms alpha, beta I, beta II, and mu; and RelB</coref>, suggesting that <coref ref="C6" min="components/pathways" type="IDENT" id="C7">these components/pathways</coref> are important for <coref min="differentiation" id="C8">DC differentiation</coref>.</sentence>
+<sentence id="S10">Together, these findings demonstrate that cytokine or phorbol ester stimulation of <coref ref="C5" type="IDENT" id="C9">KG1</coref> is a model of <coref ref="C3" type="IDENT" id="C10">human CD34+ HPC to <coref ref="C8" min="differentiation" type="IDENT" id="C11">DC differentiation</coref></coref> and suggest that specific intracellular signaling pathways mediate specific events in DC lineage commitment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

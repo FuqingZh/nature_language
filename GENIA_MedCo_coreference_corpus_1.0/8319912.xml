@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8319912">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8319912</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="subunit" id="C1">The p65 subunit of <coref id="C2">NF-kappa B</coref></coref> regulates <coref id="C3">I kappa B</coref> by <coref min="mechanisms" id="C4">two distinct mechanisms</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="transcription factor" id="C5">Transcription factor NF-kappa B (p50/p65)</coref> is generally localized to <coref id="C6">the cytoplasm</coref> by <coref ref="C3" type="IDENT" id="C7"><coref ref="C5" type="PRON" id="C8">its</coref> inhibitor I kappa B</coref>.</sentence>
+<sentence id="S3">Overproduced I kappa B, free from <coref ref="C2" type="IDENT" id="C9">NF-kappa B</coref>, is rapidly degraded.</sentence>
+<sentence id="S4">Overexpression of <coref ref="C1" type="IDENT" id="C10">p65</coref> increases endogenous I kappa B protein in both carcinoma and lymphoid cells by <coref ref="C4" min="mechanisms" type="IDENT" id="C11">two mechanisms</coref>: <coref ref="C11" type="APPOS" id="C12">protein stabilization and increased transcription of I kappa B mRNA</coref>.</sentence>
+<sentence id="S5">In contrast, <coref id="C13">p65 delta</coref>, a naturally occurring splice variant, fails to markedly augment I kappa B protein levels.</sentence>
+<sentence id="S6">Both overexpressed p65 and coexpressed p50 are cytoplasmic, whereas <coref ref="C13" type="IDENT" id="C14">p65 delta</coref> is partly nuclear, indicating that the I kappa B induced by <coref ref="C10" type="IDENT" id="C15">p65</coref> can maintain <coref ref="C9" type="IDENT" id="C16">NF-kappa B</coref> in <coref ref="C6" type="IDENT" id="C17">the cytoplasm</coref>.</sentence>
+<sentence id="S7">Thus, <coref ref="C15" type="IDENT" id="C18">p65</coref> and <coref ref="C8" type="IDENT" id="C19">I kappa B</coref> are linked in an autoregulatory loop, ensuring that <coref ref="C16" type="IDENT" id="C20">NF-kappa B</coref> is held in <coref ref="C17" type="IDENT" id="C21">the cytoplasm</coref> until cells are specifically induced to translocate <coref ref="C20" type="PRON" id="C22">it</coref> to the nucleus.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

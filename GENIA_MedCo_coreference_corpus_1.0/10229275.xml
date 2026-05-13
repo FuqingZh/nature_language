@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10229275">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10229275</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="sulfate" id="C1">High molecular weight dextran sulfate</coref> increases the activity of <coref min="promoter" id="C2">NF-kappaB-regulated promoter</coref> in <coref min="macrophages" id="C3">monocyte-derived macrophages</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It is known that sulfated polysaccharides can mimic the action of common T-cell mitogens.</sentence>
+<sentence id="S3">To investigate the molecular basis of the mitogenic effect of <coref ref="C1" min="sulfate" type="IDENT" id="C4">high molecular weight dextran sulfate (HMDS)</coref>, <coref ref="C3" min="macrophages" type="IDENT" id="C5">monocyte-derived macrophages</coref> were transfected with recombinant plasmid containing <coref min="gene" id="C6">chloramphenicol acetyl transferase (CAT) reporter gene</coref> under the control of <coref min="promoter" id="C7">the HIV-1 long terminal repeat (LTR) promoter</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> is regulated by <coref id="C9">transcription factor NF-kappaB</coref>.</sentence>
+<sentence id="S4">We observed that <coref ref="C4" type="IDENT" id="C10">HMDS</coref>, similar to bacterial lipopolysaccharide (LPS), increases the expression of <coref ref="C6" min="gene" type="IDENT" id="C11">CAT reporter gene</coref> suggesting increased activity of <coref ref="C9" type="IDENT" id="C12">NF-kappaB</coref>.</sentence>
+<sentence id="S5">The activation of <coref ref="C12" type="IDENT" id="C13">NF-kappaB</coref> correlated with the increased expression of B7.1 molecules.</sentence>
+<sentence id="S6">It was postulated that <coref ref="C2" min="promoter" type="IDENT" id="C14">this NF-kappaB-regulated promoter</coref> might play a role in the activation of the accessory cells as well as the rate of replication of HIV-1 in <coref ref="C5" min="macrophages" type="IDENT" id="C15">monocyte-derived macrophages</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9442373">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9442373</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of NF-kappa B activity by I kappa B alpha and I kappa B beta stability.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="factor" id="C1">Transcription factor NF-kappa B</coref> must be released from cytoplasmic inhibitory molecules (I kappa Bs) in order to move to the nucleus and to activate <coref ref="C1" type="PRON" id="C2">its</coref> target genes.</sentence>
+<sentence id="S3">Little is known about the mechanisms regulating the maintenance of constitutive nuclear NF-kappa B in some cell-types and of sustained nuclear NF-kappa B activity after <coref id="C3">stimulation</coref>.</sentence>
+<sentence id="S4">Increased turnover has been implicated in the regulation of constitutive NF-kappa B activity in <coref min="cells" id="C4">mature B cells</coref>.</sentence>
+<sentence id="S5">We therefore compared the turnover of <coref id="C5"><coref min="alpha" id="C6">I kappa B alpha</coref> and <coref min="beta" id="C7">I kappa B beta</coref></coref> in <coref id="C8"><coref ref="C4" min="cells" type="IDENT" id="C9">mature B cells</coref> and <coref min="cells" id="C10">HeLa cells</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C5" min="proteins" type="IDENT" id="C11">Both proteins</coref> display a high turnover in <coref ref="C9" type="IDENT" id="C12">B cells</coref> although <coref ref="C7" min="beta" type="IDENT" id="C13">I kappa B beta</coref> is considerably more stable than <coref ref="C6" min="alpha" type="IDENT" id="C14">I kappa B alpha</coref>.</sentence>
+<sentence id="S7">The half-life of <coref ref="C5" min="inhibitors" type="IDENT" id="C15">both inhibitors</coref> is increased in <coref ref="C10" min="cells" type="IDENT" id="C16">HeLa cells</coref>.</sentence>
+<sentence id="S8">In contrast, all other NF-kappa B/I kappa B molecules tested are relatively stable in <coref ref="C8" min="cell-types" type="IDENT" id="C17">both cell-types</coref>.</sentence>
+<sentence id="S9">The elevated turnover of endogenous I kappa B alpha in Namalwa cells is inhibited by a proteasome inhibitor and thus seems to be driven by the same degradation machinery as the slower turnover in non-B cells.</sentence>
+<sentence id="S10">Furthermore, we investigated the processes involved in persistent activation of <coref ref="C1" type="IDENT" id="C18">NF-kappa B</coref>.</sentence>
+<sentence id="S11">TNF-alpha signaling leads to a rapid depletion of cellular I kappa B beta pools.</sentence>
+<sentence id="S12"><coref ref="C14" min="alpha" type="IDENT" id="C19">I kappa B alpha</coref> is efficiently resynthesized whereas <coref ref="C13" min="beta" type="IDENT" id="C20">I kappa B beta</coref> levels stay low for a prolonged time.</sentence>
+<sentence id="S13">NF-kappa B binding activity can be detected for several hours after <coref ref="C3" type="IDENT" id="C21">stimulation</coref>.</sentence>
+<sentence id="S14">We found that removal of the TNF-alpha containing medium causes a rapid decrease in <coref min="nf-kappa b" id="C22">nuclear NF-kappa B</coref>.</sentence>
+<sentence id="S15">A phosphoform of newly synthesized I kappa B alpha is visible when degradation by the proteasome is inhibited and new I kappa B alpha displays the same properties regarding phosphorylation and degradation in response to a second inducer.</sentence>
+<sentence id="S16">There is no significant difference in the turnover of pre- and post-inductive I kappa B alpha.</sentence>
+<sentence id="S17">These observations suggest that resynthesis of <coref ref="C19" min="alpha" type="IDENT" id="C23">I kappa B alpha</coref> and removal of the stimulus are obligatory steps for the inactivation of <coref ref="C22" min="nf-kappa b" type="IDENT" id="C24">nuclear NF kappa B</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9351829">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9351829</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Epstein-Barr virus latent membrane protein-1</coref> triggers <coref min="activity" id="C2">AP-1 activity</coref> via <coref min="cascade" id="C3">the c-Jun N-terminal kinase cascade</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">The Epstein-Barr virus latent membrane protein-1 (LMP-1)</coref> is <coref min="protein" id="C5">an integral membrane protein</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> transforms fibroblasts and is essential for EBV-mediated B-cell immortalization.</sentence>
+<sentence id="S3"><coref type="IDENT" id="C7">LMP-1</coref> has been shown to trigger <coref min="activity" id="C8">cellular NF-kappa B activity</coref> <coref ref="C8" type="RELAT" id="C9">which</coref>, however, cannot fully explain the oncogenic potential of <coref ref="C7" type="IDENT" id="C10">LMP-1</coref>.</sentence>
+<sentence id="S4">Here we show that <coref ref="C10" type="IDENT" id="C11">LMP-1</coref> induces <coref ref="C2" min="activity" type="IDENT" id="C12">the activity of <coref min="transcription factor" id="C13">the AP-1 transcription factor</coref></coref>, a dimer of Jun/Jun or Jun/Fos proteins.</sentence>
+<sentence id="S5"><coref ref="C11" type="IDENT" id="C14">LMP-1</coref> effects on <coref ref="C13" type="IDENT" id="C15">AP-1</coref> are mediated through activation of <coref ref="C3" min="cascade" type="IDENT" id="C16">the c-Jun N-terminal kinase (JNK) cascade</coref>, but not the extracellular signal-regulated kinase (Erk) pathway.</sentence>
+<sentence id="S6">Consequently, <coref ref="C14" type="IDENT" id="C17">LMP-1</coref> triggers <coref min="activity" id="C18">the activity of the c-Jun N-terminal transactivation domain</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> is known to be activated upon JNK-mediated phosphorylation.</sentence>
+<sentence id="S7">Deletion analysis indicates that the 55 C-terminal amino acids of <coref min="molecule" id="C20">the LMP-1 molecule</coref>, but not <coref ref="C20" type="PRON" id="C21">its</coref> TRAF interaction domain, are essential for AP-1 activation.</sentence>
+<sentence id="S8">JNK-mediated transcriptional activation of <coref ref="C15" type="IDENT" id="C22">AP-1</coref> is the direct output of LMP-1-triggered signaling, as shown by an inducible LMP-1 mutant.</sentence>
+<sentence id="S9">Using a tetracycline-regulated LMP-1 allele, we demonstrate that JNK is also an effector of <coref min="lmp-1" id="C23">non-cytotoxic LMP-1 signaling in B cells</coref>, <coref ref="C23" min="cells" type="APPOS" id="C24">the physiological target cells of EBV</coref>.</sentence>
+<sentence id="S10">In summary, our data reveal <coref id="C25">a novel effector of <coref ref="C17" type="IDENT" id="C26">LMP-1</coref></coref>, <coref ref="C25" min="pathway" type="APPOS" id="C27">the SEK/JNK/c-Jun/AP-1 pathway</coref>, <coref ref="C27" type="RELAT" id="C28">which</coref> contributes to our understanding of the immortalizing and transforming potential of <coref ref="C26" type="IDENT" id="C29">LMP-1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

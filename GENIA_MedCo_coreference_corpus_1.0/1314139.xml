@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1314139">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1314139</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcription factor activation and functional stimulation of <coref min="monocytes" id="C1">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of expression of genes encoding transcription factors: <coref id="C2">c-fos</coref> and <coref id="C3">c-jun</coref> and <coref min="formation" id="C4">formation of <coref id="C5">AP1 transcriptional complex</coref></coref> in <coref ref="C1" min="monocytes" type="IDENT" id="C6">human monocytes</coref> was investigated.</sentence>
+<sentence id="S3">It was found that lipopolysaccharide induced strongly both <coref ref="C2" type="IDENT" id="C7">c-fos</coref> and <coref ref="C3" type="IDENT" id="C8">c-jun</coref> expression as well as <coref ref="C4" min="formation" type="IDENT" id="C9"><coref ref="C5" type="OTHER" id="C10">AP1</coref> formation</coref>.</sentence>
+<sentence id="S4">Interferon gamma activated strongly <coref ref="C7" type="IDENT" id="C11">c-fos</coref> and weakly <coref ref="C8" type="IDENT" id="C12">c-jun</coref> and <coref ref="C10" type="IDENT" id="C13">AP1</coref>.</sentence>
+<sentence id="S5">Tumor necrosis factor induced slightly <coref ref="C11" type="IDENT" id="C14">c-fos</coref> and had almost no effect on <coref ref="C12" type="IDENT" id="C15">c-jun</coref> and <coref ref="C13" type="IDENT" id="C16">AP1</coref>.</sentence>
+<sentence id="S6">The data suggest that differences in functional responses elicited in <coref ref="C6" type="OTHER" id="C17">monocytes</coref> by <coref min="factors" id="C18">all three factors</coref> may be dependent on different routes on nuclear signalling employed by <coref ref="C18" type="IDENT" id="C19">the factors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

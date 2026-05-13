@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9129979">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9129979</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Preferential presentation of herpes simplex virus T-cell antigen by HLA DQA1*0501/DQB1*0201 in comparison to <coref id="C1">HLA DQA1*0201/DQB1*0201</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="locus" id="C2">The HLA DQA1 locus</coref> is polymorphic.</sentence>
+<sentence id="S3">Haplotypes containing <coref id="C3">HLA DQA1*0501</coref>, but not <coref id="C4">HLA DQA1*0201</coref>, together with HLA DQB1*0201 are associated with Grave's disease and celiac sprue.</sentence>
+<sentence id="S4">In this report, we demonstrate a functional correlate of DQA1 polymorphism.</sentence>
+<sentence id="S5">T cells infiltrating a herpes simplex virus (HSV) lesion from a HLA DQ 2,7 individual yielded a virus-specific CD4+ clone restricted by DQ2.</sentence>
+<sentence id="S6">Presentation of viral peptide and protein segregated with DQA1 allele, because cell lines bearing DQA1*0501/DQB1*0201 heterodimers presented antigen in proliferation and cytotoxicity assays much more efficiently than cell lines bearing <coref ref="C1" type="IDENT" id="C5">DQA1*0201/DQB1*0201</coref>.</sentence>
+<sentence id="S7">Binding of viral peptide to cell lines bearing <coref ref="C4" type="IDENT" id="C6">DQA1*0201</coref>, in comparison to <coref ref="C3" type="IDENT" id="C7">DQA1*0501</coref>, was only moderately reduced and may not explain this effect.</sentence>
+<sentence id="S8">Truncation and substitution analyses of peptide binding and T-cell activation were performed to determine which viral peptide residues contacting TCR might therefore be presented in an altered conformation by <coref ref="C5" type="IDENT" id="C8">DQA1*0201/DQB1*0201</coref>.</sentence>
+<sentence id="S9">Residues 432, 435, 437, 438, and 440 (position P1, P4, P6, P7, and P9) contributed to DQ2 binding, whereas residues 431, 433, 434, and 436 (positions P 1, P2, P3, and P5) contributed to TCR contact.</sentence>
+<sentence id="S10">Differential presentation of peptide by HLA DQ2 heterodimers varying at <coref ref="C2" min="locus" type="IDENT" id="C9">the DQA1 locus</coref> may have relevance to host defense and the pathogenesis of HLA DQ2-associated autoimmune diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

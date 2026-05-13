@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8613707">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8613707</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional basis for hyporesponsiveness of the human inducible nitric oxide synthase gene to lipopolysaccharide/interferon-gamma.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The work reported here resolves, at the level of gene regulation, <coref min="controversy" id="C1">the controversy as to whether or not human monocytes/macrophages can produce <coref id="C2">nitric oxide (NO)</coref> when stimulated with <coref id="C3">lipopolysaccharide (LPS)</coref>, with or without co-stimulation by <coref id="C4">interferon-gamma (IFN-gamma)</coref></coref>.</sentence>
+<sentence id="S3">Studies included structural comparison of the promoters for human and mouse inducible NO synthase (iNOS) genes, transfection and assay of human and mouse iNOS promoter regions in response to <coref ref="C3" type="IDENT" id="C5"><coref id="C6">LPS</coref> +/- <coref ref="C4" type="IDENT" id="C7">IFN-gamma</coref></coref>, and electrophoretic mobility shift assays of kappa B response elements.</sentence>
+<sentence id="S4"><coref min="explanations" id="C8">Two explanations for hyporesponsiveness of the human iNOS promoter to <coref ref="C5" type="IDENT" id="C9"><coref ref="C6" type="IDENT" id="C10">LPS</coref> +/- <coref ref="C7" type="IDENT" id="C11">IFN-gamma</coref></coref></coref> were found: <coref ref="C8" min="substitutions" type="PART-WHOLE" id="C12">(1) multiple inactivating nucleotide substitutions in the human counterpart of <coref id="C13">the enhancer element</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> has been shown to regulate LPS/IFN-gamma induced expression of the mouse iNOS gene;</coref> and <coref ref="C8" min="absence" type="PART-WHOLE" id="C15">(2) and absence of one or more nuclear factors in <coref id="C16">human macrophages (e.g., an LPS-inducible nuclear factor-kappa B/Rel complex)</coref>, <coref ref="C16" type="RELAT" id="C17">that</coref> is (are) required for maximal expression of the gene</coref>.</sentence>
+<sentence id="S5">The importance of resolution of <coref ref="C1" type="IDENT" id="C18">this controversy</coref> is that future research in this area should be directed toward the understanding of <coref min="mechanisms" id="C19">alternative mechanisms</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> can result in the successful production of <coref ref="C2" type="IDENT" id="C21">NO</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

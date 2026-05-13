@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9846482">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9846482</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of PAK activation and the T cell cytoskeleton by <coref min="protein" id="C1">the linker protein SLP-76</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Tyrosine phosphorylation of <coref min="proteins" id="C2">linker proteins</coref> enables <coref min="kinases" id="C3">the T cell antigen receptor (TCR)-associated protein tyrosine kinases</coref> to phosphorylate and regulate <coref min="molecules" id="C4">effector molecules</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> generate second messengers.</sentence>
+<sentence id="S3">We demonstrate here that <coref ref="C1" min="protein" type="IDENT" id="C6">the SLP-76 linker protein</coref> interacts with both <coref id="C7">nck</coref>, <coref ref="C7" min="protein" type="APPOS" id="C8">an adaptor protein</coref>, and <coref id="C9">Vav</coref>, <coref ref="C9" min="factor" type="APPOS" id="C10">a guanine nucleotide exchange factor for Rho-family GTPases</coref>.</sentence>
+<sentence id="S4">The assembly of <coref min="complex" id="C11">this tri-molecular complex</coref> permits the activated Rho-family GTPases to regulate <coref min="effectors" id="C12">target effectors</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> interact through <coref ref="C7" type="IDENT" id="C14">nck</coref>.</sentence>
+<sentence id="S5">In turn, assembly of <coref ref="C11" min="complex" type="IDENT" id="C15">this complex</coref> mediates the enzymatic activation of the p21-activated protein kinase 1 and facilitates actin polymerization.</sentence>
+<sentence id="S6">Hence, phosphorylation of <coref ref="C2" min="proteins" type="IDENT" id="C16">linker proteins</coref> not only bridges <coref ref="C3" type="IDENT" id="C17">the TCR-associated PTK</coref>, <coref ref="C17" type="APPOS" id="C18">ZAP-70</coref>, with downstream effector proteins, but also provides a scaffold to integrate distinct signaling complexes to regulate T cell function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10449442">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10449442</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C25">Estrogen</coref> decreases <coref min="expression" id="C8">TNF gene expression</coref> by blocking <coref min="activity" id="C31">JNK activity</coref> and the resulting production of <coref id="C11">c-Jun and JunD</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Central to the bone-sparing effect of <coref ref="C25" type="IDENT" id="C1">estrogen (E(2))</coref> is <coref ref="C1" type="PRON" id="C26">its</coref> ability to block the monocytic production of <coref min="tnf" id="C3">the osteoclastogenic cytokine TNF-alpha (TNF)</coref>.</sentence>
+<sentence id="S3">However, <coref id="C27">the mechanism</coref> by <coref ref="C27" type="RELAT" id="C28">which</coref> <coref ref="C1" type="IDENT" id="C2">E(2)</coref> downregulates TNF production is presently unknown.</sentence>
+<sentence id="S4">Transient transfection studies in HeLa cells, an <coref id="C29">E(2) receptor-</coref>negative line, suggest that <coref ref="C2" type="IDENT" id="C7">E(2)</coref> inhibits <coref ref="C8" min="expression" type="IDENT" id="C9">TNF gene expression</coref> through an effect mediated by estrogen receptor beta (ERbeta).</sentence>
+<sentence id="S5">We also report that in RAW 264.7 cells, an <coref ref="C29" type="IDENT" id="C17">E(2) receptor-</coref>positive murine monocytic line, <coref ref="C7" type="IDENT" id="C16">E(2)</coref> downregulates cytokine-induced TNF gene expression by decreasing <coref ref="C31" min="activity" type="IDENT" id="C30">the activity of the Jun NH(2)-terminal kinase (JNK)</coref>.</sentence>
+<sentence id="S6">The resulting diminished phosphorylation of <coref ref="C11" type="IDENT" id="C12">c-Jun and JunD</coref> at <coref ref="C12" type="PRON" id="C32">their</coref> NH(2)-termini decreases the ability of <coref ref="C12" min="proteins" type="IDENT" id="C33">these nuclear proteins</coref> to autostimulate the expression of the c-Jun and JunD genes, thus leading to lower production of <coref ref="C12" type="IDENT" id="C15">c-Jun and JunD</coref>.</sentence>
+<sentence id="S7">The consequent decrease in the nuclear levels of <coref ref="C15" type="IDENT" id="C20">c-Jun and JunD</coref> leads to diminished binding of c-Jun/c-Fos and JunD/c-Fos heterodimers to the AP-1 consensus sequence in the TNF promoter and, thus, to decreased transactivation of the TNF gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

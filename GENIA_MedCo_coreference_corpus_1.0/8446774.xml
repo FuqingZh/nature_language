@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8446774">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8446774</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref min="protein" id="C1">the Tat protein</coref> of <coref id="C2">HIV1</coref> in <coref min="U937 cells" id="C3">human promonocytic U937 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Numerous studies have shown that, upon <coref ref="C2" type="IDENT" id="C4">HIV1</coref> infection, <coref ref="C3" min="U937 cells" type="IDENT" id="C5">human promonocytic U937 cells</coref> were induced to differentiate, as indicated, for example, by increased expression of adhesion molecules.</sentence>
+<sentence id="S3"><coref ref="C1" min="one" type="IDENT" id="C6">One of the viral proteins involved in this process</coref> might be <coref ref="C6" min="protein" type="IDENT" id="C7">the Tat protein</coref>.</sentence>
+<sentence id="S4">Indeed, <coref ref="C7" min="protein" type="IDENT" id="C8">this viral protein</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> is essential for productive infection, has also been shown to display growth-stimulating properties and immunomodulatory activities.</sentence>
+<sentence id="S5">In order to apprehend the role of <coref min="gene" id="C10">the <coref ref="C4" type="IDENT" id="C11">HIV1</coref> tat gene</coref> in inducing <coref min="differentiation" id="C12">the differentiation of <coref ref="C5" min="U937 cells" type="OTHER" id="C13">HIV1-infected U937 cells</coref></coref>, we have successfully introduced <coref ref="C10" min="gene" type="IDENT" id="C14">this gene</coref> into <coref ref="C13" type="OTHER" id="C15">U937 cells</coref> by infecting <coref ref="C15" type="PRON" id="C16">them</coref> with retroviral particles transducing tat.</sentence>
+<sentence id="S6">The effect of <coref ref="C7" min="protein" type="IDENT" id="C17">the Tat protein</coref> constitutively expressed by <coref ref="C15" min="cells" type="IDENT" id="C18">these cells</coref> upon <coref ref="C12" min="differentiation" type="IDENT" id="C19"><coref ref="C18" type="PRON" id="C20">their</coref> differentiation</coref> was then evaluated by looking for the expression of <coref min="proto-oncogenes" id="C21">the c-fos and of the c-fms proto-oncogenes</coref> <coref ref="C21" type="RELAT" id="C22">which</coref> are linked to the differentiation of myelomonoblastic cells.</sentence>
+<sentence id="S7">Northern blot analysis revealed in <coref ref="C18" min="cells" type="IDENT" id="C23">these cells</coref>, <coref min="increase" id="C24">an increase in the transcription of <coref ref="C21" min="proto-oncogens" type="IDENT" id="C25">these two proto-oncogenes</coref></coref>, and <coref ref="C24" min="increase" type="IDENT" id="C26">this increase</coref> was amplified after treatment with phorbol myristate acetate.</sentence>
+<sentence id="S8">No <coref ref="C26" min="increase" type="IDENT" id="C27">such increase</coref> was observed in control U937 cells.</sentence>
+<sentence id="S9">These results indicate that, among <coref ref="C11" type="IDENT" id="C28">HIV1</coref> gene products, <coref ref="C17" min="protein" type="IDENT" id="C29">the Tat protein</coref> appears to trigger <coref ref="C19" min="differentiation" type="OTHER" id="C30">monocytic differentiation</coref>, and suggests that <coref ref="C29" min="protein" type="IDENT" id="C31">this viral protein</coref> directs progenitors of the monocyte/macrophage lineage towards <coref min="stage" id="C32">a differentiation stage</coref> in <coref ref="C32" type="RELAT" id="C33">which</coref> production of viral antigens and virions might be more efficient.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032265">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032265</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional regulation of <coref min="gene" id="C1">the ferritin heavy-chain gene</coref>: the activity of <coref id="C2">the CCAAT binding factor NF-Y</coref> is modulated in <coref min="cells" id="C3">heme-treated Friend leukemia cells</coref> and during <coref min="differentiation" id="C4">monocyte-to-macrophage differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The ferritin H-chain gene promoter regulation was analyzed in <coref ref="C3" min="cells" type="IDENT" id="C5">heme-treated Friend leukemia cells (FLCs)</coref> and during <coref ref="C4" min="differentiation" type="IDENT" id="C6">monocyte-to-macrophage differentiation</coref>.</sentence>
+<sentence id="S3">In the majority of cell lines studied, the regulation of ferritin expression was exerted mostly at the translational level.</sentence>
+<sentence id="S4">However, in <coref min="cells" id="C7">differentiating erythroid cells</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> must incorporate high levels of iron to sustain hemoglobin synthesis, and in <coref id="C9">macrophages</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> are involved in iron storage, transcriptional regulation seemed to be a relevant mechanism.</sentence>
+<sentence id="S5">We show here that <coref min="region" id="C11"><coref min="region" id="C12">the minimum region of the ferritin H-gene promoter</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> is able to confer transcriptional regulation by <coref id="C14">heme</coref> in FLCs to a reporter gene</coref> is 77 nucleotides upstream of the TATA box.</sentence>
+<sentence id="S6">This cis element binds <coref min="complex" id="C15">a protein complex</coref> referred to as <coref ref="C15" type="IDENT" id="C16">HRF (heme-responsive factor)</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> is greatly enhanced both in <coref ref="C5" min="flcs" type="IDENT" id="C18">heme-treated FLCs</coref> and during <coref ref="C6" min="differentiation" type="IDENT" id="C19">monocyte-to-macrophage differentiation</coref>.</sentence>
+<sentence id="S7">The CCAAT element present in reverse orientation in <coref ref="C11" min="region" type="IDENT" id="C20">this promoter region of <coref ref="C1" min="gene" type="IDENT" id="C21">the ferritin H-chain gene</coref></coref> is necessary for binding and for gene activity, since a single point mutation is able to abolish the binding of <coref ref="C16" type="IDENT" id="C22">HRF</coref> and the transcriptional activity in transfected cells.</sentence>
+<sentence id="S8">By competition experiments and supershift assays, we identified the induced HRF as containing at least <coref ref="C2" type="IDENT" id="C23">the ubiquitous transcription factor NF-Y</coref>.</sentence>
+<sentence id="S9"><coref ref="C23" type="IDENT" id="C24">NF-Y</coref> is formed by <coref id="C25">three subunits</coref>, <coref ref="C25" type="APPOS" id="C26">A, B, and C</coref>, <coref ref="C25" min="all" type="IDENT" id="C27">all of <coref ref="C25" type="RELAT" id="C28">which</coref></coref> are necessary for DNA binding.</sentence>
+<sentence id="S10">Cotransfection with a transdominant negative mutant of <coref min="subunit" id="C29">the NF-YA subunit</coref> abolishes <coref min="activation" id="C30">the transcriptional activation by <coref ref="C14" type="IDENT" id="C31">heme</coref></coref>, indicating that <coref ref="C24" type="IDENT" id="C32">NF-Y</coref> plays an essential role in <coref ref="C30" min="activation" type="IDENT" id="C33">this activation</coref>.</sentence>
+<sentence id="S11">We have also observed a differential expression of <coref ref="C29" min="subunit" type="IDENT" id="C34">the NF-YA subunit</coref> in heme-treated and control FLCs and during <coref ref="C19" min="differentiation" type="IDENT" id="C35">monocyte-to-macrophage differentiation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

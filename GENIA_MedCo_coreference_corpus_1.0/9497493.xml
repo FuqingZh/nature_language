@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9497493">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9497493</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Endothelial production of <coref id="C1">MCP-1</coref>: modulation by <coref id="C2">heparin</coref> and consequences for mononuclear cell activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">Heparin</coref> is <coref min="glycosaminoglycan" id="C4"><coref min="glycosaminoglycan" id="C5">a polyanionic glycosaminoglycan (GAG)</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> can bind with high affinity to a range of cytokines including <coref id="C7">interferon-gamma (IFN-gamma)</coref> and members of the chemokine superfamily</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="gag" type="IDENT" id="C8">This GAG</coref> also possesses immunomodulatory activity in vivo and can antagonize the capacity of <coref ref="C7" type="IDENT" id="C9">IFN-gamma</coref> to induce class II MHC antigen expression, and to up-regulate intercellular adhesion molecule-1, by <coref min="cells" id="C10">cultured endothelial cells</coref>.</sentence>
+<sentence id="S4">Previous studies have shown that <coref min="binding" id="C11">binding to cell-surface heparan sulphate</coref> is essential for optimal activity of <coref ref="C9" type="IDENT" id="C12">IFN-gamma</coref> and that <coref ref="C3" min="heparin" type="IDENT" id="C13">free heparin</coref> competitively inhibits <coref ref="C11" min="process" type="IDENT" id="C14">this sequestration process</coref>.</sentence>
+<sentence id="S5">The present study was performed to increase our understanding of the immunosuppressive activity of <coref ref="C13" type="IDENT" id="C15">heparin</coref> by investigation of potential antagonism of the production and function of <coref ref="C1" min="peptide-1" type="IDENT" id="C16">monocyte chemotactic peptide-1 (MCP-1)</coref>, <coref ref="C16" min="chemokine" type="APPOS" id="C17">a chemokine important for mononuclear leucocyte recruitment across vascular endothelium</coref>.</sentence>
+<sentence id="S6">It was found that mixture of <coref ref="C15" type="IDENT" id="C18">heparin</coref> with <coref ref="C12" type="IDENT" id="C19">IFN-gamma</coref> inhibited up-regulation of the signal transducer and activator of transcription protein, STAT-1 produced normally by treatment of endothelial cells with <coref ref="C19" type="IDENT" id="C20">IFN-gamma</coref>.</sentence>
+<sentence id="S7"><coref min="inhibition" id="C21">An inhibition of <coref min="production" id="C22">MCP-1 production</coref></coref> was observed <coref ref="C21" type="RELAT" id="C23">that</coref> was specifically caused by mixture of <coref ref="C20" type="IDENT" id="C24">IFN-gamma</coref> with <coref min="gags" id="C25">heparin-like, and therefore cytokine-binding, GAGs</coref>.</sentence>
+<sentence id="S8">It was also shown that mixture of <coref ref="C25" min="gags" type="IDENT" id="C26">heparin-like GAGs</coref> with <coref ref="C16" type="IDENT" id="C27">MCP-1</coref> inhibited <coref min="phosphorylation" id="C28">the rapid tyrosine phosphorylation of phosphatidylinositol 3-kinase</coref> <coref ref="C28" type="RELAT" id="C29">which</coref> is normally produced by treatment of mononuclear leucocytes with <coref ref="C27" min="chemokine" type="IDENT" id="C30">this chemokine</coref>.</sentence>
+<sentence id="S9">Blockade of this intracellular signalling event was associated with a reduction in the normal transendothelial migration response towards <coref ref="C30" type="IDENT" id="C31">MCP-1</coref>.</sentence>
+<sentence id="S10">Results from this study indicate that <coref ref="C26" min="gags" type="IDENT" id="C32">soluble, heparin-like GAGs</coref> can block IFN-gamma-dependent up-regulation of <coref ref="C22" min="production" type="IDENT" id="C33">MCP-1 production</coref> by <coref ref="C10" min="cells" type="IDENT" id="C34">cultured endothelial cells</coref>, and can also antagonize the leucocyte-activating and migration-promoting properties of <coref ref="C31" min="mcp-1" type="IDENT" id="C35">pre-existing MCP-1</coref>.</sentence>
+<sentence id="S11">These activities may contribute to the immunomodulatory properties of <coref ref="C18" type="IDENT" id="C36">heparin</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

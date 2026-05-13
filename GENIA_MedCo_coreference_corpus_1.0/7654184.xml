@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7654184">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7654184</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Relationship between <coref min="phosphorylation" id="C1">Rap1 protein phosphorylation</coref> and <coref min="rebulation" id="C2">regulation of <coref id="C3">Ca2+ transport</coref></coref> in platelets: a new approach.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although <coref min="interrelationship" id="C4">the interrelationship between the two messengers Ca2+ and cyclic AMP in platelet function</coref> is well documented, <coref ref="C4" type="PRON" id="C5">its</coref> mechanism of action still remains to be established.</sentence>
+<sentence id="S3">We investigated here the question of the regulation of platelet Ca(2+)-ATPases by cyclic AMP through <coref ref="C1" min="phosphorylation" type="IDENT" id="C6">the phosphorylation of <coref min="protein" id="C7">the Rap1 protein</coref></coref> using a pathological model.</sentence>
+<sentence id="S4">We first found experimental conditions where <coref ref="C3" type="IDENT" id="C8">Ca(2+)-transport</coref> by platelet membrane vesicles appeared to be dependent on <coref ref="C6" min="phosphorylation" type="IDENT" id="C9">the phosphorylation of <coref ref="C7" min="protein" type="IDENT" id="C10">the Rap1 protein</coref></coref>.</sentence>
+<sentence id="S5">Then, we studied <coref min="platelets" id="C11">platelets of <coref min="patients" id="C12">patients with congestive heart failure</coref></coref> for <coref ref="C11" type="PRON" id="C13">their</coref> expression of the potential 97 kDa Ca(2+)-ATPase target of regulation through <coref ref="C10" min="protein" type="IDENT" id="C14">the Rap1 protein</coref> as well as <coref ref="C9" min="phosphorylation" type="IDENT" id="C15">the phosphorylation of <coref ref="C14" min="protein" type="IDENT" id="C16">the Rap1 protein</coref></coref> using <coref id="C17">the catalytic subunit of the cyclic AMP-dependent protein kinase (C. Sub.)</coref>.</sentence>
+<sentence id="S6">In the first patients studied, we found no significant modification in the expression of the 97 kDa Ca(2+)-ATPase by Western blotting using <coref min="antibody" id="C18">the PL/IM 430 monoclonal antibody</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> specifically recognized this isoform.</sentence>
+<sentence id="S7">In contrast, <coref ref="C16" min="protein" type="IDENT" id="C20">the Rap1 protein</coref> was differentially phosphorylated when using 15 micrograms/ml of <coref ref="C17" type="IDENT" id="C21">the C. Sub</coref>.</sentence>
+<sentence id="S8">These results allowed us to use <coref ref="C11" min="platelets" type="IDENT" id="C22">these pathological platelets</coref> to study the relationship between <coref min="expression" id="C23">the expression of <coref ref="C20" min="protein" type="IDENT" id="C24">Rap1 protein</coref></coref> and <coref ref="C2" min="regulation" type="IDENT" id="C25">the regulation of <coref ref="C8" type="IDENT" id="C26">Ca2+ transport</coref></coref> by selecting a patient with severe heart failure.</sentence>
+<sentence id="S9">We could show a decrease in <coref ref="C23" type="IDENT" id="C27">the expression</coref> as well as in <coref ref="C15" min="phosphorylation" type="IDENT" id="C28">the phosphorylation of <coref ref="C24" min="protein" type="IDENT" id="C29">Rap1 protein</coref></coref> and demonstrate a lower effect of <coref ref="C21" type="IDENT" id="C30">C. Sub</coref>. on <coref ref="C26" type="IDENT" id="C31">Ca2+ transport</coref>.</sentence>
+<sentence id="S10">Finally, by studying a further series of patients, we could confirm that <coref min="decrease" id="C32">the decrease in <coref ref="C23" min="expression" type="IDENT" id="C33">Rap1 protein expression</coref> in heart failure</coref>, whatever <coref ref="C32" type="PRON" id="C34">its</coref> extent, was variable, and could strictly correlate <coref ref="C33" min="expression" type="IDENT" id="C35">the expression of <coref ref="C29" min="protein" type="IDENT" id="C36">Rap1 protein</coref></coref> with the stimulatory effect of <coref ref="C30" type="IDENT" id="C37">C. Sub</coref>. on <coref ref="C31" type="IDENT" id="C38">Ca2+ transport</coref>.</sentence>
+<sentence id="S11">Besides the evidence for regulation of <coref ref="C35" min="expression" type="IDENT" id="C39">the expression of <coref ref="C36" min="protein" type="IDENT" id="C40">the Rap1 protein</coref></coref> in <coref ref="C11" min="platelets" type="IDENT" id="C41">platelets from <coref ref="C12" min="patients" type="IDENT" id="C42">patients with heart failure</coref></coref>, these findings constitute a new approach in favour of <coref ref="C25" min="regulation" type="IDENT" id="C43">the regulation of <coref ref="C38" min="ca2+ transport" type="IDENT" id="C44">platelet Ca2+ transport</coref></coref> through <coref ref="C28" min="phosphorylation" type="IDENT" id="C45">the phosphorylation of <coref ref="C40" min="protein" type="IDENT" id="C46">the Rap1 protein</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

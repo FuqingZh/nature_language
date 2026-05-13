@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7522548">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7522548</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Antioxidants</coref> inhibit <coref id="C2">monocyte adhesion</coref> by suppressing <coref id="C3">nuclear factor-kappa B mobilization</coref> and <coref id="C4">induction of vascular cell adhesion molecule-1</coref> in <coref id="C5">endothelial cells</coref> stimulated to generate radicals.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cell adhesion to <coref ref="C5" min="cells" type="IDENT" id="C6">endothelial cells</coref> stimulated by <coref id="C7">tumor necrosis factor-alpha (TNF)</coref> is due to induction of surface receptors, such as <coref id="C8">vascular cell adhesion molecule-1 (VCAM-1)</coref>.</sentence>
+<sentence id="S3"><coref id="C9">The antioxidant pyrrolidine dithiocarbamate (PDTC)</coref> specifically inhibits activation of <coref id="C10">nuclear factor-kappa B (NF-kappa B)</coref>.</sentence>
+<sentence id="S4">Since kappa B motifs are present in <coref ref="C8" type="IDENT" id="C11">VCAM-1</coref> and intercellular adhesion molecule-1 (ICAM-1) promoters, we used <coref ref="C9" type="IDENT" id="C12">PDTC</coref> to study the regulatory mechanisms of VCAM-1 and ICAM-1 induction and subsequent <coref ref="C2" min="adhesion" type="IDENT" id="C13">monocyte adhesion</coref> in TNF-treated human umbilical vein endothelial cells (HUVECs).</sentence>
+<sentence id="S5"><coref ref="C12" type="IDENT" id="C14">PDTC</coref> or N-acetylcysteine dose dependently reduced TNF-induced VCAM-1 but not ICAM-1 surface protein (also in human umbilical arterial endothelial cells) and mRNA expression (by 70% at 100 mumol/L PDTC) in <coref id="C15">HUVECs</coref> as assessed by flow cytometry and polymerase chain reaction.</sentence>
+<sentence id="S6">Gel-shift analysis in <coref ref="C15" type="IDENT" id="C16">HUVECs</coref> demonstrated that <coref ref="C14" type="IDENT" id="C17">PDTC</coref> prevented <coref ref="C3" min="mobilization" type="IDENT" id="C18">NF-kappa B mobilization</coref> by <coref ref="C7" type="IDENT" id="C19">TNF</coref>, suggesting that only <coref ref="C4" min="induction" type="IDENT" id="C20">VCAM-1 induction</coref> was controlled by <coref ref="C10" type="IDENT" id="C21">NF-kappa B</coref>.</sentence>
+<sentence id="S7">Since <coref ref="C16" type="IDENT" id="C22">HUVECs</coref> released superoxide anions in response to <coref ref="C19" type="IDENT" id="C23">TNF</coref>, and H2O2 induces <coref ref="C11" type="IDENT" id="C24">VCAM-1</coref>, <coref ref="C17" type="IDENT" id="C25">PDTC</coref> may act as a radical scavenger.</sentence>
+<sentence id="S8">Although ICAM-1 induction was unaffected, inhibitors of NADPH oxidase (apocynin) or cytochrome P-450 (SKF525a) suppressed <coref ref="C20" min="induction" type="IDENT" id="C26">VCAM-1 induction</coref> by <coref ref="C23" type="IDENT" id="C27">TNF</coref>, revealing that several radical-generating systems are involved in <coref ref="C26" type="PRON" id="C28">its</coref> regulation.</sentence>
+<sentence id="S9"><coref ref="C25" type="IDENT" id="C29">PDTC</coref>, apocynin, or SKF525a decreased <coref id="C30">adhesion of monocytic U937 cells</coref> to TNF-treated HUVECs (by 75% at 100 mumol/L PDTC).</sentence>
+<sentence id="S10">Inhibition by anti-VCAM-1 monoclonal antibody 1G11 indicated that <coref ref="C30" min="adhesion" type="IDENT" id="C31">U937 adhesion</coref> was VCAM-1 dependent and suppression by <coref ref="C1" type="IDENT" id="C32">antioxidants</coref> was due to reduced VCAM-1 induction.</sentence>
+<sentence id="S11">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

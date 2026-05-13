@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1372388">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1372388</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="nuclear factor" id="C1">A lymphoid cell-specific nuclear factor</coref> containing c-Rel-like proteins preferentially interacts with <coref min="motifs" id="C2"><coref id="C3">interleukin-6</coref> kappa B-related motifs</coref> <coref ref="C2" type="RELAT" id="C4">whose</coref> activities are repressed in <coref min="cells" id="C5">lymphoid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">The proto-oncoprotein c-Rel</coref> is a member of <coref min="transcription factor family" id="C7">the <coref id="C8">nuclear factor kappa B</coref> transcription factor family</coref>, <coref ref="C7" type="RELAT" id="C9">which</coref> includes the <coref id="C10">p50</coref> and p65 subunits of <coref ref="C8" min="nuclear factor" type="IDENT" id="C11">nuclear factor kappa B</coref>.</sentence>
+<sentence id="S3">We show here that <coref id="C12"><coref ref="C6" type="IDENT" id="C13">c-Rel</coref> binds to kappa B sites as homodimers as well as heterodimers with <coref ref="C10" type="IDENT" id="C14">p50</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C12" type="IDENT" id="C15">These homodimers and heterodimers</coref> show distinct DNA-binding specificities and affinities for various kappa B motifs.</sentence>
+<sentence id="S5">In particular, <coref min="homodimer" id="C16"><coref ref="C13" type="IDENT" id="C17">the c-Rel</coref> homodimer</coref> has a high affinity for <coref ref="C3" type="IDENT" id="C18">interleukin-6 (IL-6)</coref> and beta interferon kappa B sites.</sentence>
+<sentence id="S6">In spite of <coref ref="C16" type="PRON" id="C19">its</coref> association with <coref ref="C14" type="IDENT" id="C20">p50</coref> in vitro, however, we found <coref ref="C1" min="nuclear factor" type="IDENT" id="C21">a lymphoid cell-specific nuclear factor</coref> in vivo <coref ref="C21" type="RELAT" id="C22">that</coref> contains <coref ref="C17" type="IDENT" id="C23">c-Rel</coref> but not p50 epitopes; <coref ref="C25" type="IDENT" id="C24">this factor</coref>, termed <coref min="binding factor II" id="C25"><coref ref="C18" type="IDENT" id="C26">IL-6</coref> kappa B binding factor II</coref>, appears to contain <coref ref="C16" min="homodimer" type="IDENT" id="C27"><coref ref="C23" type="IDENT" id="C28">the c-Rel</coref> homodimer</coref> and preferentially recognizes <coref ref="C2" min="kappa B motifs" type="IDENT" id="C29">several <coref ref="C26" type="IDENT" id="C30">IL-6</coref> kappa B-related kappa B motifs</coref>.</sentence>
+<sentence id="S7">Although it has been previously shown that <coref ref="C29" min="kappa B motif" type="IDENT" id="C31">the <coref ref="C30" type="IDENT" id="C32">IL-6</coref> kappa B motif</coref> functions as a potent IL-1/tumor necrosis factor-responsive element in nonlymphoid cells, <coref ref="C31" type="PRON" id="C33">its</coref> activity was found to be repressed in <coref ref="C5" min="cells" type="IDENT" id="C34">lymphoid cells</coref> such as a Jurkat T-cell line.</sentence>
+<sentence id="S8">We also present evidence that <coref ref="C25" min="binding factor II" type="IDENT" id="C35"><coref ref="C32" type="IDENT" id="C36">IL-6</coref> kappa B binding factor II</coref> functions as a repressor specific for <coref ref="C31" min="kappa B motifs" type="IDENT" id="C37"><coref ref="C36" type="IDENT" id="C38">IL-6</coref> kappa B-related kappa B motifs</coref> in <coref ref="C34" min="cells" type="IDENT" id="C39">lymphoid cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

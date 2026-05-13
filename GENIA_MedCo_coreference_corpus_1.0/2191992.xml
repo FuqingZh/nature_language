@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2191992">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2191992</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Steroid dose sparing</coref>: pharmacodynamic responses to single versus divided doses of <coref id="C2">methylprednisolone</coref> in man.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Inhibitory drug interactions affecting the metabolism of <coref ref="C2" type="IDENT" id="C3">methylprednisolone (MP)</coref> may produce either <coref ref="C1" min="sparing" type="IDENT" id="C4">steroid sparing</coref> or adverse effects partly by increasing the exposure time to the steroid.</sentence>
+<sentence id="S3">This phenomenon can be mimicked by administering <coref min="doses" id="C5"><coref ref="C3" type="IDENT" id="C6">MP</coref> in divided doses</coref>.</sentence>
+<sentence id="S4">Two types of responses were compared after <coref ref="C5" min="dose" type="IDENT" id="C7">a single MP dose (40 mg bolus) and <coref id="C8">a divided regimen (20 mg bolus and a 5 mg bolus 8 hours later)</coref></coref> in six healthy male volunteers.</sentence>
+<sentence id="S5">The suppression of basophils measured as whole blood histamine and plasma cortisol concentrations was assessed during 32 hours.</sentence>
+<sentence id="S6">The 37.5% reduction in dose produced a 23% overall decreased blood histamine response.</sentence>
+<sentence id="S7"><coref id="C9">A pharmacodynamic model</coref> for basophil cell distribution to and from an extravascular compartment describes the effects of <coref ref="C6" type="IDENT" id="C10">MP</coref> after <coref ref="C7" type="IDENT" id="C11">both regimens</coref>.</sentence>
+<sentence id="S8">A slower initial decline in blood histamine after <coref ref="C8" min="regimen" type="IDENT" id="C12">the divided regimen</coref> may be related to incomplete suppression of basophil cell return to blood.</sentence>
+<sentence id="S9">The 50% inhibitory concentrations of <coref ref="C10" type="IDENT" id="C13">MP</coref> of about 5 ng/ml were similar for <coref ref="C11" min="regimens" type="IDENT" id="C14">both regimens</coref>.</sentence>
+<sentence id="S10">The decline and return of cortisol concentrations were similar between MP treatments with suppression continuing for 24 hours.</sentence>
+<sentence id="S11">The 50% inhibitory concentrations of MP values for adrenal suppression were about 1 ng/ml.</sentence>
+<sentence id="S12"><coref ref="C9" type="IDENT" id="C15">Pharmacodynamic modeling</coref> is useful in quantitating corticosteroid responses and generally predicted <coref id="C16">the "dose-sparing" effects</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> were achieved by prolonging MP plasma concentrations.</sentence>
+<sentence id="S13">This study supports <coref id="C18">previous clinical observations</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> patients may require morning through evening exposure to <coref ref="C13" type="IDENT" id="C20">MP</coref> to optimize efficacy while adrenal suppression is being minimized.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

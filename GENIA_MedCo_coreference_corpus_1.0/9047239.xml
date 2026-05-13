@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9047239">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9047239</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="enhancer" id="C1">A T cell-specific enhancer in the interleukin-3 locus</coref> is activated cooperatively by Oct and NFAT elements within <coref min="site" id="C2">a DNase I-hypersensitive site</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Interleukin-3 (IL-3) is <coref id="C3">a cytokine</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> is expressed primarily in activated T cells.</sentence>
+<sentence id="S3">Here we identified <coref ref="C1" min="enhancer" type="IDENT" id="C5"><coref min="enhancer" id="C6">an inducible T cell-specific enhancer 14 kb upstream of <coref min="gene" id="C7">the IL-3 gene</coref></coref> <coref ref="C6" type="RELAT" id="C8">that</coref> responded to activation of T cell receptor signaling pathways</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" min="enhancer" type="IDENT" id="C9">The IL-3 enhancer</coref> spanned <coref ref="C2" min="site" type="IDENT" id="C10">an inducible cyclosporin A-sensitive DNase I-hypersensitive site found only in T cells</coref>.</sentence>
+<sentence id="S5"><coref min="elements" id="C11">Four NFAT-like elements</coref> exist within <coref ref="C9" type="IDENT" id="C12">the enhancer</coref>.</sentence>
+<sentence id="S6">The two most active NFAT-like elements were located at the center of <coref ref="C10" min="site" type="IDENT" id="C13">the DNase I-hypersensitive site</coref>.</sentence>
+<sentence id="S7">One of <coref ref="C11" min="elements" type="IDENT" id="C14">these NFAT-like elements</coref> encompassed <coref min="sites" id="C15">overlapping Oct- and NFATp/c-binding sites</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> functioned in a highly synergistic manner.</sentence>
+<sentence id="S8">We suggest that the T cell-specific expression of <coref ref="C7" min="gene" type="IDENT" id="C17">the IL-3 gene</coref> is partly controlled through <coref ref="C12" type="IDENT" id="C18">the enhancer</coref> by cooperation between Oct and NFAT family proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

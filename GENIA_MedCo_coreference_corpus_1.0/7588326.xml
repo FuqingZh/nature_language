@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7588326">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7588326</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Prolactin and interleukin-2 receptors</coref> in <coref min="lymphocytes" id="C2">T lymphocytes</coref> signal through <coref min="transcription factor" id="C3">a MGF-STAT5-like transcription factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="receptors" type="IDENT" id="C4">The cell surface receptors for <coref id="C5">PRL</coref> and <coref id="C6">interleukin-2 (IL-2)</coref></coref> are structurally distinct, but share regulatory tasks in <coref ref="C2" min="lymphocytes" type="IDENT" id="C7">T lymphocytes</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" type="PRON" id="C8">They</coref> can stimulate proliferation and activate transcription of over-lapping sets of genes of <coref ref="C7" min="cells" type="IDENT" id="C9">T cells</coref>.</sentence>
+<sentence id="S4">PRL and IL-2 receptor activation are both linked to the Jak/Stat (signal transducer and activator of transcription) pathway.</sentence>
+<sentence id="S5">We investigated the ability of <coref ref="C5" type="IDENT" id="C10">PRL</coref> and <coref ref="C6" type="IDENT" id="C11">IL-2</coref> to activate <coref min="proteins" id="C12">Stat proteins</coref> in different T cell lines.</sentence>
+<sentence id="S6">The DNA binding specificities, the reactivities toward Stat-specific antisera, and the mol wt of IL-2- and PRL-induced DNA-binding proteins in Nb2 and C196 T cell lines were investigated.</sentence>
+<sentence id="S7">A comparison with the Stat proteins induced by <coref id="C13">interferon-gamma, <coref ref="C10" type="IDENT" id="C14">PRL</coref>, and IL-6</coref> in T47D mammary tumor cells was made.</sentence>
+<sentence id="S8">We found that <coref ref="C13" min="parameters" type="IDENT" id="C15">these parameters</coref> were indistinguishable for one of the PRL- and IL-2-induced factors.</sentence>
+<sentence id="S9"><coref ref="C3" min="factor" type="IDENT" id="C16">A transcription factor closely related to mammary gland factor-Stat5</coref> is rapidly activated upon interaction of <coref id="C17">IL-2 and PRL</coref> with <coref ref="C4" min="receptors" type="IDENT" id="C18"><coref ref="C17" type="PRON" id="C19">their</coref> respective receptors</coref>.</sentence>
+<sentence id="S10">Activation of a second protein related to <coref id="C20">Stat1</coref> was also observed.</sentence>
+<sentence id="S11">Our results emphasize the role of <coref ref="C14" type="IDENT" id="C21">PRL</coref> as a regulator of the immune response and indicate that the Stat factors mammary gland factor-Stat5 and Stat1 play a role in the regulation of gene expression during T cell development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

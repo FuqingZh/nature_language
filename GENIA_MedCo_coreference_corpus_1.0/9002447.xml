@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9002447">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9002447</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Isolation of a B-cell-specific promoter for <coref min="class ii transactivator" id="C1">the human class II transactivator</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="transactivator" id="C2">The class II transactivator (CIITA)</coref> is essential for the expression of major histocompatibility complex (MHC) class II antigens.</sentence>
+<sentence id="S3">The tissular patterns of CIITA and MHC class II gene expression are tightly correlated: CIITA mRNA is highly expressed in B cells, and is induced by interferon gamma (IFN-gamma) in <coref min="lines" id="C3">macrophage and epithelial cell lines</coref>.</sentence>
+<sentence id="S4">We first isolated <coref min="cosmids" id="C4">two overlapping cosmids encoding <coref ref="C1" min="ciita" type="IDENT" id="C5">human CIITA</coref></coref> <coref ref="C4" type="RELAT" id="C6">which</coref>, when co-transfected, are able to restore MHC class II expression in a B-lymphoblastoid cell line (B-LCL) defective for <coref ref="C2" type="IDENT" id="C7">CIITA</coref>.</sentence>
+<sentence id="S5">Subsequently, a 1.8 kilobase (kb) fragment of <coref min="promoter" id="C8">the CIITA promoter</coref> was isolated and sequenced.</sentence>
+<sentence id="S6">A motif presenting a strong similarity to an initiator was detected, as well as putative binding sites for Sp1, GATA-2, LyF-1, ets-1, AP1, and MZF1 transcription factors, and two GAS motifs.</sentence>
+<sentence id="S7">When introduced in front of a luciferase reporter gene, <coref ref="C8" min="promoter" type="IDENT" id="C9">this promoter</coref> is able to direct a high luciferase activity in a human B-LCL.</sentence>
+<sentence id="S8">In contrast, luciferase expression was not stimulated after IFN-gamma treatment when the construct was transfected in <coref ref="C3" min="lines" type="IDENT" id="C10">macrophage or in epithelial cell lines</coref>.</sentence>
+<sentence id="S9">However, an induction of <coref min="gene" id="C11">the human CIITA gene</coref> was observed in <coref min="lines" id="C12">mouse macrophage and fibrosarcoma cell lines</coref>, when <coref ref="C12" min="cells" type="IDENT" id="C13">the cells</coref> were transfected with a cosmid containing <coref ref="C11" min="gene" type="IDENT" id="C14">the human CIITA gene</coref>, but lacking the 1.8 kb promoter described above.</sentence>
+<sentence id="S10">Taken together, these data suggest the existence of an intragenic promoter driving an IFN-gamma-inducible expression of <coref ref="C7" type="IDENT" id="C15">CIITA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

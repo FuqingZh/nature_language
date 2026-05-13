@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7929342">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7929342</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref min="factor" id="C1">cellular transcription factor E2F</coref> in <coref min="regulation" id="C2">the regulation of <coref min="expression" id="C3">cdc2 mRNA expression</coref></coref> and cell cycle control of <coref min="cells" id="C4">human hematopoietic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">cdc2 mRNA transcripts were detected in immature bone marrow cells and became undetectable along with differentiation.</sentence>
+<sentence id="S3"><coref min="cells" id="C5">Peripheral blood resting cells</coref> did not express <coref id="C6">cdc2 mRNA</coref>, but <coref ref="C6" type="PRON" id="C7">it</coref> was induced in <coref id="C8">T-lymphocytes</coref> when <coref ref="C5" min="cells" type="IDENT" id="C9">the cells</coref> reentered the cell cycle in response to specific mitogens.</sentence>
+<sentence id="S4">In contrast, <coref ref="C6" type="IDENT" id="C10">cdc2 mRNA</coref> could not be induced in <coref id="C11">granulocytes and monocytes</coref> even after the culture with the appropriate stimulants.</sentence>
+<sentence id="S5">In order to investigate the mechanism of <coref ref="C2" min="regulation" type="IDENT" id="C12">the regulation of <coref ref="C3" min="expression" type="IDENT" id="C13">cdc2 mRNA expression</coref></coref> in <coref ref="C4" min="cells" type="IDENT" id="C14">hematopoietic cells</coref>, we isolated the 5'-flanking sequence of the cdc2 gene and found <coref min="site" id="C15">the putative E2F binding site</coref> at <coref min="position" id="C16">the position of nucleotides -124 to -117</coref>.</sentence>
+<sentence id="S6"><coref min="binding" id="C17"><coref min="binding" id="C18">The binding of <coref ref="C1" type="IDENT" id="C19">E2F</coref></coref> at <coref ref="C16" type="IDENT" id="C20">this region</coref> was detected by a gel-retardation assay and DNaseI footprinting in phytohemagglutinin-stimulated T-lymphocytes</coref>, <coref ref="C17" type="RELAT" id="C21">which</coref> was coincident with <coref ref="C13" min="expression" type="IDENT" id="C22">the expression of <coref ref="C6" type="IDENT" id="C23">cdc2 mRNA</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C18" min="binding" type="IDENT" id="C24">E2F binding</coref> was not observed in <coref ref="C11" type="IDENT" id="C25">both granulocytes and monocytes</coref>.</sentence>
+<sentence id="S8">Transient chloramphenicol acetyltransferase assay revealed that <coref ref="C20" min="region" type="IDENT" id="C26">the region containing <coref ref="C15" min="site" type="IDENT" id="C27">E2F binding site</coref></coref> had <coref min="activity" id="C28">a strong promoter activity</coref>, and introduction of the mutation at <coref ref="C27" min="site" type="IDENT" id="C29">the E2F binding site</coref> resulted in a significant loss of <coref ref="C28" min="activity" type="IDENT" id="C30">the activity</coref>.</sentence>
+<sentence id="S9">E2F-1 and DP-1 mRNAs were not detectable in granulocytes, monocytes and resting T-lymphocytes but were induced after the mitogenic stimulation of <coref ref="C8" type="IDENT" id="C31">T-lymphocytes</coref>.</sentence>
+<sentence id="S10">The induction of E2F activity preceded <coref id="C32">the appearance of <coref ref="C23" type="IDENT" id="C33">cdc2 mRNA</coref></coref>, <coref ref="C32" type="RELAT" id="C34">which</coref> is consistent with the role of <coref ref="C19" type="IDENT" id="C35">E2F</coref> in <coref ref="C12" min="regulation" type="IDENT" id="C36">the regulation of <coref ref="C22" min="expression" type="IDENT" id="C37">cdc2 mRNA expression</coref></coref>.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C37" min="expression" type="IDENT" id="C38">cdc2 mRNA expression</coref> is related to the cell cycling of <coref ref="C14" min="cells" type="IDENT" id="C39">normal human hematopoietic cells</coref> and that <coref ref="C35" type="IDENT" id="C40">E2F</coref> plays some roles in <coref ref="C36" min="regulation" type="IDENT" id="C41">the regulation of <coref ref="C38" min="expression" type="IDENT" id="C42"><coref ref="C38" type="PRON" id="C43">its</coref> expression</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

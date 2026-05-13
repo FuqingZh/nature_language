@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8289474">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8289474</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The SCL protein</coref> displays cell-specific heterogeneity in size.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">SCL protein</coref> production was examined in <coref min="cell lines" id="C3">a variety of hemopoietic cell lines</coref> by immunoblotting using specific polyclonal antisera.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C4">SCL protein</coref> was detected in <coref ref="C3" min="cell lines" type="OTHER" id="C5">erythroid, megakaryocyte, <coref min="myeloid cell lines" id="C6">mast and early myeloid cell lines</coref></coref>, as well as in <coref ref="C3" min="cell lines" type="OTHER" id="C7">several lymphoid leukemia cell lines</coref> <coref ref="C7" type="RELAT" id="C8">which</coref> are known to harbor SCL gene rearrangements.</sentence>
+<sentence id="S4">In <coref ref="C3" min="cell lines" type="OTHER" id="C9">most cell lines</coref>, proteins of molecular weight 49 and 44 kDa were found, however <coref ref="C6" min="myeloid cell lines" type="OTHER" id="C10">two myeloid cell lines</coref> expressed only <coref min="species" id="C11">lower molecular weight species of 24 and 22 kDa</coref>.</sentence>
+<sentence id="S5">This size discrepancy appeared to be due to <coref min="regulation" id="C12">cell-specific translational regulation</coref>, since overexpression of a retrovirally transfected SCL gene yielded the higher molecular weight forms in <coref ref="C9" min="cell lines" type="OTHER" id="C13">most cell lines (GP+E-86, AT2.5, M1)</coref> but only <coref ref="C11" min="form" type="OTHER" id="C14">the 22 kDa form</coref> in <coref ref="C10" type="OTHER" id="C15">the myeloid cell line</coref>, <coref ref="C15" type="APPOS" id="C16">WEHI-3B/D+</coref>.</sentence>
+<sentence id="S6">Overexpression of <coref ref="C4" min="SCL protein" type="OTHER" id="C17">full-length SCL protein</coref> in <coref ref="C7" min="cell lines" type="OTHER" id="C18">the lymphoid cell lines</coref>, <coref ref="C18" type="APPOS" id="C19">SupT1 and Raji</coref>, did not alter cell phenotype and there was no evidence for autoregulation of SCL transcription.</sentence>
+<sentence id="S7">The restricted pattern of <coref ref="C17" type="OTHER" id="C20">SCL protein</coref> synthesis is consistent with the restricted expression of SCL mRNA documented previously.</sentence>
+<sentence id="S8">In addition, the present results indicate that <coref ref="C20" type="IDENT" id="C21">SCL protein</coref> size was determined by <coref ref="C12" min="regulation" type="IDENT" id="C22">regulation of translation in a cell-specific manner</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

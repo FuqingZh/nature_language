@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8695800">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8695800</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="proteins" id="C1">Grb2-binding proteins</coref> in human platelets activated by Fc gamma RIIA cross-linking.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C5">Glutathione-S-transferase (GST)-Grb2 fusion proteins</coref> have been used to identify the potential role of <coref ref="C1" min="proteins" type="IDENT" id="C2">Grb2-binding proteins</coref> in platelet activation by <coref id="C3">the platelet low-affinity IgG receptor</coref>, <coref ref="C3" type="APPOS" id="C4">Fc gamma RIIA</coref>.</sentence>
+<sentence id="S3"><coref min="phosphoproteins" id="C7">Two tyrosine phosphoproteins of <coref id="C9">38</coref> and 63 kD</coref> bind to the SH2 domain of <coref ref="C5" type="IDENT" id="C6">Grb2</coref> following Fc gamma RIIA stimulation of platelets.</sentence>
+<sentence id="S4"><coref ref="C7" type="PRON" id="C8">Both</coref> are located in the particulate fraction following platelet activation and are also able to bind to a GST-construct containing the SH2 and <coref min="domains" id="C11">SH3 domains</coref> of phospholipase C gamma 1.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C10">p38</coref> also forms a complex with the tyrosine kinase csk in stimulated cells and is a substrate for the kinase.</sentence>
+<sentence id="S6"><coref ref="C11" min="domains" type="IDENT" id="C12">The SH3 domains</coref> of <coref ref="C6" type="IDENT" id="C13">Grb2</coref> form a stable complex with SOS1 and <coref id="C14">two proteins of <coref id="C16">75 kD</coref> and 120 kD</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> undergo tyrosine phosphorylation in Fc gamma RIIA stimulated cells.</sentence>
+<sentence id="S7"><coref ref="C16" type="IDENT" id="C17">The 75-kD protein</coref> is recognized by antibodies to <coref id="C18">SLP-76</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> has recently been isolated from T cells and sequenced.</sentence>
+<sentence id="S8">Tyrosine phosphorylation of <coref ref="C10" type="IDENT" id="C20">p38</coref> and <coref id="C22">p63</coref> is also observed in platelets stimulated by the tyrosine kinase-linked receptor agonist collagen and by the G protein-coupled receptor agonist thrombin, although phosphorylation of <coref ref="C18" type="IDENT" id="C21">SLP-76</coref> is only observed in collagen-stimulated platelets.</sentence>
+<sentence id="S9"><coref ref="C20" type="IDENT" id="C23">p38</coref> and <coref ref="C22" type="IDENT" id="C24">p63</coref> may provide a docking site for <coref ref="C13" type="IDENT" id="C25">Grb2</coref>, thereby linking Grb2 SH3-binding proteins SOS1, <coref ref="C21" type="IDENT" id="C26">SLP-76</coref>, and p120 to downstream signalling events.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

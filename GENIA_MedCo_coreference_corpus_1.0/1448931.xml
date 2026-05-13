@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1448931">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1448931</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="variants" id="C1">Natural variants of <coref id="C2">the HIV-1 long terminal repeat</coref></coref>: analysis of promoters with duplicated DNA regulatory motifs.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Sequence variation in <coref ref="C2" min="region" type="IDENT" id="C3">the long terminal repeat (LTR) region of HIV-1</coref> was analyzed in viral isolates of <coref min="infected individuals" id="C4">17 infected individuals</coref>.</sentence>
+<sentence id="S3"><coref min="classes" id="C5">Two classes of LTR size variants</coref> were found.</sentence>
+<sentence id="S4"><coref ref="C5" min="variant" type="OTHER" id="C6">One HIV-1 variant</coref> was detected containing <coref min="site" id="C7">an additional binding site for the transcription factor Sp1</coref>.</sentence>
+<sentence id="S5"><coref min="variation" id="C8">Another LTR size variation</coref> was observed in <coref ref="C4" min="patients" type="OTHER" id="C9">four patients</coref> in a region just upstream of the NF-kappa B enhancer.</sentence>
+<sentence id="S6"><coref ref="C8" min="variation" type="IDENT" id="C10">This variation</coref> was the result of a duplication of <coref id="C11">a short DNA sequence (CTG-motif)</coref>.</sentence>
+<sentence id="S7">Cell culture experiments demonstrated that <coref ref="C6" min="variant" type="IDENT" id="C12">the natural variant with <coref ref="C7" min="sites" type="OTHER" id="C13">four Sp1 sites</coref></coref> had a slightly higher promoter activity and viral replication rate than the isogenic control LTR with <coref ref="C13" min="sites" type="OTHER" id="C14">three Sp1 sites</coref>.</sentence>
+<sentence id="S8">No positive effect of <coref ref="C11" min="CTG-motif" type="OTHER" id="C15">the duplicated CTG-motif</coref> could be detected.</sentence>
+<sentence id="S9">In order to measure small differences in <coref id="C16">virus production</coref> more accurately, equal amounts of <coref ref="C5" min="variant" type="OTHER" id="C17">a size variant</coref> and the wild-type plasmid were cotransfected into T-cells.</sentence>
+<sentence id="S10">The virus with four Sp1 sites did outgrow the three Sp1 virus in 35 days of culture and CTG-monomer virus outcompeted the CTG-dimer virus in 42 days.</sentence>
+<sentence id="S11">Based on these results we estimate a 5-10% difference in <coref ref="C16" type="IDENT" id="C18">virus production</coref> of <coref ref="C17" min="variants" type="OTHER" id="C19">the LTR variants</coref> when compared to <coref ref="C18" type="PRON" id="C20">that</coref> of wild-type.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

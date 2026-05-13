@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8530483">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8530483</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="structure" id="C1">Solution structure of <coref min="box" id="C2">the sequence-specific HMG box of the lymphocyte transcriptional activator Sox-4</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Two groups of HMG box proteins are distinguished.</sentence>
+<sentence id="S3">Proteins in <coref min="group" id="C3">the first group</coref> contain multiple HMG boxes, are non-sequence-specific, and recognize structural features as found in cruciform DNA and cross-over DNA.</sentence>
+<sentence id="S4"><coref min="protein" id="C4">The abundant chromosomal protein HMG-1</coref> belongs to <coref ref="C3" min="subgroup" type="IDENT" id="C5">this subgroup</coref>.</sentence>
+<sentence id="S5">Proteins in the second group carry a single HMG box with affinity for the minor groove of the heptamer motif AACAAAG or variations thereof.</sentence>
+<sentence id="S6">A solution structure for the non-sequence-specific C-terminal HMG box of <coref ref="C4" type="IDENT" id="C6">HMG-1</coref> has recently been proposed.</sentence>
+<sentence id="S7">Now, we report <coref ref="C1" min="structure" type="IDENT" id="C7">the solution structure of <coref ref="C2" min="box" type="IDENT" id="C8">the sequence-specific HMG-box of the SRY-related protein Sox-4</coref></coref>.</sentence>
+<sentence id="S8">NMR analysis demonstrated the presence of three alpha-helices (Val10-Gln22, Glu30-Leu41 and Phe50-Tyr65) connected by loop regions (Ser23-Ala49 and Leu42-Pro49).</sentence>
+<sentence id="S9"><coref min="helices" id="C9">Helices I and II</coref> are positioned in an antiparallel mode and form one arm of the HMG box.</sentence>
+<sentence id="S10">Helix III is less rigid, makes an average angle of about 90 degrees with <coref ref="C9" min="helices" type="IDENT" id="C10">helices I and II</coref>, and constitutes the other arm of the molecule.</sentence>
+<sentence id="S11">As in HMG1B, the overall structure of <coref ref="C8" min="box" type="IDENT" id="C11">the Sox-4 HMG box</coref> is L-shaped and is maintained by a cluster of conserved, mainly aromatic residues.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2142528">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2142528</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Two distinct forms of active transcription factor CREB (cAMP response element binding protein)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Mammalian cells express <coref ref="C1" min="forms" type="IDENT" id="C2"><coref min="forms" id="C3">two distinct forms of transcription factor CREB (cAMP response element binding protein)</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> are apparently the products of alternative splicing of the CREB gene transcript</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" min="proteins" type="IDENT" id="C5">The two proteins</coref> differ by a 14-amino acid serine-rich insertion present in one of <coref ref="C5" min="isoforms" type="IDENT" id="C6">the CREB isoforms</coref>.</sentence>
+<sentence id="S4">We show that <coref ref="C6" min="isoforms" type="IDENT" id="C7">both CREB isoforms</coref> are expressed in many cell types and mammalian species.</sentence>
+<sentence id="S5"><coref ref="C7" type="PRON" id="C8">Both</coref> encode <coref id="C9">proteins</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> bind specifically to a cAMP response element in vitro.</sentence>
+<sentence id="S6">As expected for proteins of this class, <coref ref="C5" min="proteins" type="IDENT" id="C11">the CREB proteins</coref> bind DNA as dimers.</sentence>
+<sentence id="S7"><coref ref="C5" min="proteins" type="IDENT" id="C12">Both proteins</coref> impart cAMP-regulated transcriptional activity to a heterologous DNA-binding domain, showing that cAMP directly modulates the transcriptional stimulatory activity of <coref ref="C2" type="IDENT" id="C13">CREB</coref>.</sentence>
+<sentence id="S8">The presence of multiple CREB isoforms with identical DNA-binding specificities but differences in the presumed regulatory domain raises <coref id="C14">the possibility</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> <coref ref="C11" min="proteins" type="IDENT" id="C16">CREB proteins</coref> may be able to integrate distinct regulatory signals at the level of gene transcription.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

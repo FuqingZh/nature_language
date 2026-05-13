@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7578980">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7578980</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="priming" id="C6">IFN-gamma priming of <coref id="C10">monocytes</coref></coref> enhances <coref id="C1">LPS-</coref>induced TNF production by augmenting both transcription and MRNA stability.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The induction of cytokine expression in monocytes/macrophages by bacterial endotoxin or lipopolysaccharide is a critical, highly regulated host defence response.</sentence>
+<sentence id="S3"><coref ref="C6" min="augmentation" type="IDENT" id="C4">The augmentation of LPS responses by <coref id="C3">interferon gamma (IFN-gamma)</coref></coref>, referred to as <coref ref="C4" type="IDENT" id="C5">priming</coref>, is well established.</sentence>
+<sentence id="S4">However, <coref id="C7">the mechanism(s)</coref> by <coref ref="C7" type="RELAT" id="C8">which</coref> <coref ref="C5" type="IDENT" id="C9">priming</coref> occurs is poorly defined.</sentence>
+<sentence id="S5">Using tumour necrosis factor (TNF) induction as a model, experiments were designed to analyse in detail the priming effect on <coref min="response" id="C13">the LPS response</coref> in <coref ref="C10" min="monocytes" type="IDENT" id="C11">human monocytes</coref>.</sentence>
+<sentence id="S6"><coref ref="C9" min="priming" type="OTHER" id="C16">Priming by <coref ref="C3" type="IDENT" id="C12">IFN-gamma</coref></coref> was primarily manifested at the level of TNF mRNA accumulation.</sentence>
+<sentence id="S7">IFN-gamma pre-treatment affected the magnitude rather than the sensitivity of <coref ref="C13" min="response" type="IDENT" id="C14">the LPS response</coref>.</sentence>
+<sentence id="S8"><coref ref="C9" type="IDENT" id="C15">Priming</coref> occurred after several hours of treatment, and the primed state was induced by either <coref ref="C12" type="IDENT" id="C17">IFN-gamma</coref> or GM-CSF, but not M-CSF.</sentence>
+<sentence id="S9"><coref min="monocytes" id="C19">Primed monocytes</coref> transcribed TNF mRNA at a higher rate than freshly isolated monocytes upon activation with <coref ref="C1" type="IDENT" id="C18">LPS</coref>.</sentence>
+<sentence id="S10">The increased transcriptional rate correlated with a marked increase in nuclear factor-kappa B activity in <coref ref="C19" type="IDENT" id="C20">these cells</coref> as determined by electrophoretic mobility shift assay using a consensus NF-kappa B oligonucleotide.</sentence>
+<sentence id="S11">An additional significant finding was than TNF mRNA induced in <coref ref="C19" min="cells" type="IDENT" id="C25">primed cells</coref> was much more stable than in <coref min="cells" id="C24">unprimed cells</coref> (T1/2 increased 6-8-fold).</sentence>
+<sentence id="S12">Consistent with the increased mRNA stability, the duration of mRNA accumulation was longer following <coref min="stimulation" id="C28">LPS stimulation</coref> in <coref ref="C25" min="monocytes" type="IDENT" id="C21">primed monocytes</coref>, in addition to being of greater magnitude.</sentence>
+<sentence id="S13">Finally, primed and unprimed cells possessed a differential sensitivity to <coref min="inhibitor" id="C22">the kinase inhibitor H-89</coref>.</sentence>
+<sentence id="S14"><coref ref="C22" type="IDENT" id="C23">H-89</coref> substantially suppressed <coref ref="C18" type="IDENT" id="C2">LPS-</coref>induced TNF mRNA accumulation in <coref ref="C24" min="cells" type="IDENT" id="C26">unprimed cells</coref>, but had no effect on <coref ref="C21" min="monocytes" type="IDENT" id="C27">primed monocytes</coref> following <coref ref="C28" min="stimulation" type="IDENT" id="C29">LPS stimulation</coref>.</sentence>
+<sentence id="S15">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

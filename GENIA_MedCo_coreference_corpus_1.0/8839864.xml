@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8839864">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8839864</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interstitial deletion constitutes the major mechanism for <coref min="loss" id="C31">loss of <coref id="C29">heterozygosity</coref></coref> on <coref id="C23">chromosome 20q</coref> in <coref id="C1">polycythemia vera</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">An acquired deletion of the long arm of <coref id="C16">chromosome 20</coref> is a recurrent abnormality in myeloproliferative disorders, particularly <coref ref="C1" type="IDENT" id="C2">polycythemia vera</coref> and myelodysplastic syndromes.</sentence>
+<sentence id="S3">The association of <coref min="deletions" id="C7">20q deletions</coref> with myeloid "stem cell" disorders suggests that <coref ref="C7" type="IDENT" id="C8">the deletions</coref> mark <coref min="site" id="C5">the site of one or more genes</coref>, loss or inactivation of <coref ref="C5" type="RELAT" id="C6">which</coref> plays a role in the regulation of normal hematopoietic progenitors.</sentence>
+<sentence id="S4">We have recently performed a detailed molecular analysis of <coref ref="C7" min="deletions" type="IDENT" id="C9">20q deletions</coref> in peripheral blood (PB) granulocytes and defined <coref min="region" id="C10">a commonly deleted region of 16 to 21 centimorgan (cM)</coref>.</sentence>
+<sentence id="S5">To further reduce the size of <coref ref="C10" min="region" type="IDENT" id="C11">the common deleted region</coref> we have searched for <coref id="C12">small deletions or mitotic recombination events</coref>, <coref ref="C12" type="PRON" id="C14">neither</coref> of <coref ref="C12" type="RELAT" id="C13">which</coref> would be detected by conventional cytogenetics.</sentence>
+<sentence id="S6">We have studied 48 patients with <coref ref="C2" type="IDENT" id="C15">polycythemia vera</coref> and four patients with idiopathic myelofibrosis.</sentence>
+<sentence id="S7">In each case, cytogenetic analysis had either failed or had shown no abnormalities of <coref ref="C16" type="IDENT" id="C17">chromosome 20</coref>.</sentence>
+<sentence id="S8"><coref min="markers" id="C18">Seventeen microsatellite markers</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> span <coref ref="C11" min="region" type="IDENT" id="C20">the common deleted region</coref> were used to search for loss of heterozygosity in <coref id="C21">granulocyte DNA</coref>.</sentence>
+<sentence id="S9">No instance of microsatellite instability was observed in a total of 880 comparisons of granulocyte and T-cell DNA.</sentence>
+<sentence id="S10"><coref ref="C21" type="IDENT" id="C22">Granulocyte DNA</coref> from four patients exhibited <coref min="loss" id="C34">allele loss on <coref ref="C23" type="IDENT" id="C24">20q</coref></coref>.</sentence>
+<sentence id="S11">In each case <coref ref="C34" type="IDENT" id="C35">the allele loss</coref> was caused by an interstitial deletion because <coref ref="C29" type="IDENT" id="C28">heterozygosity</coref> at distal markers was retained and because quantitative Southern blotting demonstrated hemizygosity.</sentence>
+<sentence id="S12"><coref ref="C31" min="loss" type="IDENT" id="C37">Loss of <coref ref="C28" type="IDENT" id="C36">heterozygosity</coref></coref> in PB granulocytes would be masked by the presence of significant numbers of normal granulocytes not derived from the malignant clone.</sentence>
+<sentence id="S13">Therefore, the human androgen receptor assay (HUMARA) was used to determine granulocyte clonality.</sentence>
+<sentence id="S14">In 21 of 27 informative female patients the majority of <coref id="C25">the granulocytes</coref> were clonally derived.</sentence>
+<sentence id="S15">In 5 patients <coref ref="C25" type="IDENT" id="C26">the granulocytes</coref> appeared polyclonal and in 1 patient unilateral X inactivation was observed in both <coref ref="C26" type="IDENT" id="C27">granulocytes</coref> and T cells.</sentence>
+<sentence id="S16">These results show that, in the vast majority of patients presented here, the failure to detect <coref ref="C37" min="loss" type="IDENT" id="C32">loss of <coref ref="C36" type="IDENT" id="C30">heterozygosity</coref></coref> cannot be attributed to the presence of normal polyclonal granulocytes.</sentence>
+<sentence id="S17">Our results therefore show that <coref ref="C34" min="loss" type="IDENT" id="C38">allele loss on <coref ref="C24" type="IDENT" id="C33">chromosome 20q</coref></coref> in <coref ref="C15" type="IDENT" id="C39">polycythemia vera</coref> does not commonly involve mitotic recombination or chromosome loss and that microsatellite instability is a rare event in this disorder.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

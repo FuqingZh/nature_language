@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9872676">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9872676</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-10</coref> stabilizes <coref id="C2">inhibitory kappaB-alpha</coref> in <coref min="monocytes" id="C3">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Interleukin-10 (IL-10)</coref> protects animals from lethal endotoxemia.</sentence>
+<sentence id="S3">This beneficial effect is mediated, in part, by inhibition of inflammatory cytokine production, including <coref id="C5">tumor necrosis factor-alpha (TNF-alpha)</coref>.</sentence>
+<sentence id="S4">Evidence suggests that <coref ref="C4" type="IDENT" id="C6">IL-10</coref> may inhibit <coref min="activation" id="C7">activation of the transcription factor nuclear factor-kappaB (NF-kappaB)</coref> through an unknown mechanism.</sentence>
+<sentence id="S5"><coref min="activation" id="C8">NF-kappaB activation</coref> in response to inflammatory signals is dependent upon degradation of <coref ref="C2" min="peptide" type="IDENT" id="C9"><coref ref="C8" type="PRON" id="C10">its</coref> associated inhibitory peptide</coref>, <coref ref="C9" type="APPOS" id="C11">inhibitory kappaB-alpha (IkappaB-alpha)</coref>.</sentence>
+<sentence id="S6">We hypothesized that <coref ref="C6" type="IDENT" id="C12">IL-10</coref> prevents <coref ref="C7" min="activation" type="IDENT" id="C13">human monocyte NF-kappaB activation</coref> and resultant TNF-alpha production by stabilization of <coref ref="C11" type="IDENT" id="C14">IkappaB-alpha</coref>.</sentence>
+<sentence id="S7">The purpose of this study was to determine the effect of <coref ref="C12" type="IDENT" id="C15">IL-10</coref> on <coref min="production" id="C16">lipopolysaccharide (LPS)-induced human monocyte TNF-alpha production</coref>, <coref ref="C13" min="activation" type="IDENT" id="C17">NF-kappaB activation</coref>, and IkappaB-alpha degradation.</sentence>
+<sentence id="S8"><coref ref="C3" type="IDENT" id="C18">Monocytes</coref> were isolated from human donors.</sentence>
+<sentence id="S9">Cells were stimulated with endotoxin (LPS, 100 ng/mL) with and without <coref ref="C15" min="il-10" type="IDENT" id="C19">human IL-10</coref> (10 ng/mL).</sentence>
+<sentence id="S10">Following stimulation, <coref ref="C5" type="IDENT" id="C20">TNF-alpha</coref> was measured in cell supernatants by ELISA, NF-kappaB activity by electrophoretic mobility shift assay, and IkappaB-alpha levels by Western blot.</sentence>
+<sentence id="S11">We observed that after LPS stimulation of <coref ref="C18" min="monocytes" type="IDENT" id="C21">human monocytes</coref>, <coref ref="C20" type="IDENT" id="C22">TNF-alpha</coref> increased to 798+/-67 pg/mL (p &lt; .001 versus control).</sentence>
+<sentence id="S12"><coref ref="C19" type="IDENT" id="C23">IL-10</coref> attenuated <coref ref="C16" min="production" type="IDENT" id="C24">LPS-stimulated TNF-alpha production</coref> (297+/-54; p &lt; .001 versus LPS alone).</sentence>
+<sentence id="S13">After LPS stimulation in <coref ref="C21" min="monocytes" type="IDENT" id="C25">human monocytes</coref>, <coref min="levels" id="C26">IkappaB-alpha protein levels</coref> decreased, and <coref min="binding" id="C27">NF-kappaB DNA binding</coref> increased.</sentence>
+<sentence id="S14">IL-10 pretreatment prevented LPS-induced decreases in <coref ref="C26" min="levels" type="IDENT" id="C28">IkappaB-alpha protein levels</coref> and attenuated <coref ref="C27" min="binding" type="IDENT" id="C29">NF-kappaB DNA binding</coref>.</sentence>
+<sentence id="S15"><coref ref="C23" type="IDENT" id="C30">IL-10</coref> appears to prevent <coref ref="C17" min="activation" type="IDENT" id="C31">activation of NF-kappaB</coref> by preserving <coref ref="C28" min="levels" type="IDENT" id="C32">IkappaB-alpha protein levels</coref>, leading to a reduction in TNF-alpha release.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

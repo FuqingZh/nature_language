@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2269427">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2269427</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An in vitro globin gene switching model based on differentiated embryonic stem cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We used mouse embryonic stem (ES) cells to study globin gene expression and switching in vitro.</sentence>
+<sentence id="S3">We show that ES-derived embryoid bodies express the full complement of mouse embryonic globin genes in the correct temporal order and that on further differentiation, a switch occurs to the fetal/adult genes.</sentence>
+<sentence id="S4">In addition, <coref id="C1">the erythroid-specific transcription factor NF-E1</coref> was shown to be expressed coordinately with <coref ref="C1" type="PRON" id="C2">that</coref> of globin in embryoid bodies.</sentence>
+<sentence id="S5">We conclude from <coref id="C3">these experiments</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref min="system" id="C5">the ES cell system</coref> provides a good model to study hematopoietic development.</sentence>
+<sentence id="S6">When the human epsilon- or beta-globin genes driven by <coref id="C6">the dominant control region (DCR)</coref> are introduced into <coref ref="C5" min="system" type="IDENT" id="C7">this system</coref>, the human epsilon-globin gene, in contrast to the beta-globin gene, is not deregulated by the presence of <coref ref="C6" type="IDENT" id="C8">the DCR</coref> and is expressed strictly as an embryonic gene.</sentence>
+<sentence id="S7">We conclude from <coref id="C9">this</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> the epsilon-globin gene is not regulated by competition with other genes in the human beta-globin locus.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

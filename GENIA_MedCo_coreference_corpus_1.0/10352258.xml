@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10352258">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10352258</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo inhibition of NF-kappa B in <coref min="cells" id="C1">T-lineage cells</coref> leads to a dramatic decrease in cell proliferation and cytokine production and to <coref min="apoptosis" id="C2">increased cell apoptosis</coref> in response to mitogenic stimuli, but not to abnormal thymopoiesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To understand the role of NF-kappa B complexes in T cell development and activation, we have generated <coref min="mice" id="C3">transgenic mice</coref> in <coref ref="C3" type="RELAT" id="C4">which</coref> RelA and c-Rel complexes were selectively inhibited in <coref ref="C1" min="cells" type="IDENT" id="C5">the T-lineage cells</coref> by specific expression of a trans-dominant form of I kappa B alpha.</sentence>
+<sentence id="S3">Transgene expression did not affect the thymic development, but led to lowered numbers of splenic T cells and to a dramatic decrease in the ex vivo proliferative response of splenic T lymphocytes.</sentence>
+<sentence id="S4">Analysis of IL-2 and IL-2R alpha expression demonstrated that the perturbation of the proliferation response was not attributable to an abnormal expression of these genes.</sentence>
+<sentence id="S5">In contrast, expression of IL-4, IL-10, and IFN-gamma was strongly inhibited in <coref min="cells" id="C6">the transgenic T cells</coref>.</sentence>
+<sentence id="S6">The proliferative deficiency of <coref ref="C6" min="cells" type="IDENT" id="C7">the transgenic T cells</coref> was associated with <coref ref="C2" min="apoptosis" type="IDENT" id="C8">an increased apoptosis</coref>.</sentence>
+<sentence id="S7">These results point out the involvement of NF-kappa B/Rel family proteins in growth signaling pathways by either regulating proteins involved in the IL-2 signaling or by functionally interfering with the cell cycle progression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1411249">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1411249</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="system" id="C1">A microtitre assay system for <coref id="C2">glucocorticoid receptors</coref></coref>: decreased receptor concentration in <coref id="C3">myocardial infarction</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A major difficulty in determination of <coref min="sites" id="C4"><coref ref="C2" type="OTHER" id="C5">glucocorticoid receptor</coref> sites</coref> is the very complicated assay procedure.</sentence>
+<sentence id="S3">Therefore, we describe <coref ref="C1" min="system" type="IDENT" id="C6">a microtitre assay system for glucocorticoid receptors</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> is a whole-cell competitive binding radioassay using [3H]-dexamethasone as radioligand.</sentence>
+<sentence id="S4">This modification of a previously described protocol simplifies and reduces laboratory work and allows assay reproducibility to be controlled more reliably.</sentence>
+<sentence id="S5">Thus enabled to perform the test on multiple blood samples in parallel, we investigated <coref ref="C3" type="OTHER" id="C8">cardiac infarction</coref> patients over a 12-day period to test if <coref ref="C5" type="IDENT" id="C9">glucocorticoid receptor</coref> binding is altered in <coref ref="C8" min="disease" type="IDENT" id="C10">this 'stressful' disease</coref>.</sentence>
+<sentence id="S6">On the first day of <coref ref="C10" type="IDENT" id="C11">the disease</coref>, <coref ref="C9" type="IDENT" id="C12">glucocorticoid receptor</coref> capacity was significantly decreased without alteration of the receptor-ligand affinity, whereas on days 4 and 12 the number of <coref ref="C4" min="sites" type="OTHER" id="C13">receptor sites</coref> was normal again.</sentence>
+<sentence id="S7">This result fits well into the general observation of stress-induced down-regulation of immune responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

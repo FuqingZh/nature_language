@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9020049">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9020049</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differentiation-dependent expression of <coref min="carboxylesterase" id="C1">a human carboxylesterase</coref> in monocytic cells and transcription factor binding to the promoter.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Carboxylesterases play an important role in defense and clearance mechanisms of the monocyte/macrophage system.</sentence>
+<sentence id="S3">During the differentiation process of <coref min="cells" id="C2">cells from the monocytic cell line THP-1</coref> we observed a transient transcriptional upregulation of <coref ref="C1" min="carboxylesterase" type="IDENT" id="C3">a human carboxylesterase</coref> analyzed by means of Northern blots.</sentence>
+<sentence id="S4">In PMA-treated THP-1 cells we could detect <coref min="sites" id="C4">three major transcription initiation sites</coref> as revealed by Nuclease Protection Assay carried out with two overlapping antisense RNA probes.</sentence>
+<sentence id="S5">We have recently cloned <coref min="sequence" id="C5">the carboxylesterase upstream sequence</coref> and showed <coref ref="C5" type="PRON" id="C6">its</coref> basal promoter activity in CHO cells.</sentence>
+<sentence id="S6">Using electrophoretic mobility shift analysis we demonstrated that <coref min="region" id="C7">the promoter region spanning base pairs -1 to -275</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> contains several putative binding sites for transcription factors, is bound by <coref id="C9">nuclear factors Sp1 and IRBP</coref> but not by C/EBPs.</sentence>
+<sentence id="S7">Taken together these data indicate that carboxylesterase gene transcription in <coref ref="C2" min="cells" type="IDENT" id="C10">THP-1 cells</coref> starts at <coref ref="C4" min="sites" type="IDENT" id="C11">multiple initiation sites</coref> and that <coref ref="C9" type="IDENT" id="C12">Sp1 and IRBP</coref> may be critical factors for modulating the differentiation-dependent transcription of this human carboxylesterase gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

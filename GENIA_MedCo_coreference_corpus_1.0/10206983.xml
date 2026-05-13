@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10206983">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10206983</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of T cell signaling by <coref id="C1">mitogen-activated protein kinase-targeted hematopoietic tyrosine phosphatase (HePTP)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of T lymphocytes to produce cytokines is regulated by the counterbalance of <coref id="C2">protein-tyrosine kinases and protein-tyrosine phosphatases</coref>, many of <coref ref="C2" type="PRON" id="C3">which</coref> have a high degree of substrate specificity because of physical association with <coref ref="C2" type="PRON" id="C4">their</coref> targets.</sentence>
+<sentence id="S3">Overexpression of <coref ref="C1" type="IDENT" id="C5">hematopoietic protein-tyrosine phosphatase (HePTP)</coref> results in suppression of <coref min="activation" id="C6">T lymphocyte activation</coref> as measured by T cell antigen receptor-induced activation of transcription factors binding to the 5' promoter of the interleukin-2 gene.</sentence>
+<sentence id="S4">Efforts to pinpoint the exact site of action and specificity of <coref ref="C5" type="IDENT" id="C7">HePTP</coref> in the signaling cascade revealed that <coref ref="C7" type="IDENT" id="C8">HePTP</coref> acts directly on <coref min="kinases" id="C9">the mitogen-activated protein (MAP) kinases Erk1 and 2</coref> and consequently reduces the magnitude and duration of <coref ref="C9" type="PRON" id="C10">their</coref> catalytic activation in intact T cells.</sentence>
+<sentence id="S5">In contrast, <coref ref="C8" type="IDENT" id="C11">HePTP</coref> had no effects on N-terminal c-Jun kinase or on events upstream of <coref ref="C9" min="kinases" type="IDENT" id="C12">the MAP kinases</coref>.</sentence>
+<sentence id="S6">The specificity of <coref ref="C11" type="IDENT" id="C13">HePTP</coref> correlated with <coref ref="C13" type="PRON" id="C14">its</coref> physical association through <coref ref="C13" type="PRON" id="C15">its</coref> noncatalytic N terminus with Erk and <coref min="kinase" id="C16">another MAP kinase</coref>, <coref ref="C16" type="APPOS" id="C17">p38</coref>, but not Jnk or other proteins.</sentence>
+<sentence id="S7">We propose that <coref ref="C13" type="IDENT" id="C18">HePTP</coref> plays a negative role in antigen receptor signaling by specifically regulating MAP kinases in the cytosol and at early time points of <coref ref="C6" min="activation" type="IDENT" id="C19">T cell activation</coref> before the activation-induced expression of nuclear dual-specific MAP kinase phosphatases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

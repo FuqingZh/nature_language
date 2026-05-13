@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7905504">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7905504</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of <coref id="C1">CD45</coref> on NF-kappa B.</sentence>
+<sentence id="S2">Implications for <coref min="replication" id="C2">replication of <coref id="C3">HIV-1</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Increased levels of <coref ref="C2" min="replication" type="IDENT" id="C4">replication of <coref ref="C3" type="IDENT" id="C5">the HIV type 1</coref></coref> are observed after the activation of <coref id="C6">infected T cells</coref> through <coref id="C7">the TCR</coref>.</sentence>
+<sentence id="S4">However, <coref min="antibodies" id="C8">anti-CD45 antibodies</coref> inhibit these effects in cells from infected individuals.</sentence>
+<sentence id="S5">In this study, we examined interrelationships between <coref ref="C1" type="IDENT" id="C9">CD45</coref> and <coref ref="C3" type="IDENT" id="C10">HIV-1</coref> further.</sentence>
+<sentence id="S6">We measured effects on <coref min="hiv-1 ltr" id="C11">the HIV-1 LTR in <coref id="C12">T cell lines</coref></coref> <coref type="RELAT" id="C13">that</coref> were stimulated with antibodies against <coref ref="C9" type="IDENT" id="C14">CD45</coref> and in <coref ref="C12" type="PRON" id="C15">those</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> lacked the expression of <coref ref="C14" type="IDENT" id="C17">CD45</coref> on <coref ref="C15" type="PRON" id="C18">their</coref> surfaces.</sentence>
+<sentence id="S7">First, <coref ref="C8" min="antibodies" type="IDENT" id="C19">anti-CD45 antibodies</coref> did not affect basal but decreased activated levels of expression from <coref ref="C11" type="IDENT" id="C20">the HIV-1 LTR</coref>.</sentence>
+<sentence id="S8">Second, <coref id="C21">T cells</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> lack <coref ref="C17" type="IDENT" id="C23">CD45</coref> and cannot signal via <coref ref="C7" type="IDENT" id="C24">the TCR</coref>, supported higher levels of viral replication and gene expression.</sentence>
+<sentence id="S9">This was due to the presence of active NF-kappa B complexes in the nucleus of <coref ref="C23" type="IDENT" id="C25">CD45-</coref> T cells.</sentence>
+<sentence id="S10">Additionally, <coref ref="C6" min="t cells" type="IDENT" id="C26">infected T cells</coref> displayed lower levels of <coref ref="C25" type="IDENT" id="C27">CD45</coref> on <coref ref="C26" type="PRON" id="C28">their</coref> surfaces.</sentence>
+<sentence id="S11">Thus, <coref ref="C27" type="IDENT" id="C29">CD45</coref> plays an active role in the physiology of T cells and in <coref ref="C4" min="replication" type="IDENT" id="C30">the replication of <coref ref="C10" type="IDENT" id="C31">HIV-1</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8875942"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>8875942</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signal transduction by <coref ref="C6" type="IDENT" id="C7">DR3</coref>, a death domain-containing receptor related to <coref id="C1">TNFR-1</coref> and <coref id="C3">CD95</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Tumor necrosis factor receptor-1 (TNFR-1)</coref> and <coref ref="C3" type="IDENT" id="C4">CD95 (also called Fas or APO-1)</coref> are cytokine receptors that engage the apoptosis pathway through a region of intracellular homology, designated the &quot;death domain.&quot;</sentence>
+<sentence id="S3"><coref min="MEMBER" id="C5">Another death domain-containing member of the TNFR family</coref>, <coref ref="C5" type="APPOS" id="C6">death receptor 3 (DR3)</coref>, was identified and was shown to induce both apoptosis and activation of nuclear factor kappaB.</sentence>
+<sentence id="S4">Expression of <coref ref="C6" type="IDENT" id="C8">DR3</coref> appears to be restricted to tissues enriched in lymphocytes.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C9">DR3</coref> signal transduction is mediated by a complex of intracellular signaling molecules including TRADD, TRAF2, FADD, and FLICE.</sentence>
+<sentence id="S6">Thus, <coref ref="C9" type="IDENT" id="C10">DR3</coref> likely plays a role in regulating lymphocyte homeostasis.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

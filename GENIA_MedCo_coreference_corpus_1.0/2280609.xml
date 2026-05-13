@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2280609">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2280609</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Oestrogen receptor (ER) analysis in B-cell chronic lymphocytic leukemia: correlation of biochemical and immunocytochemical methods.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Oestrogen receptors (ER)</coref> are present in neoplastic lymphoid cells and have been considered a physiological marker of growth rate or differentiation.</sentence>
+<sentence id="S3"><coref id="C2">Tamoxifen</coref>, <coref ref="C2" type="APPOS" id="C3">an oestrogen antagonist</coref>, has been given in some patients with <coref id="C4">CLL</coref> and Hodgkin's disease, with dramatic response in single cases.</sentence>
+<sentence id="S4">Until now, ER status has been assessed using <coref id="C5">a steroid binding assay (SBA)</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> has many inherent problems.</sentence>
+<sentence id="S5">Recently, the development of monoclonal antibodies directed against <coref ref="C1" type="IDENT" id="C7">ER</coref> has been applied to the study of breast carcinomas and results obtained show good correlation with <coref ref="C5" type="IDENT" id="C8">the quantitative SBA</coref>.</sentence>
+<sentence id="S6">We studied 49 cases of <coref ref="C4" type="IDENT" id="C9">B-cell chronic lymphocytic leukemia (CLL)</coref> using immunostaining of cytospin preparations.</sentence>
+<sentence id="S7">In 30 of these cases ER enzyme immunoassay (ER-EIA) was also performed.</sentence>
+<sentence id="S8">Cultured MCF-7 cells, derived from a pleural effusion of a breast cancer patient, known to contain high levels of <coref ref="C7" type="IDENT" id="C10">ER</coref> were used as a positive control (40-48% ER positive cells by immunocytochemistry; 200 fmol/mg protein by EIA).</sentence>
+<sentence id="S9">All of the CLL cases except two (96%) were negative for <coref ref="C10" type="IDENT" id="C11">ER</coref> (less than 1% staining; less than 4 fmol/mg protein).</sentence>
+<sentence id="S10">The two positive cases expressed granular ER staining over the nucleus (9.2 and 12.1% positive cells) and were positive by EIA and <coref ref="C5" type="IDENT" id="C12">SBA</coref>.</sentence>
+<sentence id="S11">It is concluded that (i) patients with CLL rarely express ER and (ii) immunocytochemical staining of cytospin preparations is a valid technique for the measurement of ER.</sentence>
+<sentence id="S12">It is of interest that one of the positive cases was diagnosed as CLL with Richter's transformation confirming earlier findings.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

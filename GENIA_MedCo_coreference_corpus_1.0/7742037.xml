@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7742037">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7742037</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HIV type 1 protease activation of <coref id="C1">NF-kappa B</coref> within <coref min="cells" id="C2">T lymphoid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">NF-kappa B</coref> is a nuclear protein of the rel oncogene family capable of enhancing transcription of several cellular genes, including <coref id="C4">IL-2</coref> and <coref min="receptor" id="C5">the IL-2 receptor</coref>, and viral genes transcribed from the HIV-1 LTR.</sentence>
+<sentence id="S3">It has been reported that <coref min="protease" id="C6">HIV-1 protease</coref> may cleave <coref min="precursor" id="C7">the NF-kappa B precursor</coref> to <coref ref="C7" type="PRON" id="C8">its</coref> active form in vitro.</sentence>
+<sentence id="S4">In this study the effects of <coref ref="C6" min="protease" type="IDENT" id="C9">HIV protease</coref> on NF-kappa B precursor activation were examined in <coref ref="C2" min="cells" type="IDENT" id="C10">Jurkat T cells</coref> by introducing a protease expression vector into <coref ref="C10" type="IDENT" id="C11">the cells</coref>.</sentence>
+<sentence id="S5"><coref min="activity" id="C12">Increased NF-kappa B activity</coref> was observed and <coref ref="C12" min="activity" type="IDENT" id="C13">this increased activity</coref> was blocked by a specific inhibitor of <coref ref="C9" min="protease" type="IDENT" id="C14">the viral protease</coref>.</sentence>
+<sentence id="S6">Viral transcription, as measured using LTR-CAT assays, was only slightly enhanced in the HIV-protease expressing cells, while secretion of <coref ref="C4" type="IDENT" id="C15">IL-2</coref> and expression of <coref ref="C5" min="receptor" type="IDENT" id="C16">the IL-2 receptor</coref> were not affected.</sentence>
+<sentence id="S7">The limited activation of <coref ref="C3" type="IDENT" id="C17">NF-kappa B</coref> by <coref ref="C14" type="IDENT" id="C18">HIV protease</coref> appears unlikely to have a significant effect on virus expression or T cell function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

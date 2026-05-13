@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9737693">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9737693</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Models of lineage switching in hematopoietic development: <coref min="cell line" id="C1">a new myeloid-committed eosinophil cell line (YJ)</coref> demonstrates trilineage potential.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="cell line" type="IDENT" id="C2">A new human leukemia cell line with an eosinophilic phenotype</coref>, designated <coref ref="C2" type="IDENT" id="C3">YJ</coref>, was established from the peripheral blood cells of a patient with chronic myelomonocytic leukemia (CMMoL) with eosinophilia.</sentence>
+<sentence id="S3">When cultured in RPMI 1640 medium containing 10% fetal bovine serum, <coref min="cells" id="C4">most YJ cells</coref> were myeloblastoid with a small number of <coref ref="C4" type="IDENT" id="C5">the cells</coref> having eosinophilic granules.</sentence>
+<sentence id="S4">Cell surface markers in <coref ref="C5" min="cells" type="IDENT" id="C6">the YJ cells</coref> were positive for CD33 and were negative for CD34, CD16 and CD23.</sentence>
+<sentence id="S5"><coref min="characteristics" id="C7">The eosinophilic characteristics of <coref min="cells" id="C8">YJ cells</coref></coref> were confirmed by histochemical staining with Fast-Green/Neutral-Red and by the expression of mRNAs for eosinophil-associated granule proteins, eosinophil cationic protein (ECP), eosinophil-derived neurotoxin (EDN), eosinophil peroxidase (EPO), and major basic protein (MBP), and for the Charcot-Leyden crystal (CLC) protein.</sentence>
+<sentence id="S6"><coref ref="C8" min="cells" type="IDENT" id="C9">The YJ cells</coref> could be induced towards monocytic differentiation by stimulation with <coref id="C10">phorbol 12-myristate 13-acetate (PMA)</coref>.</sentence>
+<sentence id="S7">The monocytic characteristics of <coref ref="C9" min="cells" type="IDENT" id="C11">YJ cells</coref> treated with <coref ref="C10" type="IDENT" id="C12">PMA</coref> were confirmed by morphological analysis with alpha-naphthyl butyrate esterase staining, by CD14 expression, and by increased expression of Egr-1 mRNA.</sentence>
+<sentence id="S8">Furthermore, <coref ref="C11" min="cells" type="IDENT" id="C13">YJ cells</coref> could be differentiated towards the neutrophil lineage by stimulation with <coref id="C14">all-trans retinoic acid (RA)</coref>.</sentence>
+<sentence id="S9"><coref ref="C13" min="cells" type="IDENT" id="C15">YJ cells</coref> treated in vitro with 2 microM RA differentiated into metamyelocytes and band neutrophils, and increased the number of nitroblue tetrazolium (NBT)-positive cells and increased gp91phox mRNA expression.</sentence>
+<sentence id="S10">Thus, <coref ref="C3" min="cell line" type="IDENT" id="C16">the YJ cell line</coref> exhibited <coref ref="C7" min="characteristics" type="IDENT" id="C17">eosinophilic characteristics</coref>, but was able to differentiate to <coref min="lineages" id="C18">the monocytic or neutrophilic lineages</coref> in response to <coref ref="C12" type="IDENT" id="C19">PMA</coref> or <coref ref="C14" type="IDENT" id="C20">RA</coref>, respectively.</sentence>
+<sentence id="S11">The expression of genes for transcription factors involved in myeloid differentiation was evaluated by Northern blot analysis.</sentence>
+<sentence id="S12">Increased expression of Egr-1 was observed with macrophage differentiation.</sentence>
+<sentence id="S13">In contrast, increased expressions of C/EBPbeta and MZF-1 mRNA occurred with neutrophilic differentiation.</sentence>
+<sentence id="S14"><coref ref="C16" min="cell line" type="IDENT" id="C21">The YJ cell line</coref> should be useful for elucidating the molecular mechanisms governing lineage switching from the eosinophil to <coref ref="C18" min="lineages" type="IDENT" id="C22">monocytic or neutrophil lineages</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

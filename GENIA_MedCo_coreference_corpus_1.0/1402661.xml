@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1402661">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1402661</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stable expression of <coref min="Rev protein" id="C1">transdominant Rev protein</coref> in <coref min="T cells" id="C2">human T cells</coref> inhibits <coref min="replication" id="C3"><coref id="C4">human immunodeficiency virus</coref> replication</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="Rev protein" type="OTHER" id="C5">The <coref ref="C4" type="IDENT" id="C6">human immunodeficiency virus (HIV)</coref> Rev protein</coref> is essential for viral structural protein expression (Gag, Pol, and Env) and, hence, for <coref ref="C3" min="replication" type="OTHER" id="C7">viral replication</coref>.</sentence>
+<sentence id="S3">In transient transfection assays, mutant forms of <coref ref="C5" type="OTHER" id="C8">Rev</coref> have been identified that inhibit wild-type <coref ref="C8" type="IDENT" id="C9">Rev</coref> activity and therefore suppress <coref ref="C7" min="replication" type="IDENT" id="C10">viral replication</coref>.</sentence>
+<sentence id="S4">To determine whether <coref ref="C5" min="Rev proteins" type="OTHER" id="C11">such transdominant Rev proteins</coref> could provide long-term protection against <coref min="infection" id="C12"><coref ref="C6" type="IDENT" id="C13">HIV</coref> infection</coref> without affecting <coref min="function" id="C14">T cell function</coref>, T leukemia cell lines were stably transduced with a retroviral vector encoding <coref min="mutant" id="C15">a transdominant mutant of <coref ref="C5" type="IDENT" id="C16">the Rev protein</coref></coref>, <coref ref="C15" type="APPOS" id="C17">M10</coref>.</sentence>
+<sentence id="S5">While <coref min="cell lines" id="C18">all the M10-expressing cell lines</coref> remained infectable by <coref type="IDENT" id="C19">HIV-1</coref>, <coref ref="C18" min="cells" type="OTHER" id="C20">these same cells</coref> failed to support a productive replication cycle when infected with a cloned isolate of <coref ref="C19" type="IDENT" id="C21">HIV-1</coref>.</sentence>
+<sentence id="S6">In addition, two out of three M10-expressing CEM clones were also resistant to highly productive infection by a heterogeneous <coref ref="C21" type="IDENT" id="C22">HIV-1</coref> pool.</sentence>
+<sentence id="S7">Expression of <coref ref="C17" type="IDENT" id="C23">M10</coref> did not affect induction of <coref ref="C13" type="IDENT" id="C24">HIV</coref> transcription mediated by the kappa B regulatory element or Tat.</sentence>
+<sentence id="S8">Importantly, constitutive expression of <coref ref="C23" type="IDENT" id="C25">Rev M10</coref> did not alter the secretion of interleukin 2 in response to mitogen stimulation of EL-4 and Jurkat cells.</sentence>
+<sentence id="S9">The inhibition of <coref ref="C12" min="infection" type="IDENT" id="C26"><coref ref="C24" type="IDENT" id="C27">HIV</coref> infection</coref> in cells stably expressing <coref ref="C16" min="Rev protain" type="OTHER" id="C28">a transdominant Rev protein</coref>, in the absence of any deleterious effect on <coref ref="C14" min="function" type="IDENT" id="C29">T cell function</coref>, suggests that such a strategy could provide a therapeutic effect in <coref ref="C2" min="T lymphocytes" type="OTHER" id="C30">the T lymphocytes of acquired immunodeficiency syndrome patients</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

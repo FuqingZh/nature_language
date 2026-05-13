@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9919536">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9919536</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="activation" id="C1">NF-kappa B activation</coref> in vitro and in vivo: role of 26S proteasome.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It is becoming increasingly apparent that <coref id="C2">NF-kappa B</coref> plays a critical role in regulating the inflammatory response.</sentence>
+<sentence id="S3">Data obtained from studies in our laboratories demonstrate that <coref id="C3">the proteasome</coref> plays an important role in the inflammatory cascade by regulating <coref ref="C1" min="activation" type="IDENT" id="C4">the activation of <coref ref="C2" type="IDENT" id="C5">NF-kappa B</coref></coref>.</sentence>
+<sentence id="S4">Indeed, the availability of selective and orally active proteasome inhibitors should prove useful in delineating the roles of <coref ref="C3" type="IDENT" id="C6">the proteasome</coref> and <coref ref="C5" type="IDENT" id="C7">NF-kappa B</coref> in other pathophysiological conditions such as cancer and heart disease.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

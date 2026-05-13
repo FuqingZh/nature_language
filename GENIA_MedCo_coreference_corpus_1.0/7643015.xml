@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7643015">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7643015</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cellular and molecular mechanisms of IFN-gamma production induced by <coref id="C58">IL-2</coref> and <coref id="C59">IL-12</coref> in <coref min="cell line" id="C72">a human NK cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Interferon-gamma (IFN-gamma)</coref> is an important immunoregulatory protein produced predominantly by <coref id="C9">T cells</coref> and <coref id="C4">large granular lymphocytes (LGL)</coref> in response to different extracellular signals.</sentence>
+<sentence id="S3">In particular, <coref id="C5">two interleukins (ILs)</coref>, <coref ref="C5" type="PART-WHOLE" id="C60">IL-2</coref> and <coref ref="C5" type="PART-WHOLE" id="C61">IL-12</coref>, have been shown to be potent inducers of IFN-gamma gene expression in both <coref ref="C9" type="IDENT" id="C10">T cells</coref> and <coref ref="C4" type="IDENT" id="C11">LGL</coref>.</sentence>
+<sentence id="S4">Although it has been reported that there are <coref ref="C10" min="cell lines" type="PART-WHOLE" id="C12">some T cell lines</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> produce <coref ref="C3" type="IDENT" id="C14">IFN-gamma</coref> in response to IL-2 and IL-12 stimulation, there has as yet been no report of <coref min="cell line" id="C15">a natural killer (NK) cell line</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> responds in a similar manner.</sentence>
+<sentence id="S5">In this report we present <coref id="C17">evidence</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref ref="C72" min="nk3.3" type="IDENT" id="C28">the cell line NK3.3 derived from human NK cells</coref>, responds to both <coref ref="C58" type="IDENT" id="C62">IL-2</coref> and <coref ref="C59" type="IDENT" id="C63">IL-12</coref>, as measured by increases in <coref ref="C14" type="IDENT" id="C23">IFN-gamma</coref> and <coref min="mrna" id="C31">granulocyte-macrophage colony-stimulating factor (GM-CSF) cytoplasmic mRNA</coref> and protein expression.</sentence>
+<sentence id="S6">In addition, when used together <coref ref="C62" type="IDENT" id="C64">IL-2</coref> and <coref ref="C63" type="IDENT" id="C65">IL-12</coref> synergized in the induction of <coref ref="C23" type="IDENT" id="C25">IFN-gamma</coref> and GM-CSF and this synergy was attributed to an increased accumulation and stability of <coref ref="C25" type="IDENT" id="C26">the IFN-gamma</coref> and GM-CSF mRNAs.</sentence>
+<sentence id="S7">To investigate the signaling pathways involved in the gene induction, <coref min="inhibitors" id="C45">five inhibitors</coref>, <coref id="C43"><coref ref="C45" type="APPOS" id="C46">cyclosporin A (CsA)</coref>, transforming growth factor-beta, cycloheximide, genistein, and staurosporine A</coref>, were used in analyzing the effects of <coref ref="C64" type="IDENT" id="C66">IL-2</coref> and <coref ref="C65" type="IDENT" id="C67">IL-12</coref> on <coref ref="C28" type="IDENT" id="C29">NK3.3 cells</coref>.</sentence>
+<sentence id="S8">The results suggest that <coref min="activation" id="C38">activation of <coref id="C36">protein kinase C</coref></coref>, but not new protein synthesis, is required for <coref min="induction" id="C34">IL-2 induction of <coref ref="C26" type="IDENT" id="C30">IFN-gamma</coref> and <coref ref="C31" min="mrna" type="IDENT" id="C32">GM-CSF cytoplasmic mRNA</coref></coref>.</sentence>
+<sentence id="S9">In contrast, <coref min="induction" id="C35">IL-12 induction of IFN-gamma cytoplasmic mRNA</coref> appears to only partially depend on <coref ref="C38" min="activation" type="IDENT" id="C39">activation of <coref ref="C36" type="IDENT" id="C37">protein kinase C</coref></coref>.</sentence>
+<sentence id="S10">Furthermore, <coref ref="C34" type="WHOLE-PART" id="C40"><coref min="both" id="C48">both</coref> transforming <coref id="C41">growth factor-beta and genistein</coref>, <coref ref="C41" min="inhibitor" type="APPOS" id="C42">a tyrosine kinase inhibitor</coref></coref>, could suppress IL-2 and IL-12 signaling but <coref ref="C43" type="IDENT" id="C44">CsA</coref> was generally inactive.</sentence>
+<sentence id="S11">It also was observed that suppression of cytokine gene expression by <coref ref="C48" type="IDENT" id="C47">these agents</coref> was independent of the inhibition of proliferation.</sentence>
+<sentence id="S12">In addition, <coref ref="C66" type="IDENT" id="C68">IL-2</coref> but not <coref ref="C67" type="IDENT" id="C69">IL-12</coref> induced <coref min="factors" id="C51">nuclear factors NF-kappa B and AP1</coref>, and regulation of the nuclear levels of <coref ref="C51" type="IDENT" id="C49">these two DNA binding protein complexes</coref> is correlated with <coref ref="C30" type="IDENT" id="C50">IFN-gamma</coref> and <coref min="expression" id="C53">GM-CSF gene expression</coref>.</sentence>
+<sentence id="S13">These data indicate that <coref ref="C68" type="IDENT" id="C70">IL-2</coref> and <coref ref="C69" type="IDENT" id="C71">IL-12</coref> may have <coref min="pthways" id="C56">distinct signaling pathways leading to the induction of <coref ref="C50" type="IDENT" id="C52">IFN-gamma</coref> and <coref ref="C53" min="expression" type="IDENT" id="C54">GM-CSF gene expression</coref></coref>, and that <coref ref="C29" min="cell line" type="IDENT" id="C55">the NK3.3 cell line</coref> may serve as a novel model for dissecting the biochemical and molecular events involved in <coref ref="C56" type="IDENT" id="C57">these pathways</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

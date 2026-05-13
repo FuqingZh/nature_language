@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7823943">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7823943</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Distinct roles of <coref id="C1">the molecular chaperone hsp90</coref> in modulating <coref id="C2">dioxin receptor function</coref> via the basic helix-loop-helix and PAS domains.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The intracellular dioxin receptor</coref> mediates signal transduction by dioxin and functions as a ligand-activated transcription factor.</sentence>
+<sentence id="S3"><coref ref="C3" type="PRON" id="C4">It</coref> contains a basic helix-loop-helix (bHLH) motif contiguous with <coref id="C5">a Per-Arnt-Sim (PAS) homology region</coref>.</sentence>
+<sentence id="S4">In extracts from nonstimulated cells <coref ref="C3" min="receptor" type="IDENT" id="C6">the receptor</coref> is recovered in an inducible cytoplasmic form associated with <coref ref="C1" type="IDENT" id="C7">the 90-kDa heat shock protein (hsp90)</coref>, <coref ref="C7" type="APPOS" id="C8">a molecular chaperone</coref>.</sentence>
+<sentence id="S5">We have reconstituted ligand-dependent activation of <coref ref="C6" type="IDENT" id="C9">the receptor</coref> to a DNA-binding form by using <coref ref="C9" min="receptor" type="IDENT" id="C10">the dioxin receptor</coref> and <coref id="C11"><coref ref="C10" type="PRON" id="C12">its</coref> bHLH-PAS partner factor Arnt</coref> expressed by in vitro translation in <coref id="C13">reticulocyte lysate</coref>.</sentence>
+<sentence id="S6">Deletion of <coref min="domains" id="C14">the PAS domain of <coref ref="C10" min="receptor" type="IDENT" id="C15">the receptor</coref></coref> resulted in constitutive dimerization with <coref ref="C11" type="IDENT" id="C16">Arnt</coref>.</sentence>
+<sentence id="S7">In contrast, this receptor mutant showed low levels of xenobiotic response element-binding activity, indicating that <coref ref="C14" min="domain" type="IDENT" id="C17">the PAS domain</coref> may be important for DNA-binding affinity and/or specificity of <coref ref="C15" type="IDENT" id="C18">the receptor</coref>.</sentence>
+<sentence id="S8">It was not possible to reconstitute <coref ref="C2" min="function" type="IDENT" id="C19">dioxin receptor function</coref> with proteins expressed in <coref id="C20">wheat germ lysate</coref>.</sentence>
+<sentence id="S9">In line with these observations, <coref ref="C13" min="lysate" type="IDENT" id="C21">reticulocyte lysate</coref> but not <coref ref="C20" min="lysate" type="IDENT" id="C22">wheat germ lysate</coref> promoted the association of de novo synthesized dioxin receptor with <coref ref="C7" type="IDENT" id="C23">hsp90</coref>.</sentence>
+<sentence id="S10">At least two distinct domains of <coref ref="C18" type="IDENT" id="C24">the receptor</coref> mediated interaction with <coref ref="C23" type="IDENT" id="C25">hsp90</coref>: <coref id="C26">the ligand-binding domain</coref> located within <coref ref="C5" min="region" type="IDENT" id="C27">the PAS region</coref> and, surprisingly, <coref min="domain" id="C28">the bHLH domain</coref>.</sentence>
+<sentence id="S11">Whereas ligand-binding activity correlated with association with <coref ref="C25" type="IDENT" id="C29">hsp90</coref>, bHLH-hsp90 interaction appeared to be important for DNA-binding activity but not for dimerization of <coref ref="C24" type="IDENT" id="C30">the receptor</coref>.</sentence>
+<sentence id="S12">Several distinct roles for <coref ref="C29" type="IDENT" id="C31">hsp90</coref> in modulating <coref ref="C19" min="function" type="IDENT" id="C32">dioxin receptor function</coref> are therefore likely: correct folding of <coref ref="C26" min="domain" type="IDENT" id="C33">the ligand-binding domain</coref>, interference with Arnt heterodimerization, and folding of a DNA-binding conformation of <coref ref="C28" min="domain" type="IDENT" id="C34">the bHLH domain</coref>.</sentence>
+<sentence id="S13">Thus, the dioxin receptor system provides a complex and interesting model of the regulation of transcription factors by <coref ref="C31" type="IDENT" id="C35">hsp90</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,1 @@
+copy *.xml G_All.txt

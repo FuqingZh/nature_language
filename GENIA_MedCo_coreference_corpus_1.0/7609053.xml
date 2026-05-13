@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7609053">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7609053</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="site" id="C44">The peri-kappa B site</coref> mediates <coref min="activation" id="C12">human immunodeficiency virus type 2 enhancer activation</coref> in <coref id="C35">monocytes</coref> but not in <coref id="C24">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Human immunodeficiency virus type 2 (HIV-2)</coref>, like <coref id="C2">HIV-1</coref>, causes AIDS and is associated with AIDS cases primarily in West Africa.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C3">HIV-1</coref> and <coref ref="C1" type="IDENT" id="C4">HIV-2</coref> display <coref min="differences" id="C5">significant differences in nucleic acid sequence and in the natural history of clinical disease</coref>.</sentence>
+<sentence id="S4">Consistent with <coref ref="C5" min="differences" type="IDENT" id="C6">these differences</coref>, we have previously demonstrated that <coref min="region" id="C9">the enhancer/promoter region</coref> of <coref ref="C4" type="IDENT" id="C7">HIV-2</coref> functions quite differently from <coref ref="C9" type="PRON" id="C10">that</coref> of <coref ref="C3" type="IDENT" id="C8">HIV-1</coref>.</sentence>
+<sentence id="S5">Whereas activation of the HIV-1 enhancer following T-cell stimulation is mediated largely through binding of the transcription factor NF-kappa B to two adjacent kappa B sites in the HIV-1 long terminal repeat, <coref ref="C12" min="activation" type="IDENT" id="C11">activation of the HIV-2 enhancer</coref> in <coref ref="C35" type="IDENT" id="C34">monocytes</coref> and <coref ref="C24" type="IDENT" id="C25">T cells</coref> is dependent on four cis-acting elements: a single kappa B site, <coref min="sites" id="C13">two purine-rich binding sites</coref>, <coref ref="C13" type="APPOS" id="C14">PuB1 and PuB2</coref>, and a pets site.</sentence>
+<sentence id="S6">We have now identified <coref min="element" id="C15">a novel cis-acting element within the HIV-2 enhancer, <coref ref="C44" min="site" type="IDENT" id="C19">immediately upstream of the kappa B site</coref></coref>, <coref ref="C15" type="APPOS" id="C18">designated peri-kappa B</coref>.</sentence>
+<sentence id="S7"><coref ref="C19" type="IDENT" id="C20">This site</coref> is conserved among isolates of <coref ref="C7" type="IDENT" id="C21">HIV-2</coref> and the closely related simian immunodeficiency virus, and transfection assays show <coref ref="C20" type="IDENT" id="C22">this site</coref> to mediate <coref ref="C11" min="activation" type="IDENT" id="C23">HIV-2 enhancer activation</coref> following stimulation of monocytic but not <coref ref="C25" type="IDENT" id="C26">T-cell lines</coref>.</sentence>
+<sentence id="S8">This is the first description of <coref min="element" id="C27">an HIV-2 enhancer element</coref> <coref ref="C27" type="RELAT" id="C28">which</coref> displays such monocyte specificity, and no comparable enhancer element has been clearly defined for <coref ref="C8" type="IDENT" id="C29">HIV-1</coref>.</sentence>
+<sentence id="S9">While a nuclear factor(s) from both peripheral blood monocytes and <coref ref="C26" type="IDENT" id="C30">T cells</coref> binds <coref ref="C22" min="site" type="IDENT" id="C31">the peri-kappa B site</coref>, electrophoretic mobility shift assays suggest that either a different protein binds to <coref ref="C31" type="IDENT" id="C32">this site</coref> in <coref ref="C34" type="IDENT" id="C33">monocytes</coref> versus <coref ref="C26" type="IDENT" id="C36">T cells</coref> or that the protein recognizing <coref ref="C27" min="element" type="IDENT" id="C37">this enhancer element</coref> undergoes differential modification in <coref ref="C33" type="IDENT" id="C38">monocytes</coref> and <coref ref="C36" type="IDENT" id="C39">T cells</coref>, thus supporting the transfection data.</sentence>
+<sentence id="S10">Further, while specific constitutive binding to <coref ref="C31" min="site" type="IDENT" id="C40">the peri-kappa B site</coref> is seen in <coref ref="C38" type="IDENT" id="C41">monocytes</coref>, stimulation with phorbol esters induces additional, specific binding.</sentence>
+<sentence id="S11">Understanding the monocyte-specific function of the peri-kappa B factor may ultimately provide insight into the different role <coref ref="C41" type="IDENT" id="C42">monocytes</coref> and <coref ref="C39" type="IDENT" id="C43">T cells</coref> play in HIV pathogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

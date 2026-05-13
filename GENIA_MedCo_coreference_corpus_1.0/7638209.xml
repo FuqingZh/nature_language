@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7638209">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7638209</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="overexpression" type="IDENT" id="C24">Overexpression of <coref id="C1">DR-nm23</coref></coref>, <coref ref="C1" min="protein" type="APPOS" id="C2">a protein encoded by a member of the nm23 gene family</coref>, inhibits granulocyte differentiation and induces apoptosis in <coref min="cells" id="C26">32Dc13 myeloid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="leukemia" id="C27">Chronic myelogenous leukemia</coref> evolves in <coref min="stages" id="C3">two clinically distinct stages</coref>: <coref ref="C3" min="phase" type="IDENT" id="C29">a chronic and a blast crisis phase</coref>.</sentence>
+<sentence id="S3">The molecular changes associated with chronic phase to blast crisis transition are largely unknown.</sentence>
+<sentence id="S4">We have identified <coref ref="C1" min="clone" type="IDENT" id="C8">a cDNA clone</coref>, <coref ref="C8" type="APPOS" id="C9">DR-nm23</coref>, differentially expressed in <coref min="library" id="C10">a blast-crisis cDNA library</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> has approximately 70% sequence similarity to <coref min="genes" id="C14">the putative metastatic suppressor genes</coref>, <coref ref="C14" type="PART-WHOLE" id="C12">nm23-H1</coref> and <coref ref="C14" type="PART-WHOLE" id="C13">nm23-H2</coref>.</sentence>
+<sentence id="S5">The deduced amino acid sequence similarity to the proteins encoded by <coref ref="C14" min="genes" type="IDENT" id="C15">these two latter genes</coref> is approximately 65% and includes domains and amino acid residues (the leucine zipper-like and the RGD domain, a serine and a histidine residue in the NH2- and in the COOH-terminal portion of the protein, respectively) postulated to be important for nm23 function.</sentence>
+<sentence id="S6"><coref id="C16">DR-nm23 mRNA</coref> is preferentially expressed at early stages of myeloid differentiation of highly purified CD34+ cells.</sentence>
+<sentence id="S7"><coref ref="C16" type="PRON" id="C17">Its</coref> constitutive expression in <coref ref="C26" min="cell line" type="IDENT" id="C18">the myeloid precursor 32Dc13 cell line</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> is growth-factor dependent for both proliferation and differentiation, results in inhibition of granulocytic differentiation induced by granulocyte colony-stimulating factor and causes apoptotic cell death.</sentence>
+<sentence id="S8">These results are consistent with a role for <coref ref="C9" type="IDENT" id="C20">DR-nm23</coref> in normal hematopoiesis and raise <coref id="C21">the possibility</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> <coref ref="C24" min="overexpression" type="IDENT" id="C25"><coref ref="C20" type="PRON" id="C23">its</coref> overexpression</coref> contributes to differentiation arrest, a feature of blastic transformation in <coref ref="C27" min="leukemia" type="IDENT" id="C28">chronic myelogenous leukemia</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

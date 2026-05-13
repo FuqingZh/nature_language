@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8786324">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8786324</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential regulation of IL-6 gene transcription and expression by <coref id="C1">IL-4</coref> and <coref id="C2">IL-10</coref> in <coref min="cell lines" id="C3">human monocytic cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">IL-4</coref> and <coref ref="C2" type="IDENT" id="C5">IL-10</coref> inhibit the cytokine production and mRNA expression by monocytes/macrophages.</sentence>
+<sentence id="S3">To investigate the molecular mechanism of the inhibitory effect on transcriptional or post-transcriptional regulation of IL-6 gene expression by <coref ref="C4" type="IDENT" id="C6">IL-4</coref> and <coref ref="C5" type="IDENT" id="C7">IL-10</coref>, we studied <coref min="production" id="C8">IL-6 production</coref>, <coref min="expression" id="C9">expression level of IL-6 mRNA</coref>, IL-6 promoter activity, transcriptional activity of NF-kappaB and NF-IL-6, and IL-6 mRNA stability in <coref ref="C3" min="cell lines" type="IDENT" id="C10">human monocytic cell lines</coref>, <coref ref="C10" type="IDENT" id="C11">THP-1 and U937</coref>, stimulated by <coref id="C12">PMA</coref> and <coref id="C13">LPS</coref> in the absence or the presence of <coref ref="C6" type="IDENT" id="C14">IL-4</coref> or <coref ref="C7" type="IDENT" id="C15">IL-10</coref>.</sentence>
+<sentence id="S4">Both <coref ref="C14" type="IDENT" id="C16">IL-4</coref> and <coref ref="C15" type="IDENT" id="C17">IL-10</coref> were seen to inhibit <coref ref="C8" min="production" type="IDENT" id="C18">IL-6 production</coref> and <coref ref="C9" min="expression" type="IDENT" id="C19">the expression of IL-6 mRNA</coref> in <coref ref="C11" min="cell lines" type="IDENT" id="C20">both monocytic cell lines studied</coref>.</sentence>
+<sentence id="S5">In chloramphenicol acetyltransferase assays, utilizing the transient transfection of a chloramphenicol acetyltransferase reporter plasmid containing <coref id="C21">the IL-6 gene promoter</coref>, <coref ref="C16" type="IDENT" id="C22">IL-4</coref>, but not <coref ref="C17" type="IDENT" id="C23">IL-10</coref>, suppressed the transcriptional activity of <coref ref="C21" type="IDENT" id="C24">the IL-6 gene promoter</coref> stimulated by <coref ref="C12" type="IDENT" id="C25">PMA</coref> and <coref ref="C13" type="IDENT" id="C26">LPS</coref>.</sentence>
+<sentence id="S6">Electrophoretic mobility shift assays showed that <coref ref="C22" type="IDENT" id="C27">IL-4</coref>, but not <coref ref="C23" type="IDENT" id="C28">IL-10</coref>, inhibited nuclear NF-kappaB activity, and that <coref ref="C27" type="IDENT" id="C29">IL-4</coref> and <coref ref="C28" type="IDENT" id="C30">IL-10</coref> did not affect NF-IL-6 activity.</sentence>
+<sentence id="S7">On the other hand, <coref ref="C30" type="IDENT" id="C31">IL-10</coref> enhanced the degradation of IL-6 mRNA in a mRNA stability assay.</sentence>
+<sentence id="S8">These results suggest that <coref ref="C27" type="IDENT" id="C32">IL-4</coref> may inhibit the transcription of the IL-6 gene by affecting NF-kappaB binding activity, while <coref ref="C31" type="IDENT" id="C33">IL-10</coref> may inhibit the IL-6 mRNA levels post-transcriptionally, without suppressing promoter activity.</sentence>
+<sentence id="S9">Therefore, we conclude that <coref ref="C32" type="IDENT" id="C34">IL-4</coref> and <coref ref="C33" type="IDENT" id="C35">IL-10</coref> inhibit <coref ref="C18" min="production" type="IDENT" id="C36">IL-6 production</coref> by different mechanisms in <coref ref="C10" min="cell lines" type="IDENT" id="C37">human monocytic cell lines</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

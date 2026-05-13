@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9044050">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9044050</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Heat-shock and cadmium chloride increase the vimentin mRNA and protein levels in U-937 human promonocytic cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Heat-shock</coref> for 2 hours at 42 degrees C, or the administration for 3 hours of 100 or 150 microM cadmium chloride, inhibited the subsequent proliferation activity, induced the expression of functional differentiation markers, and caused an increase in the amount of the stress-responsive HSP70 protein in U-937 human promonocytic cells.</sentence>
+<sentence id="S3">In addition, both heat and cadmium produced an increase in the amount of the intermediate filament protein vimentin, as determined by immunoblot and immunofluorescence assays.</sentence>
+<sentence id="S4">By contrast, the amounts of actin and beta-tubulin were not significantly altered.</sentence>
+<sentence id="S5">The amount of <coref min="mRNA" id="C2">vimentin mRNA</coref> was also increased during recovery from stress, indicating that vimentin expression was not exclusively regulated at the protein level.</sentence>
+<sentence id="S6">Although cadmium caused an early, transient stimulation of c-jun and c-fos expression and AP-1 binding activity, <coref ref="C1" type="IDENT" id="C3">heat-shock</coref> failed to alter both protooncogene expression and transcription factor binding, indicating that the stress-induced vimentin increase was not the result of AP-1-mediated transcriptional activation.</sentence>
+<sentence id="S7">Finally, it was observed that the rate of decay of <coref ref="C2" min="mRNA" type="IDENT" id="C4">vimentin mRNA</coref> upon actinomycin D administration was decreased in heat- and cadmium-pretreated cells in comparison to untreated cells.</sentence>
+<sentence id="S8">These results indicate that stress treatments cause <coref min="increase" id="C5">an increase in vimentin levels in promonocytic cells</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> may be explained at least in part by transcript stabilization.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

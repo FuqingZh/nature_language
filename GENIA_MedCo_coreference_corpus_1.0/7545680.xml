@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7545680">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7545680</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Direct demonstration of <coref min="dephosphorylation" id="C1">NFATp dephosphorylation</coref> and <coref min="localization" id="C2">nuclear localization</coref> in activated HT-2 cells using <coref min="antibody" id="C3">a specific NFATp polyclonal antibody</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Nuclear factor of activated T cells (NFAT)</coref> regulates transcription of a number of cytokine genes, and NFAT DNA binding activity is stimulated following T cell activation.</sentence>
+<sentence id="S3">Several lines of evidence have suggested that <coref ref="C4" type="IDENT" id="C5">NFAT</coref> is <coref min="substrate" id="C6">a substrate for <coref id="C7">calcineurin</coref></coref>, <coref ref="C7" type="APPOS" id="C8">a serine/threonine phosphatase</coref>.</sentence>
+<sentence id="S4">Using <coref ref="C3" min="antibody" type="IDENT" id="C9">a polyclonal antibody to <coref min="nfatp" id="C10">murine NFATp</coref></coref>, Western blot analysis of various mouse tissues demonstrated that the 110-130-kDa NFATp protein was highly expressed in thymus and spleen.</sentence>
+<sentence id="S5">Treatment of immunoprecipitated NFATp from untreated HT-2 cells with <coref ref="C7" type="IDENT" id="C11">calcineurin</coref> resulted in <coref ref="C1" min="dephosphorylation" type="IDENT" id="C12">the dephosphorylation of <coref ref="C10" type="IDENT" id="C13">NFATp</coref></coref>, demonstrating that <coref ref="C13" type="IDENT" id="C14">NFATp</coref> is <coref ref="C6" min="substrate" type="IDENT" id="C15">an in vitro substrate for <coref ref="C11" type="IDENT" id="C16">calcineurin</coref></coref>.</sentence>
+<sentence id="S6">NFATp immunoprecipitated from <coref min="cells" id="C17">32P-labeled HT-2 cells</coref> migrated as <coref min="protein" id="C18">an approximately 120-kDa protein</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> was localized to the cytosol of <coref ref="C17" type="IDENT" id="C20">the cells</coref>.</sentence>
+<sentence id="S7">Treatment of <coref ref="C20" type="IDENT" id="C21">the cells</coref> with ionomycin resulted in a decrease in the molecular weight of <coref ref="C14" type="IDENT" id="C22">NFATp</coref> and a loss of 32P, consistent with <coref ref="C12" min="dephosphorylation" type="IDENT" id="C23">NFATp dephosphorylation</coref>.</sentence>
+<sentence id="S8"><coref ref="C23" min="dephosphorylation" type="IDENT" id="C24">The dephosphorylation of <coref ref="C22" type="IDENT" id="C25">NFATp</coref></coref> was accompanied by <coref ref="C2" min="localization" type="IDENT" id="C26">localization of <coref ref="C25" type="IDENT" id="C27">the protein</coref> to the nuclear fraction</coref>.</sentence>
+<sentence id="S9">Both of these events were blocked by preincubation of <coref ref="C21" type="IDENT" id="C28">the cells</coref> with <coref id="C29">FK506</coref>, <coref ref="C29" min="inhibitor" type="APPOS" id="C30">a calcineurin inhibitor</coref>, consistent with <coref id="C31">the hypothesis</coref> <coref ref="C31" type="RELAT" id="C32">that</coref> <coref ref="C25" type="IDENT" id="C33">NFATp</coref> is <coref ref="C15" min="substrate" type="IDENT" id="C34">a calcineurin substrate</coref> in cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

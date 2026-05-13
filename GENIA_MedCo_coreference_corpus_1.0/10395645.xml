@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10395645">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10395645</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="activity" id="C1">NF-kappa B activity</coref> in <coref min="lymphocytes" id="C2">human T lymphocytes</coref> induces caspase-dependent apoptosis without detectable activation of caspase-1 and -3.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">NF-kappa B</coref> is involved in the transcriptional control of <coref min="genes" id="C4">various genes</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> act as extrinsic and intrinsic survival factors for <coref ref="C2" min="cells" type="IDENT" id="C6">T cells</coref>.</sentence>
+<sentence id="S3"><coref min="findings" id="C7">Our findings</coref> show that <coref min="suppression" id="C8">suppression of <coref ref="C1" min="activity" type="IDENT" id="C9">NF-kappa B activity</coref> with cell-permeable SN50 peptide</coref>, <coref ref="C8" type="RELAT" id="C10">which</coref> masks the nuclear localization sequence of <coref min="dimers" id="C11">NF-kappa B1 dimers</coref> and prevents <coref ref="C11" type="PRON" id="C12">their</coref> nuclear localization, induces apoptosis in resting normal human PBL.</sentence>
+<sentence id="S4">Inhibition of <coref ref="C3" type="IDENT" id="C13">NF-kappa B</coref> resulted in the externalization of phosphatidylserine, induction of DNA breaks, and morphological changes consistent with apoptosis.</sentence>
+<sentence id="S5">DNA fragmentation was efficiently blocked by the caspase inhibitor Z-VAD-fmk and partially blocked by Ac-DEVD-fmk, suggesting that <coref min="apoptosis" id="C14">SN50-mediated apoptosis</coref> is caspase-dependent.</sentence>
+<sentence id="S6">Interestingly, apoptosis induced by NF-kappa B suppression, in contrast to that induced by TPEN (N,N,N',N'-tetrakis [2-pyridylmethyl]ethylenediamine) or soluble Fas ligand (CD95), was observed in the absence of active death effector proteases caspase-1-like (IL-1 converting enzyme), caspase-3-like (CPP32/Yama/apopain), and caspase-6-like and without cleavage of caspase-3 substrates poly(ADP-ribose) polymerase and DNA fragmentation factor-45.</sentence>
+<sentence id="S7"><coref ref="C7" min="findings" type="IDENT" id="C15">These findings</coref> suggest either low level of activation is required or that different caspases are involved.</sentence>
+<sentence id="S8">Preactivation of <coref ref="C6" min="cells" type="IDENT" id="C16">T cells</coref> resulting in NF-kappa B nuclear translocation protected cells from <coref ref="C14" min="apoptosis" type="IDENT" id="C17">SN50-induced apoptosis</coref>.</sentence>
+<sentence id="S9"><coref ref="C15" min="findings" type="IDENT" id="C18">Our findings</coref> demonstrate an essential role of <coref ref="C13" type="IDENT" id="C19">NF-kappa B</coref> in survival of naive PBL.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

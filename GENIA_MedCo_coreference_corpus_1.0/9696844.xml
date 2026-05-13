@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9696844">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9696844</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Recognition of <coref min="proteins" id="C1">herpes simplex virus type 2 tegument proteins</coref> by <coref min="cells" id="C2">CD4 T cells infiltrating <coref min="lesions" id="C3">human genital herpes lesions</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The local cellular immune response to herpes simplex virus (HSV) is important in the control of recurrent HSV infection.</sentence>
+<sentence id="S3">The antiviral functions of <coref ref="C2" min="cells" type="IDENT" id="C4">infiltrating CD4-bearing T cells</coref> may include cytotoxicity, inhibition of viral growth, lymphokine secretion, and support of humoral and CD8 responses.</sentence>
+<sentence id="S4">The antigens recognized by many HSV-specific CD4 T cells localizing to genital HSV-2 lesions are unknown.</sentence>
+<sentence id="S5">T cells recognizing antigens encoded within <coref min="units" id="C5">map units 0.67 to 0.73 of HSV DNA</coref> are frequently recovered from <coref ref="C3" min="lesions" type="IDENT" id="C6">herpetic lesions</coref>.</sentence>
+<sentence id="S6">Expression cloning with <coref ref="C5" min="region" type="IDENT" id="C7">this region of DNA</coref> now shows that <coref min="protein" id="C8">tegument protein VP22</coref> and the viral dUTPase, encoded by genes UL49 and UL50, respectively, are T-cell antigens.</sentence>
+<sentence id="S7">Separate epitopes in <coref ref="C8" type="IDENT" id="C9">VP22</coref> were defined for T-cell clones from each of three patients.</sentence>
+<sentence id="S8">Reactivity with <coref ref="C9" min="protein" type="IDENT" id="C10">the tegument protein</coref> encoded by UL21 was identified for an additional patient.</sentence>
+<sentence id="S9">Three new epitopes were identified in <coref id="C11">VP16</coref>, <coref ref="C11" min="protein" type="APPOS" id="C12">a tegument protein associated with <coref ref="C9" type="IDENT" id="C13">VP22</coref></coref>.</sentence>
+<sentence id="S10">Some tegument-specific CD4 T-cell clones exhibited cytotoxic activity against HSV-infected cells.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C1" min="proteins" type="IDENT" id="C14">herpes simplex tegument proteins</coref> are processed for antigen presentation in vivo and are possible candidate compounds for herpes simplex vaccines.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

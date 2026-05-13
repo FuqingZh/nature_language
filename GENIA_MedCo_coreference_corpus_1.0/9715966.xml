@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9715966">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9715966</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Specific glucocorticoid binding at different levels of <coref min="activity" id="C1">human motor activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We studied the number of glucocorticoid receptors and dissociation constant in isolated human lymphocytes as well as blood concentrations of hormones produced by <coref min="system" id="C2">the hypothalamic-hypophyseal-adrenocortical system</coref> in <coref min="series" id="C3">three experimental series</coref>: <coref ref="C3" min="levels" type="APPOS" id="C4">at normal (17 subjects), decreased (10 subjects, a 360-d head-down bed rest) and increased (8 subjects, physical exercise on bicycle ergometer) levels of <coref ref="C1" min="activity" type="IDENT" id="C5">motor activity</coref></coref>.</sentence>
+<sentence id="S3">In the first series we found that the number of <coref min="receptors" id="C6">glucocorticoid receptors</coref> and <coref min="constant" id="C7">dissociation constant</coref> did not depend on the season, on the age of subjects nor on cortisol concentrations in <coref id="C8">blood</coref>.</sentence>
+<sentence id="S4">In the second series we observed the following: at the end of the first month of <coref min="rest" id="C9">bed rest</coref> the number of <coref ref="C6" min="receptors" type="IDENT" id="C10">glucocorticoid receptors</coref> and receptor affinity significantly increased; at the beginning of the third month of <coref ref="C9" min="rest" type="IDENT" id="C11">bed rest</coref> <coref min="binding" id="C12">specific glucocorticoid binding</coref> significantly decreased and circadian rhythms of adrenocorticotropin and cortisol in <coref ref="C8" type="IDENT" id="C13">blood</coref> varied markedly; at the end of the sixth month of <coref ref="C11" min="rest" type="IDENT" id="C14">bed rest</coref> <coref min="number" id="C15">the number of <coref ref="C10" min="receptors" type="IDENT" id="C16">glucocorticoid receptors</coref></coref> returned to prebed rest levels and <coref ref="C7" min="constant" type="IDENT" id="C17">dissociation constant</coref> decreased.</sentence>
+<sentence id="S5">In the third series <coref min="exercises" id="C18">physical exercises</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> induced an activation of the <coref ref="C2" min="system" type="IDENT" id="C20">hypothalamic-hypophyseal-adrenocortical system</coref> (maximal physical exercises and prolonged submaximal exercises at 70% of maximal oxygen uptake) led to a significant increase in <coref ref="C15" min="number" type="IDENT" id="C21">the number of <coref ref="C16" min="receptors" type="IDENT" id="C22">glucocorticoid receptors</coref></coref> without changes of <coref ref="C17" min="constant" type="IDENT" id="C23">dissociation constant</coref>.</sentence>
+<sentence id="S6">These results indicate that both a decrease and an increase of <coref ref="C5" min="activity" type="IDENT" id="C24">human motor activity</coref> resulted in <coref min="changes" id="C25">significant changes of <coref ref="C12" min="binding" type="IDENT" id="C26">specific glucocorticoid binding</coref></coref> <coref ref="C25" type="RELAT" id="C27">which</coref> were not influenced by changes of circulating hormone concentrations in <coref ref="C13" type="IDENT" id="C28">blood</coref> but by some other factors affected by physical activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

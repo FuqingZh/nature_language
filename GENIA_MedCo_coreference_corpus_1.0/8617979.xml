@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8617979">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8617979</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of endogenous IL-1 beta and IL-1 receptor antagonist results in opposing effects on <coref min="expression" id="C1">HIV expression in chronically infected monocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A proportion of HIV-infected individuals experience episodes of localized or systemic bacterial infections caused by <coref id="C2">Gram-negative bacteria</coref>.</sentence>
+<sentence id="S3">Many of the clinical side effects of these infections are associated with the production of <coref id="C3">proinflammatory cytokines</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref> are induced primarily by <coref id="C5">LPS</coref>, <coref ref="C5" min="constituent" type="APPOS" id="C6">a constituent of the bacterial cell wall of <coref ref="C2" type="IDENT" id="C7">Gram-negative bacteria</coref></coref>.</sentence>
+<sentence id="S4">The present study examines the mechanisms involved in <coref ref="C5" type="IDENT" id="C8">LPS-</coref>mediated induction of <coref ref="C1" min="expression" type="IDENT" id="C9">HIV expression in <coref id="C10">U1 cells</coref></coref>, <coref ref="C10" min="cell line" type="APPOS" id="C11">a promonocytic cell line chronically infected with HIV</coref>.</sentence>
+<sentence id="S5">Stimulation of <coref ref="C10" type="IDENT" id="C12">U1 cells</coref> by <coref type="IDENT" id="C13">LPS</coref> alone induced minimal levels of <coref ref="C9" min="expression" type="IDENT" id="C14">HIV expression</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> was significantly enhanced by <coref id="C16">granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref>.</sentence>
+<sentence id="S6">Costimulation of <coref ref="C12" type="IDENT" id="C17">U1 cells</coref> with <coref ref="C13" type="IDENT" id="C18">LPS</coref> plus <coref ref="C16" type="IDENT" id="C19">GM-CSF</coref> resulted in the accumulation of steady-state levels of HIV RNA; however, only <coref min="induction" id="C20">a weak induction of HIV long terminal repeat-driven transcription</coref>, <coref ref="C20" type="RELAT" id="C21">which</coref> was not associated with the activation of the cellular transcription factor nuclear factor-kappa B, was noted.</sentence>
+<sentence id="S7">Costimulation of cells with <coref ref="C18" type="IDENT" id="C22">LPS</coref> plus <coref ref="C19" type="IDENT" id="C23">GM-CSF</coref> induced the production of proinflammatory cytokines, IL-8, IL-1 beta and IL-6, but not TNF-alpha.</sentence>
+<sentence id="S8">IL-1 receptor antagonist (ra) inhibited LPS enhancement of <coref ref="C14" min="expression" type="IDENT" id="C24">HIV expression in <coref ref="C23" type="IDENT" id="C25">GM-CSF-</coref>stimulated cells</coref>, suggesting that endogenous IL-1 was involved in <coref ref="C22" type="IDENT" id="C26">LPS-</coref>mediated viral production.</sentence>
+<sentence id="S9">In this regard, anti-inflammatory cytokines inhibited <coref ref="C22" type="IDENT" id="C27">LPS</coref> plus <coref ref="C25" type="IDENT" id="C28"><coref ref="C24" min="expression" type="IDENT" id="C29">GM-CSF-</coref>stimulated HIV expression</coref>, and this effect closely correlated with inhibition of IL-1 beta release and, in particular, with up-regulation of endogenous IL-1ra production.</sentence>
+<sentence id="S10">Thus, the balance between an endogenously produced viral inducer (IL-1 beta ) and an inhibitor (IL-1ra) may represent an important pathway leading to modulation of <coref ref="C1" min="expression" type="IDENT" id="C30">HIV expression from monocytic cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

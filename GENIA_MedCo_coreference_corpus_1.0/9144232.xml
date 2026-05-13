@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9144232">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9144232</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="leukemia" id="C1">Acute leukemia with promyelocytic features</coref> in <coref min="mice" id="C2">PML/RARalpha transgenic mice</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Acute promyelocytic leukemia (APL)</coref> is associated with reciprocal chromosomal translocations involving the retinoic acid receptor alpha (RARalpha) locus on chromosome 17.</sentence>
+<sentence id="S3">In the majority of cases, RARalpha translocates and fuses with the promyelocytic leukemia (PML) gene located on chromosome 15.</sentence>
+<sentence id="S4">The resulting fusion genes encode <coref id="C4">the two structurally unique PML/RARalpha and RARalpha/PML fusion proteins as well as aberrant PML gene products</coref>, the respective pathogenetic roles of <coref ref="C4" type="RELAT" id="C5">which</coref> have not been elucidated.</sentence>
+<sentence id="S5">We have generated <coref ref="C2" min="mice" type="IDENT" id="C6"><coref min="mice" id="C7">transgenic mice</coref> in <coref ref="C7" type="RELAT" id="C8">which</coref> the PML/RARalpha fusion protein is specifically expressed in the myeloid-promyelocytic lineage</coref>.</sentence>
+<sentence id="S6">During <coref ref="C6" type="PRON" id="C9">their</coref> first year of life, <coref ref="C6" min="mice" type="IDENT" id="C10">all the PML/RARalpha transgenic mice</coref> have <coref min="hematopoiesis" id="C11">an abnormal hematopoiesis</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> can best be described as a myeloproliferative disorder.</sentence>
+<sentence id="S7">Between 12 and 14 months of age, 10% of <coref ref="C10" type="PRON" id="C13">them</coref> develop <coref min="leukemia" id="C14">a form of acute leukemia with a differentiation block at the promyelocytic stage</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> closely mimics human APL even in <coref ref="C14" type="PRON" id="C16">its</coref> response to retinoic acid.</sentence>
+<sentence id="S8">Our results are <coref min="evidence" id="C17">conclusive in vivo evidence</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> PML/RARalpha plays a crucial role in the pathogenesis of <coref ref="C3" type="IDENT" id="C19">APL</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

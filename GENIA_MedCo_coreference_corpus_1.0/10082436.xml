@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10082436">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10082436</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Impaired binding of a DQ2 and DQ8-binding HSV VP16 peptide to a DQA1*0501/DQB1*0302 trans class II heterodimer.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="molecules" id="C1">DQalpha and DQbeta trans heterodimeric HLA-DQ molecules</coref> form in individuals heterozygous for the DQ2 and DQ8 specificities.</sentence>
+<sentence id="S3">Unique functions and disease associations have been postulated for <coref ref="C1" min="trans-dimers" type="IDENT" id="C2">such trans-dimers</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> may be different from cis-encoded DQ molecules encoded by the corresponding haplotypes.</sentence>
+<sentence id="S4">We analyzed the ability of the trans-dimer encoded by HLA-DQA1*0501/DQB1*0302 to bind <coref min="antigen" id="C4">a peptide antigen</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> interacts with DQ molecules encoded by both parental haplotypes.</sentence>
+<sentence id="S5">Markedly impaired binding was observed, consistent with both the use of different anchor residues and with changes in levels of DQ cis-dimer availability for peptide binding interactions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

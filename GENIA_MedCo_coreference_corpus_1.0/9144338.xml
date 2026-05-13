@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9144338">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9144338</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Quantification of <coref min="mrna" id="C1">vitamin D receptor mRNA</coref> by <coref min="reaction" id="C2">competitive polymerase chain reaction</coref> in <coref id="C3">PBMC</coref>: lack of correspondence with common allelic variants.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It has been recently claimed that <coref min="polymorphism" id="C4">polymorphism for <coref id="C5">the vitamin D receptor (VDR)</coref></coref> influences several aspects of calcium and bone metabolism.</sentence>
+<sentence id="S3">To evaluate the physiologic plausibility of these claims, we compared the abundance of <coref ref="C1" min="mrna" type="IDENT" id="C6">the VDR mRNA</coref> in <coref ref="C3" type="IDENT" id="C7">peripheral blood mononuclear cells (PBMCs)</coref> between different VDR genotypes using <coref min="method" id="C8">a quantitative reverse transcribed polymerase chain reaction-based method</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C9">The method</coref> is based on the coamplification of VDR cDNA and an internal standard consisting of known concentrations of a human VDR CDNA mutated at a BglII restriction site; the interassay coefficient of variation is 11%.</sentence>
+<sentence id="S5">To validate <coref ref="C9" type="IDENT" id="C10">the method</coref>, we made use of earlier receptor binding studies indicating that normal human monocytes and activated, but not resting, lymphocytes expressed <coref ref="C5" type="IDENT" id="C11">the VDR</coref>.</sentence>
+<sentence id="S6">The concentration of <coref ref="C6" min="mrna" type="IDENT" id="C12">the VDR mRNA</coref> was 10(-8) to 10(-7) g/g of total RNA in cell-sorted monocytes and in in vitro activated lymphocytes, but only 10(-12) g/g of total mRNA in resting lymphocytes, establishing that the VDR mRNA determined by <coref ref="C10" min="method" type="IDENT" id="C13">our method</coref> in <coref ref="C7" type="IDENT" id="C14">PBMCs</coref> is due to constitutive expression in monocytes.</sentence>
+<sentence id="S7">Following an initial genotype screening of 85 normal volunteers by <coref ref="C2" min="reaction" type="IDENT" id="C15">polymerase chain reaction</coref> or restriction fragment length polymorphism analysis, 14 individuals with the Bb genotype, 12 with the bb genotype, and 12 with the BB genotype were selected.</sentence>
+<sentence id="S8">The concentration of <coref ref="C12" min="mrna" type="IDENT" id="C16">the VDR mRNA</coref>, corrected for the number of monocytes, was similar among the three genotype groups, as were <coref min="variables" id="C17">the other variables examined</coref>: <coref ref="C17" type="IDENT" id="C18">serum calcitriol, serum osteocalcin, and vertebral and hip bone density</coref>.</sentence>
+<sentence id="S9">We conclude that <coref ref="C4" min="polymorphism" type="IDENT" id="C19">VDR polymorphism</coref> does not affect the abundance of <coref ref="C16" min="mrna" type="IDENT" id="C20">the VDR mRNA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

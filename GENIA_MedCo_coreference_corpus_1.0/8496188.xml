@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8496188">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8496188</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Oxidoreductive regulation of <coref ref="C3" type="IDENT" id="C1">nuclear factor kappa B</coref>.</sentence>
+<sentence id="S2">Involvement of a cellular reducing catalyst thioredoxin.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">We have investigated an oxidoreductive regulatory pathway for the DNA binding activity of <coref min="transcription factor" id="C2">a pleiotropic cellular transcription factor</coref>, <coref ref="C2" type="APPOS" id="C3">nuclear factor kappa B (NF kappa B)</coref>, has been investigated by using <coref ref="C3" type="IDENT" id="C4">NF kappa B</coref> prepared from the nucleus and the cytosol of the primary human T lymphocytes.</sentence>
+<sentence id="S4">We show that a cellular reducing catalyst <coref id="C5">thioredoxin (Trx)</coref> plays a major role in activation of the DNA binding of <coref ref="C4" type="IDENT" id="C6">NF kappa B</coref> in vitro and stimulation of transcription from <coref min="gene expression" id="C7">the NF kappa B-dependent gene expression</coref>.</sentence>
+<sentence id="S5">We demonstrate evidence suggesting that redox regulation of <coref ref="C6" type="IDENT" id="C8">NF kappa B</coref> by <coref ref="C5" type="IDENT" id="C9">Trx</coref> might be exerted at a step after dissociation of <coref min="molecule" id="C10">the inhibitory molecule I kappa B</coref>, <coref ref="C10" min="protein" type="APPOS" id="C11">a cytosolic-anchoring protein for <coref ref="C6" type="IDENT" id="C12">NF kappa B</coref></coref>.</sentence>
+<sentence id="S6">To examine the effect of <coref ref="C9" type="IDENT" id="C13">Trx</coref> in intact cells, we performed transient assay with a chloramphenicol acetyltransferase-expressing plasmid under the control of <coref id="C14">human immunodeficiency virus (HIV) long terminal repeat</coref> and <coref min="plasmid" id="C15">an effector plasmid expressing <coref ref="C13" type="IDENT" id="C16">human Trx</coref></coref>.</sentence>
+<sentence id="S7">The promoter activity from <coref ref="C14" type="IDENT" id="C17">HIV long terminal repeat</coref> was greatly augmented by co-transfecting <coref ref="C15" min="plasmid" type="IDENT" id="C18">the <coref ref="C16" type="IDENT" id="C19">Trx-</coref>expressing plasmid</coref>, <coref ref="C18" type="RELAT" id="C20">whose</coref> effect was dependent on the <coref ref="C12" type="IDENT" id="C21">NF kappa B-</coref>binding sites.</sentence>
+<sentence id="S8">These findings have suggested that cysteine residue(s) of <coref ref="C21" type="IDENT" id="C22">NF kappa B</coref> might be involved in the DNA-recognition by <coref ref="C22" type="IDENT" id="C23">NF kappa B</coref> and that the redox control mechanism mediated by <coref ref="C16" type="IDENT" id="C24">Trx</coref> might have a regulatory role in <coref ref="C7" min="gene expression" type="OTHER" id="C25">the NF kappa B-mediated gene expression</coref>.</sentence>
+<sentence id="S9">These results may also provide a clue to understanding of <coref min="process" id="C26">the molecular process of AIDS pathogenesis</coref> and <coref ref="C26" type="PRON" id="C27">its</coref> possible biochemical intervention.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

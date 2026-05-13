@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8388998">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8388998</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cell-specific bifunctional role of Jun oncogene family members on <coref id="C1">glucocorticoid receptor-</coref>dependent transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Interaction between <coref id="C2">protein kinase C (PKC)-</coref> and <coref ref="C1" type="IDENT" id="C3">glucocorticoid receptor (GR)-</coref>mediated signaling is suggested by the ability of the PKC activating phorbol ester <coref id="C4">12-O-tetradecanoylphorbol-13-acetate (TPA)</coref> to inhibit GR-dependent transcription of <coref id="C5">the mouse mammary tumor virus (MMTV) long terminal repeat (LTR)</coref>.</sentence>
+<sentence id="S3">Here we report that this interference is cell specific, as <coref ref="C4" type="IDENT" id="C6">TPA</coref> augmented dexamethasone-induced transcriptional activation of <coref ref="C5" type="IDENT" id="C7">the MMTV LTR</coref> in several T cell lines but was inhibitory in NIH-3T3 fibroblasts.</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C8">TPA-</coref><coref ref="C3" type="IDENT" id="C9">GR</coref> synergism was determined to have occurred at the <coref id="C10"><coref ref="C3" type="IDENT" id="C11">GR-</coref>responsive element (GRE)</coref> level by functional analysis of deletion mutants or synthetic GRE oligonucleotides driving chloramphenicol acetyl-transferase expression.</sentence>
+<sentence id="S5">Synergism required an intact GR DNA-binding domain, whereas amino- or carboxyl-terminal domains were dispensable.</sentence>
+<sentence id="S6">The effect was abrogated by the PKC inhibitor staurosporine, suggesting a role for PKC.</sentence>
+<sentence id="S7">Increased c-jun, jun-B, and jun-D expression above basal levels and increased transcriptional activity of AP-1/TPA responsive elements fused to chloramphenicol acetyl-transferase vectors were observed in T cells treated with <coref ref="C4" type="IDENT" id="C12">TPA</coref> alone or in combination with dexamethasone.</sentence>
+<sentence id="S8">The ability of Jun proteins to cooperate with <coref ref="C11" type="IDENT" id="C13">GR</coref> in <coref min="cells" id="C14">T cells</coref> has been investigated after transfection of <coref min="vectors" id="C15">c-jun, jun-B, or jun-D expression vectors</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> augmented <coref ref="C13" type="IDENT" id="C17">GR-</coref>dependent transcription from either <coref ref="C7" type="IDENT" id="C18">MMTV LTR</coref> or <coref ref="C10" type="IDENT" id="C19">GRE</coref>.</sentence>
+<sentence id="S9">Conversely, c-jun and jun-B transfection blunted <coref ref="C17" type="IDENT" id="C20">GR-</coref>dependent transcription in <coref id="C21">HeLa cells</coref>.</sentence>
+<sentence id="S10">The presence of <coref id="C22">c-fos</coref> had a negative influence on <coref ref="C20" type="IDENT" id="C23">GR</coref> function and correlated with the cell-specific synergistic or antagonistic activity of Jun with respect to <coref ref="C23" type="IDENT" id="C24">GR</coref>; high basal expression of <coref ref="C22" type="IDENT" id="C25">c-fos</coref> as well as AP-1 DNA binding and transcriptional activity were observed in <coref ref="C21" type="IDENT" id="C26">HeLa cells</coref>, but not in <coref ref="C14" type="IDENT" id="C27">T cells</coref>.</sentence>
+<sentence id="S11">Furthermore overexpression of exogenous c-fos has an inhibitory effect on <coref ref="C24" type="IDENT" id="C28">GR-</coref>dependent transcription from GRE in <coref ref="C27" type="IDENT" id="C29">T cells</coref>.</sentence>
+<sentence id="S12">We propose that Jun plays a bifunctional role on <coref ref="C28" type="IDENT" id="C30">GR-</coref>dependent transcriptional activation of <coref ref="C19" type="IDENT" id="C31">GRE</coref>, selecting either synergistic or antagonistic activity depending on the cell-specific microenvironment.</sentence>
+<sentence id="S13">In this regard, intracellular levels of <coref ref="C25" type="IDENT" id="C32">c-fos</coref> appear to be influential.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

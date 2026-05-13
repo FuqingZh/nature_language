@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9700053">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9700053</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="promoter" id="C1">Human 15-lipoxygenase gene promoter</coref>: analysis and identification of DNA binding sites for IL-13-induced regulatory factors in <coref id="C2">monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to study the transcriptional control of 15-LO expression, we have cloned and sequenced the human 15-LO promoter region.</sentence>
+<sentence id="S3"><coref ref="C1" min="promoter" type="IDENT" id="C3">The 15-LO promoter</coref> is associated with a CpG island at the 5'-end of the gene, and sequence analysis reveals putative Sp1 and Ap2 binding site/s and absence of TATA or CAAT motifs.</sentence>
+<sentence id="S4">Transcription is initiated at one major site.</sentence>
+<sentence id="S5">Using deletion constructs, we have defined an active promoter region of 1056 bp.</sentence>
+<sentence id="S6">Gel-shift assays revealed that transcriptional factor(s) induced only in response to IL-13 treatment of human peripheral blood monocytes bind to <coref min="dna" id="C4">the 15-LO promoter DNA</coref>.</sentence>
+<sentence id="S7"><coref min="regions" id="C5">Two regions</coref>, <coref ref="C5" type="APPOS" id="C6">DP1 (-140 to -92 bp) and DP2 (-353 to -304 bp) of <coref ref="C3" type="IDENT" id="C7">the promoter</coref></coref> were essential for transcription in HeLa cells and <coref ref="C2" min="monocytes" type="IDENT" id="C8">human peripheral monocytes</coref>.</sentence>
+<sentence id="S8">Hela nuclear extracts contained <coref min="nuclear factor(s)" id="C9">a specific nuclear factor(s) binding to <coref ref="C4" min="dna" type="IDENT" id="C10">15-LO promoter DNA</coref></coref> <coref ref="C9" type="RELAT" id="C11">which</coref> are distinct from those derived from IL-13-treated human peripheral monocyte nuclear extracts.</sentence>
+<sentence id="S9">In addition, fluorescent in situ hybridization (FISH) results refined the previous localization of 15-LO to human chromosome 17p13.3.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

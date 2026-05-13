@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7961690">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7961690</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Erythropoietin-dependent induction of <coref min="synthesis" id="C1">hemoglobin synthesis</coref> in <coref min="cell line" id="C2">a cytokine-dependent cell line M-TAT</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">M-TAT</coref> is a cytokine-dependent cell line with the potential to differentiate along the erythroid and megakaryocytic lineages.</sentence>
+<sentence id="S3">We cultured M-TAT cells long term (&gt; 1 year) in the continuous presence of <coref id="C4">erythropoietin (EPO)</coref>, <coref min="factor" id="C5">granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref>, or stem cell factor (SCF).</sentence>
+<sentence id="S4">These long term cultures are referred to as M-TAT/EPO, M-TAT/GM-CSF, and M-TAT/SCF cells, respectively.</sentence>
+<sentence id="S5">Hemoglobin concentration and gamma-globin and erythroid delta-aminolevulinate synthase mRNA levels were significantly higher in M-TAT/EPO cells than in <coref min="cells" id="C6">M-TAT/GM-CSF cells</coref>.</sentence>
+<sentence id="S6">When the supplemented cytokine was switched from <coref ref="C5" type="IDENT" id="C7">GM-CSF</coref> to <coref ref="C4" type="IDENT" id="C8">EPO</coref>, <coref ref="C1" min="synthesis" type="IDENT" id="C9">hemoglobin synthesis</coref> in <coref ref="C6" min="cells" type="IDENT" id="C10">M-TAT/GM-CSF cells</coref> increased rapidly (within 5 h), and the level of GATA-1 mRNA increased.</sentence>
+<sentence id="S7">In contrast, the addition of <coref ref="C7" type="IDENT" id="C11">GM-CSF</coref> to the M-TAT/EPO cell culture decreased the amount of hemoglobin, even in the presence of <coref ref="C8" type="IDENT" id="C12">EPO</coref>, indicating that the EPO signal for erythroid differentiation is suppressed by <coref ref="C11" type="IDENT" id="C13">GM-CSF</coref>.</sentence>
+<sentence id="S8">Thus, erythroid development of M-TAT cells is promoted by <coref ref="C12" type="IDENT" id="C14">EPO</coref> and suppressed by <coref ref="C13" type="IDENT" id="C15">GM-CSF</coref>.</sentence>
+<sentence id="S9">These results support <coref min="hypothesis" id="C16">the hypothesis</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> <coref ref="C14" type="IDENT" id="C18">EPO</coref> actively influences the programming of gene expression required for erythroid progenitor cell differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8695863">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8695863</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref id="C15">LYSP100-</coref>associated nuclear domains (LANDs)</coref>: description of <coref min="class" id="C2">a new class of subnuclear structures</coref> and <coref ref="C2" type="PRON" id="C3">their</coref> relationship to PML nuclear bodies.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The PML gene is fused to the retinoic acid receptor alpha (RAR alpha) gene in t(15;17) acute promyelocytic leukemia (APL), creating a PML-RAR alpha fusion oncoprotein.</sentence>
+<sentence id="S3">The PML gene product has been localized to subnuclear dot-like structures variously termed PODs, ND10s, Kr bodies, or <coref id="C9">PML nuclear bodies (PML NBs)</coref>.</sentence>
+<sentence id="S4">The present study describes the cloning of <coref min="gene" id="C4">a lymphoid-restricted gene</coref>, <coref ref="C4" type="APPOS" id="C5">LYSP100</coref>, <coref ref="C5" type="RELAT" id="C6">that</coref> is homologous to <coref min="protein" id="C11"><coref min="protein" id="C7">another protein</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> localizes to <coref ref="C9" type="IDENT" id="C10">PML NBs</coref></coref>, <coref ref="C11" type="APPOS" id="C12">SP100</coref>.</sentence>
+<sentence id="S5">In addition to SP100 homology regions, one LYSP100 cDNA isoform contains a bromodomain and <coref id="C13">a PHD/TTC domain</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> are present in a variety of transcriptional regulatory proteins.</sentence>
+<sentence id="S6">By immunofluorescence, <coref ref="C15" type="IDENT" id="C16">LYSP100</coref> was localized to <coref min="dots" id="C17">nuclear dots</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> were surprisingly largely nonoverlapping with <coref ref="C10" type="IDENT" id="C19">PML NBs</coref>.</sentence>
+<sentence id="S7">However, a minority of LYSP100 nuclear dots exactly colocalized with <coref id="C36">PML</coref> and <coref ref="C12" type="IDENT" id="C20">SP100</coref>.</sentence>
+<sentence id="S8">We term <coref ref="C1" min="structures" type="IDENT" id="C22">the LYSP100 structures "LANDs,"</coref> for <coref ref="C22" type="IDENT" id="C24"><coref ref="C16" type="IDENT" id="C25">LYSP100-</coref>associated nuclear domains</coref>.</sentence>
+<sentence id="S9">Although <coref ref="C25" type="IDENT" id="C26">LYSP100</coref> is expressed only in lymphoid cells, <coref ref="C24" type="IDENT" id="C27">LANDs</coref> could be visualized in HeLa cells by transfection of a LYSP100 cDNA.</sentence>
+<sentence id="S10">Immunoelectron microscopy revealed <coref ref="C27" type="IDENT" id="C28">LANDs</coref> to be globular, electron-dense structures morphologically distinct from the annular structures characteristic of <coref ref="C19" type="IDENT" id="C29">PML NBs</coref>.</sentence>
+<sentence id="S11"><coref ref="C28" type="IDENT" id="C30">LANDs</coref> were most often found in the nucleoplasm, but were also found at the nuclear membrane and in <coref id="C31">the cytoplasm</coref>, suggesting that <coref ref="C30" type="IDENT" id="C33">these structures</coref> may traffic between <coref ref="C31" type="IDENT" id="C32">the cytoplasm</coref> and the nucleus.</sentence>
+<sentence id="S12">By double-immunogold labeling of <coref ref="C36" type="IDENT" id="C35">PML</coref> and <coref ref="C26" type="IDENT" id="C34">LYSP100</coref>, some LANDs were shown to contain both <coref ref="C35" type="IDENT" id="C37">PML</coref> and <coref ref="C34" type="IDENT" id="C38">LYSP100</coref>.</sentence>
+<sentence id="S13">Thus, <coref ref="C35" type="IDENT" id="C39">PML</coref> is localized to <coref min="domain" id="C40">a second subnuclear domain</coref> <coref ref="C40" type="RELAT" id="C41">that</coref> is morphologically and biochemically distinct from <coref ref="C29" type="IDENT" id="C42">PML NBs</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9850850">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9850850</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The linkage between <coref min="development" id="C1">T-cell and dendritic cell development</coref> in the mouse thymus.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Thymic dendritic cells (DC)</coref> mediate negative selection at a relatively late stage of the T-cell developmental pathway.</sentence>
+<sentence id="S3">We present <coref id="C3">evidence</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C1" min="development" type="IDENT" id="C5">the development of <coref id="C6"><coref ref="C2" type="IDENT" id="C7">thymic DC</coref> and of T-lineage cells</coref></coref> is linked via a common precursor at an early stage of thymocyte development.</sentence>
+<sentence id="S4">T-lineage precursor populations from <coref min="thymus" id="C8">the adult mouse thymus</coref>, prior to T-cell receptor gene rearrangement, display a capacity to produce <coref ref="C6" type="IDENT" id="C9"><coref id="C10">DC</coref> as well as T cells</coref> in <coref ref="C8" type="IDENT" id="C11">the thymus</coref>, and are very efficient precursors of <coref ref="C10" type="IDENT" id="C12">DC</coref> in culture.</sentence>
+<sentence id="S5">These lymphoid/DC precursors have little capacity to form myeloid cells, indicating that <coref ref="C7" type="IDENT" id="C13">thymic DC</coref> are a lymphoid-related rather than myeloid-related lineage.</sentence>
+<sentence id="S6">In contrast to myeloid-related DC, granulocyte-macrophage colony-stimulating factor is not required for the development of these lymphoid-related DC in vivo or in vitro.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C14">DC</coref> can develop in mutant mice lacking mature T cells, provided the common precursors are present.</sentence>
+<sentence id="S8">However, in mutant mice lacking functional Ikaros transcription factors, there are deficiencies in lymphoid precursor cells, in mature lymphoid cells and in <coref ref="C14" type="IDENT" id="C15">DC</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

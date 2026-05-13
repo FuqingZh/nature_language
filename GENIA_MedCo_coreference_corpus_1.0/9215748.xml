@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9215748">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9215748</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C1">Expression of transcription factors</coref> during <coref min="differentiation" id="C2">sodium phenylacetate induced erythroid differentiation</coref> in <coref min="cells" id="C3">K562 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">During 15 days of <coref min="treatment" id="C4">treatment of <coref ref="C3" min="cells" type="IDENT" id="C5">K562 cells</coref> with sodium phenylacetate</coref>, we observed an increase in the cellular hemoglobin concentration with a similar increase in the expression of <coref min="mrna" id="C6">gamma-globin mRNA</coref>.</sentence>
+<sentence id="S3">Morphological studies demonstrated characteristic features of <coref ref="C2" min="differentiation" type="IDENT" id="C7">erythroid differentiation</coref> and maturation.</sentence>
+<sentence id="S4">At the same time there was no change in the level of expression of the cell surface antigenes CD33, CD34, CD45, CD71 and glycophorin A.</sentence>
+<sentence id="S5">Likewise, the level of <coref ref="C1" min="expression" type="IDENT" id="C8">expression of <coref id="C9">the erythroid transcription factors GATA-1, GATA-2, NF-E2, SCL and RBTN2</coref></coref>, <coref ref="C9" type="APPOS" id="C10">all</coref> expressed in untreated K562 cells, did not increase during <coref ref="C7" min="differentiation" type="IDENT" id="C11">sodium phenylacetate induced erythroid differentiation</coref>.</sentence>
+<sentence id="S6">The expression of the nuclear factors Evi-1 and c-myb, known to inhibit <coref ref="C11" min="differentiation" type="IDENT" id="C12">erythroid differentiation</coref>, did not decrease.</sentence>
+<sentence id="S7">We conclude that <coref ref="C4" min="treatment" type="IDENT" id="C13">sodium phenylacetate treatment of <coref ref="C5" min="cells" type="IDENT" id="C14">K562 cells</coref></coref> increases <coref ref="C6" min="mrna" type="IDENT" id="C15">gamma-globin mRNA</coref> and induces cell maturation as judged by morphology without affecting <coref ref="C8" min="expression" type="IDENT" id="C16">the expression of the erythroid transcription factors</coref>, <coref ref="C16" min="some" type="IDENT" id="C17"><coref id="C18">some</coref> of <coref ref="C18" type="RELAT" id="C19">which</coref></coref> are known to be involved in the regulation of beta-like globin genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

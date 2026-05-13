@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8444876">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8444876</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="element" id="C1">A serum response element</coref> and <coref min="site" id="C2">a binding site for <coref id="C3">NF-Y</coref></coref> mediate <coref min="response" id="C4">the serum response of <coref min="gene" id="C5">the human thrombospondin 1 gene</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of <coref ref="C5" type="IDENT" id="C6">thrombospondin 1 (TSP 1)</coref>, <coref ref="C6" min="member" type="APPOS" id="C7">a member of the TSP gene family</coref>, is rapidly induced by growth factors.</sentence>
+<sentence id="S3">We tested the ability of human TSP 1-chloramphenicol acetyltransferase constructs to respond to <coref id="C8">serum</coref> in stably transfected NIH-3T3 cells.</sentence>
+<sentence id="S4"><coref min="transcriptional elements" id="C9">Two transcriptional elements in the <coref ref="C6" type="IDENT" id="C10">TSP 1</coref> promoter</coref>, <coref ref="C9" type="APPOS" id="C11"><coref min="distal element" id="C12">a distal element at -1280</coref> and <coref min="proximal element" id="C13">a proximal element at -65</coref></coref>, were required for <coref ref="C4" min="response" type="IDENT" id="C14">the response of <coref ref="C10" type="IDENT" id="C15">the human TSP 1 gene</coref> to <coref ref="C8" type="IDENT" id="C16">serum</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C12" type="IDENT" id="C17">The distal element</coref> contains the 5'-CC(A + T)6GG-3' consensus sequence characteristic of <coref ref="C1" type="OTHER" id="C18">a serum-response element (SRE)</coref>.</sentence>
+<sentence id="S6">Deletions or mutations in <coref ref="C17" min="element" type="IDENT" id="C19">this element</coref> reduced <coref ref="C14" min="response" type="IDENT" id="C20">the serum response of <coref ref="C15" type="IDENT" id="C21">the TSP 1 gene</coref></coref> by 80-90%.</sentence>
+<sentence id="S7">In gel-shift assays, <coref id="C22"><coref ref="C19" min="element" type="IDENT" id="C23">the -1280 element</coref> and the c-fos SRE</coref> cross-competed, whereas <coref ref="C22" type="PRON" id="C24">their</coref> functional and binding mutants did not.</sentence>
+<sentence id="S8"><coref ref="C13" type="IDENT" id="C25">The proximal element</coref> contains <coref id="C26">the sequence 5'-GGCCAATGGG-3'</coref>, <coref ref="C26" type="RELAT" id="C27">which</coref> closely resembles the consensus binding motif for <coref ref="C3" type="IDENT" id="C28">the CCAAT-binding factor NF-Y</coref> (CBF, CP1, alpha CP1).</sentence>
+<sentence id="S9">Deletions or mutations in <coref ref="C25" min="element" type="IDENT" id="C29">this element</coref> also reduced <coref ref="C20" min="response" type="IDENT" id="C30">the serum response</coref> by 80-90%.</sentence>
+<sentence id="S10">Methylation interference analysis of the -65 region identified <coref min="pattern" id="C31">a pattern of contacts with nuclear factors</coref> resembling <coref ref="C31" type="PRON" id="C32">that</coref> for <coref ref="C28" type="IDENT" id="C33">NF-Y</coref>, and <coref id="C34"><coref ref="C2" min="site" type="IDENT" id="C35">an NF-Y-binding site</coref> and <coref ref="C29" min="element" type="IDENT" id="C36">the proximal <coref ref="C21" type="IDENT" id="C37">TSP 1</coref> element</coref></coref> cross-competed in gel-shift assays, whereas <coref ref="C34" type="PRON" id="C38">their</coref> binding mutants did not.</sentence>
+<sentence id="S11">Finally, an abbreviated <coref ref="C37" type="IDENT" id="C39">TSP 1</coref> promoter/5'-flank, containing <coref min="sites" id="C40">the SRE- and NF-Y-binding sites</coref>, mediated <coref min="response" id="C41">a serum response</coref> <coref ref="C41" type="RELAT" id="C42">that</coref> was close in magnitude to <coref ref="C41" type="PRON" id="C43">that</coref> of the parent promoter.</sentence>
+<sentence id="S12">We conclude that <coref ref="C30" min="response" type="IDENT" id="C44">the serum response of <coref ref="C39" type="IDENT" id="C45">the human TSP 1 gene</coref></coref> requires the coordinated function of <coref ref="C40" min="site" type="OTHER" id="C46">an SRE- and NF-Y-binding site</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

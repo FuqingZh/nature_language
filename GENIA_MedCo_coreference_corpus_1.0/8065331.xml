@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8065331">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8065331</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">DNA-binding</coref> and transcriptional regulatory properties of hepatic leukemia factor (HLF) and <coref id="C2">the t(17;19) acute lymphoblastic leukemia chimera E2A-HLF</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The t(17;19) translocation in acute lymphoblastic leukemias results in creation of <coref ref="C2" min="proteins" type="IDENT" id="C3">E2A-hepatic leukemia factor (HLF) chimeric proteins</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> contain <coref ref="C1" min="binding" type="IDENT" id="C5">the DNA-binding</coref> and protein dimerization domains of the basic leucine zipper (bZIP) protein HLF fused to a portion of <coref ref="C3" min="proteins" type="IDENT" id="C6">E2A proteins</coref> with transcriptional activation properties.</sentence>
+<sentence id="S3">An in vitro binding site selection procedure was used to determine DNA sequences preferentially bound by <coref min="proteins" id="C7">wild-type HLF and <coref ref="C3" min="proteins" type="IDENT" id="C8">chimeric E2A-HLF proteins</coref></coref> isolated from various t(17;19)-bearing leukemias.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C9">All</coref> were found to selectively bind the consensus sequence 5'-GTTACGTAAT-3' with high affinity.</sentence>
+<sentence id="S5"><coref ref="C7" min="proteins" type="IDENT" id="C10">Wild-type and chimeric HLF proteins</coref> also bound closely related sites identified previously for bZIP proteins of both the proline- and acidic amino acid-rich (PAR) and C/EBP subfamilies; however, <coref ref="C10" min="proteins" type="IDENT" id="C11">E2A-HLF proteins</coref> were significantly less tolerant of certain deviations from the HLF consensus binding site.</sentence>
+<sentence id="S6">These differences were directly attributable to loss of an HLF ancillary DNA-binding domain in <coref id="C12">all E2A-HLF chimeras</coref> and were further exacerbated by a zipper mutation in one isolate.</sentence>
+<sentence id="S7"><coref ref="C10" min="proteins" type="IDENT" id="C13">Both wild-type and chimeric HLF proteins</coref> displayed transcriptional activator properties in lymphoid and nonlymphoid cells on <coref min="genes" id="C14">reporter genes containing HLF or C/EBP consensus binding sites</coref>.</sentence>
+<sentence id="S8">But on <coref ref="C14" min="genes" type="IDENT" id="C15">reporter genes with nonoptimal binding sites</coref>, <coref ref="C12" type="PRON" id="C16">their</coref> transcriptional properties diverged and <coref ref="C12" type="IDENT" id="C17">E2A-HLF</coref> competitively inhibited activation by wild-type PAR proteins.</sentence>
+<sentence id="S9">These findings establish <coref min="spectrum" id="C18">a spectrum of binding site-specific transcriptional properties for <coref ref="C17" type="IDENT" id="C19">E2A-HLF</coref></coref> <coref ref="C18" type="RELAT" id="C20">which</coref> may preferentially activate expression of select subordinate genes as a homodimer and potentially antagonize expression of others through heteromeric interactions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

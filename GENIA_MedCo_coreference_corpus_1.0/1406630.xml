@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1406630">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1406630</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Selection of <coref min="motifs" id="C1">optimal kappa B/Rel DNA-binding motifs</coref>: <coref min="interaction" id="C2">interaction of <coref min="subunits" id="C3">both subunits of NF-kappa B</coref> with DNA</coref> is required for <coref id="C4">transcriptional activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Analysis of <coref ref="C3" min="subunits" type="IDENT" id="C5">the <coref id="C6">p50</coref> and <coref id="C7">p65</coref> subunits of <coref min="complex" id="C8">the NF-kappa B transcription factor complex</coref></coref> has revealed that <coref ref="C5" min="proteins" type="IDENT" id="C9">both proteins</coref> can interact with related DNA sequences through either homo- or heterodimer formation.</sentence>
+<sentence id="S3">In addition, <coref min="product" id="C10">the product of the proto-oncogene c-rel</coref> can bind to similar DNA motifs by <coref ref="C10" type="PRON" id="C11">itself</coref> or as a heterodimer with <coref ref="C6" type="IDENT" id="C12">p50</coref> or <coref ref="C7" type="IDENT" id="C13">p65</coref>.</sentence>
+<sentence id="S4">However, these studies have used a limited number of known kappa B DNA motifs, and the question of the optimal DNA sequences preferred by each homodimer has not been addressed.</sentence>
+<sentence id="S5">Using <coref min="proteins" id="C14">purified recombinant <coref ref="C12" type="IDENT" id="C15">p50</coref>, <coref ref="C13" type="IDENT" id="C16">p65</coref>, and c-Rel proteins</coref>, <coref ref="C1" min="motifs" type="OTHER" id="C17">optimal DNA-binding motifs</coref> were selected from a pool of random oligonucleotides.</sentence>
+<sentence id="S6">Alignment of <coref ref="C17" min="sequences" type="OTHER" id="C18">the selected sequences</coref> allowed us to predict a consensus sequence for binding of <coref min="proteins" id="C19">the individual homodimeric Rel-related proteins</coref>, and DNA-protein binding analysis of <coref ref="C18" min="sequences" type="OTHER" id="C20">the selected DNA sequences</coref> revealed sequence specificity of <coref ref="C14" type="OTHER" id="C21">the proteins</coref>.</sentence>
+<sentence id="S7">Contrary to previous assumptions, we observed that <coref ref="C16" type="IDENT" id="C22">p65</coref> homodimers can interact with a subset of DNA sequences not recognized by <coref ref="C15" type="IDENT" id="C23">p50</coref> homodimers.</sentence>
+<sentence id="S8">Differential binding affinities were also obtained with p50- and c-Rel-selected sequences.</sentence>
+<sentence id="S9">Using <coref min="motif" id="C24">either a p50- or p65- selected kappa B motif</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> displayed differential binding with respect to the other protein, little to no binding was observed with <coref ref="C21" min="complex" type="OTHER" id="C26">the heterodimeric NF-kappa B complex</coref>.</sentence>
+<sentence id="S10">Similarly, in <coref min="experiments" id="C27">transfection experiments</coref> in <coref ref="C27" type="RELAT" id="C28">which</coref> the selective kappa B binding sites were used to drive the expression of a chloramphenicol acetyltransferase reporter construct, <coref min="motifs" id="C29">the p65- and p50-selected motifs</coref> were activated only in the presence of <coref ref="C22" type="IDENT" id="C30">p65</coref> and p50/65 (a chimeric protein with the <coref ref="C23" type="IDENT" id="C31">p50</coref> DNA binding domain and <coref ref="C30" type="IDENT" id="C32">p65</coref> activation domain) expression vectors, respectively, and <coref ref="C29" type="PRON" id="C33">neither</coref> demonstrated a significant response to <coref id="C34">stimuli</coref> <coref ref="C34" type="RELAT" id="C35">that</coref> induce NF-kappa B activity.</sentence>
+<sentence id="S11">These findings demonstrate that <coref ref="C2" min="interaction" type="IDENT" id="C36">interaction of <coref ref="C5" min="subunits" type="IDENT" id="C37">both subunits of <coref ref="C26" min="complex" type="IDENT" id="C38">the heterodimeric NF-kappa B complex</coref></coref> with DNA</coref> is required for DNA binding and <coref ref="C4" type="IDENT" id="C39">transcriptional activation</coref> and suggest that <coref ref="C39" min="transcriptional activation" type="OTHER" id="C40">transcriptional activation mediated by <coref ref="C19" min="proteins" type="OTHER" id="C41">the individual rel-related proteins</coref></coref> will differ dramatically, depending on the specific kappa B motifs present.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

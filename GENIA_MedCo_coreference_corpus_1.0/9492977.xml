@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9492977">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9492977</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Genes</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> regulate interleukin-4 expression in T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Interleukin-4</coref> is <coref ref="C3" min="cytokine" type="IDENT" id="C4">an immunomodulatory cytokine</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> plays a central role in the regulation of allergic and atopic immune responses.</sentence>
+<sentence id="S3">Significant progress has been made in gaining a detailed understanding of the transcriptional regulation of the interleukin-4 gene.</sentence>
+<sentence id="S4">The recent identification and characterization of several key transcription factors has helped to elucidate the molecular mechanisms of T helper cell cytokine gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

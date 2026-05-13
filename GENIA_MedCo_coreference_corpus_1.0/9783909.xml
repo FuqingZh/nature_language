@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9783909">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9783909</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="display" id="C1">Differential RNA display</coref> identifies novel genes associated with decreased vitamin D receptor expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To characterize further the function of <coref min="receptor" id="C2">the intracellular vitamin D receptor (VDR)</coref>, we have developed <coref min="variants" id="C3">stable transfectant variants of <coref min="cell line" id="C4">a vitamin D-responsive cell line (U937)</coref></coref> <coref ref="C3" type="RELAT" id="C5">which</coref> express either decreased or increased numbers of <coref ref="C2" type="IDENT" id="C6">VDR</coref>.</sentence>
+<sentence id="S3">In this study we have analyzed changes in gene expression associated with this variable VDR expression.</sentence>
+<sentence id="S4">Initial experiments indicated that a 50% decrease in VDR levels was associated with a 2-fold increase in <coref min="proliferation" id="C7">cell proliferation</coref> and a similar rise in c-myc mRNA expression.</sentence>
+<sentence id="S5">Further studies were carried out using <coref ref="C1" min="display" type="IDENT" id="C8">differential RNA display (DD)</coref>.</sentence>
+<sentence id="S6">Sequence analysis of DD products revealed two cDNAs with identity to <coref min="products" id="C9">known gene products</coref>: <coref ref="C9" type="APPOS" id="C10">the catalytic sub-unit of DNA-protein kinase (DNA-PK(CS)), and the peroxisomal enzyme 17beta-hydroxysteroid dehydrogenase type IV (17beta-HSD IV)</coref>.</sentence>
+<sentence id="S7">Northern analysis confirmed that expression of both mRNAs was reduced in cells with decreased numbers of <coref ref="C6" type="IDENT" id="C11">VDR</coref>.</sentence>
+<sentence id="S8">Down-regulation of 17beta-HSD IV mRNA expression was associated with enhanced estradiol inactivation by <coref ref="C4" min="cells" type="IDENT" id="C12">U937 cells</coref>, suggesting a link between estrogenic pathways and <coref ref="C7" min="proliferation" type="IDENT" id="C13">cell proliferation</coref>.</sentence>
+<sentence id="S9">Further Northern analyses indicated that there was no significant change in 17beta-HSD IV or DNA-PK(CS) mRNA levels following treatment with 1,25(OH)2D3, although expression of both genes varied with changes in <coref ref="C13" min="proliferation" type="IDENT" id="C14">cell proliferation</coref>.</sentence>
+<sentence id="S10">These data suggest that, in addition to <coref ref="C11" type="PRON" id="C15">its</coref> established role as a hormone-dependent trans-activator, <coref ref="C11" type="IDENT" id="C16">VDR</coref> may influence gene expression by ligand-independent mechanisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

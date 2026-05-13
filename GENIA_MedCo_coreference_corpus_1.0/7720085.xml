@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7720085">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7720085</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of transcription factors in human T lymphocytes by <coref id="C1">aspirin-like drugs</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="drugs" type="IDENT" id="C2">Aspirin-like drugs (ALD)</coref> induce <coref id="C3">calcium mobilization</coref>, <coref ref="C3" type="APPOS" id="C4">an essential component of T cell activation</coref>, but do not induce the biosynthesis of IL-2.</sentence>
+<sentence id="S3">To understand the extent to which <coref ref="C2" type="IDENT" id="C5">ALD</coref> may mimic mitogenic stimulation, we studied cytoplasmic and nuclear signaling steps in <coref min="cells" id="C6">ALD-treated T cells</coref>.</sentence>
+<sentence id="S4">We found that <coref ref="C5" type="IDENT" id="C7">ALD</coref> induce <coref id="C8">a transient activation of protein kinase (PKC)</coref> but have no effect (in comparison to <coref id="C9">anti-CD3 antibodies</coref>) on protein tyrosine phosphorylation nor on PCL gamma 1 tyrosine phosphorylation.</sentence>
+<sentence id="S5"><coref ref="C3" min="mobilization" type="IDENT" id="C10">ALD-induced calcium mobilization</coref> and <coref ref="C8" min="activation" type="IDENT" id="C11">PKC activation</coref> are independent of tyrosine protein kinase activity as shown by the lack of effect of <coref id="C12">herbimycin</coref>, <coref ref="C12" type="APPOS" id="C13">a tyrosine-protein kinase-specific inhibitor</coref>.</sentence>
+<sentence id="S6">Although we detected no IL-2 mRNA in <coref ref="C6" min="cells" type="IDENT" id="C14">ALD-treated cells</coref>, the nuclei of <coref ref="C14" min="cells" type="IDENT" id="C15">these cells</coref> contain proteins capable of binding to <coref id="C16">three regulatory sequences in the IL-2 promoter region</coref>: <coref ref="C16" type="IDENT" id="C17">NFAT, NF kappa B, and AP-1</coref>.</sentence>
+<sentence id="S7">These binding activities are expressed only in activated T cells.</sentence>
+<sentence id="S8">The expression of AP-1 depended on <coref ref="C10" min="mobilization" type="IDENT" id="C18">calcium mobilization</coref> and <coref ref="C11" min="activation" type="IDENT" id="C19">PKC activation</coref>.</sentence>
+<sentence id="S9">These data suggest that <coref ref="C7" type="IDENT" id="C20">ALD</coref> cause transient but significant changes in T cell transmembrane signaling, although some events induced by stimulation with <coref ref="C9" min="anitbodies" type="IDENT" id="C21">anti-CD3 antibodies</coref> are not induced by <coref ref="C20" type="IDENT" id="C22">ALD</coref>.</sentence>
+<sentence id="S10">The signal is transmitted to the nucleus and induces DNA-binding activity by several transcription factors.</sentence>
+<sentence id="S11">However, the ALD stimulus is not capable of causing complete T cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

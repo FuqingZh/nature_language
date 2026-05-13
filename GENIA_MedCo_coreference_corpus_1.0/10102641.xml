@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10102641">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10102641</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of the immune response by progesterone-induced lymphocyte factors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Rat spleen and peripheral blood lymphocytes express <coref min="receptors" id="C1">progesterone receptors</coref> <coref ref="C1" type="RELAT" id="C2">whose</coref> concentration is increased greatly during the early phase of pregnancy.</sentence>
+<sentence id="S3">After stimulation of <coref id="C3">progesterone</coref> the expression of receptors was augmented 2-3 times.</sentence>
+<sentence id="S4">When <coref id="C4">cells</coref> were cultured in the presence of <coref ref="C3" type="IDENT" id="C5">progesterone</coref> <coref ref="C4" type="PRON" id="C6">they</coref> released <coref min="factor" id="C7"><coref min="factor" id="C8">a soluble factor</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> inhibited cellular immunoreactions (MLR, CRC) and cellular proliferation</coref> as measured by thymidine incorporation by spleen-cell culture.</sentence>
+<sentence id="S5"><coref ref="C7" min="factor" type="IDENT" id="C10">This factor</coref> also inhibited the synthesis of anti-DNP antibodies by <coref min="hybridoma" id="C11">a mouse hybridoma</coref> and diminished the proportion of <coref ref="C4" type="IDENT" id="C12">cells</coref> in phase S.</sentence>
+<sentence id="S6">However, the percentage of asymmetric molecules produced by <coref ref="C11" type="IDENT" id="C13">the hybridoma</coref> remained unaltered.</sentence>
+<sentence id="S7">These results support <coref id="C14">the hypothesis</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> soluble factors released by rat lymphocytes modulate the immune response of the mother and participate in <coref id="C16">the mechanism</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> protects the fetus against antipaternal antibodies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

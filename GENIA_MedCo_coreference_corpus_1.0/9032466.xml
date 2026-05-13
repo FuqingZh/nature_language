@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032466">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032466</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C1">Activation of <coref min="transcription factor" id="C2">the NF-kappaB transcription factor</coref></coref> in <coref id="C3">a T-lymphocytic cell line</coref> by <coref id="C4">hypochlorous acid</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">Reactive oxygen species (ROS)</coref> such as hydrogen peroxide serve as second messengers in <coref min="induction" id="C6">the induction of <coref ref="C2" type="IDENT" id="C7">the transcription factor NF-kappaB</coref></coref>, and hence in the activation and replication of human immunodeficiency virus type 1 (HIV-1) in human cells.</sentence>
+<sentence id="S3">During inflammatory reactions, <coref min="species" id="C8">many oxidative species</coref> are produced, one of <coref ref="C8" type="RELAT" id="C9">which</coref> is <coref ref="C4" type="IDENT" id="C10">hypochlorous acid (HOCl)</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> is responsible for the microbicidal effects of activated human polymorphonuclear leukocytes.</sentence>
+<sentence id="S4">Treatment of <coref ref="C3" type="IDENT" id="C12">a T-lymphocytic cell line</coref> with micromolar concentrations of <coref ref="C10" type="IDENT" id="C13">HOCl</coref> promoted the appearance of <coref ref="C7" type="IDENT" id="C14">transcription factor NF-kappaB</coref> (the heterodimer p50/p65) in the nucleus of <coref ref="C12" type="IDENT" id="C15">the cells</coref>, even in the absence of de novo protein synthesis.</sentence>
+<sentence id="S5">Western blot analysis of the NF-kappaB inhibitory subunits (IkappaB) demonstrated that both IkappaB-alpha proteolysis and p105 processing were induced by the treatment.</sentence>
+<sentence id="S6"><coref ref="C1" min="activation" type="IDENT" id="C16">NF-kappaB activation</coref> was very effective when <coref ref="C15" type="IDENT" id="C17">cells</coref> were subjected to hyperthermia before being treated with <coref ref="C13" type="IDENT" id="C18">HOCl</coref>.</sentence>
+<sentence id="S7">Various antioxidants, such as pyrrolidine dithiocarbamate, p-bromophenacyl-bromide and nordihydroguaiaretic acid could strongly reduce NF-kappaB translocation, demonstrating the importance of oxidative species in the transduction mechanism.</sentence>
+<sentence id="S8">Moreover, ACH-2 cells treated with <coref ref="C18" type="IDENT" id="C19">HOCl</coref> or <coref id="C20">H2O2</coref> released <coref id="C21">tumour necrosis factor-alpha (TNF-alpha)</coref> in the supernatants.</sentence>
+<sentence id="S9">The importance of TNF-alpha release in <coref ref="C6" min="induction" type="IDENT" id="C22">NF-kappaB induction</coref> by <coref ref="C19" type="IDENT" id="C23">HOCl</coref> or <coref ref="C20" type="IDENT" id="C24">H2O2</coref> was demonstrated by <coref id="C25">the fact</coref> <coref ref="C25" type="RELAT" id="C26">that</coref>: (1) the nuclear appearance of <coref ref="C14" type="IDENT" id="C27">NF-kappaB</coref> was promoted in untreated cells; and (2) synergism between <coref ref="C21" type="IDENT" id="C28">TNF-alpha</coref> and <coref ref="C23" type="IDENT" id="C29">HOCl</coref> was detected.</sentence>
+<sentence id="S10">Collectively, these results suggest that <coref ref="C29" type="IDENT" id="C30">HOCl</coref> should be considered as an oxidative species capable of inducing <coref ref="C27" type="IDENT" id="C31">NF-kappaB</coref> in <coref ref="C12" type="IDENT" id="C32">a T-lymphocytic cell line</coref> through a transduction mechanism involving <coref ref="C5" type="IDENT" id="C33">ROS</coref>, and having a long-distance effect through subsequent TNF-alpha release.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

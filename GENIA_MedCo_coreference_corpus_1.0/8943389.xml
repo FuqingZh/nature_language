@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8943389">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8943389</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref type="IDENT" id="C1">CD40</coref>, but not lipopolysaccharide and anti-IgM stimulation of <coref min="b lymphocytes" id="C2">primary B lymphocytes</coref>, leads to a persistent nuclear accumulation of <coref id="C6">RelB</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this study we analyzed the effect of <coref min="stimulation" id="C17">CD40 stimulation</coref> on the activity and nuclear appearance of Rel/nuclear factor kappaB (NF-kappaB) factors in <coref ref="C2" min="b lymphocytes" type="PART-WHOLE" id="C3">primary murine B lymphocytes</coref>.</sentence>
+<sentence id="S3">We show that triggering of <coref min="pathway(s)" id="C20">CD40 signaling pathway(s)</coref> by CD40 ligands expressed on L cells led to strong activation of an NF-kappaB-controlled beta-globin reporter gene in <coref ref="C3" min="b lymphocytes" type="IDENT" id="C4">primary B lymphocytes from transgenic mice</coref>.</sentence>
+<sentence id="S4">Analyses of nuclear translocation of individual members of Rel proteins after CD40 induction of <coref ref="C2" min="b cells" type="IDENT" id="C5">primary B cells</coref> showed a strong and long-lasting accumulation of <coref ref="C6" type="IDENT" id="C7">RelB</coref> and, less pronounced, of <coref id="C9">c-Rel</coref>.</sentence>
+<sentence id="S5">LPS stimulation did not give rise to a persistent nuclear accumulation of <coref ref="C7" type="IDENT" id="C8">RelB</coref> and <coref ref="C9" type="IDENT" id="C10">c-Rel</coref>, whereas nuclear c-Rel, but not <coref ref="C8" type="IDENT" id="C11">RelB</coref>, accumulated after B cell receptor stimulation.</sentence>
+<sentence id="S6"><coref ref="C1" type="IDENT" id="C12">CD40</coref> induced not only nuclear translocation but also de novo synthesis of RelB RNA and protein.</sentence>
+<sentence id="S7"><coref min="cells" id="C13">S107 plasmacytoma cells</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> express <coref ref="C12" type="IDENT" id="C15">CD40</coref> but are defective for the nuclear appearance of p50/p65-NF-kappaB, do not express <coref ref="C11" type="IDENT" id="C16">RelB</coref> after <coref ref="C17" min="stimulation" type="IDENT" id="C18">CD40 stimulation</coref>.</sentence>
+<sentence id="S8">In S107 cells stably transfected with relB genes, stimulation of nuclear RelB translocation by <coref ref="C15" type="IDENT" id="C19">CD40</coref> was observed.</sentence>
+<sentence id="S9">These results indicate that stimulation of <coref ref="C20" min="pathways" type="IDENT" id="C21">CD40 signaling pathways</coref> exerts a long-lasting stimulatory effect on both the transcription and nuclear translocation of <coref ref="C16" type="IDENT" id="C22">RelB</coref>.</sentence>
+<sentence id="S10">Since LPS and anti-IgM were unable to activate <coref ref="C22" type="IDENT" id="C23">RelB</coref>, <coref ref="C19" type="IDENT" id="C24">CD40</coref> appears to trigger a special program of gene expression involved in the proliferation and/or differentiation of <coref ref="C2" type="WHOLE-PART" id="C25">B lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

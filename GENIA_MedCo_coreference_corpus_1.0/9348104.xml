@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9348104">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9348104</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Helenalin</coref>, <coref ref="C1" min="lactone" type="APPOS" id="C2">an anti-inflammatory sesquiterpene lactone from Arnica</coref>, selectively inhibits <coref min="transcription factor" id="C3">transcription factor NF-kappaB</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Alcoholic extracts prepared form <coref id="C4">Arnicae flos</coref>, <coref ref="C4" min="name" type="APPOS" id="C5">the collective name for flowerheads from Arnica montana and A. chamissonis ssp. foliosa</coref>, are used therapeutically as anti-inflammatory remedies.</sentence>
+<sentence id="S3">The active ingredients mediating the pharmacological effect are mainly <coref min="lactones" id="C6">sesquiterpene lactones</coref>, such as <coref ref="C6" type="IDENT" id="C7"><coref id="C8"><coref ref="C1" type="IDENT" id="C9">helenalin</coref>, <coref id="C10">11alpha,13-dihydrohelenalin</coref>, <coref id="C11">chamissonolid</coref></coref> and <coref ref="C8" type="PRON" id="C12">their</coref> ester derivatives</coref>.</sentence>
+<sentence id="S4">While <coref ref="C7" min="compounds" type="IDENT" id="C13">these compounds</coref> affect various cellular processes, current data do not fully explain how <coref ref="C13" min="lactones" type="IDENT" id="C14">sesquiterpene lactones</coref> exert <coref min="effect" id="C15"><coref ref="C14" type="PRON" id="C16">their</coref> anti-inflammatory effect</coref>.</sentence>
+<sentence id="S5">We show here that <coref ref="C9" type="IDENT" id="C17">helenalin</coref>, and, to a much lesser degree, <coref ref="C10" type="IDENT" id="C18">11alpha,13-dihydrohelenalin</coref> and <coref ref="C11" type="IDENT" id="C19">chamissonolid</coref>, inhibit <coref min="activation" id="C20">activation of <coref ref="C3" type="IDENT" id="C21">transcription factor NF-kappaB</coref></coref>.</sentence>
+<sentence id="S6"><coref min="difference" id="C22">This difference in efficacy</coref>, <coref ref="C22" type="RELAT" id="C23">which</coref> correlates with the compounds' anti-inflammatory potency in vivo, may be explained by differences in structure and conformation.</sentence>
+<sentence id="S7"><coref ref="C21" type="IDENT" id="C24">NF-kappaB</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> resides in an inactive, cytoplasmic complex in unstimulated cells, is activated by phosphorylation and degradation of <coref min="subunit" id="C26"><coref ref="C24" type="PRON" id="C27">its</coref> inhibitory subunit</coref>, <coref ref="C26" type="APPOS" id="C28">IkappaB</coref>.</sentence>
+<sentence id="S8"><coref ref="C17" type="IDENT" id="C29">Helenalin</coref> inhibits <coref ref="C20" min="activation" type="IDENT" id="C30">NF-kappaB activation</coref> in response to four different stimuli in T-cells, B-cells and epithelial cells and abrogates kappaB-driven gene expression.</sentence>
+<sentence id="S9"><coref min="inhibition" id="C31">This inhibition</coref> is selective, as the activity of <coref min="transcription factors" id="C32">four other transcription factors</coref>, <coref ref="C32" type="APPOS" id="C33">Oct-1, TBP, Sp1 and STAT 5</coref> was not affected.</sentence>
+<sentence id="S10">We show that <coref ref="C31" type="IDENT" id="C34">inhibition</coref> is not due to a direct modification of the active NF-kappaB heterodimer.</sentence>
+<sentence id="S11">Rather, <coref ref="C29" type="IDENT" id="C35">helenalin</coref> modifies the NF-kappaB/IkappaB complex, preventing the release of <coref ref="C26" type="IDENT" id="C36">IkappaB</coref>.</sentence>
+<sentence id="S12">These data suggest <coref min="mechanism" id="C37"><coref min="mechanism" id="C38">a molecular mechanism for <coref ref="C15" min="effect" type="IDENT" id="C39">the anti-inflammatory effect</coref> of <coref ref="C14" min="lactones" type="IDENT" id="C40">sesquiterpene lactones</coref></coref></coref>, <coref ref="C37" type="RELAT" id="C41">which</coref> differs from <coref ref="C38" type="PRON" id="C42">that</coref> of <coref min="drugs" id="C43">other nonsteroidal anti-inflammatory drugs (NSAIDs)</coref>, <coref ref="C43" type="APPOS" id="C44">indomethacin and acetyl salicylic acid</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9199898">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9199898</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="cysteine" id="C1">S-allyl cysteine</coref> inhibits <coref min="activation" id="C2">activation of nuclear factor kappa B</coref> in <coref min="cells" id="C3">human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Reactive oxygen species are involved in signal transduction pathways leading to <coref min="activation" id="C4"><coref ref="C2" min="activation" type="IDENT" id="C5">nuclear factor kappa B (NF-kappa B) activation</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> has been implicated in the regulation of gene transcription</coref>.</sentence>
+<sentence id="S3">We recently reported that <coref ref="C1" min="compound" type="IDENT" id="C7">a garlic compound</coref>, <coref ref="C7" min="cysteine" type="APPOS" id="C8">S-allyl cysteine (SAC)</coref>, protects bovine pulmonary artery endothelial cells from oxidant injury induced by <coref min="peroxide" id="C9">hydrogen peroxide (H2O2)</coref>.</sentence>
+<sentence id="S4">In this study we determined the effects of <coref ref="C7" type="IDENT" id="C10">SAC</coref> on <coref ref="C4" min="activation" type="IDENT" id="C11">NF-kappa B activation</coref> in <coref ref="C3" min="lymphocytes" type="IDENT" id="C12">human T lymphocytes (Jurkat cells)</coref> induced by tumor necrosis factor alpha (TNF- alpha) and <coref ref="C9" type="IDENT" id="C13">H2O2</coref>.</sentence>
+<sentence id="S5">Activated NF-kappa B in nuclear extracts was measured by <coref min="assay" id="C14">an electrophoretic mobility shift assay</coref> using 32P-labeled probe.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C15">SAC</coref> consistently exhibited a dose-dependent inhibition of <coref ref="C11" min="activation" type="IDENT" id="C16">NF-kappa B activation</coref> induced by both TNF-alpha and H2O2.</sentence>
+<sentence id="S7">Supershift with specific antibodies to NF-kappa B subunits confirmed that the inducible retarded bands observed in <coref ref="C14" type="IDENT" id="C17">the EMSA</coref> and p65-p50 heterodimer of the NF-kappa B/Rel protein.</sentence>
+<sentence id="S8">Our data suggest that <coref ref="C15" type="IDENT" id="C18">SAC</coref> may act via antioxidant mechanisms to block <coref ref="C16" min="activation" type="IDENT" id="C19">NF-kappa B activation</coref> in <coref ref="C12" min="cells" type="IDENT" id="C20">Jurkat cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9764907">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9764907</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Potent inhibition of <coref min="replication" id="C1">HIV type 1 replication</coref> by an antiinflammatory alkaloid, <coref id="C2">cepharanthine</coref>, in <coref min="cells" id="C3">chronically infected monocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">Cepharanthine</coref> is a biscoclaurine alkaloid isolated from Stephania cepharantha Hayata and has been shown to have antiinflammatory, antiallergic, and immunomodulatory activities in vivo.</sentence>
+<sentence id="S3">As several inflammatory cytokines and oxidative stresses are involved in the pathogenesis of HIV-1 infection, we investigated the inhibitory effects of <coref ref="C4" type="IDENT" id="C5">cepharanthine</coref> on tumor necrosis factor alpha (TNF-alpha)- and phorbol 12-myristate 13-acetate (PMA)-induced HIV-1 replication in chronically infected cell lines.</sentence>
+<sentence id="S4"><coref min="cell lines" id="C6">Two chronically HIV-1-infected cell lines</coref>, <coref ref="C6" type="APPOS" id="C7">U1 (monocytic) and ACH-2 (T lymphocytic)</coref>, were stimulated with TNF-alpha or PMA and cultured in the presence of various concentrations of the compound.</sentence>
+<sentence id="S5"><coref ref="C1" min="replication" type="IDENT" id="C8">HIV-1 replication</coref> was determined by p24 antigen level.</sentence>
+<sentence id="S6">The inhibitory effects of <coref ref="C5" type="IDENT" id="C9">cepharanthine</coref> on <coref min="expression" id="C10">HIV-1 long terminal repeat (LTR)-driven gene expression</coref> and <coref min="activation" id="C11">nuclear factor kappaB (NF-kappaB) activation</coref> were also examined.</sentence>
+<sentence id="S7">Cepharanthine dose dependently inhibited <coref ref="C8" min="replication" type="IDENT" id="C12">HIV-1 replication</coref> in TNF-alpha- and PMA-stimulated U1 cells but not in ACH-2 cells.</sentence>
+<sentence id="S8">Its 50% effective and cytotoxic concentrations were 0.016 and 2.2 microg/ml in PMA-stimulated U1 cells, respectively.</sentence>
+<sentence id="S9"><coref ref="C9" type="IDENT" id="C13">Cepharanthine</coref> was found to suppress <coref ref="C10" min="expression" type="IDENT" id="C14">HIV-1 LTR-driven gene expression</coref> through the inhibition of <coref ref="C11" min="activation" type="IDENT" id="C15">NF-kappaB activation</coref>.</sentence>
+<sentence id="S10">These results indicate that <coref ref="C13" type="IDENT" id="C16">cepharanthine</coref> is a highly potent inhibitor of <coref ref="C12" min="replication" type="IDENT" id="C17">HIV-1 replication</coref> in <coref ref="C3" min="cell line" type="IDENT" id="C18">a chronically infected monocytic cell line</coref>.</sentence>
+<sentence id="S11">Since biscoclaurine alkaloids, containing cepharanthine as a major component, are widely used for the treatment of patients with various inflammatory diseases in Japan, <coref ref="C16" type="IDENT" id="C19">cepharanthine</coref> should be further pursued for <coref ref="C19" type="PRON" id="C20">its</coref> chemotherapeutic potential in HIV-1-infected patients.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

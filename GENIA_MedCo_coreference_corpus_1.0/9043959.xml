@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9043959">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9043959</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Thymocytes</coref> control <coref min="gene" id="C2">the CD4 gene</coref> differently from mature T lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We analyzed the activity of <coref id="C3">the enhancer, the promoter and the silencer of the human CD4 gene</coref> during T cell development using <coref min="mice" id="C4">transgenic mice</coref>.</sentence>
+<sentence id="S3">Immunofluorescence studies on thymic populations of <coref ref="C4" min="mice" type="IDENT" id="C5">mice carrying transgenes</coref> in various combinations of <coref ref="C3" min="elements" type="IDENT" id="C6">these regulatory DNA elements</coref> revealed that <coref ref="C1" type="IDENT" id="C7">thymocytes</coref> control <coref ref="C2" min="gene" type="IDENT" id="C8">the CD4 gene</coref> in a different manner than mature peripheral T lymphocytes.</sentence>
+<sentence id="S4"><coref min="unit" id="C9">The 5'-positive regulatory unit</coref>, consisting of the promoter and the 5' enhancer, is already active at the CD4-CD8-double-negative (DN) stage of development.</sentence>
+<sentence id="S5">However, <coref ref="C9" type="PRON" id="C10">its</coref> activity becomes lower in the double-positive and a fraction of <coref min="population" id="C11">the CD4+ CD8int/- cell population</coref>, indicating that an additional enhancer, located in either the first or the third intron of the CD4 gene, is required for <coref min="expression" id="C12">CD4 gene expression</coref> in <coref ref="C11" min="population" type="IDENT" id="C13">this population</coref>.</sentence>
+<sentence id="S6">The other studied regulatory element is <coref min="silencer" id="C14"><coref min="silencer" id="C15">the minimal CD4 silencer</coref> <coref ref="C15" type="RELAT" id="C16">which</coref> inhibits <coref ref="C12" min="expression" type="IDENT" id="C17">CD4 gene expression</coref> in peripheral CD8 T lymphocytes</coref>.</sentence>
+<sentence id="S7"><coref ref="C14" min="silencer" type="IDENT" id="C18">This silencer</coref> is inactive in <coref min="thymocytes" id="C19">the most immature DN thymocytes</coref>, <coref ref="C19" type="RELAT" id="C20">which</coref> probably use a distinct silencer mechanism to down-regulate <coref ref="C17" min="expression" type="IDENT" id="C21">CD4 gene expression</coref>.</sentence>
+<sentence id="S8">Unexpectedly, <coref ref="C18" min="silencer" type="IDENT" id="C22">the CD4 silencer</coref> is also active in <coref min="cells" id="C23">CD4+ CD8int/- cells of the thymus</coref>, implying that an anti-silencer may be required to resume CD4 expression in <coref ref="C11" min="population" type="IDENT" id="C24">this cell population</coref>.</sentence>
+<sentence id="S9">Altogether, <coref ref="C8" min="gene" type="IDENT" id="C25">the CD4 gene</coref> is regulated by <coref min="mechanisms" id="C26">several positive and negative regulatory mechanisms</coref> <coref ref="C26" type="RELAT" id="C27">which</coref> come into play in a developmentally coordinated manner.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

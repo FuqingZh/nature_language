@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10202937">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10202937</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Fludarabine-induced immunosuppression is associated with inhibition of STAT1 signaling.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Fludarabine</coref> is a nucleoside analog used in the treatment of <coref min="malignancies" id="C2">hematologic malignancies</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> can induce severe and prolonged immunosuppression.</sentence>
+<sentence id="S3">Although <coref ref="C1" type="PRON" id="C4">it</coref> can be incorporated into the DNA of dividing cells, <coref ref="C1" type="IDENT" id="C5">fludarabine</coref> is also a potent inhibitor of cells with a low growth fraction, thus <coref ref="C5" type="PRON" id="C6">it</coref> must have other mechanisms of action.</sentence>
+<sentence id="S4"><coref id="C7">STAT1</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> is activated in response to many lymphocyte-activating cytokines including the interferons, is essential for cell-mediated immunity, as the absence of <coref ref="C7" min="protein" type="IDENT" id="C9">this protein</coref> is associated with prominent defects in the ability to control viral infections.</sentence>
+<sentence id="S5">Here we show that <coref ref="C5" type="IDENT" id="C10">fludarabine</coref>, but not the immunosuppressant cyclosporine A, inhibits the cytokine-induced activation of <coref ref="C9" type="IDENT" id="C11">STAT1</coref> and STAT1-dependent gene transcription in normal resting or activated lymphocytes.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C12">Fludarabine</coref> caused a specific depletion of STAT1 protein (and mRNA) but not of other STATs.</sentence>
+<sentence id="S7">This loss of <coref ref="C11" type="IDENT" id="C13">STAT1</coref> was also seen in cells from patients treated with <coref ref="C12" type="IDENT" id="C14">fludarabine</coref> in vivo.</sentence>
+<sentence id="S8">Brief exposure to <coref ref="C14" type="IDENT" id="C15">fludarabine</coref> led to a sustained loss of <coref ref="C13" type="IDENT" id="C16">STAT1</coref>, analogous to the prolonged period of immunosuppression induced by exposure to <coref ref="C15" type="IDENT" id="C17">the drug</coref> in vivo.</sentence>
+<sentence id="S9">Thus, <coref ref="C16" type="IDENT" id="C18">STAT1</coref> may be a useful target in the development of new immunosuppressive and antineoplastic agents.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9115810">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9115810</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">NF-kappa B-independent suppression of HIV expression by <coref min="acid" id="C1">ascorbic acid</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="acid" type="IDENT" id="C2">Ascorbic acid (ascorbate or vitamin C)</coref> has been shown to suppress the induction of HIV in latently infected T lymphocytic cells following stimulation with <coref min="promoter" id="C3">a tumor promoter (PMA)</coref> and <coref id="C4">inflammatory cytokine (TNF-alpha)</coref>.</sentence>
+<sentence id="S3">To assess whether <coref min="inhibition" id="C5">this inhibition</coref> was mediated via modulation of <coref min="factor" id="C6">the cellular transcription factor</coref>, <coref ref="C6" type="APPOS" id="C7">NF-kappa B</coref>, we carried out gel shift analysis on nuclear extracts prepared under <coref min="conditions" id="C8">different conditions of cell stimulation in the presence or absence of <coref ref="C2" type="IDENT" id="C9">ascorbate</coref>, <coref id="C10">N-acetylcysteine (NAC)</coref>, or <coref id="C11">zidovudine (AZT)</coref></coref>.</sentence>
+<sentence id="S4">Pretreatment of <coref min="cells" id="C12">ACH-2 T cells</coref> by <coref ref="C10" type="IDENT" id="C13">NAC</coref> followed by stimulation with <coref ref="C3" type="IDENT" id="C14">PMA</coref>, <coref ref="C4" type="IDENT" id="C15">TNF-alpha</coref>, or hydrogen peroxide (H2O2) resulted in strong suppression of <coref min="activation" id="C16">NF-kappa B activation</coref>.</sentence>
+<sentence id="S5">In contrast, neither <coref ref="C9" type="IDENT" id="C17">ascorbate</coref> nor <coref ref="C11" type="IDENT" id="C18">AZT</coref> affected NF-kappa B activity under <coref ref="C8" min="conditions" type="IDENT" id="C19">all three induction conditions</coref> in <coref ref="C12" min="line" type="IDENT" id="C20">the ACH-2 cell line</coref>.</sentence>
+<sentence id="S6"><coref ref="C17" type="IDENT" id="C21">Ascorbate</coref> and <coref ref="C18" type="IDENT" id="C22">AZT</coref> also had no effect on <coref ref="C16" min="activation" type="IDENT" id="C23">NF-kappa B activation</coref> following TNF-alpha- or PMA-induced stimulation of U1 promonocytic cells.</sentence>
+<sentence id="S7">These results suggest that the molecular mechanism of <coref ref="C5" min="inhibition" type="IDENT" id="C24">HIV inhibition by <coref ref="C21" type="IDENT" id="C25">ascorbate</coref></coref> is not mediated via NF-kappa B inhibition, unlike that seen with other antioxidants.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

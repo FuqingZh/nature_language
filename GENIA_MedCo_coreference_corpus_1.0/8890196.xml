@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8890196">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8890196</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">CD14-</coref>mediated signal pathway of <coref id="C9">Porphyromonas gingivalis lipopolysaccharide in <coref min="fibroblast" id="C12">human gingival fibroblasts</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Lipopolysaccharide (LPS)</coref> induces expression of <coref min="cytokines" id="C8">inflammatory cytokines</coref> in monocytes/macrophages via <coref ref="C1" type="IDENT" id="C2">CD14</coref>, <coref ref="C2" type="APPOS" id="C5">one of the LPS receptors</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> is expressed predominantly in <coref ref="C8" type="IDENT" id="C7">these cells</coref>.</sentence>
+<sentence id="S3">It has been demonstrated that <coref ref="C9" type="IDENT" id="C10">Porphyromonas gingivalis LPS (P-LPS)</coref> also is able to induce <coref ref="C8" min="cytokines" type="IDENT" id="C11">inflammatory cytokines</coref> in <coref ref="C12" min="fibroblasts" type="IDENT" id="C13">human gingival fibroblasts</coref>.</sentence>
+<sentence id="S4">Therefore, it is important to determine whether <coref ref="C2" type="IDENT" id="C15">CD14</coref> is expressed in <coref ref="C13" type="IDENT" id="C16">gingival fibroblasts</coref> and to define the <coref ref="C10" type="IDENT" id="C17">P-LPS-</coref>mediated signal-transducing mechanism in <coref ref="C16" type="IDENT" id="C18">the cells</coref>.</sentence>
+<sentence id="S5">In this study, we observed unexpectedly by immunohistochemical, Western blotting (immunoblotting), and Northern (RNA) blotting assays that <coref ref="C15" type="IDENT" id="C19">CD14</coref> is expressed at high density in <coref ref="C16" type="IDENT" id="C20">human gingival fibroblasts</coref>.</sentence>
+<sentence id="S6"><coref ref="C17" type="IDENT" id="C21">P-LPS-</coref>induced expression of the monocyte chemoattractant protein 1 (MCP-1) gene in <coref ref="C20" type="IDENT" id="C44">the cells</coref> was inhibited markedly by treatment with anti-human CD14 antibody and was completely inhibited by <coref id="C22">herbimycin A</coref>, <coref ref="C22" type="APPOS" id="C23">a potent inhibitor of tyrosine kinase</coref>.</sentence>
+<sentence id="S7"><coref ref="C23" type="IDENT" id="C24">The inhibitor</coref> also dramatically inhibited monocyte chemotactic activity of and MCP-1 production by <coref ref="C44" type="IDENT" id="C45">the cells</coref>.</sentence>
+<sentence id="S8">Furthermore, <coref ref="C21" type="IDENT" id="C25">P-LPS-</coref>induced expression of the MCP-1 gene in the cells also was blocked by <coref min="inhibitors" type="IDENT" id="C33">inhibitors of <coref type="IDENT" id="C26">two transcription factors</coref>, i.e., <coref ref="C26" type="PART-WHOLE" id="C27">curcumin</coref>, an <coref ref="C27" min="inhibitor" type="APPOS" id="C29">inhibitor of AP-1</coref>, and <coref ref="C26" type="PART-WHOLE" id="C28">pyrolidine dithiocarbamate</coref>, <coref ref="C28" min="inhibitor" type="APPOS" id="C30">an inhibitor of NF-kappaB</coref></coref>.</sentence>
+<sentence id="S9"><coref ref="C33" type="IDENT" id="C31">Both inhibitors</coref> inhibited monocyte chemotactic activity in the culture supernatant of <coref ref="C25" type="IDENT" id="C34"><coref min="cells" id="C42">P-LPS-</coref>treated cells</coref>.</sentence>
+<sentence id="S10">Gel shift mobility assay showed stimulation of the AP-1 and NF-kappaB contents in <coref ref="C34" type="IDENT" id="C41"><coref ref="C42" min="cells" type="IDENT" id="C43">P-LPS-</coref>treated cells</coref>.</sentence>
+<sentence id="S11">This study is the first to demonstrate the expression of <coref ref="C19" type="IDENT" id="C35">CD14</coref> in <coref ref="C16" type="IDENT" id="C37">human gingival fibroblasts</coref> and to show that the signal-transducing pathway of <coref ref="C41" type="IDENT" id="C39">P-LPS</coref> in <coref ref="C37" type="IDENT" id="C46">the cells</coref> is mediated by <coref ref="C35" type="IDENT" id="C40">CD14</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10328874">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10328874</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="drugs" id="C1">Non-steroidal anti-inflammatory drugs</coref> inhibit the expression of cytokines and induce HSP70 in human monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent studies have shown that <coref ref="C1" min="drugs" type="IDENT" id="C2">the non-steroidal anti-inflammatory drugs (NSAIDs)</coref> activate <coref min="transcription factor" id="C3">heat shock transcription factor (HSF1)</coref> from a latent cytoplasmic form to a nuclear, DNA binding state.</sentence>
+<sentence id="S3">As <coref ref="C3" type="IDENT" id="C4">HSF1</coref> can function as both an activator of heat shock genes and a repressor of non-heat shock genes such as IL1B and c- fos, we have examined the potential role of <coref ref="C4" type="IDENT" id="C5">HSF1</coref> in the effects of <coref ref="C2" type="IDENT" id="C6">NSAIDs</coref> on gene expression in a human monocytic cell line THP-1.</sentence>
+<sentence id="S4">We found that <coref min="members" id="C7">two members of <coref ref="C6" type="IDENT" id="C8">the NSAIDs</coref></coref>, <coref ref="C7" type="APPOS" id="C9"><coref id="C10">sodium salicylate</coref> and <coref id="C11">sulindac</coref></coref> repress <coref min="promoter" id="C12">the IL1B promoter</coref> to similar degree to heat shock or HSF1 overexpression.</sentence>
+<sentence id="S5">In addition, <coref ref="C10" type="IDENT" id="C13">sodium salicylate</coref> and additional NSAIDs used at <coref id="C14">concentrations</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> activate <coref ref="C5" type="IDENT" id="C16">HSF1</coref> also inhibited the expression of other monocytic genes (TNF-alpha, IL-1beta, IL-6, IL-8, IL-10, ICAM-1) activated by exposure to a pro-inflammatory stimulus (lipopolysaccharide, LPS).</sentence>
+<sentence id="S6">At least in the case of <coref ref="C12" min="promoter" type="IDENT" id="C17">the IL1B promoter</coref>, repression did not seem to involve <coref min="factor" id="C18">another factor</coref> <coref ref="C18" type="PRON" id="C19">whose</coref> activity is affected by <coref ref="C8" type="IDENT" id="C20">the NSAIDs</coref>, NFkappaB as the IL1B promoter fragment used in our studies is not NFkappaB responsive and binds specifically to <coref ref="C16" type="IDENT" id="C21">HSF1</coref>.</sentence>
+<sentence id="S7"><coref min="exposure" id="C22">Exposure to <coref ref="C20" type="IDENT" id="C23">NSAIDs</coref></coref> had a complex effect on HSP gene expression and while <coref ref="C11" type="IDENT" id="C24">sulindac</coref> activated the stress responsive HSP70B promoter, <coref ref="C13" type="IDENT" id="C25">sodium salicylate</coref> did not.</sentence>
+<sentence id="S8">In addition, only a subset of <coref ref="C23" type="IDENT" id="C26">the NSAIDs</coref> induced HSP70 mRNA species.</sentence>
+<sentence id="S9">These findings reflect <coref min="properties" id="C27">the properties of <coref ref="C21" type="IDENT" id="C28">HSF1</coref></coref> <coref ref="C27" type="RELAT" id="C29">which</coref> can be activated to <coref min="forms" id="C30">at least two DNA binding forms</coref> only one of <coref ref="C30" type="PRON" id="C31">which</coref> activates heat shock promoters and suggest that individual NSAID family members may differentially induce one or other of <coref ref="C30" min="forms" type="IDENT" id="C32">these forms</coref>.</sentence>
+<sentence id="S10">Overall therefore, <coref ref="C22" min="exposure" type="IDENT" id="C33">exposure to <coref ref="C26" type="IDENT" id="C34">NSAIDs</coref></coref> leads to a profound switch in gene expression in monocytic cells, with suppression of genes involved in macrophage activation and induction of stress genes and <coref ref="C28" type="IDENT" id="C35">HSF1</coref> appears to play a regulatory role in these effects.</sentence>
+<sentence id="S11">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

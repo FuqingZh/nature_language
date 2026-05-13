@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9923447">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9923447</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A novel growth-factor-dependent myeloid cell line derived from <coref min="cells" id="C1">mouse bone marrow cells</coref> contains <coref min="progenitors" id="C2">progenitors endowed with high proliferative potential</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Constitutive expression of <coref min="receptor" id="C3">human colony-stimulating factor-1 receptor (CSF-1R)</coref> confers long-lasting CSF-1-dependent proliferation to mouse myeloid cell lines.</sentence>
+<sentence id="S3">We developed mice transgenic for <coref ref="C3" min="csf-1r" type="IDENT" id="C4">human CSF-1R</coref> because <coref min="csf-1" id="C5">mouse CSF-1</coref> cannot activate <coref ref="C4" min="csf-1r" type="IDENT" id="C6">human CSF-1R</coref>.</sentence>
+<sentence id="S4">Then <coref ref="C1" min="cells" type="IDENT" id="C7">bone marrow cells from transgenic mice</coref> were plated onto MS-5 stromal cells expressing the membrane form of human CSF-1 (2M-1 cells) in order to combine the hematopoietic supporting properties of stromal cells and the proliferative effects of CSF-1.</sentence>
+<sentence id="S5">Thus, we were able to derive a <coref min="cell line" id="C8">hematopoietic cell line</coref>, called <coref ref="C8" type="IDENT" id="C9">47.10</coref>, <coref ref="C9" type="RELAT" id="C10">that</coref> grew indefinitely under these conditions, whereas no cell line could be developed from nontransgenic mice.</sentence>
+<sentence id="S6">Proliferation of <coref ref="C9" min="cells" type="IDENT" id="C11">47.10 cells</coref> is severely affected by neutralizing anti-CSF-1R monoclonal antibodies.</sentence>
+<sentence id="S7">Morphologic and cytofluorometry analysis established that <coref ref="C11" min="cells" type="IDENT" id="C12">most 47.10 cells</coref> are immature myelomonocytic cells.</sentence>
+<sentence id="S8">Consistent with this phenotype, the myeloid transcription factor PU.1, but not the erythroid transcription factor GATA-1, is expressed in <coref ref="C12" min="cells" type="IDENT" id="C13">47.10 cells</coref>.</sentence>
+<sentence id="S9"><coref min="cells" id="C14">A few 47.10 cells</coref> (3-5%) do not express lineage specific markers; <coref ref="C14" type="PRON" id="C15">they</coref> differentiate spontaneously to lineage-positive cells after replating on 2M-1 cells.</sentence>
+<sentence id="S10">In agar cultures, <coref ref="C13" min="cells" type="IDENT" id="C16">47.10 cells</coref> form 7- and 14-day colonies in response to a cocktail of granulocyte/macrophage colony-stimulating factor (2.5 ng/mL), interleukin-3 (1 ng/mL), and <coref ref="C5" min="csf-1" type="IDENT" id="C17">mouse CSF-1</coref> (10 ng/mL).</sentence>
+<sentence id="S11">Under these conditions, about 0.5% of <coref ref="C16" min="cells" type="IDENT" id="C18">47.10 cells</coref> formed large 14-day colonies (&gt;1 mm) composed of mature monocytes and granulocytes, reflecting the presence of <coref ref="C2" min="progenitors" type="IDENT" id="C19">progenitors endowed with high proliferative potential (HPP-47.10 cells)</coref>.</sentence>
+<sentence id="S12">In conclusion, we have characterized a novel continuous myeloid cell line presenting <coref min="structure" id="C20">a hierarchical structure</coref> similar to <coref ref="C20" type="RELAT" id="C21">that</coref> of the bone marrow progenitor cell compartment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9205098">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9205098</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="oncoprotein" id="C1">Chimeric oncoprotein E2a-Pbx1</coref> induces <coref min="apoptosis" id="C2">apoptosis of hematopoietic cells</coref> by <coref min="mechanism" id="C3">a p53-independent mechanism</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> is suppressed by Bcl-2.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="oncoprotein" type="IDENT" id="C5">The chimeric oncoprotein E2a-Pbx1</coref> results from fusion of the E2A and PBX1 genes following t(1;19) chromosomal translocations in B cell precursor acute leukemias.</sentence>
+<sentence id="S3">Experimentally <coref min="progenitors" id="C6">B cell progenitors</coref> do not tolerate <coref min="expression" id="C7">constitutive expression of <coref id="C8">E2a-Pbx1</coref></coref> <coref ref="C7" type="RELAT" id="C9">which</coref> contrasts with transformation of several other cell types following <coref ref="C8" type="PRON" id="C10">its</coref> stable expression both in vitro and in vivo.</sentence>
+<sentence id="S4">To further investigate the effects of <coref ref="C8" type="IDENT" id="C11">E2a-Pbx1</coref> on <coref ref="C6" min="progenitors" type="IDENT" id="C12">the B cell progenitors</coref>, we conditionally expressed <coref ref="C11" type="IDENT" id="C13">E2a-Pbx1</coref> under control of a metal response element in hematopoietic precursor cell lines in vitro.</sentence>
+<sentence id="S5">Inducible expression of <coref ref="C13" type="IDENT" id="C14">E2a-Pbx1</coref> resulted in <coref min="death" id="C15">cell death</coref> with the morphologic and molecular features of <coref ref="C2" type="IDENT" id="C16">apoptosis</coref>.</sentence>
+<sentence id="S6">A structure-function analysis demonstrated that induction of <coref ref="C16" type="IDENT" id="C17">apoptosis</coref> was not a dominant-negative effect of the E2a moiety but, rather, required the DNA-binding homeodomain of Pbx1.</sentence>
+<sentence id="S7">E2a-Pbx1-induced apoptosis proceeded through a BCL2-responsive checkpoint eventuating in PARP inactivation but did require <coref id="C18">p53</coref>.</sentence>
+<sentence id="S8">Constitutive expression of <coref ref="C14" type="IDENT" id="C19">E2a-Pbx1</coref> did not induce <coref ref="C17" type="IDENT" id="C20">apoptosis</coref> or continued cycling of Rat-1 fibroblasts in low serum conditions.</sentence>
+<sentence id="S9">These studies demonstrate that <coref ref="C19" type="IDENT" id="C21">E2a-Pbx1</coref> initiates <coref ref="C15" min="death" type="IDENT" id="C22">programmed cell death of hematopoietic precursers</coref> by <coref id="C23">a mechanism</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> requires <coref ref="C21" type="PRON" id="C25">its</coref> chimeric transcriptional properties, but, unlike other nuclear oncoproteins, is independent of <coref ref="C18" type="IDENT" id="C26">p53</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

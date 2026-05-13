@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10425262">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10425262</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reactive oxygen intermediate-release of fibre-exposed monocytes increases inflammatory cytokine-mRNA level, <coref min="activity" id="C20">protein tyrosine kinase and NF-kappaB activity</coref> in <coref min="cells" id="C15">co-cultured bronchial epithelial cells (BEAS-2B)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="diseases" id="C1">Some pulmonary diseases</coref> like <coref ref="C1" type="PART-WHOLE" id="C2">bronchitis</coref> or <coref ref="C1" type="PART-WHOLE" id="C3">asthma bronchiale</coref> are mediated by inflammatory mechanisms in <coref min="cells" id="C4">bronchial epithelial cells</coref>.</sentence>
+<sentence id="S3"><coref min="macrophages" id="C7">Alveolar macrophages</coref> are located directly in the surrounding of <coref ref="C4" type="IDENT" id="C5">these cells</coref>, so that we suppose an interaction between <coref ref="C4" min="cells" type="IDENT" id="C6">epithelial cells</coref> and <coref ref="C7" type="IDENT" id="C8">macrophages</coref> regarding to <coref min="release" id="C12">the release of <coref min="mediators" id="C10">inflammatory mediators</coref></coref>.</sentence>
+<sentence id="S4">For measuring the contribution of <coref ref="C8" type="IDENT" id="C9">macrophages</coref> to <coref ref="C12" min="release" type="IDENT" id="C13">the release of <coref ref="C10" min="mediators" type="IDENT" id="C11">inflammatory mediators</coref></coref> by <coref ref="C4" min="cells" type="IDENT" id="C14">bronchial epithelial cells</coref>, we established an in vitro model of <coref min="monocytes" id="C17">co-cultured blood monocytes (BM)</coref> and <coref ref="C15" type="IDENT" id="C16">BEAS-2B cells</coref> in a transwell system (Costar).</sentence>
+<sentence id="S5">BM were exposed to Chrysotile B and soot particle FR 101 in a concentration of 100 microg/10(6) cells.</sentence>
+<sentence id="S6">After up to 90 min exposure time ELISA, EMSA (electromobility shift assay) and RT-PCR were used to measure <coref ref="C20" min="activity" type="IDENT" id="C19">protein tyrosine kinase activity, protein activity of NF-kappaB</coref> and cytokine (IL-1beta, IL-6, TNF-alpha) specific mRNA levels in <coref ref="C16" min="cells" type="IDENT" id="C21">BEAS-2B cells</coref>.</sentence>
+<sentence id="S7">We observed an increase in <coref ref="C19" min="activity" type="IDENT" id="C23">protein tyrosine kinase activity (up to 1.8 +/- 0.5-fold) and NF-kappaB protein activity</coref> in <coref ref="C21" min="cells" type="IDENT" id="C22">BEAS-2B cells</coref> after particle or fibre exposure of <coref ref="C17" min="bm" type="IDENT" id="C24">co-cultured BM</coref>.</sentence>
+<sentence id="S8">Consecutive IL-1beta-, IL-6- and TNF-alpha-mRNA were elevated (up to 1.9 +/- 0.58-fold).</sentence>
+<sentence id="S9"><coref ref="C23" min="activity" type="IDENT" id="C25">Protein tyrosine kinase activity, NF-kappaB activity</coref>, and the synthesis of cytokine-specific mRNA were inhibited by antioxidants.</sentence>
+<sentence id="S10">These data suggest a ROI-dependent NF-kappaB mediated transcription of inflammatory cytokines in <coref ref="C14" min="cells" type="IDENT" id="C26">bronchial epithelial cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

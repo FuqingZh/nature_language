@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9188842">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9188842</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Concomitant downregulation of <coref min="activity" id="C1">IgH 3' enhancer activity</coref> and c-myc expression in a plasmacytoma x fibroblast environment: implications for dysregulation of translocated c-myc.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Regulation of immunoglobulin heavy chain (IgH) gene expression is controlled by a B cell-specific promoter, intronic enhancer and <coref min="elements" id="C2">additional B cell-specific enhancer elements</coref> identified recently in the 3' end of <coref min="locus" id="C3">the IgH locus</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C4"><coref min="elements" id="C5">One of the latter elements</coref>, <coref ref="C5" min="enhancer" type="APPOS" id="C6">the IgH 3' enhancer</coref></coref>, is of particular interest: (1) <coref ref="C5" type="PRON" id="C7">it</coref> is B cell-specific and active only in late B cell development; (2) in rodent plasmacytomas and in some human Burkitt's lymphomas <coref ref="C5" type="PRON" id="C8">it</coref> is part of <coref min="region" id="C9">a locus control region (LCR)</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> is involved in deregulation of the c-myc oncogene as a result of translocation into <coref ref="C3" min="locus" type="IDENT" id="C11">the IgH locus;</coref> and (3) <coref ref="C5" type="PRON" id="C12">it</coref> has been implicated in <coref id="C13">the mechanisms</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> control Ig gene class switch recombination.</sentence>
+<sentence id="S4">We have used a somatic cell hybridization approach to genetically analyse regulation of <coref ref="C1" min="activity" type="IDENT" id="C15">the activity of <coref ref="C5" min="enhancer" type="IDENT" id="C16">the IgH 3' enhancer</coref></coref>.</sentence>
+<sentence id="S5">When <coref min="cells" id="C17">mouse MPC11 plasmacytoma cells</coref>, in <coref ref="C17" type="RELAT" id="C18">which</coref> <coref ref="C16" type="IDENT" id="C19">the IgH 3' enhancer</coref> is active, are fused with fibroblasts, Ig expression is extinguished at the level of transcription.</sentence>
+<sentence id="S6">Here we show that in a MPC11 plasmacytoma x fibroblast environment, <coref ref="C19" min="enhancer" type="IDENT" id="C20">the IgH 3' enhancer</coref> is transcriptionally inactive.</sentence>
+<sentence id="S7">Furthermore, we demonstrate that <coref min="binding" id="C21">binding of several B cell-specific transcription factors, essential for <coref ref="C15" min="activity" type="IDENT" id="C22">IgH 3' enhancer activity</coref></coref>, is lacking, <coref ref="C21" type="RELAT" id="C23">which</coref> may explain <coref min="inactivity" id="C24">3' enhancer inactivity</coref>, although the binding of repressors cannot be excluded.</sentence>
+<sentence id="S8">Moreover, the high expression level of c-myc, characteristic of the parental MPC11 cells carrying the t(12;15) translocation, is down-regulated in the hybrids to that in unfused fibroblasts.</sentence>
+<sentence id="S9">Therefore, <coref ref="C24" min="inactivation" type="IDENT" id="C25">inactivation of <coref ref="C16" min="enhancer" type="IDENT" id="C26">the IgH 3' enhancer</coref></coref> is <coref min="process" id="C27">a multifactorial process affecting several transcription factors</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> control the cell-specific and developmental activity of <coref ref="C26" type="IDENT" id="C29">the enhancer</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

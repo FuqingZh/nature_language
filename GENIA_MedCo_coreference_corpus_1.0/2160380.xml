@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2160380">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2160380</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="cell lines" id="C1">Lymphocyte cell lines</coref> from <coref id="C2">vitamin D-dependent rickets type II</coref> show functional defects in the 1 alpha,25-dihydroxyvitamin D3 receptor.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="cell lines" type="IDENT" id="C3">Lymphocyte cell lines</coref> were established from five patients with <coref ref="C2" type="IDENT" id="C4">vitamin D-dependent rickets, type II (VDDR-II)</coref>.</sentence>
+<sentence id="S3"><coref ref="C3" min="lines" type="IDENT" id="C5">These lines</coref> were established by infection with human T-lymphotrophic virus type I (HTLV-I).</sentence>
+<sentence id="S4">Binding of <coref id="C6">[3H]1 alpha,25-dihydroxyvitamin D3 (1,25(OH)2D3)</coref> to <coref ref="C6" type="PRON" id="C7">its</coref> receptor in <coref ref="C5" min="cell lines" type="IDENT" id="C8">these cell lines</coref> was compared to binding studies using a T-lymphocyte cell line (S-LB1) from a normal individual.</sentence>
+<sentence id="S5">The 1,25(OH)2D3 receptor of S-LB1 was comparable to <coref id="C9">the well-characterized chick intestinal 1,25(OH)2D3 receptor</coref> in terms of <coref ref="C9" type="PRON" id="C10">its</coref> ligand binding affinity and capacity, <coref ref="C9" type="PRON" id="C11">its</coref> mobility on 5-20% sucrose gradients, and <coref ref="C9" type="PRON" id="C12">its</coref> adsorption to and elution properties from DNA-cellulose.</sentence>
+<sentence id="S6">Three cell lines established from patients with <coref ref="C4" type="IDENT" id="C13">VDDR-II (Rh-VDR, Sh-VDR, and Ab-VDR)</coref> showed no specific binding of <coref ref="C6" type="IDENT" id="C14">1,25(OH)2D3</coref> to a receptor and treatment of the cultured cells with <coref ref="C14" type="IDENT" id="C15">1,25(OH)2D3</coref> did not stimulate production of <coref id="C16">24,25-dihydroxy-vitamin D3 (24,25(OH)2D3)</coref>, <coref ref="C16" type="APPOS" id="C17"><coref id="C18">a response</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> is diagnostic of the presence of a functional 1,25(OH)2D3 receptor</coref>.</sentence>
+<sentence id="S7">In a fourth cell line, <coref id="C20">A1-VDR</coref>, <coref ref="C20" type="APPOS" id="C21">the receptor for <coref ref="C15" type="IDENT" id="C22">1,25(OH)2D3</coref></coref> had a low binding capacity and 25(OH)D3-24-hydroxylase activity was not detectable.</sentence>
+<sentence id="S8">Induction of 24,25-(OH)2D3 synthesis by <coref ref="C22" type="IDENT" id="C23">1,25(OH)2D3</coref> was observed in the fifth cell line, designated <coref id="C24">Ro-VDR</coref>, although the sensitivity to hormone treatment was lower than in the control cell line from a normal donor.</sentence>
+<sentence id="S9">The capacity of <coref ref="C21" min="receptor" type="IDENT" id="C25">the receptor for <coref ref="C23" type="IDENT" id="C26">1,25(OH)2D3</coref></coref> was low in <coref ref="C24" type="IDENT" id="C27">Ro-VDR</coref>.</sentence>
+<sentence id="S10">In <coref id="C28">all cell lines</coref> <coref ref="C28" type="RELAT" id="C29">where</coref> 1,25(OH)2D3 binding to <coref id="C30">a receptor</coref> was detectable, <coref ref="C30" type="IDENT" id="C31">the receptor</coref> had the typical sedimentation coefficient of 3.7 S on sucrose density gradient analysis.</sentence>
+<sentence id="S11">Binding and elution properties to <coref id="C32">DNA-cellulose</coref>, however, differed from normal in <coref id="C33">both Ro-VDR and A1-VDR cells</coref> <coref ref="C33" type="RELAT" id="C34">where</coref> elution from <coref ref="C32" type="IDENT" id="C35">DNA-cellulose</coref> occurred at a lower salt concentration than is typical of <coref ref="C25" min="receptor" type="IDENT" id="C36">the 1,25(OH)2D3 receptor</coref>.</sentence>
+<sentence id="S12">While <coref ref="C27" type="IDENT" id="C37">Ro-VDR cells</coref> showed typical nuclear localization of the unoccupied 1,25(OH)2D3 receptor, neither the unoccupied nor the occupied receptor from A1-VDR cells was completely localized in the nucleus.</sentence>
+<sentence id="S13">In a series of functional studies we found that modulation of the level of the mRNAs coding for both the c-myc oncogene and the growth factor known as granulocyte-monocyte colony stimulating activity by <coref ref="C26" type="IDENT" id="C38">1,25(OH)2D3</coref> correlated with the 1,25(OH)2D3 receptor status of these cells.</sentence>
+<sentence id="S14">Use of these cell lines will facilitate further study of the molecular defect(s) in <coref ref="C36" min="receptor" type="IDENT" id="C39">the receptor for <coref ref="C38" type="IDENT" id="C40">1,25(OH)2D3</coref></coref> in <coref ref="C13" type="IDENT" id="C41">vitamin D-dependent rickets type II</coref> and will allow a correlation with impairment of cellular functions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

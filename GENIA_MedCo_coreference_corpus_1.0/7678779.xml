@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7678779">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7678779</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The zinc finger transcription factor Egr-1</coref> is essential for and restricts <coref min="differentiation" id="C2">differentiation along the macrophage lineage</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have isolated <coref min="cDNA clones" id="C3">cDNA clones of myeloid differentiation primary response (MyD) genes</coref>, activated in the absence of de novo protein synthesis following induction for differentiation along either the macrophage or granulocyte lineage in <coref min="HL-60 cells" id="C4">human myeloblastic leukemia HL-60 cells</coref>.</sentence>
+<sentence id="S3"><coref ref="C3" min="cDNA clone" type="OTHER" id="C5">One cDNA clone of a primary response gene</coref>, expressed upon <coref ref="C2" min="differentiation" type="OTHER" id="C6">macrophage differentiation</coref>, encoded for <coref ref="C1" type="IDENT" id="C7">Egr-1</coref>, <coref ref="C7" min="transcription factor" type="APPOS" id="C8">a zinc finger transcription factor</coref>.</sentence>
+<sentence id="S4">The <coref ref="C7" type="IDENT" id="C9">Egr-1</coref> gene was observed to be transcriptionally silent in <coref ref="C4" type="OTHER" id="C10">HL-60 cells</coref>, but active in <coref min="cells" id="C11">U-937 and M1 cells</coref>, <coref ref="C11" type="IDENT" id="C12">the latter two</coref> being predetermined for <coref ref="C6" min="differentiation" type="IDENT" id="C13">macrophage differentiation</coref>.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C14">Egr-1</coref> antisense oligomers in the culture media blocked <coref ref="C13" min="differentiation" type="IDENT" id="C15">macrophage differentiation</coref> in both myeloid leukemia cell lines and <coref min="myeloblasts" id="C16">normal myeloblasts</coref>.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C17">HL-60 cells</coref> constitutively expressing an <coref ref="C14" type="IDENT" id="C18">Egr-1</coref> transgene (HL-60Egr-1) could be induced for macrophage, but not granulocyte, differentiation.</sentence>
+<sentence id="S7">These observations indicate that expression of <coref ref="C18" type="IDENT" id="C19">Egr-1</coref> is essential for and restricts <coref ref="C15" min="differentiation" type="OTHER" id="C20">differentiation of <coref ref="C16" type="OTHER" id="C21">myeloblasts</coref> along the macrophage lineage</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

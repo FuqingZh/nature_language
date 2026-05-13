@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9278334">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9278334</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Human monocyte binding to <coref id="C1">fibronectin</coref> enhances IFN-gamma-induced early signaling events.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Leukocyte integrins are fundamentally important in modulating adhesion to extracellular matrix components and to other cells.</sentence>
+<sentence id="S3"><coref min="adhesion" id="C2">This integrin-mediated adhesion</coref> controls leukocyte arrest and extravasation during the onset of inflammatory responses.</sentence>
+<sentence id="S4">Moreover, integrin-ligand interactions trigger <coref min="pathways" id="C3">signaling pathways</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> may influence leukocyte phenotype and function at sites of inflammation.</sentence>
+<sentence id="S5">In the current studies, we evaluated the combinatorial effects of monocyte adhesion and <coref id="C5">IFN-gamma</coref> on intracellular signaling pathways.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C6">IFN-gamma</coref> triggers <coref min="pathway" id="C7">a well-defined signal transduction pathway</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> although not directly stimulated by monocyte adherence to <coref ref="C1" type="IDENT" id="C9">fibronectin</coref> or arginine-glycine-aspartate (RGD)-coated substrata, was enhanced significantly in these matrix-adherent cells.</sentence>
+<sentence id="S7">Compared with monocytes in suspension or adherent on plastic surfaces, monocytes adherent to <coref ref="C9" type="IDENT" id="C10">fibronectin</coref> or RGD exhibited a greater than threefold increase in steady state levels of <coref id="C11">IFN-gamma-induced mRNA</coref> for the high affinity Fc gammaRI receptor.</sentence>
+<sentence id="S8">By electrophoretic mobility shift assays, this increase in <coref ref="C11" type="IDENT" id="C12">mRNA</coref> was associated with a 5- to 10-fold increase in <coref min="complex" id="C13">the STAT1-containing DNA-binding complex</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> binds to Fc gammaRI promoter elements.</sentence>
+<sentence id="S9">Furthermore, the tyrosine phosphorylation of STAT1 and the tyrosine kinases JAK1 and JAK2 was enhanced significantly in RGD-adherent monocytes compared with control cells.</sentence>
+<sentence id="S10">These results suggest <coref min="mechanism" id="C15">a novel mechanism</coref> by <coref ref="C15" type="RELAT" id="C16">which</coref> <coref ref="C2" min="adhesion" type="IDENT" id="C17">integrin-mediated cell adhesion</coref> can modulate the magnitude of cytokine-induced signal transduction pathways, thereby amplifying cellular events leading to monocyte activation and inflammation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

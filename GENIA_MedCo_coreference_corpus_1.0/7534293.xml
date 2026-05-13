@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7534293">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7534293</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">E2F-1</coref> and <coref min="enzyme" id="C4">a <coref id="C18">cyclin-</coref>like DNA repair enzyme</coref>, <coref ref="C4" min="glycosylase" type="APPOS" id="C5">uracil-DNA glycosylase</coref>, provide evidence for an autoregulatory mechanism for transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="transcription factor" type="IDENT" id="C2">The cell cycle-dependent transcription factor</coref>, <coref ref="C2" type="APPOS" id="C3">E2F-1</coref>, regulates the cyclin-like species of the DNA repair enzyme uracil-DNA glycosylase (UDG) gene in <coref min="cells" id="C10">human osteosarcoma (Saos-2) cells</coref>.</sentence>
+<sentence id="S3">We demonstrate, through the deletion of the human UDG promoter sequences, that expression of <coref ref="C3" type="IDENT" id="C6">E2F-1</coref> activates the UDG promoter through several E2F sites.</sentence>
+<sentence id="S4">The major putative downstream site for <coref id="C7">E2F</coref>, located in the first exon, serves as a target for E2F-1/DP1 complex binding in vitro.</sentence>
+<sentence id="S5">We also provide evidence for the functional relationship between <coref ref="C18" type="IDENT" id="C19">the cyclin-</coref>like UDG gene product and <coref ref="C7" type="IDENT" id="C8">E2F</coref>.</sentence>
+<sentence id="S6">High levels of <coref ref="C5" type="IDENT" id="C14">UDG</coref> expression in a transient transfection assay result in the down-regulation of transcriptional activity through elements specific for <coref ref="C8" type="IDENT" id="C9">E2F-</coref>mediated transcription.</sentence>
+<sentence id="S7">Overexpression of <coref ref="C14" type="IDENT" id="C15">UDG</coref> in <coref ref="C10" min="cells" type="IDENT" id="C11">Saos 2 cells</coref> was observed to delay growth late in G1 phase and transiently arrest these cells from progressing into the S phase.</sentence>
+<sentence id="S8">This hypothetical model integrates one mechanism of DNA repair with the cell cycle control of gene transcription, likely through <coref ref="C9" type="IDENT" id="C12">E2F</coref>.</sentence>
+<sentence id="S9">This implicates <coref ref="C12" type="IDENT" id="C13">E2F</coref> as a multifunctional target for proteins and enzymes, possibly, responsive to DNA damage through the negative effect of <coref ref="C15" type="IDENT" id="C16">UDG</coref> on <coref ref="C13" type="IDENT" id="C17">E2F-</coref>mediated transcriptional activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

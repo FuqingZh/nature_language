@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9371597">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9371597</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Repression of <coref id="C1">human immunodeficiency virus type 1</coref> through <coref min="factors" id="C2">the novel cooperation of human factors <coref id="C3">YY1</coref> and <coref id="C4">LSF</coref></coref> [published erratum appears in J Virol 1998 Feb;72(2):1709]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A subpopulation of stably infected CD4+ cells capable of producing virus upon stimulation has been identified in human immunodeficiency virus (HIV)-positive individuals (T.-W.Chun, D.Finzi, J.Margolick, K.Chadwick, D.Schwartz, and R.F.Siliciano, Nat.Med.1:1284-1290, 1995).</sentence>
+<sentence id="S3"><coref min="factors" id="C5">Few host factors</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> directly limit <coref min="transcription" id="C7">HIV-1 transcription</coref> and could support this state of nonproductive HIV-1 infection have been described.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C8">YY1</coref>, <coref ref="C8" min="transcription factor" type="APPOS" id="C9">a widely distributed human transcription factor</coref>, is known to inhibit HIV-1 long terminal repeat (LTR) transcription and virus production.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C10">LSF (also known as LBP-1, UBP, and CP-2)</coref> has been shown to repress LTR transcription in vitro, but transient expression of <coref ref="C10" type="IDENT" id="C11">LSF</coref> has no effect on LTR activity in vivo.</sentence>
+<sentence id="S6">We report that <coref ref="C2" type="IDENT" id="C12">both <coref ref="C8" type="IDENT" id="C13">YY1</coref> and <coref ref="C11" type="IDENT" id="C14">LSF</coref></coref> participate in the formation of <coref id="C15">a complex</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> recognizes the initiation region of the HIV-1 LTR.</sentence>
+<sentence id="S7">Further, we have found that <coref ref="C12" min="factors" type="IDENT" id="C17">these factors</coref> cooperate in the repression of LTR expression and viral replication.</sentence>
+<sentence id="S8">This cooperative function may account for the divergent effects of <coref ref="C14" type="IDENT" id="C18">LSF</coref> previously observed in vitro and in vivo.</sentence>
+<sentence id="S9">Thus, the cooperation of <coref ref="C12" min="transcription factors" type="IDENT" id="C19">two general cellular transcription factors</coref> may allow for the selective downregulation of <coref ref="C7" min="transcription" type="IDENT" id="C20">HIV transcription</coref>.</sentence>
+<sentence id="S10">Through this mechanism of gene regulation, <coref ref="C12" type="IDENT" id="C21"><coref ref="C13" type="IDENT" id="C22">YY1</coref> and <coref ref="C18" type="IDENT" id="C23">LSF</coref></coref> could contribute to the establishment and maintenance of a population of cells stably but nonproductively infected with <coref ref="C1" type="IDENT" id="C24">HIV-1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

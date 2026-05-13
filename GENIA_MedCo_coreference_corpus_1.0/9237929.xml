@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9237929">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9237929</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of B-cell commitment to plasma cells or to memory B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">During humoral immune responses, B-lymphocyte activation is followed by differentiation along either the plasma cell pathway or the memory B-cell pathway.</sentence>
+<sentence id="S3">Recent studies suggest that <coref id="C1">CD40-CD40 ligand, OX-OX40 ligand, a group of cytokines and intracellular transcriptional factors</coref> may <coref ref="C1" type="PRON" id="C2">all</coref> contribute to B-lymphocyte differentiation control.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

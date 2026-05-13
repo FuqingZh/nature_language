@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10080532">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10080532</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of IL-4-inducible gene expression in <coref min="monocytes" id="C1">human monocytes</coref> by <coref min="interferons" id="C2">type I and type II interferons</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cytokines" id="C3">The Th2-type cytokines</coref>, <coref ref="C3" type="APPOS" id="C4">interleukin-4 (IL-4) and interleukin-13 (IL-13)</coref>, induce expression of <coref min="subset" id="C5">a distinct subset of genes in <coref ref="C1" min="monocytes" type="IDENT" id="C6">human monocytes</coref>, including FcepsilonRIIb (CD23), 15-lipoxygenase, IL-1 receptor antagonist (IL-1ra), and type I and type II IL-1 receptors (IL-1R)</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C7">Type I interferons (IFN-alpha and IFN-beta) and <coref id="C8">type II interferon (IFN-gamma)</coref></coref> inhibit induction of <coref ref="C5" min="genes" type="IDENT" id="C9">these genes</coref> by <coref ref="C3" type="IDENT" id="C10">IL-4 and IL-13</coref>.</sentence>
+<sentence id="S4">However, <coref id="C11">the mechanism</coref> by <coref ref="C11" type="RELAT" id="C12">which</coref> <coref ref="C7" type="IDENT" id="C13">IFNs</coref> mediate this inhibition has not been defined.</sentence>
+<sentence id="S5">In this overview, we discuss the role of <coref id="C14">the transcription factor</coref>, <coref ref="C14" type="APPOS" id="C15">STAT6 (signal transducer and activator of transcription-6)</coref> in mediating IL-4- and IL-13-induced gene expression in <coref ref="C6" type="IDENT" id="C16">monocytes</coref>.</sentence>
+<sentence id="S6">We also discuss <coref min="findings" id="C17">our recent findings</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref ref="C7" min="ifns" type="IDENT" id="C19">type I and type II IFNs</coref> suppress <coref min="expression" id="C20">IL-4/IL-13-inducible gene expression</coref> by inhibiting tyrosine phosphorylation and nuclear translocation of <coref ref="C14" type="IDENT" id="C21">STAT6</coref>.</sentence>
+<sentence id="S7">The ability of <coref ref="C19" min="ifns" type="IDENT" id="C22">type I and type II IFNs</coref> to inhibit IL-4/IL-13-induced STAT6 activity is dose- and time-dependent, and is not unique to <coref ref="C16" type="IDENT" id="C23">monocytes</coref> because <coref ref="C22" type="IDENT" id="C24">IFNs</coref> induce the same effects in fibroblasts.</sentence>
+<sentence id="S8">Inhibition of <coref min="activity" id="C25">STAT6 activity</coref> is not evident unless cells are preincubated with <coref ref="C24" type="IDENT" id="C26">IFN</coref> for at least 1 h before IL-4 stimulation.</sentence>
+<sentence id="S9">Furthermore, inhibition can be blocked by actinomycin D, indicating a requirement for de novo transcription.</sentence>
+<sentence id="S10">We propose <coref id="C27">a model</coref> in <coref ref="C27" type="RELAT" id="C28">which</coref> stimulation of <coref ref="C23" type="IDENT" id="C29">monocytes</coref> by <coref ref="C26" type="IDENT" id="C30">IFN</coref> activates de novo synthesis of an inhibitory factor, possibly one or more members of the SOCS/ SSI/CIS gene family, capable of suppressing <coref min="activation" id="C31">activation of <coref ref="C21" type="IDENT" id="C32">STAT6</coref></coref> by <coref ref="C10" type="IDENT" id="C33">IL-4 and IL-13</coref>.</sentence>
+<sentence id="S11">Because <coref ref="C31" min="activation" type="IDENT" id="C34">STAT6 activation</coref> plays an essential role in <coref ref="C20" min="expression" type="IDENT" id="C35">IL-4/IL-13-induced gene expression</coref>, the ability of IFN-beta and <coref ref="C8" type="IDENT" id="C36">IFN-gamma</coref> to inhibit <coref ref="C25" min="activity" type="IDENT" id="C37">STAT6 activity</coref> provides an explanation for how <coref ref="C30" type="IDENT" id="C38">IFNs</coref> can suppress <coref ref="C35" min="expression" type="IDENT" id="C39">IL-4/IL-13-inducible gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

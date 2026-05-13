@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1527846">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1527846</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription factor" id="C1">A novel Ets-related transcription factor</coref>, <coref ref="C1" type="APPOS" id="C2">Elf-1</coref>, binds to <coref min="regulatory elements" id="C3"><coref id="C4">human immunodeficiency virus type 2</coref> regulatory elements</coref> <coref ref="C3" type="RELAT" id="C5">that</coref> are required for <coref min="activation" id="C6">inducible trans activation</coref> in <coref id="C7">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C8"><coref id="C9">Human immunodeficiency virus type 1 (HIV-1)</coref> and <coref ref="C4" type="IDENT" id="C10">HIV-2</coref></coref> are <coref min="retroviruses" id="C11">structurally related retroviruses</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> both cause AIDS in humans.</sentence>
+<sentence id="S3">Although <coref ref="C8" min="viruses" type="IDENT" id="C13">both viruses</coref> establish latency in quiescent <coref ref="C7" min="T cells" type="OTHER" id="C14">human-peripheral-blood T cells</coref>, <coref id="C15">the asymptomatic phase</coref> of <coref min="infection" id="C16"><coref ref="C9" type="IDENT" id="C17">HIV-2</coref> infection</coref> may be more prolonged than <coref ref="C15" type="PRON" id="C18">that</coref> of <coref ref="C10" type="IDENT" id="C19">HIV-1</coref>.</sentence>
+<sentence id="S4">The latent phases of both <coref ref="C19" type="IDENT" id="C20">HIV-1</coref> and <coref ref="C16" min="infection" type="IDENT" id="C21"><coref ref="C17" type="IDENT" id="C22">HIV-2</coref> infection</coref> have been shown to be disrupted by <coref min="activation" id="C23">T-cell activation</coref>, <coref ref="C23" min="process" type="APPOS" id="C24"><coref id="C25">a process</coref> <coref ref="C25" type="RELAT" id="C26">that</coref> requires host cell transcription factors</coref>.</sentence>
+<sentence id="S5">In the case of <coref ref="C20" type="IDENT" id="C27">HIV-1</coref>, <coref id="C28">the transcription factor NF-kappa B</coref> is sufficient for <coref ref="C6" min="activation" type="OTHER" id="C29">inducible transcriptional activation</coref>.</sentence>
+<sentence id="S6">In contrast, factors in addition to <coref ref="C28" type="IDENT" id="C30">NF-kappa B</coref> are required to activate <coref min="transcription" id="C31"><coref ref="C22" type="IDENT" id="C32">HIV-2</coref> transcription</coref> in infected T cells.</sentence>
+<sentence id="S7">In this report, we demonstrate that <coref ref="C1" min="transcription factor" type="IDENT" id="C33">a novel Ets-related transcription factor</coref>, <coref ref="C33" type="APPOS" id="C34">Elf-1</coref>, binds specifically to <coref min="motifs" id="C35">two purine-rich motifs</coref> in the <coref ref="C32" type="IDENT" id="C36">HIV-2</coref> enhancer.</sentence>
+<sentence id="S8">Mutagenesis experiments demonstrated that <coref ref="C35" min="sites" type="OTHER" id="C37">these Elf-1 binding sites</coref> are required for induction of <coref ref="C31" min="transcription" type="IDENT" id="C38"><coref ref="C36" type="IDENT" id="C39">HIV-2</coref> transcription</coref> following T-cell-receptor-mediated T-cell activation.</sentence>
+<sentence id="S9">Moreover, <coref ref="C34" type="IDENT" id="C40">Elf-1</coref> is <coref min="factor" id="C41">the only factor present in activated T-cell nuclear extracts</coref> <coref ref="C41" type="RELAT" id="C42">that</coref> binds to <coref ref="C37" min="sites" type="IDENT" id="C43">these sites</coref> in electrophoretic mobility shift assays.</sentence>
+<sentence id="S10">Thus, <coref ref="C40" type="IDENT" id="C44">Elf-1</coref> is <coref min="transcription factor" id="C45">a novel transcription factor</coref> <coref ref="C45" type="RELAT" id="C46">that</coref> appears to be required for the T-cell-receptor-mediated trans activation of <coref ref="C39" type="IDENT" id="C47">HIV-2</coref> gene expression.</sentence>
+<sentence id="S11">These results may explain differences in the clinical spectra of diseases caused by <coref ref="C27" type="IDENT" id="C48">HIV-1</coref> and <coref ref="C47" type="IDENT" id="C49">HIV-2</coref> and may also have implications for the design of therapeutic approaches to <coref ref="C21" min="infection" type="IDENT" id="C50"><coref ref="C49" type="IDENT" id="C51">HIV-2</coref> infection</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

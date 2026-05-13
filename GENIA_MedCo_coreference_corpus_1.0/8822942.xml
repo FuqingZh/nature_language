@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8822942">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8822942</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-6</coref> promotes <coref min="growth" id="C36">multiple myeloma cell growth</coref> via phosphorylation of retinoblastoma protein.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Interleukin-6 (IL-6)</coref> mediates autocrine and paracrine growth of <coref id="C15">multiple myeloma (MM) cells</coref> and inhibits tumor cell apoptosis.</sentence>
+<sentence id="S3">Abnormalities of <coref id="C3">retinoblastoma protein (pRB)</coref> and mutations of RB gene have been reported in up to 70% of MM patients and 80% of <coref min="cell lines" id="C9">MM-derived cell lines</coref>.</sentence>
+<sentence id="S4">Because <coref min="prb" id="C6">dephosphorylated (activated) pRB</coref> blocks transition from G1 to S phase of the cell cycle whereas <coref min="prb" id="C7">phosphorylated (inactivated) pRB</coref> releases <coref min="arrest" id="C40">this growth arrest</coref>, we characterized the role of <coref ref="C3" type="IDENT" id="C4">pRB</coref> in <coref ref="C2" type="IDENT" id="C5">IL-6-</coref>mediated MM cell growth.</sentence>
+<sentence id="S5"><coref ref="C6 C7" min="prb" type="WHOLE-PART" id="C8">Both phosphorylated and dephosphorylated pRB</coref> were expressed in all serum-starved MM patient cells and <coref ref="C9" min="cell lines" type="IDENT" id="C10">MM-derived cell lines</coref>, but <coref ref="C3" type="IDENT" id="C11">pRB</coref> was predominantly in <coref ref="C11" type="PRON" id="C12">its</coref> phosphorylated form.</sentence>
+<sentence id="S6">In <coref ref="C15" type="IDENT" id="C14">MM cells</coref> <coref ref="C14" type="RELAT" id="C16">that</coref> proliferated in response to <coref ref="C5" type="IDENT" id="C13">IL-6</coref>, <coref min="il-6" id="C23">exogenous IL-6</coref> downregulated <coref ref="C6" min="prb" type="IDENT" id="C17">dephosphorylated pRB</coref> and decreased dephosphorylated pRB-E2F complexes.</sentence>
+<sentence id="S7">Importantly, culture of <coref ref="C14" type="IDENT" id="C18">MM cells</coref> with RB antisense, but not RB sense, oligonucleotide (ODN) triggered <coref id="C42">IL-6 secretion</coref> and proliferation in <coref ref="C18" type="IDENT" id="C19">MM cells;</coref> however, proliferation was only partially inhibited by neutralizing anti-IL-6 monoclonal antibody (MoAb).</sentence>
+<sentence id="S8">In contrast to <coref ref="C19" type="IDENT" id="C20">MM cells</coref>, normal splenic B cells express <coref ref="C17" min="prb" type="IDENT" id="C21">dephosphorylated pRB</coref>.</sentence>
+<sentence id="S9">Although <coref id="C25">CD40 ligand (CD40L)</coref> triggers a shift from dephosphorylated to <coref ref="C7" type="IDENT" id="C22">phosphorylated pRB</coref> and proliferation of B cells, the addition of <coref ref="C23" min="il-6" type="IDENT" id="C24">exogenous IL-6</coref> to <coref ref="C25" type="IDENT" id="C26">CD40L-</coref>treated B cells does not alter either <coref ref="C11" type="IDENT" id="C27">pRB</coref> or proliferation, as observed in <coref ref="C20" type="IDENT" id="C28">MM cells</coref>.</sentence>
+<sentence id="S10">These results suggest that <coref ref="C22" type="IDENT" id="C29">phosphorylated pRB</coref> is constitutively expressed in <coref ref="C28" type="IDENT" id="C30">MM cells</coref> and that <coref ref="C13" type="IDENT" id="C31">IL-6</coref> further shifts <coref ref="C27" type="IDENT" id="C32">pRB</coref> from <coref ref="C32" type="PRON" id="C33">its</coref> dephosphorylated to <coref ref="C29" min="form" type="IDENT" id="C34"><coref ref="C32" type="PRON" id="C35">its</coref> phosphorylated form</coref>, thereby promoting <coref ref="C36" min="growth" type="IDENT" id="C37">MM cell growth</coref> via two mechanisms; by decreasing the amount of E2F bound by <coref ref="C21" min="prb" type="IDENT" id="C38">dephosphorylated pRB</coref> due to reduced <coref ref="C38" min="prb" type="IDENT" id="C39">dephosphorylated pRB</coref>, thereby releasing <coref ref="C40" min="arrest" type="IDENT" id="C41">growth arrest;</coref> and by upregulating <coref ref="C42" type="IDENT" id="C43">IL-6 secretion</coref> by <coref ref="C30" type="IDENT" id="C44">MM cells</coref> and related <coref ref="C31" type="IDENT" id="C45">IL-6-</coref>mediated autocrine tumor cell growth.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8871608">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8871608</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The suppression of T cell function and NF(kappa)B expression by serine protease inhibitors is blocked by N-acetylcysteine.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="evidence" id="C1">Direct evidence</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> <coref id="C3">N-acetylcysteine (NAC)</coref> enhances the immune response of peripheral blood T cells at the level of <coref id="C11">NF(kappa)B</coref> is presented.</sentence>
+<sentence id="S3">In addition, <coref ref="C3" type="IDENT" id="C4">NAC</coref> blocks the suppression of T cell mitogenesis and cytokine production by protease inhibitors such as <coref id="C5">N-tosylphenylalanine chloromethyl ketone (TPCK)</coref>.</sentence>
+<sentence id="S4">The proliferative responses of purified CD4+ or CD8+ T cells are suppressed more strongly by <coref ref="C5" type="IDENT" id="C6">TPCK</coref> when anti-CD28 rather than the phorbol ester PMA is used as the mitogenic coactivator.</sentence>
+<sentence id="S5">Cytokine (IL-2, IL-6, INF-gamma) production is inhibited 95-100% by <coref min="concentrations" id="C8">concentrations of <coref ref="C6" type="IDENT" id="C7">TPCK</coref></coref> <coref ref="C8" type="RELAT" id="C9">that</coref> totally suppress the mitogenesis of CD4+ or CD8+ cells.</sentence>
+<sentence id="S6">Using electrophoretic mobility shift assays, we find that <coref ref="C7" type="IDENT" id="C10">TPCK</coref> virtually abolishes (to less than 1%) the levels of <coref ref="C11" type="IDENT" id="C12">NF(kappa)B</coref> (but not Oct-1) found in nuclear and whole cell extracts of activated T cells.</sentence>
+<sentence id="S7">Strikingly, the immunosuppressive effects of <coref ref="C10" type="IDENT" id="C13">TPCK</coref> are blocked when T cells are pretreated for 15 min with 5 mM NAC.</sentence>
+<sentence id="S8"><coref ref="C4" type="IDENT" id="C14">NAC</coref> not only blocks the effect of <coref ref="C13" type="IDENT" id="C15">TPCK</coref> but enhances mitogenesis and cytokine production (&gt;2.5-fold in some cases) upon activation of unsuppressed T cells.</sentence>
+<sentence id="S9">Our data support <coref id="C16">the notion</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> <coref ref="C12" type="IDENT" id="C18">NF(kappa)B</coref> and I(kappa)B proteases play obligate roles in T cell activation and mitogenesis, <coref id="C19">roles</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> are enhanced significantly by <coref ref="C14" type="IDENT" id="C21">NAC</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

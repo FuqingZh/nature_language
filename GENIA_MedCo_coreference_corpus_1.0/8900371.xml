@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8900371">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8900371</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Chromosome 1 aneusomy with <coref min="under-representation" id="C5">1p36 under-representation</coref> is related to histologic grade, DNA aneuploidy, <coref min="expression" id="C7">high c-erb B-2 and loss of bcl-2 expression</coref> in ductal breast carcinoma.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Chromosome 1 abnormalities with loss of <coref id="C2">1p36</coref> have been investigated in 95 breast-cancer samples by means of a dual-target fluorescence in-situ hybridization (FISH) technique using <coref min="probes" id="C3">the pUC 1.77 and p1-79 probes</coref>, specific for the 1q12 and 1p36 regions, respectively.</sentence>
+<sentence id="S3">Abnormalities for one or <coref ref="C3" type="IDENT" id="C4">both probes</coref> were detected in 83/95 samples.</sentence>
+<sentence id="S4">Relative 1p36 under-representation was found in 79/95.</sentence>
+<sentence id="S5">The clinical relevance of these alterations was studied by comparing the FISH results with several parameters currently used in breast-cancer pathology.</sentence>
+<sentence id="S6">Distinct patterns of chromosome 1 abnormalities were found among the histologic types of breast carcinoma.</sentence>
+<sentence id="S7">Lobular or mucinous samples showed few or no alterations, whereas most ductal samples had high chromosome 1 polysomy with <coref ref="C5" min="under-representation" type="IDENT" id="C6">under-representation of 1p36</coref>.</sentence>
+<sentence id="S8">In ductal carcinomas, <coref min="alternations" id="C9">chromosome 1 alterations</coref> increased with histologic grade, DNA aneuploidy, <coref ref="C7" min="expression" type="IDENT" id="C8">loss of bcl-2 and high c-erb B-2 expression</coref>.</sentence>
+<sentence id="S9">These associations were found to be statistically significant.</sentence>
+<sentence id="S10">No correlation between <coref ref="C9" min="alternations" type="IDENT" id="C10">chromosome 1 alterations</coref> and nuclear grade, age, size, lymph-node involvement, hormonal receptor presence, proliferation activity or p53 protein expression was detected.</sentence>
+<sentence id="S11">These results indicate the utility of this FISH technique for a better definition of the biological characteristics of ductal carcinomas.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

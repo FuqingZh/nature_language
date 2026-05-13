@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8077662">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8077662</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Induction of IL-8 expression</coref> in <coref id="C2">T cells</coref> uses the CD28 costimulatory pathway.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">IL-8</coref>, <coref ref="C3" type="APPOS" id="C4">a potent chemotactic factor for neutrophil granulocytes and lymphocytes</coref>, is a proinflammatory cytokine secreted by a variety of cell types, including <coref ref="C2" min="cells" type="IDENT" id="C5">T cells</coref>.</sentence>
+<sentence id="S3">Stimulation of the CD28 cell surface molecule delivers costimulatory signals essential for lymphokine production in <coref id="C6">activated T cells</coref> via a conserved sequence element found in the promoter of several lymphokine genes.</sentence>
+<sentence id="S4">Anti-CD28-stimulated T cells produced significant amounts of <coref ref="C3" type="IDENT" id="C7">IL-8</coref>; additionally, <coref id="C8">costimulation with anti-CD3 and anti-CD28 Abs</coref> resulted in <coref min="induction" id="C9">a synergistic induction of IL-8 secretion</coref>.</sentence>
+<sentence id="S5">Sequence homology, single nucleotide mutations, and anti-CD28 Ab stimulation studies established that the NF-kappa B-like sequence in the promoter of <coref ref="C7" type="IDENT" id="C10">the IL-8 gene</coref> functioned as <coref id="C11">a CD28 response element</coref>.</sentence>
+<sentence id="S6">Furthermore, cyclosporin A, but not rapamycin, blocked <coref ref="C9" min="induction" type="IDENT" id="C12">the synergistic induction of IL-8 expression</coref> achieved with <coref ref="C8" min="costimulation" type="IDENT" id="C13">anti-CD3 and anti-CD28 costimulation</coref>.</sentence>
+<sentence id="S7">The involvement of <coref ref="C11" min="element" type="IDENT" id="C14">a CD28 response element</coref> in <coref ref="C1" min="induction" type="IDENT" id="C15">the induction of IL-8 expression</coref> in <coref ref="C6" min="cells" type="IDENT" id="C16">activated T cells</coref> may provide new insights into the pathogenesis and persistence of immune disorders characterized by increased levels of <coref ref="C7" type="IDENT" id="C17">IL-8</coref>, such as psoriasis and rheumatoid arthritis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

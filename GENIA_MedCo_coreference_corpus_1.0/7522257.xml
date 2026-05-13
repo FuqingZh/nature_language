@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7522257">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7522257</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Regulation of <coref id="C2">CD14 expression</coref> during monocytic differentiation induced with 1 alpha,25-dihydroxyvitamin D3</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">CD14</coref>, <coref ref="C3" type="APPOS" id="C4">a monocyte/macrophage receptor for the complex of LPS and LPS binding protein</coref>, is a differentiation marker for the monocyte/macrophage lineage.</sentence>
+<sentence id="S3">We have analyzed <coref ref="C1" min="regulation" type="IDENT" id="C5">the regulation of <coref ref="C2" min="expression" type="IDENT" id="C6">CD14 expression</coref> during 1 alpha,25-dihydroxyvitamin D3 (VitD3)-induced monocytic differentiation</coref>.</sentence>
+<sentence id="S4">Using FACS, Northern blotting, and nuclear run-on analyses, we demonstrate that the up-regulation of <coref ref="C6" min="expression" type="IDENT" id="C7">CD14 expression</coref> during monocytic cell maturation is regulated mainly at the level of gene transcription, and that new protein synthesis is required for <coref id="C8">CD14 induction</coref>.</sentence>
+<sentence id="S5">We have recently cloned <coref id="C9">the CD14 5' upstream sequence</coref> and demonstrated <coref ref="C9" type="PRON" id="C10">its</coref> tissue-specific promoter activity.</sentence>
+<sentence id="S6">Using stable transfection of the monocytoid U937 cell line with a series of deletion mutants of <coref ref="C9" min="sequence" type="IDENT" id="C11">the CD14 5' upstream sequence</coref> coupled to a reporter gene construct, we show that <coref id="C12">bp -128 to -70</coref> is the critical region for <coref ref="C8" min="induction" type="IDENT" id="C13">the induction of <coref ref="C6" min="expression" type="IDENT" id="C14">CD14 expression</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C15">This region</coref> contains two binding sites for the Sp1 transcription factor.</sentence>
+<sentence id="S8">A 3-bp mutation at <coref min="site" id="C16">the distal Sp1-binding site</coref> not only eliminates Sp1 interaction, but also abolishes most of the VitD3 induction of <coref ref="C14" min="expression" type="IDENT" id="C17">CD14 expression</coref>.</sentence>
+<sentence id="S9">Electrophoretic mobility shift analysis does not detect a direct interaction of <coref ref="C16" min="site" type="IDENT" id="C18">the CD14 distal Sp1-binding site</coref> with <coref id="C19">the vitamin D3 receptor</coref> and <coref id="C20"><coref ref="C19" type="PRON" id="C21">its</coref> partner</coref>, <coref ref="C20" type="APPOS" id="C22">the retinoid X receptor</coref>.</sentence>
+<sentence id="S10">These data demonstrate that VitD3 induces <coref ref="C3" type="IDENT" id="C23">CD14</coref> indirectly through some intermediary factor, and suggest a critical role for Sp1 in this process.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

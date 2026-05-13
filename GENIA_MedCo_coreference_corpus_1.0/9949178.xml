@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9949178">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9949178</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Both Stat3-activation and Stat3-independent BCL2 downregulation are important for interleukin-6-induced apoptosis of <coref min="cells" id="C1">1A9-M cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="subclone" id="C2">A unique subclone of a bone marrow-derived stromal cell line</coref>, <coref ref="C2" type="APPOS" id="C3">BMS2.4</coref>, produces <coref min="factors" id="C4">soluble factors</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> inhibit proliferation of several types of hematopoietic cell lines.</sentence>
+<sentence id="S3">An understanding of these molecules may be informative about <coref min="circuits" id="C6">negative regulatory circuits</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> can potentially limit blood cell formation.</sentence>
+<sentence id="S4">We used expression cloning to identify <coref id="C8">interleukin-6 (IL-6)</coref> as <coref min="factor" id="C9">one factor</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> suppressed growth of <coref min="line" id="C11">a pre-B-cell variant line</coref>, <coref ref="C11" type="APPOS" id="C12">1A9-M</coref>.</sentence>
+<sentence id="S5">Moreover, <coref ref="C8" type="IDENT" id="C13">IL-6</coref> induced macrophage-differentiation and apoptosis of <coref ref="C1" min="cells" type="IDENT" id="C14">1A9-M cells</coref>.</sentence>
+<sentence id="S6">During this process, <coref ref="C13" type="IDENT" id="C15">IL-6</coref> downregulated expression of <coref id="C16">BCL2</coref> in <coref ref="C14" min="cells" type="IDENT" id="C17">1A9-M cells</coref> and stimulated BCL-XL expression, but had no effect on p53, Bax, or Bak gene expression.</sentence>
+<sentence id="S7">Mechanisms for transduction of IL-6-induced signals were then evaluated in IL-6-stimulated 1A9-M cells.</sentence>
+<sentence id="S8">Whereas <coref id="C18">the signal transducer and activator of transcription 3 (Stat3)</coref> was phosphorylated and activated, there was no effect on either Stat1 or Stat5.</sentence>
+<sentence id="S9">The importance of <coref ref="C16" type="IDENT" id="C19">BCL2</coref> and <coref ref="C18" type="IDENT" id="C20">Stat3</coref> on <coref id="C21">IL-6-induced macrophage-differentiation and apoptosis</coref> was studied with 1A9-M cells expressing <coref ref="C19" min="bcl2" type="IDENT" id="C22">human BCL2</coref> or <coref min="form" id="C23">a dominant-negative form of <coref ref="C20" type="IDENT" id="C24">Stat3</coref></coref>, respectively.</sentence>
+<sentence id="S10">IL-6-induced apoptosis, but not macrophage-differentiation, was blocked by continuously expressed BCL2.</sentence>
+<sentence id="S11"><coref ref="C23" min="form" type="IDENT" id="C25">A dominant-negative form of <coref ref="C24" type="IDENT" id="C26">Stat3</coref></coref> inhibited <coref ref="C21" type="IDENT" id="C27">both macrophage-differentiation and apoptosis induced by <coref ref="C15" type="IDENT" id="C28">IL-6</coref></coref>.</sentence>
+<sentence id="S12">However, diminished Stat3 activity did not prevent IL-6-induced downregulation of <coref min="gene" id="C29">the BCL2 gene</coref>.</sentence>
+<sentence id="S13">Therefore, activation of <coref ref="C26" type="IDENT" id="C30">Stat3</coref> is essential for IL-6-induced macrophage-differentiation and programmed cell death in this model.</sentence>
+<sentence id="S14">Whereas overexpression of <coref ref="C22" type="IDENT" id="C31">BCL2</coref> abrogates the apoptotic response, Stat3-independent signals appear to downregulate expression of <coref ref="C29" min="gene" type="IDENT" id="C32">the BCL2 gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2400807">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2400807</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interferon affects <coref id="C1">nuclear proteins</coref> in cells of clinically sensitive chronic myelogenous leukemia patients.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Cytoplasmic protein extracts from <coref id="C3">chronic myelogenous leukemia (CML) cells</coref></coref> contained <coref id="C4">an activity</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> altered the electrophoretic mobility of complexes formed between nuclear proteins and the transcriptional enhancers of interferon (IFN)-inducible genes.</sentence>
+<sentence id="S3">Exposure of <coref ref="C3" type="IDENT" id="C6">CML cells</coref> to <coref id="C7">IFN-alpha</coref> diminished the effect of <coref ref="C2" type="IDENT" id="C8">the CML cytoplasmic proteins</coref> on <coref id="C9">these nuclear protein-DNA complexes</coref>.</sentence>
+<sentence id="S4">The presence of clinical responsiveness to <coref ref="C7" type="IDENT" id="C10">IFN-alpha</coref> correlated with the sensitivity to the IFN-induced change in the electrophoretic mobility of <coref ref="C9" min="complexes" type="IDENT" id="C11">nuclear protein-DNA complexes</coref>.</sentence>
+<sentence id="S5">These data suggest that the action of <coref ref="C10" type="IDENT" id="C12">IFN-alpha</coref> in <coref ref="C6" type="IDENT" id="C13">CML</coref> may be linked to <coref id="C14">a pathway</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> can result in posttranslational modification of <coref ref="C1" min="proteins" type="IDENT" id="C16">nuclear proteins</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

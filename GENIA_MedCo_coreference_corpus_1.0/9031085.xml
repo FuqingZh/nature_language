@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9031085">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9031085</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">erythroid-</coref>specific genes in megakaryoblastic disorders.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Currently available data indicate that <coref ref="C1" type="IDENT" id="C2">erythroid</coref> and megakaryocytic differentiation pathways are closely related to each other, and there may exist progenitor cells common to <coref min="lineages" id="C11">those two lineages</coref> may exist.</sentence>
+<sentence id="S3">Acute megakaryoblastic leukemia (AML-M7) and transient myeloproliferative disorder in Down's syndrome (TMD) are characterized by rapid growth of <coref min="cells" id="C3">abnormal blast cells</coref> <coref ref="C3" type="RELAT" id="C4">which</coref> express megakaryocytic markers.</sentence>
+<sentence id="S4"><coref ref="C3" min="cells" type="IDENT" id="C5">These blast cells</coref> express lineage-specific transcription factors such as GATA-1 common to these lineages and frequently express erythroid-specific mRNAs such as gamma-globin and erythroid delta-aminolevulinate synthase (ALAS-E), indicating that most of <coref min="blasts" id="C8">the blasts in M7 and TMD cases</coref> have <coref ref="C2" type="IDENT" id="C6">erythroid</coref> and megakaryocytic phenotypes.</sentence>
+<sentence id="S5">These results suggest that <coref ref="C8" min="blasts" type="IDENT" id="C9">blasts in M7 and TMD</coref> may correspond to progenitors of <coref ref="C11" min="lineages" type="IDENT" id="C12">both <coref ref="C6" type="IDENT" id="C10">erythroid</coref> and megakaryocytic lineages</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

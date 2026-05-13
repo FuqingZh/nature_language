@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9309306">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9309306</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Alcohol-induced regulation of nuclear regulatory factor-kappa beta in <coref min="monocytes" id="C1">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Acute ethanol exposure has the capacity to modulate immune functions, particularly, to down regulate monocyte production of <coref min="cytokines" id="C2">inflammatory cytokines</coref>.</sentence>
+<sentence id="S3">However, the intracellular mechanisms for these effects of <coref id="C3">ethanol</coref> are yet to be understood.</sentence>
+<sentence id="S4">Considering that nuclear regulatory factor-kappa beta (NF-kappa B)/Rel is a common regulatory element of the promoter region of the inflammatory cytokine genes, herein, we tested <coref id="C4">the hypothesis</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> acute ethanol affects NF-kappa B activation in <coref ref="C1" min="monocytes" type="IDENT" id="C6">human monocytes</coref>.</sentence>
+<sentence id="S5">Adherence-isolated monocytes showed constitutive DNA binding activity of NF-kappa B.</sentence>
+<sentence id="S6">A clinically relevant dose (25 mM) of acute ethanol treatment in vitro increased NF-kappa B binding activity in <coref ref="C6" type="IDENT" id="C7">monocytes</coref> with a preferential induction of <coref min="homodimer" id="C8">the inhibitory, p50/p50, NF-kappa B/Rel homodimer</coref>, and resulted in no induction of <coref min="heterodimer" id="C9">the p65/p50 heterodimer</coref>.</sentence>
+<sentence id="S7">In contrast, lipopolysaccharide stimulation primarily induced <coref ref="C9" min="heterodimer" type="IDENT" id="C10">the p65/p50 heterodimer</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> has been shown to result in gene activation.</sentence>
+<sentence id="S8">Thus, such unique activation of <coref ref="C8" min="homodimer" type="IDENT" id="C12">the inhibitory p50/p50 homodimer</coref> by acute ethanol treatment may result in inhibition rather than activation of NF-kappa B-regulated inflammatory cytokine genes.</sentence>
+<sentence id="S9">Consequently, these results suggest that physiologically relevant concentrations of <coref ref="C3" type="IDENT" id="C13">ethanol</coref> may affect production of <coref ref="C2" min="cytokines" type="IDENT" id="C14">inflammatory cytokines</coref>, such as tumor necrosis factor-alpha, interleukin-1 beta, and interleukin-6 by disrupting NF-kappa B signaling in <coref ref="C7" type="IDENT" id="C15">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

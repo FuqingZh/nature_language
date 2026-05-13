@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8797708">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8797708</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interaction of <coref min="tax" id="C44">HTLV-I Tax</coref> with <coref min="proteasome" id="C21">the human proteasome</coref>: implications for NF-kappa B induction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The human T-cell leukemia virus type I (HTLV-I)</coref> has been etiologically associated with the development of the adult T-cell leukemia (ATL) as well as degenerative neurologic syndrome termed tropical spastic paraparesis (TSP).</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">HTLV-I</coref> encodes <coref min="tax" id="C3">a potent transactivator protein termed Tax</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> appears to play an important role in <coref min="process" id="C9">the process of T-cell immortalization</coref>.</sentence>
+<sentence id="S4">Even though <coref id="C5">the mechanisms</coref> by <coref ref="C5" type="RELAT" id="C6">which</coref> <coref ref="C3" type="IDENT" id="C7">Tax</coref> induces transformation are still unknown, it seems likely that the ability of <coref ref="C3" type="IDENT" id="C8">Tax</coref> to alter the expression of many cellular genes plays an important part in <coref ref="C9" type="IDENT" id="C10">this process</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C11">Tax</coref> does not bind directly to DNA but rather deregulates the activity of cellular transcription factors.</sentence>
+<sentence id="S6"><coref min="family" id="C12">One family of host transcription factors</coref> <coref ref="C12" type="RELAT" id="C13">whose</coref> activity is altered by <coref ref="C11" type="IDENT" id="C14">Tax</coref> includes <coref id="C19">NF-kappa B/Rel</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C15">These transcription factors</coref> are post-transcriptionally regulated by <coref ref="C15" type="PRON" id="C16">their</coref> assembly with <coref min="family" id="C17">a second family of inhibitory proteins termed I kappa B</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> serve to sequester <coref ref="C19" min="complexes" type="IDENT" id="C20">the NF-kappa B/Rel complexes in the cytoplasm</coref>.</sentence>
+<sentence id="S8">Upon cellular activation, I kappa B alpha is phosphorylated, polyubiquitinated, and degraded in <coref ref="C21" type="IDENT" id="C22">the proteasome</coref>.</sentence>
+<sentence id="S9">This proteolytic event liberates <coref id="C23">NF-kappa B</coref>, permitting <coref ref="C23" type="PRON" id="C25">its</coref> rapid translocation into <coref id="C26">the nucleus</coref> <coref ref="C26" type="RELAT" id="C27">where</coref> <coref ref="C23" type="PRON" id="C28">it</coref> binds to <coref ref="C23" type="PRON" id="C29">its</coref> cognate enhancer elements.</sentence>
+<sentence id="S10">Similarly, the p105 precursor of the NF-kappa B p50 subunit is also post-translationally processed in <coref ref="C22" type="IDENT" id="C30">the proteasome</coref>.</sentence>
+<sentence id="S11"><coref id="C31">The mechanisms</coref> by <coref ref="C31" type="RELAT" id="C32">which</coref> <coref ref="C14" type="IDENT" id="C33">Tax</coref> activates <coref ref="C23" type="IDENT" id="C34">NF-kappa B</coref> remain unclear, and findings presented in the literature are often controversial.</sentence>
+<sentence id="S12">We identified a physical interaction between <coref ref="C33" type="IDENT" id="C35">Tax</coref> and <coref min="subunit" id="C39">the HsN3 subunit of <coref ref="C30" min="proteasome" type="IDENT" id="C36">the human proteasome</coref></coref>.</sentence>
+<sentence id="S13">This raises <coref min="possibility" id="C37">the intriguing possibility</coref> <coref ref="C37" type="RELAT" id="C38">that</coref> physical association of <coref ref="C39" min="subunit" type="IDENT" id="C40">the HsN3 proteasome subunit</coref> with <coref ref="C44" min="tax" type="IDENT" id="C45">HTLV-I Tax</coref> coupled with the independent interaction of <coref ref="C35" type="IDENT" id="C41">Tax</coref> with either p100 or p65-I kappa B alpha targets <coref ref="C20" min="complexes" type="IDENT" id="C42">these cytoplasmic NF-kappa B/Rel complexes</coref> to <coref ref="C36" type="IDENT" id="C43">the proteasome</coref> for processing.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

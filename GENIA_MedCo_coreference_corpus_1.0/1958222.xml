@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1958222">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1958222</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive <coref min="activation" id="C1">activation of <coref id="C2">NF-kB</coref></coref> in <coref id="C3">human thymocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">NF-kB</coref> is a eukaryotic transcription regulatory factor.</sentence>
+<sentence id="S3">In <coref id="C5">T cells</coref> and T cell lines, <coref ref="C4" type="IDENT" id="C6">NF-kB</coref> is bound to <coref ref="C8" min="inhibitor" type="APPOS" id="C7">a cytoplasmic proteic inhibitor</coref>, <coref id="C8">the IkB</coref>.</sentence>
+<sentence id="S4">Treatment of <coref ref="C5" type="IDENT" id="C9">T cells</coref> with mitogens (phorbol esters) or cytokines (TNF alpha) induces NF-kB nuclear translocation and the subsequent expression of NF-kB dependent T cell genes.</sentence>
+<sentence id="S5">Here we examined <coref ref="C1" min="activation" type="IDENT" id="C10">the activation of <coref ref="C6" type="IDENT" id="C11">NF-kB</coref></coref> in human T cell thymic progenitors.</sentence>
+<sentence id="S6">We report differences in (Ca2+)i requirement for <coref ref="C10" min="activation" type="IDENT" id="C12"><coref ref="C11" type="IDENT" id="C13">NF-kB</coref> activation</coref> in <coref ref="C3" type="IDENT" id="C14">thymocytes</coref> as compared to <coref ref="C9" min="T cells" type="OTHER" id="C15">mature T cells</coref>.</sentence>
+<sentence id="S7">Furthermore, our results indicated that <coref ref="C14" type="IDENT" id="C16">thymocytes</coref> have a constitutively active form of <coref ref="C13" type="IDENT" id="C17">NF-kB</coref>, suggesting that <coref ref="C16" type="PRON" id="C18">they</coref> are activated in vivo.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

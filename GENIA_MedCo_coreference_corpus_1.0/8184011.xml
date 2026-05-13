@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8184011">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8184011</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="factor" id="C1">nuclear factor kappa B</coref> in human lymphoblastoid cells by low-dose ionizing radiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="factor" type="IDENT" id="C2">Nuclear factor kappa B (NF-kappa B)</coref> is <coref min="factor" id="C3">a pleiotropic transcription factor</coref> <coref ref="C3" type="RELAT" id="C4">which</coref> is involved in the transcriptional regulation of several specific genes.</sentence>
+<sentence id="S3">Recent reports demonstrated that ionizing radiation in the dose range of 2-50 Gy results in <coref min="expression" id="C5">expression of <coref ref="C2" type="IDENT" id="C6">NF-kappa B</coref></coref> in human KG-1 myeloid leukemia cells and human B-lymphocyte precursor cells; the precise mechanism involved and the significance are not yet known.</sentence>
+<sentence id="S4">The present report demonstrates that <coref min="radiation" id="C7">even lower doses of ionizing radiation</coref>, <coref ref="C7" type="APPOS" id="C8">0.25-2.0 Gy</coref>, are capable of inducing <coref ref="C5" min="expression" type="IDENT" id="C9">expression of <coref ref="C6" type="IDENT" id="C10">NF-kappa B</coref></coref> in <coref min="cells" id="C11">EBV-transformed 244B human lymphoblastoid cells</coref>.</sentence>
+<sentence id="S5">These results are in <coref min="range" id="C12">a dose range</coref> <coref ref="C12" type="RELAT" id="C13">where</coref> the viability of <coref ref="C11" min="cells" type="IDENT" id="C14">the cells</coref> remains very high.</sentence>
+<sentence id="S6">After exposure to 137Cs gamma rays at a dose rate of 1.17 Gy/min, a maximum in <coref ref="C9" min="expression" type="IDENT" id="C15">expression of <coref ref="C10" type="IDENT" id="C16">NF-kappa B</coref></coref> was seen at 8 h after a 0.5-Gy exposure.</sentence>
+<sentence id="S7">Time-course studies revealed a biphasic time-dependent expression after 0.5-, 1- and 2-Gy exposures.</sentence>
+<sentence id="S8">However, for each time examined, <coref ref="C15" min="expression" type="IDENT" id="C17">the expression of <coref ref="C16" type="IDENT" id="C18">NF-kappa B</coref></coref> was maximum after the 0.5-Gy exposure.</sentence>
+<sentence id="S9">The expression of the p50 and p65 NF-kappa B subunits was also shown to be regulated differentially after exposures to 1.0 and 2.0 Gy.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

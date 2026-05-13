@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8947512">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8947512</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Sterol dependent <coref id="C11">LDL-</coref>receptor gene transcription in lymphocytes from normal and <coref min="patients" id="C8">CML patients</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Sterol regulatory element (SRE) has been recognized to regulate various key genes coding for especially <coref ref="C11" id="C1">low density lipoprotein (LDL)-</coref>receptor, 3-hydroxy-3-methylglutaryl coenzyme A (HMG-CoA) reductase and HMG-CoA synthase known to play a crucial role in <coref min="mechanism" id="C2">the cholesterol feedback mechanism</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" min="mechanism" type="IDENT" id="C3">The deranged cholesterol feedback mechanism</coref> has been widely recognised in initiation as well as progression of various types of cancers including chronic myeloid leukaemia (CML).</sentence>
+<sentence id="S4">Consequently, the present study was addressed to understand this phenomenon and revealed the existence of <coref min="factor" id="C6">a unique 47 kDa protein factor having affinity for <coref min="sequence" id="C14">this SRE sequence</coref></coref> in lymphocytes from normal subjects as well as <coref ref="C6" type="PRON" id="C5">its</coref> absence in lymphocytes from <coref ref="C8" min="patients" type="IDENT" id="C10">untreated CML patients</coref>.</sentence>
+<sentence id="S5">However, <coref ref="C6" type="IDENT" id="C7">this factor</coref> appeared when <coref ref="C10" min="patients" type="IDENT" id="C9">the CML patients</coref> achieved complete haematological remission (CHR) through alpha-interferon therapy.</sentence>
+<sentence id="S6">Further, an inverse relationship was also observed between sterol modulated <coref ref="C1" type="IDENT" id="C12">LDL-</coref>receptor gene transcription and <coref min="affinity" id="C20">the binding affinity of <coref ref="C7" min="factor" type="IDENT" id="C13">this 47 kDa factor</coref> to <coref ref="C14" min="sequence" type="IDENT" id="C15">the SRE sequence</coref></coref>.</sentence>
+<sentence id="S7">Based upon these results we propose that <coref id="C16">alpha-interferon</coref> through <coref ref="C16" type="PRON" id="C17">its</coref> receptor initiates <coref min="signalling" id="C18">phosphatidic acid dependent signalling</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> in turn regulates <coref ref="C20" min="affinity" type="IDENT" id="C21">the affinity of 47 kDa sterol regulatory element binding factor</coref> as well as <coref ref="C12" type="IDENT" id="C22">LDL-</coref>receptor gene transcription in lymphocytes from <coref ref="C9" min="patients" type="IDENT" id="C23">CML patients</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

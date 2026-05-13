@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7998962">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7998962</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Constitutive nuclear NF-kappa B</coref> in cells of the monocyte lineage.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In <coref id="C2">monocytes</coref>, <coref min="factor" id="C3">the nuclear factor NF-kappa B</coref> has been invoked as an important transcription factor in the expression of cytokine genes, of cell-surface receptors and in the expression of human immunodeficiency virus.</sentence>
+<sentence id="S3">In <coref ref="C2" min="cells" type="IDENT" id="C4">such cells</coref>, DNA binding activity of <coref ref="C3" type="IDENT" id="C5">NF-kappa B</coref> can be detected without intentional stimulation.</sentence>
+<sentence id="S4">In our studies, cells of the human monocytic line Mono Mac 6, cultured in medium containing fetal-calf serum and low levels of <coref id="C6">lipopolysaccharide (LPS)</coref>, also exhibit such <coref ref="C1" type="IDENT" id="C7">'constitutive' NF-kappa B</coref>, as demonstrated by mobility-shift analysis of nuclear extracts.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C8">This nuclear NF-kappa B</coref> was still present when <coref ref="C6" type="IDENT" id="C9">contaminant LPS</coref> was removed by ultrafiltration and when serum was omitted.</sentence>
+<sentence id="S6">Protein-DNA complexes of <coref ref="C7" type="IDENT" id="C10">constitutive NF-kappa B</coref> are similar in mobility to <coref id="C11">the LPS-induced NF-kappa B</coref> and both are recognized by an antibody specific to the p50 subunit of <coref ref="C5" type="IDENT" id="C12">NF-kappa B</coref>.</sentence>
+<sentence id="S7">By contrast, treatment of cells with pyrrolidine dithiocarbamate (PDTC) will only block <coref ref="C11" type="IDENT" id="C13">LPS-induced NF-kappa B</coref>, but not <coref ref="C10" min="protein" type="IDENT" id="C14">the constitutive binding protein</coref>.</sentence>
+<sentence id="S8">Using LPS-free and serum-free conditions, <coref ref="C10" type="IDENT" id="C15">constitutive NF-kappa B</coref> can be detected in different cell lines of the monocytic lineage (HL60, U937, THP-1, Mono Mac 1 and Mono Mac 6), but not in Molt 4 T cells or K562 stem cells.</sentence>
+<sentence id="S9">When ordered according to stage of maturation, the amount of <coref ref="C15" type="IDENT" id="C16">constitutive NF-kappa B</coref> was not increased in more mature cell lines.</sentence>
+<sentence id="S10">Furthermore, when inducing differentiation in Mono Mac 6 cells, with vitamin D3, no change in constitutive or inducible NF-kappa B can be detected.</sentence>
+<sentence id="S11">Analysis of primary cells revealed substantial constitutive NF-kappa B-binding activity in blood monocytes, pleural macrophages and alveolar macrophages.</sentence>
+<sentence id="S12"><coref ref="C16" type="IDENT" id="C17">The constitutive NF-kappa B</coref> appears to be functionally active, since <coref min="level" id="C18">a low level of tumour necrosis factor (TNF) transcript</coref> is detectable in <coref ref="C2" type="IDENT" id="C19">monocytes</coref>, and <coref ref="C18" min="level" type="IDENT" id="C20">this level</coref> can be increased by blocking transcript degradation using <coref id="C21">cycloheximide</coref>.</sentence>
+<sentence id="S13">The level of <coref ref="C17" type="IDENT" id="C22">constitutive NF-kappa B</coref> in <coref ref="C21" min="cells" type="IDENT" id="C23">these cells</coref> is variable and is frequently found to be lower in the more mature macrophages.</sentence>
+<sentence id="S14"><coref ref="C22" type="IDENT" id="C24">Constitutive NF-kappa B</coref> was not maintained by autocrine action of cytokines TNF, interleukin 6, interleukin 10, granulocyte-macrophage colony-stimulating factor or macrophage colony-stimulating factor, since neutralizing antibodies did not reduce constitutive DNA-binding activity.</sentence>
+<sentence id="S15">Furthermore, blockade of prostaglandin or leukotriene biosynthesis did not affect <coref ref="C24" type="IDENT" id="C25">constitutive NF-kappa B</coref>.</sentence>
+<sentence id="S16">(ABSTRACT TRUNCATED AT 400 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

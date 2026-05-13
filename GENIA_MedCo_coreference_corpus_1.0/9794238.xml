@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9794238">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9794238</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Relationship between IkappaBalpha constitutive expression, TNFalpha synthesis, and apoptosis in EBV-infected lymphoblastoid cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to understand the role of <coref id="C1">NF-kappaB</coref> in EBV transformation we have established stably transfected IkappaBalpha into lymphoblastoid cells.</sentence>
+<sentence id="S3"><coref min="clones" id="C2">Two clones</coref> were obtained in <coref ref="C2" type="RELAT" id="C3">which</coref> the loss of NF-kappaB binding activity correlated with the constitutive expression of the transgenic IkappaBalpha.</sentence>
+<sentence id="S4">Protein latency expression was determined by immunocytochemistry.</sentence>
+<sentence id="S5">Expression of surface markers, intracytoplasmic content of cytokines cell cycle analysis after <coref min="incorporation" id="C4">BrdU incorporation</coref> and DNA staining with propidium iodide were studied by flow cytometry.</sentence>
+<sentence id="S6">Percentage of apoptotic cells was determined by in-situ labelling of DNA strand breaks.</sentence>
+<sentence id="S7">No significative changes in EBV latency nor in cell surface marker expression was found.</sentence>
+<sentence id="S8">In contrast, intracytoplasmic TNFalpha levels were strongly reduced in transfected clones.</sentence>
+<sentence id="S9">Furthermore, 30% of IkappaBalpha transfected cells were apoptotic after 8 h of <coref min="treatment" id="C5">TNFalpha treatment</coref>.</sentence>
+<sentence id="S10">This correlated with a strong reduction of <coref ref="C4" min="incorporation" type="IDENT" id="C6">BrdU incorporation</coref> after 24 h of <coref ref="C5" min="treatment" type="IDENT" id="C7">TNFalpha treatment</coref>.</sentence>
+<sentence id="S11">No effect was seen with non transfected cells or with cells transfected with a control plasmid.</sentence>
+<sentence id="S12">Our results suggest that the TNFalpha gene could be one of the targets of <coref ref="C1" type="IDENT" id="C8">NF-kappaB</coref> in <coref min="cells" id="C9">EBV infected cells</coref> and that <coref ref="C8" type="IDENT" id="C10">NF-kappaB</coref> protects <coref ref="C9" min="cells" type="IDENT" id="C11">EBV-infected cells</coref> from apoptosis induced by <coref id="C12">TNFalpha</coref>, which may favour the proliferative effect of <coref ref="C12" min="cytokine" type="IDENT" id="C13">this cytokine</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

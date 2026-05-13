@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7526398">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7526398</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Separation of oxidant-initiated and redox-regulated steps in <coref id="C1">the NF-kappa B signal transduction pathway</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Studies presented here show that overall NF-kappa B signal transduction begins with <coref id="C2">a parallel series of stimuli-specific pathways</coref> through <coref ref="C2" type="RELAT" id="C3">which</coref> <coref id="C4">cytokines (tumor necrosis factor alpha), oxidants (hydrogen peroxide and mitomycin C), and phorbol ester (phorbol 12-myristate 13-acetate)</coref> individually initiate signaling.</sentence>
+<sentence id="S3"><coref ref="C2" min="pathways" type="IDENT" id="C5">These initial pathways</coref> culminate in <coref id="C6">a common pathway</coref> through <coref ref="C6" type="RELAT" id="C7">which</coref> <coref ref="C4" type="IDENT" id="C8">all of the stimulating agents</coref> ultimately signal <coref id="C9">NF-kappa B activation</coref>.</sentence>
+<sentence id="S4">We distinguish <coref ref="C5" min="pathways" type="IDENT" id="C10">the stimuli-specific pathways</coref> by showing that the oxidative stimuli trigger <coref ref="C9" min="activation" type="IDENT" id="C11">NF-kappa B activation</coref> in only one of <coref min="T-cell lines" id="C12">two human T-cell lines</coref> (Wurzburg but not Jurkat), whereas tumor necrosis factor alpha and phorbol 12-myristate 13-acetate readily stimulate in <coref ref="C12" min="lines" type="IDENT" id="C13">both lines</coref>.</sentence>
+<sentence id="S5">We propose <coref ref="C6" min="pathway" type="IDENT" id="C14">the common pathway</coref> as the simplest way of accounting for the common requirements and properties of the signaling pathway.</sentence>
+<sentence id="S6">We include a redox-regulatory mechanism(s) in <coref ref="C14" min="pathway" type="IDENT" id="C15">this common pathway</coref> to account for the previously demonstrated redox regulation of <coref ref="C11" min="activation" type="IDENT" id="C16">NF-kappa B activation</coref> in <coref ref="C12" type="IDENT" id="C17">Jurkat cells</coref> (in <coref ref="C17" type="RELAT" id="C18">which</coref> oxidants don't activate <coref id="C19">NF-kappa B</coref>); we put tyrosine phosphorylation in <coref ref="C15" min="pathway" type="IDENT" id="C20">the common pathway</coref> by showing that kinase activity (inhibitable by herbimycin A and tyrphostin 47) is required for <coref ref="C16" min="activation" type="IDENT" id="C21">NF-kappa B activation</coref> by <coref ref="C8" type="IDENT" id="C22">all stimuli</coref> tested in <coref ref="C13" min="cell lines" type="IDENT" id="C23">both cell lines</coref>.</sentence>
+<sentence id="S7">Since internal sites of oxidant production have been shown to play a key role in the cytokine-stimulated activation of <coref ref="C19" type="IDENT" id="C24">NF-kappa B</coref>, and since tyrosine kinase and phosphatase activities are known to be altered by oxidants, these findings suggest that intracellular redox status controls <coref ref="C21" min="activation" type="IDENT" id="C25">NF-kappa B activation</coref> by regulating tyrosine phosphorylation event(s) within the common step of <coref ref="C1" min="pathway" type="IDENT" id="C26">the NF-kappa B signal transduction pathway</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

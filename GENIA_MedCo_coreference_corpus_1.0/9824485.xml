@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9824485">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9824485</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential effects of protein kinase C inhibitors on fibronectin-induced interleukin-beta gene transcription, protein synthesis and secretion in <coref min="cells" id="C1">human monocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="cells" type="IDENT" id="C2">Human monocytic cells</coref> express <coref id="C3">interleukin-1beta (IL-1beta)</coref> when stimulated with <coref min="glycoprotein" id="C4">the extracellular matrix glycoprotein</coref>, <coref ref="C4" type="APPOS" id="C5">fibronectin (FN)</coref>.</sentence>
+<sentence id="S3">Protein kinase C (PKC) activation is considered important for this process; however, <coref min="steps" id="C6">the metabolic steps</coref> at <coref ref="C6" type="RELAT" id="C7">which</coref> <coref id="C8">PKC</coref> acts upon to mediate <coref min="response" id="C9">the FN-induced IL-1beta response</coref> remain unclear.</sentence>
+<sentence id="S4">We performed an analysis of <coref id="C10">the mechanisms</coref> by <coref ref="C10" type="RELAT" id="C11">which</coref> <coref min="inhibitors" id="C12">two PKC inhibitors</coref>, <coref ref="C12" type="APPOS" id="C13"><coref id="C14">Calphostin C</coref> and <coref id="C15">Staurosporine</coref></coref>, prevent <coref ref="C9" min="response" type="IDENT" id="C16">the FN-induced IL-1beta response</coref>.</sentence>
+<sentence id="S5"><coref ref="C12" min="inhibitors" type="IDENT" id="C17">Both inhibitors</coref> blocked <coref min="secretion" id="C18">the secretion of <coref ref="C3" min="protein" type="IDENT" id="C19">IL-1beta protein</coref></coref> into the media of peripheral blood mononuclear cells exposed to <coref ref="C4" type="IDENT" id="C20">FN</coref>.</sentence>
+<sentence id="S6">Immunoprecipitation analysis revealed that under these circumstances, <coref ref="C14" type="IDENT" id="C21">Calphostin C</coref> inhibited the <coref min="production" id="C22">production of <coref ref="C19" min="protein" type="IDENT" id="C23">IL-1beta protein</coref></coref>, whereas <coref ref="C15" type="IDENT" id="C24">Staurosporine</coref> allowed <coref ref="C22" min="production" type="IDENT" id="C25">protein production</coref>, but inhibited <coref ref="C18" min="secretion" type="IDENT" id="C26"><coref ref="C23" type="PRON" id="C27">its</coref> secretion</coref>.</sentence>
+<sentence id="S7">To determine the mechanisms responsible for these differences, we turned to <coref min="cells" id="C28">human U937 promonocytic cells</coref>.</sentence>
+<sentence id="S8"><coref ref="C28" min="cells" type="IDENT" id="C29">U937 cells</coref> transfected with the human full-length IL-1beta promoter connected to a luciferase reporter gene were submitted to transcription assays, Northern blotting, and DNA electrophoresis mobility gel shift assays.</sentence>
+<sentence id="S9">These studies revealed that <coref ref="C21" type="IDENT" id="C30">Calphostin C</coref> inhibited <coref min="translocation" id="C31">the nuclear translocation of the transcription factor activator protein-1 (AP-1)</coref> <coref ref="C31" type="RELAT" id="C32">which</coref> is considered necessary for FN induction of <coref min="transcription" id="C33">IL-1beta gene transcription</coref>, and prevented <coref ref="C33" min="transcription" type="IDENT" id="C34">the transcription of <coref min="gene" id="C35">the IL-1beta gene</coref></coref>.</sentence>
+<sentence id="S10">In contrast, <coref ref="C24" min="staurosporine" type="IDENT" id="C36">Staurosporine alone</coref> induced <coref ref="C31" min="translocation" type="IDENT" id="C37">AP-1 translocation</coref> and stimulation of <coref ref="C35" type="IDENT" id="C38">the gene</coref>.</sentence>
+<sentence id="S11">Overall, our data indicate that <coref ref="C30" type="IDENT" id="C39">Calphostin C</coref> prevents <coref ref="C34" min="transcription" type="IDENT" id="C40">the transcription of <coref ref="C38" min="gene" type="IDENT" id="C41">the IL-1beta gene</coref></coref> thereby inhibiting protein synthesis.</sentence>
+<sentence id="S12">Based on the high specificity of this compound for <coref ref="C8" type="IDENT" id="C42">PKC</coref>, we conclude that <coref ref="C42" type="IDENT" id="C43">PKC</coref> is necessary for FN-induced IL-1beta protein production.</sentence>
+<sentence id="S13">In contrast, <coref ref="C36" type="IDENT" id="C44">Staurosporine</coref> prevented <coref ref="C26" min="secretion" type="IDENT" id="C45">secretion of <coref ref="C23" type="IDENT" id="C46">IL-1beta</coref></coref> by unknown mechanisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

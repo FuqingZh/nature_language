@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9364219">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9364219</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Is <coref id="C1">celiac disease</coref> due to molecular mimicry between gliadin peptide-HLA class II molecule-T cell interactions and those of <coref min="superantigen" id="C2">some unidentified superantigen</coref>?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">This paper presents a new hypothesis for the etiology and pathogenesis of <coref ref="C1" type="IDENT" id="C3">celiac disease (CD)</coref>.</sentence>
+<sentence id="S3">It is <coref min="contention" id="C4">our contention</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> <coref ref="C3" type="IDENT" id="C6">CD</coref> is triggered by the binding of <coref min="peptides" id="C7">one or more gliadin peptides</coref> to CD-associated HLA class II molecules.</sentence>
+<sentence id="S4">Furthermore, we propose that these putative CD peptides bind to oligosaccharide residues on HLA class II molecules distal to the peptide-binding groove invoking recognition and binding by <coref min="subsets" id="C8">specialized subsets of gamma delta T cell receptor-bearing lymphocytes</coref>.</sentence>
+<sentence id="S5">The binding of <coref ref="C8" min="cells" type="IDENT" id="C9">these gamma delta T cells</coref> serves as a signal for abrogation of oral tolerance to ingested proteins setting in motion a series of <coref min="responses" id="C10">immune responses directed against the small intestinal epithelium of <coref min="patients" id="C11">CD patients</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C11" min="patients" type="IDENT" id="C12">CD patients</coref> are victimized by <coref ref="C10" min="response" type="IDENT" id="C13">this self-distructed immune response</coref> because of inheritance of certain combinations of HLA-DQ and DR haplotypes.</sentence>
+<sentence id="S7">Dimers encoded by HLA-DR haplotypes may be the primary restriction elements for lectin-like, gliadin peptides while the degree of immune suppression (or lack thereof) to ingested gliadins is governed by inherited HLA-DQ haplotypes.</sentence>
+<sentence id="S8">Finally, we speculate that molecular mimicry between <coref ref="C7" min="peptides" type="IDENT" id="C14">one or more gliadin peptides</coref> and <coref ref="C2" min="superantigen" type="IDENT" id="C15">some, as yet unidentified, bacterial or viral superantigen</coref> plays a role in disease pathogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9813178">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9813178</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="smoke" id="C1">Tobacco smoke</coref> induces coordinate activation of <coref id="C2">HSF</coref> and inhibition of <coref id="C3">NFkappaB</coref> in human monocytes: effects on <coref min="release" id="C4">TNFalpha release</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Tobacco smoke (TS) exposure is a major risk factor for human disease, and macrophages of healthy smokers have a depressed capacity to release cytokines, including tumor necrosis factor (TNF)alpha.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C5">TS</coref> induces the synthesis of heat shock (HS)/stress proteins (HSP), and, in particular, of Hsp70.</sentence>
+<sentence id="S4">We determined whether Hsp70 induction by <coref ref="C5" type="IDENT" id="C6">TS</coref> was mediated by <coref min="activation" id="C7">the activation of <coref ref="C2" min="transcription factor" type="IDENT" id="C8">the HS transcription factor</coref>, <coref ref="C8" type="APPOS" id="C9">HSF</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C7" min="activation" type="IDENT" id="C10">HSF activation</coref> has been shown to inhibit <coref ref="C3" type="IDENT" id="C11">NFkappaB</coref>.</sentence>
+<sentence id="S6">Thus, we also determined the effects of <coref ref="C6" type="IDENT" id="C12">TS</coref> on <coref ref="C11" type="IDENT" id="C13">NFkappaB</coref>.</sentence>
+<sentence id="S7">U937 cells and human peripheral blood monocytes were exposed to <coref ref="C12" type="IDENT" id="C14">TS</coref>, binding activities of the respective transcription factors were analyzed, and Hsp70 expression and <coref ref="C4" min="release" type="IDENT" id="C15">TNFalpha release</coref> were determined in parallel.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C16">TS</coref> activated <coref ref="C8" type="IDENT" id="C17">HSF</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> was associated with Hsp70 overexpression and inhibition of NFkappaB binding activity and <coref ref="C15" min="release" type="IDENT" id="C19">TNFalpha release</coref>.</sentence>
+<sentence id="S9">The altered cytokine profile observed in smokers may relate to an HSF/Hsp70-mediated inhibition of NFkappaB activity.</sentence>
+<sentence id="S10">Copyright 1998 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

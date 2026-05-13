@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10233879">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10233879</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional targeting of <coref min="vectors" id="C1">retroviral vectors</coref> to the erythroblastic progeny of <coref min="cells" id="C2">transduced hematopoietic stem cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Targeted expression to specific tissues or cell lineages is a necessary feature of a gene therapy vector for many clinical applications, such as correction of hemoglobinopathies or thalassemias by transplantation of genetically modified hematopoietic stem cells.</sentence>
+<sentence id="S3">We developed <coref ref="C1" min="vectors" type="IDENT" id="C3">retroviral vectors</coref> in <coref ref="C3" type="RELAT" id="C4">which</coref> the constitutive viral enhancer in the U3 region of the 3' LTR is replaced by <coref min="enhancer" id="C5">an autoregulatory enhancer of the erythroid-specific GATA-1 transcription factor gene</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" min="enhancer" type="IDENT" id="C6">The replaced enhancer</coref> is propagated to the 5' LTR upon integration into the target cell genome.</sentence>
+<sentence id="S5">The modified vectors were used to transduce human hematopoietic cell lines, cord blood-derived CD34(+) stem/progenitor cells, and murine bone marrow repopulating stem cells.</sentence>
+<sentence id="S6">The expression of appropriate reporter genes (triangle upLNGFR, EGFP) was analyzed in the differentiated progeny of transduced stem cells in vitro, in liquid culture as well as in clonogenic assay, and in vivo, after bone marrow transplantation in lethally irradiated mice.</sentence>
+<sentence id="S7"><coref ref="C6" min="enhancer" type="IDENT" id="C7">The GATA-1 autoregulatory enhancer</coref> effectively restricts the expression of the LTR-driven proviral transcription unit to the erythroblastic progeny of both human progenitors and mouse-repopulating stem cells.</sentence>
+<sentence id="S8">Packaging of viral particles, integration into the target genome, and stability of the integrated provirus are not affected by the LTR modification.</sentence>
+<sentence id="S9">Enhancer replacement is therefore an effective strategy to target expression of a retroviral transgene to a specific progeny of <coref ref="C2" min="cells" type="IDENT" id="C8">transduced hematopoietic stem cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

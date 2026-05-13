@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9858619">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9858619</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interdomain B in <coref id="C2">ZAP-70</coref></coref> regulates but is not required for <coref min="function" id="C3">ZAP-70 signaling function</coref> in lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">The protein tyrosine kinase ZAP-70</coref> plays an important role in T-cell activation and development.</sentence>
+<sentence id="S3">After T-cell receptor stimulation, <coref ref="C4" type="IDENT" id="C5">ZAP-70</coref> associates with <coref id="C6">the receptor</coref> and is phosphorylated on many tyrosines, including <coref id="C7">Y292</coref>, <coref id="C8">Y315</coref>, and <coref id="C9">Y319</coref> within <coref ref="C1" type="IDENT" id="C10">interdomain B</coref>.</sentence>
+<sentence id="S4">Previously, we demonstrated that <coref ref="C7" type="IDENT" id="C11">Y292</coref> negatively regulates <coref ref="C3" min="function" type="IDENT" id="C12">ZAP-70 function</coref> and that <coref ref="C8" type="IDENT" id="C13">Y315</coref> positively regulates <coref ref="C12" min="function" type="IDENT" id="C14">ZAP-70 function</coref> by interacting with <coref id="C15">Vav</coref>.</sentence>
+<sentence id="S5">Recent studies have suggested that <coref ref="C9" type="IDENT" id="C16">Y319</coref> also positively regulate <coref ref="C14" min="function" type="IDENT" id="C17">ZAP-70 function</coref>.</sentence>
+<sentence id="S6">Paradoxically, removal of <coref ref="C10" type="IDENT" id="C18">interdomain B</coref> (to create the construct designated Delta), containing the Y292, Y315, and Y319 sites, did not eliminate the ability of <coref ref="C5" type="IDENT" id="C19">ZAP-70</coref> to induce multiple gene reporters in Syk-deficient DT-40 B cells and ZAP-70/Syk-deficient Jurkat cells.</sentence>
+<sentence id="S7">Here we show that <coref id="C20">Delta</coref> still utilizes the same pathways as wild-type ZAP-70 to mediate NF-AT induction.</sentence>
+<sentence id="S8">This is manifested by the ability of <coref ref="C20" type="IDENT" id="C21">Delta</coref> to restore induction of calcium fluxes and mitogen-activated protein kinase activation and by the ability of dominant negative Ras and FK506 to block the induction of NF-AT activity mediated by <coref ref="C21" type="IDENT" id="C22">Delta</coref>.</sentence>
+<sentence id="S9">Biochemically we show that <coref min="phosphorylation" id="C23">the stimulated tyrosine phosphorylation</coref> of <coref ref="C15" type="IDENT" id="C24">Vav</coref>, Shc, and <coref ref="C19" type="IDENT" id="C25">ZAP-70 itself</coref> is diminished, whereas <coref ref="C23" type="IDENT" id="C26">that</coref> of Slp-76 is increased in cells reconstituted with <coref ref="C22" type="IDENT" id="C27">Delta</coref>.</sentence>
+<sentence id="S10">Deletion of <coref ref="C18" type="IDENT" id="C28">interdomain B</coref> did not affect the ability of <coref ref="C25" type="IDENT" id="C29">ZAP-70</coref> to bind to <coref ref="C6" type="IDENT" id="C30">the receptor</coref>.</sentence>
+<sentence id="S11"><coref min="activity" id="C31">The in vitro kinase activity of <coref ref="C29" type="IDENT" id="C32">ZAP-70</coref> lacking <coref ref="C28" type="IDENT" id="C33">interdomain B</coref></coref> was markedly reduced, but <coref ref="C31" min="activity" type="IDENT" id="C34">the kinase activity</coref> was still required for the protein's in vivo activity.</sentence>
+<sentence id="S12">Based on these data, we concluded that <coref ref="C33" type="IDENT" id="C35">interdomain B</coref> regulates but is not required for <coref ref="C17" min="function" type="IDENT" id="C36">ZAP-70 signaling function</coref> leading to cellular responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2034676">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2034676</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="family" id="C1">The rhombotin family</coref> of cysteine-rich LIM-domain oncogenes: distinct members are involved in T-cell translocations to <coref min="chromosomes" id="C2">human chromosomes <coref id="C3">11p15</coref> and <coref id="C4">11p13</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A chromosomal translocation in a T-cell leukemia involving the short arm of <coref ref="C2" min="chromosome" type="OTHER" id="C5">human chromosome 11 at band 11p15</coref> disrupts <coref min="gene" id="C6">the rhombotin gene</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C7">This gene</coref> encodes a protein with duplicated cysteine-rich regions called <coref id="C8">LIM domains</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> show homology to zinc-binding proteins and to iron-sulfur centers of ferredoxins.</sentence>
+<sentence id="S4">Two homologues of <coref ref="C6" min="gene" type="IDENT" id="C10">the rhombotin gene</coref> have now been isolated.</sentence>
+<sentence id="S5"><coref min="One" id="C11">One of these</coref>, designated <coref ref="C11" type="APPOS" id="C12">Rhom-2</coref>, is located on <coref ref="C2" min="chromosome" type="OTHER" id="C13">human chromosome 11 at band 11p13</coref>, where a cluster of T-cell leukemia-specific translocations occur; all translocation breakpoints at <coref ref="C4" type="IDENT" id="C14">11p13</coref> are upstream of <coref ref="C12" min="gene" type="IDENT" id="C15">the Rhom-2 gene</coref>.</sentence>
+<sentence id="S6">Human and mouse Rhom-2 are highly conserved and, like <coref ref="C10" type="IDENT" id="C16">rhombotin</coref>, encode two <coref ref="C8" min="domains" type="IDENT" id="C17">tandem cysteine-rich LIM domains</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" type="OTHER" id="C18">Rhom-2 mRNA</coref> is expressed in early mouse development in central nervous system, lung, kidney, liver, and spleen but only very low levels occur in thymus.</sentence>
+<sentence id="S8"><coref min="gene" id="C19">The other gene</coref>, designated <coref ref="C19" type="APPOS" id="C20">Rhom-3</coref>, is not on chromosome 11 but also retains homology to the LIM domain of rhombotin.</sentence>
+<sentence id="S9">Since <coref ref="C15" min="gene" type="IDENT" id="C21">the Rhom-2 gene</coref> is such a common site of chromosomal damage in T-cell tumors, the consistency of translocations near <coref ref="C16" min="gene" type="IDENT" id="C22">the rhombotin gene</coref> was further examined.</sentence>
+<sentence id="S10">A second translocation adjacent to rhombotin was found and at the same position as in the previous example.</sentence>
+<sentence id="S11">Therefore, <coref ref="C2" min="bands" type="OTHER" id="C23">chromosome bands 11p15 (rhombotin) and 11p13 (Rhom-2)</coref> are consistent sites of chromosome translocation in T-cell leukemia, with the <coref ref="C3" type="IDENT" id="C24">11p15</coref> target more rarely involved.</sentence>
+<sentence id="S12">The results define <coref ref="C1" min="family" type="IDENT" id="C25">the rhombotin gene family</coref> as a class of T-cell oncogenes with duplicated <coref ref="C17" min="domains" type="IDENT" id="C26">cysteine-rich LIM domains</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

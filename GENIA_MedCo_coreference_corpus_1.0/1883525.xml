@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1883525">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1883525</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of M-CSF expression by <coref id="C1">M-CSF</coref>: role of <coref id="C2">protein kinase C</coref> and <coref min="transcription factor" id="C3">transcription factor NF kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Macrophage-colony-stimulating factor (M-CSF)</coref>, <coref ref="C4" type="APPOS" id="C5">also referred to as CSF-1</coref>, regulates the survival, growth, differentiation and functional activity of <coref id="C6">monocytes</coref> by binding to a single class of high-affinity cell surface receptors, known to be the product of the c-fms protooncogene.</sentence>
+<sentence id="S3">The detection of both <coref ref="C4" type="IDENT" id="C7">M-CSF</coref> and c-fms expression by cells of the monocyte lineage has suggested that <coref ref="C7" type="IDENT" id="C8">M-CSF</coref> may act by an autocrine mechanism.</sentence>
+<sentence id="S4">Interestingly, it has been shown that <coref ref="C8" type="IDENT" id="C9">M-CSF</coref> can induce the expression of <coref ref="C9" type="PRON" id="C10">its</coref> own gene.</sentence>
+<sentence id="S5">Although sensitivity to <coref ref="C9" type="IDENT" id="C11">M-CSF</coref> can be modulated by regulation of receptor expression and function, <coref ref="C11" type="IDENT" id="C12">M-CSF</coref> responsiveness is largely determined at a postreceptor level.</sentence>
+<sentence id="S6">To date, little is known about the intracellular pathway of M-CSF signal transduction.</sentence>
+<sentence id="S7">We have therefore investigated the changes in <coref ref="C2" type="IDENT" id="C13">protein kinase C (PKC)</coref> activity upon exposure of <coref ref="C6" type="IDENT" id="C14">monocytes</coref> to <coref ref="C12" type="IDENT" id="C15">M-CSF</coref>.</sentence>
+<sentence id="S8">We show that <coref ref="C15" type="IDENT" id="C16">M-CSF</coref> activates and translocates <coref ref="C13" type="IDENT" id="C17">PKC</coref>.</sentence>
+<sentence id="S9">Inhibition of <coref ref="C17" type="IDENT" id="C18">PKC</coref> by the isoquinoline derivative H7 abolishes induction of <coref ref="C16" type="IDENT" id="C19">M-CSF</coref> by <coref ref="C19" type="IDENT" id="C20">M-CSF</coref>.</sentence>
+<sentence id="S10">Furthermore, activation of <coref ref="C18" type="IDENT" id="C21">PKC</coref> was pertussis-toxin-sensitive and was associated with the detection of <coref ref="C3" min="protein" type="IDENT" id="C22">an NF kappa B protein</coref> in nuclear extracts of M-CSF-induced blood monocytes but not in <coref ref="C14" type="IDENT" id="C23">monocytes</coref> exposed to medium treatment only.</sentence>
+<sentence id="S11">The results suggest that M-CSF induction of <coref ref="C20" type="IDENT" id="C24">M-CSF</coref> involves <coref id="C25">G proteins</coref>, <coref ref="C25" type="APPOS" id="C26"><coref ref="C21" type="IDENT" id="C27">PKC</coref> and <coref ref="C3" type="IDENT" id="C28">NF kappa B</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8554451">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8554451</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="immunophenotype" id="C1">Immunophenotype of <coref id="C2">intraductal carcinoma</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE--Mammography and <coref min="therapy" id="C3">breast-conserving therapy</coref> have focused attention on the classification of <coref ref="C2" type="IDENT" id="C4">intraductal carcinoma (IDC)</coref> and emphasized the prognostic importance of comedo versus noncomedo variants.</sentence>
+<sentence id="S3">We used histochemical markers to define the immunophenotype of 43 IDCs with respect to comedo versus noncomedo status and patterns of angiogenesis.</sentence>
+<sentence id="S4">RESULTS--Reactions in <coref id="C5">comedo carcinomas</coref> were significantly negative for estrogen receptor and progesterone receptor, and positive for p53 and HER-2/neu more often than the noncomedo variant.</sentence>
+<sentence id="S5">All seven IDCs associated with Paget's disease showed positive reactions for HER-2/neu.</sentence>
+<sentence id="S6">Basement membrane immunoreactivity for type IV collagen and laminin was discontinuous in most examples of <coref ref="C4" type="IDENT" id="C6">IDC</coref> regardless of type, with a trend toward more intense staining in comedo than in noncomedo carcinomas.</sentence>
+<sentence id="S7">Periductal angiogenesis was not significantly related to the type of <coref ref="C6" type="IDENT" id="C7">IDC</coref> but was more pronounced with <coref ref="C5" type="IDENT" id="C8">comedo carcinomas</coref>.</sentence>
+<sentence id="S8">CONCLUSIONS--These observations indicate that there are immunophenotypic correlates to the current structural classification of <coref ref="C7" type="IDENT" id="C9">IDC</coref>.</sentence>
+<sentence id="S9"><coref ref="C1" min="immunophenotype" type="IDENT" id="C10">The immunophenotype of <coref ref="C9" type="IDENT" id="C11">IDC</coref></coref> is helpful in subclassifying <coref ref="C11" type="IDENT" id="C12">an IDC</coref> and could prove useful as a prognostic indicator for local control in patients treated by <coref ref="C3" min="therapy" type="IDENT" id="C13">breast-conserving therapy</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

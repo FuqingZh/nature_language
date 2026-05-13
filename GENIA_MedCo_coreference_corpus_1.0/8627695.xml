@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8627695">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8627695</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="fragment" id="C1">a herpesvirus Saimiri cis-acting DNA fragment</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> permits stable replication of episomes in transformed T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Herpesvirus saimiri is a lymphotropic herpesvirus capable of immortalizing and transforming T cells both in vitro and in vivo.</sentence>
+<sentence id="S3">Immortalized and transformed T cells harbor several copies of <coref min="genome" id="C3">the viral genome</coref> as a persisting genome.</sentence>
+<sentence id="S4">The mapping of <coref id="C4">the cis-acting genetic cis-acting segment (oriP)</coref> required for viral episomal maintenance is reported here.</sentence>
+<sentence id="S5"><coref min="fragments" id="C5">Viral DNA fragments</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> potentially contain <coref ref="C4" type="IDENT" id="C7">oriP</coref> were cloned into <coref id="C8">a plasmid</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> contains the hygromycin resistance gene.</sentence>
+<sentence id="S6">After several round of subcloning followed by transfection, <coref ref="C7" type="IDENT" id="C10">oriP</coref> was mapped to <coref min="segment" id="C11">a 1.955-kb viral segment</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" min="segment" type="IDENT" id="C12">This viral fragment</coref> permits stable plasmid replication without deletion or rearrangement as well as episomal maintenance without integration or recombination.</sentence>
+<sentence id="S8">The function of <coref ref="C10" type="IDENT" id="C13">oriP</coref> depends on a trans-acting factor(s) encoded by <coref ref="C3" min="genome" type="IDENT" id="C14">the viral genome</coref>.</sentence>
+<sentence id="S9"><coref ref="C11" min="segment" type="IDENT" id="C15">The 1.955-kb viral segment</coref> includes a dyad symmetry region located between two small nuclear RNA genes and is located upstream of the dihydrofolate reductase gene homolog.</sentence>
+<sentence id="S10">Therefore, <coref ref="C13" type="IDENT" id="C16">this oriP</coref> contains <coref min="elements" id="C17">novel elements</coref> distinct from <coref ref="C17" type="PRON" id="C18">those</coref> of other DNA viruses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

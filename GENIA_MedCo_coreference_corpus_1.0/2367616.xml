@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2367616">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2367616</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mononuclear leukocyte glucocorticoid receptor binding characteristics and down-regulation in major depression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Some patients with <coref id="C2">major depressive disorder (MDD)</coref></coref> have elevated plasma cortisol concentrations and show failure to suppress cortisol secretion upon administration of <coref id="C3">dexamethasone (DEX)</coref>, yet <coref ref="C1" type="PRON" id="C4">they</coref> do not have Cushingoid features.</sentence>
+<sentence id="S3">To study whether this represents <coref id="C5">glucocorticoid (GC) resistance</coref>, [3H]-DEX-binding assays were used to measure, in vitro, the GC receptor affinity (1/Kd) and <coref id="C6">number (Bmax) in mononuclear leukocytes</coref> of <coref id="C7"><coref id="C8">11 MDD patients</coref> and <coref id="C9">15 control subjects</coref></coref>.</sentence>
+<sentence id="S4">No receptor abnormalities were detected in <coref ref="C8" type="IDENT" id="C10">the MDD group</coref>; thus any cellular defect leading to a lack of responsiveness to GC in <coref ref="C10" type="IDENT" id="C11">the MDD patients</coref>, if present, probably lies beyond the initial receptor binding.</sentence>
+<sentence id="S5"><coref ref="C3" type="IDENT" id="C12">DEX</coref> (1.0 mg orally) was administered to study in vivo GC receptor down-regulation.</sentence>
+<sentence id="S6">Compared to <coref ref="C9" type="IDENT" id="C13">the control group</coref>, fewer depressed subjects down-regulated Bmax after <coref ref="C12" type="IDENT" id="C14">DEX</coref>.</sentence>
+<sentence id="S7">By paired t-test, <coref ref="C6" type="IDENT" id="C15">Bmax</coref> decreased significantly in <coref ref="C13" min="group" type="IDENT" id="C16">the control group</coref> but not in <coref ref="C11" type="IDENT" id="C17">the depressed group</coref>.</sentence>
+<sentence id="S8">Receptor number on the control day did not correlate significantly with the degree of receptor down-regulation, severity of depression or cortisol concentrations across <coref ref="C7" type="IDENT" id="C18">all the subjects</coref>.</sentence>
+<sentence id="S9"><coref id="C19">These results</coref> do not lend support to previous reports suggesting that <coref ref="C5" min="resistance" type="IDENT" id="C20">GC resistance</coref> in <coref ref="C2" type="IDENT" id="C21">MDD</coref> results from a GC receptor-binding abnormality, and <coref ref="C19" type="PRON" id="C22">they</coref> emphasize the importance of considering receptor studies in the context of GC-mediated cell processes in order to identify the exact cellular defect(s) leading to <coref ref="C20" min="resistance" type="IDENT" id="C23">GC resistance</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10103059">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10103059</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cleavage of <coref min="transcription factor" id="C1">transcription factor SP1</coref> by caspases during anti-IgM-induced B-cell apoptosis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Apoptosis</coref> is instrumental in the processes generating the diversity of the B-cell repertoire.</sentence>
+<sentence id="S3">Autoreactive B-cells are eliminated by anti-IgM crosslinking after encountering self-antigens, but precise mechanisms leading to B-cell apoptosis are still not well understood.</sentence>
+<sentence id="S4">We report here the cleavage of <coref ref="C1" min="transcription factor" type="IDENT" id="C3">the transcription factor SP1</coref> in the human Burkitt lymphoma cell line BL60 during <coref min="apoptosis" id="C4">anti-IgM-induced apoptosis</coref>.</sentence>
+<sentence id="S5">Western blot analysis revealed two cleavage products of approximately 68 kDa and 45 kDa after induction of <coref ref="C2" type="IDENT" id="C5">apoptosis</coref>.</sentence>
+<sentence id="S6">Cleavage could be completely inhibited by <coref id="C6">zDEVD-fmk</coref>, <coref ref="C6" min="inhibitor" type="APPOS" id="C7">an inhibitor specific for <coref min="proteases" id="C8">caspase 3-like proteases</coref></coref>.</sentence>
+<sentence id="S7">In-vitro cleavage of recombinant SP1 by recombinant caspase 3 (CPP32) or caspase 7 (Mch 3) results in similar cleavage products as those observed in vivo.</sentence>
+<sentence id="S8">Recombinant caspase 6 (Mch 2) primarily generates a 68-kDa cleavage product, as observed after calcium ionophore (CaI) induced B-cell apoptosis.</sentence>
+<sentence id="S9">In contrast, caspase 1 (ICE) did not cleave <coref ref="C3" type="IDENT" id="C9">SP1</coref> in vitro.</sentence>
+<sentence id="S10">The time course of SP1 cleavage during <coref ref="C4" min="apoptosis" type="IDENT" id="C10">anti-IgM-induced apoptosis</coref> is paralleled by an increase of caspase activity measured by DEVD-p-nitroanilide (DEVD-pNA) cleavage.</sentence>
+<sentence id="S11">DNA band-shift assays revealed a decrease in the intensity of the full length SP1/DNA complex and an increase in the intensity of a smaller complex due to the binding of one SP1 cleavage product.</sentence>
+<sentence id="S12">By Edman sequencing we could identify a caspase 3 cleavage site after Asp584 (D584AQPQAGR), generating <coref min="fragment" id="C11">a 22-kDa C-terminal SP1 protein fragment</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> still contains the DNA binding site.</sentence>
+<sentence id="S13">Our results show the cleavage of <coref ref="C9" min="transcription factor" type="IDENT" id="C13">the human transcription factor SP1</coref> in vivo and in vitro, underlining the central role of <coref ref="C8" min="proteases" type="IDENT" id="C14">caspase 3-like proteases</coref> during the process of <coref ref="C10" min="apoptosis" type="IDENT" id="C15">anti-IgM-induced apoptosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092801">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10092801</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Impaired fetal thymocyte development after efficient adenovirus-mediated inhibition of <coref min="activation" id="C1">NF-kappa B activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We introduce <coref min="system" id="C2">a new experimental system combining adenovirus-mediated gene transfer and fetal thymic organ culture (FTOC)</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" min="system" type="IDENT" id="C3">This system</coref> allowed us to efficiently express in developing thymocytes <coref min="form" id="C4">a mutant form of the NF-kappa B inhibitor I kappa B alpha (mut-I kappa B)</coref> and to study the maturation defects occurring when <coref ref="C1" min="activation" type="IDENT" id="C5">NF-kappa B activation</coref> is inhibited during fetal development.</sentence>
+<sentence id="S4">Fetal thymocytes infected with <coref min="adenovirus" id="C6">adenovirus containing <coref ref="C4" type="IDENT" id="C7">mut-I kappa B</coref></coref> were found to develop normally until the CD44-CD25+, CD4-CD8- double-negative stage, while production of more mature double-positive and single-positive populations was strongly decreased.</sentence>
+<sentence id="S5">Proliferation, as measured by the percentage of cells in cycle appeared normal, as did rearrangement and expression of the TCR beta-chain.</sentence>
+<sentence id="S6">However, apoptosis was much higher in FTOC infected with <coref ref="C6" min="adenovirus" type="IDENT" id="C8">adenovirus containing <coref ref="C7" type="IDENT" id="C9">mut-I kappa B</coref></coref> than in FTOC infected with a control virus.</sentence>
+<sentence id="S7">Taken together, these results suggest that NF-kappa B plays a crucial role in ensuring the differentiation and survival of <coref id="C10">thymocytes</coref> in the early stages of <coref ref="C10" type="PRON" id="C11">their</coref> development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

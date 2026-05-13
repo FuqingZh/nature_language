@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10082473">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10082473</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular mechanisms of neutrophil-endothelial cell adhesion induced by redox imbalance.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previous studies have implicated a role for intracellular thiols in the activation of <coref id="C1">nuclear factor-kappaB</coref> and transcriptional regulation of endothelial cell adhesion molecules.</sentence>
+<sentence id="S3">This study was designed to determine whether changes in <coref min="glutathione" id="C2">endothelial cell glutathione (GSH)</coref> or <coref min="glutathione" id="C3">oxidized glutathione (GSSG)</coref> can alter neutrophil adhesivity and to define <coref min="mechanism" id="C4">the molecular mechanism</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> underlies this GSSG/GSH-induced adhesion response.</sentence>
+<sentence id="S4">Treatment of human umbilical vein endothelial cell (HUVEC) monolayers for 6 hours with 0.2 mmol/L diamide and 1 mmol/L buthionine sulfoximine (BSO) decreased <coref min="levels" id="C6">GSH levels</coref> and increased the ratio of <coref ref="C3" type="IDENT" id="C7">GSSG</coref> to <coref ref="C2" type="IDENT" id="C8">GSH</coref> without cell toxicity.</sentence>
+<sentence id="S5">These redox changes are similar to those observed with anoxia/reoxygenation.</sentence>
+<sentence id="S6">Diamide plus BSO-induced thiol/disulfide imbalance was associated with a biphasic increase in neutrophil adhesion to <coref id="C9">HUVECs</coref> with peak responses observed at <coref id="C10">15 minutes (phase 1) and 240 minutes (phase 2)</coref>.</sentence>
+<sentence id="S7">N-Acetylcysteine treatment attenuated <coref min="adhesion" id="C11">neutrophil adhesion in <coref ref="C10" min="phases" type="IDENT" id="C12">both phases</coref></coref>, <coref ref="C11" type="RELAT" id="C13">which</coref> indicated a role for <coref ref="C8" type="IDENT" id="C14">GSH</coref> in the adhesion responses.</sentence>
+<sentence id="S8">Interestingly, phase 1 adhesion was inversely correlated with <coref ref="C6" min="levels" type="IDENT" id="C15">GSH levels</coref> but not with <coref min="ratio" id="C16">the GSSG/GSH ratio</coref>, whereas phase 2 neutrophil adhesion was positively correlated with <coref ref="C16" min="ratio" type="IDENT" id="C17">GSSG/GSH ratio</coref> but not with <coref ref="C15" min="levels" type="IDENT" id="C18">GSH levels</coref>.</sentence>
+<sentence id="S9">Intercellular adhesion molecule-1 and P-selectin-specific monoclonal antibodies attenuated the increased neutrophil adhesion during <coref ref="C12" min="phases" type="IDENT" id="C19">both phases</coref>, whereas an anti-E-selectin monoclonal antibody also attenuated the phase 2 response.</sentence>
+<sentence id="S10">Pretreatment with actinomycin D and cycloheximide or with <coref min="ds-oligonucleotides" id="C20">competing ds-oligonucleotides</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> contained <coref ref="C1" type="IDENT" id="C22">nuclear factor-kappaB</coref> or activator protein-1 cognate DNA sequences significantly attenuated <coref min="response" type="IDENT" id="C23">the phase 2 response</coref>, <coref ref="C23" type="RELAT" id="C24">which</coref> implicated a role for de novo protein synthesis.</sentence>
+<sentence id="S11">Surface expression of intercellular adhesion molecule-1, P-selectin, and E-selectin on <coref ref="C9" type="IDENT" id="C25">HUVECs</coref> correlated with the phase 1 and 2 neutrophil adhesion responses.</sentence>
+<sentence id="S12">This study demonstrates that changes in endothelial cell GSSG/GSH cause <coref min="expression" id="C26">transcription-independent and transcription-dependent surface expression of different endothelial cell adhesion molecules</coref>, <coref ref="C26" type="RELAT" id="C27">which</coref> leads to a 2-phase neutrophil-endothelial adhesion response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

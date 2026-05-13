@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9305749">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9305749</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Selection of down-regulated sequences along the monocytic differentiation of <coref min="cells" id="C1">leukemic HL60 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to dissect the molecular mechanisms of monocytic differentiation we have developed a subtractive hybridisation method based on a simplified 'representational difference analysis'.</sentence>
+<sentence id="S3">We have selected <coref min="sequences" id="C2">16 sequences</coref> and confirmed <coref ref="C2" type="PRON" id="C3">their</coref> down-regulation along the TPA-induced monocytic differentiation of <coref ref="C1" min="cells" type="IDENT" id="C4">HL60 cells</coref>.</sentence>
+<sentence id="S4">Among <coref ref="C2" min="sequences" type="IDENT" id="C5">these sequences</coref> we have identified <coref min="sequences" id="C6">the alpha-tubulin, the TaxREB protein and two ribosomal protein sequences</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> had not been previously described as differentially expressed.</sentence>
+<sentence id="S5">These results add to our knowledge about the molecules implicated along the monocytic differentiation and growth arrest of <coref min="cells" id="C8">leukemic cells</coref> and provide a first step in the study of <coref ref="C8" type="PRON" id="C9">their</coref> respective roles.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

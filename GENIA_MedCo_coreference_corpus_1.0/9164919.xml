@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9164919">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9164919</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Abnormal T lymphocyte development induced by targeted overexpression of IkappaB alpha.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A role in thymic maturation for factors of the NF-kappaB family has long been suspected, but not yet proven.</sentence>
+<sentence id="S3"><coref min="mice" id="C1">Transgenic mice with <coref min="defect" id="C2">a lymphocyte-specific defect in NF-kappaB activation</coref></coref> were produced by targeted expression of human IkappaB alpha.</sentence>
+<sentence id="S4">The thymic cellularity of <coref ref="C1" min="mice" type="IDENT" id="C3">these mice</coref> was significantly decreased.</sentence>
+<sentence id="S5">The proportion of mature, TCRhigh thymocytes of the alphabeta lineage was reduced, and the remaining TCRhigh population contained an unusually high proportion of double-positive cells.</sentence>
+<sentence id="S6"><coref ref="C2" min="defect" type="IDENT" id="C4">This defect in maturation</coref> resulted in a transgene dose-dependent reduction in peripheral T lymphocytes, with the CD8 lineage being more severely affected.</sentence>
+<sentence id="S7">These data provide direct evidence for the involvement of NF-kappaB/Rel family proteins in late stages of T lymphocyte development, coincident with positive and negative selection.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

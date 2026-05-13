@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9074408">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9074408</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="complex" id="C1">The predominant E2F complex</coref> in <coref min="cells" id="C2">human primary haemopoietic cells</coref> and in <coref min="blasts" id="C3">AML blasts</coref> contains <coref id="C4">E2F-4, DP-1 and p130</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The E2F family of transcription factors are thought to play an important role in the control of cell cycle progression.</sentence>
+<sentence id="S3">There is now also increasing evidence that <coref min="members" id="C5">some family members</coref> may act as oncogenes or tumour suppressor genes.</sentence>
+<sentence id="S4">The characterization of <coref ref="C5" min="proteins" type="IDENT" id="C6">these proteins</coref> in <coref ref="C2" min="cells" type="IDENT" id="C7">human primary haemopoietic cells</coref> and <coref ref="C3" min="blasts" type="IDENT" id="C8">acute myeloid leukaemia (AML) blasts</coref> may thus give an insight to the molecular mechanisms governing proliferation and leukaemogenesis in these cells.</sentence>
+<sentence id="S5">Therefore we analysed the expression of E2F-DNA binding activity and the constituent proteins found in the complexes in human primary haemopoietic cells of various lineages.</sentence>
+<sentence id="S6">We also studied blasts from 18 patients with <coref id="C9">acute myeloid leukaemia (AML)</coref>.</sentence>
+<sentence id="S7">On electromobility shift assays (EMSA) <coref ref="C1" min="complex" type="IDENT" id="C10">a single E2F-DNA binding complex</coref> was detected in T cells, B cells and monocytes <coref ref="C10" type="RELAT" id="C11">which</coref> was shown to contain <coref ref="C4" type="IDENT" id="C12">E2F-4, DP-1 and p130</coref>, indicating that all quiescent haemopoietic cells have <coref ref="C10" min="complex" type="IDENT" id="C13">the same complex</coref>.</sentence>
+<sentence id="S8">Examination of 18 AML samples by EMSA revealed the presence of E2F binding and no gross abnormalities were detected.</sentence>
+<sentence id="S9">An E2F-4/p130 complex was detected in representative samples of all FAB types analysed.</sentence>
+<sentence id="S10">Thus abnormalities of E2F function are unlikely to play a primary pathogenic role in <coref ref="C9" type="IDENT" id="C14">AML</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

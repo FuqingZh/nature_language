@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9974401">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9974401</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="acid" id="C1">Oleic acid</coref> inhibits <coref min="activation" id="C2">endothelial activation</coref> : A direct vascular antiatherogenic mechanism of a nutritional component in <coref min="diet" id="C3">the mediterranean diet</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Because <coref ref="C1" min="acid" type="IDENT" id="C4">oleic acid</coref> is implicated in the antiatherogenic effects attributed to <coref ref="C3" min="diet" type="IDENT" id="C5">the Mediterranean diet</coref>, we investigated whether <coref ref="C4" min="acid" type="IDENT" id="C6">this fatty acid</coref> can modulate <coref ref="C2" min="activation" type="IDENT" id="C7">endothelial activation</coref>, ie, the concerted expression of gene products involved in leukocyte recruitment and early atherogenesis.</sentence>
+<sentence id="S3">We incubated sodium oleate with human umbilical vein endothelial cells for 0 to <coref min="hours" id="C8">72 hours</coref>, followed by coincubation of <coref id="C9">oleate</coref> with human recombinant tumor necrosis factor, interleukin (IL)-1alpha, IL-1beta, IL-4, Escherichia coli lipopolysaccharide (LPS), or phorbol 12-myristate 13-acetate for a further 6 to 24 hours.</sentence>
+<sentence id="S4">The endothelial expression of vascular cell adhesion molecule-1 (VCAM-1), E-selectin, and intercellular adhesion molecule-1 was monitored by cell surface enzyme immunoassays or flow cytometry, and <coref min="levels" id="C10">steady-state levels of VCAM-1 mRNA</coref> were assessed by <coref min="analysis" id="C11">Northern blot analysis</coref>.</sentence>
+<sentence id="S5">At 10 to 100 micromol/L for &gt;24 hours, <coref ref="C9" type="IDENT" id="C12">oleate</coref> inhibited the expression of all adhesion molecules tested.</sentence>
+<sentence id="S6">After a 72-hour incubation with <coref ref="C12" type="IDENT" id="C13">oleate</coref> and a further 16-hour incubation with oleate plus 1 microg/mL LPS, VCAM-1 expression was reduced by &gt;40% compared with control.</sentence>
+<sentence id="S7">Adhesion of monocytoid U937 cells to LPS-treated endothelial cells was reduced concomitantly.</sentence>
+<sentence id="S8"><coref ref="C13" type="IDENT" id="C14">Oleate</coref> also produced a quantitatively similar reduction of <coref ref="C10" min="levels" type="IDENT" id="C15">VCAM-1 mRNA levels</coref> on <coref ref="C11" min="analysis" type="IDENT" id="C16">Northern blot analysis</coref> and inhibited nuclear factor-kappaB activation on electrophoretic mobility shift assays.</sentence>
+<sentence id="S9">Incubation of endothelial cells with <coref ref="C14" type="IDENT" id="C17">oleate</coref> for <coref ref="C8" min="hours" type="IDENT" id="C18">72 hours</coref> decreased the relative proportions of saturated (palmitic and stearic) acids in <coref min="lipids" id="C19">total cell lipids</coref> and increased the proportions of <coref ref="C17" type="IDENT" id="C20">oleate</coref> in <coref ref="C19" min="lipids" type="IDENT" id="C21">total cell lipids</coref> without significantly changing the relative proportions of <coref min="acids" id="C22">polyunsaturated fatty acids</coref>.</sentence>
+<sentence id="S10">Although less potent than <coref ref="C22" min="acids" type="IDENT" id="C23">polyunsaturated fatty acids</coref> in inhibiting <coref ref="C7" min="activation" type="IDENT" id="C24">endothelial activation</coref>, <coref ref="C6" min="acid" type="IDENT" id="C25">oleic acid</coref> may contribute to the prevention of atherogenesis through selective displacement of saturated fatty acids in cell membrane phospholipids and a consequent modulation of gene expression for molecules involved in monocyte recruitment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

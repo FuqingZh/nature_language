@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8723387">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8723387</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Gene transcription through activation of <coref min="receptors" id="C1">G-protein-coupled chemoattractant receptors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Receptors for leukocyte chemoattractants, including chemokines, are traditionally considered to be responsible for the activation of special leukocyte functions such as chemotaxis, degranulation, and the release of superoxide anions.</sentence>
+<sentence id="S3">Recently, <coref ref="C1" min="receptors" type="IDENT" id="C2">these G-protein-coupled serpentine receptors</coref> have been found to transduce signals leading to gene transcription and translation in leukocytes.</sentence>
+<sentence id="S4">Transcription factors, such as NF kappa B and AP-1, are activated upon stimulation of the cells with several chemoattractants at physiologically relevant concentrations.</sentence>
+<sentence id="S5">Activation of transcription factors through <coref ref="C2" type="IDENT" id="C3">these receptors</coref> involves G-protein coupling and the activation of protein kinases.</sentence>
+<sentence id="S6">The underlying signaling pathways appear to be different from those utilized by <coref id="C4">TNF-alpha</coref>, <coref ref="C4" min="cytokine" type="APPOS" id="C5"><coref min="cytokine" id="C6">a better characterized cytokine</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> induces the transcription of immediate-early genes</coref>.</sentence>
+<sentence id="S7">Chemoattractants stimulate the expression of <coref id="C8">several inflammatory cytokines and chemokines</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> in turn may activate <coref ref="C8" type="PRON" id="C10">their</coref> respective receptors and initiate an autocrine regulatory mechanism for persistent cytokine and chemokine gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

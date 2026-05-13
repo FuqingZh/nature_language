@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9096701">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9096701</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C1">Expression of <coref id="C2">LAZ3/BCL6</coref></coref> in follicular center (FC) B cells of reactive lymph nodes and FC-derived non-Hodgkin lymphomas.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Chromosomal translocation resulting in abnormal expression of <coref ref="C2" min="gene" type="IDENT" id="C3">the LAZ3/BCL6 gene</coref> in B cells has been implicated in the tumorigenesis of non-Hodgkin lymphoma (NHL).</sentence>
+<sentence id="S3">Therefore we studied the expression pattern of <coref ref="C2" type="IDENT" id="C4">LAZ3/BCL6</coref> by in situ hybridization with synthetic oligonucleotide probes in frozen tissue sections from five reactive lymph nodes and 38 B cell and non-B NHL.</sentence>
+<sentence id="S4">In addition, we investigated <coref ref="C1" min="expression" type="IDENT" id="C5">the expression of <coref ref="C4" type="IDENT" id="C6">LAZ3/BCL6</coref></coref> by Northern blot analysis on multiple human tissues.</sentence>
+<sentence id="S5">The LAZ3/BCL6 transcript was found in a variety of tissues, including skeletal muscle, peripheral blood leukocytes, and weakly in normal lymph nodes.</sentence>
+<sentence id="S6">In the tumor samples, <coref ref="C5" min="expression" type="IDENT" id="C7">expression of <coref ref="C6" type="IDENT" id="C8">LAZ3/BCL6</coref></coref> was observed in 68% of all B cell NHL and none of the non-B lymphomas.</sentence>
+<sentence id="S7">All cases of follicular, mixed small and large cell lymphomas showed <coref ref="C7" min="expression" type="IDENT" id="C9">LAZ3/BCL6 expression</coref> confined to the neoplastic follicles.</sentence>
+<sentence id="S8">A follicular expression pattern was also found in all non-malignant reactive lymph nodes.</sentence>
+<sentence id="S9">Hence, <coref ref="C9" min="expression" type="IDENT" id="C10">the expression of <coref ref="C8" type="IDENT" id="C11">LAZ3/BCL6</coref></coref> does not correlate to malignancy, but reflects the origin of B cells from the germinal centers.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

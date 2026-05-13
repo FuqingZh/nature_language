@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8642282">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8642282</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A cell type-specific enhancer in <coref id="C1">the human B7.1 gene</coref> regulated by NF-kappaB.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The costimulatory molecule B7.1</coref> provides a second signal critical for T cell activation.</sentence>
+<sentence id="S3">The distribution of <coref ref="C2" min="protein" type="IDENT" id="C3">this integral membrane protein</coref> is restricted to <coref min="tissues" id="C4">certain tissues</coref> <coref ref="C4" type="RELAT" id="C5">where</coref> <coref ref="C3" type="IDENT" id="C6">its</coref> level of expression is modulated by multiple exogenous stimuli.</sentence>
+<sentence id="S4">To identify the molecular basis for specificity and inducibility, the chromatin configuration of <coref ref="C1" type="IDENT" id="C7">the human B7.1 gene</coref> was examined in intact nuclei from various cell types.</sentence>
+<sentence id="S5">The identification of a tissue-specific deoxyribonuclease I hypersensitive site approximately 3kb upstream of the transcription start site led to the characterization of a cell type-specific enhancer region.</sentence>
+<sentence id="S6"><coref min="region" id="C8">This 183-bp region</coref> was both cell type specific and responsive to <coref min="stimuli" id="C9">two distinct stimuli</coref>, <coref ref="C9" type="APPOS" id="C10">lipopolysaccharide and dibutyryl cAMP</coref>, known to regulate <coref id="C11">B7.1 expression</coref>.</sentence>
+<sentence id="S7">Deletional and site-directed mutagenesis revealed the presence of <coref min="elements" id="C12">multiple functionally critical cis elements</coref> within <coref ref="C8" type="IDENT" id="C13">this region</coref>, one of <coref ref="C12" type="RELAT" id="C14">which</coref> was <coref min="sequence" id="C15">a nuclear factor (NF)-kappaB consensus sequence</coref>.</sentence>
+<sentence id="S8">In B7.1-positive B cells, <coref ref="C15" type="IDENT" id="C16">this element</coref> bound several members of the NF-kappaB family, transcription factors already implicated in signal transduction pathways relevant to <coref ref="C11" type="IDENT" id="C17">B7.1 expression</coref>.</sentence>
+<sentence id="S9">This is the first description, to our knowledge, of <coref min="elements" id="C18">regulatory elements</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> control expression of a gene encoding a B7 costimulatory molecule.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

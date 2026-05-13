@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1847170">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1847170</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factor" id="C1">Platelet-activating factor</coref> induces phospholipid turnover, calcium flux, <coref min="liberation" id="C2">arachidonic acid liberation</coref>, eicosanoid generation, and oncogene expression in <coref min="cell line" id="C3">a human B cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="factor" type="IDENT" id="C4">Platelet-activating factor</coref> is a potent mediator of the inflammatory response.</sentence>
+<sentence id="S3">Studies of the actions of <coref ref="C4" min="factor" type="IDENT" id="C5">platelet-activating factor</coref> have centered mainly around neutrophils, monocytes, and platelets.</sentence>
+<sentence id="S4">In this report we begin to uncover the influence of <coref ref="C5" min="factor" type="IDENT" id="C6">platelet-activating factor</coref> on <coref id="C7">B lymphocytes</coref>.</sentence>
+<sentence id="S5">Employing <coref ref="C3" type="OTHER" id="C8">the EBV-transformed human B cell line SKW6.4</coref>, we demonstrate that <coref ref="C6" min="factor" type="IDENT" id="C9">platelet-activating factor</coref> significantly alters membrane phospholipid metabolism indicated by the incorporation of 32P into phosphatidylcholine, phosphatidylinositol, and phosphatidic acid but not significantly into phosphatidylethanolamine at concentrations ranging from 10(-9) to 10(-6) M.</sentence>
+<sentence id="S6"><coref min="precursor" id="C10">The inactive precursor</coref>, <coref ref="C10" min="factor" type="APPOS" id="C11">lyso-platelet-activating factor</coref>, at a concentration as high as 10(-7) M had no effect on any of the membrane phospholipids.</sentence>
+<sentence id="S7">We also show that <coref ref="C9" min="factor" type="IDENT" id="C12">platelet-activating factor</coref> from 10(-12) to 10(-6) M induced rapid and significant elevation in intracellular calcium levels, whereas <coref ref="C11" min="factor" type="IDENT" id="C13">lyso-platelet-activating factor</coref> was again ineffective.</sentence>
+<sentence id="S8">We further demonstrate the impact of <coref ref="C12" min="factor" type="IDENT" id="C14">platelet-activating factor</coref> binding to <coref ref="C7" type="OTHER" id="C15">B cells</coref> by measuring <coref ref="C14" min="factor" type="IDENT" id="C16">platelet-activating factor</coref> induced <coref min="release" id="C17">arachidonic acid release</coref> and 5-hydroxyeicosatetraenoic acid production.</sentence>
+<sentence id="S9">Moreover, <coref ref="C16" min="factor" type="IDENT" id="C18">platelet-activating factor</coref> was capable of inducing transcription of the nuclear proto-oncogenes c-fos and c-jun.</sentence>
+<sentence id="S10">Finally we explored the possible role of 5-hydroxyeicosatetraenoic acid as a regulator of <coref ref="C2" min="liberation" type="IDENT" id="C19">arachidonic acid liberation</coref> demonstrating that endogenous 5-lipoxygenase activity modulates <coref ref="C18" min="factor" type="IDENT" id="C20">platelet-activating factor</coref> induced <coref ref="C17" min="release" type="IDENT" id="C21">arachidonic acid release</coref> perhaps acting at the level of phospholipase A2.</sentence>
+<sentence id="S11">In summary, <coref ref="C20" min="factor" type="IDENT" id="C22">platelet-activating factor</coref> is shown here to have a direct and profound effect on <coref ref="C3" min="cell line" type="OTHER" id="C23">a pure B cell line</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10029571">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10029571</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-10</coref> inhibits expression of <coref min="genes" id="C2">both interferon alpha- and interferon gamma- induced genes</coref> by suppressing <coref min="phosphorylation" id="C3">tyrosine phosphorylation of <coref id="C4">STAT1</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5">Interleukin-10 (IL-10)</coref> helps maintain polarized T-helper cells in a T-helper lymphocyte 2 (Th2) phenotype.</sentence>
+<sentence id="S3">Part of this process involves the prevention of the development of <coref min="cells" id="C6">Th1 cells</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> are a primary source of <coref id="C8">interferon gamma (IFNgamma)</coref>, a potent activator of <coref id="C9">monocytes</coref> and an inhibitor of Th2 proliferation.</sentence>
+<sentence id="S4">Because <coref id="C10"><coref ref="C9" type="IDENT" id="C11">monocytes</coref> and macrophages</coref> are important mediators of Th1-type responses, such as delayed-type hypersensitivity, we sought to determine if <coref ref="C5" type="IDENT" id="C12">IL-10</coref> could directly mediate inhibition of IFNgamma- and IFNalpha-induced gene expression in <coref ref="C10" min="cells" type="IDENT" id="C13">these cells</coref>.</sentence>
+<sentence id="S5">Highly purified monocytes were incubated with <coref ref="C12" type="IDENT" id="C14">IL-10</coref> for 60 to 90 minutes before the addition of <coref ref="C8" type="IDENT" id="C15">IFNgamma</coref> or IFNalpha.</sentence>
+<sentence id="S6">IL-10 preincubation resulted in the inhibition of <coref min="expression" id="C16">gene expression</coref> for several IFN-induced genes, such as IP-10, ISG54, and intercellular adhesion molecule-1.</sentence>
+<sentence id="S7">The reduction in <coref ref="C16" min="expression" type="IDENT" id="C17">gene expression</coref> resulted from the ability of <coref ref="C14" type="IDENT" id="C18">IL-10</coref> to suppress IFN-induced assembly of signal transducer and activator of transcription (STAT) factors to specific promoter motifs on <coref ref="C2" min="genes" type="IDENT" id="C19">IFNalpha- and IFNgamma-inducible genes</coref>.</sentence>
+<sentence id="S8">This was accomplished by preventing the IFN-induced tyrosine phosphorylation of <coref ref="C4" type="IDENT" id="C20">STAT1</coref>, <coref ref="C20" min="component" type="APPOS" id="C21">a component of both IFNalpha- and IFNgamma-induced DNA binding complexes</coref>.</sentence>
+<sentence id="S9">Therefore, <coref ref="C18" type="IDENT" id="C22">IL-10</coref> can directly inhibit STAT-dependent early response gene expression induced by both IFNalpha and IFNgamma in <coref ref="C11" type="IDENT" id="C23">monocytes</coref> by suppressing <coref ref="C3" min="phosphorylation" type="IDENT" id="C24">the tyrosine phosphorylation of <coref ref="C20" type="IDENT" id="C25">STAT1</coref></coref>.</sentence>
+<sentence id="S10">This may occur through the ability of <coref ref="C22" type="IDENT" id="C26">IL-10</coref> to induce expression of <coref id="C27">the gene</coref>, <coref ref="C27" type="APPOS" id="C28">suppressor of cytokine signaling 3 (SOCS3)</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

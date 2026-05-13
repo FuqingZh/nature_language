@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8383677">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8383677</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stimulation of <coref min="PRODUCTION" id="C1"><coref id="C2">interleukin-1 alpha</coref> and <coref id="C3">interleukin-1 beta</coref> production</coref> in <coref id="C4">human monocytes</coref> by <coref min="INHIBITORS" id="C5"><coref id="C6">protein phosphatase 1 and 2A</coref> inhibitors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C6" type="IDENT" id="C7">Protein phosphatases 1 and 2A</coref> are important in regulating <coref id="C8">cellular functions</coref> by controlling the phosphorylation state of <coref ref="C8" type="PRON" id="C9">their</coref> substrates.</sentence>
+<sentence id="S3">In <coref ref="C4" type="IDENT" id="C10">human monocytes</coref>, <coref ref="C5" min="INHIBITORS" type="IDENT" id="C11">the inhibitors of <coref ref="C7" type="IDENT" id="C12">these phosphatases</coref>, <coref ref="C11" type="APPOS" id="C13"><coref id="C14">okadaic acid</coref> and calyculin A</coref></coref>, were found to increase <coref id="C15">the mRNA accumulation</coref> and <coref id="C16">cytokine production</coref> of <coref ref="C3" type="IDENT" id="C17">interleukin-1 beta</coref> and <coref ref="C2" type="IDENT" id="C18">interleukin-1 alpha</coref>.</sentence>
+<sentence id="S4">The increased <coref ref="C15" type="IDENT" id="C19">mRNA accumulation</coref> was found to be primarily because of the increase in the transcription rate of <coref id="C20">the interleukin-1 genes</coref>.</sentence>
+<sentence id="S5">Stimulation of <coref ref="C20" type="OTHER" id="C21">interleukin-1 gene</coref> transcription may be caused by the stimulation of <coref min="ACTIVITIES" id="C22">transcription factor activities</coref>, including <coref ref="C22" type="PRON" id="C23">those</coref> of AP-1, by <coref ref="C11" min="INHIBITORS" type="IDENT" id="C24">these protein phosphatase inhibitors</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C25">Okadaic acid</coref> increased the synthesis of the <coref ref="C17" type="IDENT" id="C26">interleukin-1 beta</coref> precursor and <coref id="C27">mature forms</coref> and <coref ref="C27" type="PRON" id="C28">their</coref> secretion.</sentence>
+<sentence id="S7">This increased processing and secretion correlated with the stimulation of IL-1 beta convertase <coref ref="C19" type="IDENT" id="C29">mRNA accumulation</coref>.</sentence>
+<sentence id="S8"><coref id="C30">The stimulation</coref> of <coref ref="C18" type="IDENT" id="C31">interleukin-1 alpha</coref> production by <coref ref="C25" type="IDENT" id="C32">okadaic acid</coref> was more modest than <coref ref="C30" type="PRON" id="C33">that</coref> of <coref ref="C26" type="IDENT" id="C34">interleukin-1 beta</coref>.</sentence>
+<sentence id="S9">However, the phosphorylation of the precursor <coref ref="C31" type="IDENT" id="C35">interleukin-1 alpha</coref> cytokine was increased.</sentence>
+<sentence id="S10">These results show that <coref ref="C5" min="INHIBITORS" type="IDENT" id="C36"><coref ref="C7" type="IDENT" id="C37">protein phosphatase 1 and 2A</coref> inhibitors</coref> exert multiple effects on <coref ref="C16" type="IDENT" id="C38">cytokine production</coref> in <coref ref="C10" type="IDENT" id="C39">human monocytes</coref> and suggest that <coref ref="C37" min="PHOSPHATASES" type="IDENT" id="C40">these two phosphatases</coref> play important roles in regulating <coref ref="C1" min="PRODUCTION" type="OTHER" id="C41">interleukin-1 production</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

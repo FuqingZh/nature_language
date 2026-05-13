@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7882168">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7882168</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">HIV-1 Nef</coref> leads to inhibition or activation of <coref id="C2">T cells</coref> depending on <coref id="C3"><coref ref="C1" type="PRON" id="C4">its</coref> intracellular localization</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Nef of primate lentiviruses is required for viremia and progression to AIDS in monkeys.</sentence>
+<sentence id="S3">Negative, positive, and no effects of <coref id="C5">Nef</coref> have also been reported on viral replication in cells.</sentence>
+<sentence id="S4">To reconcile these observations, we expressed a hybrid CD8-Nef protein in <coref ref="C2" min="cells" type="IDENT" id="C6">Jurkat cells</coref>.</sentence>
+<sentence id="S5"><coref id="C7">Two opposite phenotypes</coref> were found, <coref ref="C7" type="RELAT" id="C8">which</coref> depended on <coref ref="C3" min="localization" type="IDENT" id="C9">the intracellular localization of <coref ref="C5" type="IDENT" id="C10">Nef</coref></coref>.</sentence>
+<sentence id="S6">Expressed in the cytoplasm or on the cell surface, the chimera inhibited or activated early signaling events from the T cell antigen receptor.</sentence>
+<sentence id="S7">Activated Jurkat cells died by apoptosis, and <coref id="C11">only cells with mutated nef genes expressing truncated Nefs</coref> survived, <coref ref="C11" type="RELAT" id="C12">which</coref> rendered <coref ref="C10" type="IDENT" id="C13">Nef</coref> nonfunctional.</sentence>
+<sentence id="S8"><coref id="C14">These mutations</coref> paralleled <coref ref="C14" type="PRON" id="C15">those</coref> in other viral strains passaged in vitro.</sentence>
+<sentence id="S9">Not only do <coref id="C16">these positional effects of <coref ref="C13" type="IDENT" id="C17">Nef</coref></coref> reconcile diverse phenotypes of <coref ref="C17" type="IDENT" id="C18">Nef</coref> and suggest a role for <coref ref="C18" type="PRON" id="C19">its</coref> N-terminal myristylation, but <coref ref="C16" type="PRON" id="C20">they</coref> also explain effects of <coref ref="C18" type="IDENT" id="C21">Nef</coref> in HIV infection and progression to AIDS.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

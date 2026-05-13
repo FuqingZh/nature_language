@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7579399">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7579399</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The human TCF-1 gene encodes a nuclear DNA-binding protein uniquely expressed in normal and neoplastic T-lineage lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The TCF-1 gene encodes a putative transcription factor with affinity for a sequence motif occurring in a number of T-cell enhancers.</sentence>
+<sentence id="S3">TCF-1 mRNA was originally found to be expressed in a T cell-specific fashion within a set of human and mouse cell lines.</sentence>
+<sentence id="S4">In contrast, expression reportedly occurs in multiple nonlymphoid tissues during murine embryogenesis.</sentence>
+<sentence id="S5">We have now raised a monoclonal antibody to document expression and biochemistry of <coref min="protein" id="C1">the human TCF-1 protein</coref>.</sentence>
+<sentence id="S6">As expected, <coref ref="C1" min="protein" type="IDENT" id="C2">the TCF-1 protein</coref> was detectable only in cell lines of T lineage.</sentence>
+<sentence id="S7"><coref ref="C2" type="PRON" id="C3">Its</coref> expression was always restricted to the nucleus.</sentence>
+<sentence id="S8">Immunohistochemistry on a panel of human tissues revealed that <coref ref="C2" min="protein" type="IDENT" id="C4">the TCF-1 protein</coref> was found exclusively in thymocytes and in CD3+ T cells in peripheral lymphoid tissues.</sentence>
+<sentence id="S9">Western blotting yielded a set of bands ranging from 25 kD to 55 kD, resulting from extensive alternative splicing.</sentence>
+<sentence id="S10"><coref ref="C4" min="protein" type="IDENT" id="C5">The TCF-1 protein</coref> was detectable in all samples of a set of 22 T-cell malignancies of various stages of maturation, but was absent from a large number of other hematologic neoplasms.</sentence>
+<sentence id="S11">These observations imply a T cell-specific function for <coref ref="C5" type="IDENT" id="C6">TCF-1</coref>, a notion corroborated by recent observations on Tcf-1 knock-out mice.</sentence>
+<sentence id="S12">In addition, these results indicate that nuclear TCF-1 expression can serve as a pan-T-lineage marker in the diagnosis of lymphoid malignancies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

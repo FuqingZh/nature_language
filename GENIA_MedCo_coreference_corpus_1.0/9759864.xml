@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9759864">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9759864</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Carboxyl-terminal 15-amino acid sequence of <coref id="C1">NFATx1</coref> is possibly created by tissue-specific splicing and is essential for transactivation activity in <coref min="cells" id="C2">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">NFAT</coref> regulates transcription of a number of cytokine and other immunoregulatory genes.</sentence>
+<sentence id="S3">We have isolated <coref id="C4">NFATx</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> is one of four members of <coref ref="C3" min="family" type="IDENT" id="C6">the NFAT family of transcription factors</coref> and is preferentially expressed in <coref id="C7">the thymus and peripheral blood leukocytes</coref>, and <coref ref="C1" min="isoform" type="IDENT" id="C8">an isoform of <coref ref="C4" type="IDENT" id="C9">NFATx</coref></coref>, <coref ref="C8" type="APPOS" id="C10">NFATx1</coref>.</sentence>
+<sentence id="S4">Here we provide evidence showing that <coref min="acids" id="C11">15 amino acids in the carboxyl-terminal end of <coref ref="C8" type="IDENT" id="C12">NFATx1</coref></coref> are required for <coref ref="C12" type="PRON" id="C13">its</coref> maximum transactivation activity in <coref ref="C2" min="cells" type="IDENT" id="C14">Jurkat T cells</coref>.</sentence>
+<sentence id="S5">A fusion between <coref ref="C11" min="acids" type="IDENT" id="C15">these 15 amino acids</coref> and the GAL4 DNA binding domain was capable of transactivating reporters driven by the GAL4 DNA binding site.</sentence>
+<sentence id="S6">Interestingly, this 15-amino acid transactivation sequence is well conserved in <coref ref="C6" min="proteins" type="IDENT" id="C16">NFAT family proteins</coref>, although the sequences contiguous to the carboxyl-terminal regions of <coref ref="C16" min="family" type="IDENT" id="C17">the NFAT family</coref> are much less conserved.</sentence>
+<sentence id="S7">We also report <coref min="isoforms" id="C18">three additional isoforms of <coref ref="C9" type="IDENT" id="C19">NFATx</coref></coref>, designated <coref ref="C18" type="IDENT" id="C20"><coref id="C21">NFATx2</coref>, NFATx3, and NFATx4</coref>.</sentence>
+<sentence id="S8">This transactivation sequence is altered by <coref min="splicing" id="C22">tissue-specific alternative splicing</coref> in newly isolated NFATx isoforms, resulting in lower transactivation activity in <coref ref="C14" min="cells" type="IDENT" id="C23">Jurkat T cells</coref>.</sentence>
+<sentence id="S9"><coref ref="C12" type="IDENT" id="C24">NFATx1</coref> is expressed predominantly in <coref ref="C7" type="IDENT" id="C25">the thymus and peripheral blood leukocyte</coref>, while the skeletal muscle expressed primarily NFATx2.</sentence>
+<sentence id="S10">In <coref ref="C23" min="cells" type="IDENT" id="C26">Jurkat cells</coref>, transcription from the NFAT site of the IL-2 promoter is activated strongly by <coref ref="C24" type="IDENT" id="C27">NFATx1</coref> but only weakly by <coref ref="C21" type="IDENT" id="C28">NFATx2</coref>.</sentence>
+<sentence id="S11">These data demonstrate that the 15-amino acid sequence of <coref ref="C27" type="IDENT" id="C29">NFATx1</coref> is a major transactivation sequence required for induction of genes by <coref ref="C29" type="IDENT" id="C30">NFATx1</coref> in <coref ref="C26" min="cells" type="IDENT" id="C31">T cells</coref> and possibly regulates NFAT activity through <coref ref="C22" min="splicing" type="IDENT" id="C32">tissue-specific alternative splicing</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10231345">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10231345</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glucocorticoid receptors are down-regulated in inflamed colonic mucosa but not in peripheral blood mononuclear cells from <coref min="patients" id="C1">patients with <coref min="disease" id="C2">inflammatory bowel disease</coref></coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: Growing evidence indicates that the immune system and the hypothalamic-pituitary-adrenal system are linked by several mechanisms, for example <coref min="receptors" id="C3">intracellular glucocorticoid receptors (hGR)</coref>.</sentence>
+<sentence id="S3"><coref id="C4">Glucocorticoids</coref> are the standard treatment of acute attacks of <coref ref="C2" min="disease" type="IDENT" id="C5">inflammatory bowel disease (IBD)</coref>.</sentence>
+<sentence id="S4">Binding of <coref ref="C4" type="IDENT" id="C6">glucocorticoids</coref> to <coref ref="C3" type="IDENT" id="C7">hGR</coref> down-regulates <coref min="transcription" id="C8">the transcription of inflammatory genes</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> can propagate <coref ref="C5" type="IDENT" id="C10">IBD</coref>.</sentence>
+<sentence id="S5">PATIENTS AND METHODS: <coref ref="C1" min="patients" type="IDENT" id="C11">IBD patients</coref> were either treated with 5-60 mg of prednisolone for more than 1 week or were without glucocorticoid treatment for more than 4 weeks.</sentence>
+<sentence id="S6">hGR levels were determined from isolated cytosol of peripheral blood mononuclear cells (PBMCs) or mucosal biopsies using a radioassay with [3H]-dexamethasone.</sentence>
+<sentence id="S7">Interleukin (IL) 6 levels were determined by enzyme-linked immunosorbent assay (ELISA).</sentence>
+<sentence id="S8">RESULTS: <coref min="levels" id="C12">The systemic (PBMC) hGR levels</coref> of corticosteroid-treated IBD patients were significantly lower than <coref ref="C12" type="PRON" id="C13">those</coref> of <coref min="subjects" id="C14">control subjects</coref> (59.6 +/- 57.1 dpm mg-1 cytosol protein vs. 227.0 +/- 90.8 dpm mg-1 cytosol protein, P = 0.007) and <coref min="patients" id="C15">IBD patients not receiving <coref min="treatment" id="C16">glucocorticoid treatment</coref></coref> (179.7 +/- 171.3 dpm mg-1 cytosol protein, P = 0.002).</sentence>
+<sentence id="S9"><coref ref="C12" min="levels" type="IDENT" id="C17">Systemic hGR levels</coref> in <coref ref="C15" min="patients" type="IDENT" id="C18">untreated IBD patients</coref> did not differ significantly from <coref ref="C17" type="PRON" id="C19">those</coref> in <coref ref="C14" min="subjects" type="IDENT" id="C20">control subjects</coref>.</sentence>
+<sentence id="S10">In patients with connective tissue diseases, <coref ref="C17" min="levels" type="IDENT" id="C21">systemic hGR levels</coref> were also found to be decreased in the absence of <coref ref="C16" min="treatment" type="IDENT" id="C22">glucocorticoid treatment</coref>.</sentence>
+<sentence id="S11"><coref ref="C21" min="levels" type="IDENT" id="C23">Systemic hGR levels</coref> in patients with Crohn's disease (CD) treated with <coref id="C24">steroids</coref> (66.6 +/- 61.0 dpm mg-1 cytosol protein) were not different from <coref ref="C23" type="PRON" id="C25">those</coref> in patients with ulcerative colitis (UC) (56.1 +/- 51.6 dpm mg-1 cytosol protein).</sentence>
+<sentence id="S12">In contrast to these findings, <coref min="levels" id="C26">mucosal hGR levels</coref> were significantly decreased in both steroid-treated (18.0 +/- 15.5) and not steroid-treated (37.8 +/- 30.5) patients compared with <coref ref="C20" min="subjects" type="IDENT" id="C27">control subjects</coref> ( 125.6 +/- 97.1; P = 0.00009 and P = 0.0008 respectively ).</sentence>
+<sentence id="S13"><coref min="levels" id="C28">IL-6 levels</coref> in all IBD groups with and without <coref ref="C24" type="IDENT" id="C29">steroids</coref> were significantly different from <coref ref="C28" type="PRON" id="C30">those</coref> in <coref ref="C27" min="subjects" type="IDENT" id="C31">control subjects</coref>.</sentence>
+<sentence id="S14">CONCLUSION: In <coref ref="C10" type="IDENT" id="C32">IBD</coref> there is no difference in <coref ref="C23" min="levels" type="IDENT" id="C33">systemic hGR levels</coref> between not steroid-treated patients and <coref ref="C31" min="subjects" type="IDENT" id="C34">control subjects</coref>, in spite of inflammatory activity (IL-6).</sentence>
+<sentence id="S15"><coref ref="C26" min="levels" type="IDENT" id="C35">Mucosal hGR levels</coref> were decreased independently of treatment, probably leading to a decreased protection against NF-kappaB action in the intestinal mucosa.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

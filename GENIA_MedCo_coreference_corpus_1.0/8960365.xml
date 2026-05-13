@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8960365">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8960365</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factor" id="C3">A novel immunosuppressive factor in <coref id="C1">bovine colostrum</coref></coref> blocks activation of the interleukin 2 gene enhancer at the NFAT site.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="factor" type="OTHER" id="C4">A factor in <coref ref="C1" type="IDENT" id="C2">bovine colostrum</coref> (colostrum inhibitory factor, CIF)</coref> inhibits interleukin 2 (IL2) production in activated T helper cells by blocking the accumulation of IL2 mRNA.</sentence>
+<sentence id="S3">To determine whether <coref ref="C4" type="IDENT" id="C5">CIF</coref> blocks at the level of IL2 transcription, we introduced <coref id="C6">reporter plasmids</coref> into the human T leukemia cell line Jurkat by transient transfection.</sentence>
+<sentence id="S4"><coref ref="C6" type="PRON" id="C7">These</coref> contained <coref id="C10">the luciferase gene</coref> under the control of either <coref min="region" id="C8">the human IL2 upstream enhancer region (segments -326 to +45)</coref> or three repeats of <coref min="element" id="C16">the NFAT element contained within <coref ref="C8" type="PRON" id="C9">it</coref> (segments -255 to -285)</coref>.</sentence>
+<sentence id="S5">Expression of <coref ref="C10" type="IDENT" id="C11">luciferase</coref> in <coref ref="C7" type="IDENT" id="C12">these cells</coref> was induced by phorbol myristate acetate plus a calcium ionophore.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C13">CIF</coref> inhibited induction of either construct as did <coref id="C14">cyclosporine</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> is known to block activation of <coref ref="C16" min="element" type="IDENT" id="C17">the NFAT element</coref>.</sentence>
+<sentence id="S7"><coref ref="C13" type="IDENT" id="C18">CIF</coref> failed to inhibit several other enhancer elements.</sentence>
+<sentence id="S8">The NFAT-controlled luciferase gene system distinguishes <coref ref="C18" type="IDENT" id="C19">CIF</coref> from other T cell inhibitory activities present in colostrum, in particular, TGF beta 1 and TGF beta 2 and the glucocorticoids.</sentence>
+<sentence id="S9">Stably transfected Jurkat cells behaved similarly to the transiently transfected ones with respect to inhibition by <coref ref="C19" type="IDENT" id="C20">CIF</coref> and <coref ref="C14" type="IDENT" id="C21">cyclosporine</coref>.</sentence>
+<sentence id="S10">The NFAT-luc assay is a useful technique for the rapid, sensitive measurement of <coref ref="C20" type="IDENT" id="C22">CIF</coref> or other immunosuppressants with a similar mode of action.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

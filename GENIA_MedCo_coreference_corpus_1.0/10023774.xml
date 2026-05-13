@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10023774">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10023774</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">RFLAT-1</coref>: <coref ref="C1" min="transcription factor" type="APPOS" id="C2"><coref min="transcription factor" id="C3">a new zinc finger transcription factor</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> activates RANTES gene expression in <coref min="lymphocytes" id="C5">T lymphocytes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">RANTES (Regulated upon Activation, Normal T cell Expressed and Secreted)</coref> is a chemoattractant cytokine (chemokine) important in the generation of inflammatory infiltrate and human immunodeficiency virus entry into immune cells.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C7">RANTES</coref> is expressed late (3-5 days) after activation in <coref ref="C5" min="lymphocytes" type="IDENT" id="C8">T lymphocytes</coref>.</sentence>
+<sentence id="S4">Using expression cloning, we identified <coref min="lymphocyte" id="C9">the first "late" T lymphocyte associated transcription factor</coref> and named <coref ref="C9" type="PRON" id="C10">it</coref> <coref ref="C1" type="IDENT" id="C11">"RANTES Factor of Late Activated T Lymphocytes-1" (RFLAT-1)</coref>.</sentence>
+<sentence id="S5"><coref ref="C11" type="IDENT" id="C12">RFLAT-1</coref> is <coref min="transcription factor" id="C13">a novel, phosphorylated, zinc finger transcription factor</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> is expressed in <coref ref="C8" min="cells" type="IDENT" id="C15">T cells</coref> 3 days after activation, coincident with RANTES expression.</sentence>
+<sentence id="S6">While Rel proteins play the dominant role in RANTES gene expression in fibroblasts, <coref ref="C12" type="IDENT" id="C16">RFLAT-1</coref> is a strong transactivator for <coref ref="C7" type="IDENT" id="C17">RANTES</coref> in <coref ref="C15" min="cells" type="IDENT" id="C18">T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

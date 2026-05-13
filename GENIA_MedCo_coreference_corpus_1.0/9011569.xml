@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9011569">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9011569</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glycation-dependent, reactive oxygen species-mediated suppression of <coref min="activity" id="C1">the insulin gene promoter activity</coref> in HIT cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Prolonged poor glycemic control in non-insulin-dependent diabetes mellitus patients often leads to a decline in insulin secretion from <coref min="cells" id="C2">pancreatic beta cells</coref>, accompanied by a decrease in the insulin content of <coref ref="C2" type="IDENT" id="C3">the cells</coref>.</sentence>
+<sentence id="S3">As a step toward elucidating the pathophysiological background of the so-called glucose toxicity to <coref ref="C2" min="cells" type="IDENT" id="C4">pancreatic beta cells</coref>, we induced <coref id="C5">glycation</coref> in <coref min="cells" id="C6">HIT-T15 cells</coref> using <coref min="sugar" id="C7">a sugar with strong deoxidizing activity</coref>, <coref ref="C7" type="APPOS" id="C8">D-ribose</coref>, and examined the effects on <coref min="transcription" id="C9">insulin gene transcription</coref>.</sentence>
+<sentence id="S4">The results of reporter gene analyses revealed that the insulin gene promoter is more sensitive to <coref ref="C5" type="IDENT" id="C10">glycation</coref> than the control beta-actin gene promoter; approximately 50 and 80% of <coref ref="C1" min="activity" type="IDENT" id="C11">the insulin gene promoter activity</coref> was lost when <coref ref="C6" type="IDENT" id="C12">the cells</coref> were kept for 3 d in the presence of 40 and 60 mM D-ribose, respectively.</sentence>
+<sentence id="S5">In agreement with this, decrease in the insulin mRNA and insulin content was observed in the glycation-induced cells.</sentence>
+<sentence id="S6">Also, gel mobility shift analyses using specific antiserum revealed decrease in the DNA-binding activity of <coref min="transcription factor" id="C13">an insulin gene transcription factor</coref>, <coref ref="C13" type="APPOS" id="C14">PDX-1/IPF1/STF-1</coref>.</sentence>
+<sentence id="S7">These effects of <coref ref="C7" type="IDENT" id="C15">D-ribose</coref> seemed almost irreversible but could be prevented by addition of 1 mM aminoguanidine or 10 mM N-acetylcysteine, thus suggesting that <coref ref="C10" type="IDENT" id="C16">glycation</coref> and reactive oxygen species, generated through the glycation reaction, serve as mediators of the phenomena.</sentence>
+<sentence id="S8">These observations suggest that <coref min="protein glycation" id="C17">protein glycation in <coref ref="C4" min="cells" type="IDENT" id="C18">pancreatic beta cells</coref></coref>, <coref ref="C17" type="RELAT" id="C19">which</coref> occurs in vivo under chronic hyperglycemia, suppresses <coref ref="C9" min="transcription" type="IDENT" id="C20">insulin gene transcription</coref> and thus can explain part of the beta cell glucose toxicity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

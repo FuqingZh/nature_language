@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8628306">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8628306</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of an inducible regulator of <coref min="c-myb expression" id="C1">c-myb expression during <coref id="C2">T-cell activation</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Resting T cells express very low levels of c-Myb protein.</sentence>
+<sentence id="S3">During <coref ref="C2" type="IDENT" id="C3">T-cell activation</coref>, <coref ref="C1" type="IDENT" id="C4">c-myb expression</coref> is induced and much of the increase in expression occurs at the transcriptional level.</sentence>
+<sentence id="S4">We identified <coref min="region" id="C5">a region of <coref min="sequence" id="C6">the c-myb 5' flanking sequence</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> increased <coref ref="C1" type="IDENT" id="C8">c-myb expression during <coref ref="C2" type="IDENT" id="C9">T-cell activation</coref></coref></coref>.</sentence>
+<sentence id="S5">In vivo footprinting by ligation-mediated PCR was performed to correlate in vivo protein binding with functional activity.</sentence>
+<sentence id="S6">A protein footprint was visible over <coref ref="C5" min="region" type="IDENT" id="C10">this region of <coref ref="C6" min="sequence" type="IDENT" id="C11">the c-myb 5' flanking sequence</coref> in activated T cells</coref> but not in <coref min="t cells" id="C12">unactivated T cells</coref>.</sentence>
+<sentence id="S7"><coref min="emsa" id="C13">An electrophoretic mobility shift assay (EMSA) with nuclear extract from activated T cells</coref> and an oligonucleotide of this binding site demonstrated <coref min="complex" id="C14">a new protein-DNA complex</coref>, referred to as <coref ref="C14" min="cmat" type="IDENT" id="C15">CMAT for c-myb in activated T cells</coref>; <coref ref="C14" type="IDENT" id="C16">this complex</coref> was not present in <coref ref="C12" min="t cells" type="IDENT" id="C17">unactivated T cells</coref>.</sentence>
+<sentence id="S8">Because the binding site showed some sequence similarity with the nuclear factor of activated T cells (NFAT) binding site, we compared the kinetics of induction of <coref ref="C11 C18" min="complexes" type="WHOLE-PART" id="C18">the two binding complexes</coref> and the molecular masses of <coref min="proteins" id="C19">the two proteins</coref>.</sentence>
+<sentence id="S9">Studies of the kinetics of induction showed that the NFAT EMSA binding complex appeared earlier than <coref ref="C15" min="complex" type="IDENT" id="C20">the CMAT complex</coref>.</sentence>
+<sentence id="S10"><coref ref="C19" type="PART-WHOLE" id="C21">The NFAT protein</coref> migrated more slowly in a sodium dodecyl sulfate-polyacrylamide gel than <coref ref="C19" type="PART-WHOLE" id="C22">the CMAT protein</coref> did.</sentence>
+<sentence id="S11">In addition, an antibody against NFAT did not cross-react with <coref ref="C22" type="IDENT" id="C23">the CMAT protein</coref>.</sentence>
+<sentence id="S12">The appearance of the CMAT binding complex was inhibited by both cyclosporin A and rapamycin.</sentence>
+<sentence id="S13"><coref ref="C23" type="IDENT" id="C24">The CMAT protein</coref> appears to be a novel inducible protein involved in the regulation of <coref ref="C8" type="IDENT" id="C25">c-myb expression during <coref ref="C9" type="IDENT" id="C26">T-cell activation</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

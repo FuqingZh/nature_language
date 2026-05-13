@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1777483">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1777483</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activity of <coref min="enhancer" id="C1">the kappa B enhancer</coref> of <coref min="chain" id="C2"><coref id="C3">the interleukin-2</coref> <coref min="chain" id="C4">receptor alpha chain</coref></coref> in <coref min="hybrids" id="C5">somatic cell hybrids</coref> is accompanied by the nuclear localization of <coref id="C6">NF-kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="nuclear proteins" id="C7">The two nuclear proteins <coref ref="C6" type="IDENT" id="C8">NF-kappa B</coref> (consisting of subunits p50 and p65)</coref> and <coref ref="C12" min="subunit" type="APPOS" id="C9">the DNA-binding subunit of <coref ref="C8" type="IDENT" id="C10">NF-kappa B (p50)</coref></coref> by <coref ref="C9" type="PRON" id="C11">itself</coref>, also called <coref id="C12">KBF1</coref>, are constitutively expressed and localized in the nucleus of <coref id="C13">the human T-cell line IARC 301.5</coref>.</sentence>
+<sentence id="S3">In order to define the roles of <coref ref="C7" min="factors" type="IDENT" id="C14">these two factors</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> bind to <coref ref="C1" min="enhancers" type="IDENT" id="C16">the same kappa B enhancers</coref>, in transcription activation we have prepared <coref ref="C5" min="hybrids" type="IDENT" id="C17">somatic cell hybrids</coref> between <coref ref="C13" type="IDENT" id="C18">IARC 301.5</coref> and a murine myeloma.</sentence>
+<sentence id="S4">Most hybrids express <coref id="C19">both <coref ref="C12" type="IDENT" id="C20">KBF1</coref> and <coref ref="C10" type="IDENT" id="C21">NF-kappa B</coref></coref> in <coref ref="C19" type="PRON" id="C22">their</coref> nuclei, but one hybrid expresses only <coref ref="C20" type="IDENT" id="C23">KBF1</coref>.</sentence>
+<sentence id="S5"><coref ref="C16" min="enhancer" type="IDENT" id="C24">The kappa B enhancer</coref> of the gene encoding <coref ref="C2" min="chain" type="IDENT" id="C25">the <coref ref="C3" type="IDENT" id="C26">interleukin-2 (IL-2)</coref> <coref ref="C4" min="chain" type="IDENT" id="C27">receptor alpha chain (IL-2R alpha)</coref></coref> is functional only in the hybrids expressing <coref ref="C21" type="IDENT" id="C28">nuclear NF-kappa B</coref>.</sentence>
+<sentence id="S6">These findings show that <coref ref="C28" type="IDENT" id="C29">nuclear NF-kappa B</coref> is necessary to activate <coref ref="C24" min="enhancer" type="IDENT" id="C30">the kappa B enhancer</coref>, while <coref ref="C23" type="IDENT" id="C31">KBF1</coref> by <coref ref="C31" type="PRON" id="C32">itself</coref> is not sufficient.</sentence>
+<sentence id="S7">We propose that <coref ref="C31" type="IDENT" id="C33">KBF1</coref> is a competitive inhibitor of <coref ref="C29" type="IDENT" id="C34">NF-kappa B</coref> and discuss how these factors may be involved in the transient expression of <coref ref="C26" type="IDENT" id="C35">IL-2</coref> and <coref ref="C27" min="genes" type="IDENT" id="C36">IL-2R alpha genes</coref> during the immune response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

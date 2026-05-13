@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8657143">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8657143</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="promoter" id="C20">The myeloid-cell-specific c-fes promoter</coref> is regulated by <coref id="C21">Sp1</coref>, <coref id="C22">PU.1</coref>, and <coref min="factor" id="C23">a novel transcription factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The protein product of <coref id="C6">the c-fps/fes (c-fes) proto-oncogene</coref> has been implicated in the normal development of <coref id="C1">myeloid cells (macrophages and neutrophils)</coref>.</sentence>
+<sentence id="S3">mRNA for c-fes has been detected exclusively in <coref ref="C1" type="IDENT" id="C2">myeloid cells</coref> and vascular endothelial cells in adult mammals.</sentence>
+<sentence id="S4">Although a 13-kilobase-pair (kb) human c-fes transgene exhibits high levels of expression in mice, <coref id="C3">the sequences</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> confer myeloid-cell-specific expression of <coref ref="C6" type="IDENT" id="C5">the human c-fes gene</coref> have not been defined.</sentence>
+<sentence id="S5">Transient-transfection experiments demonstrated that plasmids containing 446 bp of c-fes 5'-flanking sequences linked to a luciferase reporter gene were active exclusively in <coref ref="C2" type="IDENT" id="C7">myeloid cells</coref>.</sentence>
+<sentence id="S6">No other DNA element within the 13-kb human c-fes locus contained positive cis-acting elements, with the exception of a weakly active region within the 3'-flanking sequences.</sentence>
+<sentence id="S7">DNase I footprinting assays revealed <coref min="sites" id="C8">four distinct sites</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> bind myeloid nuclear proteins (-408 to -386, -293 to -254, -76 to -65, and -34 to +3).</sentence>
+<sentence id="S8">However, the first two footprints resided in <coref id="C10">sequences</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> were largely dispensable for transient activity.</sentence>
+<sentence id="S9">Plasmids containing 151 bp of 5'-flanking sequences confer myeloid-cell-specific gene expression.</sentence>
+<sentence id="S10">Electrophoretic mobility shift analyses demonstrated that the 151-bp region contains nuclear protein binding sites for <coref ref="C21" type="IDENT" id="C17">Sp1</coref>, <coref ref="C22" type="IDENT" id="C12">PU.1</coref>, and/or Elf-1, and a novel factor.</sentence>
+<sentence id="S11">This unidentified factor binds immediately 3' of the PU.1/Elf-1 sites and appears to be myeloid cell specific.</sentence>
+<sentence id="S12">Mutation of the PU.1/Elf-1 site or the 3' site (FP4-3') within the context of the c-fes promoter resulted in substantially reduced activity in transient transfections.</sentence>
+<sentence id="S13">Furthermore, transient-cotransfection assay demonstrated that <coref ref="C12" type="IDENT" id="C13">PU.1</coref> (and not Elf-1) can transactivate the c-fes promoter in nonmyeloid cell lines.</sentence>
+<sentence id="S14">We conclude that <coref ref="C5" min="gene" type="IDENT" id="C14">the human c-fes gene</coref> contains <coref ref="C20" min="promoter" type="IDENT" id="C15">a strong myeloid-cell-specific promoter</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> is regulated by <coref ref="C17" type="IDENT" id="C18">Sp1</coref>, <coref ref="C12" type="IDENT" id="C19">PU.1</coref>, and <coref ref="C23" min="factor" type="IDENT" id="C24">a novel transcription factor</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8524816">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8524816</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of NF-AT-dependent transcription by <coref id="C1">NF-kappa B</coref>: implications for <coref min="expression" id="C2">differential gene expression</coref> in T helper cell subsets.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of individual CD4+ T cells results in differential lymphokine expression: interleukin 2 (IL-2) is preferentially produced by <coref min="cells" id="C3">T helper type 1 (TH1) cells</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref> are involved in cell-mediated immune responses, whereas <coref id="C5">IL-4</coref> is synthesized by <coref min="cells" id="C6">TH2 cells</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> are essential for humoral immunity.</sentence>
+<sentence id="S3"><coref id="C8">The Ca(2+)-dependent factor NF-ATp</coref> plays a key role in the inducible transcription of both these lymphokine genes.</sentence>
+<sentence id="S4">However, while IL2 expression requires the contribution of Ca(2+)- and protein kinase C-dependent signals, we report that activation of human IL4 transcription through the Ca(2+)-dependent pathway is diminished by <coref min="stimulation" id="C9">protein kinase C stimulation</coref> in <coref min="cells" id="C10">Jurkat T cells</coref>.</sentence>
+<sentence id="S5">This phenomenon is due to mutually exclusive binding of <coref ref="C8" type="IDENT" id="C11">NF-ATp</coref> and <coref ref="C1" type="IDENT" id="C12">NF-kappa B</coref> to <coref min="sequence" id="C13">the P sequence</coref>, <coref ref="C13" min="element" type="APPOS" id="C14">an element located 69 bp upstream of the IL4 transcription initiation site</coref>.</sentence>
+<sentence id="S6">Human IL4 promoter-mediated transcription is downregulated in <coref ref="C10" min="cells" type="IDENT" id="C15">Jurkat cells</coref> stimulated with the NF-kappa B-activating cytokine tumor necrosis factor alpha and suppressed in RelA-overexpressing cells.</sentence>
+<sentence id="S7">In contrast, <coref ref="C9" min="stimulation" type="IDENT" id="C16">protein kinase C stimulation</coref> or RelA overexpression does not affect the activity of a human IL4 promoter containing <coref min="sequence" id="C17">a mouse P sequence</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> is a higher-affinity site for <coref ref="C11" type="IDENT" id="C19">NF-ATp</coref> and a lower-affinity site for RelA.</sentence>
+<sentence id="S8">Thus, competition between <coref min="activators" id="C20">two general transcriptional activators</coref>, <coref ref="C20" type="APPOS" id="C21">RelA and NF-ATp</coref>, mediates the inhibitory effect of <coref ref="C16" min="stimulation" type="IDENT" id="C22">protein kinase C stimulation</coref> on IL4 expression and may contribute to <coref ref="C2" min="expression" type="IDENT" id="C23">differential gene expression</coref> in TH cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

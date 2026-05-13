@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9299589">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9299589</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription factors" id="C1">Rel/NF-kappa B transcription factors</coref> and the control of <coref id="C2">apoptosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The process of <coref ref="C2" type="IDENT" id="C3">apoptosis</coref> is used to eliminate unwanted cells from a wide variety of organisms.</sentence>
+<sentence id="S3">Various extracellular signals, often converging in common intracellular pathways, can induce <coref ref="C3" type="IDENT" id="C4">apoptosis</coref> in a cell-type-specific fashion.</sentence>
+<sentence id="S4">Recent work from several laboratories has demonstrated that <coref ref="C1" min="transcription factors" type="IDENT" id="C5">Rel/NF-kappa B transcription factors</coref> regulate <coref ref="C4" type="IDENT" id="C6">apoptosis</coref> in many cell types.</sentence>
+<sentence id="S5">In most cells, <coref ref="C5" min="transcription factors" type="IDENT" id="C7">Rel/NF-kappa B transcription factors</coref> appear to mediate <coref min="signals" id="C8">survival signals</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> protect cells from <coref ref="C6" type="IDENT" id="C10">apoptosis;</coref> however, under some circumstances, activation of <coref ref="C7" min="factors" type="IDENT" id="C11">these factors</coref> may also promote <coref ref="C10" type="IDENT" id="C12">apoptosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

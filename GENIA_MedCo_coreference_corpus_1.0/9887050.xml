@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9887050">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9887050</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential monocyte adhesion and adhesion molecule expression in venous and arterial endothelial cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We compared <coref min="adhesion" id="C1">U-937 cell adhesion</coref> and adhesion molecule expression in human umbilical venous (HUVECs) and arterial (HUAECs) endothelial cells exposed to <coref id="C2">tumor necrosis factor (TNF)</coref>, interleukin-1, and <coref id="C3">lipopolysaccharide (LPS)</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C4">TNF</coref> and <coref ref="C3" type="IDENT" id="C5">LPS</coref> stimulated <coref min="expression" id="C6">vascular cell adhesion molecule (VCAM)-1 surface expression</coref> and <coref ref="C1" min="adhesion" type="IDENT" id="C7">adhesion of U-937 monocyte-like cells</coref> to <coref id="C8">HUVECs</coref> but not to <coref id="C9">HUAECs</coref>.</sentence>
+<sentence id="S4">Antibody studies demonstrated that in <coref ref="C8" type="IDENT" id="C10">HUVECs</coref> at least 75% of the adhesion response is VCAM-1 mediated.</sentence>
+<sentence id="S5">Interleukin-1 stimulated U-937 cell adhesion to and <coref ref="C6" min="expression" type="IDENT" id="C11">VCAM-1 surface expression</coref> in both <coref ref="C10" type="IDENT" id="C12">HUVECs</coref> and <coref ref="C9" type="IDENT" id="C13">HUAECs</coref>.</sentence>
+<sentence id="S6"><coref id="C14"><coref id="C15">Pyrrolidinedithiocarbamate</coref> and the proteasome inhibitor MG-132</coref> blocked TNF- and LPS-stimulated U-937 cell adhesion to <coref ref="C12" type="IDENT" id="C16">HUVECs</coref>.</sentence>
+<sentence id="S7"><coref ref="C14" min="agents" type="IDENT" id="C17">These agents</coref> also significantly decreased TNF- and LPS-stimulated increases in <coref min="surface" id="C18">HUVEC surface VCAM-1</coref>.</sentence>
+<sentence id="S8"><coref ref="C4" type="IDENT" id="C19">TNF</coref> increased VCAM-1 protein and mRNA in <coref id="C20"><coref ref="C16" type="IDENT" id="C21">HUVECs</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> was blocked by <coref ref="C15" type="IDENT" id="C23">pyrrolidinedithiocarbamate</coref></coref>.</sentence>
+<sentence id="S9">However, neither <coref ref="C19" type="IDENT" id="C24">TNF</coref> or <coref ref="C5" type="IDENT" id="C25">LPS</coref> stimulated <coref ref="C11" min="expression" type="IDENT" id="C26">VCAM-1 expression</coref> in <coref ref="C13" type="IDENT" id="C27">HUAECs</coref>.</sentence>
+<sentence id="S10">TNF stimulated expression of both <coref min="molecule-1" id="C28">intercellular adhesion molecule-1</coref> and E-selectin in <coref ref="C20" type="IDENT" id="C29">HUVECs</coref>, but in <coref ref="C27" type="IDENT" id="C30">HUAECs</coref>, only <coref ref="C28" min="molecule-1" type="IDENT" id="C31">intercellular adhesion molecule-1</coref> was increased.</sentence>
+<sentence id="S11">Electrophoretic mobility shift assays demonstrated no difference in the pattern of TNF-stimulated nuclear factor-kappaB activation between <coref ref="C29" type="IDENT" id="C32">HUVECs</coref> and <coref ref="C30" type="IDENT" id="C33">HUAECs</coref>.</sentence>
+<sentence id="S12">These studies demonstrate a novel and striking insensitivity of arterial endothelium to the effects of <coref ref="C24" type="IDENT" id="C34">TNF</coref> and <coref ref="C25" type="IDENT" id="C35">LPS</coref> and indicate a dissociation between the ability of <coref ref="C33" type="IDENT" id="C36">HUAECs</coref> to upregulate nuclear factor-kappaB and <coref ref="C18" type="IDENT" id="C37">VCAM-1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

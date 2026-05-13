@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10068588">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10068588</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="expression" id="C1">human immunodeficiency virus type 1 expression</coref> by <coref id="C2">Gardnerella vaginalis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Bacterial vaginosis (BV)</coref> is associated with an increased rate of sexual transmission of human immunodeficiency virus (HIV) type 1, and <coref ref="C2" type="IDENT" id="C4">Gardnerella vaginalis</coref> is frequently isolated from the genital tracts of <coref min="women" id="C5">women with <coref ref="C3" type="IDENT" id="C6">BV</coref></coref>.</sentence>
+<sentence id="S3"><coref min="lysates" id="C7">G. vaginalis lysates</coref> were found to significantly stimulate <coref ref="C1" min="expression" type="IDENT" id="C8">HIV expression</coref> in monocytoid cells.</sentence>
+<sentence id="S4">Stimulation was significantly higher when lysates were heated at 100 degrees C for 5 min but was reduced by treatment with lysozyme or protease.</sentence>
+<sentence id="S5"><coref ref="C7" min="lysates" type="IDENT" id="C9">G. vaginalis lysates</coref> also activated <coref ref="C8" min="expression" type="IDENT" id="C10">HIV expression</coref> in certain T cell lines.</sentence>
+<sentence id="S6"><coref ref="C9" min="lysates" type="IDENT" id="C11">G. vaginalis lysates</coref> activated HIV long-terminal repeat transcription in HIV-infected cells and increased NF-kappaB binding activity, indicating an effect by <coref ref="C4" type="IDENT" id="C12">G. vaginalis</coref> on HIV transcription.</sentence>
+<sentence id="S7">The activation of HIV production by <coref ref="C12" type="IDENT" id="C13">G. vaginalis</coref> suggests that genital tract infection with <coref ref="C13" type="IDENT" id="C14">G. vaginalis</coref> increases the risk of <coref min="transmission" id="C15">HIV transmission</coref> by increasing <coref ref="C10" min="expression" type="IDENT" id="C16">HIV expression</coref> in the genital tract.</sentence>
+<sentence id="S8">This may explain, at least in part, the increased rate of <coref ref="C15" min="transmission" type="IDENT" id="C17">HIV transmission</coref> in <coref ref="C5" min="women" type="IDENT" id="C18">women with <coref ref="C6" type="IDENT" id="C19">BV</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

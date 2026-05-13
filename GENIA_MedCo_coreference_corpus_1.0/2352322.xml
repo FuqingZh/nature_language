@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2352322">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2352322</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">A novel T-cell protein</coref> <coref ref="C1" type="RELAT" id="C2">which</coref> recognizes <coref id="C3">a palindromic sequence</coref> in <coref id="C4">the negative regulatory element of <coref id="C5">the human immunodeficiency virus long terminal repeat</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Two major protein-binding sites within <coref ref="C4" min="element" type="IDENT" id="C6">the negative regulatory element of <coref ref="C5" type="IDENT" id="C7">the human immunodeficiency virus type 1 long terminal repeat</coref></coref> have been identified.</sentence>
+<sentence id="S3">One (site B) contained <coref ref="C3" min="sequence" type="IDENT" id="C8">a palindromic sequence</coref> with homology to steroid/thyroid hormone response elements but was distinct from previously described binding sites of this class.</sentence>
+<sentence id="S4">A novel T-cell protein recognized the palindromic sequence within site B and also bound estrogen- or thyroid hormone-response elements with lower affinity.</sentence>
+<sentence id="S5"><coref id="C9">A 7-base-pair mutation in the site B palindrome</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> destroyed protein binding, resulted in increased expression from <coref ref="C7" type="IDENT" id="C11">the human immunodeficiency virus type 1 long terminal repeat</coref> in T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

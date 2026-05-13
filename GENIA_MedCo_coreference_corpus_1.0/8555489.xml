@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8555489">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8555489</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The promoter and 5' flanking sequences controlling <coref id="C1">human B29 gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The product of <coref id="C2">the B-cell-specific B29 gene</coref> (B29, Ig beta, CD79b) is essential for Ig-mediated B-cell activation via the B-cell antigen receptor complex (BCR) on human and murine B lymphocytes.</sentence>
+<sentence id="S3">To better understand the regulation of <coref ref="C2" min="gene" type="IDENT" id="C3">this pivotal gene</coref>, we have analyzed the human genomic DNA sequence upstream of the B29 ATG start codon for transcriptional control activity.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C4">The human B29 gene</coref> lacks either a TATA or a CAAT box and transcription is initiated at <coref min="sites" id="C5">multiple sites</coref>.</sentence>
+<sentence id="S5"><coref min="promoter" id="C6">The minimal promoter of <coref ref="C4" type="IDENT" id="C7">the human B29 gene</coref></coref> is contained within a 193-bp region 5' of <coref ref="C5" min="sites" type="IDENT" id="C8">these multiple start sites</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" min="promoter" type="IDENT" id="C9">This minimal promoter</coref> exhibits B-cell-specific activity and contains <coref id="C10">SP1, ETS, OCT, and IKAROS/LYF-1 transcription factor motifs</coref>.</sentence>
+<sentence id="S7"><coref ref="C10" min="motifs" type="IDENT" id="C11">All these motifs</coref> are strikingly conserved in sequence and placement relative to the previously characterized murine B29 promoter.</sentence>
+<sentence id="S8">Additional upstream gene segments dramatically affected B29 minimal promoter activity.</sentence>
+<sentence id="S9">A newly identified motif called the B29 conserved sequence (BCS), found upstream of both human and murine B29 promoters, appears to stimulate B29 transcription through a novel mechanism.</sentence>
+<sentence id="S10"><coref min="bcs" id="C12">A single BCS</coref> had little effect either on <coref ref="C9" min="promoter" type="IDENT" id="C13">the minimal B29 promoter</coref> or on a heterologous promoter.</sentence>
+<sentence id="S11">Instead, <coref ref="C12" type="IDENT" id="C14">the BCS</coref> stimulated transcription by counteracting <coref min="sequences" id="C15">5' negative regulatory DNA sequences</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> block the activity of <coref ref="C13" min="promoter" type="IDENT" id="C17">the B29 minimal promoter</coref> in <coref ref="C14" type="PRON" id="C18">its</coref> absence.</sentence>
+<sentence id="S12">These findings indicate that <coref ref="C1" type="IDENT" id="C19">B29 gene expression</coref> is controlled by the complex interplay of positive and negative regulatory elements.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

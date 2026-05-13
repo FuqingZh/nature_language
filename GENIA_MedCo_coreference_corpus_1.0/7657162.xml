@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7657162">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7657162</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="enhancer" id="C1">the HIV-1 enhancer</coref> by <coref min="protein" id="C2">the LEF-1 HMG protein</coref> on <coref min="dna" id="C3">nucleosome-assembled DNA</coref> in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">Lymphoid enhancer-binding factor 1 (LEF-1)</coref> is <coref min="protein" id="C5">a regulatory high mobility group (HMG) protein</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> activates the T cell receptor alpha (TCR alpha) enhancer in a context-restricted manner in T cells.</sentence>
+<sentence id="S3">In this paper we demonstrate that <coref min="region" id="C7">the distal region of <coref ref="C1" min="enhancer" type="IDENT" id="C8">the human immunodeficiency virus-1 (HIV-1) enhancer</coref></coref>, <coref ref="C7" type="RELAT" id="C9">which</coref> contains DNA-binding sites for <coref ref="C4" type="IDENT" id="C10">LEF-1</coref> and Ets-1, also provides a functional context for activation by <coref ref="C10" type="IDENT" id="C11">LEF-1</coref>.</sentence>
+<sentence id="S4">First, we show that mutations in the LEF-1-binding site inhibit the activity of multimerized copies of <coref ref="C8" min="enhancer" type="IDENT" id="C12">the HIV-1 enhancer</coref> in Jurkat T cells, and that LEF-1/GAL4 can activate a GAL4-substituted HIV-1 enhancer 80- to 100-fold in vivo.</sentence>
+<sentence id="S5">Second, recombinant LEF-1 is shown to activate <coref min="transcription" id="C13">HIV-1 transcription</coref> on chromatin-assembled DNA in vitro.</sentence>
+<sentence id="S6">By using a nucleosome-assembly system derived from Drosophila embryos, we find that the packaging of DNA into chromatin in vitro strongly represses <coref ref="C13" min="transcription" type="IDENT" id="C14">HIV-1 transcription</coref> and that repression can be counteracted efficiently by preincubation of the DNA with <coref ref="C11" type="IDENT" id="C15">LEF-1</coref> (or LEF-1 and Ets-1) supplemented with fractions containing <coref min="protein" id="C16">the promoter-binding protein</coref>, <coref ref="C16" type="APPOS" id="C17">Sp1</coref>.</sentence>
+<sentence id="S7">Addition of <coref id="C18">TFE-3</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> binds to an E-box motif upstream of the LEF-1 and Ets-1 sites, further augments transcription in this system.</sentence>
+<sentence id="S8">Individually or collectively, none of the three enhancer-binding proteins (LEF-1, Ets-1, and TFE-3) could activate transcription in the absence of <coref ref="C16" type="IDENT" id="C20">Sp1</coref>.</sentence>
+<sentence id="S9"><coref min="mutant" id="C21">A truncation mutant of <coref ref="C15" type="IDENT" id="C22">LEF-1</coref> (HMG-88)</coref>, <coref ref="C21" type="RELAT" id="C23">which</coref> contains the HMG box but lacks the trans-activation domain, did not activate transcription from <coref ref="C3" min="dna" type="IDENT" id="C24">nucleosomal DNA</coref>, indicating that bending of DNA by <coref min="domain" id="C25">the HMG domain</coref> is not sufficient to activate transcription in vitro.</sentence>
+<sentence id="S10">We conclude that transcription activation by <coref ref="C22" type="IDENT" id="C26">LEF-1</coref> in vitro is <coref min="process" id="C27">a chromatin-dependent process</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> requires a functional trans-activation domain in addition to <coref ref="C25" min="domain" type="IDENT" id="C29">the HMG domain</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

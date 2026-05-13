@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9725220">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9725220</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcription of a minimal promoter from <coref min="gene" id="C1">the NF-IL6 gene</coref> is regulated by CREB/ATF and SP1 proteins in <coref min="cells" id="C2">U937 promonocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">NF-IL6</coref> is an important transcriptional regulator of genes induced in activated monocytes/macrophages, and <coref ref="C3" type="IDENT" id="C4">NF-IL6</coref> is <coref min="member" id="C5">the only CCAAT/enhancer-binding protein (C/EBP) family member</coref> <coref ref="C5" type="RELAT" id="C6">whose</coref> steady-state mRNA levels increase upon activation of monocytes (1).</sentence>
+<sentence id="S3">We show that increased transcription of <coref ref="C1" min="gene" type="IDENT" id="C7">the NF-IL6 gene</coref> is responsible, at least in part, for induction of NF-IL6 mRNA following activation of <coref ref="C2" min="cells" type="IDENT" id="C8">U937 promonocytic cells</coref>.</sentence>
+<sentence id="S4">We have identified <coref min="region" id="C9"><coref min="region" id="C10">a 104-bp minimal promoter region of <coref ref="C7" min="gene" type="IDENT" id="C11">the NF-IL6 gene</coref></coref> <coref ref="C10" type="RELAT" id="C12">that</coref> is sufficient for basal and activation-dependent induction of transcription in <coref ref="C8" min="cells" type="IDENT" id="C13">U937 cells</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C9" min="region" type="IDENT" id="C14">This region</coref> contains binding sites for the cAMP response element-binding protein/activation transcription factor (CREB/ATF) and Sp1 families of transcription factors.</sentence>
+<sentence id="S6">Each site is functionally important and contributes independently to transcription of <coref ref="C11" min="gene" type="IDENT" id="C15">the NF-IL6 gene</coref> in <coref ref="C13" min="cells" type="IDENT" id="C16">U937 cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

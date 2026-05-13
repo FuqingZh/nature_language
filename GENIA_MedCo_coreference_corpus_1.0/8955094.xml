@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8955094">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8955094</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mutation of <coref min="tyrosines" id="C11">tyrosines 492/493</coref> in <coref min="domain" id="C10">the kinase domain of <coref id="C1">ZAP-70</coref></coref> affects <coref min="pathways" id="C12">multiple T-cell receptor signaling pathways</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">The protein-tyrosine kinase ZAP-70</coref> is implicated, together with <coref id="C18">the Src kinase p56(lck)</coref>, in controlling the early steps of the T-cell antigen receptor (TCR) signaling cascade.</sentence>
+<sentence id="S3">To help elucidate further <coref id="C3">the mechanism</coref> by <coref ref="C3" type="RELAT" id="C4">which</coref> <coref ref="C2" type="IDENT" id="C5">ZAP-70</coref> regulates these initial events, we used a dominant-negative mutant approach.</sentence>
+<sentence id="S4">We overexpressed in the Jurkat T-cell line <coref ref="C5" type="IDENT" id="C6">ZAP-70</coref> mutated on <coref ref="C11" type="IDENT" id="C7">Tyr-492 and Tyr-493</coref> in the putative regulatory loop of <coref ref="C10" min="domain" type="IDENT" id="C8"><coref ref="C6" type="PRON" id="C9">its</coref> kinase domain</coref>.</sentence>
+<sentence id="S5"><coref id="C16">This mutant</coref> inhibited <coref id="C26">TCR-</coref>induced activation of <coref id="C14">nuclear factor of activated T cells</coref> by interfering with both intracellular calcium increase and Ras-regulated activation of extracellular signal-regulated kinases.</sentence>
+<sentence id="S6">Moreover, <coref ref="C26" type="IDENT" id="C27">TCR-</coref>induced phosphorylation of pp36-38, thought to play a role upstream of <coref ref="C12" type="IDENT" id="C13">these pathways</coref>, was found to be reduced.</sentence>
+<sentence id="S7">In contrast, overexpression of wild-type ZAP-70 induced constitutive activation of <coref ref="C14" type="IDENT" id="C15">nuclear factor of activated T cells</coref>.</sentence>
+<sentence id="S8"><coref ref="C16" min="mutant" type="IDENT" id="C17">The ZAP-70 mutant studied here</coref> could be phosphorylated on tyrosine when associated to the TCR zeta chain and was able to bind <coref ref="C18" type="IDENT" id="C19">p56(lck)</coref>.</sentence>
+<sentence id="S9">This result demonstrates that <coref ref="C7" type="IDENT" id="C20">Tyr-492 and Tyr-493</coref> are not responsible for the Src homology domain 2-mediated association of <coref ref="C19" type="IDENT" id="C21">p56(lck)</coref> with <coref ref="C6" type="IDENT" id="C22">ZAP-70</coref>.</sentence>
+<sentence id="S10">Our data are most consistent with <coref id="C23">a model</coref> in <coref ref="C23" type="RELAT" id="C24">which</coref> recruitment to <coref ref="C27" type="IDENT" id="C25">the TCR</coref> allows ZAP-70 autophosphorylation and binding to <coref ref="C21" type="IDENT" id="C28">p56(lck)</coref>, <coref ref="C28" type="RELAT" id="C29">which</coref> in turn phosphorylates <coref ref="C20" type="IDENT" id="C30">Tyr-492 and/or Tyr-493</coref> with consequent up-regulation of the ZAP-70 kinase activity.</sentence>
+<sentence id="S11"><coref ref="C22" type="IDENT" id="C31">ZAP-70</coref> will then be able to effectively control phosphorylation of <coref ref="C31" type="PRON" id="C32">its</coref> substrates and lead to gene activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

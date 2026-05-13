@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10225979">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10225979</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive activation of an epithelial signal transducer and activator of transcription (STAT) pathway in asthma.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cytokine effects on immunity and inflammation often depend on the transcription factors termed signal transducers and activators of transcription (STATs), so STAT signaling pathways are candidates for influencing <coref min="disease" id="C1">inflammatory disease</coref>.</sentence>
+<sentence id="S3">We reasoned that selective IFN responsiveness of <coref min="member" id="C2">the first STAT family member (Stat1)</coref> and Stat1-dependent immune-response genes such as intercellular adhesion molecule-1 (ICAM-1), IFN regulatory factor-1 (IRF-1), and Stat1 itself in airway epithelial cells provides a basis for detecting cytokine signaling abnormalities in inflammatory airway disease.</sentence>
+<sentence id="S4">On the basis of nuclear localization and phosphorylation, we found that epithelial Stat1 (but not other control transcription factors) was invariably activated in asthmatic compared with normal control or chronic bronchitis subjects.</sentence>
+<sentence id="S5">Furthermore, epithelial levels of activated Stat1 correlated with levels of expression for epithelial ICAM-1, IRF-1, and <coref ref="C2" type="IDENT" id="C3">Stat1</coref>, and in turn, ICAM-1 levels correlated with T-cell accumulation in tissue.</sentence>
+<sentence id="S6">However, only low levels of IFN-gamma or IFN-gamma-producing cells were detected in airway tissue in all subjects.</sentence>
+<sentence id="S7"><coref id="C4">The results</coref> therefore provide initial evidence linking abnormal behavior of STAT pathways for cytokine signaling to the development of <coref ref="C1" min="disease" type="IDENT" id="C5">an inflammatory disease</coref>.</sentence>
+<sentence id="S8">In that context, <coref ref="C4" type="IDENT" id="C6">the results</coref> also change the current scheme for asthma pathogenesis to <coref id="C7">one</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> must include a localized gain in transcriptional signal ordinarily used for a T helper 1-type cytokine (IFN-gamma) in combination with allergy-driven overproduction of T helper 2-type cytokines.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

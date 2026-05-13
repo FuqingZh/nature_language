@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10080875">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10080875</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of NF-kappaB p50/p65 heterodimer in activation of <coref min="gene" id="C1">the human pro-interleukin-1beta gene</coref> at two subregions of the upstream enhancer element.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A region between-3134 and -2729 bp upstream from the transcription site of <coref ref="C1" min="gene" type="IDENT" id="C2">the human pro-interleukin 1beta (proIL-1beta) gene</coref> was identified as an LPS-responsive enhancer element.</sentence>
+<sentence id="S3">In this study, the influence of the sequences located between -3134 and -2987 on the transcriptional activity of <coref ref="C2" min="gene" type="IDENT" id="C3">the proIL-1beta gene</coref> in LPS-stimulated Raw 264.7 cells was examined in detail.</sentence>
+<sentence id="S4">The results obtained by <coref min="transfection" id="C4">transient transfection of fos -CAT constructs</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> contained serial 5'-deletion mutations showed that <coref min="region" id="C6">the region between <coref id="C7">-3134 and -3059</coref></coref> appears to be required for the induction of transcription by LPS.</sentence>
+<sentence id="S5">Gel shift assay studies with synthetic oligonucleotides corresponding to partial sequences of <coref ref="C6" min="region" type="IDENT" id="C8">the latter region</coref> and nuclear extracts from stimulated cells revealed specific protein binding sites between -3110 and -3090 and between -3079 and -3059.</sentence>
+<sentence id="S6">These specific bindings were time and LPS dose dependent.</sentence>
+<sentence id="S7">The results of supershift analysis using specific antibodies against transcription factors suggested that both binding complexes contained the NF-kappaB components p50 and p65, and did not contain other NF-kappaB proteins (p52, c-Rel, Rel B), AP-1 proteins (c-Fos, C-Jun), CREB or C/EBPbeta (NF-IL6).</sentence>
+<sentence id="S8">Mutation of either of the putative NF-kappaB-binding sites in the enhancer element decreased the LPS-stimulated transcriptional activity.</sentence>
+<sentence id="S9">These data indicated that <coref min="sites" id="C9">two NF-kappaB-binding sites</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> are located between <coref ref="C7" type="IDENT" id="C11">-3134 and -3059</coref>, are critical for the activation of proIL-1beta gene transcription.</sentence>
+<sentence id="S10">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

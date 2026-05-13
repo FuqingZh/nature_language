@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1493370">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1493370</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Surrogate <coref id="C2">thyroglobulin</coref> receptors</coref> and T cell proliferation in Hashimoto's thyroiditis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Immunoglobulin molecules on the surface of a B lymphocyte are <coref min="recpetors" id="C3">the endogenous "receptors"</coref> to <coref ref="C3" type="RELAT" id="C4">which</coref> specific antigens bind.</sentence>
+<sentence id="S3">Studies in mice have shown that a monoclonal antibody, conjugated with palmitate to provide a lipid tail, can be inserted into the cell membrane to provide a "surrogate" antigen receptor.</sentence>
+<sentence id="S4">We have investigated whether a palmitate conjugate of a human monoclonal antibody specific for <coref ref="C2" type="IDENT" id="C5">thyroglobulin (TG)</coref> could function as <coref ref="C1" min="receptor" type="OTHER" id="C6">a surrogate <coref ref="C5" type="IDENT" id="C7">TG</coref> receptor</coref> on blood mononuclear cells separated into fractions enriched for <coref id="C8">T cells</coref> or depleted of <coref ref="C8" type="IDENT" id="C9">T cells</coref> (<coref id="C10">non-T cells</coref>).</sentence>
+<sentence id="S5">Using flow cytometry, we detected <coref ref="C6" min="receptors" type="OTHER" id="C11">surrogate <coref ref="C7" type="IDENT" id="C12">TG</coref> receptors</coref> on <coref ref="C10" type="IDENT" id="C13">non-T (but not on T) cells</coref> from 11 of 11 individuals studied (<coref min="patients" id="C14">5 Hashimoto patients</coref> and <coref min="donors" id="C15">6 control donors</coref>).</sentence>
+<sentence id="S6">In contrast, endogenous <coref ref="C12" type="IDENT" id="C16">TG</coref> receptors could only be detected on <coref ref="C13" type="IDENT" id="C17">non-T cells</coref> from 1 of <coref ref="C14" min="patients" type="OTHER" id="C18">3 Hashimoto patients</coref> and from 0 of <coref ref="C15" min="donors" type="OTHER" id="C19">4 control donors</coref>.</sentence>
+<sentence id="S7">Because of the efficient binding of <coref ref="C16" type="IDENT" id="C20">TG</coref> by <coref ref="C11" min="receptors" type="IDENT" id="C21">surrogate receptors</coref> on <coref ref="C17" type="IDENT" id="C22">non-T cells</coref>, we assessed the ability of <coref ref="C22" min="cells" type="IDENT" id="C23">such cells</coref> to present <coref ref="C20" type="IDENT" id="C24">TG</coref> to <coref ref="C9" type="IDENT" id="C25">T cells</coref>.</sentence>
+<sentence id="S8">Proliferation in response to <coref ref="C24" type="IDENT" id="C26">TG</coref> was observed in <coref ref="C25" type="OTHER" id="C27">T cells from only 1 of <coref ref="C18" min="patients" type="OTHER" id="C28">5 Hashimoto patients</coref></coref>.</sentence>
+<sentence id="S9"><coref min="frequency" id="C29">This low frequency of response</coref> was no different from <coref ref="C29" type="RELAT" id="C30">that</coref> previously detected using cultures of <coref ref="C25" type="IDENT" id="C31">T cells</coref> and autologous dendritic cells.</sentence>
+<sentence id="S10">Therefore, the successful generation of <coref ref="C21" min="receptors" type="IDENT" id="C32">surrogate receptors</coref> on <coref ref="C22" type="IDENT" id="C33">non-T cells</coref> is not associated with more efficient <coref ref="C26" type="IDENT" id="C34">TG</coref> presentation of <coref ref="C31" type="IDENT" id="C35">T cells</coref>.</sentence>
+<sentence id="S11">Furthermore, the significance of the present study is that <coref ref="C35" type="IDENT" id="C36">the T cells</coref>, not the antigen-presenting cells, are likely to be the limiting element in the <coref ref="C36" type="IDENT" id="C37">T cell</coref> proliferative response to <coref ref="C34" type="IDENT" id="C38">TG</coref> and other thyroid autoantigens.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

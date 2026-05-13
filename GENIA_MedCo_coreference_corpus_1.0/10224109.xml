@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10224109">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10224109</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Immunosuppressant PG490 (triptolide)</coref> inhibits T-cell interleukin-2 expression at the level of purine-box/nuclear factor of activated T-cells and <coref min="activation" id="C2">NF-kappaB transcriptional activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">PG490 (triptolide)</coref> is a diterpene triepoxide with potent immunosuppressive and antiinflammatory properties.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">PG490</coref> inhibits interleukin(IL)-2 expression by normal human peripheral blood lymphocytes stimulated with <coref id="C5">phorbol 12-myristate 13-acetate (PMA)</coref> and antibody to CD3 (IC50 of 10 ng/ml), and with <coref ref="C5" type="IDENT" id="C6">PMA</coref> and ionomycin (Iono, IC50 of 40 ng/ml).</sentence>
+<sentence id="S4">In Jurkat T-cells, <coref ref="C4" type="IDENT" id="C7">PG490</coref> inhibits PMA/Iono-stimulated IL-2 transcription.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C8">PG490</coref> inhibits the induction of DNA binding activity at the purine-box/antigen receptor response element (ARRE)/nuclear factor of activated T-cells (NF-AT) target sequence but not at the NF-kappaB site.</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C9">PG490</coref> can completely inhibit transcriptional activation at the purine-box/ARRE/NF-AT and NF-kappaB target DNA sequences triggered by all stimuli examined (PMA, PMA/Iono, tumor necrosis factor-alpha).</sentence>
+<sentence id="S7"><coref ref="C9" type="IDENT" id="C10">PG490</coref> also inhibits PMA-stimulated activation of <coref min="transcription factor" id="C11">a chimeric transcription factor</coref> in <coref ref="C11" type="RELAT" id="C12">which</coref> the C-terminal TA1 transactivation domain of NF-kappaB p65 is fused to the DNA binding domain of GAL4.</sentence>
+<sentence id="S8">In 16HBE human bronchial epithelial cells, <coref min="expression" id="C13">IL-8 expression</coref> is regulated predominantly by <coref id="C14">NF-kappaB</coref>, and <coref ref="C10" type="IDENT" id="C15">PG490</coref> but not cyclosporin A can completely inhibit <coref ref="C13" min="expression" type="IDENT" id="C16">expression of IL-8</coref>.</sentence>
+<sentence id="S9">The mechanism of PG490 inhibition of cytokine gene expression differs from cyclosporin A and involves nuclear inhibition of <coref ref="C2" min="activation" type="IDENT" id="C17">transcriptional activation of <coref ref="C14" type="IDENT" id="C18">NF-kappaB</coref></coref> and the purine-box regulator operating at the ARRE/NF-AT site at a step after specific DNA binding.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

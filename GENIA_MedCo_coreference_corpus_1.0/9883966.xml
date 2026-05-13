@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9883966">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9883966</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of the pro-myelocytic leukaemia gene by <coref min="interferons" id="C1">type I and type II interferons</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The physiological role of the pro-myelocytic leukaemia (PML) gene product is poorly defined.</sentence>
+<sentence id="S3">Among other functions, PML is involved in haematopoietic differentiation and in control of cell growth and tumorigenesis.</sentence>
+<sentence id="S4">We investigated the regulation of <coref min="expression" id="C2">human PML expression by <coref ref="C1" type="IDENT" id="C3">interferons (IFNs)</coref> and <coref id="C4">IL-1</coref></coref> in various human haematopoietic lines (U937, THP1, HL60, NB4), in human diploid fibroblasts and in human peripheral blood leukocytes.</sentence>
+<sentence id="S5">Cytokine-induced modulation of <coref ref="C2" min="expression" type="IDENT" id="C5">PML expression</coref> was assessed by Northern blot analyses, flow cytometry studies and <coref min="immunolabelling" id="C6">in situ immunolabelling</coref>.</sentence>
+<sentence id="S6">Our data show that <coref ref="C3" type="IDENT" id="C7">IFNs</coref> and <coref ref="C4" type="IDENT" id="C8">IL-1</coref> upregulate PML transcript and <coref min="expression" id="C9">protein expression</coref> in a time and dose-dependent manner.</sentence>
+<sentence id="S7"><coref ref="C6" min="immunolabelling" type="IDENT" id="C10">In situ immunolabelling</coref> revealed that upregulation of <coref ref="C9" min="expression" type="IDENT" id="C11">protein expression</coref> by IFN-alpha is a consequence of a marked increase in both the number and the intensity of the staining of so-called PML nuclear bodies.</sentence>
+<sentence id="S8">Our data suggest that stimulation of <coref ref="C2" min="expression" type="IDENT" id="C12">PML expression by <coref ref="C7" type="IDENT" id="C13">interferons</coref> and <coref ref="C8" type="IDENT" id="C14">IL-1</coref></coref> may account for upregulation of PML proteins observed in inflammatory tissues and in proliferative states.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10209036">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10209036</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">SHP2-interacting transmembrane adaptor protein (SIT)</coref>, <coref ref="C1" min="dimer" type="APPOS" id="C2">a novel disulfide-linked dimer regulating <coref min="activation" id="C3">human T cell activation</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">T lymphocytes express <coref min="proteins" id="C4"><coref min="proteins" id="C5">several low molecular weight transmembrane adaptor proteins</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> recruit src homology (SH)2 domain-containing intracellular molecules to the cell membrane via tyrosine-based signaling motifs</coref>.</sentence>
+<sentence id="S3">We describe here <coref ref="C1" min="molecule" type="IDENT" id="C7">a novel molecule of <coref ref="C4" min="group" type="IDENT" id="C8">this group</coref></coref> termed <coref ref="C7" type="IDENT" id="C9">SIT (SHP2 interacting transmembrane adaptor protein)</coref>.</sentence>
+<sentence id="S4"><coref ref="C9" type="IDENT" id="C10">SIT</coref> is <coref min="glycoprotein" id="C11">a disulfide-linked homodimeric glycoprotein</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> is expressed in lymphocytes.</sentence>
+<sentence id="S5">After tyrosine phosphorylation by src and possibly syk protein tyrosine kinases <coref ref="C10" type="IDENT" id="C13">SIT</coref> recruits <coref id="C14">the SH2 domain-containing tyrosine phosphatase SHP2</coref> via an immunoreceptor tyrosine-based inhibition motif.</sentence>
+<sentence id="S6">Overexpression of <coref ref="C13" type="IDENT" id="C15">SIT</coref> in Jurkat cells downmodulates T cell receptor- and phytohemagglutinin-mediated activation of the nuclear factor of activated T cells (NF-AT) by interfering with <coref min="processes" id="C16">signaling processes</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> are probably located upstream of activation of phospholipase C.</sentence>
+<sentence id="S7">However, binding of <coref ref="C14" type="IDENT" id="C18">SHP2</coref> to <coref ref="C15" type="IDENT" id="C19">SIT</coref> is not required for inhibition of NF-AT induction, suggesting that <coref ref="C19" type="IDENT" id="C20">SIT</coref> not only regulates NF-AT activity but also controls NF-AT unrelated pathways of <coref ref="C3" min="activation" type="IDENT" id="C21">T cell activation</coref> involving <coref ref="C18" type="IDENT" id="C22">SHP2</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

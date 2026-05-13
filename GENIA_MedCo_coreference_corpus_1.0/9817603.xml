@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9817603">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9817603</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional regulation of <coref min="gene" id="C1">the beta-casein gene</coref> by cytokines: cross-talk between <coref id="C2">STAT5</coref> and other signaling molecules.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="promoter" id="C3">The beta-casein promoter</coref> has been widely used to monitor the activation of <coref ref="C2" type="IDENT" id="C4">STAT (signal transducer and activator of transcription)5</coref> since <coref ref="C4" type="IDENT" id="C5">STAT5</coref> was originally found as a mediator of <coref min="expression" id="C6">PRL-inducible beta-casein expression</coref>.</sentence>
+<sentence id="S3">However, not only is <coref ref="C6" min="expression" type="IDENT" id="C7">expression of <coref ref="C1" min="gene" type="IDENT" id="C8">the beta-casein gene</coref></coref> regulated by <coref ref="C5" type="IDENT" id="C9">STAT5</coref> but <coref ref="C7" type="PRON" id="C10">it</coref> is also affected by other molecules such as glucocorticoid and <coref id="C11">Ras</coref>.</sentence>
+<sentence id="S4">In this report, we describe the transcriptional regulation of <coref ref="C8" min="gene" type="IDENT" id="C12">the beta-casein gene</coref> by cytokines in <coref id="C13">T cells</coref>.</sentence>
+<sentence id="S5">We have found that <coref ref="C12" min="gene" type="IDENT" id="C14">the beta-casein gene</coref> is expressed in <coref min="cell line" id="C15">a cytotoxic T cell line</coref>, <coref ref="C15" type="APPOS" id="C16">CTLL-2</coref>, in response to interleukin-2 (IL-2), <coref ref="C15" type="RELAT" id="C17">which</coref> activates <coref ref="C9" type="IDENT" id="C18">STAT5</coref>.</sentence>
+<sentence id="S6">While <coref id="C19">IL-4</coref> does not activate <coref ref="C18" type="IDENT" id="C20">STAT5</coref>, <coref ref="C19" type="PRON" id="C21">it</coref> induces expression of STAT5-regulated genes in <coref ref="C15" type="IDENT" id="C22">CTLL-2</coref>, i.e. <coref ref="C14" type="IDENT" id="C23">beta-casein</coref>, <coref min="protein" id="C24">a cytokine-inducible SH2-containing protein (CIS)</coref>, and <coref id="C25">oncostatin M (OSM)</coref>, suggesting that STAT6 activated by <coref ref="C19" type="IDENT" id="C26">IL-4</coref> substitutes for the function of <coref ref="C20" type="IDENT" id="C27">STAT5</coref> in <coref ref="C13" type="IDENT" id="C28">T cells</coref>.</sentence>
+<sentence id="S7"><coref min="expression" id="C29">IL-2-induced beta-casein expression</coref> was enhanced by <coref id="C30">dexamethasone</coref>, and this synergistic effect of <coref ref="C30" type="IDENT" id="C31">Dexamethasone</coref> requires <coref min="sequence" id="C32">the sequence between -155 and -193 in <coref ref="C3" min="promoter" type="IDENT" id="C33">the beta-casein promoter</coref></coref>.</sentence>
+<sentence id="S8">Coincidentally, a deletion of <coref ref="C32" min="region" type="IDENT" id="C34">this region</coref> enhanced <coref ref="C29" min="expression" type="IDENT" id="C35">the IL-2-induced expression of <coref ref="C23" type="IDENT" id="C36">beta-casein</coref></coref>.</sentence>
+<sentence id="S9">Expression of <coref min="form" id="C37">an active form of <coref ref="C11" type="IDENT" id="C38">Ras</coref></coref>, <coref ref="C37" type="APPOS" id="C39">Ras(G12V)</coref>, suppressed the IL-2-induced beta-casein and OSM gene expression, and the negative effect of <coref ref="C38" type="IDENT" id="C40">Ras</coref> is mediated by the region between -105 and -193 in <coref ref="C33" min="promoter" type="IDENT" id="C41">the beta-casein promoter</coref>.</sentence>
+<sentence id="S10">In apparent contradiction, expression of <coref min="form" id="C42">a dominant negative form of <coref ref="C40" type="IDENT" id="C43">Ras</coref></coref>, <coref ref="C42" type="APPOS" id="C44">RasN17</coref>, also inhibited IL-2-induced activation of the promoter containing the minimal beta-casein STAT5 element as well as the promoters of <coref ref="C24" type="IDENT" id="C45">CIS</coref> and <coref ref="C25" type="IDENT" id="C46">OSM</coref>.</sentence>
+<sentence id="S11">In addition, <coref ref="C37" type="IDENT" id="C47">Ras(G12V)</coref> complemented signaling by an erythropoietin receptor mutant defective in Ras activation and augmented the activation of <coref ref="C41" min="promoter" type="IDENT" id="C48">the beta-casein promoter</coref> by the mutant erythropoietin receptor signaling, suggesting a possible role of <coref ref="C43" type="IDENT" id="C49">Ras</coref> in Stat5-mediated gene expression.</sentence>
+<sentence id="S12">These results collectively reveal a complex interaction of <coref ref="C27" type="IDENT" id="C50">STAT5</coref> with other signaling pathways and illustrate that regulation of gene expression requires integration of opposing signals.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

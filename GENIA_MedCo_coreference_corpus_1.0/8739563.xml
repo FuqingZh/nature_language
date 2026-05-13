@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8739563">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8739563</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of tyrosine phosphorylation in <coref min="induction" id="C1">endothelial adhesion molecule induction</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="induction" type="IDENT" id="C2">Induction of endothelial adhesion molecules</coref> by <coref id="C3">the cytokine tumor necrosis factor-alpha (TNF)</coref> can occur independently of protein kinase C and <coref min="activation" id="C7">activation of <coref id="C4">a protein tyrosine kinase (PTK)</coref></coref> has recently been implicated in the upregulation of vascular cell adhesion molecule 1 (VCAM-1) by interleukin-4 (IL-4) on endothelial cells.</sentence>
+<sentence id="S3">We demonstrate that the PTK inhibitors herbimycin A or genistein suppress induction of endothelial VCAM-1 and E-selectin, as well as subsequent monocytic cell adhesion to endothelial cells stimulated by <coref ref="C3" type="IDENT" id="C6">TNF</coref>.</sentence>
+<sentence id="S4">Inhibition studies indicate that specific tyrosine phosphorylation following <coref ref="C7" min="activation" type="IDENT" id="C8">PTK activation</coref> is involved in the mobilization of <coref id="C9">the transcription factor</coref>, <coref ref="C9" type="APPOS" id="C10">nuclear factor kappa B</coref>, and VCAM-1 mRNA expression.</sentence>
+<sentence id="S5">This may have implications for <coref min="conditions" id="C11">pathophysiological conditions</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> involve the upregulation of these molecules (e.g. inflammation and atherosclerosis).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

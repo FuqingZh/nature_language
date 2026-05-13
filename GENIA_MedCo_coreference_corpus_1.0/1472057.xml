@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1472057">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1472057</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="mutations" id="C1">Mutations in <coref min="gene" id="C2">the <coref id="C3">Pit-1</coref> gene</coref></coref> in <coref min="children" id="C4">children with <coref id="C5">combined pituitary hormone deficiency</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C6">Pit-1</coref> is <coref min="transcription factor" id="C7">a pituitary-specific transcription factor</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> binds to and transactivates promoters of growth hormone and prolactin genes.</sentence>
+<sentence id="S3">In <coref ref="C4" min="children" type="OTHER" id="C9">three unrelated Japanese children with <coref ref="C5" type="IDENT" id="C10">combined pituitary hormone deficiency</coref></coref>, we identified <coref ref="C1" min="mutatations" type="IDENT" id="C11">three point mutations in <coref ref="C2" min="gene" type="IDENT" id="C12">the <coref ref="C6" type="IDENT" id="C13">Pit-1</coref> gene</coref></coref>, <coref ref="C9" type="APPOS" id="C14">Pro24Leu, Arg143Gln, and Arg271Trp</coref>, located on the major transactivation region, POU-specific domain, and POU-homeodomain, respectively.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

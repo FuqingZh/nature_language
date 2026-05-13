@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1702384">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1702384</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The actions of <coref id="C1">cyclosporin A and FK506</coref> suggest a novel step in the activation of <coref id="C2">T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Cyclosporin A and FK506</coref> are <coref id="C4">immunosuppressive compounds</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> have similar inhibitory effects on the expression of several lymphokines produced by <coref ref="C2" min="lymphocytes" type="IDENT" id="C6">T lymphocytes</coref>.</sentence>
+<sentence id="S3">Despite their similar effects <coref ref="C3" type="IDENT" id="C7">the drugs</coref> bind to <coref id="C8">two different cytosolic protein</coref>, <coref ref="C8" type="APPOS" id="C9">cyclophilin and FKBP</coref> respectively, <coref ref="C8" type="RELAT" id="C10">which</coref> raises <coref id="C11">the possibility</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> <coref ref="C9" type="PRON" id="C13">they</coref> have different modes of action.</sentence>
+<sentence id="S4">Using <coref id="C14">constructs</coref> in <coref ref="C14" type="RELAT" id="C15">which</coref> mRNA production controlled by a specific transcription factor could be readily measured we found that <coref ref="C3" type="IDENT" id="C16">both cyclosporin A and FK506</coref> completely inhibited transcription activated by NF-AT, NFIL2 A, NFIL2 B and partially inhibited transcription activated by NF kappa B.</sentence>
+<sentence id="S5"><coref ref="C16" type="IDENT" id="C17">Cyclosporin A and FK506</coref> inhibited only <coref id="C18">transcriptional activation</coref> <coref ref="C18" type="IDENT" id="C19">that</coref> was dependent on Ca2+ mobilization.</sentence>
+<sentence id="S6">However, <coref ref="C17" type="IDENT" id="C20">cyclosporin A and FK506</coref> did not inhibit Ca2+ mobilization dependent expression of c-fos mRNA indicating that only a subset of signalling pathways regulated by Ca2+ is sensitive to <coref ref="C20" type="IDENT" id="C21">these drugs</coref>.</sentence>
+<sentence id="S7">Furthermore, we did not observe <coref id="C22">any qualitative differences between the effect of <coref ref="C20" type="IDENT" id="C23">cyclosporin A and FK506</coref> on six different transcription factors</coref> <coref ref="C22" type="RELAT" id="C24">which</coref> suggests that <coref ref="C21" type="IDENT" id="C25">these drugs</coref> may interfere with <coref id="C26">the activity of a novel Ca2+ dependent step</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> regulates several transcription factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

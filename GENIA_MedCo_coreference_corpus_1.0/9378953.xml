@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9378953">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9378953</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nuclear localization of <coref id="C1">RelB</coref> is associated with effective antigen-presenting cell function.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Dendritic cells (DC) are <coref min="apcs" id="C2">potent APCs</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> enter resting tissues as precursors and, after Ag exposure, differentiate and migrate to draining lymph nodes.</sentence>
+<sentence id="S3">The phenotype of RelB knockout mice implicates <coref ref="C1" min="member" type="IDENT" id="C4">this member of the NF kappa B/Rel family</coref> in <coref min="differentiation" id="C5">DC differentiation</coref>.</sentence>
+<sentence id="S4">To further elucidate the role of <coref ref="C4" type="IDENT" id="C6">RelB</coref> in <coref ref="C5" min="differentiation" type="IDENT" id="C7">DC differentiation</coref>, mRNA, intracellular protein expression, and DNA binding activity of <coref ref="C6" type="IDENT" id="C8">RelB</coref> were examined in immature and differentiated human DC, as well as other PB mononuclear cell populations.</sentence>
+<sentence id="S5">RelB protein and mRNA were detected constitutively in lymphocytes and in activated monocytes, differentiated DC, and monocyte-derived DC.</sentence>
+<sentence id="S6">Immunohistochemical staining demonstrated <coref ref="C8" type="IDENT" id="C9">RelB</coref> within the differentiated lymph node interdigitating DC and follicular DC, but not undifferentiated DC in normal skin.</sentence>
+<sentence id="S7">Active nuclear RelB was detected by supershift assay only in differentiated DC derived from either PB precursors or monocytes and in activated B cells.</sentence>
+<sentence id="S8">These RelB+ APC were potent stimulators of the MLR.</sentence>
+<sentence id="S9">The data indicate that RelB expression is regulated both transcriptionally and post-translationally in myeloid cells.</sentence>
+<sentence id="S10">Within the nucleus, <coref ref="C9" type="IDENT" id="C10">RelB</coref> may specifically transactivate <coref id="C11">genes</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> are critical for APC function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

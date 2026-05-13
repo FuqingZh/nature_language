@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7897230">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7897230</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differences in <coref id="C1">binding of <coref id="C2">glucocorticoid receptor</coref> to DNA</coref> in steroid-resistant asthma.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although <coref id="C3">glucocorticosteroids</coref> are a very effective treatment for asthma and other chronic inflammatory diseases, a small proportion of patients are resistant to <coref ref="C3" type="PRON" id="C4">their</coref> therapeutic effects.</sentence>
+<sentence id="S3">The molecular mechanism for <coref id="C5">this steroid resistance</coref> is unclear.</sentence>
+<sentence id="S4"><coref ref="C5" min="resistance" type="IDENT" id="C6">Steroid resistance</coref> cannot be explained by pharmacokinetic mechanisms, by a defect in the binding of steroids to <coref ref="C2" min="receptor" type="IDENT" id="C7">glucocorticoid receptors</coref>, nor by defective nuclear translocation of <coref ref="C7" min="receptor" type="IDENT" id="C8">this receptor</coref>, thereby suggesting that the molecular abnormality lies distal to nuclear translocation.</sentence>
+<sentence id="S5">We examined the ability of <coref id="C9">nuclear translocated glucocorticoid receptors</coref> to bind to <coref ref="C9" type="PRON" id="C10">their</coref> DNA binding sites (GRE) using electrophoretic mobility shift assays in <coref id="C11">PBMC</coref> from <coref id="C12">patients with steroid-sensitive and steroid-resistant asthma</coref>.</sentence>
+<sentence id="S6"><coref ref="C1" min="binding" type="IDENT" id="C13">The binding of <coref ref="C7" min="receptor" type="IDENT" id="C14">the glucocorticoid receptor</coref> to DNA</coref> in <coref ref="C12" min="patients" type="IDENT" id="C15">these patients</coref> was also studied using Scatchard analysis.</sentence>
+<sentence id="S7">Dexamethasone induced a significant rapid and sustained twofold increase in GRE binding in <coref ref="C11" type="IDENT" id="C16">PBMCs</coref> from steroid-sensitive asthmatic patients and nonasthmatic individuals, but this was markedly reduced in <coref min="patients" id="C17">steroid-resistant asthmatic patients</coref>.</sentence>
+<sentence id="S8">Scatchard analysis of glucocorticoid receptor-GRE binding showed no change in binding affinity but did show a reduced number of <coref id="C18">receptors available for DNA binding</coref> in <coref ref="C17" min="patients" type="IDENT" id="C19">the steroid-resistant patients</coref>.</sentence>
+<sentence id="S9">These results suggest that the ability of the <coref ref="C14" min="receptor" type="IDENT" id="C20">glucocorticoid receptor</coref> to bind to GRE is impaired in <coref ref="C19" min="patients" type="IDENT" id="C21">steroid-resistant patients</coref> because of a reduced number of <coref ref="C18" min="receptors" type="IDENT" id="C22">receptors available for binding to DNA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8919644">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8919644</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of [Ca2+]i rise activated by doxepin-sensitive <coref id="C15">H1-</coref>histamine receptors in <coref id="C3">Jurkat cells</coref>, <coref ref="C3" min="t lymphocytes" type="APPOS" id="C6">cloned human T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To clarify the presence of <coref id="C1">histamine receptor</coref> and <coref ref="C1" type="PRON" id="C2">its</coref> transmembrane mechanism in human T lymphocytes, we investigated the effects of agonists or antagonists of histamine receptor subtypes and bacterial toxins on intracellular concentration of Ca2+ [Ca2+]i), [3H]pyrilamine binding and c-fos mRNA expression in <coref ref="C3" type="IDENT" id="C4">Jurkat cells</coref>, <coref ref="C4" min="t lymphocytes" type="APPOS" id="C5">cloned human T lymphocytes</coref>.</sentence>
+<sentence id="S3"><coref ref="C15" type="IDENT" id="C17">H1-</coref>agonists (histamine and 2-methylhistamine) caused a transient rise of [Ca2+], and <coref ref="C17" type="IDENT" id="C16">H1-</coref>antagonists (pyrilamine and doxepin) inhibited <coref id="C7">the <coref id="C10">histamine-</coref>induced [Ca2+]i rise</coref> more potently than the H2-antagonist (cimetidine) on the H3-antagonist (impromidine).</sentence>
+<sentence id="S4">Binding parameters of [3H]pyrilamine binding were Kd = 5.53 nM and Bmax = 2,647 sites/cell.</sentence>
+<sentence id="S5">Pretreatment with B.pertussis, V.cholera. or C.botulinum toxin did not influence <coref ref="C10" type="IDENT" id="C11"><coref ref="C7" type="IDENT" id="C8">histamine-</coref>induced [Ca2+]i rise</coref>.</sentence>
+<sentence id="S6">Western Blot analysis using antibodies against subunits of GTP-binding proteins indicated that Gq/G11 richly existed in <coref ref="C4" type="IDENT" id="C9">Jurkat cells</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" type="IDENT" id="C12">Histamine</coref> induced mRNA expression of an immediate early gene c-fos.</sentence>
+<sentence id="S8">Pretreatment with a protein kinase C activator, phorbol 12-myristate 13-acetate, caused almost complete inhibition of <coref ref="C12" type="IDENT" id="C13"><coref ref="C11" type="IDENT" id="C14">histamine-</coref>induced [Ca2+]i rise</coref>, but did not do so by activators of cAMP- and cGMP-dependent protein kinases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

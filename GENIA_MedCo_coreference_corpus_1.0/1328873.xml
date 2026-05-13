@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1328873">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1328873</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="transcription factor" id="C1">a new tissue-specific transcription factor</coref> binding to the simian virus 40 enhancer TC-II (NF-kappa B) element.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have biochemically and functionally characterized <coref ref="C1" min="transcription factor" type="IDENT" id="C2">a new transcription factor</coref>, <coref ref="C2" type="APPOS" id="C3">NP-TCII</coref>, <coref ref="C2" type="RELAT" id="C4">which</coref> is present in nuclei from unstimulated T and B lymphocytes but is not found in nonhematopoietic cells.</sentence>
+<sentence id="S3"><coref ref="C2" min="factor" type="IDENT" id="C5">This factor</coref> has <coref min="specificity" id="C6">a DNA-binding specificity</coref> similar to <coref ref="C6" type="PRON" id="C7">that</coref> of NF-kappa B but is unrelated to this or other Rel proteins by functional and biochemical criteria.</sentence>
+<sentence id="S4"><coref ref="C5" type="PRON" id="C8">It</coref> can also be distinguished from other previously described lymphocyte-specific DNA-binding proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

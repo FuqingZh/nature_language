@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10224156">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10224156</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Transcription factors Sp1 and AP-2</coref> mediate induction of acid sphingomyelinase during monocytic differentiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cells from the human monocytic leukemia cell line THP-1 differentiate towards a macrophage-like phenotype when stimulated with phorbol 12-myristate -13- acetate (PMA), 1,25-dihydroxy-vitamin D3, and various other agents.</sentence>
+<sentence id="S3">We demonstrate here that the expression of the lysosomal enzyme acid sphingomyelinase (ASM; E.C.3.1.4.12) is induced during this process and is strongly elevated in differentiated THP-1 cells, as well as in differentiated human mononuclear phagocytes.</sentence>
+<sentence id="S4">Using Northern blotting, RNase protection assay, and nuclear run-on analyses, we show that the up-regulation of <coref min="expression" id="C2">ASM expression</coref> is regulated mainly at the level of transcription and that new protein synthesis is required for enhanced ASM activity.</sentence>
+<sentence id="S5">This cell-type specific induction by PMA treatment was further investigated with respect to transcriptional control.</sentence>
+<sentence id="S6">A series of 5' deletion derivatives of the upstream regulatory region were used in transient transfection assays to identify promoter elements required for basal and inducible gene expression.</sentence>
+<sentence id="S7">A PMA responsive element was localized to <coref min="region" id="C3">a region between -319 and -219 bp upstream of the initiation codon and co-transfections with transcription factor expression plasmids for <coref ref="C1" type="IDENT" id="C4">AP-2 and Sp1</coref> resulted in <coref min="activity" id="C5">augmented ASM promoter activity</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> was abolished when the binding sites for <coref ref="C4" min="factors" type="IDENT" id="C7">these two factors</coref> were deleted</coref>.</sentence>
+<sentence id="S8">Using electrophoretic mobility shift assays and supershift assays we demonstrate that <coref ref="C3" min="region" type="IDENT" id="C8">this region</coref> is specifically bound by <coref ref="C7" type="IDENT" id="C9">Sp1 and AP-2</coref>.</sentence>
+<sentence id="S9"><coref ref="C9" min="factors" type="IDENT" id="C10">These factors</coref> are present in nuclear extracts prepared from both induced and uninduced THP-1 cells.</sentence>
+<sentence id="S10">However, the intensity of the complex formed appeared to increase when nuclear extracts from PMA-treated cells were used.</sentence>
+<sentence id="S11">From these studies, we conclude that a concerted action of <coref ref="C10" type="IDENT" id="C11">the transcription factors AP-2 and Sp1</coref> is essential for the up -regulation of <coref ref="C2" min="expression" type="IDENT" id="C12">ASM expression</coref> during the process of macrophage differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10430922">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10430922</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Distinctive gene expression patterns in <coref min="cells" id="C1">human mammary epithelial cells</coref> and breast cancers.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">cDNA microarrays and a clustering algorithm were used to identify patterns of gene expression in <coref ref="C1" min="cells" type="IDENT" id="C2">human mammary epithelial cells</coref> growing in culture and in <coref min="tumors" id="C12">primary human breast tumors</coref>.</sentence>
+<sentence id="S3">Clusters of coexpressed genes identified through manipulations of <coref ref="C2" min="cells" type="IDENT" id="C4">mammary epithelial cells</coref> in vitro also showed consistent patterns of variation in expression among <coref min="samples" id="C7">breast tumor samples</coref>.</sentence>
+<sentence id="S4">By using immunohistochemistry with antibodies against proteins encoded by a particular gene in a cluster, the identity of the cell type within <coref min="specimen" id="C5">the tumor specimen</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> contributed the observed gene expression pattern could be determined.</sentence>
+<sentence id="S5">Clusters of genes with coherent expression patterns in cultured cells and in <coref ref="C7" min="samples" type="IDENT" id="C8">the breast tumors samples</coref> could be related to specific features of biological variation among <coref ref="C8" type="IDENT" id="C9">the samples</coref>.</sentence>
+<sentence id="S6">Two such clusters were found to have <coref id="C10">patterns</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> correlated with variation in cell proliferation rates and with activation of the IFN-regulated signal transduction pathway, respectively.</sentence>
+<sentence id="S7">Clusters of genes expressed by stromal cells and lymphocytes in <coref ref="C12" min="tumors" type="IDENT" id="C13">the breast tumors</coref> also were identified in this analysis.</sentence>
+<sentence id="S8">These results support the feasibility and usefulness of this systematic approach to studying variation in gene expression patterns in human cancers as a means to dissect and classify solid tumors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

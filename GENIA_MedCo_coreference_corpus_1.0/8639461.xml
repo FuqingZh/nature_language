@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8639461">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8639461</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Lymphoid cell resistance to <coref min="glucocorticoids" id="C1">glucocorticoids in HIV infection</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In <coref min="humans" id="C5">humans infected with the HIV-1 virus</coref> there may be a disproportionate severity of signs and symptoms of illness compared to the fraction of <coref min="cells" id="C18">CD4+ infected T-lymphoid cells</coref>.</sentence>
+<sentence id="S3">In part, this may be due to altered intercellular signalling systems and intracellular signal transduction.</sentence>
+<sentence id="S4"><coref ref="C1" type="OTHER" id="C4">Glucocorticoids</coref> are well known for <coref ref="C4" type="PRON" id="C3">their</coref> effects on the vitality and function of lymphoid cells.</sentence>
+<sentence id="S5"><coref ref="C5" min="patients" type="IDENT" id="C6">Patients with HIV infections</coref> often show elevated circulating levels of <coref id="C9">cortisol</coref>, suggesting some misfunction in <coref min="systems" id="C7">the regulatory systems</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> maintain the levels of <coref ref="C9" min="hormone" type="IDENT" id="C10">this critical hormone</coref>.</sentence>
+<sentence id="S6">At the cellular level, it is known that both acute HIV infection and <coref ref="C4" type="IDENT" id="C11">glucocorticoids</coref> can cause apoptotic cell death in thymic lymphocytes.</sentence>
+<sentence id="S7">However, <coref min="cells" id="C12">chronically HIV-infected cells</coref> appear to be resistant to glucocorticoid-evoked cell death.</sentence>
+<sentence id="S8"><coref id="C16">Glucocorticoid receptor-</coref>ligand binding studies on patients' cells have shown reduced affinity between the receptor binding sites and test steroids.</sentence>
+<sentence id="S9">In vitro, <coref ref="C12" min="cells" type="OTHER" id="C13">chronically HIV-infected cells of the lymphoid CEM line</coref> displayed resistance to glucocorticoid-induced apoptosis.</sentence>
+<sentence id="S10"><coref ref="C13" type="IDENT" id="C14">These cells</coref> showed reduced numbers of binding sites with little alteration in apparent affinity between ligand and receptor.</sentence>
+<sentence id="S11">Thus it appears that there may often be malfunction of the normal glucocorticoid response in HIV-infected cells probably due to altered interactions between <coref ref="C16" type="IDENT" id="C15">the glucocorticoid receptor</coref> and <coref ref="C15" type="PRON" id="C17">its</coref> hormone.</sentence>
+<sentence id="S12">Such alterations may have clinical consequences, including the possibility of a relatively longer life span of <coref ref="C18" type="IDENT" id="C19">infected CD4+ T-lymphocytes</coref>, as well as systemic effects of chronically elevated cortisol level.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

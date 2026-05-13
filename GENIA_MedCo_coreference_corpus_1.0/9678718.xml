@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9678718">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9678718</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="antagonist" id="C1">A novel retinoic acid receptor (RAR)-selective antagonist</coref> inhibits differentiation and apoptosis of <coref min="cells" id="C2">HL-60 cells</coref>: implications of RARalpha-mediated signals in <coref min="cells" id="C3">myeloid leukemic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Retinoic acid (RA)</coref> induces <coref ref="C2" min="cells" type="IDENT" id="C5">HL-60 cells</coref> to differentiate terminally into <coref min="granulocytes" id="C6">mature granulocytes</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> subsequently die by <coref id="C8">apoptosis</coref>.</sentence>
+<sentence id="S3">The biological effects of <coref ref="C4" type="IDENT" id="C9">RA</coref> are mediated by <coref min="transcription factors" id="C10">two distinct families of transcription factors</coref>: <coref ref="C10" type="APPOS" id="C11">retinoic acid receptors (RARs) and retinoid X receptors (RXRs)</coref>.</sentence>
+<sentence id="S4"><coref ref="C11" type="IDENT" id="C12">RARs and RXRs</coref> form heterodimers and regulate retinoid-mediated gene expression.</sentence>
+<sentence id="S5">We have recently developed <coref min="antagonist" id="C13"><coref ref="C1" min="antagonist" type="IDENT" id="C14">a novel RAR-selective antagonist (ER27191)</coref> <coref ref="C14" type="RELAT" id="C15">which</coref> prevents RAR activation by <coref id="C16">retinoids</coref></coref>.</sentence>
+<sentence id="S6">Using <coref ref="C13" min="antagonist" type="IDENT" id="C17">this RAR-selective antagonist</coref>, and RXR and RAR agonist, we demonstrate the RAR-mediated signaling pathway is important for differentiation and apoptosis of <coref ref="C3" min="cells" type="IDENT" id="C18">myeloid leukemic cells</coref>.</sentence>
+<sentence id="S7">Simple activation of RXRs is not sufficient to induce <coref ref="C8" type="IDENT" id="C19">apoptosis of <coref ref="C18" type="IDENT" id="C20">the cells</coref></coref>.</sentence>
+<sentence id="S8">Interestingly, the combination of the RAR-selective antagonist and 9-cis RA resulted in partial differentiation and apoptosis of HL-60 and NB4 cells, whereas the RAR antagonist completely blocked all-trans RA-induced differentiation and apoptosis of <coref ref="C20" type="IDENT" id="C21">the cells</coref>.</sentence>
+<sentence id="S9">Additional experiments showed that levels of BCL-2 protein decreased during <coref min="differentiation" id="C22">differentiation of <coref ref="C21" min="cells" type="IDENT" id="C23">myeloid leukemic cells</coref></coref>.</sentence>
+<sentence id="S10">Furthermore, <coref min="cells" type="IDENT" id="C24">HL-60 cells transduced with a bcl-2 expression vector</coref> showed the same differentiation response to <coref ref="C16" type="IDENT" id="C25">retinoids</coref> as did parental HL-60 cells even though <coref ref="C19" type="IDENT" id="C26">apoptosis</coref> was inhibited in <coref ref="C24" min="cells" type="IDENT" id="C27">these bcl-2-transduced cells</coref>, suggesting that <coref ref="C22" type="IDENT" id="C28">differentiation</coref> and <coref ref="C26" type="IDENT" id="C29">apoptosis</coref> are regulated independently in <coref ref="C23" min="cells" type="IDENT" id="C30">myeloid leukemic cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

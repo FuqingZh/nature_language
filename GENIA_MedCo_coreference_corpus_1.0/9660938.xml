@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9660938">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9660938</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">DNA damaging agents induce <coref min="expression" id="C1">expression of <coref min="ligand" id="C2">Fas ligand</coref></coref> and <coref min="apoptosis" id="C3">subsequent apoptosis</coref> in T lymphocytes via the activation of <coref id="C4">NF-kappa B and AP-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C5">Apoptosis</coref> induced by <coref min="damage" id="C6">DNA damage</coref> and other stresses can proceed via <coref ref="C1" min="expression" type="IDENT" id="C7">expression of <coref ref="C2" min="ligand" type="IDENT" id="C8">Fas ligand (FasL)</coref></coref> and <coref min="ligation" id="C9">ligation of <coref min="receptor" id="C10"><coref ref="C8" type="PRON" id="C11">its</coref> receptor</coref>, <coref ref="C10" type="APPOS" id="C12">Fas (CD95)</coref></coref>.</sentence>
+<sentence id="S3">We report that activation of <coref ref="C4" min="transcription factors" type="IDENT" id="C13">the two transcription factors NF-kappa B and AP-1</coref> is crucially involved in <coref ref="C7" min="expression" type="IDENT" id="C14">FasL expression</coref> induced by <coref id="C15">etoposide, teniposide, and UV irradiation</coref>.</sentence>
+<sentence id="S4">A nondegradable mutant of I kappa B blocked both <coref ref="C14" min="expression" type="IDENT" id="C16">FasL expression</coref> and <coref ref="C5" type="IDENT" id="C17">apoptosis</coref> induced by <coref ref="C6" min="damage" type="IDENT" id="C18">DNA damage</coref> but not <coref ref="C9" min="ligation" type="IDENT" id="C19">Fas ligation</coref>.</sentence>
+<sentence id="S5"><coref ref="C15" min="stimuli" type="IDENT" id="C20">These stimuli</coref> also induced <coref min="pathway" id="C21">the stress-activated kinase pathway (SAPK/JNK)</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> was required for the maximal induction of <coref ref="C17" type="IDENT" id="C23">apoptosis</coref>.</sentence>
+<sentence id="S6">A 1.2 kb FasL promoter responded to <coref ref="C18" min="damage" type="IDENT" id="C24">DNA damage</coref>, as well as coexpression with p65 Rel or Fos/Jun.</sentence>
+<sentence id="S7">Mutations in the relevant NF-kappa B and AP-1 binding sites eliminated these responses.</sentence>
+<sentence id="S8">Thus, activation of <coref ref="C13" type="IDENT" id="C25">NF-kappa B and AP-1</coref> contributes to stress-induced apoptosis via <coref ref="C16" min="expression" type="IDENT" id="C26">the expression of FasL</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

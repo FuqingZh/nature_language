@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2010090"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>2010090</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A thymus-specific member of the <coref id="C1">HMG</coref> protein family regulates <coref min="C alpha enhancer" id="C2"><coref min="T cell receptor" id="C3">the human T cell receptor</coref> C alpha enhancer</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="transcription factor" id="C4">The human T cell-specific transcription factor</coref> <coref ref="C4" id="C5" type="APPOS">TCF-1 alpha</coref> plays a key role in the tissue-specific activation of <coref ref="C2" id="C6" type="IDENT"><coref ref="C3" id="C7" type="IDENT">the T cell receptor (TCR)</coref> C alpha enhancer</coref> and binds to pyrimidine-rich elements (5&apos;-PyCTTTG-3&apos;) present in a variety of other T cell-specific control regions.</sentence>
+<sentence id="S3">Using amino acid sequence information derived from the DNA affinity-purified protein, we have now isolated <coref min="cDNA clones" id="C8">cDNA clones encoding <coref ref="C5" id="C9" type="IDENT">TCF-1 alpha</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C8" id="C10" type="OTHER">The TCF-1 alpha cDNA</coref> contains a single 68-amino-acid domain that is homologous to a region conserved among <coref ref="C1" id="C11" type="IDENT">high-mobility group (HMG)</coref> and nonhistone chromosomal proteins.</sentence>
+<sentence id="S5">Expression of full-length and mutant cDNA clones in bacteria reveal that <coref min="motif" id="C12">the single <coref ref="C11" id="C13" type="IDENT">HMG</coref> motif</coref>, <coref ref="C12" id="C14" type="RELAT">which</coref> is predicted to contain two extended alpha-helical segments, is sufficient to direct the sequence-specific binding of <coref ref="C9" id="C15" type="IDENT">TCF-1 alpha</coref> to DNA.</sentence>
+<sentence id="S6">Northern blot experiments demonstrate further that <coref min="mRNA" id="C16"><coref ref="C15" id="C17" type="IDENT">TCF-1 alpha</coref> mRNA</coref> is highly tissue specific, found primarily in the thymus or T cell lines.</sentence>
+<sentence id="S7"><coref min="T cell line" id="C18">The immature CEM T cell line</coref> expresses relatively low levels of <coref min="mRNA" ref="C16" id="C19" type="IDENT"><coref ref="C17" id="C20" type="IDENT">TCF-1 alpha</coref> mRNA</coref>, <coref ref="C19" id="C21" type="RELAT">which</coref> are increased upon activation of <coref min="cells" ref="C18" id="C22" type="IDENT">these cells</coref> by phorbol esters.</sentence>
+<sentence id="S8">Interestingly, the cloned <coref ref="C20" id="C23" type="IDENT">TCF-1 alpha</coref> protein is a potent transcriptional activator of <coref ref="C6" id="C24" type="IDENT">the human TCR alpha enhancer</coref> in nonlymphoid cell lines, whereas the activity of the endogenous protein in T cell lines is strongly dependent on an additional T cell-specific protein that interacts with the core enhancer.</sentence>
+<sentence id="S9"><coref ref="C23" id="C25" type="IDENT">TCF-1 alpha</coref> is currently unique among the newly emerging family of DNA-binding regulatory proteins that share <coref min="motif" ref="C12" id="C28" type="OTHER">the <coref ref="C13" id="C26" type="IDENT">HMG</coref> motif</coref> in that <coref ref="C25" id="C27" type="PRON">it</coref> is a highly tissue-specific RNA polymerase II transcription factor.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

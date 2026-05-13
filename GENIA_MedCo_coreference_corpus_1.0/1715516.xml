@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1715516">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1715516</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nuclear association of <coref ref="C18" min="transcription factor" type="IDENT" id="C1">a <coref id="C2">T-cell</coref> transcription factor</coref> blocked by <coref id="C3">FK-506 and cyclosporin A</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">Cyclosporin A and FK506</coref> inhibit T- and B-cell activation and other processes essential to <coref min="immune response" id="C5">an effective immune response</coref>.</sentence>
+<sentence id="S3">In <coref ref="C2" type="IDENT" id="C6">T lymphocytes</coref> <coref ref="C4" type="IDENT" id="C7">these drugs</coref> disrupt an unknown step in the transmission of signals from <coref min="antigen receptor" id="C8">the <coref ref="C6" type="IDENT" id="C9">T-cell</coref> antigen receptor</coref> to <coref id="C10">cytokine genes</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> coordinate <coref ref="C5" type="IDENT" id="C12">the immune response</coref>.</sentence>
+<sentence id="S4">The putative intracellular receptors for <coref ref="C4" type="IDENT" id="C13">FK506 and cyclosporin</coref> are cis-trans prolyl isomerases.</sentence>
+<sentence id="S5">Binding of <coref ref="C13" type="IDENT" id="C14">the drug</coref> inhibits <coref min="activity" id="C15">isomerase activity</coref>, but studies with other prolyl isomerase inhibitors and analysis of cyclosporin-resistant mutants in yeast suggest that the effects of the drug result from the formation of an inhibitory complex between the drug and isomerase, and not from inhibition of <coref ref="C15" min="activity" type="IDENT" id="C16">isomerase activity</coref>.</sentence>
+<sentence id="S6"><coref ref="C18" type="APPOS" id="C17">A transcription factor</coref>, <coref id="C18">NF-AT</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> is essential for early T-cell gene activation, seems to be a specific target of <coref ref="C13" type="IDENT" id="C20">cyclosporin A and FK506</coref> action because transcription directed by <coref ref="C18" type="IDENT" id="C21">this protein</coref> is blocked in <coref ref="C9" type="IDENT" id="C22">T cells</coref> treated with <coref ref="C20" type="IDENT" id="C23">these drugs</coref>, with little or no effect on <coref min="transcription factors" id="C24">other transcription factors</coref> such as <coref ref="C24" type="IDENT" id="C25">AP-1 and NF-kappa B</coref>.</sentence>
+<sentence id="S7">Here we demonstrate that <coref ref="C18" type="IDENT" id="C26">NF-AT</coref> is formed when a signal from <coref ref="C8" type="IDENT" id="C27">the antigen receptor</coref> induces <coref min="cytoplasmic subunit" id="C28">a pre-existing cytoplasmic subunit</coref> to translocate to the nucleus and combine with <coref min="nuclear subunit" id="C29">a newly synthesized nuclear subunit of <coref ref="C26" type="IDENT" id="C30">NF-AT</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C20" type="IDENT" id="C31">FK506 and cyclosporin A</coref> block translocation of <coref ref="C28" min="component" type="IDENT" id="C32">the cytoplasmic component</coref> without affecting synthesis of <coref ref="C29" type="IDENT" id="C33">the nuclear subunit</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

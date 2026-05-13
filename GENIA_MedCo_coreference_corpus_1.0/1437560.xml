@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1437560">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1437560</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="protein" id="C1"><coref min="protein" id="C2">a novel T lymphocyte protein</coref> <coref ref="C2" type="RELAT" id="C3">which</coref> binds to <coref min="site" id="C4">a site related to steroid/thyroid hormone receptor response elements in the negative regulatory sequence of <coref min="long terminal repeat" id="C5">the human immunodeficiency virus long terminal repeat</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously identified <coref ref="C1" min="protein" type="IDENT" id="C6"><coref min="protein" id="C7">a T lymphocyte protein</coref> <coref ref="C7" type="RELAT" id="C8">which</coref> binds to <coref ref="C4" min="site" type="IDENT" id="C9">a site within <coref ref="C5" min="LTR" type="OTHER" id="C10">the LTR of the human immunodeficiency virus type 1 (HIV-1)</coref></coref> and exerts an inhibitory effect on virus gene expression</coref>.</sentence>
+<sentence id="S3"><coref ref="C9" min="the palindromic site" type="IDENT" id="C11">The palindromic site (site B) recognized by <coref ref="C6" min="protein" type="IDENT" id="C12">this protein</coref></coref> is related to the palindromic binding sites of members of <coref min="family" id="C13">the steroid/thyroid hormone receptor family</coref>.</sentence>
+<sentence id="S4">Here we characterize the T cell protein binding to <coref ref="C11" min="site" type="IDENT" id="C14">this site</coref> as <coref min="protein" id="C15">a 100 kD protein</coref> <coref ref="C15" type="RELAT" id="C16">which</coref> is most abundant in T cells and <coref ref="C15" type="RELAT" id="C17">which</coref> binds to <coref ref="C11" type="IDENT" id="C18">site B</coref> as a 200 kD complex.</sentence>
+<sentence id="S5"><coref ref="C15" min="protein" type="IDENT" id="C19">This protein</coref> is distinct from other members of <coref ref="C13" min="family" type="IDENT" id="C20">the steroid/thyroid hormone receptor family</coref> including <coref min="protein" id="C21">the COUP protein</coref> <coref ref="C21" type="IDENT" id="C22">which</coref> has a closely related DNA binding specificity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

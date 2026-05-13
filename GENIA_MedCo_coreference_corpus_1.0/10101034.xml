@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10101034">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10101034</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of cyclooxygenase-2 expression by 4-trifluoromethyl derivatives of salicylate, <coref id="C1">triflusal</coref>, and <coref min="metabolite" id="C2"><coref ref="C7" type="PRON" id="C3">its</coref> deacetylated metabolite</coref>, <coref ref="C2" min="acid" type="APPOS" id="C4">2-hydroxy-4-trifluoromethylbenzoic acid</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The therapeutic potential of <coref id="C5">drugs</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> block the induction of <coref id="C7">cyclooxygenase-2</coref> has been emphasized.</sentence>
+<sentence id="S3">When two 4-trifluoromethyl salicylate derivatives [2-acetoxy-4-trifluoromethyl-benzoic acid (triflusal) and its deacetylated metabolite 2-hydroxy-4-trifluoromethylbenzoic acid (HTB)] were compared with aspirin and sodium salicylate as cyclooxygenase-2 (COX-2) inhibitors, we observed that in bacterial lipopolysaccharide-activated human blood, <coref ref="C1" type="IDENT" id="C8">triflusal</coref>, <coref id="C9">aspirin</coref>, and <coref ref="C2" type="IDENT" id="C10">HTB</coref>, but not <coref min="salicylate" id="C11">sodium salicylate</coref>, inhibited COX-2-mediated prostaglandin E2 (PGE2) production (IC50 = 0.16, 0.18, 0.39, and &gt;10 mM, respectively).</sentence>
+<sentence id="S4">However, <coref id="C12">only triflusal and aspirin</coref> inhibited purified COX-2 enzyme.</sentence>
+<sentence id="S5">To test this apparent discrepancy, we realized that <coref id="C13"><coref ref="C10" type="IDENT" id="C14">HTB</coref> and <coref ref="C8" type="IDENT" id="C15">triflusal</coref></coref> (but neither aspirin nor salicylate) produced a concentration-dependent inhibition of <coref min="expression" id="C16">COX-2 protein expression</coref> in peripheral human mononuclear cells.</sentence>
+<sentence id="S6">This observation was further confirmed in <coref min="model" id="C17">a rat air pouch model in vivo</coref>, in <coref ref="C17" type="RELAT" id="C18">which</coref> <coref ref="C12" type="IDENT" id="C19">both aspirin and triflusal</coref> inhibited PGE2 production (ID50 = 18.9 and 11.4 mg/kg p.o., respectively) but only triflusal-treated animals showed a decrease in <coref ref="C16" min="expression" type="IDENT" id="C20">COX-2 expression</coref>.</sentence>
+<sentence id="S7">This different behavior may be, at least in part, due to the ability of <coref ref="C13" type="IDENT" id="C21"><coref ref="C14" type="IDENT" id="C22">HTB</coref> and <coref ref="C15" type="IDENT" id="C23">triflusal</coref></coref> to block the activation of the transcription factor nuclear factor-kappaB to a higher extent than <coref ref="C9" type="IDENT" id="C24">aspirin</coref> and <coref ref="C11" min="salicylate" type="IDENT" id="C25">sodium salicylate</coref>.</sentence>
+<sentence id="S8">Thus, in addition to inhibiting the COX-2 activity at therapeutic concentrations, <coref ref="C23" type="IDENT" id="C26">triflusal</coref> is able to block through <coref ref="C22" min="metabolite" type="IDENT" id="C27"><coref ref="C7" type="PRON" id="C28">its</coref> metabolite HTB</coref> the expression of new enzyme, and hence the resumption of PGE2 synthesis.</sentence>
+<sentence id="S9"><coref ref="C21" type="IDENT" id="C29"><coref ref="C26" type="IDENT" id="C30">Triflusal</coref> and <coref ref="C27" type="IDENT" id="C31">HTB</coref></coref> may exert beneficial effects in <coref id="C32">processes</coref> in <coref ref="C32" type="RELAT" id="C33">which</coref> de novo COX-2 expression is involved and, in a broader sense, in <coref min="situations" id="C34">pathological situations</coref> in <coref ref="C34" type="RELAT" id="C35">which</coref> genes under nuclear factor-kappaB control are up-regulated.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

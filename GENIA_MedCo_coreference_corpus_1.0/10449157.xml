@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10449157">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10449157</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C39">Myb-</coref>transformed hematopoietic cells as a model for monocyte differentiation into dendritic cells and <coref id="C10">macrophages</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Immune induction is effected through the interaction of <coref id="C1">antigen-</coref>presenting cells with specific receptors on the surface of thymus-derived lymphocytes.</sentence>
+<sentence id="S3">Cells most able to ingest, process, and present <coref ref="C1" type="IDENT" id="C2">antigen</coref> appear to be related to the mononuclear phagocyte/neutrophil series.</sentence>
+<sentence id="S4">For example <coref id="C5">dendritic cells (DC)</coref> can be found in colonies of <coref id="C3">GM-CSF-</coref>responsive bone marrow cells, and under experimental conditions are routinely expanded as a population in vitro from <coref ref="C3" type="IDENT" id="C4"><coref min="cells" id="C48">GM-CSF-</coref>responsive progenitor cells</coref>.</sentence>
+<sentence id="S5">To address the question of <coref ref="C5" min="lineage" type="OTHER" id="C6">DC lineage</coref> and to determine what genes are involved in lineage commitment, we have generated a series of <coref min="cell lines" id="C12"><coref ref="C4" type="IDENT" id="C7">GM-CSF-</coref>responsive cell lines</coref> <coref ref="C12" type="RELAT" id="C35">that</coref> can be induced to differentiate in a homogeneous manner in vitro.</sentence>
+<sentence id="S6">The cloned cell lines are derived from 12-day fetal liver and are transformed with <coref min="form" id="C36">a truncated form of c-myb</coref>, <coref ref="C36" type="RELAT" id="C37">which</coref> lacks the normal autoregulatory sequences.</sentence>
+<sentence id="S7">As far as we know, <coref id="C53">these <coref ref="C39" type="IDENT" id="C58">myb-</coref>transformed hemopoi-etic cells (MTHC)</coref> differ from normal only in the unregulated expression of <coref ref="C58" type="IDENT" id="C38">myb</coref>, <coref id="C40"><coref ref="C38" min="gene" type="APPOS" id="C42">a gene</coref> <coref ref="C40" type="RELAT" id="C41">whose</coref> expression is obligatory for proliferation of hemopoietic cells</coref>.</sentence>
+<sentence id="S8"><coref min="mthc" id="C15">MTHC in the presence of <coref id="C45">TNF-alpha</coref> and IL-4</coref> will differentiate into <coref id="C43">cells</coref> <coref ref="C43" type="RELAT" id="C44">that</coref> have many of the properties of <coref ref="C10" type="IDENT" id="C11">macrophages</coref>.</sentence>
+<sentence id="S9">When <coref ref="C15" min="lines" type="IDENT" id="C16">the same MTHC lines</coref> are exposed to <coref ref="C45" type="IDENT" id="C46">TNF-alpha</coref> in combination with <coref id="C51">IFN-gamma</coref>, <coref ref="C16" type="IDENT" id="C47">the cells</coref> instead become <coref ref="C6" min="dc" type="IDENT" id="C17">DC</coref>.</sentence>
+<sentence id="S10">The differentiated DC are potent presenters of <coref ref="C2" type="IDENT" id="C19">antigen</coref> in mixed lymphocyte reactions and of soluble antigen to specific T cell lines.</sentence>
+<sentence id="S11">Thus, cells with the properties of both <coref ref="C11" type="IDENT" id="C20">macrophages</coref> and <coref ref="C17" min="dc" type="IDENT" id="C21">DC</coref> can be derived from a single type of <coref ref="C7" min="gm-csf" type="IDENT" id="C22"><coref ref="C48" min="cells" type="IDENT" id="C49">GM-CSF-</coref>responsive progenitor cell</coref>.</sentence>
+<sentence id="S12">We have used this MTHC system to analyze differences in gene expression as the cells mature along the DC and macrophage pathways.</sentence>
+<sentence id="S13">A distinctive pattern of differentially expressed cDNAs is evident where macrophage-specific cDNAs are homologous to genes encoding cytoskeletal and cell-surface proteins, whereas the <coref ref="C21" type="IDENT" id="C28">DC-</coref>specific cDNAs are homologous to signaling, chemokine, and <coref ref="C51" type="IDENT" id="C52">IFN-gamma-</coref>inducible genes.</sentence>
+<sentence id="S14">We discuss the utility of <coref ref="C53" min="mthc" type="PART-WHOLE" id="C29">MTHC</coref> in analyzing the relationships between <coref ref="C28" type="IDENT" id="C30">DC</coref> and <coref ref="C20" type="IDENT" id="C31">macrophages</coref>, and suggest that <coref ref="C30" type="IDENT" id="C32"><coref id="C57">DC</coref> and <coref ref="C31" type="IDENT" id="C33">macrophages</coref></coref> represent extreme phenotypes in <coref min="cells" id="C54">a spectrum of antigen handling cells</coref> <coref ref="C54" type="RELAT" id="C55">that</coref> are somewhat interchangeable, depending on <coref ref="C57" type="PRON" id="C56">their</coref> immediate environment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

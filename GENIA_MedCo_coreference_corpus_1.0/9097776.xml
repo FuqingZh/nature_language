@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9097776">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9097776</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Estrogen and progesterone receptors</coref> in <coref id="C2">vernal keratoconjunctivitis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">PURPOSE: Sex-related influences have been implicated in the pathogenesis of <coref ref="C2" type="IDENT" id="C3">vernal keratoconjunctivitis (VKC)</coref>, <coref ref="C3" min="disease" type="APPOS" id="C4">an allergic eosinophilic disease</coref>.</sentence>
+<sentence id="S3">METHODS: The authors evaluated tarsal and bulbar conjunctival biopsies from <coref min="patients" id="C5">seven patients with severe and symptomatic VKC</coref> for the presence of <coref ref="C1" min="receptors" type="IDENT" id="C6">estrogen and progesterone receptors</coref> by using monoclonal antibodies with a peroxidase-antiperoxidase technique.</sentence>
+<sentence id="S4">RESULTS: <coref id="C7">Both the epithelium and subepithelium of the tarsal and bulbar conjunctiva</coref> of <coref ref="C5" min="patients" type="IDENT" id="C8">patients with <coref ref="C3" type="IDENT" id="C9">VKC</coref></coref>, but not <coref ref="C7" type="PRON" id="C10">those</coref> of four nonatopic control subjects, showed intense positive staining for <coref ref="C6" min="receptors" type="IDENT" id="C11">estrogen and progesterone receptors</coref>.</sentence>
+<sentence id="S5">Immunofluorescence colocalization of <coref ref="C11" min="receptors" type="IDENT" id="C12">both estrogen and progesterone receptors</coref> with eosinophil cationic protein showed that approximately 70% of positive cells were <coref id="C13">eosinophils</coref>.</sentence>
+<sentence id="S6">CONCLUSIONS: <coref min="hormones" id="C14">Sexual hormones</coref>, through <coref ref="C12" min="receptors" type="IDENT" id="C15"><coref ref="C14" type="PRON" id="C16">their</coref> receptors</coref>, may influence the activity of <coref ref="C13" type="IDENT" id="C17">eosinophils</coref> in <coref ref="C8" min="patients" type="IDENT" id="C18">patients with <coref ref="C3" type="IDENT" id="C19">VKC</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

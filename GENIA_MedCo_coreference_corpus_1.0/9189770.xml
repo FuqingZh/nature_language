@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9189770">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9189770</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Construction and biological characterization of <coref min="protein" id="C1">an interleukin-12 fusion protein (Flexi-12)</coref>: delivery to <coref min="blasts" id="C2">acute myeloid leukemic blasts</coref> using <coref min="virus" id="C3">adeno-associated virus</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Interleukin-12 (IL-12)</coref> is <coref ref="C4" min="cytokine" type="IDENT" id="C5"><coref id="C6">a cytokine</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> exhibits pleiotropic effects on lymphocytes and natural killer cells and has been shown to have promise for the immunotherapy of cancer</coref>.</sentence>
+<sentence id="S3">The combination of the immune costimulatory molecule B7.1 and <coref ref="C5" type="IDENT" id="C8">IL-12</coref> has been shown to be synergistic for T cell activation.</sentence>
+<sentence id="S4">By transfecting <coref min="cells" id="C9">tumor cells with <coref min="cdnas" id="C10">both IL-12 and B7.1 cDNAs</coref></coref>, it may be possible to use <coref ref="C9" min="targets" type="IDENT" id="C11">these modified targets</coref> as <coref id="C12">vaccines</coref>.</sentence>
+<sentence id="S5">A major obstacle in designing a vector to deliver <coref ref="C10" min="genes" type="IDENT" id="C13">these genes</coref> results from the structure of <coref ref="C8" type="IDENT" id="C14">IL-12</coref>.</sentence>
+<sentence id="S6"><coref min="il-12" id="C15">Functional IL-12</coref> is a heterodimer composed of <coref min="subunits" id="C16">two distinct subunits</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> are encoded by separate genes on different chromosomes.</sentence>
+<sentence id="S7">Production of <coref ref="C15" min="il-12" type="IDENT" id="C18">functional IL-12</coref> requires the coordinated expression of <coref ref="C13" min="genes" type="PRON" id="C19">both genes</coref>.</sentence>
+<sentence id="S8">This presents several problems in <coref id="C20">vectors</coref>, particularly <coref ref="C20" type="PRON" id="C21">those</coref> in <coref ref="C20" type="RELAT" id="C22">which</coref> additional genes, either a co-stimulatory gene or a selectable marker, are inserted.</sentence>
+<sentence id="S9">Therefore, we have constructed <coref min="cdna" id="C23">a single cDNA</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> encodes <coref ref="C1" min="protein" type="IDENT" id="C25">a single-chain protein</coref>, called <coref ref="C25" type="IDENT" id="C26">Flexi-12</coref>, <coref ref="C26" type="RELAT" id="C27">which</coref> retains all of the biological characteristics of <coref min="il-12" id="C28">recombinant IL-12 (rIL-12)</coref>.</sentence>
+<sentence id="S10"><coref ref="C26" min="polypeptide" type="IDENT" id="C29">The monomeric polypeptide Flexi-12</coref> is able to induce the proliferation of <coref min="blasts" id="C30">phytohemagglutinin (PHA) blasts</coref>, induce <coref ref="C30" min="blasts" type="IDENT" id="C31">PHA blasts</coref> to secrete interferon-gamma (IFN-gamma) and additionally, by preincubation, enhance the killing of K562 targets by PBLs.</sentence>
+<sentence id="S11"><coref min="phenomena" id="C32">These phenomena</coref> are in a dose-dependent manner comparable to <coref ref="C32" type="PRON" id="C33">that</coref> seen with <coref ref="C28" type="IDENT" id="C34">rIL-12</coref>.</sentence>
+<sentence id="S12">We have also shown that <coref min="phosphorylation" id="C35">tyrosine phosphorylation of the STAT 4 transcription factor</coref>, <coref ref="C35" type="RELAT" id="C36">which</coref> has been shown to be unique to the IL-12 signaling pathway, occurs with <coref ref="C29" type="IDENT" id="C37">Flexi-12</coref> at <coref id="C38">levels</coref> similar to <coref ref="C38" type="PRON" id="C39">those</coref> seen with <coref ref="C34" type="IDENT" id="C40">rIL-12</coref>.</sentence>
+<sentence id="S13">We have packaged <coref ref="C37" type="IDENT" id="C41">Flexi-12</coref> into <coref ref="C3" min="virus" type="IDENT" id="C42">a recombinant adeno-associated virus (AAV)</coref> and used <coref ref="C42" min="vector" type="IDENT" id="C43">this vector</coref> to infect <coref ref="C2" min="blasts" type="IDENT" id="C44">acute myeloid leukemic (AML) blasts</coref>.</sentence>
+<sentence id="S14">Infected AML blasts produced between 2 and 6 ng of IL-12/10(6) cells per ml per 48 hr.</sentence>
+<sentence id="S15">These studies also confirm that <coref ref="C43" type="IDENT" id="C45">AAV</coref> is an efficient delivery vehicle for cytokines to leukemic cells.</sentence>
+<sentence id="S16">Direct analysis of these modified cells acting as <coref ref="C12" min="vaccines" type="IDENT" id="C46">tumor vaccines</coref> is underway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

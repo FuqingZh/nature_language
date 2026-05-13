@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10357818">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10357818</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Latent membrane protein 1 of <coref min="virus" id="C1">Epstein-Barr virus</coref> interacts with <coref id="C2">JAK3</coref> and activates <coref id="C3">STAT proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Latent membrane protein 1 (LMP1)</coref> acts like a permanently activated receptor of the tumor necrosis factor (TNF)-receptor superfamily and is absolutely required for B cell immortalization by <coref ref="C1" min="virus" type="IDENT" id="C5">Epstein-Barr virus</coref>.</sentence>
+<sentence id="S3">Molecular and biochemical approaches demonstrated that <coref ref="C4" type="IDENT" id="C6">LMP1</coref> usurps cellular signaling pathways resulting in the induction of NF-kappaB and AP-1 via two C-terminal activating regions.</sentence>
+<sentence id="S4">We demonstrate here that a third region encompassing a proline rich sequence within the 33 bp repetitive stretch of <coref min="c-terminus" id="C7">LMP1's C-terminus</coref> is required for the activation of <coref ref="C2" type="IDENT" id="C8">Janus kinase 3 (JAK3)</coref>.</sentence>
+<sentence id="S5">The interaction of <coref ref="C6" type="IDENT" id="C9">LMP1</coref> and <coref ref="C8" type="IDENT" id="C10">JAK3</coref> leads to the enhanced tyrosine auto/transphosphorylation of <coref ref="C10" type="IDENT" id="C11">JAK3</coref> within minutes after crosslinking of a conditional NGF-R:LMP1 chimera and is a prerequisite for the activation of <coref ref="C3" type="IDENT" id="C12">STAT transcription factors</coref>.</sentence>
+<sentence id="S6">These results reveal a novel activating region in <coref ref="C7" min="c-terminus" type="IDENT" id="C13">the LMP1 C-terminus</coref> and identify the JAK/STAT pathway as a target of <coref ref="C9" min="protein" type="IDENT" id="C14">this viral integral membrane protein</coref> in B cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

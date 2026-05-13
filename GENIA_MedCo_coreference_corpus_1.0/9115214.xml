@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9115214">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9115214</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="cloning" id="C1">Molecular cloning of <coref id="C2">SLAP-130</coref>, <coref ref="C2" min="substrate" type="APPOS" id="C3">an SLP-76-associated substrate of the T cell antigen receptor-stimulated protein tyrosine kinases</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previous work has demonstrated that <coref id="C4">SLP-76</coref>, <coref ref="C4" min="protein" type="APPOS" id="C5">a Grb2-associated tyrosine-phosphorylated protein</coref>, augments <coref min="activity" id="C6">Interleukin-2 promoter activity</coref> when overexpressed in <coref id="C7">the Jurkat T cell line</coref>.</sentence>
+<sentence id="S3">This activity requires <coref min="regions" id="C8">regions of <coref ref="C4" type="IDENT" id="C9">SLP-76</coref></coref> <coref ref="C8" type="RELAT" id="C10">that</coref> mediate protein-protein interactions with other molecules in <coref min="cells" id="C11">T cells</coref>, suggesting that SLP-76-associated proteins also function to regulate signal transduction.</sentence>
+<sentence id="S4">Here we describe <coref ref="C1" min="cloning" type="IDENT" id="C12">the molecular cloning of <coref ref="C2" type="IDENT" id="C13">SLAP-130</coref>, <coref ref="C13" min="phosphoprotein" type="APPOS" id="C14">a SLP-76-associated phosphoprotein of 130 kDa</coref></coref>.</sentence>
+<sentence id="S5">We demonstrate that <coref ref="C13" type="IDENT" id="C15">SLAP-130</coref> is hematopoietic cell-specific and associates with the SH2 domain of <coref ref="C9" type="IDENT" id="C16">SLP-76</coref>.</sentence>
+<sentence id="S6">Additionally, we show that <coref ref="C15" type="IDENT" id="C17">SLAP-130</coref> is a substrate of the T cell antigen receptor-induced protein tyrosine kinases.</sentence>
+<sentence id="S7">Interestingly, we find that in contrast to <coref ref="C9" type="IDENT" id="C18">SLP-76</coref>, overexpression of <coref ref="C17" type="IDENT" id="C19">SLAP-130</coref> diminishes T cell antigen receptor-induced activation of the interleukin-2 promoter in <coref ref="C7" min="cells" type="IDENT" id="C20">Jurkat T cells</coref> and interferes with the augmentation of <coref ref="C6" min="activity" type="IDENT" id="C21">interleukin-2 promoter activity</coref> seen when <coref ref="C18" type="IDENT" id="C22">SLP-76</coref> is overexpressed in <coref ref="C20" min="cells" type="IDENT" id="C23">these cells</coref>.</sentence>
+<sentence id="S8">These data suggest that <coref ref="C22" type="IDENT" id="C24">SLP-76</coref> recruits <coref ref="C19" min="regulator" type="IDENT" id="C25">a negative regulator</coref>, <coref ref="C25" type="APPOS" id="C26">SLAP-130</coref>, as well as positive regulators of signal transduction in <coref ref="C11" min="cells" type="IDENT" id="C27">T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

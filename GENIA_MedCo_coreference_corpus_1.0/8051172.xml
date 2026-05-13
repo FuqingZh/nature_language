@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8051172">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8051172</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="kinase" id="C1">ZAP-70 tyrosine kinase</coref>, CD45, and T cell receptor involvement in <coref min="transduction" id="C2">UV- and H2O2-induced T cell signal transduction</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="responses" id="C3">Several mammalian responses to <coref min="irradiation" id="C4">UV irradiation</coref></coref>, including <coref min="activation" id="C5">the activation of NF-kappa B</coref>, are believed to involve <coref min="phosphorylation" id="C6">tyrosine phosphorylation</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="irradiation" type="IDENT" id="C7">UV irradiation</coref> and H2O2 treatment of T lymphocytes induce <coref id="C8"><coref ref="C6" min="phosphorylation" type="IDENT" id="C9">protein tyrosine phosphorylation</coref> and Ca2+ signals</coref> similar to <coref ref="C8" type="PRON" id="C10">those</coref> observed following biological stimulation.</sentence>
+<sentence id="S4">We have examined the role of <coref min="molecules" id="C11">cell surface molecules</coref> in <coref ref="C3" min="responses" type="IDENT" id="C12">these responses</coref>.</sentence>
+<sentence id="S5"><coref min="lymphocytes" id="C13">Normal T lymphocytes</coref> <coref ref="C13" type="RELAT" id="C14">whose</coref> surface expression of <coref id="C15">CD3</coref> was depleted showed impaired UV-induced tyrosine phosphorylation and Ca2+ signals.</sentence>
+<sentence id="S6">Similarly, Jurkat T cell lines deficient in <coref min="expression" id="C16">CD3 or CD45 expression</coref> also gave impaired UV responses.</sentence>
+<sentence id="S7">However, <coref ref="C13" min="types" type="IDENT" id="C17">all these cell types</coref> still gave strong Ca2+ and tyrosine phosphorylation responses to <coref id="C18">H2O2</coref>.</sentence>
+<sentence id="S8"><coref ref="C1" min="kinase" type="IDENT" id="C19">The T cell tyrosine kinase ZAP-70</coref> was found to be highly responsive to <coref min="treatment" id="C20">UV</coref> and H2O2 treatment.</sentence>
+<sentence id="S9">ZAP-70 responsiveness to <coref ref="C20" type="IDENT" id="C21">UV</coref> required <coref ref="C16" min="expression" type="IDENT" id="C22">expression of both CD3 and CD45</coref>, whereas only <coref ref="C15" type="IDENT" id="C23">CD3</coref> was required for the response to <coref ref="C18" type="IDENT" id="C24">H2O2</coref>.</sentence>
+<sentence id="S10"><coref ref="C21" type="IDENT" id="C25">UV-</coref>induced <coref ref="C5" min="activation" type="IDENT" id="C26">activation of NF-kappa B</coref> was blocked by CD3 depletion, indicating the importance of <coref ref="C11" min="molecules" type="IDENT" id="C27">such cell surface molecules</coref> in biological responses to <coref ref="C25" type="IDENT" id="C28">UV</coref>.</sentence>
+<sentence id="S11">In nonlymphoid cells, the epidermal growth factor receptor displayed increased tyrosine phosphorylation within seconds of <coref ref="C7" min="irradiation" type="IDENT" id="C29">UV irradiation</coref>.</sentence>
+<sentence id="S12">These results suggest that UV-induced signal transduction is mediated via <coref id="C30">cell surface receptors</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> normally respond to biological stimulation, whereas <coref ref="C24" type="IDENT" id="C32">H2O2</coref> is able to partially bypass this requirement.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

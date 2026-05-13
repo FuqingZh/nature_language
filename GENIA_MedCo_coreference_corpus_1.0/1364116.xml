@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1364116">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1364116</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cellular immune and cytokine pathways resulting in tissue factor expression and relevance to septic shock.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C1">Cells of monocyte lineage</coref> serve as effector cells in the cellular immune response.</sentence>
+<sentence id="S3">In addition, <coref ref="C1" type="PRON" id="C2">they</coref> respond to LPS and cytokines with activation and expression of inflammatory effector gene products similar to those elicited by the antigen driven response.</sentence>
+<sentence id="S4">The response to antigen proceeds at the T helper cell level through <coref min="forms" id="C3">two independent forms of cellular collaboration</coref>, <coref ref="C3" type="APPOS" id="C4">contact and lymphokine</coref>.</sentence>
+<sentence id="S5">We review the control of expression of <coref id="C5">the Tissue Factor (TF) gene</coref> and the function of the TF protein.</sentence>
+<sentence id="S6">The enhanced initiation of transcription of <coref ref="C5" type="IDENT" id="C6">the TF gene</coref> appears to require engagement of <coref id="C7">a 56 bp LPS Response Element</coref>, <coref ref="C7" type="APPOS" id="C8"><coref id="C9">an enhancer</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> is engaged by both AP-1 type heterodimeric complexes as well as NF kappa B like heterodimeric complexes</coref>.</sentence>
+<sentence id="S7">Dissociation of NF kappa B from Ig kappa B by cytokine and LPS stimulation, and possibly activated T cells, may represent a common pathway to induction of <coref ref="C6" type="IDENT" id="C11">the TF</coref> and other inflammatory genes.</sentence>
+<sentence id="S8">Enhancement of expression of <coref ref="C11" type="IDENT" id="C12">TF</coref> is observed upon adhesion of Mo to endothelial cells and extracellular matrix proteins, as well as upon engagement of leukocyte integrins.</sentence>
+<sentence id="S9"><coref min="effects" id="C13">The biological effects</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> follow from expression of <coref ref="C12" type="IDENT" id="C15">TF</coref> by vascular cells have been resolved by analysis of function aided by the use of recombinant full length TF and truncated surface domain of <coref ref="C15" type="IDENT" id="C16">TF</coref>.</sentence>
+<sentence id="S10">The rules of assembly of the cognate ligands of <coref ref="C16" type="IDENT" id="C17">TF</coref>, namely the zymogen plasma factors VII and <coref id="C18">the serine protease factor VIIa</coref>, with the soluble surface domain of <coref ref="C17" type="IDENT" id="C19">TF</coref> in free solution, in the presence of phospholipid surfaces and cell surface and of the anchored TF molecule have been described.</sentence>
+<sentence id="S11">It is evident that assembly of the surface domain of <coref ref="C19" type="IDENT" id="C20">TF</coref> with <coref ref="C18" type="IDENT" id="C21">VIIa</coref> to form <coref min="complex" id="C22">the binary TF.VIIa complex</coref> induces a significant increase in the Kcat of the catalytic domain of <coref ref="C21" type="IDENT" id="C23">VIIa</coref> for small peptidyl substrates and more profoundly for protein substrate.</sentence>
+<sentence id="S12">This provides substantial evidence for an allosteric effect on <coref min="cleft" id="C24">the catalytic cleft of <coref ref="C23" type="IDENT" id="C25">VIIa</coref></coref> <coref ref="C24" type="RELAT" id="C26">that</coref> is imparted by binding to <coref ref="C20" type="IDENT" id="C27">TF</coref>, <coref ref="C27" min="factor" type="APPOS" id="C28"><coref ref="C25" type="PRON" id="C29">its</coref> cognate catalytic cofactor</coref>.</sentence>
+<sentence id="S13">It is also evident that <coref ref="C22" min="complex" type="OTHER" id="C30">the TF.VIIa complex</coref> is proteolytically active and can activate <coref min="factor" id="C31">the zymogen plasma factor X</coref> to the serine protease Xa in free solution, inferring that extended substrate recognition by induced structural loci of <coref ref="C30" min="complex" type="IDENT" id="C32">the TF.VIIa complex</coref> are created from either or both proteins to constitute a new recognition structure.</sentence>
+<sentence id="S14">It is also evident that association of <coref ref="C31" type="IDENT" id="C33">X</coref> with charged phospholipid surfaces enhances the proteolytic activation of this zymogen by increasing recognition and susceptibility of the sessile peptide bond deduced from the markedly decreased Km and increased Kcat.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

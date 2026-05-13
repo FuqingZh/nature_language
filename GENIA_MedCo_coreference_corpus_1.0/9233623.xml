@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9233623">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9233623</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">RP1</coref>, <coref ref="C1" min="member" type="APPOS" id="C2">a new member of the adenomatous polyposis coli-binding EB1-like gene family</coref>, is differentially expressed in <coref min="cells" id="C3">activated T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cross-linking of <coref min="molecules" id="C4">the CD3 and CD28 molecules</coref> on <coref min="lymphocytes" type="IDENT" id="C5">T lymphocytes</coref> represents one of the most effective signals for T lymphocyte activation and triggering of <coref ref="C4" type="PRON" id="C6">their</coref> cytotoxic effector function.</sentence>
+<sentence id="S3">To identify <coref id="C7">genes</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> are expressed in <coref ref="C5" min="cells" type="IDENT" id="C9">T cells</coref> after stimulation, <coref min="mrna" id="C10">mRNA from <coref ref="C9" min="lymphocytes" type="IDENT" id="C11">T lymphocytes</coref></coref> <coref ref="C10" type="RELAT" id="C12">that</coref> had been activated by the simultaneous stimulation of <coref ref="C4" min="molecules" type="IDENT" id="C13">the CD3 and CD28 trigger molecules</coref> was transcribed for a differential mRNA display analysis into cDNA and was compared with cDNA from CD28- or CD3-activated or resting lymphocytes.</sentence>
+<sentence id="S4">Differential expression was confirmed subsequently by Northern blot analysis.</sentence>
+<sentence id="S5">One of the cDNA fragments expressed specifically in <coref ref="C3" min="cells" type="IDENT" id="C14">CD3- and CD28-activated T cells</coref> was designated <coref id="C15">RP1</coref>.</sentence>
+<sentence id="S6">The predictive protein-coding region of <coref ref="C15" type="IDENT" id="C16">RP1</coref> had a significant homology to <coref ref="C1" type="IDENT" id="C17">members of the recently found adenomatous polyposis coli (APC) protein-binding EB1 gene family</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> codes for yet unknown protein(s).</sentence>
+<sentence id="S7">Bacterially expressed RP1 protein revealed specific binding to wild-type but not to mutated APC protein.</sentence>
+<sentence id="S8">The rapid up-regulation of <coref min="mrna" id="C19">RP1 mRNA</coref> in <coref ref="C14" min="cells" type="IDENT" id="C20">properly activated T cells</coref> suggests that <coref ref="C19" min="gene" type="IDENT" id="C21">this gene</coref> might belong to <coref min="family" id="C22">the immediate/early gene family</coref>, <coref ref="C22" type="RELAT" id="C23">which</coref> controls the signal transduction cascade downstream of the TCR.</sentence>
+<sentence id="S9">As the expression level of the RP1 gene in <coref ref="C20" min="cells" type="IDENT" id="C24">activated T cells</coref> and a spectrum of tumor-derived cell lines correlates with the proliferative status of <coref ref="C24" type="IDENT" id="C25">the cells</coref>, <coref ref="C17" min="members" type="IDENT" id="C26">members of the EB1-like gene family</coref> may not only be involved in the tumorigenesis of colorectal cancers but may also play a role in the proliferative control of normal cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

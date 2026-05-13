@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2214620">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2214620</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[The role of <coref id="C1">glucocorticoid receptors</coref> and <coref id="C2">HLA antigens</coref> in the pathogenesis of <coref id="C3">Cushing's syndrome</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Lymphocytic levels of <coref ref="C1" min="receptors" type="IDENT" id="C5">glucocorticoid receptors</coref></coref> were evaluated in <coref id="C6">114 patients</coref> suffering from <coref ref="C3" min="syndrome" type="IDENT" id="C7">Icenko-Cushing's syndrome</coref>.</sentence>
+<sentence id="S3">Incidence of <coref ref="C2" min="antigens" type="IDENT" id="C8">HLA antigens</coref> was determined in 94 of them.</sentence>
+<sentence id="S4"><coref id="C9">A significant rise of <coref id="C10">A10 and B27 antigen</coref> incidence</coref> compared to <coref ref="C9" type="PRON" id="C11">that</coref> in <coref id="C12">normal subjects</coref> allows <coref ref="C10" min="antigens" type="IDENT" id="C13">these antigens</coref> to be considered genetic markers of <coref ref="C7" min="syndrome" type="IDENT" id="C14">Icenko-Cushing's syndrome</coref>.</sentence>
+<sentence id="S5"><coref ref="C4" min="levels" type="IDENT" id="C15">The levels of <coref ref="C5" min="receptors" type="IDENT" id="C16">glucocorticoid receptors</coref> in lymphocytes</coref> of <coref ref="C6" min="patients" type="IDENT" id="C17">the patients</coref> are lower than in <coref ref="C12" min="subjects" type="IDENT" id="C18">normal subjects</coref> both in the active stage of <coref ref="C14" type="IDENT" id="C19">the disease</coref> and following bilateral total adrenalectomy.</sentence>
+<sentence id="S6"><coref ref="C17" min="patients" type="IDENT" id="C20">The patients carrying <coref id="C21">B27 antigen</coref></coref> had lymphocytic receptor concentrations under the levels of such in <coref ref="C17" min="patients" type="IDENT" id="C22">patients free of the antigen carriage</coref>.</sentence>
+<sentence id="S7"><coref ref="C21" min="antigen" type="IDENT" id="C23">Antigen B27</coref> seems to be a cause of lower levels of <coref ref="C16" min="receptors" type="IDENT" id="C24">glucocorticoid receptors</coref> in blood lymphocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

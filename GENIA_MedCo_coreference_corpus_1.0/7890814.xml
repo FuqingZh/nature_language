@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7890814">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7890814</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation and specificity of <coref min="expression" id="C1">MNDA expression</coref> in monocytes, macrophages, and leukemia/B lymphoma cell lines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="expression" type="IDENT" id="C2">The expression of <coref min="antigen" id="C3">the human myeloid cell nuclear differentiation antigen (MNDA)</coref></coref> was observed specifically in <coref min="cells" id="C4">cells of the granulocyte-macrophage lineage</coref> in our earlier reports.</sentence>
+<sentence id="S3">The specificity of <coref min="expression" id="C5">MNDA expression for <coref ref="C4" min="cells" type="IDENT" id="C6">cells in the granulocyte-macrophage lineage</coref></coref> was reexamined in cell lines established from patients with Philadelphia chromosome-positive chronic myeloid leukemia.</sentence>
+<sentence id="S4"><coref min="lines" id="C7">Cell lines <coref ref="C7" type="RELAT" id="C8">that</coref> expressed <coref ref="C3" type="IDENT" id="C9">MNDA</coref></coref> exhibited myeloid cell features and granulocyte or monocyte differentiation could be induced in vitro, while cell lines exhibiting properties of very early stage cells or multipotential cells did not express <coref ref="C9" type="IDENT" id="C10">MNDA</coref>.</sentence>
+<sentence id="S5">Cells originating from cases of Burkitt's lymphoma were negative.</sentence>
+<sentence id="S6">By contrast, three lymphoblastoid cell lines (immortalized in vitro with Epstein-Barr virus) were weakly positive and <coref ref="C10" type="IDENT" id="C11">MNDA</coref> was up-regulated by interferon-alpha (IFN-alpha) treatment.</sentence>
+<sentence id="S7">As we reported previously, MNDA mRNA level in adherent monocytes is elevated by IFN-alpha; in this study, we further assessed <coref ref="C5" min="expression" type="IDENT" id="C12">MNDA expression in in vitro monocyte-derived macrophages</coref>.</sentence>
+<sentence id="S8"><coref min="agents" id="C13">Three additional agents (endotoxin, phytohemagglutinin, and phorbol ester) and <coref min="conditions" id="C14">other conditions</coref></coref> <coref ref="C14" type="RELAT" id="C15">that</coref> affect function, cytokine production, differentiation, and/or growth of monocytes were examined for <coref ref="C13" type="PRON" id="C16">their</coref> ability to alter <coref ref="C2" min="expression" type="IDENT" id="C17">MNDA expression</coref>.</sentence>
+<sentence id="S9">The results varied with the agent, cell type, and stage of differentiation.</sentence>
+<sentence id="S10">Changes in <coref ref="C17" min="expression" type="IDENT" id="C18">MNDA expression</coref> occurred slowly (hours to days), suggesting that <coref ref="C11" type="IDENT" id="C19">MNDA</coref> could mediate changes realized over a long period.</sentence>
+<sentence id="S11">The results also reveal a discordance in certain MNDA positive cells between steady-state levels or changes in levels of protein and mRNA indicating that the regulation of <coref ref="C18" min="expression" type="IDENT" id="C20">MNDA expression</coref> occurs at more than one point.</sentence>
+<sentence id="S12">Changes in <coref ref="C20" min="expression" type="IDENT" id="C21">MNDA expression</coref> are consistent with a role in opposing macrophage differentiation and activation of monocytes/macrophages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

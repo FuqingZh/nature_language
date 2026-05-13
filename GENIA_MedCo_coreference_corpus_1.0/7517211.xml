@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7517211">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7517211</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HLA-DR-, CD33+, CD56+, CD16- myeloid/natural killer cell acute leukemia: a previously unrecognized form of acute leukemia potentially misdiagnosed as French-American-British acute myeloid leukemia-M3 [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have identified and characterized <coref min="form" id="C1">a previously unrecognized form of acute leukemia</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> shares features of <coref min="cells" id="C3">both myeloid and natural killer (NK) cells</coref>.</sentence>
+<sentence id="S3">From a consecutive series of <coref min="cases" id="C4">350 cases of adult de novo acute myeloid leukemia (AML)</coref>, we identified <coref min="cases" id="C5">20 cases (6%) with a unique immunophenotype</coref>: CD33+, CD56+, CD11a+, CD13lo, CD15lo, CD34+/-, HLA-DR-, CD16-.</sentence>
+<sentence id="S4">Multicolor flow cytometric assays confirmed the coexpression of myeloid (CD33, CD13, CD15) and NK cell-associated (CD56) antigens in each case, whereas <coref min="assays" id="C6">reverse transcription polymerase chain reaction (RT-PCR) assays</coref> confirmed the identity of CD56 (neural cell adhesion molecule) in leukemic blasts.</sentence>
+<sentence id="S5">Although two cases expressed CD4, no case expressed CD2, CD3, or CD8 and no case showed clonal rearrangement of genes encoding the T-cell receptor (TCR beta, gamma, delta).</sentence>
+<sentence id="S6">Leukemic blasts in the majority of cases shared <coref id="C7">unique morphologic features (deeply invaginated nuclear membranes, scant cytoplasm with fine azurophilic granularity, and finely granular Sudan black B and myeloperoxidase cytochemical reactivity)</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> were remarkably similar to <coref ref="C7" type="PRON" id="C9">those</coref> of acute promyelocytic leukemia (APL); particularly the microgranular variant (FAB AML-M3v).</sentence>
+<sentence id="S7">However, <coref ref="C5" min="cases" type="IDENT" id="C10">all 20 cases</coref> lacked the t(15;17) and 17 cases tested lacked <coref min="transcript" id="C11">the promyelocytic/retinoic acid receptor alpha (RAR alpha) fusion transcript</coref> in <coref ref="C6" min="assays" type="IDENT" id="C12">RT-PCR assays</coref>; 12 cases had 46,XX or 46,XY karyotypes, whereas 2 cases had abnormalities of chromosome 17q: 1 with del(17)(q25) and the other with t(11;17)(q23;q21) and <coref ref="C11" min="transcript" type="IDENT" id="C13">the promyelocytic leukemia zinc finger/RAR alpha fusion transcript</coref>.</sentence>
+<sentence id="S8"><coref ref="C4" min="cases" type="IDENT" id="C14">All cases</coref> tested (6/20), including the case with t(11;17), failed to differentiate in vitro in response to <coref min="acid" id="C15">all-trans retinoic acid (ATRA)</coref>, suggesting that <coref ref="C14" min="cases" type="IDENT" id="C16">these cases</coref> may account for <coref id="C17">some APLs</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> have not shown a clinical response to <coref ref="C15" type="IDENT" id="C19">ATRA</coref>.</sentence>
+<sentence id="S9">Four of 6 cases tested showed functional NK cell-mediated cytotoxicity, suggesting a relationship between these unique CD33+, CD56+, CD16- acute leukemias and normal CD56+, CD16- NK precursor cells.</sentence>
+<sentence id="S10">Using a combination of panning and multiparameter flow cytometric sorting, we identified <coref min="cell" id="C20">a normal CD56+, CD33+, CD16- counterpart cell</coref> at a frequency of 1% to 2% in the peripheral blood of healthy individuals.</sentence>
+<sentence id="S11">Our studies suggest that <coref ref="C20" min="form" type="IDENT" id="C21">this form of acute leukemia</coref> may arise from transformation of a precursor cell common to <coref ref="C3" min="lineages" type="IDENT" id="C22">both the myeloid and NK cell lineages</coref>; thus we propose <coref min="designation" id="C23">the designation myeloid/NK acute leukemia</coref>.</sentence>
+<sentence id="S12">Recognition of <coref ref="C23" min="entity" type="IDENT" id="C24">this new leukemic entity</coref> will be important in distinguishing these ATRA-nonresponsive cases from ATRA-responsive true APL.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

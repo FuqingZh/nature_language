@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8898960">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8898960</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Active suppression of the class II transactivator-encoding AIR-1 locus is responsible for the lack of major histocompatibility complex class II gene expression observed during differentiation from B cells to <coref id="C1">plasma cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this study the genetic control of major histocompatibility complex (MHC) class II gene expression during the transition from B cell to <coref id="C3">plasma cell</coref> has been analyzed.</sentence>
+<sentence id="S3">Class II molecules are not expressed in <coref ref="C1" type="IDENT" id="C2">plasma cells</coref> because of an active suppression resulting in the abrogation of class II gene transcription.</sentence>
+<sentence id="S4">We show here that <coref ref="C3" type="IDENT" id="C4">the plasma cell-specific</coref> repressor function, designated SIR (suppressor of immune response genes), does not act directly on the transcription of class II genes, but instead on the transcription of <coref id="C5">the AIR-1 gene</coref>, <coref ref="C5" type="RELAT" id="C6"><coref id="C7">whose</coref> product</coref>, <coref ref="C7" type="APPOS" id="C8">the class II transactivator (CIITA)</coref>, is fundamental for the regulation of the constitutive and inducible expression of <coref min="genes" id="C13">MHC class II genes</coref>.</sentence>
+<sentence id="S5">This was unambiguously demonstrated by <coref id="C9">the fact</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> <coref min="hybrids" id="C15">plasmacytoma x B cell hybrids</coref> carrying an AIR-1 locus derived from <coref ref="C8" type="IDENT" id="C11">CIITA-</coref>expressing cells do not express <coref ref="C11" type="IDENT" id="C12">CIITA-</coref>specific transcripts.</sentence>
+<sentence id="S6">Transfection of a cDNA containing the human CIITA coding sequence under the control of an heterologous promoter restores expression of <coref ref="C13" min="genes" type="PART-WHOLE" id="C14">human MHC class II genes</coref> in <coref ref="C15" type="IDENT" id="C16">the hybrids</coref> and is responsible for de novo expression of <coref ref="C13" min="genes" type="PART-WHOLE" id="C17">mouse MHC class II genes</coref> in both the mouse plasmacytoma cell line and <coref ref="C16" type="IDENT" id="C18">the hybrids</coref>.</sentence>
+<sentence id="S7">These results confirm and extend the notion of the functional conservation of the AIR-1 gene product across species barriers.</sentence>
+<sentence id="S8">Interestingly, in <coref ref="C12" type="IDENT" id="C19">CIITA-</coref>transfected cell hybrids, cell surface expression of the human HLA-DQ heterodimer was not observed.</sentence>
+<sentence id="S9">This result was not attributable to lack of HLA-DQ alpha or -DQ beta transcription, because both transcripts were present in <coref ref="C19" type="IDENT" id="C20">the CIITA-</coref>transfected hybrids, although at reduced levels.</sentence>
+<sentence id="S10">These findings further support our previous observations on the distinct regulation of expression of <coref min="subset" id="C21">the human HLA-DQ class II subset</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> may be thus controlled at the posttranscriptional level by a <coref ref="C20" type="IDENT" id="C23">CIITA-</coref>independent mechanism.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

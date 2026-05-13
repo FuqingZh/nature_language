@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10224278">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10224278</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Grf40</coref>, <coref ref="C1" min="member" type="APPOS" id="C2">A novel Grb2 family member</coref>, is involved in T cell signaling through interaction with <coref id="C3"><coref id="C4">SLP-76</coref> and <coref id="C5">LAT</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We molecularly cloned <coref ref="C1" min="member" type="IDENT" id="C6">a new Grb2 family member</coref>, named <coref ref="C6" type="IDENT" id="C7">Grf40</coref>, containing the common SH3-SH2-SH3 motif.</sentence>
+<sentence id="S3">Expression of <coref ref="C7" type="IDENT" id="C8">Grf40</coref> is predominant in hematopoietic cells, particularly <coref min="cells" id="C9">T cells</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C10">Grf40</coref> binds to <coref ref="C4" type="IDENT" id="C11">the SH2 domain-containing leukocyte protein of 76 kD (SLP-76)</coref> via <coref ref="C10" type="PRON" id="C12">its</coref> SH3 domain more tightly than Grb2.</sentence>
+<sentence id="S5">Incidentally, <coref ref="C10" type="IDENT" id="C13">Grf40</coref> binds to <coref ref="C5" type="IDENT" id="C14">linker for activation of T cells (LAT)</coref> possibly via <coref ref="C13" type="PRON" id="C15">its</coref> SH2 domain.</sentence>
+<sentence id="S6">Overexpression of wild-type Grf40 in <coref ref="C9" min="cells" type="IDENT" id="C16">Jurkat cells</coref> induced a significant increase of SLP-76-dependent interleukin (IL)-2 promoter and nuclear factor of activated T cell (NF-AT) activation upon T cell receptor (TCR) stimulation, whereas the COOH-terminal SH3-deleted Grf40 mutant lacked any recognizable increase in IL-2 promoter activity.</sentence>
+<sentence id="S7">Furthermore, <coref min="mutant" id="C17">the SH2-deleted Grf40 mutant</coref> led to a marked inhibition of these regulatory activities, <coref id="C18">the effect</coref> of <coref ref="C17" type="PRON" id="C19">which</coref> is apparently stronger than <coref ref="C18" type="PRON" id="C20">that</coref> of the SH2-deleted Grb2 mutant.</sentence>
+<sentence id="S8">Our data suggest that <coref ref="C13" type="IDENT" id="C21">Grf40</coref> is an adaptor molecule involved in TCR-mediated signaling through a more efficient interaction than Grb2 with <coref ref="C3" type="IDENT" id="C22"><coref ref="C11" type="IDENT" id="C23">SLP-76</coref> and <coref ref="C14" type="IDENT" id="C24">LAT</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

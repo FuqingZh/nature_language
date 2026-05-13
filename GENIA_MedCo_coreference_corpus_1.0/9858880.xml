@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9858880">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9858880</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In situ RT-PCR detection of <coref min="transcripts" id="C1">Epstein-Barr virus immediate-early transcripts</coref> in <coref min="lymphocytes" id="C2">CD4+ and CD8+ T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">AIDS-related Epstein-Barr virus (EBV)-associated T cell lymphomas are emerging as a new, distinct histopathological entity.</sentence>
+<sentence id="S3"><coref id="C3">The pathway</coref> <coref ref="C3" type="RELAT" id="C4">whereby</coref> <coref id="C5">EBV</coref> infects <coref ref="C2" min="cells" type="IDENT" id="C6">T cells</coref> as well as <coref min="program" id="C7">the initial EBV transcriptional program</coref> in <coref ref="C6" min="cells" type="IDENT" id="C8">T cells</coref> has not been established.</sentence>
+<sentence id="S4">In order to shed light on the early events of <coref min="infection" id="C9">the EBV infection of <coref ref="C8" min="cells" type="IDENT" id="C10">T cells</coref></coref>, we have used <coref id="C11">in situ reverse transcription based polymerase chain reaction (RT-PCR)</coref> to study <coref ref="C7" min="program" type="IDENT" id="C12">the initial EBV transcriptional program</coref> in <coref ref="C10" min="lymphocytes" type="IDENT" id="C13">homogeneous CD4+ and CD8+ lymphocytes</coref>.</sentence>
+<sentence id="S5">Following <coref ref="C9" min="infection" type="IDENT" id="C14">EBV infection</coref>, Epstein-Barr nuclear antigen (EBNA) expression could be detected in <coref ref="C13" min="lymphocytes" type="IDENT" id="C15">T rosetting CD4+ and CD8+ T lymphocytes</coref>.</sentence>
+<sentence id="S6">Only a few cells showed viral capsid antigen (VCA).</sentence>
+<sentence id="S7"><coref ref="C1" min="transcripts" type="IDENT" id="C16">EBV immediate-early gene transcripts</coref> (BZLF1, BRLF1, and BMLF1) encoded in the BamHI Z, R, and M fragments could be detected by <coref ref="C11" min="rt-pcr" type="IDENT" id="C17">in situ RT-PCR</coref> in the EBV producer cell line B95.8.</sentence>
+<sentence id="S8">Both BZLF1 and BRLF1 immediate-early transcripts, but not BMLF1 transcript, could be detected in <coref min="cells" id="C18"><coref ref="C15" min="cells" type="IDENT" id="C19">individual CD4+ and CD8+ T cells</coref> infected with <coref ref="C5" type="IDENT" id="C20">EBV</coref></coref>.</sentence>
+<sentence id="S9">Demonstration of EBV mRNA transcripts encoding immediate-early transcriptional transactivators in <coref ref="C18" min="cells" type="IDENT" id="C21">EBV-infected T cells</coref> provides the first evidence for <coref min="mechanism" id="C22">a possible mechanism</coref> <coref ref="C22" type="RELAT" id="C23">whereby</coref> <coref ref="C20" type="IDENT" id="C24">EBV</coref> could contribute to T cell proliferation and EBV-associated T cell malignancies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

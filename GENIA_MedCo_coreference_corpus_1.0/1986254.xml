@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1986254">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1986254</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Positive and negative regulation of immunoglobulin gene expression by <coref min="enhancer element" id="C1">a novel <coref min="enhancer element" id="C2">B-cell-specific enhancer element</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="enhancer element" type="OTHER" id="C3">A new <coref ref="C2" min="enhancer element" type="IDENT" id="C4">B-cell-specific enhancer element</coref></coref> has been identified 3' of E4 and the octamerlike motifs in <coref min="enhancer" id="C5">the human immunoglobulin heavy-chain gene enhancer</coref>.</sentence>
+<sentence id="S3">Tandem copies of <coref min="MnlI-AluI fragment" id="C6">this 67-bp MnlI-AluI fragment</coref>, when fused to the chloramphenicol acetyltransferase gene driven by <coref id="C7">the conalbumin promoter</coref>, stimulated transcription in <coref id="C8">B cells</coref> but not in <coref min="T cells" id="C9">Jurkat <coref id="C10">T cells</coref></coref> or <coref id="C11">HeLa cells</coref>.</sentence>
+<sentence id="S4">Footprinting analysis revealed that <coref ref="C13" type="APPOS" id="C12">the identical sequence CCGAAACTGAAAAGG</coref>, <coref id="C13">designated E6</coref>, was protected by nuclear extracts from <coref ref="C8" type="IDENT" id="C14">B cells</coref>, <coref ref="C10" type="IDENT" id="C15">T cells</coref>, or <coref ref="C11" type="IDENT" id="C16">HeLa cells</coref>.</sentence>
+<sentence id="S5">Gel mobility shift assays using <coref min="E6 motif" id="C17">a synthetic E6 motif</coref> detected a B-cell-specific complex in addition to a ubiquitous band found also in <coref ref="C15" type="IDENT" id="C18">T cells</coref> and <coref ref="C16" type="IDENT" id="C19">HeLa cells</coref>.</sentence>
+<sentence id="S6">In agreement with the results of gel retardation assays, tandem copies of <coref ref="C17" type="OTHER" id="C20">the E6 motif</coref> stimulated transcription in ARH77 and Raji cells but not in <coref ref="C9" type="OTHER" id="C21">Jurkat</coref> or <coref ref="C19" type="IDENT" id="C22">HeLa cells</coref>.</sentence>
+<sentence id="S7">Furthermore, a mutant E6 motif lost both in vitro binding activity and in vivo enhancer activity.</sentence>
+<sentence id="S8">In striking contrast to <coref min="enhancer" id="C23">the mouse Ig heavy-chain enhancer</coref>, in <coref ref="C23" type="RELAT" id="C24">which</coref> the octamer motif acts as <coref ref="C2" min="enhancer element" type="IDENT" id="C25">a B-cell-specific enhancer element</coref>, <coref ref="C5" type="IDENT" id="C26">the human enhancer</coref> contains an octamerlike sequence with <coref min="sustitution" id="C27">one base substitution</coref> <coref ref="C27" type="RELAT" id="C28">which</coref> bound octamer-binding proteins with only very low affinity and showed no enhancer activity of <coref ref="C27" type="PRON" id="C29">its</coref> own.</sentence>
+<sentence id="S9">Interestingly, <coref ref="C6" min="fragment" type="OTHER" id="C30">the MnlI-AluI fragment</coref> could suppress the basal-level activity of <coref ref="C7" type="IDENT" id="C31">the conalbumin promoter</coref> in both <coref ref="C21" type="OTHER" id="C32">Jurkat</coref> and <coref ref="C22" type="IDENT" id="C33">HeLa cells</coref>.</sentence>
+<sentence id="S10">Moreover, simian virus 40 enhancer activity was blocked by <coref ref="C30" min="fragment" type="IDENT" id="C34">the MnlI-AluI fragment</coref> in <coref ref="C33" type="IDENT" id="C35">HeLa cells</coref> but not in <coref ref="C8" type="IDENT" id="C36">B cells</coref>.</sentence>
+<sentence id="S11">Thus, <coref ref="C1" min="enhancer element" type="OTHER" id="C37">the novel enhancer element identified in this study</coref> is probably a target site for both positive and negative factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

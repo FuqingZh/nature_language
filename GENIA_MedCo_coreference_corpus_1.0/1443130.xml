@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1443130">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1443130</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Membrane receptors for <coref id="C1">aldosterone</coref>: a novel pathway for mineralocorticoid action.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Rapid nongenomic in vitro effects of <coref ref="C1" type="IDENT" id="C2">aldosterone</coref> on intracellular electrolytes, cell volume, and <coref id="C3">Na(+)-H+ antiport</coref> have been found in <coref id="C4">human mononuclear leukocytes (HML)</coref>.</sentence>
+<sentence id="S3">Binding of <coref ref="C2" min="aldosterone" type="OTHER" id="C5">125I-labeled aldosterone</coref> to plasma membranes of <coref ref="C4" type="IDENT" id="C6">HML</coref> shares important features with these functional data.</sentence>
+<sentence id="S4">This includes a very low apparent <coref id="C7">dissociation constant (Kd)</coref> of 0.1 nM for both <coref ref="C5" type="OTHER" id="C8">aldosterone</coref> and the effect on <coref ref="C3" type="IDENT" id="C9">the Na(+)-H(+)-antiport</coref>, a high turnover rate, and the almost exclusive binding selectivity for <coref ref="C8" type="IDENT" id="C10">aldosterone</coref>.</sentence>
+<sentence id="S5">Dexamethasone, RU 26988, corticosterone, ouabain, amiloride, and 18-hydroxyprogesterone were inactive as ligands.</sentence>
+<sentence id="S6">Deoxycorticosterone acetate had an intermediate activity with an apparent <coref ref="C7" type="IDENT" id="C11">Kd</coref> of 100 nM.</sentence>
+<sentence id="S7">These findings are the first to demonstrate membrane binding of <coref ref="C10" type="IDENT" id="C12">aldosterone</coref> being compatible with major aspects of <coref ref="C12" type="PRON" id="C13">its</coref> nongenomic effects.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

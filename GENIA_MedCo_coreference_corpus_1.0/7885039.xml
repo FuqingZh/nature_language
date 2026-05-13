@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7885039">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7885039</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Treatment of <coref min="cells" id="C1">HL60 cells</coref> with various combinations of retinoids and <coref id="C2">1 alpha,25 dihydroxyvitamin D3</coref> results in <coref min="differentiation" id="C3">differentiation towards neutrophils or monocytes</coref> or a failure to differentiate and apoptosis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It is well documented that treatment of <coref ref="C1" min="cells" type="IDENT" id="C4">serum-grown HL60 cells</coref> with <coref min="acid" id="C5">10(-7) M all-trans retinoic acid (all-trans RA)</coref> induces <coref min="differentiation" id="C6">neutrophil differentiation</coref>, whereas treatment with <coref ref="C2" type="IDENT" id="C7">10(-7) M 1 alpha,25 dihydroxyvitamin D3(D3)</coref> induces <coref min="differentiation" id="C8">differentiation towards monocytes</coref>.</sentence>
+<sentence id="S3">In recent investigations, using <coref ref="C4" min="cells" type="IDENT" id="C9">serum-free grown HL60 cells</coref>, we observed that <coref ref="C5" type="IDENT" id="C10">all-trans RA, at 10(-7) M</coref>, did not induce <coref ref="C6" min="differentiation" type="IDENT" id="C11">neutrophil differentiation</coref> and that all-trans RA, at 10(-8) M, reduced <coref min="concentration" id="C12">the D3 concentration</coref> required for <coref ref="C8" min="differentiation" type="IDENT" id="C13">monocyte differentiation</coref> to 5 x 10(-9) M.</sentence>
+<sentence id="S4">In this study, co-operative interactions between <coref id="C14">all-trans and 9-cis RA and D3</coref> <coref ref="C14" type="RELAT" id="C15">which</coref> promote <coref ref="C3" min="differentiation" type="IDENT" id="C16">neutrophil and monocyte differentiation</coref> of <coref ref="C1" min="cells" type="IDENT" id="C17">HL60 cells</coref> have been analysed in detail.</sentence>
+<sentence id="S5">Treatment of <coref ref="C9" min="cells" type="IDENT" id="C18">serum-free grown HL60 cells</coref> with <coref id="C19">5 x 10(-7) M all-trans RA or 9-cis RA</coref> resulted in sub-optimal neutrophil differentiation (up to 25% mature cells).</sentence>
+<sentence id="S6">As shown for <coref ref="C5" type="IDENT" id="C20">all-trans RA</coref>, <coref id="C21">9-cis RA</coref> cooperated with <coref id="C22">D3</coref> to promote <coref ref="C13" min="differentiation" type="IDENT" id="C23">monocyte differentiation</coref>.</sentence>
+<sentence id="S7">Culture of <coref ref="C17" min="cells" type="IDENT" id="C24">HL60 cells</coref> in 5 x 10(-7) M 9-cis RA together with a wide range of <coref ref="C12" min="concentration" type="IDENT" id="C25">concentrations of <coref ref="C22" type="IDENT" id="C26">D3</coref></coref> resulted in promotion of <coref ref="C11" min="differentiation" type="IDENT" id="C27">neutrophil differentiation</coref> at 10(-15)-10(-12) D3, a failure to differentiate and apoptosis at 10(-11)-10(-10) M D3, followed by co-operativity between <coref ref="C21" type="IDENT" id="C28">9-cis RA</coref> and 5 x 10(-9) M D3 in inducing <coref ref="C23" min="differentiation" type="IDENT" id="C29">monocyte differentiation</coref> in the absence of <coref ref="C27" min="differentiation" type="IDENT" id="C30">neutrophil differentiation</coref>.</sentence>
+<sentence id="S8">Similar results were obtained when <coref ref="C24" min="cells" type="IDENT" id="C31">HL60 cells</coref> were treated with <coref ref="C19" type="IDENT" id="C32">5 x 10(-7) all-trans RA</coref> together with a wide range of <coref ref="C25" min="concentrations" type="IDENT" id="C33">concentrations of <coref ref="C26" type="IDENT" id="C34">D3</coref></coref>.</sentence>
+<sentence id="S9">Cross titration analyses of the effects of 9-cis RA and D3 on HL60 cell differentiation were undertaken to determine the boundaries of the concentrations of each agent, alone and in combination, that give rise to <coref ref="C16" min="differentiation" type="IDENT" id="C35">optimal neutrophil and monocyte differentiation</coref> of <coref ref="C31" type="IDENT" id="C36">HL60 cells</coref>.</sentence>
+<sentence id="S10">The observed cooperativities between either <coref ref="C14" type="IDENT" id="C37"><coref ref="C28" type="IDENT" id="C38">9-cis RA</coref> or <coref ref="C5" type="IDENT" id="C39">all-trans RA</coref> and <coref ref="C34" type="IDENT" id="C40">D3</coref></coref> have important implications for the use of combinations of <coref ref="C37" min="agents" type="IDENT" id="C41">these agents</coref> in differentiation therapy.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1371788">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1371788</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Gangliosides</coref> suppress <coref min="production" id="C2">tumor necrosis factor production</coref> in human monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Both normal and malignant cells contain <coref ref="C1" type="IDENT" id="C3">gangliosides</coref> as important cell membrane constituents that, after being shed, may influence cells of the immune system.</sentence>
+<sentence id="S3">We have studied the impact of <coref ref="C3" type="IDENT" id="C4">gangliosides</coref> on <coref min="expression" id="C5">the expression of TNF</coref> in blood monocytes and in <coref min="cell line" id="C6">the monocytic cell line Mono Mac 6</coref>.</sentence>
+<sentence id="S4">Although under standard culture conditions, <coref ref="C4" min="gangliosides" type="OTHER" id="C7">bovine brain gangliosides</coref> (100 micrograms/ml) suppressed LPS-stimulated <coref ref="C2" min="production" type="IDENT" id="C8">TNF production</coref> 5-fold in <coref id="C9">PBMC</coref> and 10-fold in <coref ref="C6" min="cells" type="IDENT" id="C10">Mono Mac 6 cells</coref>, suppression was more efficient under serum-free conditions.</sentence>
+<sentence id="S5">Looking at <coref ref="C12" min="gangliosides" type="APPOS" id="C11">highly purified gangliosides</coref>, <coref id="C12">GD3, GD1a, GM3, GM2, and GM1</coref> were all effective in reducing <coref ref="C8" min="production" type="IDENT" id="C13">TNF production</coref> in <coref ref="C9" type="IDENT" id="C14">PBMC</coref>, and in <coref ref="C10" type="IDENT" id="C15">Mono Mac 6</coref> by factor 10 to 50.</sentence>
+<sentence id="S6">The suppressive activity was lost in molecules, lacking the sugar moiety or the lipid moiety.</sentence>
+<sentence id="S7"><coref ref="C4" type="IDENT" id="C16">Gangliosides</coref> appear to act at an early step of activation in that TNF transcripts were reduced and the mobilization of the nuclear factor kappa B was blocked.</sentence>
+<sentence id="S8">Furthermore, in time kinetics, <coref ref="C16" type="IDENT" id="C17">gangliosides</coref> were effective for up to 30 min after addition of LPS, but not thereafter.</sentence>
+<sentence id="S9">However, the expression of <coref id="C18">the CD14 Ag</coref>, <coref ref="C18" min="receptor molecule" type="APPOS" id="C19">a receptor molecule for LPS-LPS binding protein complexes</coref>, was unaffected by <coref ref="C17" type="IDENT" id="C20">gangliosides</coref>.</sentence>
+<sentence id="S10">Finally, when using Staphylococcus aureus or platelet activating factor as a stimulus, <coref ref="C20" type="IDENT" id="C21">gangliosides</coref> were able to suppress <coref ref="C13" min="production" type="IDENT" id="C22">TNF production</coref> in <coref ref="C15" min="cells" type="IDENT" id="C23">Mono Mac 6 cells</coref> by factor 5 to 10, as well.</sentence>
+<sentence id="S11">On the other hand, phorbol ester-induced production of O2- was similar in cells treated with and without <coref ref="C21" type="IDENT" id="C24">gangliosides</coref>.</sentence>
+<sentence id="S12">Taken together, our data demonstrate that <coref ref="C5" min="expression" type="IDENT" id="C25">TNF gene expression</coref> in monocytes induced by different types of stimuli can be blocked by <coref ref="C24" type="IDENT" id="C26">gangliosides</coref> at an early step of signal transduction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

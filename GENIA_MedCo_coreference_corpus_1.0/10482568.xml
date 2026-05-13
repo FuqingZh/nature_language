@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10482568">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10482568</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Target structures of <coref min="response" id="C1">the CD8(+)-T-cell response to <coref id="C21">human cytomegalovirus</coref></coref>: the 72-kilodalton major immediate-early protein revisited.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cell-mediated immunity plays an essential role in the control of infection with <coref ref="C21" type="IDENT" id="C4">the human cytomegalovirus (HCMV)</coref>.</sentence>
+<sentence id="S3">However, only a few CD8(+)-T-cell epitopes are known, with the majority being contained in <coref id="C22">the pp65 phosphoprotein</coref>, <coref ref="C22" type="RELAT" id="C23">which</coref> is believed to dominate <coref ref="C1" min="response" type="IDENT" id="C3">the CD8(+)-T-cell response to <coref ref="C4" type="IDENT" id="C5">HCMV</coref></coref>.</sentence>
+<sentence id="S4">Here, we have readdressed the issue of CD8(+) T cells specific for <coref min="protein" id="C24">the 72-kDa major immediate-early protein (IE-1)</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> is nonstructural but is found very early and throughout the replicative cycle.</sentence>
+<sentence id="S5">Using a novel flow-cytometric assay, we were able to identify <coref min="epitopes" id="C26">CD8(+)-T-cell epitopes</coref> (by IE-1 peptide-specific induction of cytokine synthesis) and simultaneously measure the frequency of cells directed against <coref ref="C26" type="PRON" id="C27">them</coref>.</sentence>
+<sentence id="S6">For this purpose, 81 pentadecamer peptides covering the complete 491-amino-acid sequence of <coref ref="C24" type="IDENT" id="C10">IE-1</coref> were tested on peripheral blood mononuclear cells of anti-HCMV immunoglobulin G-seropositive donors.</sentence>
+<sentence id="S7">At least <coref min="epitopes" id="C28">10 new epitopes</coref> were identified, and the fine specificity and presenting HLA molecule of <coref ref="C28" min="first" type="PART-WHOLE" id="C30">the first of <coref ref="C28" type="PRON" id="C29">them</coref></coref> was determined.</sentence>
+<sentence id="S8"><coref min="frequencies" id="C31">The frequencies of CD8(+) T cells</coref> directed against <coref ref="C10" type="IDENT" id="C12">IE-1</coref> were similar to <coref ref="C31" type="PRON" id="C32">those</coref> directed against <coref id="C13">pp65</coref> in <coref min="donors" id="C34">donors tested with known <coref ref="C13" type="IDENT" id="C33">pp65-</coref>derived peptides</coref>.</sentence>
+<sentence id="S9">Importantly, additional testing of a corresponding set of peptides covering the complete sequence of <coref ref="C33" type="IDENT" id="C15">pp65</coref> on <coref ref="C34" type="PART-WHOLE" id="C36">10 of <coref ref="C34" type="IDENT" id="C35">these donors</coref></coref> identified <coref id="C37">individuals</coref> <coref ref="C37" type="RELAT" id="C38">whose</coref> CD8(+) T cells recognized <coref ref="C12" type="IDENT" id="C17">IE-1</coref> but not <coref ref="C15" type="IDENT" id="C18">pp65</coref> and vice versa, clearly illustrating that <coref ref="C18" type="PART-WHOLE" id="C39">either protein</coref> may be a major target.</sentence>
+<sentence id="S10">In summary, our results suggest that <coref ref="C17" type="IDENT" id="C19">IE-1</coref> is far more important as a CD8(+)-T-cell target than current opinion suggests.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

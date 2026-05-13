@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9428921">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9428921</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HLA binding characteristics and generation of cytotoxic lymphocytes against <coref min="peptides" id="C1">peptides derived from oncogenic proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">AIMS AND BACKGROUND: Structurally altered proteins (derived from chromosomal translocations or gene mutations) can be considered tumor specific antigens and represent an attractive target for a T-cell mediated response.</sentence>
+<sentence id="S3">T lymphocytes recognize antigens in the form of peptides bound to HLA-molecules.</sentence>
+<sentence id="S4">MATERIALS AND METHODS: <coref ref="C1" min="peptides" type="IDENT" id="C2">Peptides derived from oncogenic proteins</coref> were screened for the presence of <coref min="motifs" id="C3">HLA binding motifs;</coref> <coref min="binding" id="C4">actual binding</coref> were evaluated by HLA stabilization experiments using transfectants and specific anti-HLA antibodies.</sentence>
+<sentence id="S5">Specific lymphocytes were induced by in vitro peptide sensitization and screened by thymidine uptake or cellular cytotoxic assays.</sentence>
+<sentence id="S6">RESULTS: We identified <coref min="peptides" id="C5"><coref min="peptides" id="C6">peptides derived from EWS/FLI-1 fusion protein and from mutated K-RAS protein (encompassing respectively the fusion point and the mutation at position 12)</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> showed binding motif for <coref id="C8"><coref id="C9">HLA-Cw*0702</coref> and <coref id="C10">HLA-A3</coref></coref> respectively</coref>.</sentence>
+<sentence id="S7">The actual binding of <coref ref="C5" min="peptides" type="IDENT" id="C11">these peptides</coref> was analysed in a stabilization assay.</sentence>
+<sentence id="S8">We detected binding for the EWS/FLI-1 peptide and for 5 RAS peptides (1 wild type and 4 mutated).</sentence>
+<sentence id="S9">The effect of temperature, <coref id="C12">beta 2-microglobulin (beta 2-m)</coref> and <coref id="C13">fetal calf serum (FCS)</coref> on the binding and the stability of the HLA/peptide complex was studied.</sentence>
+<sentence id="S10"><coref min="temperature" id="C14">A low temperature (26 degrees C)</coref> increased <coref min="binding" id="C15">the binding both in <coref ref="C8" type="IDENT" id="C16"><coref ref="C10" type="IDENT" id="C17">HLA-A3</coref> and <coref ref="C9" type="IDENT" id="C18">HLA-Cw*0702</coref></coref></coref>, while <coref ref="C13" type="IDENT" id="C19">FCS</coref> reduced <coref ref="C15" type="PRON" id="C20">it</coref>.</sentence>
+<sentence id="S11"><coref ref="C12" type="IDENT" id="C21">beta 2-m</coref> increased the binding to <coref ref="C17" min="molecule" type="IDENT" id="C22">the HLA-A3 molecule</coref> but did not influence the binding to <coref ref="C18" type="IDENT" id="C23">the HLA-Cw*0702</coref>.</sentence>
+<sentence id="S12">The stability of already formed complexed was somewhat different in the <coref ref="C16" type="IDENT" id="C24"><coref ref="C22" type="IDENT" id="C25">HLA-A3</coref> and <coref ref="C23" min="system" type="IDENT" id="C26">HLA-Cw*0702 system</coref></coref>: <coref ref="C24" type="PRON" id="C27">both</coref> were more stable at <coref ref="C14" type="IDENT" id="C28">26 degrees C</coref> than at 37 degrees C but while <coref id="C29"><coref ref="C21" type="IDENT" id="C30">the beta 2-m</coref> and <coref ref="C19" type="IDENT" id="C31">FCS</coref></coref> did not influence the stability of the HLA-A3/peptide complex, <coref ref="C29" type="PRON" id="C32">they</coref> seemed to cause opposite effects in <coref ref="C26" min="system" type="IDENT" id="C33">the HLA-Cw*0702 system</coref> (beta 2-m stabilized and FCS destabilized the complex).</sentence>
+<sentence id="S13">Finally, we were able to generate a specific CD8+ CTL line against a K-RAS mutated peptide.</sentence>
+<sentence id="S14">CONCLUSIONS: Although <coref ref="C3" min="motifs" type="IDENT" id="C34">binding motifs</coref> and <coref ref="C4" min="binding" type="IDENT" id="C35">actual HLA binding</coref> can be detected in several cases, the generation of a cellular response is infrequent, confirming that <coref ref="C35" min="binding" type="IDENT" id="C36">HLA binding</coref> is necessary but not sufficient to obtain an in vitro response.</sentence>
+<sentence id="S15">Further optimization of culture conditions, type of Antigen Presenting Cells (APC), peptides, use of stabilizers like <coref ref="C30" type="IDENT" id="C37">beta 2-m</coref> are still needed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

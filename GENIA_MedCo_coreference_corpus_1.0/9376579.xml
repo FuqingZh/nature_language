@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9376579">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9376579</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of <coref min="expression" id="C1">mRNA expression of <coref id="C2">a novel human myeloid-selective CCAAT/enhancer binding protein gene (C/EBP epsilon)</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">Human C/EBP epsilon</coref> is a newly cloned gene coding for <coref min="protein" id="C4">a CCAAT/enhancer binding protein</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> may be involved in the regulation of myeloid differentiation.</sentence>
+<sentence id="S3">Our studies showed that <coref min="levels" id="C6">levels of <coref id="C7">C/EBP epsilon mRNA</coref></coref> were markedly increased in <coref min="cells" id="C8">NB4 cells (promyelocytic leukemia line)</coref>, because <coref ref="C7" type="PRON" id="C9">they</coref> were induced by <coref id="C10">9-cis retinoic acid (9-cis RA)</coref> to differentiate towards <coref id="C11">granulocytes</coref>.</sentence>
+<sentence id="S4"><coref min="accumulation" id="C12">Accumulation of <coref ref="C7" type="IDENT" id="C13">C/EBP epsilon mRNA</coref></coref> occurred as early as 1 hour after exposure of <coref ref="C8" min="cells" type="IDENT" id="C14">NB4 cells</coref> to 9-cis RA (5 x 10(-7) mol/L); and at 48 hours, levels were increased by 5.1-fold.</sentence>
+<sentence id="S5">Dose-response studies showed that 10(-7) to 10(-6) mol/L 9-cis RA (12 hours) resulted in peak levels of <coref ref="C13" type="IDENT" id="C15">C/EBP epsilon mRNA;</coref> but even 10(-10) mol/L 9-cis RA increased <coref ref="C6" min="levels" type="IDENT" id="C16">levels of <coref ref="C15" min="transcripts" type="IDENT" id="C17">these transcripts</coref></coref>.</sentence>
+<sentence id="S6">NB4 cells pulse-exposed (30 minutes) to <coref id="C18">all-trans retinoic acid (ATRA)</coref>, washed, and cultured (3 days) with either <coref id="C19">dimethylsulfoxide (DMSO)</coref> or <coref id="C20">hexamethylene bisacetamide (HMBA)</coref> had a prominent increase in <coref ref="C16" min="levels" type="IDENT" id="C21">levels of <coref ref="C15" type="IDENT" id="C22">C/EBP epsilon mRNA</coref></coref> and an increase in granulocytic differentiation, but exposure to either <coref ref="C19" type="IDENT" id="C23">DMSO</coref> or <coref ref="C20" type="IDENT" id="C24">HMBA</coref> alone had no effect on base levels of <coref ref="C3" type="IDENT" id="C25">C/EBP epsilon</coref> and did not induce differentiation.</sentence>
+<sentence id="S7">Macrophage-differentiation of NB4 reduced levels of <coref ref="C22" type="IDENT" id="C26">C/EBP epsilon mRNA</coref>.</sentence>
+<sentence id="S8">Nuclear run-off assays and half-life studies showed that <coref ref="C12" min="accumulation" type="IDENT" id="C27">accumulation of <coref ref="C26" type="IDENT" id="C28">C/EBP epsilon mRNA</coref> by <coref ref="C10" type="IDENT" id="C29">9-cis RA</coref></coref> was due to enhanced transcription.</sentence>
+<sentence id="S9">Furthermore, <coref ref="C27" min="accumulation" type="IDENT" id="C30">this C/EBP epsilon mRNA accumulation</coref> did not require synthesis of new protein factors because <coref ref="C29" type="IDENT" id="C31">9-cis RA</coref> induced <coref ref="C30" min="accumulation" type="IDENT" id="C32">C/EBP epsilon mRNA accumulation</coref> in the absence of new protein synthesis.</sentence>
+<sentence id="S10"><coref ref="C18" type="IDENT" id="C33">ATRA</coref> also induced expression of C/EBP epsilon protein in <coref ref="C14" min="cells" type="IDENT" id="C34">NB4 cells</coref>, as shown by Western blotting.</sentence>
+<sentence id="S11">In contrast to the increase of C/EBP epsilon in 9-cis RA-mediated granulocytic differentiation, the DMSO-induced differentiation of HL-60 cells down the granulocytic pathway was associated with an initial reduction of <coref ref="C21" min="levels" type="IDENT" id="C35">C/EBP epsilon mRNA levels</coref>.</sentence>
+<sentence id="S12">In summary, we have discovered that <coref ref="C1" min="expression" type="IDENT" id="C36">expression of <coref ref="C28" type="IDENT" id="C37">C/EBP epsilon mRNA</coref></coref> is markedly enhanced as the NB4 promyelocytes are induced by <coref id="C38">retinoids</coref> to differentiate towards <coref ref="C11" type="IDENT" id="C39">granulocytes</coref>.</sentence>
+<sentence id="S13">This induction of <coref ref="C36" min="expression" type="IDENT" id="C40">C/EBP epsilon mRNA expression</coref> is transcriptionally mediated and occurs in the absence of synthesis of additional protein factors.</sentence>
+<sentence id="S14">We suspect that the C/EBP epsilon promoter/enhancer contains <coref min="element" id="C41">a retinoic acid-response element</coref> <coref ref="C41" type="RELAT" id="C42">that</coref> is directly stimulated by <coref ref="C38" type="IDENT" id="C43">retinoids</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

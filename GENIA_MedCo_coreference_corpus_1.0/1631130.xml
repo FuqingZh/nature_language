@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1631130">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1631130</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="initiation" id="C1">Cell cycle-dependent initiation</coref> and <coref min="abrogation" id="C2">lineage-dependent abrogation</coref> of <coref min="expression" id="C3"><coref id="C4">GATA-1</coref> expression</coref> in <coref min="hematopoietic progenitors" id="C5">pure differentiating hematopoietic progenitors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The programmed activation/repression of transcription factors in early hematopoietic differentiation has not yet been explored.</sentence>
+<sentence id="S3"><coref ref="C4" type="IDENT" id="C6">The DNA-binding protein GATA-1</coref> is required for normal erythroid development and regulates erythroid-expressed genes in maturing erythroblasts.</sentence>
+<sentence id="S4">We analyzed <coref ref="C3" min="expression" type="IDENT" id="C7"><coref ref="C6" type="IDENT" id="C8">GATA-1</coref> expression</coref> in early human adult hematopoiesis by using <coref min="system" id="C9">an in vitro system</coref> in <coref ref="C9" type="RELAT" id="C10">which</coref> <coref ref="C5" min="hematopoietic progenitors" type="OTHER" id="C11">"pure" early hematopoietic progenitors</coref> are induced to gradual and synchronized differentiation selectively along the erythroid or granulocyte-macrophage pathway by differential treatment with <coref min="growth factors" id="C12">hematopoietic growth factors</coref>.</sentence>
+<sentence id="S5">The <coref ref="C8" type="IDENT" id="C13">GATA-1</coref> gene, though virtually silent in quiescent progenitors, is activated after entrance into the cell cycle upon stimulation with <coref ref="C12" min="growth factors" type="IDENT" id="C14">hematopoietic growth factors</coref>.</sentence>
+<sentence id="S6">Subsequently, increasing expression along the erythroid pathway contrasts with an abrupt downregulation in the granulocyte-macrophage lineage.</sentence>
+<sentence id="S7">These results suggest <coref min="model" id="C15">a microenvironment-directed, two-step model for <coref ref="C7" min="expression" type="IDENT" id="C16"><coref ref="C13" type="IDENT" id="C17">GATA-1</coref> expression</coref> in <coref ref="C11" min="hematopoietic progenitors" type="OTHER" id="C18">differentiating hematopoietic progenitors</coref></coref> <coref ref="C15" type="RELAT" id="C19">that</coref> involves (i) <coref ref="C1" min="initiation" type="IDENT" id="C20">cycle-dependent initiation</coref> and (ii) <coref ref="C2" type="OTHER" id="C21">lineage-dependent maintenance or suppression</coref>.</sentence>
+<sentence id="S8">Hypothetically, on/off switches of lineage-restricted transactivators may underlie the binary fate decisions of <coref ref="C18" type="OTHER" id="C22">hematopoietic progenitors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

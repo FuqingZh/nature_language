@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9625770">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9625770</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="pathwy" id="C1">The human toll signaling pathway</coref>: divergence of nuclear factor kappaB and JNK/SAPK activation upstream of <coref id="C2">tumor necrosis factor receptor-associated factor 6 (TRAF6)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="homologue" id="C3">The human homologue of Drosophila Toll (hToll)</coref> is a recently cloned receptor of the interleukin 1 receptor (IL-1R) superfamily, and has been implicated in the activation of adaptive immunity.</sentence>
+<sentence id="S3">Signaling by <coref ref="C3" type="IDENT" id="C4">hToll</coref> is shown to occur through sequential recruitment of the adapter molecule MyD88 and the IL-1R-associated kinase.</sentence>
+<sentence id="S4"><coref id="C5"><coref ref="C2" type="IDENT" id="C6">Tumor necrosis factor receptor-activated factor 6 (TRAF6)</coref> and the nuclear factor kappaB (NF-kappaB)-inducing kinase (NIK)</coref> are <coref ref="C5" type="PRON" id="C7">both</coref> involved in subsequent steps of NF-kappaB activation.</sentence>
+<sentence id="S5">Conversely, a dominant negative version of <coref ref="C6" type="IDENT" id="C8">TRAF6</coref> failed to block hToll-induced activation of stress-activated protein kinase/c-Jun NH2-terminal kinases, thus suggesting an early divergence of <coref ref="C1" min="pathways" type="IDENT" id="C9">the two pathways</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

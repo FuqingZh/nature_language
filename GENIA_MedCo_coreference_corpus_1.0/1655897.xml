@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1655897">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1655897</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription factors" id="C1">Nuclear transcription factors</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> bind to elements of <coref min="promoter" id="C3">the IL-2 promoter</coref>.</sentence>
+<sentence id="S2">Induction requirements in <coref min="T cells" id="C4">primary human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Prior studies have identified <coref min="elements" id="C5">several elements</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> contribute to the activity of <coref ref="C3" min="promoter" type="IDENT" id="C7">the IL-2 promoter</coref> in <coref ref="C9" min="T cell line" type="APPOS" id="C8">the stimulated T cell line</coref>, <coref id="C9">Jurkat</coref>.</sentence>
+<sentence id="S4"><coref id="C10">The sites</coref> and <coref ref="C10" type="PRON" id="C11">their</coref> corresponding nuclear binding factors include: <coref id="C12"><coref id="C13">NF-kappa B, AP-1</coref>, AP-3, OCT-1, and <coref id="C14">NF-AT</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C14" type="IDENT" id="C15">The latter</coref> "nuclear factor for activated T cells" likely contributes to the tissue specificity of <coref min="expression" id="C16">IL-2 gene expression</coref>.</sentence>
+<sentence id="S6">Using electrophoretic mobility shift assays, we have studied <coref ref="C12" type="IDENT" id="C17">these transcription factors</coref> in <coref ref="C4" min="T cells" type="IDENT" id="C18">primary T cells</coref> from human blood to verify <coref ref="C17" type="PRON" id="C19">their</coref> presence in a physiologic setting and to identify <coref id="C20">the signals</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> stimulate factor activity.</sentence>
+<sentence id="S7"><coref ref="C17" type="IDENT" id="C22">All factors</coref> are induced in the nuclei of T cells upon activation with mitogens but not with exogenous IL-2 growth factor.</sentence>
+<sentence id="S8">However, the signaling requirements and sensitivity to protein synthesis inhibitors differ considerably.</sentence>
+<sentence id="S9">Only the activities for <coref ref="C13" min="sites" type="OTHER" id="C23">NF-AT and AP-1 sites</coref> require <coref id="C24">two signals</coref> for optimal induction, i.e., <coref id="C25">PMA</coref> plus either <coref id="C26">lectin</coref> or <coref id="C27">antibody</coref> to the CD3 or CD28 surface molecules.</sentence>
+<sentence id="S10">Other factors are induced by <coref ref="C26" type="IDENT" id="C28">lectin</coref>, <coref ref="C27" type="IDENT" id="C29">antibody</coref>, and/or <coref ref="C25" type="IDENT" id="C30">PMA</coref> alone.</sentence>
+<sentence id="S11">After appropriate stimulation, <coref ref="C13" type="IDENT" id="C31">both NF-AT and AP-1</coref> are peculiarly sensitive to the protein synthesis inhibitor anisomycin.</sentence>
+<sentence id="S12">Our data correlate the activity of <coref ref="C31" type="IDENT" id="C32">NF-AT and AP-1</coref> in gel shift assays with <coref ref="C24" min="signals requirements" type="IDENT" id="C33">the two signals requirements</coref> for <coref ref="C16" min="expression" type="IDENT" id="C34">IL-2 gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

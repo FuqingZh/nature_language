@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1931834">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1931834</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Synergism between two distinct elements of <coref min="enhancer" id="C1">the <coref id="C2">HTLV-I</coref> enhancer</coref> during activation by the trans-activator of <coref ref="C2" type="IDENT" id="C3">HTLV-I</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have conducted functional studies of <coref ref="C1" min="enhancer elements" type="IDENT" id="C4">the enhancer elements of <coref ref="C3" type="IDENT" id="C5">human T-cell leukemia virus type I (HTLV-I)</coref></coref> using <coref min="T-cell lines" id="C6">the human T-cell lines Jurkat and MOLT 4</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> are negative for <coref ref="C5" type="IDENT" id="C8">HTLV-I</coref>, and <coref id="C9">MT-2 and TL-Mor</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> carry the proviral genome of <coref ref="C8" type="IDENT" id="C11">HTLV-I</coref>.</sentence>
+<sentence id="S3"><coref min="elements" id="C12">Two distinct elements</coref> have been implicated in function of <coref ref="C4" min="enhancer" type="IDENT" id="C13">the <coref ref="C11" type="IDENT" id="C14">HTLV-I</coref> enhancer</coref>.</sentence>
+<sentence id="S4">One is <coref ref="C12" min="core element" type="OTHER" id="C15">the 21-base-pair (bp) core element</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> is responsible for trans-activation by <coref id="C17">the HTLV-I trans-activator p40tax</coref> and <coref ref="C15" type="RELAT" id="C18">that</coref> has the ability to bind to <coref id="C19">cyclic-AMP responsive element binding factor (CREB)-like factor(s)</coref>.</sentence>
+<sentence id="S5"><coref ref="C12" type="OTHER" id="C20">The other</coref> is <coref min="region" id="C21">a region interposed between <coref min="elements" id="C22">the 21-bp elements</coref></coref>.</sentence>
+<sentence id="S6">In this study we demonstrate that <coref min="subfragment" id="C23">a subfragment (C26)</coref> in <coref ref="C21" min="region" type="IDENT" id="C24">the region between <coref ref="C22" min="elements" type="IDENT" id="C25">the 21-bp elements</coref></coref> is involved in trans-activation by <coref ref="C17" type="IDENT" id="C26">p40tax</coref>, possibly through binding to <coref min="nuclear factor" id="C27">an NF-kappa B-like nuclear factor</coref> or factors.</sentence>
+<sentence id="S7">Formation of the protein-DNA complex with <coref ref="C23" min="subfragment" type="IDENT" id="C28">the C26 subfragment</coref> was positively affected by <coref ref="C26" type="IDENT" id="C29">p40tax</coref>.</sentence>
+<sentence id="S8"><coref ref="C28" min="element" type="IDENT" id="C30">The C26 element</coref> conferred partial responsiveness to <coref ref="C29" type="IDENT" id="C31">p40tax</coref> when linked to one copy of <coref ref="C25" min="element" type="IDENT" id="C32">the 21-bp element</coref> <coref ref="C32" type="RELAT" id="C33">that</coref>, by <coref ref="C32" type="PRON" id="C34">itself</coref>, showed little activation in response to <coref ref="C31" type="IDENT" id="C35">p40tax</coref>.</sentence>
+<sentence id="S9">However, <coref ref="C30" min="element" type="IDENT" id="C36">the C26 element</coref> alone, even when repeated, could not be activated by <coref ref="C35" type="IDENT" id="C37">p40tax</coref>, unlike other NF-kappa B-binding elements.</sentence>
+<sentence id="S10">In contrast, <coref ref="C36" min="element" type="IDENT" id="C38">the C26 element</coref> <coref ref="C38" type="PRON" id="C39">itself</coref> was profoundly activated upon stimulation with 12-O-tetradecanoylphorbol-13-acetate.</sentence>
+<sentence id="S11">These findings therefore suggest that <coref ref="C13" min="enhancer" type="IDENT" id="C40">the <coref ref="C14" type="IDENT" id="C41">HTLV-I</coref> enhancer</coref> contains multiple functional elements, including <coref min="binding sites" id="C42">binding sites for at least <coref ref="C19" type="IDENT" id="C43">CREB</coref>- and <coref ref="C27" min="factors" type="IDENT" id="C44">NF-kappa B-like factors</coref></coref>, <coref ref="C42" type="RELAT" id="C45">which</coref> synergistically cooperate in activation of <coref ref="C40" min="enhancer" type="IDENT" id="C46">the <coref ref="C41" type="IDENT" id="C47">HTLV-I</coref> enhancer</coref> in response to <coref ref="C37" type="IDENT" id="C48">p40tax</coref>.</sentence>
+<sentence id="S12">Our results also demonstrate that TPA-dependent activation of <coref ref="C46" min="enhancer" type="IDENT" id="C49">the <coref ref="C47" type="IDENT" id="C50">HTLV-I</coref> enhancer</coref> may be mediated through <coref ref="C38" min="element" type="IDENT" id="C51">the C26 element</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

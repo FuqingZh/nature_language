@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7575565">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7575565</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">HMG-I</coref> binds to GATA motifs: implications for an HPFH syndrome.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have examined binding of <coref ref="C1" type="IDENT" id="C2">the nuclear protein HMG-I</coref> to <coref min="promoter" id="C3">the human gamma-globin promoter</coref>.</sentence>
+<sentence id="S3">We find that <coref ref="C2" type="IDENT" id="C4">HMG-I</coref> binds preferentially to the more 3' of <coref min="pair" id="C5">a pair of GATA motifs</coref> in <coref ref="C3" min="promoter" type="IDENT" id="C6">the gamma-globin promoter</coref>; <coref ref="C5" min="motif" type="IDENT" id="C7">this paired motif</coref> is bound by the erythroid factor GATA-1.</sentence>
+<sentence id="S4"><coref min="mutation" id="C8">A naturally occurring mutation (-175 T-C) in the area bound by <coref ref="C4" type="IDENT" id="C9">HMG-I</coref></coref> results in overexpression of gamma-globin in adult red blood cells (HPFH) and up-regulation of <coref ref="C6" min="promoter" type="IDENT" id="C10">the gamma-globin promoter</coref> in in vitro expression assays; <coref ref="C9" type="IDENT" id="C11">HMG-I</coref> does not bind to <coref ref="C8" min="sequence" type="IDENT" id="C12">this mutant sequence</coref>.</sentence>
+<sentence id="S5">A survey of <coref min="motif" id="C13">GATA motifs from other globin cis-elements</coref> demonstrates <coref ref="C11" type="IDENT" id="C14">HMG-I</coref> binding to most of <coref ref="C13" type="PRON" id="C15">them</coref>.</sentence>
+<sentence id="S6">These findings implicate <coref ref="C14" type="IDENT" id="C16">HMG-I</coref> in the HPFH phenotype; we speculate that <coref ref="C16" type="PRON" id="C17">it</coref> may participate in the formation of <coref min="complexes" id="C18">multiprotein complexes</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> regulate globin gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

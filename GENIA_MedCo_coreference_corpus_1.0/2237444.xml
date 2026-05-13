@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2237444">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2237444</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of gene expression with <coref id="C1">double-stranded phosphorothioate oligonucleotides</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Alteration of gene transcription by inhibition of <coref id="C3">specific transcriptional regulatory proteins</coref></coref> is necessary for determining how <coref ref="C2" type="IDENT" id="C4">these factors</coref> participate in cellular differentiation.</sentence>
+<sentence id="S3">The functions of <coref ref="C3" min="proteins" type="IDENT" id="C5">these proteins</coref> can be antagonized by several methods, each with specific limitations.</sentence>
+<sentence id="S4">Inhibition of sequence-specific DNA-binding proteins was achieved with <coref ref="C1" type="IDENT" id="C6"><coref id="C7">double-stranded (ds) phosphorothioate oligonucleotides</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> contained octamer or kappa B consensus sequences</coref>.</sentence>
+<sentence id="S5"><coref id="C9">The phosphorothioate oligonucleotides</coref> specifically bound either octamer transcription factor or nuclear factor (NF)-kappa B.</sentence>
+<sentence id="S6">The modified oligonucleotides accumulated in cells more effectively than <coref min="oligonucleotides" id="C10">standard ds oligonucleotides</coref> and modulated gene expression in a specific manner.</sentence>
+<sentence id="S7">Octamer-dependent activation of a reporter plasmid or NF-kappa B-dependent activation of the human immunodeficiency virus (HIV) enhancer was inhibited when the appropriate phosphorothioate oligonucleotide was added to a transiently transfected B cell line.</sentence>
+<sentence id="S8">Addition of <coref ref="C9" min="oligonucleotides" type="IDENT" id="C11"><coref id="C12">phosphorothioate oligonucleotides</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> contained the octamer consensus</coref> to Jurkat T leukemia cells inhibited interleukin-2 (IL-2) secretion to <coref id="C14">a degree</coref> similar to <coref ref="C14" type="PRON" id="C15">that</coref> observed with a mutated octamer site in the IL-2 enhancer.</sentence>
+<sentence id="S9"><coref ref="C10" min="oligonucleotides" type="IDENT" id="C16">The ds phosphorothioate oligonucleotides</coref> probably compete for binding of specific transcription factors and may provide anti-viral, immunosuppressive, or other therapeutic effects.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

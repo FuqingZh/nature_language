@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9018790">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9018790</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Evaluation of monoclonal anti-D reagents using <coref id="C1">D variant cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="ANTIBODIES" id="C3">Monoclonal anti-D antibodies submitted to the Third Monoclonal International Workshop</coref> were evaluated against a number of <coref ref="C1" type="IDENT" id="C2">D variant cells</coref> using standard serological techniques.</sentence>
+<sentence id="S3"><coref ref="C3" min="ANTIBODIES" type="OTHER" id="C4">The monoclonal antibodies</coref> were able to discriminate between <coref min="CELLS" id="C5">the cells of Categories Va, VI and DFR</coref> but not Category III cells.</sentence>
+<sentence id="S4"><coref ref="C5" min="CELLS" type="OTHER" id="C6">Cells within each category</coref> did not give any aberrant results.</sentence>
+<sentence id="S5">The Rh:33 cells behaved as normal Rh(D) positive cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

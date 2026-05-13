@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9834092">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9834092</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of NF-kappa B, AP-1, NFAT, and STAT1 nuclear import in <coref id="C1">T lymphocytes</coref> by noninvasive delivery of peptide carrying <coref min="nuclear localization sequence" id="C2">the nuclear localization sequence of NF-kappa B p50</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of <coref ref="C1" type="IDENT" id="C3">T lymphocytes</coref> by Ags or cytokines results in translocation of the transcription factors NF-kappa B, AP-1, NFAT, and STAT from the cytoplasm into the nucleus.</sentence>
+<sentence id="S3">The first step in the nuclear import process is recognition of a nuclear localization sequence (NLS) within the karyophilic protein by a cytoplasmic receptor such as the importin (karyopherin)-alpha subunit.</sentence>
+<sentence id="S4">The NLSs of <coref id="C4"><coref id="C5">NF-kappa B</coref>, <coref id="C6">AP-1</coref>, and <coref id="C7">NFAT</coref></coref> differ and the NLS of <coref id="C8">STAT1</coref> has not yet been identified.</sentence>
+<sentence id="S5">Herein we demonstrate that <coref min="nuclear import" id="C9">the inducible nuclear import of <coref id="C10"><coref ref="C5" type="IDENT" id="C11">NF-kappa B</coref>, <coref ref="C6" type="IDENT" id="C12">AP-1</coref>, <coref ref="C7" type="IDENT" id="C13">NFAT</coref>, and <coref ref="C8" type="IDENT" id="C14">STAT1</coref></coref> in <coref ref="C3" type="IDENT" id="C15">Jurkat T lymphocytes</coref></coref> is significantly inhibited by a cell-permeable peptide carrying <coref ref="C2" min="nls" type="IDENT" id="C16">the NLS of the NF-kappa B p50 subunit</coref>.</sentence>
+<sentence id="S6">NLS peptide-mediated disruption of the nuclear import of <coref ref="C10" min="transcription factors" type="IDENT" id="C17">these transcription factors</coref> results in inhibition of I kappa B alpha and IL-2 gene expression, processes dependent on <coref ref="C11" type="IDENT" id="C18">NF-kappa B</coref> or the combination of <coref ref="C4" type="IDENT" id="C19"><coref ref="C18" type="IDENT" id="C20">NF-kappa B</coref>, <coref ref="C12" type="IDENT" id="C21">AP-1</coref>, and <coref ref="C13" type="IDENT" id="C22">NFAT</coref></coref>.</sentence>
+<sentence id="S7">Further, we show that inhibitory NLS peptide interacts in vitro with a cytoplasmic NLS receptor complex comprised of the Rch1/importin (karyopherin)-beta heterodimer expressed in <coref ref="C15" type="IDENT" id="C23">Jurkat T cells</coref>.</sentence>
+<sentence id="S8">Taken together, these data indicate that <coref ref="C9" min="import" type="IDENT" id="C24">the inducible nuclear import of <coref ref="C17" type="IDENT" id="C25"><coref ref="C20" type="IDENT" id="C26">NF-kappa B</coref>, <coref ref="C21" type="IDENT" id="C27">AP-1</coref>, <coref ref="C22" type="IDENT" id="C28">NFAT</coref>, and <coref ref="C14" type="IDENT" id="C29">STAT1</coref></coref> in <coref ref="C23" type="IDENT" id="C30">Jurkat T cells</coref></coref> can be regulated by NLS peptide delivered noninvasively to the cytoplasm of <coref ref="C30" type="IDENT" id="C31">Jurkat T cells</coref> to target members of the importin (karyopherin)-alpha beta NLS receptor complex.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

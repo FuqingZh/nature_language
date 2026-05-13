@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8163464">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8163464</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">A novel heterodimerization partner</coref> for <coref id="C2">thyroid hormone receptor</coref>.</sentence>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Peroxisome proliferator-activated receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Retinoid-like receptors play a central role in hormonal responses by forming <coref id="C4">heterodimers</coref> with other nuclear hormone receptors.</sentence>
+<sentence id="S4">In this study we have identified <coref ref="C3" min="receptor" type="IDENT" id="C5">the peroxisome proliferator-activated receptor (PPAR)</coref> as <coref ref="C5" type="IDENT" id="C6">a new thyroid hormone receptor (THR) auxiliary nuclear protein</coref>, heterodimerizing with <coref ref="C2" type="IDENT" id="C7">THR</coref> in solution.</sentence>
+<sentence id="S5">Although <coref ref="C4" min="heterodimers" type="IDENT" id="C8">these heterodimers</coref> do not recognize a classical thyroid hormone response element (TRE) characterized by direct repeat separated by four nucleotides (DR+4), <coref ref="C5" type="IDENT" id="C9">PPAR</coref> behaves as a dominant negative regulator of <coref id="C10">thyroid hormone (TH) action</coref>.</sentence>
+<sentence id="S6">However, a TH-dependent positive effect is elicited by selective interaction of <coref id="C11">the THR beta-PPAR</coref> but not the THR alpha-PPAR heterodimer with a novel TRE (DR+2).</sentence>
+<sentence id="S7">The critical region of <coref ref="C11" type="IDENT" id="C12">THR beta</coref> was mapped to 3 amino acids in the distal box of the DNA binding domain.</sentence>
+<sentence id="S8">Hence, <coref ref="C9" type="IDENT" id="C13">PPAR</coref> can positively or negatively influence <coref ref="C10" min="action" type="IDENT" id="C14">TH action</coref> depending on TRE structure and THR isotype.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

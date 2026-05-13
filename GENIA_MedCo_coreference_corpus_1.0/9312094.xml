@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9312094">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9312094</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="domain" id="C1">The DNA binding domain of <coref id="C2">the A-MYB transcription factor</coref></coref> is responsible for <coref min="activity" id="C3"><coref ref="C2" type="PRON" id="C4">its</coref> B cell-specific activity</coref> and binds to <coref min="protein" id="C5">a B cell 110-kDa nuclear protein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Expression studies as well as the use of transgenic animals have demonstrated that <coref ref="C2" type="IDENT" id="C6">the A-MYB transcription factor</coref> plays central and specific role in the regulation of mature B cell proliferation and/or differentiation.</sentence>
+<sentence id="S3">Furthermore, <coref ref="C6" type="PRON" id="C7">it</coref> is highly expressed in Burkitt's lymphoma cells and may participate in the pathogenesis of this disease.</sentence>
+<sentence id="S4">We have therefore investigated <coref min="activity" id="C8">the transcriptional activity of <coref ref="C6" type="IDENT" id="C9">A-MYB</coref></coref> and <coref ref="C8" type="PRON" id="C10">its</coref> regulation in several human lymphoid cell lines using co-transfection assays and show that <coref ref="C9" type="IDENT" id="C11">A-MYB</coref> is transcriptionally active in all the B cell lines studied, but not in T cells.</sentence>
+<sentence id="S5">In particular the best responder cell line was the Burkitt's cell line Namalwa.</sentence>
+<sentence id="S6"><coref ref="C3" min="activity" type="IDENT" id="C12">The activity of <coref ref="C11" type="IDENT" id="C13">A-MYB</coref> in <coref min="cells" id="C14">B and not T cells</coref></coref> was observed when either an artificial construct or the c-MYC promoter was used as a reporter.</sentence>
+<sentence id="S7">Furthermore, the functional domains responsible for DNA binding, transactivation, and negative regulation, previously characterized in a fibroblast context, were found to have similar activity in B cells.</sentence>
+<sentence id="S8">The region of <coref ref="C13" type="IDENT" id="C15">A-MYB</coref> responsible for <coref ref="C12" min="activity" type="IDENT" id="C16">the B cell specific activity</coref> was defined to be the N-terminal 218 amino acids containing <coref ref="C1" min="domain" type="IDENT" id="C17">the DNA binding domain</coref>.</sentence>
+<sentence id="S9">Finally, <coref ref="C5" min="protein" type="IDENT" id="C18">a 110-kDa protein</coref> has been identified in the nuclei of <coref ref="C14" min="cell lines" type="IDENT" id="C19">all the B, but not T, cell lines</coref> <coref ref="C18" type="RELAT" id="C20">that</coref> specifically binds to this A-MYB N-terminal domain.</sentence>
+<sentence id="S10">We hypothesize that <coref ref="C18" min="protein" type="IDENT" id="C21">this 110-kDa protein</coref> may be a functionally important B cell-specific co-activator of <coref ref="C15" type="IDENT" id="C22">A-MYB</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

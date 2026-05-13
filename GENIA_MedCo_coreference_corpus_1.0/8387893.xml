@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8387893">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8387893</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Mice deficient for <coref id="C2">the 55 kd tumor necrosis factor receptor</coref></coref> are resistant to endotoxic shock, yet succumb to L. monocytogenes infection.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The multiple biological activities of <coref id="C3">tumor necrosis factor (TNF)</coref> are mediated by <coref ref="C2" min="receptors" type="IDENT" id="C4">two distinct cell surface receptors of 55 kd (TNFRp55)</coref> and 75 kd (TNFRp75).</sentence>
+<sentence id="S3">Using gene targeting, we generated a TNFRp55-deficient mouse strain.</sentence>
+<sentence id="S4">Cells from <coref ref="C2" type="IDENT" id="C5">TNFRp55-</coref>/-mutant mice lack expression of <coref ref="C5" type="IDENT" id="C6">TNFRp55</coref> but display normal numbers of high affinity TNFRp75 molecules.</sentence>
+<sentence id="S5">Thymocyte development and lymphocyte populations are unaltered, and clonal deletion of potentially self-reactive T cells is not impaired.</sentence>
+<sentence id="S6">However, TNF signaling is largely abolished, as judged by the failure of <coref ref="C3" type="IDENT" id="C7">TNF</coref> to induce NF-kappa B in T lymphocytes from <coref ref="C1" type="IDENT" id="C8">TNFRp55-deficient mice</coref>.</sentence>
+<sentence id="S7">The loss of TNFRp55 function renders mice resistant to lethal dosages of either lipopolysaccharides or S. aureus enterotoxin B.</sentence>
+<sentence id="S8">In contrast, <coref ref="C8" min="mice" type="IDENT" id="C9">TNFRp55-deficient mice</coref> are severely impaired to clear L. monocytogenes and readily succumb to infection.</sentence>
+<sentence id="S9">Thus, <coref ref="C6" type="IDENT" id="C10">the 55 kd TNFR</coref> plays a decisive role in the host's defense against <coref id="C11">microorganisms</coref> and <coref ref="C11" type="PRON" id="C12">their</coref> pathogenic factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

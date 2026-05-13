@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10024618">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10024618</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Daidzein and genistein glucuronides in vitro are weakly estrogenic and activate <coref min="cells" id="C1">human natural killer cells</coref> at nutritionally relevant concentrations.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Daidzein and genistein glucuronides (DG and GG)</coref>, <coref ref="C2" min="metabolites" type="APPOS" id="C3">major isoflavone metabolites</coref>, may be partly responsible for biological effects of <coref id="C4">isoflavones</coref>, such as estrogen receptor binding and natural killer cell (NK) activation or inhibition.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C5"><coref id="C6">DG</coref> and <coref id="C7">GG</coref></coref> were synthesized using 3-methylcholanthrene-induced rat liver microsomes.</sentence>
+<sentence id="S4">The Km and Vmax for <coref id="C8">daidzein</coref> and <coref id="C9">genistein</coref> were 9.0 and 7.7 micromol/L, and 0.7 and 1.6 micromol/(mg protein. min), respectively.</sentence>
+<sentence id="S5">The absence of ultraviolet absorbance maxima shifts in the presence of sodium acetate confirmed that the synthesized products were 7-O-glucuronides.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C10"><coref ref="C6" type="IDENT" id="C11">DG</coref> and <coref ref="C7" type="IDENT" id="C12">GG</coref></coref> were further purified by a Sephadex LH-20 column.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C13"><coref ref="C11" type="IDENT" id="C14">DG</coref> and <coref ref="C12" type="IDENT" id="C15">GG</coref></coref> competed with the binding of 17beta-(3H) estradiol to estrogen receptors of B6D2F1 mouse uterine cytosol.</sentence>
+<sentence id="S8">The concentrations required for 50% displacement of 17beta-(3H) estradiol (CB50) were: 17beta-estradiol, 1.34 nmol/L; diethylstilbestrol, 1.46 nmol/L; <coref ref="C8" type="IDENT" id="C16">daidzein</coref>, 1.6 micromol/L; <coref ref="C14" type="IDENT" id="C17">DG</coref>, 14.7 micromol/L; <coref ref="C9" type="IDENT" id="C18">genistein</coref>, 0.154 micromol/L; <coref ref="C15" type="IDENT" id="C19">GG</coref>, 7.27 micromol/L.</sentence>
+<sentence id="S9">In human peripheral blood NK cells, genistein at &lt;0.5 micromol/L and DG and GG at 0.1-10 micromol/L enhanced NK cell-mediated K562 cancer cell killing significantly (P &lt; 0.05).</sentence>
+<sentence id="S10">At &gt; 0.5 micromol/L, <coref ref="C18" type="IDENT" id="C20">genistein</coref> inhibited NK cytotoxicity significantly (P &lt; 0.05).</sentence>
+<sentence id="S11"><coref ref="C13" type="IDENT" id="C21">The glucuronides</coref> only inhibited NK cytotoxicity at 50 micromol/L.</sentence>
+<sentence id="S12"><coref ref="C4" type="IDENT" id="C22">Isoflavones</coref>, and especially the isoflavone glucuronides, enhanced activation of <coref ref="C1" min="cells" type="IDENT" id="C23">NK cells</coref> by interleukin-2 (IL-2), additively.</sentence>
+<sentence id="S13">At physiological concentrations, <coref ref="C21" type="IDENT" id="C24"><coref ref="C17" type="IDENT" id="C25">DG</coref> and <coref ref="C19" type="IDENT" id="C26">GG</coref></coref> were weakly estrogenic, and <coref ref="C24" type="PRON" id="C27">they</coref> activated <coref ref="C23" min="cells" type="IDENT" id="C28">human NK cells</coref> in nutritionally relevant concentrations in vitro, probably at a site different from IL-2 action.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

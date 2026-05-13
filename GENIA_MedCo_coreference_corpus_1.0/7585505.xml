@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7585505">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7585505</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="program" id="C1">The normal cell cycle activation program</coref> is exploited during <coref min="infection" id="C2">the infection of <coref min="lymphocytes" id="C3">quiescent B lymphocytes</coref> by <coref id="C4">Epstein-Barr virus</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="lymphocytes" id="C5">B lymphocytes in the peripheral circulation</coref> are maintained in a non-proliferative state.</sentence>
+<sentence id="S3">Antigen recognition stimulates limited proliferation, whereas <coref ref="C2" min="infection" type="IDENT" id="C6">infection with <coref ref="C4" type="IDENT" id="C7">Epstein-Barr virus (EBV)</coref></coref> results in continual proliferation and the outgrowth of immortal cell lines.</sentence>
+<sentence id="S4">Because it is not clear at which point in cell cycle <coref ref="C5" min="lymphocytes" type="IDENT" id="C8">the peripheral B lymphocytes</coref> are arrested, we characterized the expression of several cell cycle-associated genes in quiescent and stimulated cells.</sentence>
+<sentence id="S5">We show that the expression of <coref min="genes" id="C9">four cell genes</coref>, <coref ref="C9" type="APPOS" id="C10">cdc-2, cyclin E, CD23, and cyclin D2</coref>, are up-regulated approximately 100-fold as a result of EBV-mediated immortalization.</sentence>
+<sentence id="S6">Because <coref ref="C9" min="genes" type="IDENT" id="C11">these genes</coref> play a positive role in cell proliferation, we suggest that <coref ref="C6" min="switch" type="IDENT" id="C12">this regulatory switch</coref> contributes to controlling entry into the cell cycle.</sentence>
+<sentence id="S7">Transient stimulation of <coref ref="C3" min="lymphocytes" type="IDENT" id="C13">quiescent B lymphocytes</coref> with either a cocktail of anti-CD40, anti-IgM, and IL4, or <coref ref="C7" type="IDENT" id="C14">EBV</coref> results in the rapid expression of <coref ref="C11" min="genes" type="IDENT" id="C15">the same four genes</coref>, suggesting that, after <coref ref="C6" type="IDENT" id="C16">infection</coref>, <coref ref="C14" type="IDENT" id="C17">EBV</coref> exploits <coref ref="C1" min="program" type="IDENT" id="C18">the normal program of B-lymphocyte cell cycle activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

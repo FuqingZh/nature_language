@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8530384">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8530384</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="characterization" id="C1">Functional characterization of the murine homolog of <coref min="coactivator" id="C2">the B cell-specific coactivator BOB.1/OBF.1</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">B cell-specific transcriptional promoter activity mediated by the octamer motif requires <coref min="protein" id="C3">the Oct1 or Oct2 protein</coref> and additional B cell-restricted cofactors.</sentence>
+<sentence id="S3"><coref ref="C2" min="cofactor" type="IDENT" id="C4">One such cofactor</coref>, <coref ref="C4" type="APPOS" id="C5">BOB.1/OBF.1</coref>, was recently isolated from human B cells.</sentence>
+<sentence id="S4">Here, we describe the isolation and <coref ref="C1" min="characterization" type="IDENT" id="C6">detailed characterization of the murine homolog</coref>.</sentence>
+<sentence id="S5">Full-length cDNAs and genomic clones were isolated, and the gene structure was determined.</sentence>
+<sentence id="S6">Comparison of the deduced amino acids shows 88% sequence identity between <coref id="C7">mouse and human BOB.1/OBF.1.</coref></sentence>
+<sentence id="S7">The NH2-terminal 126 amino acids of <coref ref="C4" type="IDENT" id="C8">BOB.1/OBF.1</coref> are both essential and sufficient for interaction with the POU domains of <coref ref="C3" type="IDENT" id="C9">either Oct1 or Oct2</coref>.</sentence>
+<sentence id="S8">This protein-protein interaction does not require the simultaneous binding of Oct proteins to <coref id="C10">DNA</coref>, and high resolution footprinting of <coref min="interaction" id="C11">the Oct-DNA interaction</coref> reveals that binding of <coref ref="C8" type="IDENT" id="C12">BOB.1/OBF.1</coref> to <coref ref="C9" type="IDENT" id="C13">Oct1 or Oct2</coref> does not alter <coref ref="C11" min="interaction" type="IDENT" id="C14">the interaction with <coref ref="C10" type="IDENT" id="C15">DNA</coref></coref>.</sentence>
+<sentence id="S9"><coref ref="C12" type="IDENT" id="C16">BOB.1/OBF.1</coref> can efficiently activate octamer-dependent promoters in fibroblasts; however, <coref ref="C16" type="PRON" id="C17">it</coref> fails to stimulate octamer-dependent enhancer activity.</sentence>
+<sentence id="S10">Fusion of subdomains of <coref ref="C7" type="IDENT" id="C18">BOB.1/OBF.1</coref> with the GAL4 DNA binding domain reveals that <coref min="domains" id="C19">both NH2- and COOH-terminal domains of <coref ref="C18" type="IDENT" id="C20">BOB.1/OBF.1</coref></coref> contribute to full transactivation function, <coref ref="C19" min="domain" type="IDENT" id="C21">the COOH-terminal domain</coref> is more efficient in this transactivation assay.</sentence>
+<sentence id="S11">Consistent with the failure of full-length BOB.1/OBF.1 to stimulate octamer-dependent enhancer elements in non B cells, the GAL4 fusions likewise only stimulate from a promoter-proximal position.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10357820">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10357820</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Repression by <coref id="C1"><coref id="C2">Ikaros</coref> and Aiolos</coref> is mediated through histone deacetylase complexes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Here we show that <coref ref="C1" type="IDENT" id="C3">the lymphoid lineage-determining factors Ikaros and Aiolos</coref> can function as strong transcriptional repressors.</sentence>
+<sentence id="S3">This function is mediated through two repression domains and is dependent upon the promoter context and cell type.</sentence>
+<sentence id="S4">Repression by <coref ref="C2" min="proteins" type="IDENT" id="C4">Ikaros proteins</coref> correlates with hypo-acetylation of core histones at promoter sites and is relieved by histone deacetylase inhibitors.</sentence>
+<sentence id="S5">Consistent with these findings, Ikaros and <coref ref="C4" type="PRON" id="C5">its</coref> repression domains can interact in vivo and in vitro with <coref min="family" id="C6">the mSin3 family of co-repressors</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> bind to histone deacetylases.</sentence>
+<sentence id="S6">Based on these and our recent findings of associations between <coref ref="C4" type="IDENT" id="C8">Ikaros</coref> and Mi-2-HDAC, we propose that Ikaros family members modulate gene expression during lymphocyte development by recruiting distinct histone deacetylase complexes to specific promoters.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

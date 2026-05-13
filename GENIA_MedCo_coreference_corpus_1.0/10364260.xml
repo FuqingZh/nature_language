@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10364260">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10364260</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="macrophages" id="C1">Human alveolar macrophages</coref> are markedly deficient in <coref min="activity" id="C2">REF-1 and AP-1 DNA binding activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although many functions of <coref ref="C1" min="macrophages" type="IDENT" id="C3">human alveolar macrophages</coref> are altered compared with <coref min="cell" id="C4"><coref ref="C3" type="PRON" id="C5">their</coref> precursor cell</coref>, <coref ref="C4" min="monocyte" type="APPOS" id="C6">the blood monocyte (monocyte)</coref>, the reason(s) for these functional changes have not been determined.</sentence>
+<sentence id="S3">We recently reported that <coref ref="C3" min="macrophages" type="IDENT" id="C7">human alveolar macrophages</coref> do not express <coref min="activity" id="C8">AP-1 DNA binding activity</coref> (Monick, M. M., Carter, A. B., Gudmundsson, G., Geist, L. J., and Hunninghake, G. W. (1998) Am. J. Physiol. 275, L389-L397).</sentence>
+<sentence id="S4">To determine why <coref ref="C7" min="macrophages" type="IDENT" id="C9">alveolar macrophages</coref> do not express <coref ref="C8" min="activity" type="IDENT" id="C10">AP-1 DNA binding activity</coref>, we first showed that there was not a decrease in expression of <coref min="proteins" id="C11">the FOS and JUN proteins</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> make up the AP-1 complex.</sentence>
+<sentence id="S5">There was, however, a significant difference in the amounts of <coref min="protein" id="C13">the nuclear protein</coref>, <coref ref="C13" type="APPOS" id="C14">REF-1 (which regulates AP-1 DNA binding by altering the redox status of FOS and JUN proteins)</coref>, in <coref ref="C9" min="macrophages" type="IDENT" id="C15">alveolar macrophages</coref> compared with <coref ref="C4" type="IDENT" id="C16">monocytes</coref>.</sentence>
+<sentence id="S6">In addition, in vitro differentiation of <coref ref="C16" type="IDENT" id="C17">monocytes</coref> to a macrophage-like cell resulted in decreased amounts of <coref ref="C13" type="IDENT" id="C18">REF-1</coref>.</sentence>
+<sentence id="S7">Finally, addition of <coref ref="C18" type="IDENT" id="C19">REF-1</coref> from activated monocytes to alveolar macrophage nuclear proteins resulted in a marked increase in AP-1 DNA binding.</sentence>
+<sentence id="S8">These studies strongly suggest that the process of differentiation of <coref ref="C17" type="IDENT" id="C20">monocytes</coref> into <coref ref="C15" min="macrophages" type="IDENT" id="C21">alveolar macrophages</coref> is associated with a loss of <coref ref="C2" min="activity" type="IDENT" id="C22">REF-1 and AP-1 activity</coref>.</sentence>
+<sentence id="S9">This observation may explain, in part, some of the functional differences observed for <coref ref="C21" min="macrophages" type="IDENT" id="C23">alveolar macrophages</coref> compared with <coref ref="C20" type="IDENT" id="C24">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

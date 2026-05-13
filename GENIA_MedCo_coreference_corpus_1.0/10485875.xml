@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10485875">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10485875</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref id="C41">protein phosphatase 2A</coref> induces serine/threonine phosphorylation, subcellular redistribution, and functional inhibition of <coref id="C10">STAT3</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Signal transducers and activators of transcription (STATs)</coref> are rapidly phosphorylated on tyrosine residues in response to cytokine and growth factor stimulation of cell surface receptors.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">STATs</coref> hereafter are translocated to <coref id="C31">the nucleus</coref> <coref ref="C31" type="RELAT" id="C32">where</coref> <coref ref="C2" type="PRON" id="C33">they</coref> act as transcription factors.</sentence>
+<sentence id="S4">Recent reports suggest that serine phosphorylation of <coref ref="C2" min="stats" type="IDENT" id="C3">STATs</coref> also is involved in the regulation of <coref ref="C3" type="IDENT" id="C34">STAT-</coref>mediated gene transcription.</sentence>
+<sentence id="S5">Here, we studied the role of serine/threonine phosphatases in <coref ref="C10" type="IDENT" id="C11">STAT3</coref> signaling in human antigen-specific CD4(+) T cell lines and cutaneous T cell lymphoma lines, expressing a constitutively activated <coref ref="C11" type="IDENT" id="C6">STAT3</coref>.</sentence>
+<sentence id="S6">We show that <coref min="inhibitor" id="C35">an inhibitor of protein phosphatases (PPs) PP1/PP2A</coref>, <coref ref="C35" type="APPOS" id="C36">calyculin A</coref>, induces (i) phosphorylation of <coref ref="C6" type="IDENT" id="C8">STAT3</coref> on serine and threonine residues, (ii) inhibition of STAT3 tyrosine phosphorylation and DNA binding activity, and (iii) relocation of <coref ref="C8" type="IDENT" id="C14">STAT3</coref> from the nucleus to the cytoplasm.</sentence>
+<sentence id="S7">Similar results were obtained with other PP2A inhibitors (okadaic acid, endothall thioanhydride) but not with inhibitors of PP1 (tautomycin) or PP2B (cyclosporine A).</sentence>
+<sentence id="S8">Pretreatment with the broad serine/threonine kinase inhibitor staurosporine partly blocked <coref ref="C36" type="IDENT" id="C37">the calyculin A-</coref>induced STAT3 phosphorylation, whereas inhibitors of serine/threonine kinases, such as mitogen-activated protein kinase-1 extracellular-regulated kinase-kinase, mitogen-activated protein p38 kinase, and phosphatidylinositol 3-kinase, did not.</sentence>
+<sentence id="S9">In conclusion, we provide <coref id="C38">evidence</coref> <coref ref="C38" type="RELAT" id="C39">that</coref> <coref ref="C41" type="IDENT" id="C22">PP2A</coref> plays a crucial role in the regulation of <coref min="phosphorylation" id="C40">STAT3 phosphorylation</coref> and subcellular distribution in T cells.</sentence>
+<sentence id="S10">Moreover, our findings suggest that the level of <coref ref="C40" min="phosphorylation" type="IDENT" id="C27">STAT3 phosphorylation</coref> is balanced between a staurosporine-sensitive kinase(s) and <coref ref="C22" type="IDENT" id="C25">PP2A</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

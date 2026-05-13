@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8423993">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8423993</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Ras oncogene transformation of <coref min="B lymphoblasts" id="C1">human B lymphoblasts</coref> is associated with <coref min="activation" id="C2">lymphocyte activation</coref> and with a block of differentiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C3">The p21ras small GTP binding proteins</coref> participate in signal transduction from cell surface receptors and affect neoplastic transformation and development in many different cell types.</sentence>
+<sentence id="S3">In the present study, we examined the relationship between ras transformation and differentiation of <coref min="B llymphocytes" id="C4">human B lymphocytes</coref>.</sentence>
+<sentence id="S4">We show that the constitutive expression of <coref min="oncogene" id="C5">the T24 Ha-ras oncogene</coref> in <coref ref="C1" min="B lymphoblasts" type="OTHER" id="C6">EBV-immortalized B lymphoblasts</coref> was associated with the induction of <coref min="subunit" id="C7">the interleukin 2 receptor alpha subunit</coref>, with an impaired immunoglobulin gene expression, altered adhesion properties and increased survival in serum-free medium.</sentence>
+<sentence id="S5">Since induction of <coref ref="C7" min="subunit" type="IDENT" id="C8">the IL-2 receptor alpha subunit</coref> is a hallmark of <coref ref="C2" min="activation" type="IDENT" id="C9">lymphocyte activation</coref>, we suggest that <coref ref="C3" type="OTHER" id="C10">p21ras</coref> naturally triggers B cell activation.</sentence>
+<sentence id="S6"><coref ref="C4" min="lymphocytes" type="OTHER" id="C11">The ras-transformed lymphocytes</coref> displayed <coref min="IL-2r" id="C12">a fully functional IL-2r</coref>, as assessed by c-fos induction following treatment with IL-2; nevertheless, <coref ref="C11" type="PRON" id="C13">they</coref> were not growth stimulated by <coref ref="C12" min="lymphokine" type="OTHER" id="C14">this lymphokine</coref>.</sentence>
+<sentence id="S7">The decreased expression of immunoglobulin genes indicates that <coref ref="C5" min="oncogene" type="IDENT" id="C15">the ras oncogene</coref> blocks terminal differentiation to plasma cells, possibly by inhibiting the activity of lymphocyte-specific transcription factors.</sentence>
+<sentence id="S8">Somewhat unexpectedly, the constitutive <coref ref="C10" type="IDENT" id="C16">p21ras</coref> activity did not cause an increased DNA binding of transcription factors PEA1 (AP1), PEA3, Oct-2 or NF-kB.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2352328">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2352328</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Epstein-Barr virus nuclear antigen 2</coref> transactivates <coref id="C2">latent membrane protein LMP1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Several lines of evidence are compatible with <coref id="C3">the hypothesis</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C1" type="IDENT" id="C5">Epstein-Barr virus (EBV) nuclear antigen 2 (EBNA-2)</coref> or <coref id="C6">leader protein (EBNA-LP)</coref> affects expression of <coref ref="C2" type="IDENT" id="C7">the EBV latent infection membrane protein LMP1</coref>.</sentence>
+<sentence id="S3">We now demonstrate the following.</sentence>
+<sentence id="S4">(i) Acute transfection and expression of <coref ref="C5" type="IDENT" id="C8">EBNA-2</coref> under control of simian virus 40 or Moloney murine leukemia virus promoters resulted in increased LMP1 expression in P3HR-1-infected Burkitt's lymphoma cells and the P3HR-1 or Daudi cell line.</sentence>
+<sentence id="S5">(ii) Transfection and <coref id="C9">expression of <coref ref="C6" type="IDENT" id="C10">EBNA-LP</coref></coref> alone had no effect on <coref min="expression" id="C11">LMP1 expression</coref> and did not act synergistically with <coref ref="C8" type="IDENT" id="C12">EBNA-2</coref> to affect <coref ref="C11" min="expression" type="IDENT" id="C13">LMP1 expression</coref>.</sentence>
+<sentence id="S6">(iii) <coref ref="C13" min="expression" type="IDENT" id="C14">LMP1 expression</coref> in Daudi and P3HR-1-infected cells was controlled at the mRNA level, and <coref ref="C9" min="expression" type="IDENT" id="C15">EBNA-2 expression</coref> in Daudi cells increased LMP1 mRNA.</sentence>
+<sentence id="S7">(iv) No other EBV genes were required for <coref min="transactivaion" id="C16">EBNA-2 transactivation of <coref ref="C7" type="IDENT" id="C17">LMP1</coref></coref> since cotransfection of recombinant <coref id="C18">EBNA-2 expression vectors</coref> and genomic LMP1 DNA fragments enhanced <coref ref="C14" min="expression" type="IDENT" id="C19">LMP1 expression</coref> in the EBV-negative B-lymphoma cell lines BJAB, Louckes, and BL30.</sentence>
+<sentence id="S8">(v) An EBNA-2-responsive element was found within <coref id="C20">the -512 to +40 LMP1 DNA</coref> since <coref ref="C20" type="IDENT" id="C21">this DNA</coref> linked to a chloramphenicol acetyltransferase reporter gene was transactivated by cotransfection with <coref ref="C18" min="vector" type="IDENT" id="C22">an EBNA-2 expression vector</coref>.</sentence>
+<sentence id="S9">(vi) The EBV type 2 EBNA-2 transactivated <coref ref="C17" type="IDENT" id="C23">LMP1</coref> as well as the EBV type 1 EBNA-2.</sentence>
+<sentence id="S10">(vii) <coref id="C24">Two deletions</coref> within <coref ref="C12" type="IDENT" id="C25">the EBNA-2 gene</coref> <coref ref="C24" type="IDENT" id="C26">which</coref> rendered EBV transformation incompetent did not transactivate <coref ref="C23" type="IDENT" id="C27">LMP1</coref>, whereas a transformation-competent EBNA-2 deletion mutant did transactivate <coref ref="C27" type="IDENT" id="C28">LMP1</coref>.</sentence>
+<sentence id="S11"><coref ref="C28" type="IDENT" id="C29">LMP1</coref> is a potent effector of B-lymphocyte activation and can act synergistically with <coref ref="C25" type="IDENT" id="C30">EBNA-2</coref> to induce cellular CD23 gene expression.</sentence>
+<sentence id="S12">Thus, <coref ref="C16" min="transactivaion" type="IDENT" id="C31">EBNA-2 transactivation of <coref ref="C29" type="IDENT" id="C32">LMP1</coref></coref> amplifies the biological impact of <coref ref="C30" type="IDENT" id="C33">EBNA-2</coref> and underscores <coref ref="C33" type="PRON" id="C34">its</coref> central role in EBV-induced growth transformation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

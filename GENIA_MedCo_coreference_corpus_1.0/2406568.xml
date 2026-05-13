@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2406568">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2406568</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activator" id="C1">NF-kappa B as inducible transcriptional activator</coref> of <coref min="gene" id="C2">the granulocyte-macrophage colony-stimulating factor gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of the gene encoding <coref ref="C2" min="gene" type="IDENT" id="C3">the granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref> is induced upon activation of <coref id="C4">T cells with phytohemagglutinin and active phorbolester and upon expression of <coref id="C5">tax1</coref></coref>, <coref ref="C5" type="APPOS" id="C6">a transactivating protein of the human T-cell leukemia virus type I</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="agents" type="IDENT" id="C7">The same agents</coref> induce transcription from the interleukin-2 receptor alpha-chain and interleukin-2 genes, depending on <coref min="elements" id="C8">promoter elements</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> bind <coref ref="C1" min="transcription factor" type="IDENT" id="C10">the inducible transcription factor NF-kappa B (or an NF-kappa B-like factor)</coref>.</sentence>
+<sentence id="S4">We therefore tested the possibility that <coref ref="C3" min="gene" type="IDENT" id="C11">the GM-CSF gene</coref> is also regulated by <coref ref="C10" min="transcription factor" type="IDENT" id="C12">a cognate motif for the NF-kappa B transcription factor</coref>.</sentence>
+<sentence id="S5">A recent functional analysis by Miyatake et al. (S. Miyatake, M. Seiki, M. Yoshida, and K. Arai, Mol. Cell. Biol. 8:5581-5587, 1988) described a short promoter region in <coref ref="C11" min="gene" type="IDENT" id="C13">the GM-CSF gene</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> conferred strong inducibility by <coref min="signals" id="C15">T-cell-activating signals</coref> and <coref ref="C6" type="IDENT" id="C16">tax1</coref>, but no NF-kappa B-binding motifs were identified.</sentence>
+<sentence id="S6">Using electrophoretic mobility shift assays, we showed binding of <coref min="nf-kappa b" id="C17">purified human NF-kappa B</coref> and of the NF-kappa B activated in Jurkat T cells to an oligonucleotide comprising the GM-CSF promoter element responsible for mediating responsiveness to <coref ref="C15" min="signals" type="IDENT" id="C18">T-cell-activating signals</coref> and <coref ref="C16" type="IDENT" id="C19">tax1</coref>.</sentence>
+<sentence id="S7">As shown by a methylation interference analysis and oligonucleotide competition experiments, <coref ref="C17" min="nf-kappa b" type="IDENT" id="C20">purified NF-kappa B</coref> binds at positions -82 to -91 (GGGAACTACC) of the GM-CSF promoter sequence with an affinity similar to that with which it binds to the biologically functional kappa B motif in the beta interferon promoter (GGGAAATTCC).</sentence>
+<sentence id="S8">Two kappa B-like motifs at positions -98 to -108 of <coref min="promotor" id="C21">the GM-CSF promoter</coref> were also recognized but with much lower affinities.</sentence>
+<sentence id="S9">Our data provide strong evidence that the expression of the GM-CSF gene following T-cell activation is controlled by binding of <coref ref="C12" min="nf-kappa b" type="IDENT" id="C22">the NF-kappa B transcription factor</coref> to a high-affinity binding site in <coref ref="C21" min="promotor" type="IDENT" id="C23">the GM-CSF promoter</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9794241">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9794241</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signalling into the T-cell nucleus: NFAT regulation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The nuclear factor of activated T cells (NFAT)</coref> plays an important role in T-cell biology.</sentence>
+<sentence id="S3">Activation of T cells results in the rapid calcineurin-dependent translocation of <coref ref="C1" type="IDENT" id="C2">NFAT transcription factors</coref> from the cytoplasm to the nucleus.</sentence>
+<sentence id="S4">This translocation process coupled to the subsequent active maintenance of <coref ref="C2" type="IDENT" id="C3">NFAT</coref> in the nucleus compartment is critical for the induction of expression of several genes encoding <coref id="C4">cytokines and membrane proteins</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> modulate immune responses.</sentence>
+<sentence id="S5">The molecular cloning of <coref ref="C3" min="family" type="IDENT" id="C6">the NFAT family of transcription factors</coref> has facilitated rapid progress in the understanding of <coref min="mechanisms" id="C7">the signalling mechanisms</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> control the activity of <coref ref="C6" type="IDENT" id="C9">NFAT</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

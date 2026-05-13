@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7852032">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7852032</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="alteration" id="C1">Alteration of <coref min="structural order" id="C2">structural order of <coref min="membrane" id="C3">human erythrocyte ghost membrane</coref></coref> by <coref id="C4">glucocorticoids</coref></coref> and the influence of <coref id="C5">the <coref ref="C4" type="IDENT" id="C6">glucocorticoid</coref> receptor antagonist RU 486</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">High-dose pulse glucocorticoid therapy has been used successfully in the clinic in severe pathological conditions for about 20 years.</sentence>
+<sentence id="S3">The mode of glucocorticoid action after administration of such megadoses is inexplicable up to now.</sentence>
+<sentence id="S4">It is supposed that some effects may be due to <coref ref="C1" min="alterations" type="OTHER" id="C7">membrane alterations</coref>.</sentence>
+<sentence id="S5">In the present in-vitro experiments the effect of <coref id="C8">dexamethasone</coref>, of <coref ref="C4" min="glucocorticoids" type="OTHER" id="C9">further glucocorticoids</coref>, and of <coref ref="C5" type="IDENT" id="C10">the <coref ref="C6" type="OTHER" id="C11">glucocorticoid</coref> receptor antagonist RU 486</coref>, on <coref ref="C2" min="structural order" type="IDENT" id="C12">structural order of <coref ref="C3" min="membranes" type="IDENT" id="C13">human erythrocyte ghost membranes</coref></coref> was investigated by determining the steady-state fluorescence anisotropy of diphenylhexatriene (DPH).</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C14">Dexamethasone</coref> was found to induce <coref min="decrease" id="C15">a significant decrease in <coref ref="C12" min="structural order" type="IDENT" id="C16">membrane structural order</coref></coref> at concentrations of about 10(-6) M in a concentration-dependent manner.</sentence>
+<sentence id="S7">We found a correlation between the uptake of <coref ref="C14" type="IDENT" id="C17">dexamethasone</coref> by <coref ref="C13" min="membranes" type="IDENT" id="C18">the ghost membranes</coref> and <coref ref="C15" min="decrease" type="IDENT" id="C19">the decrease in <coref ref="C16" type="IDENT" id="C20">the structural order</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C9" min="glucocorticoids" type="OTHER" id="C21">The other glucocorticoids tested</coref>, <coref ref="C21" type="APPOS" id="C22">methylprednisolone and corticosterone</coref>, were also effective at concentrations of 10(-5) M or greater.</sentence>
+<sentence id="S9">We observed no change in <coref ref="C20" min="structural order" type="IDENT" id="C23">membrane structural order</coref> with <coref ref="C10" type="IDENT" id="C24">RU 486</coref> up to a concentration of 10(-4) M.</sentence>
+<sentence id="S10">However, simultaneous incubation of <coref ref="C24" type="IDENT" id="C25">RU 486</coref> with <coref ref="C17" type="IDENT" id="C26">dexamethasone</coref> caused a distinct interference of <coref ref="C25" type="IDENT" id="C27">RU 486</coref> with <coref ref="C26" type="IDENT" id="C28">dexamethasone</coref>.</sentence>
+<sentence id="S11">Thus, <coref min="perturbation" id="C29">the glucocorticoid-induced membrane perturbation</coref>, the possibility to inhibit <coref ref="C29" type="PRON" id="C30">it</coref> by <coref ref="C27" type="IDENT" id="C31">RU 486</coref>, and the inactivity of the structurally related progesterone, refer to relatively specific binding sites for <coref ref="C9" type="OTHER" id="C32">the glucocorticoids</coref> in <coref ref="C18" min="membrane" type="IDENT" id="C33">the membrane of erythrocyte ghosts</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

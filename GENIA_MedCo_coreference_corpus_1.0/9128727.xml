@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9128727">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9128727</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reconstitution of T cell antigen receptor-induced Erk2 kinase activation in <coref min="cells" id="C1">Lck-negative JCaM1 cells</coref> by <coref id="C2">Syk</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The two related protein-tyrosine kinases Syk and Zap are rapidly phosphorylated on tyrosine residues and enzymatically activated upon crosslinking of <coref min="receptor" id="C3">the T cell antigen receptor</coref>.</sentence>
+<sentence id="S3">We have previously reported that the activation of <coref ref="C2" type="IDENT" id="C4">Syk</coref> is less dependent on <coref id="C5">the Src family kinase Lck</coref> than the activation of <coref id="C6">Zap</coref>.</sentence>
+<sentence id="S4">Here we report that overexpression of <coref ref="C4" type="IDENT" id="C7">Syk</coref> in <coref ref="C1" min="cells" type="IDENT" id="C8">the Lck-negative JCaM1 cells</coref> enabled the T cell antigen receptor/CD3 complex to induce a normal activation of the mitogen-activated protein kinase (MAPK) pathway and expression of a nuclear factor of activated T cells reporter construct.</sentence>
+<sentence id="S5">In contrast, <coref ref="C6" type="IDENT" id="C9">Zap</coref> and other protein-tyrosine kinases were unable to reconstitute these signaling pathways when expressed at the same levels.</sentence>
+<sentence id="S6">In parallel, <coref ref="C7" type="IDENT" id="C10">Syk</coref> was phosphorylated on tyrosine, while <coref ref="C9" type="IDENT" id="C11">Zap</coref> was not.</sentence>
+<sentence id="S7">The Syk-mediated T cell antigen receptor-induced MAPK activation was detectable within 1 min of receptor stimulation and peaked at 3-5 min.</sentence>
+<sentence id="S8"><coref min="capacity" id="C12">The capacity of <coref ref="C10" type="IDENT" id="C13">Syk</coref> to reconstitute the MAPK response</coref> required the catalytic activity of <coref ref="C13" type="IDENT" id="C14">Syk</coref>, an intact autophosphorylation site (Y518 and Y519), both Src homology 2 domains and <coref ref="C12" type="PRON" id="C15">it</coref> was blocked by the inhibitory N17-mutated dominant-negative Ras construct.</sentence>
+<sentence id="S9"><coref min="mutant" id="C16">A Y341--&gt;F mutant of <coref ref="C14" type="IDENT" id="C17">Syk</coref></coref>, <coref ref="C16" type="RELAT" id="C18">which</coref> is deficient in <coref ref="C16" type="PRON" id="C19">its</coref> interaction with phospholipase Cy1 and Vav, was less efficient than wild-type Syk.</sentence>
+<sentence id="S10">Our results suggest that <coref ref="C17" type="IDENT" id="C20">Syk</coref>, in contrast to <coref ref="C11" type="IDENT" id="C21">Zap</coref>, can transduce signals from <coref ref="C3" min="receptor" type="IDENT" id="C22">the T cell antigen receptor</coref> independently of <coref ref="C5" type="IDENT" id="C23">Lck</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8505847">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8505847</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of <coref min="antigen" id="C1">CD8 antigen</coref> and <coref id="C2">suppressor activity</coref> by glucocorticoids in a CEM human leukemic cell clone.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The relationship between glucocorticoid effect and regulation of cell surface antigens was investigated in <coref min="models" id="C3">two models of leukemic cell lines</coref>, <coref ref="C3" type="APPOS" id="C4">CEM C7 denoted (r+, ly+) and CEM C1 (r+, ly-)</coref>.</sentence>
+<sentence id="S3">The reactivity of <coref min="antibodies" id="C5">murine monoclonal antibodies</coref>, <coref ref="C5" type="APPOS" id="C6">anti-CD4-FITC, anti-CD8-FITC, anti-CD2-FITC and anti-calla-FITC</coref>, were analyzed using flow cytometry.</sentence>
+<sentence id="S4">The suppressor function was determined using [3H]thymidine incorporation into phytohemagglutinin-activated peripheral blood lymphocytes.</sentence>
+<sentence id="S5">Dexamethasone treatment of a human leukemic cell clone CEM C7 caused an increase in a subset of cells expressing <coref ref="C1" min="antigen" type="IDENT" id="C7">the surface antigen CD8</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> is present on suppressor and cytotoxic T-lymphocytes.</sentence>
+<sentence id="S6">By comparison, there was no modification of <coref min="expression" id="C9">the expression of <coref min="antigen" id="C10">CD4 antigen</coref></coref>, <coref ref="C9" type="IDENT" id="C11">which</coref> is expressed at high levels in <coref ref="C10" type="IDENT" id="C12">these cells</coref>.</sentence>
+<sentence id="S7">After two days of treatment with 5 x 10(-8) M dexamethasone, CEM C7 cells showed a two-fold increase in <coref ref="C2" type="IDENT" id="C13">suppressor activity</coref> compared to untreated cells.</sentence>
+<sentence id="S8">In contrast, there was no regulation by glucocorticoids of either <coref ref="C1" type="IDENT" id="C14">the CD8</coref> or <coref ref="C10" type="IDENT" id="C15">CD4 antigens</coref> in the leukemic clone CEM C1.</sentence>
+<sentence id="S9">Furthermore, no modification of the suppressor function in CEM C1 cells by dexamethasone was observed.</sentence>
+<sentence id="S10">In the human leukemic cells studied here, the ability to induce CD8 antigen expression in a CD4+ cells correlates with the ability to induce cell lysis in a glucocorticoid receptor positive cell population.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

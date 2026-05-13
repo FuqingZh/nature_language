@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9922985">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9922985</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">1,25-Dihydroxyvitamin D3 receptors in peripheral blood mononuclear cells from patients with renal insufficiency.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A reduced expression of <coref min="receptor" id="C1">the vitamin D receptor (VDR)</coref> in parathyroid glands of uremic animals and humans has been observed.</sentence>
+<sentence id="S3">Similar results have been obtained by our own group in peripheral blood mononuclear cells (PBMC) from patients with secondary hyperparathyroidism to chronic renal failure.</sentence>
+<sentence id="S4">However, the reasons for these changes are not clear.</sentence>
+<sentence id="S5">In the present study, we have investigated the specific uptake of [3H]1,25(OH)2D3 by PBMC of 11 women with <coref min="failure" id="C2">advanced chronic renal failure (A-CRF)</coref>, 6 women with <coref min="insufficiency" id="C3">mild-moderate renal insufficiency (M-CRF)</coref>, and <coref min="women" id="C4">23 healthy women</coref>.</sentence>
+<sentence id="S6">The mean dissociation constant (KD) was similar in <coref min="groups" id="C5">both groups of patients</coref> and in <coref ref="C4" min="women" type="IDENT" id="C6">healthy women</coref> (A-CRF: 0.7 +/- 0.5 x 10(-10) M; M-CRF: 1.1 +/- 0.9 x 10(-10) M; controls: 1.0 +/- 0.6 x 10(-10) M).</sentence>
+<sentence id="S7">However, VDR concentration was significantly decreased in <coref ref="C2" type="IDENT" id="C7">A-CRF</coref> (0.8 +/- 0.5 fmol/10(7) cells vs. 2.3 +/- 0.9 fmol/10(7) cells in controls, p &lt; 0.001), whereas no changes were seen in <coref ref="C3" type="IDENT" id="C8">M-CRF</coref> (1.7 +/- 0.7 fmol/10(7) cells vs. 2.3 +/- 0.9 fmol/10(7) cells in controls).</sentence>
+<sentence id="S8">No correlation was seen between <coref ref="C1" type="IDENT" id="C9">VDR</coref> and serum calcitriol or PTH levels, when considering both groups of patients together or separately.</sentence>
+<sentence id="S9">Conversely, a significant negative correlation was found between <coref ref="C9" type="IDENT" id="C10">VDR</coref> and serum creatinine values when <coref ref="C7" type="IDENT" id="C11">A-CRF</coref> and <coref ref="C8" type="IDENT" id="C12">M-CRF</coref> were considered altogether (r = -0.63; p &lt; 0.01).</sentence>
+<sentence id="S10">Treatment with two different schedules of oral calcitriol (five patients with 0.5 microgram/day for 1 month and four patients with 2 micrograms/day for 7 days) did not change VDR concentrations.</sentence>
+<sentence id="S11">We conclude that the low levels of serum 1,25(OH)2D3 of uremia are not responsible for the decrease in VDR concentration found in <coref ref="C5" min="patients" type="IDENT" id="C13">these patients</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

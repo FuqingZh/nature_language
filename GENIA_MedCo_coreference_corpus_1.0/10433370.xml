@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10433370">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10433370</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Selective DNA-binding activity of <coref id="C1">interleukin-10-</coref>stimulated STAT molecules in human monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It has been demonstrated that <coref id="C4">interferon-gamma (IFN-gamma)</coref> and <coref ref="C1" type="IDENT" id="C2">interleukin-10 (IL-10)</coref> have various reverse effects on macrophages; however, the molecular mechanism of this difference has not been fully understood.</sentence>
+<sentence id="S3">In this study, we analyzed the binding activity of <coref ref="C2" type="IDENT" id="C3">IL-10-</coref> and <coref ref="C4" type="IDENT" id="C5">IFN-gamma-</coref>activated STAT molecules to <coref min="kinds" id="C25">two kinds of <coref id="C26">GAS-</coref>motif sequences</coref>.</sentence>
+<sentence id="S4"><coref min="stat1" id="C15"><coref ref="C3" type="IDENT" id="C6">IL-10-activated</coref> STAT1</coref> could bind to <coref ref="C25" min="sequence" type="PART-WHOLE" id="C7">the <coref ref="C26" type="IDENT" id="C27">GAS-</coref>motif sequence</coref> in the promoter region of the Fcgamma receptor, but not to <coref ref="C7" type="IDENT" id="C8">that</coref> in the promoter region of the COX-2 gene, whereas <coref min="stat1 and stat5" id="C19"><coref ref="C5" type="IDENT" id="C9">IFN-gamma-</coref>activated STAT1 and STAT5</coref> could bind to <coref ref="C25" type="IDENT" id="C10">both sequences</coref>.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C11">IL-10</coref> inhibited <coref ref="C9" type="IDENT" id="C12"><coref min="activation" id="C28">IFN-gamma-</coref>induced STAT activation</coref> without newly synthesized protein.</sentence>
+<sentence id="S6">We further demonstrated that aspirin, but not dexamethasone, suppressed <coref ref="C12" type="IDENT" id="C13"><coref ref="C28" min="activation" type="IDENT" id="C29">IFN-gamma-</coref>induced STAT activation</coref>.</sentence>
+<sentence id="S7">Taken together, these results suggest that <coref ref="C11" type="IDENT" id="C14"><coref ref="C15" min="stat1" type="IDENT" id="C16">IL-10-</coref>activated STAT1</coref> has a specificity in binding to <coref ref="C10" min="sequence" type="IDENT" id="C17">the <coref ref="C27" type="IDENT" id="C30">GAS-</coref>motif sequences</coref>, whereas <coref ref="C13" type="IDENT" id="C18"><coref ref="C19" min="stat1 and stat5" type="IDENT" id="C20">IFN-gamma-</coref>activated STAT1 and STAT5</coref> have a broader spectrum in binding to <coref ref="C17" min="sequences" type="IDENT" id="C21">the <coref ref="C30" type="IDENT" id="C31">GAS-</coref>motif sequences</coref>.</sentence>
+<sentence id="S8">This may explain the difference between <coref ref="C14" type="IDENT" id="C22">IL-10</coref> and <coref ref="C18" type="IDENT" id="C23">IFN-gamma</coref> in biological activity, and the inhibitory effect of <coref ref="C22" type="IDENT" id="C24">IL-10</coref> on IFN-gamma activities.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7594489">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7594489</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="triggering" id="C1">Triggering of complement receptors CR1 (CD35) and CR3 (CD11b/CD18)</coref> induces <coref min="translocation" id="C2">nuclear translocation of <coref id="C3">NF-kappa B (p50/p65)</coref></coref> in human monocytes and enhances <coref min="replication" id="C4">viral replication in <coref min="cells" id="C5">HIV-infected monocytic cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">Monocyte/macrophages</coref> may harbor HIV in a nonproductive fashion for prolonged periods of time.</sentence>
+<sentence id="S3">Viral gene expression may be reactivated by stimulation of <coref ref="C6" type="IDENT" id="C7">the cells</coref> with <coref id="C8">LPS</coref> or cytokines such as <coref id="C9">TNF-alpha</coref> in vitro.</sentence>
+<sentence id="S4">The effect of <coref id="C10">LPS and TNF-alpha</coref> is mediated by <coref ref="C10" type="PRON" id="C11">their</coref> ability to induce <coref ref="C2" min="translocation" type="IDENT" id="C12">nuclear translocation of <coref ref="C3" type="IDENT" id="C13">the DNA-binding heterodimer NF-kappa B (p50/p65)</coref></coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> binds to a specific sequence in the HIV-long terminal repeat.</sentence>
+<sentence id="S5">The present study demonstrates that <coref ref="C1" min="triggering" type="IDENT" id="C15">triggering of complement receptors CR1 (CD35) and CR3 (CD11b/CD18)</coref> enhances <coref ref="C4" min="replication" type="IDENT" id="C16">viral replication in <coref ref="C5" min="cells" type="IDENT" id="C17">HIV-infected human monocytic cells</coref></coref>.</sentence>
+<sentence id="S6">Monocytic cell lines and normal peripheral blood monocytes were infected with HIV-1 in vitro and cultured in the presence or absence of F(ab')2 fragments of monoclonal anti-CR1 or anti-CR3 Abs or with C3 fragments.</sentence>
+<sentence id="S7"><coref min="stimulation" id="C18">Stimulation of CR1 or CR3</coref> induces <coref min="increase" id="C19">a two- to fourfold increase in the amount of cell-associated and released p24 Ag in cell cultures</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> was equivalent to <coref ref="C19" type="PRON" id="C21">that</coref> observed in control cultures triggered with <coref ref="C8" type="IDENT" id="C22">LPS</coref>.</sentence>
+<sentence id="S8">We further observed that <coref ref="C18" min="stimulation" type="IDENT" id="C23">stimulation of CR1 or CR3</coref> induces <coref ref="C12" min="translocation" type="IDENT" id="C24">the nuclear translocation of <coref ref="C13" type="IDENT" id="C25">NF-kappa B p50/p65</coref></coref> in <coref ref="C17" min="cells" type="IDENT" id="C26">infected cells</coref>.</sentence>
+<sentence id="S9"><coref ref="C24" min="translocation" type="IDENT" id="C27">Translocation of <coref ref="C25" type="IDENT" id="C28">NF-kappa B p50/p65</coref></coref> was also observed following stimulation of CR1 or CR3 of uninfected peripheral blood monocytes from HIV-seronegative donors.</sentence>
+<sentence id="S10"><coref min="amount" id="C29">The amount of protein translocated</coref> was similar to <coref ref="C29" type="PRON" id="C30">that</coref> observed when cells were stimulated with rhTNF-alpha.</sentence>
+<sentence id="S11"><coref ref="C9" type="IDENT" id="C31">TNF-alpha</coref> did not mediate <coref ref="C27" min="translocation" type="IDENT" id="C32">the translocation of <coref ref="C28" type="IDENT" id="C33">NF-kappa B p50/p65</coref></coref> induced by <coref ref="C15" min="triggering" type="IDENT" id="C34">triggering of complement receptors</coref>.</sentence>
+<sentence id="S12">Taken together, these observations suggest that HIV gene expression may be activated in <coref ref="C26" min="monocytes" type="IDENT" id="C35">infected monocytes</coref> through interaction of <coref ref="C35" type="IDENT" id="C36">the cells</coref> with complement-opsonized particles and that enhanced viral replication is associated with C3 receptor-mediated nuclear translocation of the NF-kappa B complex.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

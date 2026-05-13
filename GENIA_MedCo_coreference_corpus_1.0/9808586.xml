@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9808586">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9808586</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interaction of sickle erythrocytes with <coref min="cells" id="C1">endothelial cells</coref> in the presence of endothelial cell conditioned medium induces oxidant stress leading to transendothelial migration of <coref id="C2">monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The abnormal adherence of <coref id="C3">sickle red blood cells (SS RBC)</coref> to <coref ref="C1" min="cells" type="IDENT" id="C4">endothelial cells</coref> has been thought to contribute to <coref id="C5">vascular occlusion</coref>, <coref ref="C5" min="cause" type="APPOS" id="C6">a major cause of morbidity in <coref min="disease" id="C7">sickle cell disease (SCD)</coref></coref>.</sentence>
+<sentence id="S3">We determined whether the interaction of <coref ref="C3" type="IDENT" id="C8">SS RBC</coref> with cultured endothelial cells induced <coref min="stress" id="C9"><coref min="stress" id="C10">cellular oxidant stress</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> would culminate in expression of <coref id="C12">cell adhesion molecules (CAMs)</coref> involved in the adhesion and diapedesis of <coref ref="C2" type="IDENT" id="C13">monocytes</coref> and the adherence of <coref min="reticulocytes" id="C14">SS reticulocytes</coref></coref>.</sentence>
+<sentence id="S4">We showed that the interaction of <coref ref="C8" type="IDENT" id="C15">SS RBC</coref> at 2% concentration in the presence of multimers of von Willebrand factor (vWf), derived from endothelial cell-derived conditioned medium (E-CM) with cultured human umbilical vein endothelial cells (HUVEC), resulted in a fivefold increased formation of thiobarbituric acid-reactive substances (TBARS) and <coref min="activation" id="C16">activation of the transcription factor NF-kB</coref>, both indicators of <coref ref="C9" min="stress" type="IDENT" id="C17">cellular oxidant stress</coref>.</sentence>
+<sentence id="S5">Normal RBC show none of these phenomena.</sentence>
+<sentence id="S6">The oxidant stress-induced signaling resulted in an increased surface expression of a subset of <coref ref="C12" type="IDENT" id="C18">CAMs</coref>, ICAM-1, E-selectin, and <coref id="C19">VCAM-1</coref> in <coref type="IDENT" id="C20">HUVEC</coref>.</sentence>
+<sentence id="S7">The addition of oxygen radical scavenger enzymes (catalase, superoxide dismutase) and antioxidant (probucol) inhibited these events.</sentence>
+<sentence id="S8">Additionally, preincubation of <coref ref="C20" type="IDENT" id="C21">HUVEC</coref> with <coref min="peptide" id="C22">a synthetic peptide Arg-Gly-Asp (RGD)</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> prevents vWf-mediated adhesion of <coref ref="C15" type="IDENT" id="C24">SS RBC</coref> reduced the surface expression of <coref ref="C19" type="IDENT" id="C25">VCAM-1</coref> and <coref ref="C16" min="activation" type="IDENT" id="C26">NF-kB activation</coref>.</sentence>
+<sentence id="S9">Furthermore, SS RBC-induced oxidant stress resulted in a twofold increase in the transendothelial migration of both monocyte-like HL-60 cells and human peripheral blood monocytes, and approximately a sixfold increase in platelet-endothelial cell adhesion molecule-1 (PECAM-1) phosphorylation, each of which was blocked by protein kinase C inhibitor and antioxidants.</sentence>
+<sentence id="S10">These results suggest that the adherence/contact of <coref ref="C24" type="IDENT" id="C27">SS RBC</coref> to <coref ref="C4" min="cells" type="IDENT" id="C28">endothelial cells</coref> in large vessel can generate enhanced oxidant stress leading to increased adhesion and diapedesis of <coref ref="C13" type="IDENT" id="C29">monocytes</coref>, as well as heightened adherence of <coref ref="C14" min="reticulocytes" type="IDENT" id="C30">SS reticulocytes</coref>, indicating that injury/activation of endothelium can contribute to vaso-occlusion in <coref ref="C7" type="IDENT" id="C31">SCD</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

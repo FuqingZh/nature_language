@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9122243">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9122243</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Pivotal role for <coref min="transcription factor" id="C1">the NFIL3/E4BP4 transcription factor</coref> in interleukin 3-mediated survival of <coref min="lymphocytes" id="C2">pro-B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="oncoprotein" id="C3">The E2A-HLF (hepatic leukemia factor) oncoprotein</coref>, generated in <coref ref="C2" min="lymphocytes" type="IDENT" id="C4">pro-B lymphocytes</coref> by fusion of the trans-activation domain of E2A to the basic region/leucine zipper (bZIP) domain of HLF, functions as an anti-apoptotic transcription factor in leukemic cell transformation.</sentence>
+<sentence id="S3">When introduced into interleukin 3 (IL-3)-dependent mouse pro-B lymphocytes, <coref ref="C3" type="IDENT" id="C5">E2A-HLF</coref> prevents apoptosis induced by growth factor deprivation, suggesting that <coref id="C6">IL-3</coref> mediates cell survival through activation of <coref min="transcription factor" id="C7"><coref id="C8">a transcription factor</coref> <coref ref="C8" type="RELAT" id="C9">whose</coref> activity can be constitutively replaced by <coref ref="C5" min="oncoprotein" type="IDENT" id="C10">the chimeric oncoprotein</coref></coref>.</sentence>
+<sentence id="S4">We considered <coref min="transcription factors" id="C11">four bZIP transcription factors</coref> as candidates for <coref ref="C7" min="factor" type="IDENT" id="C12">this putative IL-3-regulated factor</coref>, each of <coref ref="C11" type="RELAT" id="C13">which</coref> binds avidly to the DNA consensus sequence recognized by <coref ref="C10" type="IDENT" id="C14">E2A-HLF</coref> and is related to the Caenorhabditis elegans CES-2 (cell death specification protein) neuron-specific mediator of cell death.</sentence>
+<sentence id="S5">The expression and binding activity of <coref ref="C1" type="IDENT" id="C15">the Nfil3 protein (also called E4bp4)</coref>, but not of Hlf, Dbp, or Tef, was found to be regulated by <coref ref="C6" type="IDENT" id="C16">IL-3</coref> in mouse pro-B cell lines (Baf-3 and FL5.12).</sentence>
+<sentence id="S6">Northern blot analysis showed that <coref ref="C15" type="IDENT" id="C17">Nfil3/E4bp4</coref> is regulated as a "delayed-early" IL-3-responsive gene, requiring de novo protein synthesis.</sentence>
+<sentence id="S7">In the absence of <coref ref="C16" type="IDENT" id="C18">IL-3</coref>, enforced expression of the human NFIL3/E4BP4 cDNA promoted the survival but not the growth of IL-3-dependent pro-B cells.</sentence>
+<sentence id="S8">Our results implicate <coref ref="C17" type="IDENT" id="C19">NFIL3/E4BP4 (nuclear factor regulated by IL-3/adenovirus E4 promoter binding protein)</coref> in a distinct growth factor-regulated signaling pathway <coref ref="C19" type="RELAT" id="C20">that</coref> is responsible for the survival of early B-cell progenitors, and <coref ref="C19" type="RELAT" id="C21">whose</coref> alteration by <coref ref="C14" type="IDENT" id="C22">E2A-HLF</coref> leads to childhood B lineage leukemia.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

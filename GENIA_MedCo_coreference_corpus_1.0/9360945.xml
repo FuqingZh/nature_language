@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9360945">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9360945</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factor" id="C1">Transcription factor NF-kappaB</coref> regulates inducible Oct-2 gene expression in <coref min="lymphocytes" id="C2">precursor B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The POU transcription factors <coref id="C3">Oct-1</coref> and <coref id="C4">Oct-2</coref> regulate the activity of <coref min="promoters" id="C5">octamer-dependent promoters</coref>, including <coref ref="C5" type="PRON" id="C6">those</coref> <coref ref="C5" type="RELAT" id="C7">that</coref> direct transcription from rearranged immunoglobulin genes.</sentence>
+<sentence id="S3">Unlike <coref ref="C3" type="IDENT" id="C8">Oct-1</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> is constitutively expressed in many cell types, <coref min="expression" id="C10">Oct-2 expression</coref> is restricted primarily to B lymphocytes and can be induced in <coref ref="C2" min="cells" type="IDENT" id="C11">precursor B cells</coref> by <coref min="stimulation" id="C12">stimulation with bacterial lipopolysaccharide (LPS)</coref>.</sentence>
+<sentence id="S4">However, <coref min="factors" id="C13">the precise factors</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> mediate this induction mechanism remain unknown.</sentence>
+<sentence id="S5">In the present study, we monitored Oct-2 expression in cells arrested for the activation of <coref ref="C1" type="IDENT" id="C15">NF-kappaB</coref>, <coref ref="C15" type="APPOS" id="C16">an LPS-responsive member of the Rel transcription factor family</coref>.</sentence>
+<sentence id="S6">Despite <coref ref="C12" min="stimulation" type="IDENT" id="C17">stimulation with LPS</coref>, disruption of the NF-kappaB signaling pathway in <coref ref="C11" min="cells" type="IDENT" id="C18">precursor B cells</coref> led to <coref id="C19">the loss of inducible Oct-2 DNA binding activity in vitro and the suppression of Oct-2-directed transcription in vivo</coref>.</sentence>
+<sentence id="S7"><coref ref="C19" min="defect" type="IDENT" id="C20">This biochemical defect</coref> correlated with a specific block to <coref ref="C10" min="expression" type="IDENT" id="C21">Oct-2 gene expression</coref> at the level of transcription, whereas the expression of <coref ref="C8" type="IDENT" id="C22">Oct-1</coref> was unaffected.</sentence>
+<sentence id="S8"><coref id="C23">The finding</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> <coref ref="C4" type="IDENT" id="C25">Oct-2</coref> is under NF-kappaB control highlights an important cross-talk mechanism involving <coref min="families" id="C26">two distinct transcription factor families</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> regulate B lymphocyte function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

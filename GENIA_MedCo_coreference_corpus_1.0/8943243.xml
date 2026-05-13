@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8943243">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8943243</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The proximal regulatory element of <coref min="promoter" id="C5">the interferon-gamma promoter</coref> mediates selective expression in <coref id="C2">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Interferon-gamma (IFN-gamma)</coref> is produced by natural killer cells and certain subsets of <coref ref="C2" type="IDENT" id="C3">T cells</coref>, but the basis for <coref ref="C1" type="PRON" id="C4">its</coref> selective expression is unknown.</sentence>
+<sentence id="S3">Within the region between -108 and -40 base pairs of <coref ref="C5" min="promoter" type="IDENT" id="C6">the IFN-gamma promoter</coref> are <coref min="elements" id="C7">two conserved and essential regulatory elements</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> confer activation-specific expression in <coref ref="C3" type="IDENT" id="C9">T cells</coref>.</sentence>
+<sentence id="S4">This report describes studies indicating that <coref min="proximal" id="C13">the most proximal of <coref ref="C7" min="elements" type="IDENT" id="C11">these two regulatory elements</coref></coref> is an important determinant of <coref ref="C13" type="PRON" id="C12">its</coref> restricted expression.</sentence>
+<sentence id="S5"><coref ref="C13" min="element" type="IDENT" id="C14">The proximal element</coref> is <coref min="site" id="C15">a composite site</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> binds members of the CREB/ATF, AP-1, and octamer families of transcription factors.</sentence>
+<sentence id="S6">Jun is essential for activation-induced transcription and binds preferably as a heterodimer with ATF-2.</sentence>
+<sentence id="S7">In contrast, CREB appears to dampen transcription from <coref ref="C14" type="IDENT" id="C17">this element</coref>.</sentence>
+<sentence id="S8">The CpG dinucleotide in <coref ref="C17" type="IDENT" id="C18">this element</coref> is selectively methylated in Th2 T cells and <coref min="cells" id="C19">other cells</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> do not express <coref ref="C1" type="IDENT" id="C21">IFN-gamma</coref>, and methylation markedly reduces transcription factor binding.</sentence>
+<sentence id="S9">As a target for DNA methylation and for binding of <coref id="C22">transcription factors</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> mediate or impede transcription, <coref ref="C18" type="IDENT" id="C24">this element</coref> appears to play a central role in controlling IFN-gamma expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

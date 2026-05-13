@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10374699">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10374699</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref min="cells" id="C1">gamma/delta T cell receptor positive cells</coref> in <coref id="C2">pregnancy</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">PROBLEM: Due to the lack of classical HLA antigens on the trophoblast, <coref min="antigens" id="C3">fetal antigens</coref> are possibly presented in a non major histocompatibility complex (MHC) restricted way.</sentence>
+<sentence id="S3"><coref min="cells" id="C4">Decidual gammadelta T cells</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> significantly increase in number during <coref ref="C2" type="IDENT" id="C6">pregnancy</coref>, might play a role in recognition of <coref ref="C3" min="antigens" type="IDENT" id="C7">fetal antigens</coref> and also in determining the quality of the response to <coref ref="C7" min="antigens" type="IDENT" id="C8">these antigens</coref>.</sentence>
+<sentence id="S4">Our study was aimed at investigating the role of this cell population in <coref min="immunomodulation" id="C9">progesterone-dependent immunomodulation</coref>.</sentence>
+<sentence id="S5">METHOD OF STUDY: Peripheral lymphocytes from <coref min="women" id="C10">healthy pregnant women</coref> and from habitual aborters were tested by immunocytochemistry for the presence of <coref min="receptor" id="C11">gamma/delta T cell receptor (TCR)</coref> and <coref min="receptor" id="C12">progesterone receptor</coref>.</sentence>
+<sentence id="S6">To investigate the effect of treatment with <coref min="antibody" id="C13">a pan anti gamma/delta antibody</coref>, lymphocytes were incubated for 3 hr with <coref ref="C13" type="IDENT" id="C14">the antibody</coref>, and then interleukin (IL)-10, IL-12 and progesterone-induced blocking factor (PIBF) expression (by immuno-cytochemistry) as well as natural killer (NK) cell activity were determined.</sentence>
+<sentence id="S7">RESULTS: In peripheral blood of <coref ref="C10" min="women" type="IDENT" id="C15">healthy pregnant women</coref> <coref id="C16">the percentage</coref> of <coref ref="C1" min="cells" type="IDENT" id="C17">gamma/delta TCR+ cells</coref> was significantly higher (P &lt; 0.001) than in <coref ref="C16" type="PRON" id="C18">that</coref> of recurrent aborters or of non-pregnant individuals.</sentence>
+<sentence id="S8">Ninety-seven percent of gamma/delta TCR+ pregnancy lymphocytes expressed <coref ref="C12" min="receptor" type="IDENT" id="C19">progesterone receptor</coref>.</sentence>
+<sentence id="S9"><coref min="binding" id="C20">Binding of a specific antibody to <coref ref="C11" type="IDENT" id="C21">the gamma/delta TCR</coref></coref> inhibited PIBF- as well as IL-10 production, whereas <coref ref="C20" type="PRON" id="C22">it</coref> increased NK activity and IL-12 expression.</sentence>
+<sentence id="S10">CONCLUSIONS: These data suggest the role of gamma/delta TCR-bearing lymphocytes in <coref ref="C9" min="immunomodulation" type="IDENT" id="C23">progesterone-dependent immunomodulation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

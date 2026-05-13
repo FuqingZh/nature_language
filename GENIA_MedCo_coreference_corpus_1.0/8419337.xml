@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8419337">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8419337</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref min="sequences" id="C1">Alu sequences</coref> in the cell-specific regulation of transcription of <coref min="chain" id="C2">the gamma chain of Fc</coref> and T cell receptors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="chains" type="OTHER" id="C3">The Fc epsilon RI-gamma chains</coref> are expressed in <coref min="hematopoietic cells" id="C4">a variety of hematopoietic cells</coref> <coref ref="C4" type="RELAT" id="C5">where</coref> <coref ref="C3" type="PRON" id="C6">they</coref> play a critical role in signal transduction.</sentence>
+<sentence id="S3"><coref ref="C3" type="PRON" id="C7">They</coref> are part of the high affinity IgE receptor in mast cells, basophils, Langerhans cells, and possibly other cells; a component of the low affinity receptor for IgG (Fc gamma RIIIA or CD16) in natural killer cells and macrophages; and part of the T cell antigen receptor in subsets of <coref id="C8">T cells</coref>.</sentence>
+<sentence id="S4">Here we have investigated the transcriptional regulation of the gamma chain gene by analyzing <coref min="sequence" id="C9">the 2.5-kilobase sequence upstream of the transcription start site</coref>.</sentence>
+<sentence id="S5"><coref ref="C9" min="sequence" type="IDENT" id="C10">This sequence</coref> contains <coref min="promoter" id="C11">a promoter specific to cells of hematopoietic lineage</coref>.</sentence>
+<sentence id="S6">However, the tissue specificity of <coref ref="C11" min="promoter" type="IDENT" id="C12">this promoter</coref> is only partial because <coref ref="C12" type="PRON" id="C13">it</coref> is active in all of <coref ref="C4" min="hematopoietic cells" type="OTHER" id="C14">the hematopoietic cells tested here</coref>, regardless of whether <coref ref="C14" type="PRON" id="C15">they</coref> constitutively express <coref ref="C3" type="IDENT" id="C16">Fc epsilon RI- gamma chain</coref> transcripts.</sentence>
+<sentence id="S7">We have identified <coref min="regulatory elements" id="C17">two adjacent cis-acting regulatory elements</coref>, both of <coref ref="C17" type="RELAT" id="C18">which</coref> are part of <coref id="C19">an Alu repeat</coref>.</sentence>
+<sentence id="S8"><coref ref="C17" type="OTHER" id="C20">The first (-445/-366)</coref> is a positive element active in both <coref id="C21">basophils</coref> and <coref ref="C8" type="IDENT" id="C22">T cells</coref>.</sentence>
+<sentence id="S9"><coref ref="C17" type="OTHER" id="C23">The second (-365/-264)</coref> binds to <coref id="C24">nuclear factors</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> appear to be different in <coref ref="C21" type="IDENT" id="C26">basophils</coref> and <coref ref="C22" type="IDENT" id="C27">T cells</coref>, and acts as a negative element in <coref ref="C26" type="IDENT" id="C28">basophils</coref> and as a positive one in <coref ref="C27" type="IDENT" id="C29">T cells</coref>.</sentence>
+<sentence id="S10">Thus, <coref ref="C19" min="Alu repeat" type="IDENT" id="C30">this Alu repeat (90% identical to <coref ref="C1" min="sequences" type="OTHER" id="C31">Alu consensus sequences</coref>)</coref> has evolved to become both a positive and negative regulator.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

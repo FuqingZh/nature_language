@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9657745">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9657745</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A novel function of Stat1 and Stat3 proteins in <coref min="differentiation" id="C1">erythropoietin-induced <coref min="differentiation" id="C2">erythroid differentiation of a human leukemia cell line</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We recently determined that <coref id="C3">erythropoietin (EPO)</coref> activates <coref min="members" id="C4">3 members of the signal transducer and activator of transcription (STAT) family</coref>, <coref ref="C4" type="APPOS" id="C5"><coref id="C6">Stat1alpha</coref>, <coref id="C7">Stat3</coref>, and Stat5</coref>, in <coref min="cell lines" id="C8">the human EPO-dependent cell lines</coref>, <coref ref="C8" type="APPOS" id="C9">UT-7 and UT-7/EPO</coref> (Kirito et al, J Biol Chem 272:16507, 1997).</sentence>
+<sentence id="S3">In addition, we have shown that <coref ref="C6" type="IDENT" id="C10">Stat1alpha</coref>, but not <coref ref="C7" type="IDENT" id="C11">Stat3</coref>, is involved in EPO-induced cellular proliferation.</sentence>
+<sentence id="S4">In this study, we examined the roles of <coref id="C12"><coref ref="C10" type="IDENT" id="C13">Stat1alpha</coref> and <coref ref="C11" type="IDENT" id="C14">Stat3</coref></coref> in <coref ref="C1" min="differentiation" type="IDENT" id="C15">EPO-induced <coref ref="C2" min="differentiation" type="IDENT" id="C16">erythroid differentiation</coref></coref>.</sentence>
+<sentence id="S5"><coref id="C17">UT-7/GM</coref> was used as a model system, because <coref ref="C17" min="cell line" type="IDENT" id="C18">this cell line</coref> can differentiate into erythroid-lineage cells with EPO treatment (Komatsu et al, Blood 89:4021, 1997).</sentence>
+<sentence id="S6">We found that <coref ref="C3" type="IDENT" id="C19">EPO</coref> did not activate <coref ref="C13" type="IDENT" id="C20">Stat1alpha</coref> or <coref ref="C14" type="IDENT" id="C21">Stat3</coref> in <coref min="cells" id="C22">UT-7/GM cells</coref>.</sentence>
+<sentence id="S7">Transfection experiments showed that both <coref ref="C12" type="IDENT" id="C23"><coref ref="C20" type="IDENT" id="C24">Stat1alpha</coref> and <coref ref="C21" type="IDENT" id="C25">Stat3</coref></coref> inhibited the induction by <coref ref="C19" type="IDENT" id="C26">EPO</coref> of gamma-globin and erythroid-specific 5-aminolevulinate synthetase transcripts, resulting in a reduction of the percentage of hemoglobin-positive cells.</sentence>
+<sentence id="S8">Dominant negative forms of <coref ref="C24" type="IDENT" id="C27">Stat1alpha</coref> or <coref ref="C25" type="IDENT" id="C28">Stat3</coref> promoted <coref ref="C15" min="differentiation" type="IDENT" id="C29">the EPO-induced <coref ref="C16" min="differentiation" type="IDENT" id="C30">erythroid differentiation of <coref ref="C22" min="cells" type="IDENT" id="C31">UT-7/GM cells</coref></coref></coref>, even in the presence of <coref min="factor" id="C32">granulocyte-macrophage colony-stimulating factor</coref>, although <coref ref="C32" min="cytokine" type="IDENT" id="C33">this cytokine</coref> never induced erythroid differentiation of the parent UT-7/GM cells with or without <coref ref="C26" type="IDENT" id="C34">EPO</coref>.</sentence>
+<sentence id="S9">A cell cycle analysis showed that the constitutive activation of <coref ref="C27" type="IDENT" id="C35">Stat1alpha</coref>, but not <coref ref="C28" type="IDENT" id="C36">Stat3</coref>, shortened the period of G0/G1 prolongation caused by EPO stimulation.</sentence>
+<sentence id="S10">Taken together, our data suggest that <coref ref="C23" type="IDENT" id="C37"><coref ref="C35" type="IDENT" id="C38">Stat1alpha</coref> and <coref ref="C36" type="IDENT" id="C39">Stat3</coref></coref> act as negative regulators in <coref ref="C29" min="differentiation" type="IDENT" id="C40">EPO-induced <coref ref="C30" min="differentiation" type="IDENT" id="C41">erythroid differentiation</coref></coref>.</sentence>
+<sentence id="S11">Specifically, <coref ref="C38" type="IDENT" id="C42">Stat1alpha</coref> may activate a cell cycle-associated gene(s), leading to the entry of cells into the cell cycle.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9398087">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9398087</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Differanisole A</coref>, <coref ref="C1" min="antibiotic" type="APPOS" id="C2">a novel antitumor antibiotic</coref>, enhances growth inhibition and differentiation of <coref min="cells" id="C3">human myeloid leukemia cells</coref> induced by <coref id="C4">9-cis retinoic acid</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5">Differanisole A</coref>, <coref ref="C5" min="acid" type="APPOS" id="C6">3,5-dichloro-2-hydroxy-4-methoxy-6-n-propylbenzoic acid</coref>, inhibited growth of <coref ref="C3" min="cells" type="IDENT" id="C7">human myeloid leukemia cells</coref>.</sentence>
+<sentence id="S3">The compound induced G1 arrest and granulocytic differentiation of HL-60 cells, although the differentiation-inducing effect was modest.</sentence>
+<sentence id="S4"><coref id="C8"><coref ref="C5" type="IDENT" id="C9">Differanisole A</coref> and <coref ref="C4" type="IDENT" id="C10">9-cis retinoic acid (9cisRA)</coref></coref> synergistically inhibited the growth and induced functional and morphologic differentiation of HL-60 and NB4 cells, whereas the combined treatment with <coref ref="C9" type="IDENT" id="C11">differanisole A</coref> and all-trans retinoic acid or 1alpha,25-dihydroxyvitamin D3 was less effective.</sentence>
+<sentence id="S5">Similar results were obtained in primary culture of leukemia cells from <coref min="patient" id="C12">a patient with acute promyelocytic leukemia</coref>.</sentence>
+<sentence id="S6">The synergistic effect on growth inhibition and induction of differentiation required simultaneous treatment with <coref ref="C8" type="IDENT" id="C13"><coref ref="C11" type="IDENT" id="C14">differanisole A</coref> and <coref ref="C10" type="IDENT" id="C15">9cisRA</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C14" type="IDENT" id="C16">Differanisole A</coref> and an RXR-specific ligand (Ro47-5944) cooperatively inhibited the cell growth, while the combined effect of <coref ref="C16" type="IDENT" id="C17">differanisole A</coref> and an RAR-specific ligand Am80 was just additive.</sentence>
+<sentence id="S8"><coref ref="C17" type="IDENT" id="C18">Differanisole A</coref> in combination with <coref ref="C15" type="IDENT" id="C19">9cisRA</coref> may have implications for therapy of <coref ref="C12" min="patients" type="IDENT" id="C20">acute promyelocytic leukemia patients</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

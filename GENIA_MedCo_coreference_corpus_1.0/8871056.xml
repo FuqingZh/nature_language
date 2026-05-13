@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8871056">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8871056</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C3">Eosinophil</coref> priming by cytokines: from cellular signal to in vivo modulation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="OTHER" id="C4">Eosinophils</coref> play an important role in the effector phase of allergic inflammation.</sentence>
+<sentence id="S3">This review will focus on the conversion of the unprimed eosinophil phenotype in <coref id="C1">the peripheral blood</coref> of normal individuals to the primed phenotype found in <coref ref="C1" type="IDENT" id="C2">the peripheral blood</coref> and tissues of allergic patients, a phenomenon called priming.</sentence>
+<sentence id="S4">Recent data on the signals initiated after cytokine receptor activation on <coref ref="C4" type="IDENT" id="C5">eosinophils</coref> will be reviewed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

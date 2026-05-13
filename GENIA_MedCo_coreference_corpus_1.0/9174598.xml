@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9174598">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9174598</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive and inducible protein/DNA interactions of <coref min="promoter" id="C1">the interferon-gamma promoter</coref> in vivo in [corrected] <coref id="C2">CD45RA and CD45R0 T helper subsets</coref> [published erratum appears in Eur J Immunol 1997 Jul;27(7):1830]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Interferon-gamma (IFN-gamma) is a key cytokine of T lymphocytes with major regulatory functions in the immune system.</sentence>
+<sentence id="S3">To determine and compare protein/DNA interactions at the native IFN-gamma locus in T cells, we analyzed <coref ref="C1" min="promoter" type="IDENT" id="C3">the human IFN-gamma promoter</coref> by <coref min="techniques" id="C4">ligation-mediated polymerase chain reaction (LM-PCR) techniques</coref>.</sentence>
+<sentence id="S4">Accordingly, <coref id="C5"><coref min="cells" id="C6">Jurkat T cells</coref> and primary CD45RA and CD45R0 CD4+ T cell subsets isolated from peripheral blood using immunomagnetic beads</coref> were cultured and analyzed by <coref ref="C4" type="IDENT" id="C7">LM-PCR</coref>.</sentence>
+<sentence id="S5">Constitutive and inducible protein/DNA interactions of <coref ref="C3" min="promoter" type="IDENT" id="C8">the IFN-gamma promoter</coref> in vivo were detected in <coref ref="C5" min="cells" type="IDENT" id="C9">all T cells tested</coref>.</sentence>
+<sentence id="S6">Interestingly, an inducible footprint between -183 and -196 was consistently observed in <coref ref="C6" min="cells" type="IDENT" id="C10">Jurkat T cells</coref> and <coref ref="C2" type="IDENT" id="C11">CD45RA and CD45R0 T helper subsets</coref> upon stimulation with <coref id="C12">phorbol 12-myristate 13-acetate+phytohemagglutinin (PMA+PHA)</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> was highly sensitive to treatment with corticosteroids.</sentence>
+<sentence id="S7"><coref min="site" id="C14">This novel target site</coref>, denoted <coref ref="C14" type="IDENT" id="C15">the C-site</coref>, was shown by several criteria, including cell distribution studies, stimulation experiments, supershift assays, and cross-competition electrophoretic mobility shift assays to bind <coref min="transcription factor" id="C16">the transcription factor AP-1</coref>.</sentence>
+<sentence id="S8"><coref min="mutation" id="C17">Mutation of <coref ref="C14" type="IDENT" id="C18">the C-site</coref></coref> <coref ref="C17" type="RELAT" id="C19">that</coref> prevented <coref ref="C16" type="IDENT" id="C20">AP-1</coref> binding to <coref ref="C18" min="site" type="IDENT" id="C21">this site</coref> was sufficient strikingly to reduce inducible promoter activity in primary CD45R0 T cells.</sentence>
+<sentence id="S9">In summary, the data demonstrate that IFN-gamma gene transcription in primary T cells is regulated in vivo at the level of constitutive and inducible protein/DNA interactions.</sentence>
+<sentence id="S10">We propose <coref id="C22">a model</coref> <coref ref="C22" type="RELAT" id="C23">where</coref> basal transcription is maintained by binding of various transcription factors to <coref ref="C8" min="promoter" type="IDENT" id="C24">the IFN-gamma promoter</coref>, whereas PMA+PHA-inducible IFN-gamma transcription in CD45R0 T cells is associated with binding of <coref ref="C20" type="IDENT" id="C25">AP-1</coref> to <coref ref="C21" type="IDENT" id="C26">the C-site</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

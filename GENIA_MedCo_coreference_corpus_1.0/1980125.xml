@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1980125">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1980125</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="amplification" id="C1">Oncogene amplification</coref> correlates with dense lymphocyte infiltration in human breast cancers: a role for hematopoietic growth factor release by tumor cells?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="samples" id="C2">One hundred six primary breast cancer samples</coref> were analysed for c-erbB2, <coref id="C3">int-2</coref>, and c-myc gene amplification.</sentence>
+<sentence id="S3">Surgically confirmed nodal involvement was observed in 42%.</sentence>
+<sentence id="S4">Level of <coref ref="C1" min="amplification" type="IDENT" id="C4">gene amplification</coref> was studied by Southern and/or slot blot techniques.</sentence>
+<sentence id="S5">Amplified c-erbB2 gene sequences were present in 21.5% of <coref ref="C2" min="samples" type="IDENT" id="C5">all samples</coref>.</sentence>
+<sentence id="S6"><coref ref="C3" type="IDENT" id="C6">Int-2</coref> was amplified in 13.1% and c-myc was amplified in 10.3%.</sentence>
+<sentence id="S7">In a non-parametric test (Kruskal-Wallis) a strong negative association was found between high levels of <coref min="amplification" id="C7">c-erbB2 amplification</coref> and absence of estrogen receptor (ER) (P = .0009) or progesterone receptor (PR) (P = .011) expression.</sentence>
+<sentence id="S8">No correlations were found between all or high levels of amplification of each oncogene separately or combined with T, N, grade, multifocality of tumor, or associated carcinoma in situ.</sentence>
+<sentence id="S9">There was a trend approaching statistical significance for patients with <coref ref="C7" min="amplification" type="IDENT" id="C8">c-erbB2 amplifications</coref> to have positive lymph nodes at surgery (P = 0.09).</sentence>
+<sentence id="S10">A somewhat surprising finding however was <coref id="C9">a very strong association between <coref ref="C4" min="amplification" type="IDENT" id="C10">oncogene amplification</coref> and dense lymphocyte infiltration of the tumor (P = .05)</coref>.</sentence>
+<sentence id="S11"><coref ref="C9" type="IDENT" id="C11">This correlation</coref> is even stronger when only high levels of amplification are considered, either for each oncogene separately (P = .0048) or in combination (P = .0007).</sentence>
+<sentence id="S12">We propose that malignant cell cytokine production may help explain this observation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7744799">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7744799</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Erythropoietin stimulates transcription of <coref id="C1">the TAL1/SCL gene</coref> and phosphorylation of <coref ref="C1" type="IDENT" id="C2">its</coref> protein products.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of <coref ref="C1" type="IDENT" id="C3">the TAL1 (or SCL) gene</coref>, originally identified through <coref ref="C3" type="PRON" id="C4">its</coref> involvement by a recurrent chromosomal translocation, is the most frequent molecular lesion recognized in T-cell acute lymphoblastic leukemia.</sentence>
+<sentence id="S3">The protein products of <coref ref="C3" type="IDENT" id="C5">this gene</coref> contain the basic-helix-loop-helix motif characteristic of a large family of <coref id="C6">transcription factors</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> bind to the canonical DNA sequence CANNTG as protein heterodimers.</sentence>
+<sentence id="S4">TAL1 expression by erythroid cells in vivo and in chemical-induced erythroleukemia cell lines in vivo suggested <coref ref="C5" type="IDENT" id="C8">the gene</coref> might regulate aspects of erythroid differentiation.</sentence>
+<sentence id="S5">Since the terminal events of erythropoiesis are controlled by <coref id="C11">the glycoprotein hormone erythropoietin (Epo)</coref>, we investigated whether the expression or activity of <coref ref="C8" type="IDENT" id="C9">the TAL1 gene</coref> and <coref ref="C9" type="PRON" id="C10">its</coref> protein products were affected by <coref ref="C11" type="IDENT" id="C12">Epo</coref> in splenic erythroblasts from mice infected with an anemia-inducing strain of Friend virus (FVA cells).</sentence>
+<sentence id="S6"><coref ref="C12" type="IDENT" id="C13">Epo</coref> elicited a rapid, dose-related increase in TAL1 mRNA by increasing transcription of <coref ref="C9" type="IDENT" id="C14">the gene</coref> and stabilizing <coref ref="C15" type="PART-WHOLE" id="C17">one</coref> of <coref min="mrnas" id="C15"><coref ref="C14" type="PRON" id="C16">its</coref> mRNAs</coref>.</sentence>
+<sentence id="S7">An <coref ref="C13" type="IDENT" id="C18">Epo-</coref>inducible TAL1 DNA binding activity was identified in <coref min="extracts" id="C19">FVA cell nuclear extracts</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> subsequently decayed despite accumulating mRNA and protein.</sentence>
+<sentence id="S8">Induction of DNA binding activity was associated temporally with <coref ref="C18" type="IDENT" id="C21">Epo-</coref>induced phosphorylation of nuclear TAL1 protein.</sentence>
+<sentence id="S9">These results indicate that <coref ref="C21" type="IDENT" id="C22">Epo</coref> acts at both transcriptional and posttranscriptional levels on the TAL1 locus in Friend virus-induced erythroblasts and establish a link between Epo signaling mechanisms and a member of a family of transcription factors involved in the differentiation of diverse cell lineages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

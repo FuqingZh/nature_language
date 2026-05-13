@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8790376">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8790376</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref id="C10">Stat 5b</coref> in <coref id="C1">erythroid progenitors</coref> correlates with <coref min="ability" id="C20">the ability of <coref id="C3">ErbB</coref> to induce sustained cell proliferation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Self renewal of <coref ref="C1" min="erythroid progenitors" type="IDENT" id="C2">normal erythroid progenitors</coref> is induced by <coref ref="C3" type="IDENT" id="C4">the receptor tyrosine kinase c-ErbB</coref>, whereas other receptors (c-Kit/Epo-R) regulate erythroid differentiation.</sentence>
+<sentence id="S3">To address <coref min="mechanisms" id="C5">possible mechanisms</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> could explain this selective activity of <coref ref="C4" type="IDENT" id="C7">c-ErbB</coref>, we analyzed the ability of these receptors to activate the different members of the Stat transcription factor family.</sentence>
+<sentence id="S4">Ligand activation of <coref ref="C7" type="IDENT" id="C8">c-ErbB</coref> induced the tyrosine phosphorylation, DNA-binding, and <coref min="transcription" id="C16">reporter gene transcription</coref> of <coref ref="C10" type="IDENT" id="C11">Stat 5b</coref> in <coref id="C12">erythroblasts</coref>.</sentence>
+<sentence id="S5">In contrast, ligand activation of c-Kit was unable to induce any of these effects in <coref ref="C12" min="cells" type="IDENT" id="C13">the same cells</coref>.</sentence>
+<sentence id="S6">Activation of the erythropoietin receptor caused specific DNA-binding of <coref ref="C11" type="IDENT" id="C14">Stat 5b</coref>, but failed to induce <coref ref="C16" min="transcription" type="IDENT" id="C17">reporter gene transcription</coref>.</sentence>
+<sentence id="S7">These biochemical findings correlate perfectly with <coref ref="C20" min="ability" type="IDENT" id="C21">the selective ability of <coref ref="C8" type="IDENT" id="C18">c-ErbB</coref> to cause sustained self renewal in <coref ref="C2" type="IDENT" id="C9">erythroid progenitors</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

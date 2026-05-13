@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9863501">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9863501</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="oxide" id="C1">Phenylarsine oxide</coref> inhibits ex vivo HIV-1 expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="oxide" type="IDENT" id="C2">Phenylarsine oxide (PAO)</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> is described as an inhibitor of tyrosine phosphatase activity, inhibits H2O2 release from human peripheral blood mononuclear cells (PBMCs) as measured by electrochemistry.</sentence>
+<sentence id="S3">Since human immunodeficiency virus type 1 (HIV-1) replication is known to be favored under oxidative stress conditions, ex vivo experiments using uninfected PBMCs, primary monocytes or a latently infected promonocytic U1 cell line show that HIV-1 replication and reactivation, monitored by p24 antigen measurement, are inhibited by <coref ref="C2" type="IDENT" id="C4">PAO</coref> in a time- and concentration-dependent manner.</sentence>
+<sentence id="S4">These observations can be linked with the inhibition of NF-kappa B activation when uninfected monocytes are induced by either tumor necrosis factor alpha (TNF-alpha) phorbol 12-myristate 13-acetate (PMA) or lipopolysaccharide (LPS).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

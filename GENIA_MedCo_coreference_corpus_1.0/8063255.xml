@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8063255">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8063255</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Leiomyosarcoma of the vulva: report of a case.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A 52-year-old female presented with a progressively enlarging vulvar mass.</sentence>
+<sentence id="S3">Pathological evaluation revealed <coref min="leiomysarcoma" id="C1">a high-grade vulvar leiomyosarcoma</coref>.</sentence>
+<sentence id="S4">Immunohistochemical and ultrastructural studies were performed to support <coref ref="C1" min="diagnosis" type="IDENT" id="C2">the diagnosis</coref>.</sentence>
+<sentence id="S5">In an effort to better understand <coref min="biology" id="C3">the biology of <coref ref="C1" type="IDENT" id="C4">this tumor</coref></coref> additional immunohistochemical studies for the protein product of p53 tumor suppressor gene and estrogen receptor expression by <coref min="cells" id="C5">tumor cells</coref>, as well as the type of immune cells infiltrating <coref ref="C4" min="tumor" type="IDENT" id="C6">the tumor</coref> were performed.</sentence>
+<sentence id="S6"><coref ref="C5" min="cells" type="IDENT" id="C7">Tumor cells</coref> showed an overexpression of p53 protein and were estrogen receptor-positive.</sentence>
+<sentence id="S7">Macrophages and T and B lymphocytes infiltrated <coref ref="C6" min="tumor" type="IDENT" id="C8">the tumor</coref> in moderate numbers with occasional lymphoid aggregate formation.</sentence>
+<sentence id="S8">This study is the first attempt to better understand <coref ref="C3" min="biology" type="IDENT" id="C9">the biology of these tumors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

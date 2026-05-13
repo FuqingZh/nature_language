@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9054429">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9054429</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interleukin-4 signaling in B lymphocytes from patients with X-linked severe combined immunodeficiency.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Interleukin-4 (IL-4)</coref> is an important cytokine for B and T lymphocyte function and mediates <coref ref="C1" type="PRON" id="C2">its</coref> effects via <coref id="C3">a receptor</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> contains gammac.</sentence>
+<sentence id="S3"><coref min="cells" id="C5">B cells derived from patients with X-linked severe combined immunodeficiency (X-SCID)</coref> are deficient in <coref id="C6">gammac</coref> and provide <coref min="model" id="C7">a useful model</coref> in <coref ref="C7" type="RELAT" id="C8">which</coref> to dissect the role of <coref ref="C6" min="subunit" type="IDENT" id="C9">this subunit</coref> in IL-4-mediated signaling.</sentence>
+<sentence id="S4">We found that although IL-4 stimulation of <coref ref="C5" min="cells" type="IDENT" id="C10">X-SCID B cells</coref> did not result in Janus tyrosine kinase-3 (JAK3) phosphorylation, other IL-4 substrates including JAK1 and IRS-1 were phosphorylated.</sentence>
+<sentence id="S5">Additionally, we detected <coref id="C11">signal transducers and activators of transcription 6 (STAT6) tyrosine phosphorylation and DNA binding activity</coref> in <coref ref="C10" min="cells" type="IDENT" id="C12">X-SCID B cells</coref> with a wide range of gammac mutations.</sentence>
+<sentence id="S6">However, reconstitution of <coref ref="C12" min="cells" type="IDENT" id="C13">these X-SCID B cells</coref> with <coref ref="C9" type="IDENT" id="C14">gammac</coref> enhanced <coref id="C15">IL-4-mediated responses</coref> including <coref ref="C11" type="IDENT" id="C16">STAT6 phosphorylation and DNA binding activity</coref> and resulted in increased CD23 expression.</sentence>
+<sentence id="S7">Thus, <coref ref="C14" type="IDENT" id="C17">gammac</coref> is not necessary to trigger <coref ref="C15" min="responses" type="IDENT" id="C18">IL-4-mediated responses</coref> in B cells, but <coref ref="C17" type="PRON" id="C19">its</coref> presence is important for optimal IL-4-signaling.</sentence>
+<sentence id="S8">These results suggest that two distinct IL-4 signaling pathways exist.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

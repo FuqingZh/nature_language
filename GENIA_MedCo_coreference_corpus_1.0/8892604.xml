@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8892604">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8892604</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="tyrosines" id="C17">Tyrosines 113, 128, and 145 of <coref id="C1">SLP-76</coref></coref> are required for optimal augmentation of <coref min="activity" id="C15">NFAT promoter activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">SLP-76 (SH2 domain leukocyte protein of 76 kDa)</coref> is <coref min="substrate" id="C3">a recently identified substrate of the <coref id="C5">TCR-</coref>stimulated protein tyrosine kinases</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> functions in the signal transduction cascade linking <coref ref="C5" type="IDENT" id="C6">the TCR</coref> with IL-2 gene expression.</sentence>
+<sentence id="S3">In this report, we demonstrate that engagement of <coref ref="C6" type="IDENT" id="C7">the TCR</coref> results in tyrosine phosphorylation of <coref ref="C2" type="IDENT" id="C8">SLP-76</coref> in <coref ref="C8" type="PRON" id="C9">its</coref> amino-terminal acidic region.</sentence>
+<sentence id="S4"><coref ref="C17" min="tyrosines" type="PART-WHOLE" id="C10">Two tyrosines (Y113 and Y128)</coref> fall within an identical five amino-acid motif and are shown to be phosphorylated upon TCR ligation.</sentence>
+<sentence id="S5">Although mutation of <coref ref="C10" type="IDENT" id="C11">either Y113 and Y128</coref> has a minimal effect on SLP-76 function, mutation of both residues decreases significantly the ability of <coref ref="C8" type="IDENT" id="C12">SLP-76</coref> to promote T cell activation.</sentence>
+<sentence id="S6"><coref ref="C17" min="tyroasine" type="PART-WHOLE" id="C14">A third tyrosine within the amino-terminal region (Y145)</coref> appears to be the most important for optimal SLP-76 function, as altering <coref ref="C14" type="PRON" id="C13">it</coref> alone to phenylalanine has a potent impact on SLP-76 augmentation of <coref ref="C15" min="activity" type="IDENT" id="C16">NFAT promoter activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

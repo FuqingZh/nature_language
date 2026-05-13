@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9182556">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9182556</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Overexpression of <coref id="C1">HSF2-beta</coref> inhibits hemin-induced heat shock gene expression and <coref min="differentiation" id="C2">erythroid differentiation</coref> in <coref min="cells" id="C3">K562 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Acquisition of <coref min="activity" id="C4">heat shock factor 2 (HSF2) DNA binding activity</coref> is accompanied by <coref min="transcription" id="C5">induced transcription of heat shock genes</coref> in hemin-treated K562 cells undergoing <coref ref="C2" min="differentiation" type="IDENT" id="C6">erythroid differentiation</coref>.</sentence>
+<sentence id="S3">Previous studies revealed that <coref type="IDENT" id="C7">HSF2</coref> consists of <coref id="C8">two alternatively spliced isoforms, <coref ref="C8" type="APPOS" id="C9"><coref id="C10">HSF2-alpha</coref> and <coref ref="C1" type="IDENT" id="C11">HSF2-beta</coref></coref></coref>, <coref ref="C9" type="RELAT" id="C12">whose</coref> relative abundance is developmentally regulated and varies between different tissues.</sentence>
+<sentence id="S4">To investigate whether the molar ratio of <coref ref="C8" min="isoforms" type="IDENT" id="C13">HSF2-alpha and HSF2-beta isoforms</coref> is crucial for the activation of <coref ref="C7" type="IDENT" id="C14">HSF2</coref> and whether <coref ref="C13" min="isoforms" type="IDENT" id="C15">the HSF2 isoforms</coref> play functionally distinct roles during <coref ref="C6" min="differentiation" type="IDENT" id="C16">the hemin-mediated erythroid differentiation</coref>, we generated cell clones expressing different levels of <coref ref="C15" type="IDENT" id="C17"><coref ref="C10" type="IDENT" id="C18">HSF2-alpha</coref> and <coref ref="C11" type="IDENT" id="C19">HSF2-beta</coref></coref>.</sentence>
+<sentence id="S5">We show that in parental K562 cells, <coref ref="C18" min="isoform" type="IDENT" id="C20">the HSF2-alpha isoform</coref> is predominantly expressed and <coref ref="C14" type="IDENT" id="C21">HSF2</coref> can be activated upon hemin treatment.</sentence>
+<sentence id="S6">In contrast, when <coref ref="C19" type="IDENT" id="C22">HSF2-beta</coref> is expressed at <coref id="C23">levels</coref> exceeding <coref ref="C23" type="PRON" id="C24">those</coref> of endogenous HSF2-alpha, <coref ref="C4" min="activity" type="IDENT" id="C25">the hemin-induced DNA binding activity</coref> and <coref ref="C5" min="transcription" type="IDENT" id="C26">transcription of heat shock genes</coref> are repressed, whereas overexpression of <coref ref="C20" type="IDENT" id="C27">HSF2-alpha</coref> results in an enhanced hemin response.</sentence>
+<sentence id="S7">Furthermore, the hemin-induced accumulation of globin, known as a marker of erythroid differentiation, is decreased in cells overexpressing <coref id="C28">HSF2-beta</coref>.</sentence>
+<sentence id="S8">We suggest that <coref ref="C28" type="IDENT" id="C29">HSF2-beta</coref> acts as a negative regulator of HSF2 activity during <coref ref="C16" min="differentiation" type="IDENT" id="C30">hemin-mediated erythroid differentiation of <coref ref="C3" min="cells" type="IDENT" id="C31">K562 cells</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

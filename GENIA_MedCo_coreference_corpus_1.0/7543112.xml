@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7543112">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7543112</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Does <coref id="C1">thyroidectomy</coref>, <coref min="therapy" id="C2">radioactive iodine therapy</coref>, or antithyroid drug treatment alter reactivity of <coref id="C3">patients</coref>' T cells to <coref min="epitopes" id="C4">epitopes of thyrotropin receptor</coref> in autoimmune thyroid diseases?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The effect of treatment on thyroid antibody production and T cell reactivity to thyroid antigens was studied in <coref min="patients" id="C5">15 patients with <coref id="C6">Graves' disease (GD)</coref> before and after <coref ref="C1" type="IDENT" id="C7">thyroidectomy</coref></coref>, <coref min="patients" id="C8">19 patients with <coref ref="C6" type="IDENT" id="C9">GD</coref> before and after <coref ref="C2" min="therapy" type="IDENT" id="C10">radioactive iodine (RAI) therapy</coref></coref>, and <coref min="patients" id="C11">9 patients maintained euthyroid on <coref id="C12">antithyroid drugs (ATD)</coref></coref>.</sentence>
+<sentence id="S3">Twenty subjects matched for age and sex without known thyroid disease served as controls.</sentence>
+<sentence id="S4">In <coref ref="C3" min="patients" type="IDENT" id="C13">GD patients</coref>, the responses of <coref id="C14">peripheral blood mononuclear cells (PBMC)</coref> and <coref min="T cell lines" id="C15">TSH receptor (TSHR)-specific T cell lines</coref> to <coref min="domain" id="C16">recombinant human TSHR extracellular domain</coref>, <coref ref="C16" type="APPOS" id="C17">thyroglobulin</coref>, and <coref min="peptides" id="C18">TSHR peptides</coref> were examined on the day of <coref ref="C7" type="IDENT" id="C19">surgery</coref> or <coref ref="C10" min="therapy" type="IDENT" id="C20">RAI therapy</coref> (day 0) and also 6-8 weeks and 3-6 months thereafter.</sentence>
+<sentence id="S5">Reactivity to <coref ref="C18" min="peptides" type="IDENT" id="C21">TSHR peptides</coref> before <coref ref="C19" type="IDENT" id="C22">surgery</coref> was heterogeneous and spanned <coref ref="C16" min="domain" type="IDENT" id="C23">the entire extracellular domain</coref>.</sentence>
+<sentence id="S6">Six to 8 weeks after <coref ref="C22" min="thyroidectomy" type="IDENT" id="C24">subtotal thyroidectomy</coref>, <coref min="number" id="C25">the number of <coref ref="C5" type="IDENT" id="C26">patients</coref>' PBMC responding to <coref min="peptide" id="C27">any peptide</coref></coref> and <coref min="number" id="C28">the average number of <coref min="peptides" id="C29">recognized peptides</coref></coref> decreased.</sentence>
+<sentence id="S7">A further decrease in the T cell reactivity to <coref ref="C18" min="peptides" type="IDENT" id="C30">TSHR peptides</coref> was observed 3-6 months after <coref ref="C24" type="IDENT" id="C31">surgery</coref>.</sentence>
+<sentence id="S8"><coref min="responses" id="C32">The responses of <coref ref="C14" type="IDENT" id="C33">PBMC</coref></coref> from <coref ref="C8" min="patients" type="IDENT" id="C34">Graves' patients</coref> before <coref ref="C20" min="therapy" type="IDENT" id="C35">RAI therapy</coref> were less than <coref ref="C32" type="PRON" id="C36">those</coref> in <coref ref="C5" min="group" type="IDENT" id="C37">the presurgical group</coref>.</sentence>
+<sentence id="S9">Six to 8 weeks after <coref ref="C35" type="IDENT" id="C38">RAI therapy</coref>, <coref ref="C25" min="number" type="IDENT" id="C39">the number of <coref ref="C34" type="IDENT" id="C40">patients</coref> responding to <coref ref="C27" min="peptide" type="IDENT" id="C41">any peptide</coref></coref> and <coref ref="C28" min="number" type="IDENT" id="C42">the average number of <coref ref="C29" min="peptides" type="IDENT" id="C43">recognized peptides</coref></coref> increased.</sentence>
+<sentence id="S10">Three to 6 months after <coref ref="C38" type="IDENT" id="C44">RAI</coref>, <coref min="responses" id="C45">T cell responses to <coref ref="C30" min="peptides" type="IDENT" id="C46">TSHR peptides</coref></coref> were less than <coref ref="C45" type="PRON" id="C47">those</coref> 6-8 weeks after <coref ref="C44" min="therapy" type="IDENT" id="C48">RAI therapy</coref>, but still higher than <coref ref="C45" type="IDENT" id="C49">the values</coref> on day 0.</sentence>
+<sentence id="S11"><coref ref="C32" min="responses" type="IDENT" id="C50">Responses of <coref ref="C33" type="IDENT" id="C51">PBMC</coref></coref> from <coref ref="C11" min="patients" type="IDENT" id="C52">patients with <coref ref="C9" type="IDENT" id="C53">GD</coref></coref>, maintained euthyroid on <coref ref="C12" type="IDENT" id="C54">ATD</coref>, were lower than <coref ref="C50" type="PRON" id="C55">those</coref> before <coref ref="C31" type="IDENT" id="C56">surgery</coref> or <coref ref="C48" min="therapy" type="IDENT" id="C57">RAI therapy</coref>.</sentence>
+<sentence id="S12">The reactivity of <coref ref="C15" type="IDENT" id="C58">T cell lines</coref> in different groups reflected a pattern similar to <coref ref="C51" type="IDENT" id="C59">PBMC</coref> after treatment.</sentence>
+<sentence id="S13">TSHR antibody and microsomal antibody levels decreased after <coref ref="C56" type="IDENT" id="C60">surgery</coref>, but increased after <coref ref="C57" min="therapy" type="IDENT" id="C61">RAI therapy</coref>.</sentence>
+<sentence id="S14">The difference in the number of recognized peptides by patients' PBMC before <coref ref="C61" type="IDENT" id="C62">RAI</coref> and <coref ref="C60" type="IDENT" id="C63">surgery</coref> may reflect the effect of long term therapy with <coref ref="C54" type="IDENT" id="C64">ATD</coref> in the patients before <coref ref="C62" type="IDENT" id="C65">RAI</coref> vs. the shorter period in patients before <coref ref="C63" type="IDENT" id="C66">surgery</coref>.</sentence>
+<sentence id="S15">The decreased T cell reactivity to thyroid antigens after <coref ref="C66" type="IDENT" id="C67">thyroidectomy</coref> could be the result of removal of a major part of the thyroid gland or redistribution of suppressor-inducer T cells.</sentence>
+<sentence id="S16">The increased T cell response after <coref ref="C65" min="therapy" type="IDENT" id="C68">RAI therapy</coref> is probably epitope specific, rather than a response to the whole TSHR molecule.</sentence>
+<sentence id="S17">Synchronous recognition of peptides 158-176 and 248-263 is important for the development of <coref ref="C53" type="IDENT" id="C69">GD</coref>, and the loss of recognition of one of <coref ref="C4" min="epitopes" type="IDENT" id="C70">these epitopes</coref> may be an early sign of immune remission and a predictor of euthyroidism.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1707027">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1707027</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immune response of <coref id="C1">peripheral blood mononuclear cells</coref> to <coref min="HBx-antigen" id="C2">HBx-antigen of <coref min="virus" id="C3">hepatitis B virus</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="virus" type="IDENT" id="C4">The hepatitis B virus</coref> genome encodes <coref ref="C6" min="protein" type="IDENT" id="C5">a transcriptional transactivator protein</coref> designated <coref ref="C2" type="OTHER" id="C6">HBxAg</coref>.</sentence>
+<sentence id="S3">We have investigated whether <coref ref="C6" type="IDENT" id="C7">this antigen</coref> is a target structure for human T-lymphocytes.</sentence>
+<sentence id="S4">Using <coref min="HBxAg protein" id="C8">recombinant HBxAg protein</coref>, we found HBxAg-specific stimulation of <coref ref="C1" type="IDENT" id="C9">peripheral blood mononuclear cells</coref> in patients with acute <coref ref="C4" min="virus" type="IDENT" id="C10">hepatitis B virus</coref> infection (6 of 6) and chronic <coref ref="C10" min="virus" type="IDENT" id="C11">hepatitis B virus</coref> infection (6 of 17) but not in healthy individuals.</sentence>
+<sentence id="S5">With HBxAg-specific synthetic polypeptides, several T-cell epitopes were identified.</sentence>
+<sentence id="S6">Most were located in the carboxyterminal half of <coref ref="C8" min="protein" type="IDENT" id="C12">the HBxAg protein</coref>.</sentence>
+<sentence id="S7">Five T-cell clones specific for a T-cell epitope located at the carboxyterminal region of <coref ref="C6" type="IDENT" id="C13">HBxAg</coref> were established and found to belong to the CD2/CD4-positive, CD8-negative subtype.</sentence>
+<sentence id="S8">These data establish for the first time <coref ref="C13" type="IDENT" id="C14">HBxAg</coref> as an antigen in the cellular immune response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

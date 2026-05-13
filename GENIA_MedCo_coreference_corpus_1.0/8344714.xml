@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8344714">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8344714</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Enhancing <coref min="effect" id="C1">effect of <coref id="C2">17 beta-estradiol</coref> on <coref id="C3">human NK cell activity</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="effect" type="IDENT" id="C4">The in vitro effect of <coref ref="C2" type="IDENT" id="C5">17 beta-estradiol</coref> on <coref ref="C3" type="IDENT" id="C6">NK activity</coref></coref> was studied.</sentence>
+<sentence id="S3">The proliferation and <coref ref="C6" type="IDENT" id="C7">NK activity</coref> of <coref id="C8">YT-N17 (a human NK-like cell line)</coref> were enhanced by 17 beta-estradiol (E2), and the enhancement was blocked by <coref id="C9">tamoxifen (Tx)</coref>, <coref ref="C9" type="APPOS" id="C10">an antagonist of <coref id="C11">E2</coref></coref>.</sentence>
+<sentence id="S4">On the contrary, other steroid hormones such as Tx, progesterone, and testosterone had no effect.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C12">YT-N17</coref> contained <coref min="protein" id="C13">11.8 fmol/mg protein of estrogen receptor (mean of two independent assays)</coref>, <coref id="C14"><coref ref="C13" min="value" type="APPOS" id="C15">a value</coref> <coref ref="C14" type="RELAT" id="C16">which</coref> was 5-10-fold higher than <coref ref="C10" type="PRON" id="C17">that</coref> of other hematopoietic cell lines</coref>.</sentence>
+<sentence id="S6"><coref min="enhancement" id="C18">An enhancement of NK activity by <coref ref="C11" type="IDENT" id="C19">E2</coref></coref> was also seen in large granular lymphocytes obtained from normal subjects, and <coref ref="C18" type="PRON" id="C20">it</coref> was again suppressed by Tx.</sentence>
+<sentence id="S7">These data suggest that <coref ref="C19" type="IDENT" id="C21">E2</coref> is one of the activating factors for NK/LGL cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

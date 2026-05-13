@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9724088">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9724088</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="t lymphocytes" id="C1">Peripheral T lymphocytes from <coref min="women" id="C2">women with breast cancer</coref></coref> exhibit abnormal protein expression of several signaling molecules.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We examined <coref min="molecules" id="C3">signaling molecules of <coref ref="C1" min="lymphocytes" type="IDENT" id="C4">peripheral blood T lymphocytes obtained from <coref ref="C2" min="women" type="IDENT" id="C5">women with breast cancer</coref></coref></coref>.</sentence>
+<sentence id="S3">In 6 of <coref ref="C5" min="patients" type="IDENT" id="C6">14 patients</coref>, <coref id="C7">T lymphocytes</coref> displayed an impaired ability to translocate NFeB p65 (Rel-A) following activation by anti-CD3 and <coref id="C8">IL-2</coref>.</sentence>
+<sentence id="S4">This observation was made despite normal cytoplasmic levels of the Rel-A protein.</sentence>
+<sentence id="S5">We also detected abnormally low levels of the signaling molecules T-cell receptor (TCR)-zeta, ZAP-70 and p56lck in 4 of <coref ref="C6" min="patients" type="IDENT" id="C9">14 breast cancer patients</coref>, i.e., defects in <coref ref="C3" min="molecules" type="IDENT" id="C10">T-cell signaling molecules</coref>.</sentence>
+<sentence id="S6">T lymphocytes from 6 of <coref ref="C9" min="patients" type="IDENT" id="C11">the 14 patients</coref> also exhibited an increased expression of <coref min="phosphatase" id="C12">the dual specificity phosphatase</coref>, <coref ref="C12" type="APPOS" id="C13">map kinase phosphatase-1 (MKP-1)</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" type="IDENT" id="C14">MKP-1</coref> inactivates MAP kinase and therefore may interfere with the activation of c-jun and c-fos.</sentence>
+<sentence id="S8">Abnormalities of I or more signaling molecules were found in 9 of <coref ref="C11" min="patients" type="IDENT" id="C15">14 patients;</coref> however, only 3 patients had <coref id="C16">T cells</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> exhibited all 5 defects.</sentence>
+<sentence id="S9">Our data have implications for the detection of potentially dysfunctional T cells in <coref ref="C2" min="patients" type="IDENT" id="C18">patients with cancer</coref>.</sentence>
+<sentence id="S10">For example, the analysis of only 1 signaling molecule may allow patients with significant defects in T-cell signaling to go unnoticed.</sentence>
+<sentence id="S11">Finally, despite impaired Rel-A translocation, <coref ref="C7" type="IDENT" id="C19">T cells</coref> were capable of transcribing <coref ref="C8" type="IDENT" id="C20">IL-2</coref>.</sentence>
+<sentence id="S12">Impairments in the translocation of Rel-B and c-Rel further suggest that the NFKB family members Rel-A, Rel-B and c-Rel are not required for the transcription of <coref ref="C20" type="IDENT" id="C21">IL-2</coref> in <coref ref="C4" min="t lymphocytes" type="IDENT" id="C22">the peripheral T lymphocytes of <coref ref="C18" min="patients" type="IDENT" id="C23">patients with breast cancer</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

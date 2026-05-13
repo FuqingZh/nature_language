@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8999960">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8999960</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activity" id="C1">GATA-1 DNA binding activity</coref> is down-regulated in late S phase in <coref min="cells" id="C2">erythroid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have set out to test <coref min="model" id="C3">a model for tissue-specific gene expression</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> relies on the early replication of expressed genes to sequester limiting activating transcription factors.</sentence>
+<sentence id="S3">Using <coref ref="C2" min="cell line" type="IDENT" id="C5">an erythroid cell line</coref>, we have tested the changes in <coref ref="C1" min="activity" type="IDENT" id="C6">the DNA binding activity of <coref id="C7">the lineage-restricted transcription factor GATA-1</coref></coref> through <coref min="cycle" id="C8">the cell cycle</coref>.</sentence>
+<sentence id="S4">We find that <coref ref="C6" min="activity" type="IDENT" id="C9">GATA-1 activity</coref> is low in G1, peaks in mid-S phase, and then decreases in <coref id="C10">G2/M</coref>.</sentence>
+<sentence id="S5">In contrast, the binding activities of <coref min="transcription factors" id="C11">two ubiquitous transcription factors</coref>, <coref ref="C11" type="APPOS" id="C12">Oct1 and Sp1</coref>, remain high in <coref ref="C10" type="IDENT" id="C13">G2/M</coref>.</sentence>
+<sentence id="S6">GATA-1 protein and mRNA vary in a similar manner through <coref ref="C8" min="cycle" type="IDENT" id="C14">the cell cycle</coref>, suggesting that the expression of <coref id="C15">the gene</coref> or the stability of <coref ref="C15" type="PRON" id="C16">its</coref> message is regulated.</sentence>
+<sentence id="S7">Although a number of transcription factors involved in the control of <coref ref="C14" min="cycle" type="IDENT" id="C17">the cell cycle</coref> or DNA replication have been shown to peak in S phase, this is the first example of <coref ref="C7" min="transcription factor" type="IDENT" id="C18">a lineage-restricted transcription factor</coref> displaying S phase-specific DNA binding activity.</sentence>
+<sentence id="S8">One interpretation of these data leads to <coref id="C19">a model</coref> in <coref ref="C19" type="RELAT" id="C20">which</coref> the peak in GATA-1 DNA binding amplifies the effect of early replication on the activation of erythroid-specific genes at the same time as preventing activation of non-erythroid genes containing GATA-responsive elements.</sentence>
+<sentence id="S9">These results may also relate to recent data implicating GATA-1 function in apoptosis and cell cycle progression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

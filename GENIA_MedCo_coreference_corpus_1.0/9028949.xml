@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9028949">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9028949</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="promoter" id="C1">the human platelet/endothelial cell adhesion molecule-1 promoter</coref>: identification of <coref min="element" id="C2">a GATA-2 binding element required for optimal transcriptional activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Platelet/endothelial cell adhesion molecule-1 (PECAM-1)</coref> is <coref min="member" id="C4">a 130-kD member of the Ig gene superfamily</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> is expressed on platelets, endothelial cells, and certain leukocyte subsets.</sentence>
+<sentence id="S3">To examine the factors controlling <coref min="expression" id="C6">vascular-specific expression of <coref ref="C3" type="IDENT" id="C7">PECAM-1</coref></coref>, we cloned <coref min="region" id="C8">the 5'-flanking region of <coref ref="C7" min="gene" type="IDENT" id="C9">the PECAM-1 gene</coref></coref> and analyzed <coref ref="C8" type="PRON" id="C10">its</coref> transcriptional activity.</sentence>
+<sentence id="S4">5'-Rapid amplification of cDNA ends (5'-RACE) analysis showed that transcription initiation occurred at several closely spaced nearby sites originating approximately 204 bp upstream from the translation start site.</sentence>
+<sentence id="S5">Analysis of the sequence immediately upstream from <coref min="site" id="C11">the transcription initiation site (TIS)</coref> showed no canonical TATA or CAAT elements, however an initiator element commonly found in TATA-less promoters encompassed <coref ref="C11" type="IDENT" id="C12">the TIS</coref>.</sentence>
+<sentence id="S6">5'-serially truncated PECAM-1 promoter segments cloned in front of a luciferase reporter drove transcription in both a lineage- and orientation-specific manner.</sentence>
+<sentence id="S7">Putative cis-acting control elements present within a 300-bp core promoter included two ets sites, an Sp1 site, tandem E-box domains, two GATA-associated sites (CACCC), an AP-2 binding site, and <coref ref="C2" min="element" type="IDENT" id="C13">a GATA element at -24</coref>.</sentence>
+<sentence id="S8">Mutational analysis showed that optimal transcriptional activity required <coref ref="C13" min="sequence" type="IDENT" id="C14">the GATA sequence at position -24</coref>, and gel-shift assays further showed that the GATA-2 transcription factor, but not GATA-1, bound to <coref ref="C14" min="region" type="IDENT" id="C15">this region of <coref ref="C1" min="promoter" type="IDENT" id="C16">the PECAM-1 promoter</coref></coref>.</sentence>
+<sentence id="S9">Understanding <coref ref="C1" min="factors" type="IDENT" id="C17">the cis- and transacting factors</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> regulate the tissue-specific expression of <coref ref="C9" type="RELAT" id="C19">PECAM-1</coref> should increase our understanding of <coref min="mechanisms" id="C20">the mechanisms</coref> <coref ref="C20" type="RELAT" id="C21">by which</coref> <coref ref="C6" min="expression" type="IDENT" id="C22">vascular-specific gene expression</coref> is achieved.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

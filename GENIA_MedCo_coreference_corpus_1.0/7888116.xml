@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7888116">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7888116</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="regulation" id="C1">The regulation of HIV</coref> by <coref min="acid" id="C2">retinoic acid</coref> correlates with <coref min="expression" id="C3">cellular expression of <coref min="receptors" id="C4">the retinoic acid receptors</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVES: To analyze <coref min="effect" id="C5">the effect of <coref ref="C2" min="acids" type="IDENT" id="C6">retinoic acids (RA)</coref> on HIV-1 expression</coref> and correlate <coref ref="C5" min="effect" type="IDENT" id="C7">this effect</coref> with expression levels of <coref ref="C4" min="receptors" type="IDENT" id="C8">RA receptors (RARs)</coref> in <coref min="lines" id="C9">T-lymphoid and monocytoid cell lines</coref>.</sentence>
+<sentence id="S3">DESIGN AND METHODS: The effect of <coref id="C10">all-trans and 9-cis RA</coref> on HIV-1 production in <coref ref="C9" min="lines" type="IDENT" id="C11">T-lymphoid (H9, CEM) and monocytoid (U937,THP-1) cell lines</coref> was measured during acute and chronic infection.</sentence>
+<sentence id="S4">The expression levels of <coref id="C12">human RAR alpha (<coref id="C13">hRAR alpha</coref>, <coref ref="C13" min="receptor" type="APPOS" id="C14">receptor for <coref id="C15">all-trans RA</coref></coref>)</coref> and the human retinoid-X receptor alpha (hRXR alpha receptor for <coref id="C16">9-cis RA</coref>) were determined by Northern blot analysis.</sentence>
+<sentence id="S5">RESULTS: <coref ref="C10" type="IDENT" id="C17">Both all-trans and 9-cis RA</coref> inhibited virus replication in HIV-1 IIIB-infected monocytoid cells, in the presence and absence of <coref min="agent" id="C18">the co-stimulatory agent phorbol myristate acetate (PMA)</coref>.</sentence>
+<sentence id="S6"><coref id="C19">The retinoids</coref> had weak or no stimulatory effects on <coref min="production" id="C20">HIV production</coref> by T-cell lines.</sentence>
+<sentence id="S7"><coref ref="C20" min="production" type="IDENT" id="C21">HIV production</coref> by PMA-stimulated T-cell lines was inhibited by <coref ref="C19" min="retinoids" type="IDENT" id="C22">these retinoids</coref>.</sentence>
+<sentence id="S8"><coref ref="C16" type="IDENT" id="C23">The 9-cis RA</coref> was generally more effective than <coref ref="C15" type="IDENT" id="C24">all-trans RA</coref> in inhibiting <coref ref="C21" min="production" type="IDENT" id="C25">HIV production</coref> and in combination generally more effective than the single agents alone.</sentence>
+<sentence id="S9"><coref ref="C12" type="IDENT" id="C26">Human RAR alpha</coref> was expressed in H9, U937 and THP-1 cells, but almost undetectable in <coref min="cells" id="C27">CEM cells</coref>.</sentence>
+<sentence id="S10">Human RXR alpha was significantly expressed in U937 and THP-1 cells, weakly expressed in H9 cells and not detectable in <coref ref="C27" min="cells" type="IDENT" id="C28">CEM cells</coref>.</sentence>
+<sentence id="S11">After stimulation by <coref ref="C18" type="IDENT" id="C29">PMA</coref>, RXR alpha expression increased in H9 and U937 cells but not in <coref ref="C28" min="cells" type="IDENT" id="C30">CEM cells</coref>.</sentence>
+<sentence id="S12">Human RAR alpha expression was unchanged in H9 and <coref ref="C30" min="cells" type="IDENT" id="C31">CEM cells</coref>, and elevated in U937 cells, after PMA stimulation.</sentence>
+<sentence id="S13">CONCLUSION: <coref ref="C5" min="effect" type="IDENT" id="C32">The effect of <coref ref="C6" type="IDENT" id="C33">RA</coref> on HIV-1 expression</coref> was cell-type-dependent and partially correlated with <coref ref="C3" min="expression" type="IDENT" id="C34">cellular expression of <coref ref="C8" type="IDENT" id="C35">RARs</coref></coref>.</sentence>
+<sentence id="S14">Endogenous or exogenously administered RA may have a significant role in <coref ref="C1" min="regulation" type="IDENT" id="C36">HIV regulation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8608243">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8608243</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">AM580</coref>, <coref ref="C1" type="APPOS" id="C2">a stable benzoic derivative of retinoic acid</coref>, has powerful and selective cyto-differentiating effects on <coref id="C3">acute promyelocytic leukemia cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">All-trans retinoic acid (ATRA)</coref> is successfully used in the cyto-differentiating treatment of <coref id="C5">acute promyelocytic leukemia (APL)</coref>.</sentence>
+<sentence id="S3">Paradoxically, <coref ref="C3" type="IDENT" id="C6">APL cells</coref> express <coref id="C7">PML-RAR</coref>, <coref ref="C7" min="form" type="APPOS" id="C8">an aberrant form of the retinoic acid receptor type alpha (RAR alpha) derived from the leukemia-specific t(15;17) chromosomal translocation</coref>.</sentence>
+<sentence id="S4">We show here that <coref ref="C1" type="IDENT" id="C9">AM580</coref>, <coref ref="C9" min="retinobenzoic devative" type="APPOS" id="C10">a stable retinobenzoic derivative originally synthesized as a RAR alpha agonist</coref>, is a powerful inducer of granulocytic maturation in <coref id="C11">NB4</coref>, <coref ref="C11" min="cell line" type="APPOS" id="C12">an <coref ref="C5" type="IDENT" id="C13">APL-</coref>derived cell line</coref>, and in freshly isolated APL blasts.</sentence>
+<sentence id="S5">After treatment of <coref ref="C6" type="IDENT" id="C14">APL cells</coref> with <coref ref="C9" type="IDENT" id="C15">AM580</coref> either alone or in combination with granulocyte colony-stimulating factor (G-CSF), <coref ref="C15" type="IDENT" id="C16">the compound</coref> induces granulocytic maturation, as assessed by determination of the levels of leukocyte alkaline phosphatase, CD11b, CD33, and G-CSF receptor mRNA, at <coref id="C17">concentrations</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> are 10- to 100-fold lower than <coref ref="C17" type="PRON" id="C19">those</coref> of <coref ref="C4" type="IDENT" id="C20">ATRA</coref> necessary to produce similar effects.</sentence>
+<sentence id="S6">By contrast, <coref ref="C15" type="IDENT" id="C21">AM580</coref> is not effective as <coref ref="C20" type="IDENT" id="C22">ATRA</coref> in modulating the expression of these differentiation markers in the HL-60 cell line and in freshly isolated granulocytes obtained from the peripheral blood of chronic myelogenous leukemia patients during the stable phase of <coref ref="C5" type="IDENT" id="C23">the disease</coref>.</sentence>
+<sentence id="S7">In <coref ref="C11" type="IDENT" id="C24">NB4 cells</coref>, two other synthetic nonselective RAR ligands are capable of inducing LAP as much as <coref ref="C21" type="IDENT" id="C25">AM580</coref>, whereas RAR beta- or RAR gamma-specific ligands are totally ineffective.</sentence>
+<sentence id="S8">These results show that <coref ref="C25" type="IDENT" id="C26">AM580</coref> is more powerful than <coref ref="C22" type="IDENT" id="C27">ATRA</coref> in modulating the expression of differentiation antigens only in <coref id="C28">cells</coref> in <coref ref="C28" type="RELAT" id="C29">which</coref> <coref id="C30">PML-RAR</coref> is present.</sentence>
+<sentence id="S9">Binding experiments, using COS-7 cells transiently transfected with <coref ref="C30" type="IDENT" id="C31">PML-RAR</coref> and <coref min="RAR alpha" id="C32">the normal RAR alpha</coref>, show that <coref ref="C26" type="IDENT" id="C33">AM580</coref> has a lower affinity than <coref ref="C27" type="IDENT" id="C34">ATRA</coref> for <coref ref="C30 C40" type="WHOLE-PART" id="C35">both receptors</coref>.</sentence>
+<sentence id="S10">However, in the presence of <coref ref="C30" type="IDENT" id="C36">PML-RAR</coref>, the synthetic retinoid is a much better transactivator of retinoic acid-responsive element-containing promoters than the natural retinoid, whereas, in the presence of RAR alpha, <coref ref="C33" type="IDENT" id="C37">AM580</coref> and <coref ref="C27" type="IDENT" id="C38">ATRA</coref> have similar activity.</sentence>
+<sentence id="S11">This may explain the strong cyto-differentiating potential of <coref ref="C37" type="IDENT" id="C39">AM580</coref> in <coref ref="C36" type="IDENT" id="C40">PML-RAR-</coref>containing leukemic cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9700101">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9700101</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Changes in <coref min="isoforms" id="C1">PKC isoforms</coref> in <coref min="alveolar macrophages" id="C2">human alveolar macrophages</coref> compared with <coref min="monocytes" id="C3">blood monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">Alveolar macrophages</coref> play an important role in host defense and in other types of inflammatory processes in the lung.</sentence>
+<sentence id="S3"><coref ref="C4" min="cells" type="IDENT" id="C5">These cells</coref> exhibit many alterations in function compared with <coref ref="C3" min="cells" type="IDENT" id="C6"><coref ref="C5" type="PRON" id="C7">their</coref> precursor cells</coref>, <coref ref="C6" min="monocytes" type="APPOS" id="C8">blood monocytes</coref>.</sentence>
+<sentence id="S4">To evaluate a potential mechanism for these differences in function, we evaluated expression of <coref ref="C1" min="isoforms" type="IDENT" id="C9">protein kinase C (PKC) isoforms</coref>.</sentence>
+<sentence id="S5">We found an increase in Ca2+-dependent PKC isoforms in <coref ref="C6" type="IDENT" id="C10">monocytes</coref> compared with <coref ref="C5" type="IDENT" id="C11">alveolar macrophages</coref>.</sentence>
+<sentence id="S6">We also found differential expression of the Ca2+-independent isoforms in <coref ref="C11" type="IDENT" id="C12">alveolar macrophages</coref> compared with <coref ref="C10" type="IDENT" id="C13">monocytes</coref>.</sentence>
+<sentence id="S7">One consequence of <coref min="activation" id="C14">the activation of PKC</coref> can be increased expression of mitogen-activated protein (MAP) kinase pathways.</sentence>
+<sentence id="S8">Therefore, we also evaluated activation of <coref id="C15">the MAP kinase extracellular signal-regulated kinase (ERK) 2</coref> by <coref id="C16">the phorbol ester phorbol 12-myristate 13-acetate (PMA)</coref>.</sentence>
+<sentence id="S9"><coref ref="C16" type="IDENT" id="C17">PMA</coref> activated <coref ref="C15" min="kinase" type="IDENT" id="C18">ERK2 kinase</coref> in <coref id="C19">both alveolar macrophages and monocytes;</coref> however, <coref ref="C13" type="IDENT" id="C20">monocytes</coref> consistently showed a significantly greater activation of <coref ref="C18" min="kinase" type="IDENT" id="C21">ERK2 kinase</coref> by <coref ref="C17" type="IDENT" id="C22">PMA</coref> compared with <coref ref="C12" type="IDENT" id="C23">alveolar macrophages</coref>.</sentence>
+<sentence id="S10">Another known consequence of <coref ref="C14" min="activation" type="IDENT" id="C24">the activation of PKC</coref> and subsequent activation of <coref ref="C21" min="kinase" type="IDENT" id="C25">ERK kinase</coref> is <coref min="activation" id="C26">activation of <coref id="C27">the transcription factor activator protein-1 (AP-1)</coref></coref>.</sentence>
+<sentence id="S11">We evaluated <coref ref="C26" min="activation" type="IDENT" id="C28">the activation of <coref ref="C27" type="IDENT" id="C29">AP-1</coref> by <coref ref="C22" type="IDENT" id="C30">PMA</coref></coref> in <coref ref="C19" type="IDENT" id="C31">both monocytes and macrophages</coref>.</sentence>
+<sentence id="S12">We found very little detectable activation of <coref ref="C29" type="IDENT" id="C32">AP-1</coref>, as assessed in a gel shift assay, in <coref ref="C23" type="IDENT" id="C33">alveolar macrophages</coref>, whereas <coref ref="C20" type="IDENT" id="C34">monocytes</coref> showed a substantial activation of <coref ref="C32" type="IDENT" id="C35">AP-1</coref> by <coref ref="C30" type="IDENT" id="C36">PMA</coref>.</sentence>
+<sentence id="S13">These studies show that the differential expression of <coref ref="C9" min="isoforms" type="IDENT" id="C37">PKC isoforms</coref> in <coref ref="C31" type="IDENT" id="C38"><coref ref="C33" type="IDENT" id="C39">alveolar macrophages</coref> and <coref ref="C34" min="monocytes" type="IDENT" id="C40">blood monocytes</coref></coref> is associated with important functional alterations in <coref ref="C38" type="IDENT" id="C41">the cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

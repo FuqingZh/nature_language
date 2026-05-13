@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8709278">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8709278</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="TRANS-ACTIVATOR" id="C1">The human T-cell leukemia virus type 1 posttranscriptional trans-activator <coref id="C2">Rex</coref></coref> contains <coref min="SIGNAL" id="C3">a <coref id="C4">nuclear export</coref> signal</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="PROTEIN" type="OTHER" id="C5">The <coref ref="C2" type="IDENT" id="C6">Rex</coref> protein of human T-cell leukemia virus type 1</coref> is required for <coref ref="C4" type="IDENT" id="C7">the nuclear export</coref> of <coref min="mRNA" id="C8">unspliced viral mRNA</coref> and, therefore, for virus replication.</sentence>
+<sentence id="S3">In this manuscript, we demonstrate that <coref ref="C6" type="IDENT" id="C9">Rex</coref> shuttles between the nucleus and the cytoplasm and that <coref ref="C9" type="RELAT" id="C10">its</coref> activation domain constitutes <coref ref="C3" min="SIGNAL" type="IDENT" id="C11">a <coref ref="C7" type="IDENT" id="C12">nuclear export</coref> signal</coref> that specifies efficient transport to the cytoplasm.</sentence>
+<sentence id="S4">These findings are consistent with <coref min="MODEL" id="C13">a model for Rex-mediated trans-activation</coref> in <coref ref="C13" type="RELAT" id="C14">which</coref> <coref ref="C8" min="mRNA COMPLEXES" type="OTHER" id="C15">Rex-viral mRNA complexes</coref> are targeted for <coref ref="C12" type="IDENT" id="C16">nuclear export</coref> by the direct action of the activation domain.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

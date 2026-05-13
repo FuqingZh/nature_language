@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9234742">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9234742</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Opposite effects of the acute promyelocytic leukemia PML-retinoic acid receptor alpha (RAR alpha) and PLZF-RAR alpha fusion proteins on retinoic acid signalling.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Fusion proteins involving the retinoic acid receptor alpha (RAR alpha) and the PML or PLZF nuclear protein are the genetic markers of <coref id="C1">acute promyelocytic leukemias (APLs)</coref>.</sentence>
+<sentence id="S3"><coref min="apls" id="C2"><coref ref="C1" type="IDENT" id="C3">APLs</coref> with the PML-RAR alpha or <coref min="protein" id="C4">the PLZF-RAR alpha fusion protein</coref></coref> are phenotypically indistinguishable except that <coref ref="C2" type="PRON" id="C5">they</coref> differ in <coref ref="C2" type="PRON" id="C6">their</coref> sensitivity to retinoic acid (RA)-induced differentiation: PML-RAR alpha blasts are sensitive to RA and patients enter disease remission after <coref min="treatment" id="C7">RA treatment</coref>, while patients with <coref min="alpha" id="C8">PLZF-RAR alpha</coref> do not.</sentence>
+<sentence id="S4">We here report that (i) like PML-RAR alpha expression, <coref min="expression" id="C9">PLZF-RAR alpha expression</coref> blocks terminal differentiation of hematopoietic precursor cell lines (U937 and HL-60) in response to different stimuli (vitamin D3, transforming growth factor beta1, and dimethyl sulfoxide); (ii) <coref min="alpha" type="IDENT" id="C10">PML-RAR alpha</coref>, but not <coref ref="C8" min="alpha" type="IDENT" id="C11">PLZF-RAR alpha</coref>, increases RA sensitivity of hematopoietic precursor cells and restores RA sensitivity of RA-resistant hematopoietic cells; (iii) <coref id="C12"><coref ref="C10" min="alpha" type="IDENT" id="C13">PML-RAR alpha</coref> and <coref ref="C11" min="alpha" type="IDENT" id="C14">PLZF-RAR alpha</coref></coref> have similar RA binding affinities; and (iv) <coref ref="C13" min="alpha" type="IDENT" id="C15">PML-RAR alpha</coref> enhances the RA response of <coref min="genes" id="C16">RA target genes</coref> <coref ref="C16" type="PRON" id="C17">(those</coref> for RAR beta, RAR gamma, and transglutaminase type II [TGase]) in vivo, while <coref ref="C9" min="expression" type="IDENT" id="C18">PLZF-RAR alpha expression</coref> has either no effect (RAR beta) or an inhibitory activity (RAR gamma and type II TGase).</sentence>
+<sentence id="S5">These data demonstrate that <coref ref="C12" type="IDENT" id="C19"><coref ref="C15" min="alpha" type="IDENT" id="C20">PML-RAR alpha</coref> and <coref ref="C14" min="alpha" type="IDENT" id="C21">PLZF-RAR alpha</coref></coref> have similar (inhibitory) effects on RA-independent differentiation and opposite (stimulatory or inhibitory) effects on RA-dependent differentiation and that <coref ref="C19" type="PRON" id="C22">they</coref> behave in vivo as RA-dependent enhancers or inhibitors of RA-responsive genes, respectively.</sentence>
+<sentence id="S6"><coref ref="C22" type="PRON" id="C23">Their</coref> different activities on the RA signalling pathway might underlie the different responses of PML-RAR alpha and PLZF-RAR alpha APLs to <coref ref="C7" min="treatment" type="IDENT" id="C24">RA treatment</coref>.</sentence>
+<sentence id="S7"><coref ref="C4" min="protein" type="IDENT" id="C25">The PLZF-RAR alpha fusion protein</coref> contains <coref min="motif" id="C26">an approximately 120-amino-acid N-terminal motif (called the POZ domain)</coref>, <coref ref="C26" type="RELAT" id="C27">which</coref> is also found in a variety of zinc finger proteins and a group of poxvirus proteins and <coref ref="C26" type="RELAT" id="C28">which</coref> mediates protein-protein interactions.</sentence>
+<sentence id="S8">Deletion of the PLZF POZ domain partially abrogated the inhibitory effect of <coref ref="C21" min="alpha" type="IDENT" id="C29">PLZF-RAR alpha</coref> on RA-induced differentiation and on RA-mediated type II TGase up-regulation, suggesting that POZ-mediated protein interactions might be responsible for the inhibitory transcriptional activities of <coref ref="C29" min="alpha" type="IDENT" id="C30">PLZF-RAR alpha</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

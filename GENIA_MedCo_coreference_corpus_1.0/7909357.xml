@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7909357">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7909357</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">ERP</coref>, <coref ref="C1" type="APPOS" id="C2">a new member of <coref id="C3">the ets transcription factor/oncoprotein family</coref></coref>: cloning, characterization, and differential expression during <coref id="C4">B-lymphocyte development</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="family" type="IDENT" id="C5">The ets gene family</coref> encodes a group of <coref id="C6">proteins</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> function as transcription factors under physiological conditions and, if aberrantly expressed, can cause cellular transformation.</sentence>
+<sentence id="S3">We have recently identified <coref id="C8">two regulatory elements in the murine immunoglobulin heavy-chain (IgH) enhancer</coref>, <coref ref="C8" type="APPOS" id="C9">pi and microB</coref>, <coref ref="C8" type="RELAT" id="C10">which</coref> exhibit striking similarity to <coref id="C11">binding sites for ets-related proteins</coref>.</sentence>
+<sentence id="S4">To identify <coref id="C12">ets-related transcriptional regulators expressed in pre-B lymphocytes</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> may interact with either <coref ref="C11" min="site" type="IDENT" id="C14">the pi or the microB site</coref>, we have used a PCR approach with degenerate oligonucleotides encoding conserved sequences in <coref ref="C5" type="IDENT" id="C15">all members of <coref ref="C5" min="family" type="IDENT" id="C16">the ets family</coref></coref>.</sentence>
+<sentence id="S5">We have cloned the gene for <coref id="C17">a new ets-related transcription factor</coref>, <coref ref="C17" type="APPOS" id="C18">ERP (ets-related protein)</coref>, from the murine pre-B cell line BASC 6C2 and from mouse lung tissue.</sentence>
+<sentence id="S6"><coref ref="C18" min="protein" type="IDENT" id="C19">The ERP protein</coref> contains a region of high homology with the ETS DNA-binding domain common to <coref ref="C15" min="members" type="IDENT" id="C20">all members of <coref ref="C16" min="family" type="IDENT" id="C21">the ets transcription factor/oncoprotein family</coref></coref>.</sentence>
+<sentence id="S7">Three additional smaller regions show homology to <coref id="C22">the ELK-1 and SAP-1 genes</coref>, <coref ref="C22" type="APPOS" id="C23">a subgroup of <coref ref="C21" min="family" type="IDENT" id="C24">the ets gene family</coref></coref> <coref ref="C22" type="RELAT" id="C25">that</coref> interacts with the serum response factor.</sentence>
+<sentence id="S8"><coref id="C26">Full-length ERP</coref> expresses only negligible DNA-binding activity by <coref ref="C26" type="PRON" id="C27">itself</coref>.</sentence>
+<sentence id="S9">Removal of the carboxy terminus enables <coref ref="C19" type="IDENT" id="C28">ERP</coref> to interact with <coref ref="C11" min="sites" type="IDENT" id="C29">a variety of ets-binding sites</coref> including the E74 site, the IgH enhancer pi site, and the lck promoter ets site, suggesting a carboxy-terminal negative regulatory domain.</sentence>
+<sentence id="S10">At least three ERP-related transcripts are expressed in a variety of tissues.</sentence>
+<sentence id="S11">However, within the B-cell lineage, <coref ref="C28" type="IDENT" id="C30">ERP</coref> is highly expressed primarily at early stages of B-lymphocyte development, and expression declines drastically upon B-cell maturation, correlating with the enhancer activity of the IgH pi site.</sentence>
+<sentence id="S12">These data suggest that <coref ref="C30" type="IDENT" id="C31">ERP</coref> might play a role in <coref ref="C4" min="development" type="IDENT" id="C32">B-cell development</coref> and in IgH gene regulation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

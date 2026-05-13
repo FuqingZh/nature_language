@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7572682">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7572682</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Pathogenesis of atherosclerosis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The earliest lesion in the development of an atherosclerotic plaque is the fatty streak.</sentence>
+<sentence id="S3">This chronic inflammatory reaction results from <coref min="sequence" id="C1">a sequence of events</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> begins with the trapping of <coref id="C3">low density lipoprotein (LDL)</coref> in the subendothelial space of the artery wall.</sentence>
+<sentence id="S4">The trapped LDL is seeded with oxidative species released by the overlying endothelium, and <coref min="oxidation" id="C4">lipid oxidation</coref> is initiated within the LDL particle.</sentence>
+<sentence id="S5">Some of <coref min="lipids" id="C5"><coref id="C6">the lipids</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> result</coref> lead to the activation of <coref min="transcription factors" id="C8">NFkB-like transcription factors</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> cause the expression of <coref id="C10">genes</coref> <coref ref="C10" type="RELAT" id="C11">whose</coref> protein products mediate monocyte binding, monocyte chemotaxis into the subendothelial space, and conversion into macrophages.</sentence>
+<sentence id="S6">At least 1 major gene modulates <coref ref="C4" min="oxidation" type="IDENT" id="C12">the oxidation of <coref ref="C5" min="lipids" type="IDENT" id="C13">LDL lipids</coref></coref> and/or the biologic response to <coref ref="C13" min="lipids" type="IDENT" id="C14">these lipids</coref>.</sentence>
+<sentence id="S7">The inverse relation between <coref id="C15">high density lipoprotein (HDL)</coref> and atherosclerotic events may in part be due to <coref min="enzymes" id="C16">enzymes associated with <coref ref="C15" type="IDENT" id="C17">HDL</coref></coref> <coref ref="C16" type="RELAT" id="C18">that</coref> destroy the biologically active lipids generated in <coref ref="C3" type="IDENT" id="C19">LDL</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

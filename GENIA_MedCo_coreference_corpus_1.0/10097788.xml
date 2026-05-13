@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10097788">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10097788</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Jeg-3 human choriocarcinoma-induced immunosuppression: downregulation of <coref id="C1">interleukin-2</coref>, <coref id="C2">interleukin-2 receptor alpha-chain</coref>, and its Jak/Stat signaling pathway.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">PROBLEM: The mechanisms of the immunosuppressive and immunosuppression-inducing capacities of <coref id="C3">Jeg-3 human choriocarcinoma cell line supernatants (HCSs)</coref> are not yet completely understood.</sentence>
+<sentence id="S3">The influence on interleukin (IL)-2, IL-4 and interferon (IFN)-gamma production; IL-2 receptor (IL-2R) alpha-, beta-, and gamma-chain; and <coref id="C4">the signaling pathway molecules Janus kinase (Jak)1, Jak3, signal transducers and activators of transcription (Stat)1, Stat3, and Stat5</coref> should be investigated.</sentence>
+<sentence id="S4">METHOD OF STUDY: For assessment of IL production, whole peripheral venous blood from healthy donors was stimulated with <coref id="C5">phorbol-myristate-acetate and ionomycine</coref>.</sentence>
+<sentence id="S5">Secretion of ILs was blocked with monensine.</sentence>
+<sentence id="S6">Intracellular ILs were analyzed by <coref id="C6">flow cytometry</coref>.</sentence>
+<sentence id="S7">For IL-2R and signaling pathway molecule analysis, peripheral blood lymphocytes were stimulated with <coref id="C7">phytohemagglutinin (PHA)</coref>.</sentence>
+<sentence id="S8">IL-2R chains were measured by <coref ref="C6" type="IDENT" id="C8">flow cytometry</coref>, and Jaks/Stats by sodium dodecyl sulfate polyacrylamide gel electrophoresis (SDS-PAGE) and Western blot.</sentence>
+<sentence id="S9">RESULTS: <coref ref="C5" type="IDENT" id="C9">Phorbol-myristate-acetate and ionomycine</coref> strongly increase the percent-age of IL-2+ cells; an additional 50% HCSs significantly suppresses the percentage to, or below <coref min="level" id="C10">the level of unstimulated cells</coref>.</sentence>
+<sentence id="S10">IFN-gamma production is strongly decreased by <coref ref="C3" type="IDENT" id="C11">HCSs</coref> in some cases, but not in others.</sentence>
+<sentence id="S11"><coref ref="C7" type="IDENT" id="C12">PHA</coref> stimulates IL-2R alpha-, beta-, and gamma-chain expression and <coref ref="C4" type="IDENT" id="C13">their signaling pathway molecules Jak1, Jak3, Stat1, Stat3, and Stat5</coref>.</sentence>
+<sentence id="S12">50% HCS downregulates the alpha-chain and slightly upregulates the beta-chain.</sentence>
+<sentence id="S13"><coref min="expression" id="C14">Jak1, Jak3, Stat1, Stat3, and Stat5 expression</coref> is suppressed approximately to, or below <coref ref="C10" min="level" type="IDENT" id="C15">the level of unstimulated cells</coref>.</sentence>
+<sentence id="S14">CONCLUSIONS: HCS forcefully blocks the production of <coref ref="C1" type="IDENT" id="C16">IL-2;</coref> <coref ref="C2" type="IDENT" id="C17">the IL-2R alpha-chain;</coref> and <coref ref="C14" min="expression" type="IDENT" id="C18">Jak1, Jak3, Stat1, Stat3, and Stat5 expression</coref>.</sentence>
+<sentence id="S15">The observed phenomena might be caused by downregulation of an IL-2R regulation gene, and might play a key role in the expansion of choriocarcinoma, and possibly in the survival of the fetal allograft.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

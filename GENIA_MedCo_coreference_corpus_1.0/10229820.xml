@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10229820">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10229820</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Fibroblast growth factor-1 (FGF-1)</coref> enhances IL-2 production and nuclear translocation of NF-kappaB in FGF receptor-bearing Jurkat T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Fibroblast growth factors (FGFs) are heparin-binding proteins crucial to embryogenesis, angiogenesis, and wound healing.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">FGF-1</coref> is abundantly expressed in <coref min="synovium" id="C3">the synovium in rheumatoid arthritis</coref> and in <coref min="allografts" id="C4">rejecting allografts</coref>, <coref ref="C4" min="sites" type="APPOS" id="C5">sites of chronic immune-mediated inflammation</coref>.</sentence>
+<sentence id="S4">The frequency of FGF-1-responsive T cells is increased in the peripheral blood of these disorders, and a high percentage of infiltrating T cells in <coref ref="C3" min="synovium" type="IDENT" id="C6">rheumatoid arthritis synovium</coref> express receptors for <coref ref="C2" type="IDENT" id="C7">FGF-1</coref>.</sentence>
+<sentence id="S5">To understand the action of <coref ref="C7" type="IDENT" id="C8">FGF-1</coref> in <coref min="cells" id="C9">T cells</coref>, studies were initiated in <coref min="cells" id="C10">Jurkat T cells</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> express the signaling isoform of FGF receptor-1.</sentence>
+<sentence id="S6">These experiments show that FGF-1 stimulation of <coref ref="C9" min="cells" type="IDENT" id="C12">Jurkat T cells</coref> provides <coref min="signal" id="C13">a second signal</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> augments TCR-mediated IL-2 production.</sentence>
+<sentence id="S7">Analogous to costimulation via CD28, this activity is mediated through activation of <coref id="C15">Rel/kappaB</coref>, <coref ref="C15" min="family" type="APPOS" id="C16">a family of transcription factors known to regulate IL-2 and other activation-inducible proteins</coref>.</sentence>
+<sentence id="S8"><coref ref="C8" min="fgf-1" type="IDENT" id="C17">FGF-1 alone</coref> induces <coref min="translocation" id="C18">modest nuclear translocation of kappaB-binding proteins</coref>, and <coref ref="C18" min="translocation" type="IDENT" id="C19">this translocation</coref> is enhanced by the combination of anti-CD3 and <coref ref="C17" type="IDENT" id="C20">FGF-1</coref>.</sentence>
+<sentence id="S9">This NF-kappaB binding complex is composed of transcriptionally active p65(RelA)/p50 heterodimers and results primarily from the targeted degradation of <coref id="C21">IkappaB-alpha</coref>, <coref ref="C21" min="inhibitor" type="APPOS" id="C22"><coref id="C23">an inhibitor</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> sequesters Rel/kappaB in the cytoplasm</coref>.</sentence>
+<sentence id="S10">These data are the first to show a connection between FGF-1 signaling and NF-kappaB activation outside of embryonic development.</sentence>
+<sentence id="S11"><coref min="events" id="C25">The signaling events</coref> <coref ref="C25" type="RELAT" id="C26">that</coref> link FGF receptor-1 engagement and NF-kappaB activation in <coref ref="C12" type="IDENT" id="C27">Jurkat</coref> are probably distinct from the CD28 costimulation pathway, since FGF-1-induced Rel/kappaB binding proteins do not contain significant levels of c-Rel and are not identical with the CD28 response complex.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

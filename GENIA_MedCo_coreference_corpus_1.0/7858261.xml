@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7858261">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7858261</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Detection of <coref id="C1">the chromosome 16 CBF beta-MYH11 fusion transcript</coref> in <coref id="C2">myelomonocytic leukemias</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Karyotypic detection of <coref id="C3">chromosomal 16 abnormalities</coref> classically associated with AML M4Eo can be difficult.</sentence>
+<sentence id="S3">Characterization of <coref id="C4">the two genes involved in the inv(16)(p13q22)</coref>, <coref ref="C4" type="APPOS" id="C5">CBF beta and MYH11</coref>, has allowed the detection of fusion transcripts by <coref id="C6">reverse-transcriptase polymerase chain reaction (RT-PCR)</coref>.</sentence>
+<sentence id="S4">We have analyzed <coref ref="C1" min="transcript" type="IDENT" id="C7">CBF beta-MYH11 fusion transcripts</coref> by <coref ref="C6" type="IDENT" id="C8">RT-PCR</coref> in <coref ref="C2" min="leukemias" type="IDENT" id="C9">myelomonocytic leukemias</coref>, with or without <coref id="C10">eosinophilia</coref>, to determine whether <coref ref="C10" type="PRON" id="C11">their</coref> presence correlates with morphology.</sentence>
+<sentence id="S5">Fifty-three cases (11 AML M4Eo; 1 AML M4 with atypical abnormal eosinophils (AML M4 "Eo"); 29 AML M4; 8 AML M5; 3 CMML; and 1 AML M2 with eosinophilia) were analyzed.</sentence>
+<sentence id="S6"><coref id="C12">All 11 typical AML M4Eo</coref> were <coref id="C13">CBF beta-MYH11 positive</coref>.</sentence>
+<sentence id="S7">The single case of AML M4 with distinctive eosinophil abnormalities was negative by karyotype, <coref id="C14">RT-PCR</coref> and <coref id="C15">fluorescent in situ hybridization (FISH)</coref>.</sentence>
+<sentence id="S8"><coref id="C16">Three of <coref id="C17">29 (10%) AML M4 without abnormal eosinophils</coref></coref> were <coref ref="C13" type="IDENT" id="C18">CBF beta-MYH11 positive</coref>, 1 of <coref ref="C16" type="RELAT" id="C19">which</coref> did not show any <coref ref="C3" min="abnormalities" type="IDENT" id="C20">apparent chromosome 16 abnormalities</coref> by classical metaphase analysis (2 not tested).</sentence>
+<sentence id="S9">Both cases tested also showed MYH11 genomic rearrangement.</sentence>
+<sentence id="S10">None of the other leukemias were RT-PCR positive.</sentence>
+<sentence id="S11">Follow-up of three patient showed residual positivity in apparent complete remission.</sentence>
+<sentence id="S12">These data show that <coref ref="C7" min="transcripts" type="IDENT" id="C21">CBF beta-MYH11 fusion transcripts</coref> occur not only in the vast majority of <coref ref="C12" type="IDENT" id="C22">typical AML M4Eo</coref>, but also in <coref ref="C17" type="IDENT" id="C23">approximately 10% of AML M4 without eosinophilic abnormalities</coref>, a much higher incidence than the sporadic reports of <coref ref="C20" min="abnomalities" type="IDENT" id="C24">chromosome 16 abnormalities</coref> in AML M4 would suggest.</sentence>
+<sentence id="S13">Taken together with the detection of <coref ref="C21" min="transcripts" type="IDENT" id="C25">CBF beta-MYH11 transcripts</coref> in the absence of <coref ref="C24" min="abnomalities" type="IDENT" id="C26">apparent chromosome 16 abnormalities</coref> by classical banding techniques, these data show that additional screening by either <coref ref="C14" type="IDENT" id="C27">RT-PCR</coref> or <coref ref="C15" type="IDENT" id="C28">FISH</coref> should be performed in all AML M4, regardless of morphologic features, to allow accurate evaluation of the prognostic importance of <coref ref="C25" min="transcript" type="IDENT" id="C29">this fusion transcript</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

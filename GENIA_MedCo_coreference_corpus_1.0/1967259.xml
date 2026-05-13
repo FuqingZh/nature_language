@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1967259">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1967259</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Anti-Ro(SSA) autoantibodies are associated with T cell receptor beta genes in <coref min="patients" id="C1">systemic lupus erythematosus patients</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Several of the heterogeneous clinical manifestations of systemic lupus erythematosus have been associated with specific autoantibodies.</sentence>
+<sentence id="S3">Associations between HLA class II antigens and autoantibodies to the ribonucleoproteins <coref id="C2">Ro(SSA)</coref> and La(SSB) have been reported in <coref ref="C1" min="patients" type="IDENT" id="C3">these patients</coref>.</sentence>
+<sentence id="S4">Because HLA class II molecules present antigen to T cell receptors (TCRs), we have searched for a TCR gene associated with the production of <coref min="antibodies" id="C4">anti-Ro(SSA) antibodies</coref>.</sentence>
+<sentence id="S5"><coref min="polymorphisms" id="C5">A pair of restriction fragment length polymorphisms</coref> (RFLPs), one of which hybridizes to the TCR constant region C beta 1 and the other to the C beta 2 gene, has been identified, suggesting <coref ref="C5" type="PRON" id="C6">these</coref> may be genotypic markers for an extended region of the TCR beta locus.</sentence>
+<sentence id="S6"><coref ref="C5" min="pair" type="IDENT" id="C7">This RFLP pair</coref> occurs in 76% of patients with Ro(SSA) precipitins, 84% of anti-Ro(SSA)-positive patients lacking La(SSB) precipitins, but only 41% of <coref min="patients" id="C8">the patients lacking both precipitins</coref> (P = 0.0004).</sentence>
+<sentence id="S7">This disproportionate occurrence in <coref ref="C8" min="subset" type="IDENT" id="C9">a subset of <coref ref="C3" min="patients" type="IDENT" id="C10">lupus patients</coref></coref> indicates that <coref ref="C7" min="rflps" type="IDENT" id="C11">these RFLPs</coref> are not disease susceptibility markers, but rather are important markers for TCR genes whose products are involved in the production of <coref ref="C4" min="antibodies" type="IDENT" id="C12">anti-Ro(SSA) antibodies</coref>.</sentence>
+<sentence id="S8">The majority of patients who have <coref ref="C11" min="rflps" type="IDENT" id="C13">these RFLPs</coref> and HLA class II antigens previously associated with the anti-Ro(SSA) response make <coref ref="C12" min="antibody" type="IDENT" id="C14">this antibody</coref>, suggesting that interactions between products of these loci occur in response to <coref ref="C2" type="IDENT" id="C15">Ro(SSA)</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

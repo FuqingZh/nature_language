@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1502179">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1502179</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Simple derivation of <coref min="transcription systems" id="C1">TFIID-dependent RNA polymerase II transcription systems</coref> from <coref id="C2"><coref id="C3">Schizosaccharomyces pombe</coref> and other organisms</coref>, and factors required for <coref id="C4">transcriptional activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Resolution of whole cell extract through two chromatographic steps yields a single protein fraction requiring only the addition of <coref id="C5">TFIID</coref> for the initiation of transcription at RNA polymerase II promoters.</sentence>
+<sentence id="S3">This approach allows the convenient generation of <coref ref="C1" min="transcription systems" type="IDENT" id="C6">RNA polymerase II transcription systems</coref> from <coref ref="C2" type="IDENT" id="C7"><coref id="C8">Saccharomyces cerevisiae</coref>, human lymphocytes, and <coref ref="C3" type="IDENT" id="C9">Schizosaccharomyces pombe</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C5" min="TFIIDs" type="OTHER" id="C10">TFIIDs from <coref ref="C7" min="organisms" type="IDENT" id="C11">all three organisms</coref></coref> are interchangeable among <coref ref="C6" min="systems" type="IDENT" id="C12">all three systems</coref>.</sentence>
+<sentence id="S5">The <coref ref="C8" type="IDENT" id="C13">S. cerevisiae</coref> and <coref ref="C9" type="IDENT" id="C14">Sch. pombe</coref> systems support effects of <coref min="proteins" id="C15">acidic activator proteins</coref>, provided <coref min="fraction" id="C16">a further protein fraction from <coref ref="C13" type="IDENT" id="C17">S. cerevisiae</coref></coref> is supplied.</sentence>
+<sentence id="S6"><coref ref="C16" min="fraction" type="IDENT" id="C18">This further fraction</coref> is distinct from the mediator of <coref ref="C4" type="IDENT" id="C19">transcriptional activation</coref> described previously and represents a second component in addition to <coref min="factors" id="C20">general initiation factors</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> may facilitate a response to <coref ref="C15" min="activators" type="IDENT" id="C22">acidic activators</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

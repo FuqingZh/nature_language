@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1988951">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1988951</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="depletion" id="C1">Specific depletion of <coref min="population" id="C2">the B-cell population</coref></coref> induced by aberrant expression of <coref min="gene" id="C3"><coref id="C4">human interferon regulatory factor 1</coref> gene</coref> in <coref min="mice" id="C5">transgenic mice</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">Interferons (IFNs)</coref> are well known both as antiviral proteins and as potent regulators of cell growth and differentiation.</sentence>
+<sentence id="S3">In fact, <coref ref="C6" type="IDENT" id="C7">IFNs</coref> inhibit growth of various normal and transformed cell types.</sentence>
+<sentence id="S4">Previously, <coref ref="C9" type="APPOS" id="C8">a nuclear factor</coref>, <coref ref="C4" type="IDENT" id="C9">IRF-1 (interferon regulatory factor 1)</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> binds to <coref ref="C9" type="OTHER" id="C11">type I IFN</coref> and some IFN-inducible gene promoters, was identified and cloned.</sentence>
+<sentence id="S5">Since <coref ref="C3" min="gene" type="IDENT" id="C12">the IRF-1 gene</coref> is both virus and IFN inducible, an intriguing issue is raised as to whether <coref ref="C12" min="gene" type="IDENT" id="C13">the IRF-1 gene</coref> is functioning in IFN-mediated regulation of cell growth and differentiation.</sentence>
+<sentence id="S6">In this study, we generated <coref ref="C5" min="transgenic mice" type="OTHER" id="C14">transgenic mice carrying <coref ref="C13" min="gene" type="IDENT" id="C15">the human IRF-1 gene</coref> linked to the human immunoglobulin heavy-chain enhancer</coref>.</sentence>
+<sentence id="S7">In <coref ref="C14" type="IDENT" id="C16">the transgenic mice</coref>, all the lymphoid tissues examined showed a dramatic reduction in the number of B lymphocytes (B cells).</sentence>
+<sentence id="S8">Preparation and analysis of <coref min="bone marrow cells" id="C17"><coref id="C18">bone marrow</coref> cells from the chimeric mice</coref> indicated that <coref ref="C18" type="IDENT" id="C19">the bone marrow</coref> is the effective site for <coref ref="C1" min="depletion" type="IDENT" id="C20">specific depletion of <coref ref="C2" min="population" type="IDENT" id="C21">the B-cell population</coref></coref>.</sentence>
+<sentence id="S9">In fact, <coref ref="C17" min="bone marrow cells" type="OTHER" id="C22">transgenic bone marrow cells</coref> cocultured with a bone marrow-derived stromal cell line revealed an altered B-cell maturation pattern.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

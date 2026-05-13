@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8871617">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8871617</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">IL-12-</coref>induced activation of <coref min="cells" id="C10"><coref id="C2">NK</coref> and <coref id="C3">T cells</coref></coref> occurs in the absence of immediate-early activation gene expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The responses of lymphocytes to <coref id="C4">IL-2</coref> and <coref ref="C1" type="IDENT" id="C5">IL-12</coref>, involving proliferation, differentiation, and cytokine production, are only partially overlapping, and may depend on induced differential expression of specific sets of genes.</sentence>
+<sentence id="S3">Using reverse-transcription PCR differential display, we isolated an mRNA species expressed in <coref ref="C4" type="IDENT" id="C6">IL-2-</coref> but not <coref ref="C5" type="IDENT" id="C7">IL-12-</coref>stimulated NK cells.</sentence>
+<sentence id="S4">This was identified as the mRNA encoding <coref id="C8">the transcription factor egr-1</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> is expressed with fast kinetics in <coref ref="C10" min="cells" type="IDENT" id="C11">T and NK cells</coref> upon <coref ref="C6" type="IDENT" id="C29">IL-2</coref>, but not <coref ref="C7" type="IDENT" id="C30">IL-12</coref>, stimulation.</sentence>
+<sentence id="S5">Analysis of the accumulation of mRNA-encoding members of the AP-1 transcription factor family demonstrated that c-fos and junB are also expressed upon stimulation of <coref ref="C11" min="cells" type="IDENT" id="C12">NK and T cells</coref> with <coref ref="C29" type="IDENT" id="C13">IL-2</coref>, but not <coref ref="C30" type="IDENT" id="C14">IL-12</coref>, whereas expression of c-jun and junD is not modified by either cytokine.</sentence>
+<sentence id="S6">Accordingly, increased AP-1 DNA-binding activity and AP-1-dependent transcriptional activity were detected exclusively in <coref ref="C14" type="IDENT" id="C15">IL-2-</coref>stimulated cells.</sentence>
+<sentence id="S7">Analysis of the expression of genes reported to regulate cytokine-induced proliferation demonstrated that both <coref ref="C15" type="IDENT" id="C18">IL-2</coref> and <coref ref="C14" type="IDENT" id="C19">IL-12</coref> induce c-myc mRNA accumulation in <coref ref="C12" min="cells" type="IDENT" id="C20">NK and T cells</coref>, whereas only <coref ref="C18" type="IDENT" id="C21">IL-2</coref> induces <coref id="C24">bcl-2 expression</coref>.</sentence>
+<sentence id="S8">Our data provide the first demonstration that <coref ref="C19" type="IDENT" id="C22">IL-12-</coref>mediated activation of <coref ref="C20" min="cells" type="IDENT" id="C23">T and NK cells</coref> does not involve expression of members of the immediate-early activation genes family (egr-1, c-fos, and junB), AP-1 transcriptional activity, or <coref ref="C24" type="IDENT" id="C25">bcl-2 expression</coref>.</sentence>
+<sentence id="S9">This indicates that functional differences observed in <coref ref="C21" type="IDENT" id="C26">IL-2-</coref> and <coref ref="C22" type="IDENT" id="C27">IL-12-</coref>stimulated cells may depend, at least in part, on differential gene regulation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

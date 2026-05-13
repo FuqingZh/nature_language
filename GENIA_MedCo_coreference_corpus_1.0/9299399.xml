@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9299399">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9299399</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Genomic organization, sequence, and transcriptional regulation of <coref min="gene" id="C1">the human eotaxin gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Eotaxin</coref> is an eosinophil specific beta-chemokine assumed to be involved in eosinophilic inflammatory diseases such as atopic dermatitis, allergic rhinitis, asthma and parasitic infections.</sentence>
+<sentence id="S3"><coref ref="C2" type="PRON" id="C3">Its</coref> expression is stimulus- and cell-specific.</sentence>
+<sentence id="S4">We here describe the genomic organisation (3 exons of 132, 112 and 542 bp and 2 introns of 1211 and 378 bp) and sequence including 3 kb of DNA from the immediate 5' upstream region of <coref ref="C1" min="gene" type="IDENT" id="C4">the human eotaxin gene</coref>.</sentence>
+<sentence id="S5">Among the regulatory promoter elements potentially regulating eotaxin gene expression and/or mediating the effects of anti-inflammatory drugs we identified consensus sequences known to interact with nuclear factors like NF-IL6, AP-1, a NF-kappa-B like consensus sequence and gamma-interferon- as well as glucocorticoid response elements.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9013974">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9013974</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibitory effect of <coref min="hormone" id="C1">growth hormone</coref> on <coref min="secretion" id="C2">TNF-alpha secretion</coref> and <coref min="translocation" id="C3">nuclear factor-kappaB translocation</coref> in lipopolysaccharide-stimulated human monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Several studies have pointed to a link between immune and endocrine systems, including a regulatory function of <coref ref="C1" type="IDENT" id="C4">GH</coref> on monocyte activation.</sentence>
+<sentence id="S3">The present study demonstrates that human THP-1 promonocytic cells, engineered by gene transfer to constitutively produce human growth hormone (hGH), secreted depressed amounts of TNF-alpha in response to challenge by <coref id="C5">LPS</coref>.</sentence>
+<sentence id="S4">The effect of <coref ref="C4" type="IDENT" id="C6">GH</coref> appears to occur in an autocrine fashion, since <coref min="effect" id="C7">the inhibitory effect on <coref ref="C2" min="secretion" type="IDENT" id="C8">TNF-alpha secretion</coref></coref> by constitutive GH production could be abolished in the presence of anti-hGH mAb.</sentence>
+<sentence id="S5"><coref ref="C7" min="effect" type="IDENT" id="C9">The GH-induced inhibitory effect</coref> was also observed using normal human monocytes and monocyte-derived macrophages.</sentence>
+<sentence id="S6">Inhibition of <coref min="production" id="C10">TNF-alpha production</coref> by <coref min="cells" id="C11">THP-1-hGH-transfected cells cultured in the presence of <coref ref="C5" type="IDENT" id="C12">LPS</coref></coref> is dependent on a selective pathway, since no inhibition of <coref ref="C10" min="production" type="IDENT" id="C13">TNF-alpha production</coref> was observed when cells were cultured in the presence of PMA.</sentence>
+<sentence id="S7">Inhibition of <coref ref="C8" min="secretion" type="IDENT" id="C14">TNF-alpha secretion</coref> by <coref ref="C11" min="cells" type="IDENT" id="C15">LPS-stimulated THP-1-hGH cells</coref> was associated with a decrease in <coref ref="C3" min="translocation" type="IDENT" id="C16">nuclear translocation of nuclear factor-kappaB</coref>.</sentence>
+<sentence id="S8">The capacity of <coref ref="C6" type="IDENT" id="C17">GH</coref> to inhibit LPS-induced TNF-alpha production by monocytes without altering other pathways leading to <coref ref="C13" min="production" type="IDENT" id="C18">TNF-alpha production</coref> may be of potential relevance in septic shock, since <coref ref="C17" type="IDENT" id="C19">GH</coref> is available for clinical use.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

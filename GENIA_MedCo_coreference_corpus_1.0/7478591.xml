@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7478591">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7478591</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="gene" id="C1">The murine BCL6 gene</coref> is induced in <coref min="lymphocytes" id="C2">activated lymphocytes</coref> as an immediate early gene.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The chromosomal translocation involving 3q27 is often detected in <coref min="lymphomas" id="C3">human B-cell lymphomas</coref>, especially diffuse lymphomas with a large-cell component.</sentence>
+<sentence id="S3"><coref min="gene" id="C4">The BCL6 gene</coref> has been isolated from the chromosomal breakpoint in <coref ref="C3" min="lymphomas" type="IDENT" id="C5">these lymphomas</coref>.</sentence>
+<sentence id="S4">Here we cloned the murine BCL6 (mBCL6) cDNA from the muscle cDNA library using the human BCL6 (hBCL6) cDNA as a probe.</sentence>
+<sentence id="S5"><coref min="sequence" id="C6">The predicted amino acid sequence</coref> was 95% identical to <coref ref="C6" type="PRON" id="C7">that</coref> of <coref id="C8">hBCL6</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" type="PRON" id="C9">It</coref> contains <coref min="repeats" id="C10">six repeats of the Kruppel-like zinc-finger motif</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> are completely identical to <coref ref="C10" type="PRON" id="C12">those</coref> of <coref ref="C8" type="IDENT" id="C13">hBCL6</coref>, indicating that <coref ref="C4" min="gene" type="IDENT" id="C14">the BCL6 gene</coref> is well conserved between humans and mice.</sentence>
+<sentence id="S7">Expression of <coref ref="C1" min="gene" type="IDENT" id="C15">the mBCL6 gene</coref> was ubiquitously detected in adult mouse tissues including lymphatic organs.</sentence>
+<sentence id="S8">Furthermore, <coref ref="C15" type="PRON" id="C16">it</coref> was induced in <coref ref="C2" min="lymphocytes" type="IDENT" id="C17">lymphocytes activated with phorbol ester and Ca2+ ionophore</coref> within 30 min after stimulation.</sentence>
+<sentence id="S9">This induction was not inhibited by treatment of <coref ref="C17" type="IDENT" id="C18">the cells</coref> with <coref min="inhibitor" id="C19">a protein synthesis inhibitor</coref>, <coref ref="C19" type="APPOS" id="C20">cycloheximide</coref>.</sentence>
+<sentence id="S10">These results suggest that <coref ref="C4" type="IDENT" id="C21">BCL6</coref> plays a role in <coref ref="C17" min="lymphocytes" type="IDENT" id="C22">activated lymphocytes</coref> as an immediate early gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

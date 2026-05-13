@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9045614">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9045614</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immune hyperactivation of HIV-1-infected T cells mediated by <coref id="C1">Tat</coref> and the CD28 pathway.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Human immunodeficiency virus-type 1 (HIV-1) infection is characterized by a chronic state of immune hyperactivation in patients.</sentence>
+<sentence id="S3">Infection of human peripheral blood lymphocytes with HIV-1 in vitro resulted in increased interleukin-2 (IL-2) secretion in response to T cell activation via <coref min="receptors" id="C2">the CD3 and CD28 receptors</coref>.</sentence>
+<sentence id="S4">Expression of <coref ref="C1" type="IDENT" id="C3">the HIV-1 transactivator Tat</coref> recapitulated this phenotype and was associated with increased IL-2 secretion in response to costimulation with <coref ref="C2" type="IDENT" id="C4">CD3 plus CD28</coref>.</sentence>
+<sentence id="S5">IL-2 superinduction by <coref ref="C3" type="IDENT" id="C5">Tat</coref> occurred at the transcriptional level, was mediated by the CD28-responsive element in the IL-2 promoter, and was exclusively dependent on the 29 amino acids encoded by the second exon of <coref ref="C5" type="IDENT" id="C6">Tat</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

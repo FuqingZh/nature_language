@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9168815">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9168815</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Uncoupling of <coref id="C1">cell cycle arrest</coref> from the expression of <coref min="markers" id="C2">monocytic differentiation markers</coref> in <coref min="variants" id="C3">HL60 cell variants</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Differentiation generally leads to <coref ref="C1" type="IDENT" id="C4">cell cycle arrest</coref>.</sentence>
+<sentence id="S3">Human leukemia HL60 cells respond to the presence of <coref id="C5">1,25-dihydroxyvitamin D3 (1,25D3)</coref> by expressing a number of <coref ref="C2" min="markers" type="IDENT" id="C6">markers of the monocyte/macrophage phenotype</coref> and become arrested predominantly in the G1 phase of the cell cycle.</sentence>
+<sentence id="S4">We have recently reported <coref min="series" id="C7">a series (A) of <coref ref="C3" min="variants" type="IDENT" id="C8">1,25D3-resistant variants of HL60 cells</coref></coref> <coref ref="C7" type="RELAT" id="C9">which</coref> proliferate in the presence of <coref ref="C5" type="IDENT" id="C10">1,25D3</coref> and do not express <coref ref="C6" min="markers" type="IDENT" id="C11">differentiation markers</coref> (Exp. Cell Res. 224, 312, 1996).</sentence>
+<sentence id="S5">We now describe <coref min="series" id="C12">another series (B) of <coref ref="C8" min="variants" type="IDENT" id="C13">such variants</coref></coref>, <coref ref="C12" type="RELAT" id="C14">which</coref> differ from <coref min="cells" id="C15">A series cells grown in similar concentrations of <coref ref="C10" type="IDENT" id="C16">1,25D3</coref></coref> in that <coref ref="C12" type="PRON" id="C17">they</coref> express the CD14 antigen and nonspecific esterase, characteristic of the monocyte, while continuing to proliferate and <coref ref="C12" type="PRON" id="C18">they</coref> develop <coref min="content" id="C19">hypotetraploid DNA (4C) content</coref> at higher concentrations of ambient 1,25D3 than <coref ref="C15" min="cells" type="IDENT" id="C20">the A series cells</coref>.</sentence>
+<sentence id="S6">Cells in <coref ref="C12" min="series" type="IDENT" id="C21">the B series</coref> with <coref ref="C19" min="content" type="IDENT" id="C22">4C DNA content</coref> (100B and 200B) also differed from the A series 4C cells by the absence of DNA binding by the full-length Sp1 transcription factor.</sentence>
+<sentence id="S7">However, <coref min="cells" id="C23">B series cells</coref> resembled <coref ref="C20" min="cells" type="IDENT" id="C24">the A series cells</coref> in exhibiting faster growth rates than the parental HL60 cells and showed high levels of vitamin D receptor and retinoid receptor X proteins.</sentence>
+<sentence id="S8">These results show that the initial steps in the 1,25D3 signaling pathway are intact in <coref ref="C23" min="cells" type="IDENT" id="C25">B series resistant cells</coref> and lead to the appearance of early markers of monocytic differentiation.</sentence>
+<sentence id="S9">However, the progression to <coref min="events" id="C26">subsequent events</coref> <coref ref="C26" type="RELAT" id="C27">which</coref> comprise terminal differentiation and <coref ref="C4" type="IDENT" id="C28">cell cycle arrest</coref> is halted during the adaptation to the presence of <coref ref="C16" type="IDENT" id="C29">1,25D3</coref> in <coref ref="C25" min="cells" type="IDENT" id="C30">these cells</coref>.</sentence>
+<sentence id="S10">Thus, the availability of <coref ref="C30" min="cells" type="IDENT" id="C31">these variant cells</coref> should provide a system for studying the link between differentiation and <coref ref="C28" type="IDENT" id="C32">cell cycle arrest</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

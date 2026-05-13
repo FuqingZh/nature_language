@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8386933">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8386933</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="hypertension" id="C1">Hypertension in pregnancy</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Pregnancy-induced hypertension (PIH)</coref> is a frequent cause of maternal and neonatal morbidity and mortality.</sentence>
+<sentence id="S3">In the present study we focused on <coref min="pathophysiology" id="C3">the pathophysiology of <coref ref="C2" type="IDENT" id="C4">PIH</coref></coref>, mainly on <coref min="role" id="C5">the role of mineralocorticoids</coref>, reversed blood pressure patterns, and the resulting necessity of continuous monitoring of the preeclamptic mother.</sentence>
+<sentence id="S4">Problems of antihypertensive therapy are discussed and the first results of a pilot study with <coref id="C6">Urapidil</coref> are presented.</sentence>
+<sentence id="S5">To examine <coref ref="C5" min="role" type="IDENT" id="C7">the role of mineralocorticoids in <coref ref="C3" min="pathophysiology" type="IDENT" id="C8">the pathophysiology of <coref ref="C4" type="IDENT" id="C9">PIH</coref></coref></coref>, we studied <coref min="levels" id="C10">plasma aldosterone and 18-hydroxy-corticosterone (18-OH-B) levels</coref> in <coref min="women" id="C11">25 women with <coref ref="C9" type="IDENT" id="C12">PIH</coref></coref> and in <coref min="women" id="C13">25 healthy pregnant women</coref>.</sentence>
+<sentence id="S6">Furthermore, we evaluated <coref min="count" id="C14">the mineralocorticoid receptor (MR) count in mononuclear leukocytes</coref> in <coref ref="C12 C13" type="WHOLE-PART" id="C15">the 2 groups</coref>.</sentence>
+<sentence id="S7"><coref ref="C14" type="IDENT" id="C16">The MR-count</coref> was significantly decreased in <coref ref="C13" type="IDENT" id="C17">the PIH-group</coref>.</sentence>
+<sentence id="S8"><coref ref="C14" min="values" type="IDENT" id="C18">The values of plasma aldosterone and 18-OH-B</coref> were also low.</sentence>
+<sentence id="S9">These results cannot be explained by receptor down-regulation due to higher level of mineralocorticoids of the zona glomerulosa.</sentence>
+<sentence id="S10">Perhaps deoxycorticosterone or a hitherto unknown mineralocorticoid is responsible for <coref ref="C2" type="IDENT" id="C19">the hypertension</coref> and altered MR-status.</sentence>
+<sentence id="S11">The first results of continuous blood pressure measurements with a noninvasive, real-time blood pressure monitor (Finapres) are presented.</sentence>
+<sentence id="S12">The comparison of <coref ref="C18" min="values" type="OTHER" id="C20">the obtained values</coref> with intraarterial measurements demonstrates a good correlation between the two methods.</sentence>
+<sentence id="S13">We also report on the first experiences with <coref ref="C6" type="IDENT" id="C21">Urapidil</coref> in the treatment of hypertension in severe preeclampsia.</sentence>
+<sentence id="S14">The data show that <coref ref="C19" min="hypertension" type="IDENT" id="C22">hypertension in preeclamptic women</coref> can be treated by <coref ref="C21" type="IDENT" id="C23">Urapidil</coref> without side effects or reflex-tachycardia.</sentence>
+<sentence id="S15">Further studies will have to prove if <coref ref="C23" type="IDENT" id="C24">Urapidil</coref> is suited for prepartal treatment of <coref ref="C2" type="IDENT" id="C25">PIH</coref> as well.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

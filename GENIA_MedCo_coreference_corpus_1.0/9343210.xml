@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9343210">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9343210</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional activation of the vascular cell adhesion molecule-1 gene in T lymphocytes expressing <coref min="protein" id="C1">human T-cell leukemia virus type 1 Tax protein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recruitment and extravasation of <coref min="cells" type="IDENT" id="C2">T cells</coref> through the blood-brain barrier are favored by adhesion molecule-mediated interactions of circulating T cells with endothelial cells.</sentence>
+<sentence id="S3">Since a common pathological finding in <coref min="diseases" id="C3">human T-cell leukemia virus type 1 (HTLV-1)-associated diseases</coref> is the infiltration of <coref min="lymphocytes" id="C4">HTLV-1-infected T lymphocytes</coref> into various organs, we have looked for the profile of adhesion molecules expressed by <coref ref="C4" min="cells" type="IDENT" id="C5">HTLV-1-transformed T cells</coref>.</sentence>
+<sentence id="S4">Flow cytometry analysis indicated that <coref ref="C5" min="cells" type="IDENT" id="C6">these cells</coref> were expressing high levels of <coref type="IDENT" id="C7">vascular cell adhesion molecule 1 (VCAM-1 [CD106])</coref>, <coref ref="C7" min="member" type="APPOS" id="C8">a 110-kDa member of the immunoglobulin gene superfamily</coref>, first identified on endothelial cells stimulated with inflammatory cytokines.</sentence>
+<sentence id="S5"><coref ref="C7" min="molecule" type="IDENT" id="C9">This adhesion molecule</coref> was also expressed by T cells obtained from one patient with HTLV-1-associated myelopathy/tropical spastic paraparesis but not by activated T cells isolated from one normal blood donor.</sentence>
+<sentence id="S6">The role of <coref ref="C1" min="protein" type="IDENT" id="C10">the viral trans-activator Tax protein</coref> in the induction of <coref ref="C9" type="IDENT" id="C11">VCAM-1</coref> was first indicated by the detection of <coref ref="C11" min="molecule" type="IDENT" id="C12">this adhesion molecule</coref> on Jurkat T-cell clones stably expressing the tax gene.</sentence>
+<sentence id="S7">The effect of <coref ref="C10" type="IDENT" id="C13">Tax</coref> on VCAM-1 gene transcription was next confirmed in <coref min="cells" id="C14">JPX-9 cells</coref>, <coref ref="C14" min="subclone" type="APPOS" id="C15">a subclone of <coref ref="C2" min="cells" type="IDENT" id="C16">Jurkat cells</coref></coref>, carrying the tax sequences under the control of an inducible promoter.</sentence>
+<sentence id="S8">Furthermore, deletion and mutation analyses of <coref min="promoter" id="C17">the VCAM-1 promoter</coref> performed with chloramphenicol acetyltransferase constructs revealed that <coref ref="C13" type="IDENT" id="C18">Tax</coref> was trans activating <coref ref="C17" min="promoter" type="IDENT" id="C19">the VCAM-1 promoter</coref> via <coref min="sites" id="C20">two NF-kappaB sites present at bp -72 and -57 in the VCAM-1 gene promoter</coref>, with <coref ref="C20" type="PRON" id="C21">both of them</coref> being required for the Tax-induced expression of <coref ref="C12" min="molecule" type="IDENT" id="C22">this adhesion molecule</coref>.</sentence>
+<sentence id="S9">Finally, gel mobility shift assays demonstrated the nuclear translocation of proteins specifically bound to <coref ref="C20" min="motifs" type="IDENT" id="C23">these two NF-kappaB motifs</coref>, confirming that <coref ref="C22" type="IDENT" id="C24">VCAM-1</coref> was induced on Tax-expressing cells in a kappaB-dependent manner.</sentence>
+<sentence id="S10">Collectively, these results therefore suggest that the exclusive Tax-induced expression of <coref ref="C24" type="IDENT" id="C25">VCAM-1</coref> on <coref ref="C16" min="cells" type="IDENT" id="C26">T cells</coref> may represent a pivotal event in the progression of <coref ref="C3" min="diseases" type="IDENT" id="C27">HTLV-1-associated diseases</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

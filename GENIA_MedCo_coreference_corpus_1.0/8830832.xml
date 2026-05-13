@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8830832">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8830832</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Cytomegalovirus</coref> modulates <coref id="C13">interleukin-6 gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Complications after <coref min="transplantation" id="C4">lung transplantation</coref> include the development of rejection and an increased incidence of infection, particularly with <coref ref="C1" type="IDENT" id="C2">cytomegalovirus (CMV)</coref>.</sentence>
+<sentence id="S3">Several recent studies have suggested that <coref id="C3">interleukin (IL)-6</coref> may be used to detect <coref id="C23">both infection and rejection after <coref ref="C4" min="transplantation" type="IDENT" id="C5">lung transplantation</coref></coref>.</sentence>
+<sentence id="S4">In addition, <coref ref="C3" type="IDENT" id="C6">IL-6</coref> may play a role in <coref min="development" id="C10">the development of <coref id="C8">bronchiolitis obliterans</coref> after transplantation</coref>.</sentence>
+<sentence id="S5">Because <coref ref="C2" type="IDENT" id="C7">CMV</coref> is also associated with <coref ref="C10" min="development" type="IDENT" id="C11">the development of <coref ref="C8" type="IDENT" id="C9">bronchiolitis obliterans</coref> after transplantation</coref>, we determined whether <coref ref="C7" type="IDENT" id="C12">CMV</coref> induces <coref ref="C13" type="IDENT" id="C14">IL-6 gene expression</coref>.</sentence>
+<sentence id="S6">We demonstrated that CMV infection increased both IL-6 protein and mRNA in peripheral blood mononuclear cells.</sentence>
+<sentence id="S7">We also demonstrated that <coref id="C16">the CMV immediate early 1 gene product</coref> increased expression of <coref id="C18">the IL-6 promoter</coref>.</sentence>
+<sentence id="S8">This effect of <coref ref="C16" type="IDENT" id="C17">the CMV immediate early 1 gene product</coref> was dependent upon the presence of specific transcription factor binding sites in <coref ref="C18" type="IDENT" id="C19">the IL-6 promoter</coref>.</sentence>
+<sentence id="S9">These studies demonstrate that <coref ref="C12" type="IDENT" id="C20">CMV</coref> may be an important cofactor in the development of <coref ref="C23" type="IDENT" id="C24">rejection and infection after transplantation</coref> through <coref ref="C20" type="PRON" id="C21">its</coref> effects on <coref ref="C6" type="IDENT" id="C22">IL-6</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9312192">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9312192</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Evidence</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> <coref id="C3">calcineurin</coref> is rate-limiting for <coref min="activation" id="C4">primary human lymphocyte activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">Cyclosporine (CsA)</coref> is both a clinical immunosuppressive drug and a probe to dissect intracellular signaling pathways.</sentence>
+<sentence id="S3">In vitro, <coref ref="C5" type="IDENT" id="C6">CsA</coref> inhibits <coref min="activation" id="C7">lymphocyte gene activation</coref> by inhibiting <coref min="activity" id="C8">the phosphatase activity of <coref ref="C3" type="IDENT" id="C9">calcineurin (CN)</coref></coref>.</sentence>
+<sentence id="S4">In clinical use, CsA treatment inhibits 50-75% of <coref ref="C8" min="activity" type="IDENT" id="C10">CN activity</coref> in circulating leukocytes.</sentence>
+<sentence id="S5">We modeled this degree of <coref min="inhibition" id="C11">CN inhibition</coref> in primary human leukocytes in vitro in order to study the effect of partial CN inhibition on <coref min="events" id="C12">the downstream signaling events</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> lead to <coref ref="C7" min="activation" type="IDENT" id="C14">gene activation</coref>.</sentence>
+<sentence id="S6">In CsA-treated leukocytes stimulated by calcium ionophore, the degree of reduction in <coref ref="C10" min="activity" type="IDENT" id="C15">CN activity</coref> was accompanied by a similar degree of inhibition of each event tested: dephosphorylation of nuclear factor of activated T cell proteins, nuclear DNA binding, activation of a transfected reporter gene construct, IFN-gamma and IL-2 mRNA accumulation, and IFN-gamma production.</sentence>
+<sentence id="S7">Furthermore, the degree of <coref ref="C11" min="inhibition" type="IDENT" id="C16">CN inhibition</coref> was reflected by a similar degree of reduction in lymphocyte proliferation and IFN-gamma production in the allogeneic mixed lymphocyte cultures.</sentence>
+<sentence id="S8">These data support <coref id="C17">the conclusion</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref ref="C15" min="activity" type="IDENT" id="C19">CN activity</coref> is rate-limiting for <coref ref="C4" min="activation" type="IDENT" id="C20">the activation of primary human T lymphocytes</coref>.</sentence>
+<sentence id="S9">Thus, the reduction of <coref ref="C19" min="activity" type="IDENT" id="C21">CN activity</coref> observed in CsA-treated patients is accompanied by a similar degree of reduction in <coref ref="C14" min="activation" type="IDENT" id="C22">lymphocyte gene activation</coref>, and accounts for the immunosuppression observed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

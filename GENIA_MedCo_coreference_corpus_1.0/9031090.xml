@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9031090">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9031090</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C3">Nuclear NF-ATp</coref> is <coref min="hallmark" id="C13">a hallmark of unstimulated B cells from <coref min="patients" id="C8">B-CLL patients</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">B lymphocytes from the peripheral blood of patients with chronic lymphocytic leukaemia (CLL) were analysed for the nuclear presence and DNA binding of <coref min="panel" id="C1">a panel of transcription factors</coref> <coref ref="C1" type="RELAT" id="C2">which</coref> are involved in the gene control of lymphoid cells.</sentence>
+<sentence id="S3">The following transcription factors were studied: the Octamer factors Oct-1 and Oct-2, members of the AP-1 factor family, <coref min="factors" id="C6">NF-AT factors</coref>, in particular <coref ref="C3" type="IDENT" id="C4">NF-ATp</coref>, and members of the Rel/NF-kB family.</sentence>
+<sentence id="S4">We show that the constitutive nuclear translocation of <coref ref="C4" type="IDENT" id="C5">NF-ATp</coref>, a member of the growing family of <coref ref="C6" min="factors" type="IDENT" id="C7">NF-AT factors</coref>, is <coref ref="C13" min="hallmark" type="IDENT" id="C14">a hallmark of nonstimulated B cells from <coref min="patients" id="C10"><coref ref="C8" min="patients" type="IDENT" id="C12">CLL patients</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> distinguishes <coref min="cells" id="C15">B-CLL cells</coref> from 'normal' B lymphocytes</coref></coref>.</sentence>
+<sentence id="S5">Constitutive nuclear appearance was also observed for NF-kB2/p52.</sentence>
+<sentence id="S6">Constitutive binding of further factor proteins to DNA, such as JunD, c-Fos and FosB, was detected in several patients whereas the localisation and DNA binding of other factors such as c-Jun, RelA/p65 and c-Rel was unaltered.</sentence>
+<sentence id="S7">It is remarkable that in <coref ref="C15" min="cells" type="IDENT" id="C16">B-CLL cells</coref> the nuclear appearance and DNA binding of specific transcription factors is dramatically affected whereas other members of the same factor family remained unaltered in these leukemic cells.</sentence>
+<sentence id="S8">It remains to be shown which molecular events lead to the specific 'pre-activation', i.e. constitutive nuclear translocation and DNA binding, of these members of NF-AT, NF-kB and AP-1 factor families.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

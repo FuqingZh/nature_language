@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7743230">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7743230</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The use of <coref id="C1">glucocorticoids</coref> in <coref min="leukemia" id="C2">acute lymphoblastic leukemia of childhood</coref>.</sentence>
+<sentence id="S2">Molecular, cellular, and clinical considerations.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C3">Glucocorticoids</coref> have been included in almost all treatment regimens for <coref ref="C2" min="leukemia" type="IDENT" id="C4">childhood acute lymphoblastic leukemia</coref> for decades.</sentence>
+<sentence id="S4">However, <coref id="C5">optimal agents, doses, and/or schedules</coref> have yet to be defined despite extensive clinical application.</sentence>
+<sentence id="S5"><coref min="data" id="C6">New data on the pharmacokinetics, pharmacodynamics, and molecular mechanisms of action of <coref ref="C3" type="IDENT" id="C7">glucocorticoids</coref></coref> have suggested alternative approaches in <coref ref="C5" type="PRON" id="C8">ALL</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" type="PRON" id="C9">These</coref> suggest that prolonged, i.e. 28 day, glucocorticoid therapy may be unnecessary as exposure to <coref ref="C7" type="IDENT" id="C10">glucocorticoid</coref> induces down-regulation of glucocorticoid receptors.</sentence>
+<sentence id="S7">Dexamethasone may be superior to prednisone in conventional equi-effective doses.</sentence>
+<sentence id="S8">Blast sensitivity to <coref ref="C10" type="IDENT" id="C11">glucocorticoids</coref> correlates closely with sensitivity to other, putatively non-cross-resisting agents and with outcome after multi-agent therapy, suggesting overlapping mechanisms of action, and focusing attention on the determinants of the threshold for apoptosis.</sentence>
+<sentence id="S9">Increasing success in the treatment of <coref ref="C4" min="leukemia" type="IDENT" id="C12">childhood acute lymphoblastic leukemia</coref> has led to increasing awareness of avascular necrosis of bone as a potentially disabling sequela of glucocorticoid therapy, especially in adolescent and young adult patients.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

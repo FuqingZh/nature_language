@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1404124">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1404124</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1">Glucocorticoid receptor</coref> in <coref min="patients" id="C2">patients with <coref id="C3">lupus nephritis</coref></coref>: relationship between receptor levels in <coref id="C4">mononuclear leukocytes</coref> and effect of <coref min="therapy" id="C5">glucocorticoid therapy</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We investigated the clinical significance of <coref min="determination" id="C6"><coref ref="C1" min="receptor" type="IDENT" id="C7">glucocorticoid receptor</coref> determination in <coref ref="C2" min="patients" type="OTHER" id="C8"><coref min="patients" id="C9">20 patients with <coref id="C10">systemic lupus erythematosus (SLE)</coref></coref> <coref ref="C9" type="RELAT" id="C11">who</coref> afterwards developed nephrotic syndrome</coref></coref>.</sentence>
+<sentence id="S3"><coref min="concentrations" id="C12"><coref ref="C7" min="receptor" type="IDENT" id="C13">Glucocorticoid receptor</coref> concentrations in <coref ref="C4" type="IDENT" id="C14">mononuclear leukocytes (MNL)</coref></coref> in <coref ref="C8" min="patients" type="IDENT" id="C15">these patients</coref> were comparable with <coref ref="C12" type="PRON" id="C16">those</coref> in both other patients with SLE and healthy persons.</sentence>
+<sentence id="S4"><coref min="improvement" id="C17">Improvement in urinary protein excretion and in disease activity</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> was scored according to the <coref ref="C10" type="IDENT" id="C19">SLE</coref> Disease Activity Index system of the University of Toronto, closely related to <coref ref="C12" min="concentrations" type="OTHER" id="C20">the <coref ref="C13" min="receptor" type="IDENT" id="C21">glucocorticoid receptor</coref> concentrations in <coref ref="C14" type="IDENT" id="C22">MNL</coref></coref> isolated from <coref ref="C15" min="patients" type="OTHER" id="C23">the corresponding patients</coref>.</sentence>
+<sentence id="S5">In summary, <coref ref="C6" min="determination" type="IDENT" id="C24"><coref ref="C21" min="receptor" type="IDENT" id="C25">glucocorticoid receptor</coref> determination in <coref ref="C15" min="patients" type="OTHER" id="C26">patients with <coref ref="C3" type="IDENT" id="C27">lupus nephritis</coref></coref></coref> may be a predictive clue for assessing responsiveness to <coref ref="C5" min="therapy" type="IDENT" id="C28">glucocorticoid therapy</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2305024">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2305024</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="support" id="C1">Perceived social support</coref> and tumor estrogen/progesterone receptor status as predictors of <coref min="activity" id="C2">natural killer cell activity in <coref min="patients" id="C3">breast cancer patients</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="report" id="C4">This report</coref> is concerned with the prediction of <coref ref="C2" min="activity" type="IDENT" id="C5">natural killer (NK) cell activity</coref> in <coref ref="C3" min="patients" type="IDENT" id="C6">61 Stage I and II breast cancer patients</coref>, between the ages of 25 and 70, who were accrued to <coref min="project" id="C7">this project</coref>.</sentence>
+<sentence id="S3">All baseline interview and testing data were obtained either just before <coref ref="C6" type="IDENT" id="C8">patients</coref> were discharged from the hospital, or at their first outpatient visit, within two weeks of discharge.</sentence>
+<sentence id="S4">A major interest of <coref ref="C7" min="project" type="IDENT" id="C9">this project</coref> is the predictive value of <coref ref="C1" min="support" type="IDENT" id="C10">perceived social support</coref>, as <coref ref="C10" min="buffer" type="APPOS" id="C11">a potential "stress" buffer</coref>, related to <coref ref="C5" min="activity" type="IDENT" id="C12">NK activity</coref>.</sentence>
+<sentence id="S5">In the main model reported <coref ref="C4" type="IDENT" id="C13">here</coref>, we found that a significant amount of NK activity variance could be explained by five variables.</sentence>
+<sentence id="S6">Higher NK activity could be predicted by the perception of high quality emotional support from a spouse or intimate other, <coref ref="C11" min="support" type="IDENT" id="C14">perceived social support from the patient's physician</coref>, estrogen receptor-negative tumor status, having an excisional biopsy as surgical treatment, and actively seeking <coref ref="C14" min="support" type="IDENT" id="C15">social support</coref> as a major coping strategy (R2 = 0.33, F(5,55) = 5.5, p less than 0.0004).</sentence>
+<sentence id="S7">Findings are discussed in terms of <coref min="interaction" id="C16">host interaction with tumor endocrine status</coref>, and <coref id="C17">the role</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref ref="C14" min="support" type="IDENT" id="C19">social support</coref> might play in modulating <coref ref="C16" min="activity" type="IDENT" id="C20">such activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

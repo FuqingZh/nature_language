@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9973402">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9973402</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Evidence for repression of IL-2 gene activation in anergic T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The induction of clonal anergy in a T cell inhibits IL-2 secretion because of the development of a proximal signal transduction defect.</sentence>
+<sentence id="S3">Fusion of <coref min="cells" id="C1">anergic murine T cells</coref> to human Jurkat T leukemia cells and formation of heterokaryons failed to result in a complementation of this signaling defect and restoration of murine IL-2 mRNA inducibility.</sentence>
+<sentence id="S4">Instead, signal transduction to <coref min="gene" id="C2">the human IL-2 gene</coref> became disrupted.</sentence>
+<sentence id="S5">Heterokaryons formed by the fusion of <coref ref="C1" min="cells" type="IDENT" id="C3">anergic murine T cells</coref> to normal murine T cells also failed to accumulate intracellular IL-2 protein in response to stimulation either with the combination of CD3 and CD28 mAbs or with ionomycin plus a protein kinase C-activating phorbol ester.</sentence>
+<sentence id="S6">The results argue against a loss-of-function signaling defect as the sole basis for clonal anergy induction and document the presence of <coref min="molecule" id="C4">a dominant-acting repressor molecule</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> inhibits signal transduction to <coref ref="C2" min="gene" type="IDENT" id="C6">the IL-2 gene</coref> within viable anergic T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

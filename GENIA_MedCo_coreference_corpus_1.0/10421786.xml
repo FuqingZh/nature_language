@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10421786">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10421786</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C3">Activation of <coref id="C1">STAT5</coref></coref> by <coref id="C2">IL-4</coref> relies on Janus kinase function but not on receptor tyrosine phosphorylation, and can contribute to both cell proliferation and gene regulation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have investigated mechanisms and consequences of <coref ref="C3" min="activation" type="IDENT" id="C4">STAT5 activation</coref> through <coref min="receptor" id="C12">the human IL-4 receptor (IL-4R)</coref>.</sentence>
+<sentence id="S3">By functionally expressing receptor mutants in the murine pro-B cell line Ba/F3, we could show that phosphorylated tyrosine residues within the IL-4R alpha chain are dispensable for <coref ref="C2" type="IDENT" id="C5">IL-4-</coref>induced STAT5 activity.</sentence>
+<sentence id="S4">However, disruption of a membrane-proximal proline-rich sequence motif ('box1') in either subunit of the bipartite IL-4R abolished not only ligand-induced tyrosine phosphorylation of Janus kinases JAK1 and JAK3, but also <coref ref="C5" type="IDENT" id="C6">IL-4-</coref>triggered activation of <coref ref="C1" type="IDENT" id="C7">STAT5</coref> and concomitant cell proliferation.</sentence>
+<sentence id="S5">A dominant-negative version of <coref id="C9">STAT5b</coref>, but not of <coref id="C15">STAT5a</coref>, interfered with <coref ref="C6" type="IDENT" id="C8">IL-4-</coref>induced DNA synthesis in Ba/F3 cells, suggesting an involvement of <coref ref="C9" type="IDENT" id="C10">STAT5b</coref> in the control of cell proliferation through <coref ref="C12" type="IDENT" id="C11">IL-4R</coref>.</sentence>
+<sentence id="S6">Reporter gene experiments finally showed that transcription from promoters of STAT5 target genes can be specifically induced by challenging cells with <coref ref="C8" type="IDENT" id="C13">IL-4</coref>, and that both <coref ref="C15" type="IDENT" id="C14">STAT5a</coref> and <coref ref="C10" type="IDENT" id="C16">STAT5b</coref> can contribute to IL-4-triggered transcriptional control.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

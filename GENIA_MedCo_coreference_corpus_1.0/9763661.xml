@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9763661">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9763661</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Position effect of translocations involving <coref min="chromosome" id="C1">the inactive X chromosome</coref>: <coref min="linkage" id="C2">physical linkage to <coref id="C3">XIC/XIST</coref></coref> does not lead to long-range de novo inactivation in <coref min="cells" id="C4">human differentiated cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Given the reported long-range cis-inactivating effect of the XIST gene in early embryonic development and the lack of requirement of X-chromosome-specific elements for propagating the inactive state, there exists the possibility of cis inactivation of <coref min="material" id="C5">autosomal material</coref> after de novo translocation to <coref ref="C1" type="IDENT" id="C6">an inactive X chromosome (Xi)</coref> in <coref ref="C4" min="cells" type="IDENT" id="C7">differentiated cells</coref>.</sentence>
+<sentence id="S3">We have analyzed <coref min="translocations" id="C8">de novo radiation-induced translocations between <coref id="C9"><coref ref="C6" type="IDENT" id="C10">the Xi</coref> and autosomes</coref></coref> to study the maintenance and spreading of <coref min="inactivation" id="C11">X-chromosome inactivation (X inactivation)</coref> in relation to the position of <coref ref="C3" type="IDENT" id="C12">the X-inactivation center (XIC)/XIST</coref> in <coref ref="C7" min="cells" type="IDENT" id="C13">differentiated cells</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" min="translocations" type="IDENT" id="C14">Autosome/Xi translocations</coref> were detected by fluorescence in situ hybridization (FISH).</sentence>
+<sentence id="S5">The activation status of <coref ref="C9" min="chromosomes" type="IDENT" id="C15">the chromosomes involved in <coref ref="C14" type="IDENT" id="C16">the translocation</coref></coref> was determined by simultaneous immunocytogenetic studies using antibodies against either BrdU incorporated at late S phase or acetylated histone H4.</sentence>
+<sentence id="S6">The position of <coref ref="C12" type="IDENT" id="C17">XIC/XIST</coref> in the reciprocal products of <coref ref="C16" type="IDENT" id="C18">the translocation</coref> was determined by XIST-specific FISH and computer enhancement.</sentence>
+<sentence id="S7">In other experiments, the Xq13 region carrying <coref ref="C17" type="IDENT" id="C19">XIC/XIST</coref> was localized by computer enhancement of the DAPI banding pattern.</sentence>
+<sentence id="S8">Our study in <coref ref="C13" min="cells" type="IDENT" id="C20">differentiated cells</coref> provides <coref min="demonstration" id="C21">a visual demonstration</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> physical separation from <coref ref="C19" type="IDENT" id="C23">XIC/XIST</coref> does not result in reactivation of inactive X-chromosome material and <coref ref="C21" type="RELAT" id="C24">that</coref> <coref ref="C11" min="inactivation" type="IDENT" id="C25">X inactivation</coref> is not spread to the translocated autosomes irrespective of the position of <coref ref="C23" type="IDENT" id="C26">XIC/XIST</coref>.</sentence>
+<sentence id="S9">This observation suggests that <coref ref="C2" min="linkage" type="IDENT" id="C27">physical linkage to <coref ref="C26" type="IDENT" id="C28">XIC/XIST</coref></coref> does not lead to de novo inactivation of <coref ref="C5" min="material" type="IDENT" id="C29">autosomal material</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

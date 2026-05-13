@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1981844">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1981844</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Human immunodeficiency virus type-2 gene expression: <coref id="C1">two enhancers</coref> and <coref ref="C1" type="PRON" id="C2">their</coref> <coref id="C3">activation by T-cell activators</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">The human immunodeficiency viruses (HIVs)</coref> may include <coref id="C5">a spectrum of retroviruses</coref> with varying potential to infect <coref ref="C5" type="PRON" id="C6">their</coref> host, undergo long periods of latent infection, and induce pathology.</sentence>
+<sentence id="S3">Since expression of <coref ref="C4" min="viruses" type="IDENT" id="C7">the viruses</coref> is in large part regulated by the sequence elements in <coref ref="C7" type="PRON" id="C8">their</coref> long terminal repeats (LTRs), this study was directed to an analysis of the regulatory elements in <coref id="C9">the HIV-2 LTR</coref>.</sentence>
+<sentence id="S4"><coref ref="C9" type="IDENT" id="C10">The HIV-2 LTR</coref> was found to contain <coref ref="C1" min="enhancers" type="IDENT" id="C11">two enhancers</coref>.</sentence>
+<sentence id="S5">One of these enhancers is, in part, identical to <coref id="C12">the HIV-1 enhancer</coref>.</sentence>
+<sentence id="S6"><coref ref="C12" min="enhancers" type="IDENT" id="C13"><coref id="C14">This enhancer</coref> in HIV-1</coref> is the T-cell activation response element; in <coref id="C15">HIV-2</coref>, however, <coref ref="C14" type="PRON" id="C16">it</coref> is <coref min="enhancers" id="C17">the second enhancer</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> is mainly responsible for <coref ref="C3" min="activation" type="IDENT" id="C19">activation in response to T-cell activators</coref>.</sentence>
+<sentence id="S7"><coref ref="C17" min="enhancers" type="IDENT" id="C20">The second enhancer</coref> interacts with <coref id="C21">two nuclear binding proteins (85 kD and 27 kD mobility)</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> appear to be required for optimal enhancer function and activation.</sentence>
+<sentence id="S8">Observations such as these encourage <coref id="C23">the speculation</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> there may be subtle differences in <coref id="C25">the regulation of HIV-1 and HIV-2 expression</coref> <coref ref="C25" type="RELAT" id="C26">that</coref> may be relevant to the possible longer latency and reduced pathogenicity of <coref ref="C15" type="IDENT" id="C27">HIV-2</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

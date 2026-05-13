@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10192386">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10192386</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A human IFNGR1 small deletion hotspot associated with dominant susceptibility to mycobacterial infection [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The immunogenetic basis of severe infections caused by bacille Calmette-Guerin vaccine and environmental mycobacteria in humans remains largely unknown.</sentence>
+<sentence id="S3">We describe <coref min="patients" id="C1">18 patients from several generations of 12 unrelated families</coref> <coref ref="C1" type="RELAT" id="C2">who</coref> were heterozygous for 1 to 5 overlapping IFNGR1 frameshift small deletions and a wild-type IFNGR1 allele.</sentence>
+<sentence id="S4">There were 12 independent mutation events at a single mutation site, defining a small deletion hotspot.</sentence>
+<sentence id="S5">Neighbouring sequence analysis favours a small deletion model of slipped mispairing events during replication.</sentence>
+<sentence id="S6">The mutant alleles encode <coref min="receptors" id="C3">cell-surface IFNgamma receptors</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> lack <coref min="domain" id="C5">the intra-cytoplasmic domain</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref>, through a combination of impaired recycling, abrogated signalling and normal binding to IFNgamma exert a dominant-negative effect.</sentence>
+<sentence id="S7">We thus report a hotspot for <coref min="deletions" id="C7">human IFNGR1 small deletions</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> confer dominant susceptibility to infections caused by poorly virulent mycobacteria.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

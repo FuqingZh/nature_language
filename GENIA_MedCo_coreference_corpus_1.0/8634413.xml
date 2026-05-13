@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8634413">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8634413</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">STAT-</coref>related transcription factors are constitutively activated in <coref min="cells" id="C2">peripheral blood cells from <coref min="patients" id="C3">acute leukemia patients</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A signal transduction pathway activated by many cytokines has recently been elaborated.</sentence>
+<sentence id="S3">The JAK kinases and <coref ref="C1" type="IDENT" id="C4">the signal transducers and activators of transcription (STAT) factors</coref> have been found to be essential components.</sentence>
+<sentence id="S4">In this report, we describe the presence of constitutively activated STAT factors in <coref ref="C2" min="cells" type="IDENT" id="C5">peripheral blood cells from <coref min="patients" type="IDENT" id="C6">patients with acute leukemia</coref></coref>.</sentence>
+<sentence id="S5">We used <coref min="probes" id="C7">oligonucleotide probes from <coref min="promoters" id="C8">the beta-casein and IRF-1 gene promoters</coref></coref> and the ISRE probe to detect STAT proteins in nuclear extracts from acute leukemia cells in bandshift assays.</sentence>
+<sentence id="S6">Specific DNA protein complex formation was observed with <coref ref="C7" min="probes" type="IDENT" id="C9">the probes from <coref ref="C8" min="promoters" type="IDENT" id="C10">the beta-casein and IRF-1 gene promoters</coref></coref>, but not with the ISRE oligonucleotide probe, when cell extracts from <coref id="C11">acute lymphoblastic leukemia (ALL)</coref> and <coref type="IDENT" id="C12">acute myeloid leukemia (AML)</coref> were investigated.</sentence>
+<sentence id="S7">We used nonradioactive oligonucleotides as competitors to show the specificity of the complex formation.</sentence>
+<sentence id="S8">Specific antibodies directed against the individual STAT proteins were used in supershift experiments.</sentence>
+<sentence id="S9"><coref id="C13"><coref min="factors" id="C14">STAT5-</coref> and <coref id="C15">STAT1-</coref>related factors</coref> were detected in <coref ref="C11" type="IDENT" id="C16">ALL</coref> and <coref ref="C15" type="IDENT" id="C17"><coref min="proteins" id="C18">STAT1-</coref>, STAT3-, and <coref ref="C13" type="IDENT" id="C19">STAT5-</coref>related proteins</coref> were present in nuclear cell extracts from <coref ref="C12" type="IDENT" id="C20">AML</coref>.</sentence>
+<sentence id="S10">Since the cells were not treated with cytokines before the nuclear proteins were extracted, we conclude that <coref ref="C14" type="IDENT" id="C21">these factors</coref> are constitutively activated in vivo.</sentence>
+<sentence id="S11">It is likely that the constitutive activation of <coref ref="C18" min="proteins" type="IDENT" id="C22">STAT proteins</coref> is a part of the events of leukemogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

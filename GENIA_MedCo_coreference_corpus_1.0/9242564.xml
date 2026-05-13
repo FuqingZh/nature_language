@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9242564">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9242564</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A shortened life span of EKLF-/- adult erythrocytes, due to a deficiency of beta-globin chains, is ameliorated by human gamma-globin chains.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Using homologous recombination, both EKLF alleles in murine embryonic stem (ES) cells were inactivated.</sentence>
+<sentence id="S3">These EKLF-/- ES cells were capable of undergoing in vitro differentiation to form <coref min="colonies" id="C1">definitive erythroid colonies</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> were similar in size and number to <coref ref="C1" type="PRON" id="C3">those</coref> formed by <coref min="cells" id="C4">wild-type ES cells</coref>.</sentence>
+<sentence id="S4">However, <coref min="colonies" id="C5">the EKLF-/- colonies</coref> were poorly hemoglobinized and enucleated erythrocytes in <coref ref="C5" min="colonies" type="IDENT" id="C6">these colonies</coref> contained numerous Heinz bodies.</sentence>
+<sentence id="S5">Reverse transcriptase-polymerase chain reaction (RT-PCR) analyses revealed that adult and embryonic globin genes were appropriately regulated, with the exception of <coref id="C7">beta h1-globin</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> continued to be expressed at a very low level.</sentence>
+<sentence id="S6">The ratio of <coref id="C9">adult beta-globin/alpha-globin mRNA</coref> in the mutant ES cells was 1/15 of <coref ref="C9" type="PRON" id="C10">that</coref> in <coref ref="C4" min="cells" type="IDENT" id="C11">wild-type ES cells</coref>.</sentence>
+<sentence id="S7">When <coref min="cells" id="C12">the EKLF-/- cells</coref> were injected into blastocysts, <coref ref="C12" type="PRON" id="C13">they</coref> did not contribute at a detectable level to the mature erythrocyte compartment of <coref min="animals" id="C14">the chimeric animals</coref>, based on analysis of glucose phosphate isomerase-1 (GPI-1) isozymes and <coref id="C15">hemoglobins</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> distinguish ES cell-derived erythrocytes from host blastocyst-derived erythrocytes.</sentence>
+<sentence id="S8">In contrast, semiquantitative RT-PCR analysis of RNA from reticulocytes of <coref ref="C14" min="animals" type="IDENT" id="C17">the same chimeric animals</coref> suggested that <coref min="reticulocytes" id="C18">the ES cell-derived reticulocytes</coref> were present at a level of 6% to 8%.</sentence>
+<sentence id="S9">This indicated that the EKLF-/- erythrocytes in adult animals must be short-lived, apparently due to the imbalance of beta- versus alpha-globin chains, leading to the precipitation of excess alpha-globin chains to form Heinz bodies.</sentence>
+<sentence id="S10">Consistent with this hypothesis, the short life span was ameliorated by introduction into the EKLF-/- ES cells of a human LCR/gamma-globin gene, as evidenced by the presence of <coref ref="C18" min="reticulocytes" type="IDENT" id="C19">ES cell-derived reticulocytes</coref> as well as mature erythrocytes in the blood of <coref ref="C17" min="animals" type="IDENT" id="C20">the chimeric animals</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9442380">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9442380</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">LPS tolerance in monocytes/macrophages: three 3' cytosins are required in <coref min="motif" id="C1">the DNA binding motif</coref> for detection of upregulated NF-kappa B p50 homodimers.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">When monocytes are stimulated with <coref id="C2">LPS (lipopolysaccharide)</coref> repeatedly then the initially high expression of the TNF (tumor necrosis factor) gene is only very low, i.e. the cells are tolerant to <coref ref="C2" type="IDENT" id="C3">LPS</coref>.</sentence>
+<sentence id="S3"><coref min="cells" id="C4">Tolerant cells</coref> still express the CD14 receptor and <coref ref="C4" type="PRON" id="C5">they</coref> can still be activated to mobilize <coref id="C6">NF-kappa B</coref> into nucleus.</sentence>
+<sentence id="S4">Analysis of the binding proteins employing the -605 motif of the human TNF promoter (GGGGCTGTCCC) revealed that in <coref ref="C4" min="cells" type="IDENT" id="C7">tolerant cells</coref> of the human monocytic cell line Mono Mac 6 there is a predominance of p50p50 of <coref ref="C6" type="IDENT" id="C8">NF-kappa B</coref>.</sentence>
+<sentence id="S5">We now show that <coref min="motif" id="C9">a mutant motif</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> exchanges the terminal 3' C for a G fails to bind <coref min="homodimer" id="C11">the p50 homodimer</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> is upregulated in LPS toler ant human Mono Mac 6 cells.</sentence>
+<sentence id="S6">The same is true for nuclear extracts taken from the murine P388D1 macrophage cell line when tested with the -516 motif of the murine TNF promoter (GGGGGCTTTCCC).</sentence>
+<sentence id="S7">Here the wild type motif gives <coref min="binding" id="C13">efficient binding of <coref id="C14">p50p50</coref></coref> <coref ref="C13" type="RELAT" id="C15">that</coref> again is upregulated in <coref ref="C7" min="cells" type="IDENT" id="C16">tolerant cells</coref> whereas a mutant with a 3' G shows hardly any binding of <coref ref="C14" type="IDENT" id="C17">p50p50</coref>.</sentence>
+<sentence id="S8">Conversely, the murine kappa light chain enhancer motif (GGGGACTTTCCG) does not efficiently bind <coref ref="C17" min="nuclear" type="IDENT" id="C18">the nuclear p50p50</coref> from tolerant murine P388 macrophages.</sentence>
+<sentence id="S9">Binding is, however, readily detected when the 3' G is replaced by a C.</sentence>
+<sentence id="S10">These data show that the detection of upregulated p50 homodimers in <coref ref="C16" min="cells" type="IDENT" id="C19">LPS tolerant cells</coref> is dependent on subtle differences in the sequence of <coref ref="C1" min="motif" type="IDENT" id="C20">the DNA binding motif</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

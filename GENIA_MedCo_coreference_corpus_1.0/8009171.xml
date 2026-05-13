@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8009171">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8009171</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Analysis of <coref min="expression" id="C1">Oct2-isoform expression</coref> in <coref min="lymphocytes" id="C2">lipopolysaccharide-stimulated B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="expression" type="IDENT" id="C3">Oct2-isoform expression</coref> in <coref id="C4">splenic B cells stimulated with lipopolysaccharide or lipopolysaccharide plus phorbol-di-butyrate</coref> was analysed by cDNA cloning.</sentence>
+<sentence id="S3">The frequency of Oct2-positive clones was 1/15,000 in both libraries.</sentence>
+<sentence id="S4"><coref min="isoforms" id="C5">Two new isoforms</coref> were found <coref ref="C5" type="RELAT" id="C6">that</coref> generate novel amino- or carboxy-terminal sequences.</sentence>
+<sentence id="S5">An isoform lacking exon 11 destroyed the carboxy-terminal leucin-zipper region and introduced a frame shift creating a novel, proline-rich carboxy terminus.</sentence>
+<sentence id="S6"><coref min="exon" id="C7">A new exon containing a highly basic region (4c)</coref> was characterized, between exons 4 and 5.</sentence>
+<sentence id="S7"><coref ref="C7" min="exon" type="IDENT" id="C8">This exon</coref> was inserted between <coref min="regions" id="C9">glutamine-rich regions 2 and 3</coref>, <coref ref="C9" min="terminal" type="APPOS" id="C10">carboxy terminal of a tentative leucine-zipper structure</coref>.</sentence>
+<sentence id="S8">In addition, <coref min="isoform" id="C11">a new combination isoform containing Oct2a's amino terminal insert (exon 7a) and Oct2b's carboxy terminal insert (exon 13)</coref> was found <coref ref="C11" type="RELAT" id="C12">that</coref> created <coref min="isoform" id="C13">a novel large isoform</coref>, <coref ref="C13" type="APPOS" id="C14">Oct2ab</coref>.</sentence>
+<sentence id="S9">More frequent use of the classical Oct2a and Oct2b isoforms was observed in <coref ref="C2" min="cells" type="IDENT" id="C15">the lipopolysaccharide-stimulated B cells</coref>, while a preference for the Oct2ab and Oct2ba isoforms was observed in <coref ref="C4" min="cells" type="IDENT" id="C16">lipopolysaccharide plus phorbol-di-butyrate-treated cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

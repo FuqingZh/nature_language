@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8977508">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8977508</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of <coref id="C1">glucocorticoids</coref> on lymphocyte activation in <coref min="patients" id="C36">patients with <coref type="IDENT" id="C34">steroid-sensitive and steroid-resistant asthma</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref ref="C1" type="IDENT" id="C2">Glucocorticoids</coref> are important medications used to control the airway inflammation associated with asthma.</sentence>
+<sentence id="S3"><coref ref="C2" min="glucocorticoids" type="PART-WHOLE" id="C3">Synthetic glucocorticoids</coref> vary in <coref ref="C3" type="PRON" id="C4"><coref min="affinity" id="C6">their</coref> binding affinity for <coref type="IDENT" id="C5">the glucocorticoid receptor (GCR)</coref></coref>.</sentence>
+<sentence id="S4">METHODS: We compared <coref id="C7">hydrocortisone, beclomethasone dipropionate, triamcinolone acetonide, flunisolide, and <coref id="C31">budesonide</coref></coref> with regard to <coref ref="C7" type="IDENT" id="C8">their</coref> capacity to inhibit phytohemagglutinin-induced peripheral blood mononuclear cell proliferation from <coref ref="C36" min="patients" type="PART-WHOLE" id="C39">six patients with <coref ref="C34" min="asthma" type="PART-WHOLE" id="C35">steroid-sensitive asthma</coref></coref> and <coref ref="C36" min="patients" type="PART-WHOLE" id="C38">seven patients with <coref ref="C34" min="asthma" type="PART-WHOLE" id="C10">steroid-resistant asthma</coref></coref>.</sentence>
+<sentence id="S5">Peripheral blood mononuclear cell GCR binding affinities for dexamethasone and budesonide were also determined for <coref ref="C38 C39" min="groups" type="WHOLE-PART" id="C13">both patient groups</coref> by using a radioligand binding assay and Scatchard analysis.</sentence>
+<sentence id="S6">RESULTS: Dose-dependent inhibition was demonstrated for <coref ref="C7" min="glucocorticoids" type="IDENT" id="C15">all glucocorticoids</coref> in <coref ref="C13" min="groups" type="IDENT" id="C14">both patient groups</coref>, with <coref ref="C38" min="group" type="IDENT" id="C16">the steroid-resistant group</coref> requiring approximately 2 log-fold more <coref ref="C3" type="IDENT" id="C17">glucocorticoids</coref> for an equivalent degree of inhibition.</sentence>
+<sentence id="S7">The mean concentrations necessary to cause 50% inhibition of <coref id="C20">lymphocyte proliferation (IC50s)</coref> for <coref ref="C39" min="group" type="PART-WHOLE" id="C18">the steroid-sensitive group</coref> ranged from 2 x 10(-10) mol/L for budesonide to 7 x 10(-8) mol/L for hydrocortisone, whereas the mean IC50s for <coref ref="C16" min="group" type="IDENT" id="C19">the steroid-resistant group</coref> ranged from approximately 2 x 10(-8) mol/L for <coref ref="C31" type="IDENT" id="C30">budesonide</coref> to greater than 10(-6) mol/L for hydrocortisone.</sentence>
+<sentence id="S8">In addition, a significant correlation was noted between the degree of inhibition of <coref ref="C20" type="IDENT" id="C21">lymphocyte proliferation (IC50)</coref> and the binding affinity of <coref id="C27">dexamethasone</coref> to <coref ref="C5" type="IDENT" id="C22">the GCR</coref>.</sentence>
+<sentence id="S9"><coref ref="C38" min="patients" type="IDENT" id="C23">Patients with steroid-resistant asthma</coref> have been shown to have a reduced GCR binding affinity.</sentence>
+<sentence id="S10"><coref min="affinity" id="C25">The GCR binding affinity for budesonide</coref> was significantly higher in <coref ref="C14" type="IDENT" id="C24">both groups</coref> (i.e., lower dissociation constant) than <coref ref="C25" type="PRON" id="C26">that</coref> obtained for <coref ref="C27" type="IDENT" id="C28">dexamethasone</coref>.</sentence>
+<sentence id="S11">CONCLUSION: These data suggest that <coref ref="C17" type="IDENT" id="C29">glucocorticoids</coref> such as <coref ref="C30" type="IDENT" id="C32">budesonide</coref>, by virtue of <coref ref="C29" type="PRON" id="C33">their</coref> high GCR binding affinities and greater ability to suppress lymphocyte proliferation, may therefore be beneficial in the management of difficult-to-control asthma.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

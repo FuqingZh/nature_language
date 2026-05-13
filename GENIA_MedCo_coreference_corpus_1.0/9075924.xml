@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9075924">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9075924</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The T cell activation factor NF-ATc positively regulates <coref min="replication" id="C1">HIV-1 replication</coref> and gene expression in <coref min="cells" id="C2">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Clinical deterioration in human immunodeficiency virus type 1 (HIV-1) infection is associated with increased levels of viral replication and burden in the peripheral blood and lymphoid organs.</sentence>
+<sentence id="S3"><coref min="activation" id="C3">T cell activation</coref> and ensuing cellular gene activation can be critical for <coref ref="C1" min="replication" type="IDENT" id="C4">HIV-1 replication</coref>.</sentence>
+<sentence id="S4"><coref id="C5">The hypothesis</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> the nuclear factor of activated T cells (NF-AT) may influence <coref ref="C4" min="replication" type="IDENT" id="C7">HIV-1 replication</coref> is therefore compelling given the tight correlation of HIV-1 transcriptional induction to <coref ref="C3" min="activation" type="IDENT" id="C8">T cell activation</coref>.</sentence>
+<sentence id="S5">We report that certain NF-AT(Rel) family members productively bind the kappaB regulatory elements, synergize with NF-kappaB and Tat in transcriptional activation of HIV-1, and enhance <coref ref="C7" min="replication" type="IDENT" id="C9">HIV-1 replication</coref> in <coref ref="C2" min="cells" type="IDENT" id="C10">T cells</coref>.</sentence>
+<sentence id="S6">These results link regulatory factors critical to T cell commitment directly to <coref ref="C9" min="replication" type="IDENT" id="C11">HIV-1 replication</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

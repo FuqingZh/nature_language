@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10369681">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10369681</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Aiolos transcription factor</coref> controls cell death in T cells by regulating <coref min="expression" id="C2">Bcl-2 expression</coref> and its cellular localization.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We searched for <coref id="C3">proteins</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> interact with <coref id="C5">Ras</coref> in interleukin (IL)-2-stimulated or IL-2-deprived cells, and found that <coref ref="C1" type="IDENT" id="C6">the transcription factor Aiolos</coref> interacts with <coref ref="C5" type="IDENT" id="C7">Ras</coref>.</sentence>
+<sentence id="S3">The Ras-Aiolos interaction was confirmed in vitro and in vivo by co-immunoprecipitation.</sentence>
+<sentence id="S4">Indirect immunofluorescence shows that IL-2 controls the cellular distribution of <coref ref="C6" type="IDENT" id="C8">Aiolos</coref> and induces <coref ref="C8" type="PRON" id="C9">its</coref> tyrosine phosphorylation, required for dissociation from <coref ref="C7" type="IDENT" id="C10">Ras</coref>.</sentence>
+<sentence id="S5">We also identified <coref min="sites" id="C11">functional Aiolos-binding sites in <coref min="promoter" id="C12">the Bcl-2 promoter</coref></coref>, <coref ref="C11" type="RELAT" id="C13">which</coref> are able to activate the luciferase reporter gene.</sentence>
+<sentence id="S6">Mutation of Aiolos-binding sites within <coref ref="C12" min="promoter" type="IDENT" id="C14">the Bcl-2 promoter</coref> inhibits transactivation of the reporter gene luciferase, suggesting direct control of <coref ref="C2" min="expression" type="IDENT" id="C15">Bcl-2 expression</coref> by <coref ref="C8" type="IDENT" id="C16">Aiolos</coref>.</sentence>
+<sentence id="S7">Co-transfection experiments confirm that <coref ref="C16" type="IDENT" id="C17">Aiolos</coref> induces <coref ref="C15" min="expression" type="IDENT" id="C18">Bcl-2 expression</coref> and prevents apoptosis in IL-2-deprived cells.</sentence>
+<sentence id="S8">We propose a model for the regulation of <coref ref="C18" min="expression" type="IDENT" id="C19">Bcl-2 expression</coref> via <coref ref="C17" type="IDENT" id="C20">Aiolos</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

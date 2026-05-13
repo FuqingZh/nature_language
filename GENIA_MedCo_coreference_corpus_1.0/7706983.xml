@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7706983">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7706983</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of intranasal glucocorticoids on endogenous glucocorticoid peripheral and central function.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Glucocorticoids</coref> are among <coref min="agents" id="C2">the most potent antiinflammatory agents</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> can be used in the treatment of rhinitis.</sentence>
+<sentence id="S3"><coref ref="C1" type="PRON" id="C4">Their</coref> mechanisms of action are multiple and complex and a number of reports describe significant systemic effects of locally administered glucocorticoids.</sentence>
+<sentence id="S4">In order to evaluate the short-term systemic effects of <coref min="glucocorticoids" id="C5">intranasally administered glucocorticoids</coref>, 14 normal healthy subjects were treated with two doses of <coref id="C6">either budesonide (BUD) or fluticasone propionate (FP)</coref> for 2 weeks.</sentence>
+<sentence id="S5">Before treatment, at regular intervals during the treatment, 1 week and finally 6 weeks after termination of treatment, the effects on glucocorticoid receptor (GR) and methallothionein (MTIIa) mRNA expression levels were examined in <coref id="C7">peripheral lymphocytes</coref> using a solution hybridization assay.</sentence>
+<sentence id="S6">Serum cortisol, osteocalcin and urinary cortisol levels were also determined.</sentence>
+<sentence id="S7"><coref min="test" id="C8">An insulin tolerance test (ITT)</coref> was performed at the end of the second week of treatment and at the end of the 6-week washout period with no statistically significant change in cortisol response.</sentence>
+<sentence id="S8">In <coref ref="C7" min="lymphocytes" type="IDENT" id="C9">peripheral lymphocytes</coref>, GR mRNA levels were significantly down-regulated.</sentence>
+<sentence id="S9">MTIIa mRNA levels increased significantly.</sentence>
+<sentence id="S10">Serum osteocalcin decreased significantly during treatment with <coref ref="C6" type="IDENT" id="C10">both BUD and FP</coref>.</sentence>
+<sentence id="S11">Serum cortisol decreased after 1 week of treatment whereas urinary cortisol was not affected until the second week of treatment.</sentence>
+<sentence id="S12">In conclusion, <coref ref="C5" min="glucocorticoids" type="IDENT" id="C11">intranasal glucocorticoids</coref> at clinically recommended doses have not only significant systemic effects on adrenal function, but also have an effect on specific gene expression in <coref ref="C9" min="lymphocytes" type="IDENT" id="C12">peripheral lymphocytes</coref>.</sentence>
+<sentence id="S13">These effects are receptor-dependent, reversible, and according to serum and urinary cortisol levels and <coref ref="C8" type="IDENT" id="C13">ITT</coref>, leave the hypothalamic-pituitary-adrenal function intact.</sentence>
+<sentence id="S14">Finally, these short-term systemic effects were not associated with any of the noticeable side-effects usually observed during long-term treatment with <coref ref="C1" type="IDENT" id="C14">glucocorticoids</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

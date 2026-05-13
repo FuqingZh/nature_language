@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10426995">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10426995</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Host defense mechanisms triggered by <coref min="lipoproteins" id="C20">microbial lipoproteins</coref> through <coref min="recptors" id="C21">toll-like receptors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The generation of cell-mediated immunity against many infectious pathogens involves <coref min="production" id="C5">the production of <coref id="C1">interleukin-12 (IL-12)</coref></coref>, <coref ref="C1" min="signal" type="APPOS" id="C2">a key signal of the innate immune system</coref>.</sentence>
+<sentence id="S3">Yet, for many pathogens, <coref id="C3">the molecules</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> induce <coref ref="C5" min="production" type="IDENT" id="C6">IL-12 production</coref> by <coref id="C11">macrophages</coref> and <coref id="C7">the mechanisms</coref> by <coref ref="C7" type="RELAT" id="C8">which</coref> <coref ref="C3" type="PRON" id="C9">they</coref> do so remain undefined.</sentence>
+<sentence id="S4">Here it is shown that <coref ref="C20" min="lipoproteins" type="IDENT" id="C18">microbial lipoproteins</coref> are potent stimulators of <coref ref="C6" min="production" type="IDENT" id="C10">IL-12 production</coref> by <coref ref="C11" min="macrophages" type="IDENT" id="C12">human macrophages</coref>, and that induction is mediated by <coref ref="C21" min="receptors" type="IDENT" id="C13">Toll-like receptors (TLRs)</coref>.</sentence>
+<sentence id="S5">Several lipoproteins stimulated TLR-dependent transcription of inducible nitric oxide synthase and the production of <coref id="C15">nitric oxide</coref>, <coref ref="C15" min="pathway" type="APPOS" id="C16">a powerful microbicidal pathway</coref>.</sentence>
+<sentence id="S6">Activation of <coref ref="C13" type="IDENT" id="C17">TLRs</coref> by <coref ref="C18" min="lipoproteins" type="IDENT" id="C19">microbial lipoproteins</coref> may initiate innate defense mechanisms against infectious pathogens.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

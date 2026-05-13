@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10187812">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10187812</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Spi-C</coref>, <coref ref="C1" type="APPOS" id="C2"><coref min="protein" id="C3">a novel Ets protein</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> is temporally regulated during B lymphocyte development</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="protein" id="C5">A novel Ets protein</coref> was isolated by yeast one-hybrid screening of a cDNA library made from lipopolysaccharide-stimulated mouse splenic B cells, using the SP6 kappa promoter kappaY element as a bait.</sentence>
+<sentence id="S3"><coref ref="C5" min="protein" type="IDENT" id="C6">The novel Ets protein</coref> was most closely related to PU.1 and Spi-B within the DNA binding <coref min="domain" id="C7">Ets domain</coref> and was therefore named <coref ref="C1" type="IDENT" id="C8">Spi-C</coref>.</sentence>
+<sentence id="S4">However, <coref ref="C8" type="IDENT" id="C9">Spi-C</coref> may represent a novel subgroup within the Ets protein family, as <coref ref="C9" type="PRON" id="C10">it</coref> differed significantly from Spi-B and PU.1 within helix 1 of <coref ref="C7" min="domain" type="IDENT" id="C11">the Ets domain</coref>.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C12">Spi-C</coref> was encoded by <coref min="gene" id="C13">a single-copy gene</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> was mapped to chromosome 10, region C.</sentence>
+<sentence id="S6"><coref ref="C12" type="IDENT" id="C15">Spi-C</coref> interacted with DNA similarly to PU.1 as judged by methylation interference, band-shift and site selection analysis, and activated transcription of a kappaY element reporter gene upon co-transfection of HeLa cells.</sentence>
+<sentence id="S7">Spi-C RNA was expressed in mature B lymphocytes and at lower levels in macrophages.</sentence>
+<sentence id="S8">Furthermore, pre-B cell and plasma cell lines were Spi-C-negative, suggesting that <coref ref="C15" type="IDENT" id="C16">Spi-C</coref> might be a regulatory molecule during a specific phase of B lymphoid development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

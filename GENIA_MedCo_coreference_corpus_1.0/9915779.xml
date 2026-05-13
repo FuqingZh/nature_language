@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9915779">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9915779</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Anoxia/reoxygenation-induced tolerance with respect to <coref min="adhesion" id="C1">polymorphonuclear leukocyte adhesion</coref> to cultured endothelial cells.</sentence>
+<sentence id="S2">A nuclear factor-kappaB-mediated phenomenon.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Exposing <coref min="cells" id="C2">human umbilical vein endothelial cells (HUVECs)</coref> to <coref id="C3">anoxia/reoxygenation (A/R)</coref> results in an increase in <coref ref="C1" min="adhesion" type="IDENT" id="C4">polymorphonuclear leukocyte (PMN) adhesion</coref> to <coref ref="C2" type="IDENT" id="C5">HUVECs</coref>.</sentence>
+<sentence id="S4"><coref ref="C4" min="hyperadhesion" type="IDENT" id="C6">This A/R-induced hyperadhesion</coref> is completely prevented by a previous (24 hours earlier) exposure of <coref ref="C5" type="IDENT" id="C7">HUVECs</coref> to <coref ref="C3" type="IDENT" id="C8">A/R</coref>.</sentence>
+<sentence id="S5">This phenomenon has been termed <coref min="tolerance" id="C9">"A/R tolerance."</coref></sentence>
+<sentence id="S6">Exposing <coref ref="C7" type="IDENT" id="C10">HUVECs</coref> to <coref ref="C8" type="IDENT" id="C11">A/R</coref> induces an increase in <coref min="kappab" id="C12">nuclear factor kappaB (NF-kappaB)</coref> in HUVEC nuclei within 4 hours.</sentence>
+<sentence id="S7">Interfering with either NF-kappaB activation (proteasome inhibitor) or translocation (double-stranded oligonucleotides containing NF-kappaB binding sequence) prevents the development of <coref ref="C9" min="tolerance" type="IDENT" id="C13">A/R tolerance</coref> (ie, the increase in A/R-induced PMN adhesion to HUVECs is the same after the first and second A/R challenges).</sentence>
+<sentence id="S8">NO production by <coref ref="C10" type="IDENT" id="C14">HUVECs</coref> is increased after <coref min="challenge" id="C15">the second A/R challenge</coref>, but not after <coref min="challenge" id="C16">the first A/R challenge</coref>.</sentence>
+<sentence id="S9">Inhibition of <coref min="synthase" id="C17">NO synthase (NOS)</coref> during <coref ref="C15" min="challenge" type="IDENT" id="C18">the second A/R challenge</coref> prevents the development of <coref ref="C13" min="tolerance" type="IDENT" id="C19">A/R tolerance</coref> with respect to <coref ref="C6" min="adhesion" type="IDENT" id="C20">PMN adhesion</coref>.</sentence>
+<sentence id="S10">However, while <coref ref="C14" type="IDENT" id="C21">HUVECs</coref> contained endothelial NOS protein, no inducible NOS was detected in either tolerant or nontolerant cells.</sentence>
+<sentence id="S11">Further studies indicated that inhibition of GTP-cyclohydrolase I (an enzyme involved in de novo synthesis of an important cofactor for NOS activity, tetrahydrobiopterin) prevented the generation of NO in A/R-tolerant cells.</sentence>
+<sentence id="S12">Extracellular generation of NO (NO donor) did not effect the hyperadhesion response induced by <coref ref="C16" min="challenge" type="IDENT" id="C22">the initial A/R challenge</coref>.</sentence>
+<sentence id="S13"><coref ref="C11" type="IDENT" id="C23">A/R</coref> also induced an oxidant stress in naive HUVECs, but not in A/R-tolerant HUVECs.</sentence>
+<sentence id="S14">Inhibition of <coref ref="C17" type="IDENT" id="C24">NOS</coref> during <coref min="insult" id="C25">the second A/R insult</coref> results in <coref min="generation" id="C26">the generation of an oxidant stress</coref> similar to <coref ref="C26" type="PRON" id="C27">that</coref> observed after <coref ref="C22" min="challenge" type="IDENT" id="C28">the first A/R challenge</coref>.</sentence>
+<sentence id="S15">Taken together, the findings of the present study are consistent with a role for <coref ref="C12" type="IDENT" id="C29">NF-kappaB</coref> in the development of <coref ref="C19" min="tolerance" type="IDENT" id="C30">A/R tolerance</coref> (with respect to PMN adhesion), perhaps by transcriptional regulation of GTP-cyclohydrolase.</sentence>
+<sentence id="S16">The increased NO production during <coref ref="C25" min="insult" type="IDENT" id="C31">the second A/R insult</coref> reduces <coref ref="C20" min="adhesion" type="IDENT" id="C32">PMN adhesion</coref> most likely by reducing the intracellular oxidant stress induced by <coref ref="C23" type="IDENT" id="C33">A/R</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

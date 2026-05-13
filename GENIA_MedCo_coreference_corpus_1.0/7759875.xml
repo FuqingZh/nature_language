@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7759875">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7759875</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Abnormal regulation of the IL-2 promoter in <coref min="lymphocytes" id="C1">lpr CD4-CD8- T lymphocytes</coref> results in constitutive expression of <coref min="factor" id="C2">a novel nuclear factor of activated T cells-binding factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The inert quality of <coref ref="C1" min="cells" type="IDENT" id="C3">MRL-Ipr/Ipr (Ipr) peripheral CD4-CD8- (CD4-8-) T cells</coref> manifests primarily as an inability to proliferate or produce IL-2 in response to TCR or mitogenic stimulation.</sentence>
+<sentence id="S3">Yet <coref ref="C3" min="cells" type="IDENT" id="C4">these same cells</coref> do initiate early TCR-mediated signaling events, such as generation of inositol phosphates and increased intracellular calcium.</sentence>
+<sentence id="S4"><coref ref="C4" type="PRON" id="C5">They</coref> also display constitutively high levels of p59fyn and CD3 zeta tyrosine phosphorylation.</sentence>
+<sentence id="S5">The generation of second messengers in T cells normally leads to <coref id="C6">downstream signaling</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> results in transcriptional activation of the IL-2 gene.</sentence>
+<sentence id="S6">We, therefore, compared <coref min="state" id="C8">the activation state of the IL-2 gene promoter region</coref> in <coref min="cells" id="C9">freshly isolated and stimulated Ipr CD4-8- T cells</coref> with <coref ref="C8" type="PRON" id="C10">that</coref> of <coref min="lymphocytes" id="C11">normal T lymphocytes</coref>.</sentence>
+<sentence id="S7">Levels of the octamer, NF-kappa B (p50-p65 heterodimer), and AP-1 transcriptional factors are constitutively elevated in <coref ref="C9" min="cells" type="IDENT" id="C12">freshly isolated Ipr CD4-8- T cells</coref>, consistent with the activated phenotype of <coref ref="C12" min="cells" type="IDENT" id="C13">these cells</coref>.</sentence>
+<sentence id="S8">Upon stimulation with mitogens, formation of <coref min="complex" id="C14">the transactivating complex</coref>, <coref ref="C14" type="APPOS" id="C15">nuclear factor of activated T cells (NF-AT)</coref>, occurs with normal kinetics in <coref ref="C12" min="cells" type="IDENT" id="C16">Ipr CD4-8- T cells</coref>.</sentence>
+<sentence id="S9">Yet, <coref min="levels" id="C17">the levels of <coref ref="C14" min="complex" type="IDENT" id="C18">the activating NF-AT complex</coref></coref> never reach <coref ref="C17" type="PRON" id="C19">those</coref> observed in similarly stimulated normal T cells.</sentence>
+<sentence id="S10">Furthermore, nuclear extracts from <coref ref="C16" min="cells" type="IDENT" id="C20">Ipr CD4-8- T cells</coref> display high levels of <coref min="activity" id="C21">a novel specific binding activity</coref> at <coref min="site" id="C22">the NF-AT site</coref>, <coref ref="C21" type="RELAT" id="C23">which</coref> is present at much lower levels in freshly isolated normal T lymphocytes.</sentence>
+<sentence id="S11">Upon mitogenic stimulation, the binding activity of <coref ref="C2" min="factor" type="IDENT" id="C24">the novel NF-AT-binding factor</coref> is rapidly down-regulated in <coref ref="C11" min="cells" type="IDENT" id="C25">normal T cells</coref>, but persists at high levels in <coref ref="C20" min="cells" type="IDENT" id="C26">Ipr CD4-8- T cells</coref>.</sentence>
+<sentence id="S12">These two abnormalities at <coref ref="C22" min="site" type="IDENT" id="C27">the NF-AT site</coref> provide a potential mechanism to account for the defect in IL-2 production from <coref ref="C26" min="cells" type="IDENT" id="C28">Ipr CD4-8- T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9413999">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9413999</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="form" id="C1">A novel form of <coref id="C2">the myeloid-specific zinc finger protein (MZF-2)</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: Myeloid cell development is controlled by tissue-specific transcription factors.</sentence>
+<sentence id="S3"><coref min="mzf-1" id="C3">Human myeloid zinc finger protein (MZF-1)</coref> is a putative transcription factor containing 13 zinc fingers, and has been suggested that <coref ref="C3" type="PRON" id="C4">it</coref> regulates the development of neutrophilic granulocytes.</sentence>
+<sentence id="S4">RESULTS: Here, we have isolated <coref min="cdnas" id="C5">the murine and human cDNAs</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> encode <coref ref="C1" min="form" type="IDENT" id="C7">a novel form of <coref ref="C2" type="IDENT" id="C8">MZF protein (MZF-2)</coref></coref>.</sentence>
+<sentence id="S5"><coref min="proteins" id="C9">Murine and human MZF-2 proteins</coref> consisted of 814 and 775 amino acids, respectively, and have identity of 75.3% between <coref ref="C9" type="PRON" id="C10">them</coref>.</sentence>
+<sentence id="S6">The C-terminal half of human MZF-2, carrying the zinc finger domains, was completely identical with that of <coref ref="C3" min="mzf-1" type="IDENT" id="C11">human MZF-1</coref>, whereas <coref min="half" id="C12">the N-terminal half of <coref ref="C8" type="IDENT" id="C13">MZF-2</coref></coref> was different from the corresponding region of <coref ref="C11" min="mzf-1" type="IDENT" id="C14">human MZF-1</coref>, and was coded by distinct exons.</sentence>
+<sentence id="S7">MZF-2 mRNA was expressed in myeloid cells, particularly in the cells committed to the neutrophilic lineage, and down-regulated by G-CSF.</sentence>
+<sentence id="S8">CONCLUSIONS: MZF-1 and MZF-2 mRNAs seem to be produced by the alternative use of two different transcription initiation sites.</sentence>
+<sentence id="S9"><coref ref="C12" min="half" type="IDENT" id="C15">The distinct N-terminal half of <coref ref="C13" type="IDENT" id="C16">MZF-2</coref></coref> carries <coref min="domains" id="C17">two characteristic domains</coref>, <coref ref="C17" type="APPOS" id="C18">a leucine-rich domain called LeR and <coref min="domain" id="C19">an acidic domain</coref>, <coref ref="C19" type="RELAT" id="C20">which</coref> suggests a unique function of <coref ref="C16" type="IDENT" id="C21">MZF-2</coref> in neutrophil development</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

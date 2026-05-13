@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1603822">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1603822</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Eicosanoids</coref> in <coref min="patients" id="C2">breast cancer patients</coref> before and after mastectomy.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In <coref ref="C2" min="patients" type="OTHER" id="C3">19 patients with a malignant breast tumor</coref>, tumor tissue and blood were taken to determine the eicosanoid profile and <coref min="aggregation" id="C4">platelet aggregation</coref>.</sentence>
+<sentence id="S3"><coref id="C5">Values</coref> were compared with <coref ref="C5" type="PRON" id="C6">those</coref> of <coref min="patients" id="C7">patients with benign tumors (n = 4), or undergoing a mammary reduction (n = 7)</coref>.</sentence>
+<sentence id="S4">Postoperatively, blood was taken as well in order to compare pre- and postoperative values.</sentence>
+<sentence id="S5"><coref ref="C1" type="IDENT" id="C8">Eicosanoids</coref> were measured in peripheral blood monocytes and mammary tissue by means of HPLC; furthermore, TXA2, <coref id="C9">6-keto-PGF1 alpha</coref>, and <coref id="C10">PGE2</coref> were determined by RIA.</sentence>
+<sentence id="S6"><coref min="differences" id="C11">Differences in pre- and postoperative values of <coref ref="C3" min="patients" type="OTHER" id="C12">cancer patients</coref></coref> were seen in plasma RIA values: <coref ref="C10" type="IDENT" id="C13">PGE2</coref> and <coref ref="C9" type="IDENT" id="C14">6-k-PGF1 alpha</coref> were significantly higher preoperatively when compared with postoperatively, however, <coref ref="C11" min="differences" type="IDENT" id="C15">such differences</coref> were seen in <coref ref="C7" type="IDENT" id="C16">the control groups</coref> as well.</sentence>
+<sentence id="S7">Compared to <coref min="test material" id="C17">benign tumor or mammary reduction test material</coref> the eicosanoid profile of <coref min="tissue" id="C18">tissue obtained from malignant mammary tumors</coref> showed important differences.</sentence>
+<sentence id="S8">Except for PGF2 alpha, HHT and 15-HETE no detectable quantities of eicosanoids were found in <coref ref="C17" min="material" type="IDENT" id="C19">the non-tumor material</coref>, whereas in <coref ref="C18" min="material" type="OTHER" id="C20">the malignant tumor material</coref> substantial quantities of a number of eicosanoid metabolites were present.</sentence>
+<sentence id="S9">Statistically significant correlations could be established between patient/histopathology data and the results of the <coref ref="C4" min="aggregation" type="IDENT" id="C21">platelet aggregation</coref> assays, e.g. between menopausal status and <coref min="aggregation" id="C22">ADP aggregation</coref>; oestrogen receptor (+/-) and collagen and <coref min="aggregation" id="C23">arachidonic acid aggregation</coref>, inflammatory cell infiltration score and <coref ref="C23" min="aggregation" type="IDENT" id="C24">arachidonic acid aggregation</coref> and fibrosis score and <coref ref="C17" min="aggregation" type="IDENT" id="C25">ADP aggregation</coref>.</sentence>
+<sentence id="S10">The results show that eicosanoid synthesis in <coref ref="C20" min="material" type="IDENT" id="C26"><coref id="C27">material</coref> from mammary cancer patients</coref> is different from <coref ref="C19" type="IDENT" id="C28"><coref ref="C27" type="PRON" id="C29">that</coref> in benign mammary tissue</coref>.</sentence>
+<sentence id="S11">The implications, in particular, in relation to future prognosis of the patient, remain obscure.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

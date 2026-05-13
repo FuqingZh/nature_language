@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2386492">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2386492</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Detection in <coref id="C1">non-erythroid cells</coref> of a factor with the binding characteristics of <coref id="C2">the erythroid cell transcription factor EF1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="transcription factor" type="IDENT" id="C3">The erythroid transcription factor erythroid factor-1 (EF1)</coref> plays a critical role in the transcription of erythroid-specific genes.</sentence>
+<sentence id="S3">Here we report the presence of a factor with the mobility and sequence-specific DNA-binding characteristics of <coref ref="C3" type="IDENT" id="C4">EF1</coref> at low abundance in a wide variety of <coref ref="C1" type="IDENT" id="C5">non-erythroid cell types</coref>.</sentence>
+<sentence id="S4">This is the first report of an EF1-like activity in <coref ref="C5" type="IDENT" id="C6">non-erythroid cells</coref> and indicates that <coref ref="C4" type="IDENT" id="C7">this factor</coref> may play a role in the regulation of genes expressed in <coref ref="C6" min="cells" type="IDENT" id="C8">such cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7642615"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>7642615</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="glycoproteins" id="C1">HIV-1 envelope glycoproteins</coref> induce <coref min="activation" id="C2">activation of <coref id="C3">activated protein-1</coref></coref> in <coref min="cells" id="C4">CD4+ T cells</coref> [published erratum appears in J Biol Chem 1995 Dec 1;270(48):29038]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of <coref ref="C4" min="cells" type="IDENT" id="C5">CD4 positive T cells</coref> is a primary requirement for human immunodeficiency virus (HIV) entry, efficient HIV replication, and progression to AIDS,</sentence>
+<sentence id="S3">Utilizing <coref ref="C5" min="T cell lines" type="IDENT" id="C6">CD4 positive T cell lines</coref> and purified T cells from normal individuals, we have demonstrated that <coref ref="C1" min="blycoproteins" type="IDENT" id="C7">native envelope glycoproteins of HIV</coref>, <coref ref="C7" type="APPOS" id="C8">gp 160</coref>, can induce <coref ref="C2" min="activation" type="IDENT" id="C9">activation of <coref ref="C3" type="IDENT" id="C10">transcription factor</coref>, <coref ref="C10" type="APPOS" id="C11">activated protein-1 (AP-1)</coref></coref>.</sentence>
+<sentence id="S4">The stimulatory effects of <coref ref="C7" type="IDENT" id="C12">gp160</coref> are mediated through the CD4 molecule, since treatment of <coref ref="C12" type="IDENT" id="C13">gp160</coref> with soluble CD4-IgG abrogates <coref ref="C13" type="PRON" id="C14">its</coref> activity, and CD4 negative T cell lines fail to be stimulated with <coref ref="C13" type="IDENT" id="C15">gp160</coref>.</sentence>
+<sentence id="S5">Immunoprecipitation of the gp 160-induced nuclear extracts with polyclonal antibodies to <coref min="proteins" id="C16">Fos and Jun proteins</coref> indicates that <coref min="complex" id="C17">AP-1 complex</coref> is comprised of members of <coref ref="C16" min="family" type="IDENT" id="C18">these family of proteins</coref>.</sentence>
+<sentence id="S6"><coref ref="C17" min="complex" type="IDENT" id="C19">The gp160-induced AP-1 complex</coref> is dependent upon protein tyrosine phosphorylation and is protein synthesis-independent.</sentence>
+<sentence id="S7"><coref min="stimulation" id="C20">This stimulation</coref> can also be abolished by inhibitors of protein kinase C, but <coref ref="C20" type="PRON" id="C21">it</coref> is unaffected by calcium channel blocker or cyclosporine A.</sentence>
+<sentence id="S8">This gp160 treatment adversely affects the functional capabilities of T cells: pre-treatment of <coref ref="C5" min="cells" type="IDENT" id="C22">CD4+ T cells</coref> with <coref ref="C15" type="IDENT" id="C23">gp160</coref> for 4 h at 37 degrees C inhibited <coref min="secretion" id="C24">anti-CD3-induced interleukin-2 secretion</coref>.</sentence>
+<sentence id="S9">Effects similar to <coref ref="C23" type="IDENT" id="C25">gp160</coref> were seen with anti-CD4 mAb.</sentence>
+<sentence id="S10">The aberrant activation of <coref ref="C10" type="IDENT" id="C26">AP-1</coref> by <coref ref="C25" type="IDENT" id="C27">gp160</coref> in <coref ref="C22" min="cells" type="IDENT" id="C28">CD4 positive T cells</coref> could result in up-regulation of cytokines containing AP-1 sites, e.g. interleukin-3 and granulocyte macrophage colony-stimulating factor, and concurrently lead to T cell unresponsiveness by inhibiting <coref ref="C24" min="secretion" type="IDENT" id="C29">interleukin-2 secretion</coref>.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

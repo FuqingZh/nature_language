@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8605587">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8605587</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Soluble tumor necrosis factor receptors inhibit phorbol myristate acetate and cytokine-induced HIV-1 expression chronically infected U1 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Recombinant human tumor necrosis factor (TNF) binding protein-1 (r-h TBP-1)</coref> and <coref id="C2">recombinant human soluble dimeric TNF receptor (rhu TNFR:Fc)</coref> were used to determine the relative contributions of TNF to <coref id="C3">phorbol myristate acetate (PMA)</coref> and cytokine-induced human immunodeficiency virus type 1 (HIV-1) replication in chronically infected cell lines.</sentence>
+<sentence id="S3">Treatment of HIV-1-infected promonocytic U1 cells with <coref ref="C1" type="IDENT" id="C4">r-h-TBP-1</coref> or <coref ref="C2" type="IDENT" id="C5">rhu TNFR:Fc</coref> reduced <coref ref="C3" type="IDENT" id="C6">PMA-</coref>induced HIV-1 p24 antigen production in a concentration-dependent manner, with a maximal inhibition of approximately 90%.</sentence>
+<sentence id="S4">Maximal inhibition of p24 antigen production in T-lymphocytic ACH-2 cells was 47% with <coref ref="C4" type="IDENT" id="C7">r-hTBP-1</coref> and 42% with <coref ref="C5" type="IDENT" id="C8">rhu TNFR:Fc</coref>.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C9">r-hTBP-1</coref> and <coref ref="C8" type="IDENT" id="C10">rhu TNFR:Fc</coref> also decreased p24 antigen synthesized by <coref id="C11">U1 cells</coref> in response to other stimuli, including phytohemagglutinin (PHA)-induced supernatant, granulocyte-macrophage colony-stimulating factor, interleukin-6, and TNF.</sentence>
+<sentence id="S6">Addition of <coref ref="C9" type="IDENT" id="C12">r-hTBP-1</coref> to <coref ref="C11" type="IDENT" id="C13">U1 cells</coref> during the last 4 h of a 24 h incubation with <coref ref="C6" type="IDENT" id="C14">PMA</coref> still inhibited p24 antigen production by 15%.</sentence>
+<sentence id="S7"><coref ref="C13" type="IDENT" id="C15">U1 cells</coref> stimulated with 10(-7) M PMA released approximately 1 ng/ml endogenous TBP-1 with an initial peak observed at 1 h and a second peak at 24 h after PMA stimulation.</sentence>
+<sentence id="S8"><coref ref="C12" type="IDENT" id="C16">r-hTBP-1</coref> also partially reversed inhibition of U1 cellular proliferation caused by <coref ref="C14" type="IDENT" id="C17">PMA</coref>.</sentence>
+<sentence id="S9">Both <coref ref="C16" type="IDENT" id="C18">r-hTBP-1</coref> and <coref ref="C10" type="IDENT" id="C19">rhu TNFR:Fc</coref> blocked PMA induction of <coref min="activity" id="C20">nuclear factor (NK)- kappa B DNA-binding activity in <coref ref="C15" type="IDENT" id="C21">U1 cells</coref> in association with decreases in HIV-1 replication</coref>.</sentence>
+<sentence id="S10">We conclude that soluble TNF receptors can inhibit stimuli-induced HIV-1 expression and <coref ref="C20" min="activity" type="IDENT" id="C22">NK- kappa B DNA-binding activity in chronically infected U1 cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

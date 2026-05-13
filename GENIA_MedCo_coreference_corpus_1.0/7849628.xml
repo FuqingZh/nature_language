@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7849628">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7849628</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of <coref min="expression" id="C1">the antisense myb expression</coref> on <coref min="differentiation" id="C2">hemin- and erythropoietin- induced erythroid differentiation of <coref min="cells" id="C3">K562 cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to elucidate the role of c-myb gene in <coref ref="C2" min="differentiation" type="IDENT" id="C4">erythroid differentiation of <coref ref="C3" min="cell" type="IDENT" id="C5">K562 cell</coref> induced by <coref id="C6">hemin (Hm)</coref> and <coref id="C7">erythropoietin (Epo)</coref></coref>, we constructed <coref id="C8">recombinant plasmid</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> could produce <coref id="C10">antisense myb RNA</coref> after induction with dexamethasone.</sentence>
+<sentence id="S3">During treatment with <coref ref="C6" type="IDENT" id="C11">Hm</coref>, <coref ref="C5" min="cells" type="IDENT" id="C12">K562 cells</coref> constitutively expressed <coref id="C13">c-myb mRNA</coref>, and 50% of <coref ref="C13" type="PRON" id="C14">them</coref> began to synthesize <coref id="C15">hemoglobin (Hb)</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" min="expression" type="IDENT" id="C16">Expression of <coref ref="C10" type="IDENT" id="C17">antisense myb RNA</coref></coref> reduced the amount of <coref ref="C13" type="IDENT" id="C18">c-myb mRNA</coref>, and the percentage of <coref ref="C15" type="IDENT" id="C19">Hb-</coref>synthesizing cells was decreased to 20%.</sentence>
+<sentence id="S5">In the presence of <coref ref="C7" type="IDENT" id="C20">Epo</coref>, <coref ref="C18" type="IDENT" id="C21">c-myb mRNA</coref> declined and 20% of <coref ref="C12" min="cells" type="IDENT" id="C22">K562 cells</coref> synthesized <coref ref="C19" type="IDENT" id="C23">Hb</coref> regardless of <coref ref="C16" min="expression" type="IDENT" id="C24">antisense myb RNA expression</coref>.</sentence>
+<sentence id="S6">It is suggested that constitutive expression of <coref ref="C18" type="IDENT" id="C25">c-myb mRNA</coref> is necessary for <coref min="differentiation" id="C26">Hm-induced differentiation</coref>, and that a decrease in the amount of <coref ref="C25" type="IDENT" id="C27">c-myb mRNA</coref> induced by <coref ref="C24" min="expression" type="IDENT" id="C28">antisense myb RNA expression</coref> suppresses <coref ref="C26" min="differentiation" type="IDENT" id="C29">Hm-induced differentiation</coref>.</sentence>
+<sentence id="S7">The amount of <coref ref="C27" type="IDENT" id="C30">c-myb mRNA</coref> in <coref ref="C22" min="cells" type="IDENT" id="C31">K562 cells</coref> was reduced during <coref min="differentiation" id="C32">the differentiation induced by <coref ref="C20" type="IDENT" id="C33">Epo</coref></coref>.</sentence>
+<sentence id="S8">Expression of GATA-1 mRNA was almost constant during <coref ref="C29" min="differentiation" type="IDENT" id="C34">Hm-induced differentiation</coref>, but increased during Epo treatment.</sentence>
+<sentence id="S9">It is supposed that <coref id="C35">the mechanism</coref> of <coref ref="C34" min="differentiation" type="IDENT" id="C36">Hm-induced differentiation</coref> is distinguished from <coref ref="C35" type="PRON" id="C37">that</coref> of <coref ref="C32" min="differentiation" type="IDENT" id="C38">Epo-induced differentiation</coref> in <coref ref="C31" min="cells" type="IDENT" id="C39">K562 cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

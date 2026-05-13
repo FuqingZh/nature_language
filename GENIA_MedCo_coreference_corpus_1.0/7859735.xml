@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7859735">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7859735</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glucocorticoid-induced apoptosis of human leukemic cells is caused by the repressive function of <coref id="C1">the glucocorticoid receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Induction of <coref id="C3">apoptosis</coref> in lymphocytes</coref>, <coref ref="C2" type="RELAT" id="C4">which</coref> may account for the therapeutic effects of glucocorticoids in various diseases including leukemia, depends on <coref ref="C1" min="receptor" type="IDENT" id="C5">the glucocorticoid receptor</coref>.</sentence>
+<sentence id="S3">However, the events leading from <coref id="C6">the activated receptor</coref> to cell lysis are not understood.</sentence>
+<sentence id="S4">A prevailing hypothesis postulates induction of so-called 'lysis genes' by <coref ref="C6" min="receptor" type="IDENT" id="C7">the activated receptor</coref>.</sentence>
+<sentence id="S5">In this study, we show that an activation-deficient glucocorticoid receptor mutant is as effective as the wild-type receptor in repression of AP-1 activity, inhibition of interleukin-2 production, inhibition of c-myc expression and induction of apoptosis.</sentence>
+<sentence id="S6">Furthermore, we show that retinoic acid can also induce <coref ref="C3" type="IDENT" id="C8">apoptosis</coref> in these cells through <coref id="C9">the retinoic acid receptor</coref>, <coref ref="C9" type="RELAT" id="C10">whose</coref> <coref id="C11">repressive functions</coref> but not target site specificity, are similar to <coref ref="C11" type="PRON" id="C12">those</coref> of <coref ref="C5" min="receptor" type="IDENT" id="C13">the glucocorticoid receptor</coref>.</sentence>
+<sentence id="S7">Therefore, the primary effect of the receptor in glucocorticoid-mediated apoptosis correlates with transcriptional repression rather than activation and could be mediated by interference with other transcription factors required for cell survival.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

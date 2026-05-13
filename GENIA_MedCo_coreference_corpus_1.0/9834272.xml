@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9834272">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9834272</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Epithelial cell-initiated inflammation plays a crucial role in early tissue damage in amebic infection of <coref min="intestine" id="C1">human intestine</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND &amp; AIMS: Entamoeba histolytica infection of <coref ref="C1" type="IDENT" id="C2">the intestine</coref> can induce severe gut inflammation.</sentence>
+<sentence id="S3">The aims of this study were to assess the role of <coref min="response" id="C3">the host inflammatory response in the tissue damage observed with <coref id="C4">amebiasis</coref></coref> and the role of the intestinal epithelial cell in initiating <coref ref="C3" min="response" type="IDENT" id="C5">that response</coref>.</sentence>
+<sentence id="S4">METHODS: <coref min="infection" id="C6">E. histolytica infection</coref> was established in human intestinal xenografts in <coref min="mice" id="C7">severe combined immunodeficient (SCID-HU-INT) mice</coref>.</sentence>
+<sentence id="S5">Human intestinal epithelial cell inflammatory responses to <coref min="infection" id="C8">amebic infection</coref> were inhibited by the intraluminal administration of <coref min="oligonucleotide" id="C9">an antisense oligonucleotide</coref> to the human p65 subunit of <coref id="C10">nuclear factor kappaB</coref>, and the role of neutrophils in tissue damage observed with <coref ref="C4" type="IDENT" id="C11">amebiasis</coref> was studied by depleting <coref min="neutrophils" id="C12">neutrophils from <coref ref="C7" min="mice" type="IDENT" id="C13">SCID-HU-INT mice</coref></coref>.</sentence>
+<sentence id="S6">RESULTS: Administration of <coref ref="C9" min="oligonucleotide" type="IDENT" id="C14">the antisense oligonucleotide</coref> blocked the production of human interleukin 1beta and interleukin 8 by <coref min="cells" id="C15">intestinal epithelial cells</coref> and inhibited neutrophil influx into the E. histolytica-infected intestinal xenografts.</sentence>
+<sentence id="S7">Inhibition of the gut inflammatory response by <coref ref="C14" min="oligonucleotide" type="IDENT" id="C16">the antisense oligonucleotide</coref> or the depletion of <coref ref="C12" min="neutrophils" type="IDENT" id="C17">neutrophils from <coref ref="C13" min="mice" type="IDENT" id="C18">SCID-HU- INT mice</coref></coref> blocked the increase in intestinal permeability observed with <coref ref="C8" min="infection" type="IDENT" id="C19">amebic infection</coref>.</sentence>
+<sentence id="S8">CONCLUSIONS: <coref ref="C15" min="cells" type="IDENT" id="C20">Intestinal epithelial cells</coref> initiate an inflammatory response with resulting neutrophil-mediated tissue damage in response to <coref ref="C6" min="infection" type="IDENT" id="C21">E. histolytica infection;</coref> this inflammatory cascade can be blocked by inhibiting the transcription of genes regulated by <coref ref="C10" type="IDENT" id="C22">nuclear factor kappaB</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8725939">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8725939</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of gene expression at early stages of <coref id="C1">B-cell and T-cell differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of distinct sets of genes at different stages of <coref ref="C1" type="IDENT" id="C2">B-lymphocyte and T-lymphocyte differentiation</coref> is controlled at the level of transcription.</sentence>
+<sentence id="S3">A number of recent studies have described <coref min="INTERACTIONS" id="C3">interactions between transcription factors in <coref id="C4">lymphocytes</coref></coref> <coref ref="C3" type="RELAT" id="C5">that</coref> provide new insights into <coref min="MECHANISMS" id="C6">mechanisms regulating gene expression</coref>.</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C7">These mechanisms</coref> include the assembly of higher order nucleoprotein complexes and other protein-protein interactions that enhance the functional specificity of transcriptional regulators in <coref ref="C4" type="IDENT" id="C8">lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

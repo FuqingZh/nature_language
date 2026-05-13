@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9707565">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9707565</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Acetylation and modulation of erythroid Kruppel-like factor (EKLF) activity by interaction with <coref id="C1">histone acetyltransferases</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Erythroid Kruppel-like factor (EKLF)</coref> is <coref min="activator" id="C3">a red cell-specific transcriptional activator</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> is crucial for consolidating the switch to high levels of adult beta-globin expression during erythroid ontogeny.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C5">EKLF</coref> is required for integrity of <coref min="structure" id="C6">the chromatin structure</coref> at the beta-like globin locus, and <coref ref="C5" type="PRON" id="C7">it</coref> interacts with a positive-acting factor in vivo.</sentence>
+<sentence id="S4">We find that <coref ref="C5" type="IDENT" id="C8">EKLF</coref> is an acetylated transcription factor, and that <coref ref="C8" type="PRON" id="C9">it</coref> interacts in vivo with <coref ref="C1" type="IDENT" id="C10"><coref id="C11">CBP</coref>, <coref id="C12">p300</coref>, and <coref id="C13">P/CAF</coref></coref>.</sentence>
+<sentence id="S5">However, <coref min="interactions" id="C14"><coref ref="C8" type="PRON" id="C15">its</coref> interactions with <coref ref="C10" min="histone acetyltransferases" type="IDENT" id="C16">these histone acetyltransferases</coref></coref> are not equivalent, as <coref id="C17"><coref ref="C11" type="IDENT" id="C18">CBP</coref> and <coref ref="C12" type="IDENT" id="C19">p300</coref></coref>, but not <coref ref="C13" type="IDENT" id="C20">P/CAF</coref>, utilize <coref ref="C8" type="IDENT" id="C21">EKLF</coref> as a substrate for in vitro acetylation within <coref ref="C21" type="PRON" id="C22">its</coref> trans-activation region.</sentence>
+<sentence id="S6">The functional effects of <coref ref="C14" min="interactions" type="IDENT" id="C23">these interactions</coref> are that <coref ref="C17" type="IDENT" id="C24"><coref ref="C18" type="IDENT" id="C25">CBP</coref> and <coref ref="C19" type="IDENT" id="C26">p300</coref></coref>, but not <coref ref="C20" type="IDENT" id="C27">P/CAF</coref>, enhance EKLF's transcriptional activation of the beta-globin promoter in erythroid cells.</sentence>
+<sentence id="S7">These results establish <coref ref="C21" type="IDENT" id="C28">EKLF</coref> as <coref min="transcription factor" id="C29">a tissue-specific transcription factor</coref> <coref ref="C29" type="RELAT" id="C30">that</coref> undergoes post-translational acetylation and suggest <coref id="C31">a mechanism</coref> by <coref ref="C31" type="RELAT" id="C32">which</coref> <coref ref="C28" type="IDENT" id="C33">EKLF</coref> is able to alter <coref ref="C6" min="structure" type="IDENT" id="C34">chromatin structure</coref> and induce beta-globin expression within the beta-like globin cluster.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

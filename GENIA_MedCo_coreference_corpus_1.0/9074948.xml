@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9074948">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9074948</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Suppression by <coref id="C1">azelastine hydrochloride</coref> of <coref min="activation" id="C2">NF-kappa B activation</coref> involved in <coref min="generation" id="C3">generation of cytokines and nitric oxide</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The influence of <coref ref="C1" type="IDENT" id="C4">the anti-allergy agent azelastine hydrochloride (Azeptin)</coref> on <coref ref="C2" min="activation" type="IDENT" id="C5">NF-kappa B activation</coref> associated with <coref ref="C3" min="generation" type="IDENT" id="C6">the generation of cytokines and nitric oxide (NO)</coref> was investigated in various kinds of human and mouse cells.</sentence>
+<sentence id="S3">Azeptin dose-dependently suppressed both DNA and protein synthesis in <coref id="C7">human gingival fibroblasts (HF)</coref> and also suppressed blastogenesis of <coref id="C8">human peripheral blood lymphocytes (PBL)</coref>.</sentence>
+<sentence id="S4">Generation of tumor necrosis factor-alpha, interleukin 1-beta, granulocyte-macrophage colony-stimulating factor and interleukin-6 from 10(-5) M Azeptin-treated PBL and <coref id="C9">human monocytes (HM)</coref> was decreased to approximately 1/3 to 2/3 of the control levels.</sentence>
+<sentence id="S5">In parallel with the decreased cytokine generation, each cytokine mRNA was less expressed in the presence of <coref min="azeptin" id="C10">10(-5) M Azeptin</coref>.</sentence>
+<sentence id="S6">In addition, both inducible nitric oxide synthase-mRNA level and NO generation in mouse peritoneal macrophages were suppressed by <coref ref="C10" min="azeptin" type="IDENT" id="C11">10(-5) M Azeptin</coref>.</sentence>
+<sentence id="S7">Being compatible with those results, <coref ref="C11" type="IDENT" id="C12">Azeptin (10(-5) M)</coref> suppressed <coref ref="C5" min="activation" type="IDENT" id="C13">activation of NF-kappa B</coref> in <coref ref="C8" type="IDENT" id="C14">PBL</coref>, <coref ref="C9" type="IDENT" id="C15">HM</coref> and <coref ref="C7" type="IDENT" id="C16">HF</coref>.</sentence>
+<sentence id="S8">These results appear to indicate that suppression of <coref ref="C6" min="generation" type="IDENT" id="C17">cytokine and NO generation</coref> by <coref ref="C4" type="IDENT" id="C18">Azeptin</coref> results at least partially from the inhibition of <coref ref="C13" min="activation" type="IDENT" id="C19">NF-kappa B activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

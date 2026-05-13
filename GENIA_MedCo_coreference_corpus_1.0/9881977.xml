@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9881977">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9881977</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Direct suppression of Stat1 function during adenoviral infection.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The action of adenoviral E1A oncoprotein on host immune-response genes has been attributed to interaction with p300/CBP-type transcriptional coactivators in competition with endogenous transcription factors such as signal transducer and activator of transcription (STAT) proteins.</sentence>
+<sentence id="S3">However, we show that <coref min="forms" id="C1">mutant forms of E1A</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> no longer bind p300/CBP can still interact directly with <coref id="C3">Stat1</coref> (via E1A N-terminal and Stat1 C-terminal residues) and block IFNgamma-driven, Stat1-dependent gene activation and consequent function during early-phase infection in the natural host cell.</sentence>
+<sentence id="S4">The results provide a distinct and more specific mechanism for E1A-mediated immune suppression and an alternative model of <coref min="formation" id="C4">IFNgamma-driven enhanceosome formation</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> may allow for other adaptors (in addition to p300/CBP) to link <coref ref="C3" type="IDENT" id="C6">Stat1</coref> to the basal transcription complex.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

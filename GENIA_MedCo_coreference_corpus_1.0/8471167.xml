@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8471167">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8471167</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immobilization and recovery of fusion proteins and <coref id="C1">B-lymphocyte cells</coref> using magnetic separation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A new approach to facilitate immobilization and affinity purification of recombinant proteins and <coref ref="C1" type="OTHER" id="C2">selected human B lymphocytes</coref> has been developed.</sentence>
+<sentence id="S3">Using magnetic beads with attached <coref id="C3">DNA</coref> containing the Escherichia coli lac operator, <coref min="proteins" id="C4">fusion proteins</coref> comprising the <coref ref="C3" type="IDENT" id="C5">DNA-</coref>binding lac repressor could be affinity-purified and recovered by gentle elution conditions, such as with a lactose analogue or by enzymatic means using either deoxyribonuclease (DNase) or restriction endonucleases.</sentence>
+<sentence id="S4">The results show for the first time that a <coref ref="C5" type="IDENT" id="C6">DNA-</coref>binding protein can be used for affinity purification of <coref ref="C4" min="proteins" type="IDENT" id="C7">fusion proteins</coref> as exemplified by the specific and gentle recovery of beta-galactosidase and alkaline phosphatase from bacterial lysates using immunomagnetic separation.</sentence>
+<sentence id="S5">The approach was further extended to cell separation by the efficient recovery and elution of human CD37 B lymphocytes from peripheral blood.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

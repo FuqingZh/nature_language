@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8754855">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8754855</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Precise alignment of sites required for mu enhancer activation in B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The lymphocyte-specific immunoglobulin mu heavy-chain gene intronic enhancer is regulated by multiple nuclear factors.</sentence>
+<sentence id="S3">The previously defined minimal enhancer containing <coref id="C1">the muA</coref>, <coref id="C7">muE3</coref>, and <coref id="C2">muB</coref> sites is transactivated by a combination of the ETS-domain proteins <coref id="C10">PU.1</coref> and <coref id="C11">Ets-1</coref> in nonlymphoid cells.</sentence>
+<sentence id="S4">The core GGAAs of <coref ref="C1" type="IDENT" id="C3"><coref min="sites" id="C5">the muA</coref> and <coref ref="C2" type="IDENT" id="C4">muB</coref> sites</coref> are separated by 30 nucleotides, suggesting that ETS proteins bind to <coref ref="C5" type="IDENT" id="C6">these sites</coref> from these same side of the DNA helix.</sentence>
+<sentence id="S5">We tested the necessity for appropriate spatial alignment of these elements by using mutated enhancers with altered spacings.</sentence>
+<sentence id="S6">A 4- or 10-bp insertion between <coref ref="C7" type="IDENT" id="C8">muE3</coref> and <coref ref="C4" type="IDENT" id="C9">muB</coref> inactivated the mu enhancer in S194 plasma cells but did not affect in vitro binding of <coref ref="C11" type="IDENT" id="C12">Ets-1</coref>, <coref ref="C10" type="IDENT" id="C13">PU.1</coref>, or <coref id="C14">the muE3-binding protein TFE3</coref>, alone or in pairwise combinations.</sentence>
+<sentence id="S7">Circular permutation and phasing analyses demonstrated that PU.1 binding but not <coref ref="C14" type="IDENT" id="C15">TFE3</coref> or <coref ref="C12" type="IDENT" id="C16">Ets-1</coref> bends mu enhancer DNA toward the major groove.</sentence>
+<sentence id="S8">We propose that the requirement for precise spacing of the muA and muB elements is due in part to a directed DNA bend induced by <coref ref="C13" type="IDENT" id="C17">PU.1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

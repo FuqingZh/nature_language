@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8641467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8641467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">intracellular Ca2+</coref> in <coref min="activation" id="C2">oxidant-induced NF-kappa B activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In <coref id="C3">human Jurkat T cells</coref> and <coref ref="C3" type="PRON" id="C4">its</coref> subclone Wurzburg cells oxidant challenge elevated <coref id="C5">[Ca2+]i</coref> by mobilizing <coref ref="C1" type="IDENT" id="C6">Ca2+</coref> from intracellular stores.</sentence>
+<sentence id="S3">In <coref id="C7">Jurkat cells</coref> this effect was rapid and transient, but in <coref id="C8">Wurzburg cells</coref> the response was slow and sustained.</sentence>
+<sentence id="S4"><coref min="activation" id="C9">H2O2-induced NF-kappaB activation</coref> in <coref ref="C8" type="IDENT" id="C10">Wurzburg cells</coref> was not influenced by the presence of extracellular EGTA but was totally inhibited in <coref id="C11">cells</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> were loaded with esterified EGTA.</sentence>
+<sentence id="S5">In <coref ref="C7" type="IDENT" id="C13">Jurkat cells</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> are not sensitive to <coref ref="C9" min="activation" type="IDENT" id="C15">H2O2-induced NF-kappaB activation</coref>, H2O2 potentiated NF-kappaB activation in the presence of sustained high [Ca2+]i following thapsigargin treatment.</sentence>
+<sentence id="S6">NF-kappaB regulatory effect of <coref id="C16">alpha-lipoate and N-acetylcysteine</coref> appeared to be, at least in part, due to <coref ref="C16" type="PRON" id="C17">their</coref> ability to stabilize elevation of <coref ref="C5" type="IDENT" id="C18">[Ca2+]i</coref> following oxidant challenge.</sentence>
+<sentence id="S7">Results of this study indicate that a sustained elevated [Ca2+]i is a significant factor in <coref ref="C2" min="activation" type="IDENT" id="C19">oxidant-induced NF-kappaB activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8121237">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8121237</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="exposure" id="C1">Direct exposure to <coref type="IDENT" id="C2">2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD)</coref></coref> increases infectivity of <coref type="IDENT" id="C3">human erythrocytes</coref> to a malarial parasite.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Direct exposure to 10 nM <coref ref="C2" type="IDENT" id="C5">2,3,7,8-TCDD</coref></coref> caused a 75% increase and a 2-fold increase in the infectivity of isolated human erythrocytes to P. falciparum after 48 hours when the parasites were in an unsynchronized or synchronized state of growth, respectively.</sentence>
+<sentence id="S3">Treatment of <coref ref="C3" type="IDENT" id="C6">human erythrocytes</coref> with 10 microM <coref id="C7">sodium orthovanadate (NaOV)</coref>, <coref ref="C7" min="inhibitor" type="APPOS" id="C8">an inhibitor of plasma membrane Ca-ATPase and phosphotyrosine phosphatase</coref>, decreased <coref id="C9">parasitemia</coref> by 30%.</sentence>
+<sentence id="S4">Co-treatment of RBCs with <coref ref="C2" type="IDENT" id="C10">TCDD</coref> and <coref ref="C7" type="IDENT" id="C11">NaOV</coref> completely blocked the <coref ref="C10" type="IDENT" id="C12">TCDD-</coref>induced increase in <coref ref="C9" type="IDENT" id="C13">parasitemia</coref>.</sentence>
+<sentence id="S5">Because <coref ref="C6" type="IDENT" id="C14">erythrocytes</coref> are anucleated, these results are discussed as evidence for biochemical changes by <coref ref="C12" type="IDENT" id="C15">TCDD</coref> without requiring the activation of gene products.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

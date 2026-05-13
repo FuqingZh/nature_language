@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9356353">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9356353</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="alpha" id="C1">TNFalpha</coref> cooperates with the protein kinase A pathway to synergistically increase HIV-1 LTR transcription via downstream TRE-like cAMP response elements.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="elements" id="C2">Activating protein-1 (AP-1) binding TPA responsive elements (TRE)</coref> are located downstream of the transcription initiation site in the U5 region of the HIV-1 long terminal repeat (LTR).</sentence>
+<sentence id="S3"><coref ref="C2" min="elements" type="IDENT" id="C3">These downstream sequence elements</coref>, termed <coref ref="C3" type="IDENT" id="C4">DSE</coref>, can bind both AP-1 and CREB/ATF transcription factors.</sentence>
+<sentence id="S4">Recently, we demonstrated that <coref type="IDENT" id="C5">the DSE</coref> are also cAMP-responsive elements (CRE), since <coref ref="C5" type="PRON" id="C6">they</coref> mediated activation signals elicited by <coref id="C7">cholera toxin (Ctx)</coref>, <coref ref="C7" min="activator" type="APPOS" id="C8">a potent activator of the cAMP-dependent protein kinase A (PKA) signal transduction pathway</coref>.</sentence>
+<sentence id="S5">In the present study, we demonstrate that <coref id="C9">the HIV-1 DSE</coref> can mediate the transcriptional synergy elicited by the combination of <coref id="C10"><coref ref="C7" type="IDENT" id="C11">Ctx</coref> and <coref ref="C1" min="alpha" type="IDENT" id="C12">TNFalpha</coref></coref>.</sentence>
+<sentence id="S6"><coref type="IDENT" id="C13">Ctx</coref> combined with <coref ref="C12" min="alpha" type="IDENT" id="C14">TNFalpha</coref> or <coref min="beta" id="C15">IL-1beta</coref> to produce a synergistic increase in p24 antigen production in <coref min="cells" id="C16">U1 promonocytic cells</coref>.</sentence>
+<sentence id="S7">Transfection studies of LTR reporter constructs indicated that mutation of the DSE sites abrogated the LTR-mediated synergy induced by <coref ref="C10" type="IDENT" id="C17"><coref ref="C13" type="IDENT" id="C18">Ctx</coref> and <coref ref="C14" min="alpha" type="IDENT" id="C19">TNFalpha</coref></coref>, whereas the synergy induced by <coref ref="C18" type="IDENT" id="C20">Ctx</coref> and <coref ref="C15" min="beta" type="IDENT" id="C21">IL-1beta</coref> was unaffected, suggesting <coref id="C22"><coref ref="C19" min="alpha" type="IDENT" id="C23">TNFalpha</coref> and <coref ref="C21" min="beta" type="IDENT" id="C24">IL-1beta</coref></coref> cooperate differently with the cAMP/PKA activation pathway to induce HIV-1 expression in <coref ref="C16" min="cells" type="IDENT" id="C25">U1 cells</coref>.</sentence>
+<sentence id="S8">Because <coref ref="C5" type="IDENT" id="C26">the DSE</coref> are also <coref min="sites" id="C27">TRE sites</coref>, we assessed the effect of the agonist combinations on AP-1-dependent transcription.</sentence>
+<sentence id="S9"><coref ref="C22" type="IDENT" id="C28"><coref ref="C23" min="alpha" type="IDENT" id="C29">TNFalpha</coref> as well as <coref ref="C24" min="beta" type="IDENT" id="C30">IL-1beta</coref></coref> cooperated with <coref ref="C20" type="IDENT" id="C31">Ctx</coref> to produce a synergistic activation of AP-1-mediated transcription.</sentence>
+<sentence id="S10">These data indicate that the TRE-like cAMP-responsive DSE sites within the 5'-untranslated leader can mediate the transcriptional cooperativity between <coref ref="C29" min="alpha" type="IDENT" id="C32">TNFalpha</coref> and the cAMP/PKA pathway.</sentence>
+<sentence id="S11">Since <coref ref="C26" type="IDENT" id="C33">the DSE</coref> and <coref ref="C27" min="sites" type="IDENT" id="C34">TRE sites</coref> cannot bind CREB/ATF homodimers, we propose <coref id="C35">a mechanism</coref> in <coref ref="C35" type="RELAT" id="C36">which</coref> <coref ref="C9" type="IDENT" id="C37">the HIV-1 DSE</coref> bind heterodimers composed of both AP-1 and CREB/ATF proteins.</sentence>
+<sentence id="S12">Copyright 1997 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

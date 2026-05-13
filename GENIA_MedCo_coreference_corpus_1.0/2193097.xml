@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2193097">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2193097</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Lipopolysaccharide</coref> is a potent monocyte/macrophage-specific stimulator of human immunodeficiency virus type 1 expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Lipopolysaccharide (LPS)</coref> potently stimulates human immunodeficiency virus type 1-long terminal repeat (HIV-1-LTR) CAT constructs transfected into monocyte/macrophage-like cell lines but not a T cell line.</sentence>
+<sentence id="S3">This effect appears to be mediated through the induction of <coref id="C3">nuclear factor kappa B (NF-kappa B)</coref>.</sentence>
+<sentence id="S4">Electrophoretic mobility shift assays demonstrate that <coref ref="C2" type="IDENT" id="C4">LPS</coref> induces a DNA binding activity indistinguishable from <coref ref="C3" type="IDENT" id="C5">NF-kappa B</coref> in U937 and THP-1 cells.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C6">LPS</coref> is also shown to dramatically increase <coref id="C7">HIV-1 production</coref> from <coref id="C8">a chronically infected monocyte/macrophage-like cloned cell line</coref>, <coref ref="C8" type="APPOS" id="C9">U1</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> produces very low levels of HIV-1 at baseline.</sentence>
+<sentence id="S6"><coref id="C11">The stimulation of viral production</coref> from <coref ref="C8" min="cell line" type="IDENT" id="C12">this cell line</coref> occurs only if <coref ref="C12" type="IDENT" id="C13">these cells</coref> are treated with granulocyte/macrophage colony-stimulating factor (GM-CSF) before treatment with <coref ref="C6" type="IDENT" id="C14">LPS</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" min="stimulation" type="IDENT" id="C15">This stimulation of <coref ref="C7" type="IDENT" id="C16">HIV-1 production</coref></coref> is correlated with an increase in the level of HIV-1 RNA and and activation of <coref ref="C5" type="IDENT" id="C17">NF-kappa B</coref>.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C18">LPS</coref> is not able to induce <coref ref="C16" type="IDENT" id="C19">HIV-1 production</coref> in a cloned T cell line.</sentence>
+<sentence id="S9">The effect of <coref ref="C18" type="IDENT" id="C20">LPS</coref> on HIV-1 replication occurs at picogram per milliliter concentrations and may be clinically significant in understanding the variability of the natural history of HIV-1 infection.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

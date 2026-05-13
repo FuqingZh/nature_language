@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1712226">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1712226</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref min="expression" id="C1">jun and fos gene expression</coref> in human monocytes by <coref min="factor" id="C2">the macrophage colony-stimulating factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="factor" type="IDENT" id="C3">The macrophage colony-stimulating factor (M-CSF)</coref> is required for the growth and differentiation of mononuclear phagocytes.</sentence>
+<sentence id="S3">However, the signaling events responsible for these effects remain unclear.</sentence>
+<sentence id="S4">The present studies have examined the effects of <coref ref="C3" type="IDENT" id="C4">M-CSF</coref> on potential signaling pathways involving expression of <coref ref="C1" min="genes" type="OTHER" id="C5">the jun and fos early response genes</coref>.</sentence>
+<sentence id="S5">Low levels of <coref min="transcripts" id="C6">c-jun transcripts</coref> were detectable in resting human peripheral blood monocytes.</sentence>
+<sentence id="S6">Treatment of <coref ref="C6" type="IDENT" id="C7">these cells</coref> with 10(3) units/ml <coref ref="C4" type="OTHER" id="C8">human recombinant M-CSF</coref> was associated with rapid and transient increases in <coref ref="C6" type="OTHER" id="C9">c-jun mRNA levels</coref>.</sentence>
+<sentence id="S7">Nuclear run-on assays and mRNA stability studies demonstrated that <coref ref="C4" type="IDENT" id="C10">M-CSF</coref> regulates <coref ref="C6" min="expression" type="OTHER" id="C11">c-jun expression</coref> by both an increase in transcription rate and a prolongation in the half-life of <coref ref="C6" min="transcripts" type="IDENT" id="C12">c-jun transcripts</coref>.</sentence>
+<sentence id="S8"><coref min="treatment" id="C13"><coref ref="C10" type="IDENT" id="C14">M-CSF</coref> treatment</coref> was also associated with a rapid induction of <coref id="C15">the jun-B gene</coref>, although expression of <coref ref="C15" type="IDENT" id="C16">this gene</coref> was prolonged compared to that of <coref ref="C12" type="OTHER" id="C17">c-jun</coref>.</sentence>
+<sentence id="S9">We further demonstrate that <coref ref="C14" type="IDENT" id="C18">M-CSF</coref> increases c-fos mRNA levels in human monocytes through control at both the transcriptional and posttranscriptional levels.</sentence>
+<sentence id="S10"><coref min="induction" id="C19">Maximal induction</coref> of <coref id="C20">the c-fos gene</coref> was followed by <coref ref="C19" type="PRON" id="C21">that</coref> for <coref id="C22">the fos-B gene</coref>.</sentence>
+<sentence id="S11">Moreover, <coref ref="C24" min="expression" type="APPOS" id="C23">M-CSF-induced expression of the fos-related gene</coref>, <coref id="C24">fra-1</coref>, was delayed compared to <coref ref="C23" type="PRON" id="C25">that</coref> for both <coref ref="C20" type="IDENT" id="C26">c-fos</coref> and <coref ref="C22" type="IDENT" id="C27">fos-B</coref>.</sentence>
+<sentence id="S12">Taken together, the results indicate that <coref ref="C13" min="treatment" type="IDENT" id="C28"><coref ref="C18" type="IDENT" id="C29">M-CSF</coref> treatment</coref> is associated with differential activation of multiple members of the <coref min="family" id="C30">jun/fos family</coref> and that expression of <coref ref="C30" type="IDENT" id="C31">these genes</coref> could contribute to <coref min="mechanisms" id="C32">nuclear signaling mechanisms</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> regulate a specific program of monocyte differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

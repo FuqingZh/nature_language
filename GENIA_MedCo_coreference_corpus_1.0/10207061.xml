@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10207061">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10207061</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Retinoid X receptor (RXR) agonist-induced activation of <coref min="heterodimers" id="C1">dominant-negative RXR-retinoic acid receptor alpha403 heterodimers</coref> is developmentally regulated during myeloid differentiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The multiple biologic activities of <coref min="acid" id="C2">retinoic acid (RA)</coref> are mediated through <coref min="receptors" id="C3">RAR and retinoid X receptor (RXR) nuclear receptors</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> interact with specific DNA target sequences as <coref min="heterodimers" id="C5">heterodimers (RXR-RAR)</coref> or <coref min="homodimers" id="C6">homodimers (RXR-RXR)</coref>.</sentence>
+<sentence id="S3">RA receptor activation appears critical to regulating important aspects of hematopoiesis, since transducing a COOH-terminally truncated RARalpha exhibiting dominant-negative activity (RARalpha403) into normal mouse bone marrow generates hematopoietic growth factor-dependent cell lines frozen at the multipotent progenitor (EML) or committed promyelocyte (MPRO) stages.</sentence>
+<sentence id="S4">Nevertheless, relatively high, pharmacological concentrations of <coref ref="C2" type="IDENT" id="C7">RA</coref> (1 to 10 &amp;mgr;M) overcome these differentiation blocks and induce <coref min="differentiation" id="C8">terminal granulocytic differentiation of the MPRO promyelocytes</coref> while potentiating interleukin-3 (IL-3)-induced commitment of <coref min="cells" id="C9">EML cells</coref> to the granulocyte/monocyte lineage.</sentence>
+<sentence id="S5">In the present study, we utilized RXR- and RAR-specific agonists and antagonists to determine how <coref ref="C7" type="IDENT" id="C10">RA</coref> overcomes the dominant-negative activity of the truncated RARalpha in these different myeloid developmental stages.</sentence>
+<sentence id="S6">Unexpectedly, we observed that an RXR-specific, rather than an RAR-specific, agonist induces <coref ref="C8" min="differentiation" type="IDENT" id="C11">terminal granulocytic differentiation of MPRO promyelocytes</coref>, and <coref ref="C11" min="differentiation" type="IDENT" id="C12">this differentiation</coref> is associated with activation of DNA response elements corresponding to <coref ref="C5" min="heterodimers" type="IDENT" id="C13">RAR-RXR heterodimers</coref> rather than <coref ref="C6" min="homodimers" type="IDENT" id="C14">RXR-RXR homodimers</coref>.</sentence>
+<sentence id="S7">This RXR agonist activity is blocked by RAR-specific antagonists, suggesting extensive cross-talk between the partners of <coref ref="C1" min="heterodimer" type="IDENT" id="C15">the RXR -RARalpha403 heterodimer</coref>.</sentence>
+<sentence id="S8">In contrast, in the more immature, multipotent EML cells we observed that this RXR-specific agonist is inactive either in potentiating IL-3-mediated commitment of <coref ref="C9" min="cells" type="IDENT" id="C16">EML cells</coref> to the granulocyte lineage or in transactivating RAR-RXR response elements.</sentence>
+<sentence id="S9">RA- triggered GALdbd-RARalpha hybrid activity in <coref ref="C16" min="cells" type="IDENT" id="C17">these cells</coref> indicates that the multipotent EML cells harbor substantial nuclear hormone receptor coactivator activity.</sentence>
+<sentence id="S10">However, the histone deacetylase (HDAC) inhibitor trichostatin A readily activates an RXR-RAR reporter construct in the multipotent EML cells but not in the committed MPRO promyelocytes, indicating that differences in HDAC-containing repressor complexes in these two closely related but distinct hematopoietic lineages might account for <coref min="activation" id="C18">the differential activation of <coref ref="C15" min="heterodimers" type="IDENT" id="C19">the RXR-RARalpha403 heterodimers</coref></coref> <coref ref="C18" type="RELAT" id="C20">that</coref> we observed at these different stages of myeloid development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

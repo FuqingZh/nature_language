@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8816467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8816467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C53">Induction of <coref id="C1">bcl-2 expression</coref></coref> by phosphorylated CREB proteins during B-cell activation and rescue from <coref id="C42">apoptosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Engagement of surface immunoglobulin on <coref min="b cells" id="C40">mature B cells</coref> leads to rescue from <coref ref="C42" type="IDENT" id="C51">apoptosis</coref> and to proliferation.</sentence>
+<sentence id="S3">Levels of bcl-2 mRNA and protein increase with cross-linking of surface immunoglobulin.</sentence>
+<sentence id="S4">We have located <coref min="region" id="C5">the major positive regulatory region for control of <coref ref="C1" type="IDENT" id="C2">bcl-2 expression</coref> in B cells in the 5'-flanking region</coref>.</sentence>
+<sentence id="S5"><coref ref="C5" min="region" type="IDENT" id="C6">The positive region</coref> can be divided into <coref ref="C6" min="region" type="IDENT" id="C7">an upstream and <coref min="region" id="C3">a downstream regulatory region</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C3" min="region" type="IDENT" id="C4">The downstream regulatory region</coref> contains a cyclic AMP-responsive element (CRE).</sentence>
+<sentence id="S7">We show by antibody supershift experiments and UV cross-linking followed by denaturing polyacrylamide gel electrophoresis that both <coref id="C8">CREB</coref> and ATF family members bind to <coref ref="C4" type="IDENT" id="C9">this region</coref> in vitro.</sentence>
+<sentence id="S8">Mutations of <coref min="site" id="C12">the CRE site</coref> <coref ref="C12" type="RELAT" id="C11">that</coref> result in loss of CREB binding also lead to loss of functional activity of <coref id="C13">the bcl-2 promoter</coref> in transient-transfection assays.</sentence>
+<sentence id="S9">The presence of <coref min="site" id="C18">an active CRE site in <coref ref="C13" type="IDENT" id="C14">the bcl-2 promoter</coref></coref> implies that the regulation of <coref ref="C2" type="IDENT" id="C15">bcl-2 expression</coref> is linked to a signal transduction pathway in B cells.</sentence>
+<sentence id="S10">Treatment of the mature B-cell line BAL-17 with either anti-immunoglobulin M or phorbol 12-myristate 13-acetate leads to an increase in <coref ref="C15" type="IDENT" id="C16">bcl-2 expression</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> is mediated by <coref ref="C18" min="site" type="IDENT" id="C19">the CRE site</coref>.</sentence>
+<sentence id="S11">Treatment of <coref min="cell line" id="C20">the more immature B-cell line</coref>, <coref ref="C20" type="APPOS" id="C21">Ramos</coref>, with phorbol esters rescues <coref ref="C20" type="IDENT" id="C22">the cells</coref> from calcium-dependent apoptosis.</sentence>
+<sentence id="S12"><coref ref="C16" type="IDENT" id="C23">bcl-2 expression</coref> is increased following phorbol ester treatment, and the increased expression is dependent on <coref ref="C19" min="site" type="IDENT" id="C24">the CRE site</coref>.</sentence>
+<sentence id="S13">These stimuli result in <coref min="phosphorylation" id="C29">phosphorylation of <coref ref="C8" type="IDENT" id="C25">CREB</coref></coref> at serine 133.</sentence>
+<sentence id="S14"><coref ref="C29" min="phosphorylation" id="C27">The phosphorylation of <coref ref="C25" type="IDENT" id="C26">CREB</coref></coref> <coref ref="C26" type="RELAT" id="C28">that</coref> results in activation is mediated by <coref id="C50">protein kinase C</coref> rather than by protein kinase A.</sentence>
+<sentence id="S15">Although <coref ref="C24" min="site" type="IDENT" id="C30">the CRE site</coref> is necessary, optimal induction of <coref ref="C23" type="IDENT" id="C31">bcl-2 expression</coref> requires participation of <coref min="element" id="C35">the upstream regulatory element</coref>, suggesting that <coref ref="C27" min="phosphorylation" type="IDENT" id="C32">phosphorylation of <coref ref="C26" type="IDENT" id="C34">CREB</coref></coref> alters <coref ref="C34" type="PRON" id="C33">its</coref> interaction with <coref ref="C35" min="element" type="IDENT" id="C36">the upstream regulatory element</coref>.</sentence>
+<sentence id="S16"><coref ref="C30" min="site" type="IDENT" id="C37">The CRE site</coref> in <coref ref="C14" type="IDENT" id="C38">the bcl-2 promoter</coref> appears to play a major role in <coref ref="C53" min="induction" type="IDENT" id="C52">the induction of <coref ref="C31" type="IDENT" id="C39">bcl-2 expression</coref></coref> during the activation of <coref ref="C40" min="b cells" type="IDENT" id="C41">mature B cells</coref> and during the rescue of immature B cells from <coref ref="C51" type="IDENT" id="C43">apoptosis</coref>.</sentence>
+<sentence id="S17">It is possible that <coref ref="C37" min="site" type="IDENT" id="C44">the CRE site</coref> is responsible for <coref ref="C52" min="induction" type="IDENT" id="C54">induction of <coref ref="C39" type="IDENT" id="C45">bcl-2 expression</coref></coref> in <coref min="types" id="C46">other cell types</coref>, particularly <coref ref="C46" type="PRON" id="C47">those</coref> in <coref ref="C47" type="RELAT" id="C48">which</coref> <coref ref="C50" type="IDENT" id="C49">protein kinase C</coref> is involved.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

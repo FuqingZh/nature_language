@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8557032">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8557032</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">NF-M (chicken C/EBP beta)</coref> induces eosinophilic differentiation and <coref id="C2">apoptosis</coref> in a hematopoietic progenitor cell line.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">CAAT/enhancer binding proteins (C/EBPs) are transcriptional activators implicated in the differentiation processes of various cell lineages.</sentence>
+<sentence id="S3">We have shown earlier that <coref ref="C1" type="IDENT" id="C3">NF-M</coref>, <coref ref="C3" min="homolog" type="APPOS" id="C4">the chicken homolog of C/EBP beta</coref>, is specifically expressed in myelomonocytic and eosinophilic cells of the hematopoietic system.</sentence>
+<sentence id="S4">To investigate the role of <coref ref="C3" type="IDENT" id="C5">NF-M</coref> in hematopoietic cell lineage commitment, we constructed <coref min="form" id="C6">a conditional form of <coref ref="C5" type="IDENT" id="C7">the protein</coref></coref> by fusing <coref ref="C7" type="PRON" id="C8">it</coref> to the hormone binding domain of the human estrogen receptor.</sentence>
+<sentence id="S5"><coref ref="C6" min="construct" type="IDENT" id="C9">This construct</coref> was stably expressed in a multipotent progenitor cell line transformed by the Myb-Ets oncoprotein.</sentence>
+<sentence id="S6">We report here that both NF-M-dependent promoter constructs and resident genes could be activated by addition of beta-estradiol to the NF-M-estrogen receptor expressing progenitors.</sentence>
+<sentence id="S7">At the same time, we observed a down-regulation of progenitor-specific surface markers and the up-regulation of differentiation markers restricted to the eosinophil and myeloid lineages.</sentence>
+<sentence id="S8">In addition to the onset of differentiation, cell death was induced with typical apoptotic features.</sentence>
+<sentence id="S9">Our results suggest that <coref ref="C5" type="IDENT" id="C10">NF-M</coref> plays an important role in commitment along the eosinophil lineage and in the induction of <coref ref="C2" type="IDENT" id="C11">apoptosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

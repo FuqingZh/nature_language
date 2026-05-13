@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10432288">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10432288</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Bcl-2-</coref>mediated drug resistance: inhibition of <coref id="C44">apoptosis</coref> by blocking <coref id="C2">nuclear factor of activated T lymphocytes (NFAT)-</coref>induced Fas ligand transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Bcl-2</coref> inhibits apoptosis induced by <coref min="stimuli" id="C6">a variety of stimuli</coref>, including <coref ref="C6" min="drugs" type="PART-WHOLE" id="C7">chemotherapy drugs</coref> and <coref ref="C6" type="PART-WHOLE" id="C8">glucocorticoids</coref>.</sentence>
+<sentence id="S3">It is generally accepted that <coref ref="C3" type="IDENT" id="C9">Bcl-2</coref> exerts <coref ref="C9" type="PRON" id="C10"><coref min="effects" id="C11">its</coref> antiapoptotic effects</coref> mainly by dimerizing with proapoptotic members of the Bcl-2 family such as Bax and Bad.</sentence>
+<sentence id="S4">However, the mechanism of <coref ref="C11" min="effects" type="IDENT" id="C12">the antiapoptotic effects</coref> is unclear.</sentence>
+<sentence id="S5"><coref id="C15">Paclitaxel</coref> and <coref min="drugs" id="C13">other drugs</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> disturb microtubule dynamics kill cells in a <coref id="C33">Fas/Fas ligand (FasL)-</coref>dependent manner; antibody to FasL inhibits <coref ref="C15" type="IDENT" id="C16"><coref min="apoptosis" id="C18">paclitaxel-</coref>induced apoptosis</coref>.</sentence>
+<sentence id="S6">We have found that Bcl-2 overexpression leads to the prevention of chemotherapy (paclitaxel)-induced expression of <coref ref="C33" type="IDENT" id="C41">FasL</coref> and blocks <coref ref="C16" type="IDENT" id="C17"><coref ref="C18" min="apoptosis" type="IDENT" id="C19">paclitaxel-</coref>induced apoptosis</coref>.</sentence>
+<sentence id="S7">The mechanism of this effect is that <coref ref="C9" type="IDENT" id="C20">Bcl-2</coref> prevents <coref min="translocation" id="C28">the nuclear translocation of <coref ref="C2" type="IDENT" id="C27">NFAT</coref></coref> (nuclear factor of activated T lymphocytes, a transcription factor activated by microtubule damage) by binding and sequestering <coref id="C22">calcineurin</coref>, <coref ref="C22" min="phosphatase" type="APPOS" id="C23"><coref min="phosphatase" id="C24">a calcium-dependent phosphatase</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> must dephosphorylate <coref ref="C27" type="IDENT" id="C26">NFAT</coref> to move to the nucleus</coref>.</sentence>
+<sentence id="S8">Without <coref ref="C28" min="translocation" type="IDENT" id="C29">NFAT nuclear translocation</coref>, <coref ref="C41" type="IDENT" id="C34">the FasL gene</coref> is not transcribed.</sentence>
+<sentence id="S9">Thus, it appears that <coref ref="C17" type="IDENT" id="C30">paclitaxel</coref> and <coref min="drugs" id="C31">other drugs</coref> <coref ref="C31" type="RELAT" id="C32">that</coref> disturb microtubule function kill cells at least in part through the induction of <coref ref="C34" type="IDENT" id="C35">FasL</coref>.</sentence>
+<sentence id="S10">Furthermore, Bcl-2 antagonizes drug-induced apoptosis by inhibiting calcineurin activation, blocking <coref ref="C29" min="translocation" type="IDENT" id="C36">NFAT nuclear translocation</coref>, and preventing FasL expression.</sentence>
+<sentence id="S11">The effects of <coref ref="C20" type="IDENT" id="C37">Bcl-2</coref> can be overcome, at least partially, through <coref min="phosphorylation" id="C42">phosphorylation of <coref ref="C37" type="IDENT" id="C38">Bcl-2</coref></coref>.</sentence>
+<sentence id="S12">Phosphorylated Bcl-2 cannot bind calcineurin, and NFAT activation, FasL expression, and <coref ref="C44" type="IDENT" id="C45">apoptosis</coref> can occur after <coref ref="C42" min="phosphorylation" type="IDENT" id="C43">Bcl-2 phosphorylation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

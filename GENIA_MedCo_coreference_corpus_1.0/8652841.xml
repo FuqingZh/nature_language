@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8652841">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8652841</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C3">BCL-6 expression</coref> during B-cell activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Translocations involving the BCL-6 gene are common in the diffuse large cell subtype of non-Hodgkin's lymphoma.</sentence>
+<sentence id="S3">Invariably, <coref min="region" id="C1">the BCL-6 coding region</coref> is intact, but <coref ref="C1" type="PRON" id="C2">its</coref> 5' untranslated region is replaced with sequences from the translocation partner.</sentence>
+<sentence id="S4">The present study shows that <coref ref="C3" type="IDENT" id="C4">BCL-6 expression</coref> is regulated in lymphocytes during mitogenic stimulation.</sentence>
+<sentence id="S5">Resting B and T lymphocytes contain high levels of <coref id="C5">BCL-6 mRNA</coref>.</sentence>
+<sentence id="S6">Stimulation of mouse B cells with anti-IgM or IgD antibodies, bacterial lipopolysaccharide, phorbol 12-myristate 13-acetate plus ionomycin, or CD40 ligand led to a five-fold to 35-fold decrease in BCL-6 mRNA levels.</sentence>
+<sentence id="S7">Similar downregulation of <coref ref="C5" type="IDENT" id="C6">BCL-6 mRNA</coref> was seen in human B cells stimulated with Staphylococcus aureus plus interleukin-2 or anti-IgM antibodies and in human T lymphocytes stimulated with phytohemagglutinin.</sentence>
+<sentence id="S8">BCL-6 mRNA levels began to decrease 8 to 16 hours after stimulation, before cells entered S phase.</sentence>
+<sentence id="S9">Although polyclonal activation of B cells in vitro invariably decreased BCL-6 MRNA expression, activated B cells from human germinal centers expressed <coref ref="C6" type="IDENT" id="C7">BCL-6 mRNA</coref> at levels comparable to the levels in <coref id="C9">resting B cells</coref>.</sentence>
+<sentence id="S10">Despite these similar mRNA levels, <coref ref="C4" type="IDENT" id="C8">BCL-6 protein expression</coref> was threefold to 34-fold higher in germinal center B cells than in <coref ref="C9" type="IDENT" id="C10">resting B cells</coref>, suggesting that <coref type="IDENT" id="C11">BCL-6 protein</coref> levels are controlled by translational or posttranslational mechanisms.</sentence>
+<sentence id="S11">These observations suggest that the germinal center reaction provides <coref min="signals" id="C12">unique activation signals to B cells</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> allow for continued, high-level BCL-6 expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

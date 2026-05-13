@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9723889">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9723889</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref min="promoter" id="C1">the vitellogenin gene B1 promoter</coref> after transfer into <coref min="hepatocytes" id="C2">hepatocytes in <coref min="cultures" id="C3">primary cultures</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The estrogen-dependent and tissue-specific regulation of <coref ref="C1" min="promoter" type="IDENT" id="C4">the Xenopus laevis vitellogenin gene B1 promoter</coref> has been studied by lipid-mediated DNA transfer into <coref ref="C2" min="hepatocytes" type="IDENT" id="C5">Xenopus hepatocytes in <coref ref="C3" min="culture" type="IDENT" id="C6">primary culture</coref></coref>.</sentence>
+<sentence id="S3">Hepatocytes achieve an efficient hormonal control of <coref ref="C4" min="promoter" type="IDENT" id="C7">this promoter</coref> through a functional interaction between <coref id="C8">the estrogen responsive elements and <coref min="region" id="C9">a promoter proximal region upstream of the TATA box</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> is characterized by a high density of binding sites for the transcription factors CTF/NF-1, C/EBP and HNF3</coref>.</sentence>
+<sentence id="S4">DNA accessibility to restriction enzymes within the chromosomal copy of <coref ref="C7" min="promoter" type="IDENT" id="C11">the vitellogenin gene B1 promoter</coref> shows that <coref ref="C8" type="IDENT" id="C12">the estrogen responsive unit and the promoter proximal region</coref> are sensitive to digestion in uninduced and estrogen-induced hepatocytes but not in erythrocyte nuclei.</sentence>
+<sentence id="S5">Together, these findings support <coref id="C13">the notion</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> chromatin configuration as well as the interplay of promoter elements mediate proper hormone-dependent and tissue-specific expression of the B1 vitellogenin gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

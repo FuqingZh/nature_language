@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8123855">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8123855</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Isolation and characterization of <coref id="C1">gelatinase granules</coref> from <coref id="C2">human neutrophils</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We recently confirmed the existence of <coref ref="C1" min="granules" type="IDENT" id="C3">gelatinase granules</coref> as a subpopulation of peroxidase-negative granules by double-labeling immunogold electron microscopy on intact cells and by subcellular fractionation.</sentence>
+<sentence id="S3">Further characterization of <coref ref="C3" min="granules" type="IDENT" id="C4">gelatinase granules</coref> has been hampered by poor separation of <coref min="granules" id="C5">specific and gelatinase granules</coref> on both two-layer Percoll gradients and sucrose gradients.</sentence>
+<sentence id="S4">We have developed <coref id="C6">a three-layer Percoll density gradient</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> allows separation of the different granules and vesicles from <coref ref="C2" min="neutrophils" type="IDENT" id="C8">human neutrophils</coref>; in particular, it allows separation of <coref ref="C5" min="granules" type="IDENT" id="C9">specific and gelatinase granules</coref>.</sentence>
+<sentence id="S5">This allows us to characterize <coref ref="C9" type="IDENT" id="C10">these two granule populations</coref> with regard to <coref ref="C10" type="PRON" id="C11">their</coref> content of <coref id="C12">membrane proteins</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> become incorporated into the plasma membrane during exocytosis.</sentence>
+<sentence id="S6">We found that <coref ref="C4" min="granules" type="IDENT" id="C14">gelatinase granules</coref>, defined as peroxidase-negative granules containing gelatinase but lacking lactoferrin, contain 50% of total cell gelatinase, with the remaining residing in <coref min="granules" id="C15">specific granules</coref>.</sentence>
+<sentence id="S7">Furthermore, we found that 20% to 25% of both the adhesion protein Mac-1 and the NADPH-oxidase component cytochrome b558 is localized in <coref ref="C14" min="granules" type="IDENT" id="C16">gelatinase granules</coref>.</sentence>
+<sentence id="S8">Although no qualitative difference was observed between <coref ref="C9" min="granules" type="IDENT" id="C17">specific granules and gelatinase granules</coref> with respect to <coref id="C18">cytochrome b558 and Mac-1</coref>, stimulation of <coref ref="C8" min="neutrophil" type="IDENT" id="C19">the neutrophil</coref> with FMLP resulted in a selective mobilization of the least dense peroxidase-negative granules, ie, <coref ref="C16" min="granules" type="IDENT" id="C20">gelatinase granules</coref>, <coref ref="C20" type="RELAT" id="C21">which</coref>, in concert with secretory vesicles, furnish the plasma membrane with <coref ref="C18" type="IDENT" id="C22">Mac-1 and cytochrome b558</coref>.</sentence>
+<sentence id="S9">This shows that <coref ref="C20" min="granules" type="IDENT" id="C23">gelatinase granules</coref> are functionally important relative to <coref ref="C15" min="granules" type="IDENT" id="C24">specific granules</coref> in mediating early inflammatory responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

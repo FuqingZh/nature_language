@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8955212">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8955212</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of <coref id="C1">the CD11b gene</coref> during activation of <coref min="cell line" id="C19">the monocytic cell line U937</coref> requires <coref min="factor" id="C32">a novel nuclear factor MS-2</coref> [published erratum appears in J Immunol 1999 Jul 15;163(2):1091]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The differentiation of myeloid precursors into mature myelomonocytic cells is characterized by the induction of <coref ref="C1" min="gene" type="IDENT" id="C2">the gene encoding the beta2 integrin CD11b</coref>.</sentence>
+<sentence id="S3">The transcription factors Sp1 and PU.1 prime <coref min="promoter" id="C5">the CD11b promoter</coref>, but the nature of the factors responsible for <coref ref="C5" type="IDENT" id="C6">its</coref> inducible expression are unknown.</sentence>
+<sentence id="S4">In addition to <coref ref="C1" type="IDENT" id="C7">the CD11b gene</coref>, the homologous genes encoding <coref id="C9">CD11a</coref> and <coref type="IDENT" id="C10">CD11c</coref> also exhibit inducible expression during myeloid differentiation.</sentence>
+<sentence id="S5">Therefore, we compared the nucleotide sequences of the CD11a, CD11b, and CD11c gene promoters to identify <coref min="elements" id="C12">common elements</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> might contribute to inducible expression.</sentence>
+<sentence id="S6">This analysis identified <coref ref="C13" min="element" type="PART-WHOLE" id="C14">one such element</coref> repeated four times within the CD11b promoter.</sentence>
+<sentence id="S7">Mutation of <coref ref="C12" type="IDENT" id="C15">these elements</coref> indicated that <coref ref="C15" type="PART-WHOLE" id="C16">two</coref>, <coref ref="C16" type="APPOS" id="C17">MS-2beta and MS-2gamma</coref>, are critical to the induction of <coref ref="C7" type="IDENT" id="C18">the CD11b gene</coref> during differentiation of <coref ref="C19" min="cell line" type="OTHER" id="C21">the pro-monocytic cell line U937</coref>.</sentence>
+<sentence id="S8">Electrophoretic mobility shift assays indicate that <coref ref="C17" type="IDENT" id="C22">MS-2beta and MS-2gamma</coref> interact with <coref min="factors" id="C23">nuclear factors</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> are induced during U937 differentiation.</sentence>
+<sentence id="S9"><coref ref="C23" type="IDENT" id="C25">These factors</coref> are detected at the time <coref ref="C5" min="promoter" type="IDENT" id="C26">the CD11b promoter</coref> is activated.</sentence>
+<sentence id="S10">The molecular mass of <coref ref="C25" type="IDENT" id="C27">these factors</coref> is approximately 28 kDa, and <coref min="chracteristics" id="C28"><coref ref="C27" type="PRON" id="C29">their</coref> DNA binding characteristics</coref> are indistinguishable from <coref ref="C28" type="PRON" id="C30">those</coref> of <coref ref="C32" min="factor" id="C31">the novel nuclear factor MS-2</coref>.</sentence>
+<sentence id="S11">Taken together, our data indicate that <coref ref="C31" type="IDENT" id="C33">MS-2</coref> mediates induction of <coref ref="C18" type="IDENT" id="C34">the CD11b gene</coref> as cells of the monocytic lineage mature.</sentence>
+<sentence id="S12">The presence of multiple potential binding sites for <coref ref="C33" type="IDENT" id="C35">MS-2</coref> in the promoter regions of a wide range of genes expressed in mature myeloid cells suggests <coref ref="C35" type="IDENT" id="C36">this factor</coref> plays a general role in myeloid differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

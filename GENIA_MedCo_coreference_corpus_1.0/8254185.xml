@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8254185">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8254185</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Visualization of the endogenous NF-kappa B p50 subunit in the nucleus of follicular dendritic cells in germinal centers.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">NF-kappa B</coref>, <coref ref="C1" type="APPOS" id="C2">a 50 kDa/65 kDa (p50/p65) heterodimer</coref>, is a ubiquitous transcription factor involved in the positive regulation of various immune genes.</sentence>
+<sentence id="S3">The aim of this study was to determine whether <coref ref="C1" type="IDENT" id="C3">NF-kappa B</coref> is related to a particular cell type and/or differentiation step during immunopoiesis.</sentence>
+<sentence id="S4">Using in situ hybridization on sections from non HIV hyperplastic lymph nodes, we found that the gene of the 105 kDa precursor of <coref id="C4">p50</coref> was overexpressed in the light zone of germinal centers, with a network aspect, which suggested <coref min="involvement" id="C5">the involvement of <coref id="C6">follicular dendritic cells (FDC)</coref></coref>.</sentence>
+<sentence id="S5">By immunohistochemistry, <coref ref="C4" type="IDENT" id="C7">p50 protein</coref> was detected in <coref id="C8">the cytoplasm and nucleus of <coref ref="C6" type="IDENT" id="C9">FDC</coref></coref>, confirming <coref ref="C5" min="involvment" type="IDENT" id="C10">the involvement of <coref ref="C9" type="IDENT" id="C11">FDC</coref></coref>.</sentence>
+<sentence id="S6">Furthermore, <coref ref="C7" type="IDENT" id="C12">p50 protein</coref> was detected in the cytoplasm of all lymphocytes.</sentence>
+<sentence id="S7">Thus, we focused our study on isolated FDC clusters from normal tonsils.</sentence>
+<sentence id="S8">As showed on tissue sections, we detected <coref ref="C12" type="IDENT" id="C13">the p50</coref> in <coref ref="C8" type="IDENT" id="C14">both cytoplasm and nucleus of <coref ref="C11" type="IDENT" id="C15">FDC</coref></coref>.</sentence>
+<sentence id="S9">Nuclei of lymphocytes from <coref id="C16">FDC clusters</coref> were negative.</sentence>
+<sentence id="S10">We next studied <coref id="C17">p65</coref> and c-Rel protein expression in <coref ref="C16" type="IDENT" id="C18">FDC clusters</coref>.</sentence>
+<sentence id="S11"><coref ref="C17" type="IDENT" id="C19">p65</coref> was detected in <coref ref="C14" type="PART-WHOLE" id="C20">the cytoplasm of <coref ref="C15" type="IDENT" id="C21">FDC</coref></coref>, whereas <coref ref="C14" type="PART-WHOLE" id="C22">nuclei</coref> were negative.</sentence>
+<sentence id="S12">Furthermore, <coref ref="C19" type="IDENT" id="C23">p65</coref> was detected in the nuclei of some lymphocytes.</sentence>
+<sentence id="S13"><coref id="C24">c-Rel protein</coref> was detected only in <coref id="C25">the cytoplasm of lymphocytes</coref> and not in <coref ref="C14" type="IDENT" id="C26">the nucleus and cytoplasm of <coref ref="C21" type="IDENT" id="C27">FDC</coref></coref>.</sentence>
+<sentence id="S14">Our results indicated that, in the context of T cell-dependent B cell immunopoiesis occurring in <coref ref="C18" type="IDENT" id="C28">FDC clusters</coref>, <coref ref="C13" type="IDENT" id="C29">p50</coref> is mainly related to <coref ref="C27" type="IDENT" id="C30">FDC</coref> with a massive overexpression in the nuclei, whereas <coref ref="C23" type="IDENT" id="C31">p65</coref> is expressed in a scattered manner in the nuclei of lymphocytes and <coref ref="C24" type="IDENT" id="C32">c-Rel protein</coref> exclusively in <coref ref="C25" type="IDENT" id="C33">the cytoplasm of lymphocytes</coref> from <coref ref="C28" type="IDENT" id="C34">FDC clusters</coref>.</sentence>
+<sentence id="S15">These results suggested that the two subunits of <coref ref="C3" type="IDENT" id="C35">NF-kappa B</coref> and <coref ref="C32" type="IDENT" id="C36">the c-Rel protein</coref> have different roles in different cell types during B cell immunopoiesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

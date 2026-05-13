@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8543841">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8543841</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">IL-10</coref> cooperates with <coref id="C2">TNF-alpha</coref> to activate <coref id="C3">HIV-1</coref> from <coref min="cells" id="C4">latently and acutely infected cells of monocyte/macrophage lineage</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5">IL-10</coref> is elevated in <coref ref="C3" type="IDENT" id="C6">HIV-1-</coref>infected individuals and has been implicated in disease progression.</sentence>
+<sentence id="S3">In this study, we investigated the effects of <coref ref="C5" type="IDENT" id="C7">IL-10</coref> on the activation of <coref ref="C6" type="IDENT" id="C8">HIV-1</coref> from infected monocytes and macrophages.</sentence>
+<sentence id="S4">Although <coref ref="C7" type="IDENT" id="C9">IL-10</coref> alone did not induce <coref min="replication" id="C10">HIV-1 replication</coref>, in the presence of <coref ref="C2" type="IDENT" id="C11">TNF-alpha</coref>, <coref ref="C9" type="IDENT" id="C12">IL-10</coref> markedly enhanced virion production from a chronically infected promonocytic cell line (U1) and in acutely infected monocyte-derived macrophages.</sentence>
+<sentence id="S5">Neutralizing mAbs to <coref ref="C12" type="IDENT" id="C13">IL-10</coref> and <coref ref="C11" type="IDENT" id="C14">TNF-alpha</coref> indicated that <coref ref="C9 C10" type="WHOLE-PART" id="C15">both cytokines</coref> were essential for the induction and were required to generate a synergistic increase in virus expression.</sentence>
+<sentence id="S6">The effects of <coref ref="C15" type="IDENT" id="C16">the two cytokines</coref> were distinguishable functionally since pretreatment with <coref ref="C14" type="IDENT" id="C17">TNF-alpha</coref> attenuated the cytokine cooperativity, while pretreatment with <coref ref="C13" type="IDENT" id="C18">IL-10</coref> potentiated <coref ref="C16" type="IDENT" id="C19">their</coref> cooperativity, suggesting that <coref ref="C18" type="IDENT" id="C20">IL-10</coref> and <coref ref="C17" type="IDENT" id="C21">TNF-alpha</coref> play different roles in the activation of virus.</sentence>
+<sentence id="S7">Northern blot analysis as well as Ab blocking and cytokine secretion studies indicated that the induction of either endogenous TNF-alpha or IL-10 was not involved in the cooperativity, nor was an up-regulation of TNF-alpha receptors.</sentence>
+<sentence id="S8">In combination with <coref ref="C21" type="IDENT" id="C22">TNF-alpha</coref>, <coref ref="C20" type="IDENT" id="C23">IL-10</coref> stimulated activating protein-1 (AP-1) and nuclear factor (NF)-kappa B binding activities and cooperated to increase HIV-1 steady-state mRNA levels and enhance long terminal repeat-directed transcription through activation of the NF-kappa B binding sites, suggesting the IL-10 effect occurs at least in part at the transcriptional level.</sentence>
+<sentence id="S9">These results indicate that <coref ref="C23" type="IDENT" id="C24">IL-10</coref>, in addition to down-regulating the cellular immune response to <coref ref="C8" type="IDENT" id="C25">HIV-1</coref>, may also play a role in <coref ref="C22" type="IDENT" id="C26">TNF-alpha-</coref>mediated activation of <coref ref="C10" min="eplication" type="IDENT" id="C27">HIV-1 replication</coref> in <coref ref="C4" type="IDENT" id="C28">the monocyte/macrophage lineage</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

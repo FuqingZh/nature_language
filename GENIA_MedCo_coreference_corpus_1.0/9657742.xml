@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9657742">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9657742</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of <coref id="C1">GATA-1</coref> in proliferation and differentiation of definitive erythroid and megakaryocytic cells in vivo.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To elucidate the contributions of <coref ref="C1" type="IDENT" id="C2">GATA-1</coref> to definitive hematopoiesis in vivo, we have examined <coref min="mice" id="C3"><coref min="mice" id="C4">adult mice</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> were rendered genetically defective in GATA-1 synthesis</coref> (Takahashi et al, J Biol Chem 272:12611, 1997).</sentence>
+<sentence id="S3">Because the GATA-1 gene is located on <coref min="chromosome" id="C6">the X chromosome</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is randomly inactivated in every cell, <coref ref="C3" min="females" type="IDENT" id="C8">heterozygous females</coref> can bear either <coref min="allele" id="C9">an active wild-type or mutant (referred to as GATA-1.05) GATA-1 allele</coref>, consequently leading to variable anemic severity.</sentence>
+<sentence id="S4"><coref ref="C3" min="mice" type="IDENT" id="C10">These heterozygous mutant mice</coref> usually developed normally, but <coref ref="C10" type="PRON" id="C11">they</coref> began to die after 5 months.</sentence>
+<sentence id="S5"><coref ref="C10" min="animals" type="IDENT" id="C12">These affected animals</coref> displayed marked splenomegaly, anemia, and thrombocytopenia.</sentence>
+<sentence id="S6">Proerythroblasts and megakaryocytes massively accumulated in the spleens of <coref ref="C12" type="IDENT" id="C13">the heterozygotes</coref>, and we showed that the neomycin resistance gene (which is the positive selection marker in ES cells) was expressed profusely in <coref min="cells" id="C14">the abnormally abundant cells generated in <coref ref="C13" min="females" type="IDENT" id="C15">the GATA-1.05 mutant females</coref></coref>.</sentence>
+<sentence id="S7">We also observed hematopoiesis outside of the bone marrow in <coref ref="C15" min="mice" type="IDENT" id="C16">the affected mutant mice</coref>.</sentence>
+<sentence id="S8">These data suggest that a small number of <coref ref="C14" min="cells" type="IDENT" id="C17">GATA-1.05 mutant hematopoietic progenitor cells</coref> begin to proliferate vigorously during early adulthood, but because <coref ref="C17" type="IDENT" id="C18">the cells</coref> are unable to terminally differentiate, this leads to progenitor proliferation in the spleen and consequently death.</sentence>
+<sentence id="S9">Thus, <coref ref="C2" type="IDENT" id="C19">GATA-1</coref> plays important in vivo roles for directing definitive hematopoietic progenitors to differentiate along both the erythroid and megakaryocytic pathways.</sentence>
+<sentence id="S10"><coref ref="C9" min="mouse" type="IDENT" id="C20">The GATA-1 heterozygous mutant mouse</coref> shows <coref id="C21">a phenotype</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> is analogous to <coref min="syndrome" id="C23">human myelodysplastic syndrome</coref> and thus may serve as a useful model for <coref ref="C23" min="disorder" type="IDENT" id="C24">this disorder</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

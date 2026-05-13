@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7926260">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7926260</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mechanism of <coref min="action" id="C1">antiandrogen action</coref>: conformational changes of <coref min="receptor" id="C2">the receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Androgen receptor mRNA was translated in vitro, and androgen- and antiandrogen-bound receptor complexes were studied using limited proteolytic digestion by trypsin.</sentence>
+<sentence id="S3">Partial proteolysis of androgen-bound receptor protein resulted in <coref min="fragment" id="C3">a 29-kDa proteolysis-resisting fragment</coref>, whereas antiandrogen binding stabilised <coref min="fragment" id="C4">a 35-kDa fragment</coref>.</sentence>
+<sentence id="S4">Both fragments contain the entire ligand binding domain, and <coref ref="C4" min="fragment" type="IDENT" id="C5">the 35-kDa fragment</coref> extended into <coref min="region" id="C6">the hinge region of <coref ref="C2" min="receptor" type="IDENT" id="C7">the receptor</coref></coref>.</sentence>
+<sentence id="S5">Several antiandrogens show agonistic properties for a mutated androgen receptor (LNCaP cell variant); trypsin digestion of antiandrogen-bound mutated receptor also resulted in <coref ref="C3" min="fragment" type="IDENT" id="C8">a 29-kDa fragment</coref>.</sentence>
+<sentence id="S6">Our results point to an important difference between <coref id="C9">antiandrogens</coref> and antagonists of other steroid hormone receptors.</sentence>
+<sentence id="S7"><coref ref="C9" type="IDENT" id="C10">Antiandrogens</coref> result in protection of both <coref ref="C6" min="region" type="IDENT" id="C11">the hinge region</coref> and C-terminus of the androgen receptor agonist proteolytic attack, whereas other studies showed that <coref id="C12">antiestrogens and antiprogestagens</coref> expose the C-terminal end of the ligand binding domain of <coref ref="C12" type="PRON" id="C13">their</coref> respective receptors to protease.</sentence>
+<sentence id="S8">Differences in conformation of <coref ref="C11" min="region" type="IDENT" id="C14">the hinge region</coref> distinguish <coref ref="C10" type="IDENT" id="C15">androgen-bound from antiandrogen-bound receptor complexes</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> represents an important feature of <coref ref="C1" min="action" type="IDENT" id="C17">antiandrogen action</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

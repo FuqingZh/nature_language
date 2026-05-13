@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8454603">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8454603</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="REGULATION" id="C1">Transcriptional regulation of <coref id="C2">interleukin 3 (IL3)</coref> in <coref min="T LYMPHOCYTES" id="C3">primary human T lymphocytes</coref></coref>.</sentence>
+<sentence id="S2">Role of AP-1- and octamer-binding proteins in control of <coref ref="C2" type="IDENT" id="C4">IL3</coref> gene expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">We have investigated the molecular and biochemical basis for <coref min="ACTIVATION" id="C5">activation of <coref ref="C4" type="IDENT" id="C6"><coref id="C7">interleukin 3 (IL3)</coref> gene expression</coref> in <coref ref="C3" min="T LYMPHOCYTES" type="IDENT" id="C8">primary human T lymphocytes</coref></coref> following CD3 and <coref id="C9">CD2 receptor</coref> stimulation or activation by <coref id="C10">phytohemagglutinin plus phorbol 12-myristate 13-acetate</coref>.</sentence>
+<sentence id="S4">Using transfection and reporter gene assays specifically designed for <coref ref="C8" min="T LYMPHOCYTES" type="IDENT" id="C11">primary T lymphocytes</coref> in conjunction with gel retardation assays, Western blot analyses and UV cross-linking studies, we found that c-Jun, c-Fos, and octamer-binding proteins play a major role in <coref ref="C5" min="ACTIVATION" type="IDENT" id="C12">transcriptional activation of <coref ref="C6" type="IDENT" id="C13">the IL3 gene</coref></coref> via their interaction with two specific regions contained within the <coref ref="C13" type="IDENT" id="C14">IL3</coref> 5'-flanking sequence.</sentence>
+<sentence id="S5">Additionally, the region between bases -107 and -59 of the <coref ref="C14" type="IDENT" id="C15">IL3</coref> promoter containing putative AP-2 and Sp1 binding motifs appears necessary for basal level expression of <coref ref="C13" type="IDENT" id="C16">the IL3 gene</coref>.</sentence>
+<sentence id="S6">The data also indicate that <coref ref="C9" type="IDENT" id="C17">CD2 receptor</coref> activation and <coref ref="C10" type="IDENT" id="C18">phytohemagglutinin plus phorbol 12-myristate 13-acetate</coref> stimulation augment <coref ref="C7" type="IDENT" id="C19">T cell <coref ref="C15" type="IDENT" id="C20">IL3</coref> gene expression</coref> through the same cis- and trans-activating signals.</sentence>
+<sentence id="S7">These results should contribute to a better understanding of <coref ref="C1" min="REGULATION" type="IDENT" id="C21">the regulation of <coref ref="C19" type="IDENT" id="C22"><coref ref="C20" type="IDENT" id="C23">IL3</coref> gene expression in <coref ref="C11" min="T LYMPHOCYTES" type="IDENT" id="C24">human T lymphocytes</coref></coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

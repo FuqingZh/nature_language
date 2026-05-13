@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9092562">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9092562</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The Pax-5 gene is alternatively spliced during B-cell development.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The transcription factor Pax-5 is expressed during the early stages of B-cell differentiation and influences the expression of several B-cell-specific genes.</sentence>
+<sentence id="S3">In addition to <coref min="isoform" id="C1">the existing isoform (Pax-5, which we have named Pax-5a)</coref>, we have isolated <coref min="isoforms" id="C2">three new isoforms</coref>, <coref ref="C2" type="APPOS" id="C3">Pax-5b, Pax-5d, and Pax-5e</coref>, from murine spleen and B-lymphoid cell lines using library screenings and polymerase chain reaction amplification.</sentence>
+<sentence id="S4"><coref id="C4">Isoforms Pax-5b and Pax-5e</coref> have spliced out <coref ref="C4" type="PRON" id="C5">their</coref> second exon, resulting in proteins with only a partial DNA-binding domain.</sentence>
+<sentence id="S5">Isoforms Pax-5d and Pax-5e have deleted <coref min="region" id="C6">the 3'-region</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> encodes the transactivating domain, and replaced <coref ref="C6" type="PRON" id="C8">it</coref> with a novel sequence.</sentence>
+<sentence id="S6">The existence of alternative Pax-5 transcripts was confirmed using RNase protection assays.</sentence>
+<sentence id="S7">Furthermore, Pax-5a and Pax-5b proteins were detected using Western blot analysis.</sentence>
+<sentence id="S8"><coref ref="C1" type="IDENT" id="C9">Pax-5a</coref> was detectable in pro-, pre-, and mature B-cell lines, but not in two plasmacytomas; <coref id="C10">Pax-5b</coref> was shown to be present at low levels in mature B-cell lines and, unexpectedly, in one plasma cell line, but not in pro-B-cell or T-cell lines.</sentence>
+<sentence id="S9">Mobility shift assays showed that in vitro translated Pax-5a and Pax-5d, but not <coref ref="C10" type="IDENT" id="C11">Pax-5b</coref> or Pax-5e, could interact with <coref min="site" id="C12">a B-cell-specific activator protein-binding site on the blk promoter</coref>.</sentence>
+<sentence id="S10">Using this assay, we also showed that Pax-5d was present in nuclear extracts of some (but not all) B-lymphoid lines and interacts with <coref ref="C12" min="site" type="IDENT" id="C13">the B-cell-specific activator protein-binding site</coref>.</sentence>
+<sentence id="S11">The pattern of differential expression of <coref min="isoforms" id="C14">alternatively spliced Pax-5 isoforms</coref> suggests that <coref ref="C14" type="PRON" id="C15">they</coref> may be important regulators of transcription during B-cell maturation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

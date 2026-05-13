@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1355356">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1355356</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="interaction" id="C1">Functional interaction between the two zinc finger domains of <coref id="C2">the v-erb A oncoprotein</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The v-erb A oncogene of avian erythroblastosis virus</coref> is a mutated and virally transduced copy of a host cell gene encoding <coref min="receptor" id="C4">a thyroid hormone receptor</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" min="protein" type="OTHER" id="C5">The protein expressed by <coref ref="C3" type="IDENT" id="C6">the v-erb A oncogene</coref></coref> binds to DNA and acts as a dominant negative inhibitor of both <coref ref="C4" min="receptor" type="IDENT" id="C7">the thyroid hormone receptor</coref> and the closely related retinoic acid receptor.</sentence>
+<sentence id="S4"><coref ref="C5" min="protein" type="IDENT" id="C8">The v-erb A protein</coref> has sustained <coref min="alterations" id="C9">two amino acid alterations within <coref ref="C8" type="PRON" id="C10">its</coref> <coref min="domain" id="C11">DNA-binding domain</coref> relative to <coref ref="C11" type="PRON" id="C12">that</coref> of <coref id="C13">c-erb A</coref></coref>, one of <coref ref="C9" type="RELAT" id="C14">which</coref>, at serine 61, is known to be important for <coref min="function" id="C15">v-erb A function</coref> in the neoplastic cell.</sentence>
+<sentence id="S5">We report here that the second alteration, at <coref id="C16">threonine 78</coref>, also plays an important, although more indirect, role: alteration of <coref min="sequence" id="C17">the sequence at <coref ref="C16" type="IDENT" id="C18">threonine 78</coref></coref> such that <coref ref="C17" type="PRON" id="C19">it</coref> resembles <coref ref="C17" type="PRON" id="C20">that</coref> of <coref ref="C13" type="IDENT" id="C21">c-erb A</coref> can act as an intragenic suppressor and can partially restore function to <coref ref="C8" min="protein" type="OTHER" id="C22">a v-erb A protein rendered defective due to a mutation at <coref id="C23">position 61</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C18" type="IDENT" id="C24">Threonine 78</coref> lies within <coref min="D-box" id="C25">the D-box of <coref ref="C22" min="protein" type="IDENT" id="C26">the v-erb A protein</coref></coref>, <coref ref="C25" min="region" type="APPOS" id="C27">a region thought to mediate receptor-receptor dimerizations</coref>, and is not in physical proximity to the serine at <coref ref="C23" type="IDENT" id="C28">position 61</coref>.</sentence>
+<sentence id="S7">It therefore appears that <coref ref="C1" min="interaction" type="OTHER" id="C29">an indirect interaction</coref> occurs between these two sites and that <coref ref="C29" min="interaction" type="IDENT" id="C30">this interaction</coref> is crucial for <coref ref="C15" min="function" type="IDENT" id="C31">v-erb A function</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

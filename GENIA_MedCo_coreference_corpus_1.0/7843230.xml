@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7843230">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7843230</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Biphasic control of <coref min="activation" id="C1">nuclear factor-kappa B activation by <coref min="complex" id="C2">the T cell receptor complex</coref></coref>: role of <coref id="C3">tumor necrosis factor alpha</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="regulation" id="C4">The regulation of <coref ref="C1" min="activation" type="IDENT" id="C5">nuclear factor (NF)-kappa B activation by <coref ref="C2" min="complex" type="IDENT" id="C6">the T cell receptor (TcR)/CD3 complex</coref></coref></coref> in primary human T cells has been studied at various times after <coref ref="C5" type="IDENT" id="C7">activation</coref>.</sentence>
+<sentence id="S3">Only p50 NF-kappa B protein bound the kappa B element of interleukin-2 receptor (IL-2R) alpha chain promoter on resting T cells.</sentence>
+<sentence id="S4">However, immediately after TcR/CD3 cross-linking (after approximately 1 h; immediate) binding of <coref min="heterodimers" id="C8">p50.p65 heterodimers</coref> was observed.</sentence>
+<sentence id="S5"><coref min="heterodimers" id="C9">p50.c-rel heterodimers</coref> were also detected bound to this sequence at early time points (7-16 h; early), and <coref ref="C8 C9" type="PRON" id="C10">both</coref> remained active at later time points (40 h; late) after <coref ref="C7" min="activation" type="IDENT" id="C11">activation</coref>.</sentence>
+<sentence id="S6">This regulation takes place mainly at the level of <coref min="translocation" id="C12">nuclear translocation of p65 and c-rel</coref>, at immediate and early time points.</sentence>
+<sentence id="S7"><coref ref="C11" type="IDENT" id="C13">Activation</coref> also induced <coref min="synthesis" id="C14">c-rel and p105/p50 mRNA synthesis</coref>, but not <coref id="C15">p65 mRNA</coref> <coref ref="C15" type="RELAT" id="C16">whose</coref> expression was constitutive.</sentence>
+<sentence id="S8">Interestingly, all those early and late events, but not the immediate ones, were inhibited by a neutralizing anti-tumor necrosis factor alpha (TNF-alpha) monoclonal antibody.</sentence>
+<sentence id="S9">Similarly, cycloheximide prevented <coref ref="C12" min="translocation" type="IDENT" id="C17">the p65 and c-rel translocation</coref> and consequent formation of active binding heterodimers, at early and late times.</sentence>
+<sentence id="S10">Cyclosporin A impaired not only early and late, but also immediate events; however, addition of <coref ref="C3" type="IDENT" id="C18">TNF-alpha</coref> prevented all inhibition.</sentence>
+<sentence id="S11">These results indicate that <coref ref="C4" min="regulation" type="IDENT" id="C19">the regulation of <coref ref="C5" min="activation" type="IDENT" id="C20">NF-kappa B activation</coref></coref> during T cell activation by <coref min="signals" id="C21">TcR/CD3 signals</coref> is biphasic: <coref ref="C21" type="IDENT" id="C22">TcR/CD3</coref> triggers <coref min="translocation" id="C23"><coref ref="C20" type="PRON" id="C24">its</coref> immediate translocation</coref>, <coref ref="C23" type="RELAT" id="C25">which</coref> is transient if no <coref ref="C18" type="IDENT" id="C26">TNF-alpha</coref> is present.</sentence>
+<sentence id="S12"><coref ref="C26" type="IDENT" id="C27">TNF-alpha</coref>, therefore, emerges as the main factor responsible for a second phase of <coref ref="C19" min="regulation" type="IDENT" id="C28">NF-kappa B regulation</coref>, controlling <coref ref="C17" min="translocation" type="IDENT" id="C29">both translocation of p65 and c-rel</coref>, and <coref ref="C14" min="synthesis" type="IDENT" id="C30">new mRNA synthesis for c-rel and p105/p50</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8530156">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8530156</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Circumvention of tolerance for <coref id="C1">the nuclear T cell protein TCF-1</coref> by immunization of <coref min="mice" id="C2">TCF-1 knock-out mice</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="events" id="C3">Molecular events</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> underlie the well-defined phenotypic changes of the differentiating thymocyte are poorly understood.</sentence>
+<sentence id="S3"><coref min="gene" id="C5">A candidate gene to control thymocyte differentiation</coref>, <coref ref="C5" type="APPOS" id="C6">T cell factor-1 (TCF-1)*</coref> encodes <coref ref="C1" type="IDENT" id="C7">a DNA-binding protein</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" type="PRON" id="C8">Its</coref> mRNA expression pattern is complex during embryogenesis, yet restricted to lymphocytes postnatally.</sentence>
+<sentence id="S5">Expression studies on <coref ref="C7" min="protein" type="IDENT" id="C9">TCF-1 protein</coref> have been hampered by the difficulty to raise antibodies due to extreme evolutionary conservation.</sentence>
+<sentence id="S6"><coref ref="C2" min="mice" type="IDENT" id="C10">TCF-1 knock-out mice</coref>, generated recently in our laboratory, have strongly decreased numbers of thymocytes, but are otherwise normal.</sentence>
+<sentence id="S7">We have used <coref ref="C10" min="mice" type="IDENT" id="C11">these mice</coref> to generate anti-TCF-1 antibodies.</sentence>
+<sentence id="S8">By immunization with a recombinant fusion protein, we show that <coref ref="C11" min="mice" type="IDENT" id="C12">TCF-1 knock-out mice</coref> readily yield antiserum titers against human and mouse TCF-1 protein.</sentence>
+<sentence id="S9"><coref min="littermates" id="C13">Wild-type littermates</coref> remain unresponsive to <coref ref="C9" type="IDENT" id="C14">TCF-1</coref> while <coref ref="C13" type="PRON" id="C15">they</coref> mount a high-titer antibody response to <coref min="protein" id="C16">the fusion protein</coref>, <coref ref="C16" type="APPOS" id="C17">Maltose Binding Protein (MBP)</coref>.</sentence>
+<sentence id="S10">Subsequently, TCF-1-specific hybridomas could be prepared from the spleens of immunized knock-out mice.</sentence>
+<sentence id="S11">This study illustrates <coref min="tolerance" id="C18">the almost complete tolerance of mice for human TCF-1</coref> and demonstrates that <coref ref="C18" min="tolerance" type="IDENT" id="C19">this tolerance</coref> is readily broken by gene knock-out.</sentence>
+<sentence id="S12">Furthermore, the usefulness of <coref ref="C12" min="mice" type="IDENT" id="C20">knock-out mice</coref> for the generation of monoclonal antibodies against the gene product of interest is underscored.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

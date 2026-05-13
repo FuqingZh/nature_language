@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1299224">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1299224</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Ablation of transplanted HTLV-I Tax-transformed tumors in <coref id="C1">mice</coref> by <coref min="inhibition" id="C2">antisense inhibition of <coref id="C3">NF-kappa B</coref></coref> [published erratum appears in Science 1993 Mar 12;259(5101):1523]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="mice" type="OTHER" id="C4">Mice transgenic for <coref id="C5">the human T cell leukemia virus (HTLV-I) Tax gene</coref></coref> develop <coref id="C6">fibroblastic tumors</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> express NF-kappa B-inducible early genes.</sentence>
+<sentence id="S3"><coref ref="C2" min="inhibition" type="OTHER" id="C8">In vitro inhibition of <coref min="expression" id="C9"><coref ref="C3" type="IDENT" id="C10">NF-kappa B</coref> expression</coref> by antisense <coref id="C11">oligodeoxynucleotides (ODNs)</coref></coref> inhibited growth of these culture-adapted Tax-transformed fibroblasts as well as an HTLV-I-transformed human lymphocyte line.</sentence>
+<sentence id="S4">In contrast, antisense inhibition of <coref ref="C5" type="OTHER" id="C12">Tax</coref> <coref ref="C12" type="PRON" id="C13">itself</coref> had no apparent effect on cell growth.</sentence>
+<sentence id="S5"><coref ref="C4" min="mice" type="OTHER" id="C14">Mice treated with antisense to <coref ref="C10" type="IDENT" id="C15">NF-kappa B</coref> <coref ref="C11" type="IDENT" id="C16">ODNs</coref></coref> showed rapid regression of transplanted fibrosarcomas.</sentence>
+<sentence id="S6">This suggests that <coref ref="C9" min="expression" type="IDENT" id="C17"><coref ref="C15" type="IDENT" id="C18">NF-kappa B</coref> expression</coref> may be necessary for the maintenance of the malignant phenotype and provides a therapeutic approach for HTLV-I-associated disease.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

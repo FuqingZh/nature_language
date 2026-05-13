@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9356144">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9356144</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Analysis of <coref min="interactions" id="C1">interactions between huGATA-3 transcription factor and <coref min="elements" id="C2">three GATA regulatory elements of HIV-1 long terminal repeat</coref></coref>, by <coref id="C3">surface plasmon resonance</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Relative affinities of <coref ref="C2" min="elements" type="IDENT" id="C4">transcriptional regulatory elements</coref> for <coref ref="C4" type="PRON" id="C5">their</coref> respective factor have been essentially studied by bandshift analysis.</sentence>
+<sentence id="S3">Here we report a real-time study of <coref ref="C1" min="interactions" type="IDENT" id="C6">factor/DNA interactions</coref> using <coref ref="C3" min="approach" type="IDENT" id="C7">a surface plasmon resonance approach</coref> and further characterization of <coref min="proteins" id="C8">recovered proteins involved in <coref ref="C6" min="interaction" type="IDENT" id="C9">this interaction</coref></coref>.</sentence>
+<sentence id="S4">For this purpose, human GATA-3, either recombinant or in <coref min="extracts" id="C10">nuclear extracts</coref>, and <coref ref="C4" min="elements" type="IDENT" id="C11">three natural GATA elements of the HIV-1 long terminal repeat (sites 1, 2, and 3)</coref> were chosen, in <coref ref="C11" type="RELAT" id="C12">which</coref> only site 2 is a noncanonical GATA site.</sentence>
+<sentence id="S5">Direct analysis of sensorgrams, with recombinant huGATA-3, allowed the comparison of association and dissociation profiles of <coref ref="C11" min="regions" type="IDENT" id="C13">the three DNA regions</coref> and <coref ref="C13" type="PRON" id="C14">their</coref> ranking according to <coref ref="C13" type="PRON" id="C15">their</coref> relative affinities.</sentence>
+<sentence id="S6">This result, confirmed by competitions with each GATA site, demonstrated the higher relative affinity (at least sevenfold) of site 3.</sentence>
+<sentence id="S7">Interactions between <coref id="C16">the canonical and unique GATA site 3</coref> and <coref ref="C10" min="extracts" type="IDENT" id="C17">nuclear extracts</coref> were also studied in real time and provided information on <coref ref="C16" type="PRON" id="C18">its</coref> association and dissociation rates for native huGATA-3.</sentence>
+<sentence id="S8">Finally, <coref ref="C8" min="protein" type="IDENT" id="C19">recovered protein</coref> was identified as genuine huGATA-3 by SDS-PAGE, Western blotting, and bandshift assays.</sentence>
+<sentence id="S9">Copyright 1997 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

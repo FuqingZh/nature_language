@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9305919">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9305919</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">STAT3 is a serine kinase target in <coref id="C1">T lymphocytes</coref>.</sentence>
+<sentence id="S2">Interleukin 2 and T cell antigen receptor signals converge upon <coref id="C2">serine 727</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Interleukin 2 (IL-2) induces tyrosine phosphorylation of STATs 3 and 5 (signal transducer and activator of transcription).</sentence>
+<sentence id="S4">We now show that IL-2 regulation of STAT3 proteins in <coref ref="C1" type="IDENT" id="C3">T cells</coref> is a complex response involving activation of <coref min="forms" id="C4">two forms of STAT3</coref>: <coref ref="C4" type="APPOS" id="C5">90-kDa STAT3alpha and an 83-kDa carboxyl-terminal truncated STAT3beta</coref>.</sentence>
+<sentence id="S5">The phosphorylation of STAT proteins on serine residues is also required for competent STAT transcription.</sentence>
+<sentence id="S6">A critical serine phosphorylation site in STAT3alpha is at position 727.</sentence>
+<sentence id="S7">In this study we have produced <coref min="antisera" id="C6">an antisera specific for STAT3alpha proteins phosphorylated on <coref ref="C2" type="IDENT" id="C7">serine 727</coref></coref> and used <coref ref="C6" type="PRON" id="C8">this</coref> to monitor the phosphorylation of this residue during T lymphocyte activation.</sentence>
+<sentence id="S8"><coref min="results" id="C9">Our results</coref> show that phosphorylation of STAT3alpha on <coref ref="C7" type="IDENT" id="C10">serine 727</coref> is not constitutive in quiescent T cells but can be induced by the cytokine IL-2.</sentence>
+<sentence id="S9">Interestingly, triggering of the T cell antigen receptor complex or activation of protein kinase C with phorbol esters also induces phosphorylation of <coref ref="C10" type="IDENT" id="C11">serine 727</coref> but without simultaneously inducing <coref min="phosphorylation" id="C12">STAT3 tyrosine phosphorylation</coref> or DNA binding.</sentence>
+<sentence id="S10">Hence, <coref ref="C9" min="results" type="IDENT" id="C13">the present results</coref> show that STAT3 serine phosphorylation can be regulated independently of <coref ref="C12" min="phosphorylation" type="IDENT" id="C14">the tyrosine phosphorylation of this molecule</coref>.</sentence>
+<sentence id="S11">IL-2 and T cell antigen receptor complex induction of STAT3alpha serine 727 phosphorylation is dependent on the activity of the MEK/ERK pathway.</sentence>
+<sentence id="S12">Previous studies have identified <coref min="pathways" id="C15">H-7-sensitive kinase pathways</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> regulate STAT3 DNA binding.</sentence>
+<sentence id="S13">We show that H-7-sensitive pathways regulate STAT3 DNA binding in <coref ref="C3" type="IDENT" id="C17">T cells</coref>.</sentence>
+<sentence id="S14">Nevertheless, we show that H-7-sensitive kinases do not regulate <coref ref="C14" min="phosphorylation" type="IDENT" id="C18">STAT3 tyrosine phosphorylation</coref> or phosphorylation of <coref ref="C11" type="IDENT" id="C19">serine 727</coref>.</sentence>
+<sentence id="S15">These results thus show that STAT3 proteins are targets for multiple kinase pathways in <coref ref="C17" type="IDENT" id="C20">T cells</coref> and can integrate signals from both cytokine receptors and antigen receptors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

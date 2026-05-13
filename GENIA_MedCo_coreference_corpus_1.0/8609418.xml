@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8609418">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8609418</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref type="IDENT" id="C1">IL-13</coref> induces phosphorylation and activation of <coref id="C2">JAK2 Janus kinase</coref> in <coref min="cell lines" id="C3">human colon carcinoma cell lines</coref>: similarities between <coref type="IDENT" id="C4">IL-4</coref> and IL-13 signaling.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have recently reported that IL-13R may share a component with <coref id="C5">IL-4R</coref>.</sentence>
+<sentence id="S3">Here we report that both <coref ref="C4" type="IDENT" id="C6">IL-4</coref> and <coref ref="C1" type="IDENT" id="C7">IL-13</coref> share signaling events in <coref ref="C3" min="cell lines" type="IDENT" id="C8">human colon carcinoma cell lines (HT-29 and WiDr)</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C9">IL-13</coref> caused rapid phosphorylation of the three out of four members of the known Janus family of kinases (JAKs).</sentence>
+<sentence id="S5">We show that <coref ref="C2" type="IDENT" id="C10">JAK2 kinase</coref> is rapidly phosphorylated and activated in response to <coref ref="C9" type="IDENT" id="C11">IL-13</coref>.</sentence>
+<sentence id="S6">Within 1 min of activation, <coref ref="C10" type="IDENT" id="C12">JAK2</coref> was phosphorylated, and peaked in 10 min.</sentence>
+<sentence id="S7">In addition, <coref ref="C11" type="IDENT" id="C13">IL-13</coref> phosphorylated insulin response substrate-1, IL-4R p140, JAK1, and Tyk2, but not JAK3 kinase.</sentence>
+<sentence id="S8"><coref ref="C6" type="IDENT" id="C14">IL-4</coref> also stimulated all three kinases and substrates, but unlike in immune cells, <coref ref="C14" type="IDENT" id="C15">IL-4</coref> did not involve JAK3 activation for <coref ref="C15" type="PRON" id="C16">its</coref> signaling in colon cancer cell lines.</sentence>
+<sentence id="S9">Furthermore, <coref ref="C12" type="IDENT" id="C17">JAK2</coref> associated with the IL-4R p140 before and after stimulation with <coref ref="C13" type="IDENT" id="C18">IL-13</coref>.</sentence>
+<sentence id="S10">Both <coref ref="C18" type="IDENT" id="C19">IL-13</coref> and <coref ref="C14" type="IDENT" id="C20">IL-4</coref> induced phosphorylation of IL-4 STAT (STAT6) but not STAT1, STAT3, or STAT5.</sentence>
+<sentence id="S11">125I-IL-13 did not bind to colon cancer cell lines, but unlabeled IL-13 competed for the binding of 125I-IL-4.</sentence>
+<sentence id="S12">Our data suggest that <coref ref="C19" type="IDENT" id="C21">IL-13</coref> utilizes <coref ref="C5" type="IDENT" id="C22">IL-4R</coref> and <coref ref="C22" type="PRON" id="C23">its</coref> signaling pathway, and <coref ref="C17" type="IDENT" id="C24">JAK2</coref> may play an important role in the function of <coref ref="C22" type="IDENT" id="C25">IL-4R</coref> and IL-13R in colon cancer cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

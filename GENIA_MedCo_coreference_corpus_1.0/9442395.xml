@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9442395">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9442395</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Temporal control of <coref min="expression" id="C1">IgH gene expression</coref> in developing B cells by <coref min="region" id="C2">the 3' locus control region</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The suggested roles of <coref ref="C2" min="regions" type="IDENT" id="C3">the downstream 3' regions acting as a Locus Control Region (LCR)</coref>, have allowed comparisons to be made between the regulation of the IgH locus with <coref min="systems" id="C4">other model systems</coref> <coref ref="C4" type="RELAT" id="C5">whose</coref> gene expression is governed by LCR activity.</sentence>
+<sentence id="S3">Here we summarize the importance of <coref min="3'lcr" type="IDENT" id="C6">the IgH 3'LCR</coref> and <coref min="role" id="C7"><coref ref="C6" type="PRON" id="C8">its</coref> putative functional role in <coref ref="C1" min="expression" type="IDENT" id="C9">IgH gene expression</coref></coref> and compare <coref ref="C7" type="PRON" id="C10">it</coref> with the 5'LCR regulatory region of the human beta-globin locus.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

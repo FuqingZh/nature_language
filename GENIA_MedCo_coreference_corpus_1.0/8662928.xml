@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8662928">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8662928</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C15">Receptors for <coref min="cytokines" id="C17"><coref id="C2">interleukin (IL)-10</coref> and <coref id="C6"><coref id="C43">IL-6-</coref>type cytokines</coref></coref></coref> use similar signaling mechanisms for inducing <coref min="transcription" id="C10">transcription through <coref min="elements" id="C8">IL-6 response elements</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The cytoplasmic domain of <coref ref="C15" type="PART-WHOLE" id="C3">the receptor for <coref ref="C2" id="C1">interleukin 10</coref> (IL-10R)</coref> contains <coref min="motifs" id="C4">two box 3 sequence motifs</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> have been identified in the signal-transducing receptor subunits for <coref ref="C6" type="IDENT" id="C7"><coref ref="C43" type="IDENT" id="C44">IL-6-</coref>type cytokines</coref> and noted to be required for activating <coref id="C20">STAT3</coref> and inducing <coref ref="C10" min="transcription" type="IDENT" id="C11">transcription through <coref ref="C8" min="elements" type="IDENT" id="C9"><coref ref="C44" type="IDENT" id="C45">IL-6-</coref>responsive elements</coref></coref>.</sentence>
+<sentence id="S3">To determine whether <coref ref="C3" type="IDENT" id="C12">the IL-10R</coref> has signaling functions similar to <coref ref="C15" type="PART-WHOLE" id="C13">IL-6R</coref> in cells normally expressing <coref ref="C15" id="C14">these receptors</coref>, leukocytes of the B-, T-, and NK-cell lineages were treated with either cytokine.</sentence>
+<sentence id="S4"><coref ref="C17" type="IDENT" id="C16">Both cytokines</coref> activated <coref id="C18">factors</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> bound to the sis-inducible element and included <coref id="C29">STAT1</coref> and <coref ref="C20" type="IDENT" id="C21">STAT3</coref>.</sentence>
+<sentence id="S5"><coref id="C23">The cell response</coref> to <coref ref="C1" type="IDENT" id="C22">IL-10</coref> characteristically differed from <coref ref="C23" type="PRON" id="C24">that</coref> to IL-2/IL-15, IL-4, and interferon gamma.</sentence>
+<sentence id="S6">The signaling capabilities of <coref ref="C12" type="IDENT" id="C25">the IL-10R</coref> for activating specific STAT proteins and inducing gene transcription were defined by reconstitution of receptor functions in transfected tissue culture cells.</sentence>
+<sentence id="S7">COS-1 cells, co-expressing <coref ref="C25" type="IDENT" id="C26">the human IL-10R</coref> and individual STAT proteins, confirmed a preference of <coref ref="C26" type="IDENT" id="C27">the IL-10R</coref> for <coref ref="C21" type="IDENT" id="C28">STAT3</coref> and <coref ref="C29" type="IDENT" id="C30">STAT1</coref>.</sentence>
+<sentence id="S8">Unlike many hematopoietin receptors, <coref ref="C27" type="IDENT" id="C31">the IL-10R</coref> did not detectably activate STAT5.</sentence>
+<sentence id="S9"><coref ref="C31" type="IDENT" id="C32">The IL-10R</coref>, together with reporter gene constructs containing different <coref ref="C45" type="IDENT" id="C46">IL-6-</coref>responsive gene elements, reconstituted in hepatoma cells <coref min="induction" id="C34">an induction of transcription by <coref ref="C22" type="IDENT" id="C33">IL-10</coref></coref> <coref ref="C34" type="RELAT" id="C35">that</coref> was comparable to that by <coref ref="C7" type="IDENT" id="C36">IL-6</coref>.</sentence>
+<sentence id="S10">This regulation could not be appreciably modified by enhanced expression of STAT proteins.</sentence>
+<sentence id="S11">The similar actions of <coref ref="C32" type="IDENT" id="C37">IL-10R</coref> and <coref ref="C13" type="IDENT" id="C38">IL-6R</coref> on the induction of endogenous <coref ref="C46" type="IDENT" id="C47">IL-6-</coref>responsive genes were demonstrated in hepatoma cells stably expressing <coref ref="C37" type="IDENT" id="C39">the IL-10R</coref>.</sentence>
+<sentence id="S12">These receptor functions required the presence of <coref ref="C4" min="motifs" type="IDENT" id="C40">the box 3 motifs</coref>, as shown by the analysis of the mouse IL-10R constructs containing progressively truncated cytoplasmic domains.</sentence>
+<sentence id="S13">The data demonstrate that <coref ref="C39" type="IDENT" id="C41">the IL-10R</coref>, unlike other members of the interferon receptor family, is highly effective in recruiting the signaling pathways of <coref ref="C15" min="receptors" type="PART-WHOLE" id="C42"><coref ref="C47" type="IDENT" id="C48">IL-6-</coref>type cytokine receptors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

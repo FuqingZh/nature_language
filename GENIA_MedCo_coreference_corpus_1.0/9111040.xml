@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9111040">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9111040</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Oncogenic forms of <coref id="C1">NOTCH1</coref> lacking either the primary binding site for <coref id="C2">RBP-Jkappa</coref> or nuclear localization sequences retain the ability to associate with <coref ref="C2" type="IDENT" id="C3">RBP-Jkappa</coref> and activate transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Truncated forms of <coref id="C4">the NOTCH1 transmembrane receptor</coref> engineered to resemble mutant forms of <coref ref="C1" type="IDENT" id="C5">NOTCH1</coref> found in certain cases of human T cell leukemia/lymphoma (T-ALL) efficiently induce T-ALL when expressed in the bone marrow of mice.</sentence>
+<sentence id="S3">Unlike full-sized NOTCH1, <coref min="forms" id="C6">two such truncated forms of <coref ref="C4" type="IDENT" id="C7">the protein</coref> either lacking a major portion of <coref id="C8">the extracellular domain (DeltaE)</coref> or consisting only of <coref id="C9">the intracellular domain (ICN)</coref></coref> were found to activate transcription in cultured cells, presumably through RBP-Jkappa response elements within DNA.</sentence>
+<sentence id="S4"><coref ref="C6" min="forms" type="IDENT" id="C10">Both truncated forms</coref> also bound to <coref ref="C3" type="IDENT" id="C11">the transcription factor RBP-Jkappa</coref> in extracts prepared from human and murine T-ALL cell lines.</sentence>
+<sentence id="S5">Transcriptional activation required the presence of a weak RBP-Jkappa-binding site within the NOTCH1 ankyrin repeat region of <coref ref="C9" type="IDENT" id="C12">the intracellular domain</coref>.</sentence>
+<sentence id="S6">Unexpectedly, <coref min="site" id="C13">a second, stronger RBP-Jkappa-binding site</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> lies within <coref ref="C12" type="IDENT" id="C15">the intracellular domain</coref> close to the transmembrane region and significantly augments association with <coref ref="C11" type="IDENT" id="C16">RBP-Jkappa</coref>, was not needed for oncogenesis or for transcriptional activation.</sentence>
+<sentence id="S7">While <coref ref="C15" type="IDENT" id="C17">ICN</coref> appeared primarily in the nucleus, <coref ref="C8" type="IDENT" id="C18">DeltaE</coref> localized to cytoplasmic and nuclear membranes, suggesting that intranuclear localization is not essential for oncogenesis or transcriptional activation.</sentence>
+<sentence id="S8">In support of this interpretation, mutation of putative nuclear localization sequences decreased nuclear localization and increased transcriptional activation by <coref min="deltae" id="C19">membrane-bound DeltaE</coref>.</sentence>
+<sentence id="S9"><coref min="activation" id="C20">Transcriptional activation</coref> by this mutant form of <coref ref="C19" min="deltae" type="IDENT" id="C21">membrane-bound DeltaE</coref> was approximately equivalent to <coref ref="C20" type="PRON" id="C22">that</coref> produced by <coref ref="C17" min="icn" type="IDENT" id="C23">intranuclear ICN</coref>.</sentence>
+<sentence id="S10">These data are most consistent with NOTCH1 oncogenesis and transcriptional activation being independent of association with <coref ref="C16" type="IDENT" id="C24">RBP-Jkappa</coref> at promoter sites.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

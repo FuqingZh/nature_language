@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7505113">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7505113</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The lymphotoxin promoter is stimulated by HTLV-I tax activation of <coref min="nf-kappa b" id="C1">NF-kappa B in human T-cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="activator" id="C2">The HTLV-I transcriptional activator tax</coref> was used to gain insight into the mechanism of lymphotoxin (LT; TNF-beta) gene induction.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C3">Tax-</coref>expressing cell lines produce <coref min="activity" id="C4">LT biologic activity</coref>.</sentence>
+<sentence id="S4">An LT promoter (LT-293) CAT construct that contained <coref min="site" id="C5">an NF-kappa B site</coref> was active in <coref min="cell line" id="C6">the LT-producing C81-66-45 cell line</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> contains defective HTLV-I but expresses <coref ref="C3" type="IDENT" id="C8">tax</coref>.</sentence>
+<sentence id="S5"><coref id="C9">The observation</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> <coref min="construct" id="C11">a mutated LT-kappa B construct (M1-CAT)</coref> was inactive in <coref ref="C6" type="IDENT" id="C12">C81-66-45</coref>, confirmed the importance of <coref ref="C1" min="nf-kappa b" type="OTHER" id="C13">NF-kappa B in LT gene expression</coref>.</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C14">Tax</coref> was transfected into HTLV-I-negative human T-cell lines.</sentence>
+<sentence id="S7">Jurkat T cells stably expressing tax contained elevated levels of <coref ref="C13" type="OTHER" id="C15">NF-kappa B</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> directly bound to <coref ref="C5" min="site" type="IDENT" id="C17">the LT-kappa B site</coref>.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C18">Tax</coref> co-transfected with reporter constructs into Jurkat cells maximally activated HTLV-I-LTR-CAT and kappa B-fos-CAT and also activated LT-293 to a lesser extent.</sentence>
+<sentence id="S9">In JM T cells, <coref ref="C18" type="IDENT" id="C19">tax</coref> induced <coref min="activity" id="C20">LT-293 activity</coref> by two- to four-fold, though there was no induction of <coref ref="C11" type="IDENT" id="C21">M1-CAT</coref>.</sentence>
+<sentence id="S10">The increase in <coref ref="C20" min="activity" type="OTHER" id="C22">LT-293 CAT activity</coref> mirrored the increase in <coref ref="C4" min="activity" type="IDENT" id="C23">LT biologic activity</coref> seen under these conditions.</sentence>
+<sentence id="S11">These studies, the first to demonstrate induction of LT promoter activity over basal levels, indicate that <coref ref="C19" type="OTHER" id="C24">HTLV-I tax</coref> causes low-level activation of both endogenous LT and the LT promoter, at least in part through activation of <coref ref="C15" type="IDENT" id="C25">NF-kappa B</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

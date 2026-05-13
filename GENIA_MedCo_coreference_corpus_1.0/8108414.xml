@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8108414">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8108414</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Autoregulation of <coref id="C1">the NF-kappa B transactivator RelA (p65)</coref> by multiple cytoplasmic inhibitors containing ankyrin motifs.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">RelA (p65)</coref> functions as the critical transactivating component of <coref min="complex" id="C3">the heterodimeric p50-p65 NF-kappa B complex</coref> and contains a high-affinity binding site for <coref ref="C3" type="PRON" id="C4"><coref id="C5">its</coref> cytoplasmic inhibitor</coref>, <coref type="APPOS" id="C6">I kappa B alpha</coref>.</sentence>
+<sentence id="S3">After cellular activation, <coref ref="C6" type="IDENT" id="C7">I kappa B alpha</coref> is rapidly degraded in concert with the induced nuclear translocation of NF-kappa B.</sentence>
+<sentence id="S4">The present study demonstrates that tumor necrosis factor alpha-induced degradation of <coref ref="C7" type="IDENT" id="C8">I kappa B alpha in human T cells</coref> is preceded by <coref ref="C8" type="PRON" id="C9">its</coref> rapid phosphorylation in vivo.</sentence>
+<sentence id="S5">However, these effects on <coref ref="C8" type="IDENT" id="C10">I kappa B alpha</coref> result in nuclear mobilization of only a fraction of the entire cytoplasmic pool of <coref ref="C2" type="OTHER" id="C11">RelA</coref>.</sentence>
+<sentence id="S6">Subsequent studies have revealed that (i) cytoplasmic RelA is stably associated not only with <coref ref="C10" type="IDENT" id="C12">I kappa B alpha</coref> but also with other ankyrin motif-rich proteins including the products of <coref id="C13">the NF-kappa B2 (p100)</coref> and NF-kappa B1 (p105) genes; (ii) in contrast to <coref ref="C11" type="IDENT" id="C14">RelA-</coref>I kappa B alpha, <coref ref="C14" type="IDENT" id="C15">RelA-</coref>p100 cytoplasmic complexes are not dissociated following tumor necrosis factor alpha activation; (iii) <coref ref="C13" type="IDENT" id="C16">p100</coref> functions as a potent inhibitor of <coref ref="C15" type="IDENT" id="C17">RelA-</coref>mediated transcription in vivo; (iv) the interaction of <coref ref="C17" type="IDENT" id="C18">RelA</coref> and <coref ref="C16" type="IDENT" id="C19">p100</coref> involves the conserved Rel homology domain of both proteins but not the nuclear localization signal of <coref ref="C18" type="IDENT" id="C20">RelA</coref>, <coref ref="C20" type="RELAT" id="C21">which</coref> is required for I kappa B alpha binding; (v) p100 inhibition of <coref ref="C20" type="IDENT" id="C22">RelA</coref> function requires <coref min="domain" id="C23">the C-terminal ankyrin motif domain</coref>, <coref ref="C23" type="RELAT" id="C24">which</coref> mediates cytoplasmic retention of <coref ref="C22" type="IDENT" id="C25">RelA;</coref> and (vi) as observed with <coref ref="C12" type="IDENT" id="C26">I kappa B alpha</coref>, nuclear RelA stimulates p100 mRNA and protein expression.</sentence>
+<sentence id="S7">These findings thus reveal the presence of <coref min="pathway" id="C27">a second inducible autoregulated inhibitory pathway</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> helps ensure the rapid but transient action of nuclear NF-kappa B.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

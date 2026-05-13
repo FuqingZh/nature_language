@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8282803">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8282803</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Steroid-resistant asthma.</sentence>
+<sentence id="S2">Cellular mechanisms contributing to inadequate response to <coref min="therapy" id="C1">glucocorticoid therapy</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">The current study examined whether alterations in glucocorticoid receptor (GR) binding contribute to poor response to <coref ref="C1" min="therapy" type="OTHER" id="C2">glucocorticoid therapy in asthma</coref>.</sentence>
+<sentence id="S4"><coref min="patients" id="C3">29 asthma patients with forced expiratory volume in 1 s (FEV1) &lt; 70% predicted</coref> were studied.</sentence>
+<sentence id="S5"><coref ref="C3" type="IDENT" id="C4">Patients</coref> were classified as <coref id="C5">steroid sensitive (SS)</coref> if <coref ref="C5" type="PRON" id="C6">their</coref> morning FEV1 increased &gt; 30% after a 1-wk course of oral prednisone 20 mg twice daily and <coref id="C7">steroid resistant (SR)</coref> if <coref ref="C7" type="PRON" id="C8">they</coref> failed to increase &gt; 15%.</sentence>
+<sentence id="S6">PBMC obtained from <coref ref="C5 C6" min="groups" type="WHOLE-PART" id="C9">these two groups</coref>, <coref ref="C9" type="APPOS" id="C10">17 SR and 12 SS</coref>, as well as <coref id="C11">12 normal controls</coref> were analyzed.</sentence>
+<sentence id="S7"><coref ref="C5" type="IDENT" id="C12">SR patients</coref> had two distinguishable GR binding abnormalities: <coref ref="C12" type="PART-WHOLE" id="C13">15 of the 17 SR patients</coref> demonstrated a significantly reduced GR binding affinity, as compared with <coref ref="C7" type="IDENT" id="C14">SS patients</coref> (P = 0.0001) and <coref ref="C11" type="IDENT" id="C15">normal controls</coref> (P = 0.0001).</sentence>
+<sentence id="S8">This defect was localized to <coref id="C16">T cells</coref> and reverted to normal after 48 h in culture media.</sentence>
+<sentence id="S9">However, incubation with a combination of <coref id="C17">IL-2</coref> and <coref id="C18">IL-4</coref> sustained this abnormality.</sentence>
+<sentence id="S10"><coref ref="C12" type="PART-WHOLE" id="C19">The other two SR patients</coref> had an abnormally low GR number with <coref id="C20">normal binding affinity</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> was not limited to <coref ref="C16" type="IDENT" id="C22">T cells</coref>.</sentence>
+<sentence id="S11">Furthermore, GR number failed to normalize after incubation in media alone or <coref ref="C17" type="IDENT" id="C23">IL-2</coref> and <coref ref="C18" type="IDENT" id="C24">IL-4</coref>.</sentence>
+<sentence id="S12">Therefore, SR asthma may be due to more than one abnormality, the majority related to a reversible cytokine-induced reduction in GR binding affinity and the second related to an irreversible reduction in GR number.</sentence>
+<sentence id="S13">These findings may have important implications for the design of alternative treatment approaches for recalcitrant asthma.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

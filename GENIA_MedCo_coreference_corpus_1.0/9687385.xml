@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9687385">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9687385</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Ciprofloxacin</coref> induces an immunomodulatory stress response in <coref min="lymphocytes" id="C2">human T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Exposure of cells to adverse environmental conditions invokes a genetically programmed series of events resulting in the induction of specific genes.</sentence>
+<sentence id="S3"><coref ref="C1" min="antibiotic" type="IDENT" id="C3">The fluoroquinolone antibiotic ciprofloxacin</coref> has recently been reported to upregulate interleukin-2 (IL-2) gene induction.</sentence>
+<sentence id="S4">In the present investigation, the effect of <coref ref="C3" type="IDENT" id="C4">ciprofloxacin</coref> at supratherapeutic concentrations on immediate-early (&lt;2 h) gene expression in <coref ref="C2" min="lymphocytes" type="IDENT" id="C5">primary human peripheral blood lymphocytes</coref> was studied with Northern blots.</sentence>
+<sentence id="S5">In addition, transcriptional activity of <coref id="C6">IL-2</coref> and <coref min="enhancer" id="C7">metallothionein enhancer</coref> and promoter regions and <coref min="transcription factors" id="C8">transcription factors AP-1, NF-kappaB, and NF-AT</coref> were analyzed by chloramphenicol acetyltransferase (CAT) and electrophoretic mobility shift assays, respectively.</sentence>
+<sentence id="S6"><coref min="concentration" id="C9">The concentration of c-fos, c-jun, c-myc, junB, and fra-1 mRNAs</coref> was increased in activated peripheral blood lymphocytes incubated with <coref ref="C4" type="IDENT" id="C10">ciprofloxacin</coref> compared to <coref ref="C9" type="PRON" id="C11">that</coref> in untreated controls.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C12">Ciprofloxacin</coref> increased CAT activity in stimulated lymphocytes transfected with plasmids containing either the <coref ref="C6" type="IDENT" id="C13">IL-2</coref> or <coref ref="C7" min="enhancer" type="IDENT" id="C14">metallothionein enhancer</coref>.</sentence>
+<sentence id="S8">Furthermore, among <coref ref="C8" min="transcription factors" type="IDENT" id="C15">the transcription factors</coref> tested, AP-1 activity was increased in stimulated purified T helper lymphocytes incubated with <coref ref="C12" type="IDENT" id="C16">ciprofloxacin</coref> compared to drug-free controls.</sentence>
+<sentence id="S9">Taken together, <coref ref="C16" type="IDENT" id="C17">ciprofloxacin</coref> increased the levels of immediate-early transcripts, enhanced IL-2 and metallothionein promoter induction, and upregulated AP-1 concentrations in <coref ref="C5" min="lymphocytes" type="IDENT" id="C18">primary lymphocytes</coref>, reflecting a program commonly observed in mammalian stress responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

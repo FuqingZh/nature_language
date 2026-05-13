@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8325322">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8325322</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Occurrence of a silencer of the interleukin-2 gene in naive but not in memory resting T helper lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In the immune system the first activation of a naive T cell by antigen is a key step in the shaping of the peripheral T cell specificity repertoire and maintenance of self-tolerance.</sentence>
+<sentence id="S3">In the present study, analysis of the interleukin-2 (IL-2) gene activation shows that naive human helper T cells (cord blood CD4+ T cells, adult CD4+CD45RO- T cells) regulate IL-2 transcription by a mechanism involving both a silencer and an activator acting on the purine-rich IL-2 promoter elements (NF-AT binding sites).</sentence>
+<sentence id="S4">By contrast, <coref id="C1">memory cells</coref>, either in vitro activated helper T cells reverting to a resting state, or CD4+ T (memory) clones, or CD4+CD45RO+ T cells isolated ex vivo, no longer have a silencer.</sentence>
+<sentence id="S5"><coref ref="C1" type="PRON" id="C2">Their</coref> IL-2 transcription seems to be controlled solely by the transition from inactive to active functional state of <coref min="transcription factor" id="C3">a positive transcription factor binding to these promoter elements</coref> as well as <coref ref="C3" type="PRON" id="C4">its</coref> cytoplasmic or nuclear location: in resting memory T cells <coref id="C5">the activator</coref> is located in the cytoplasm and is inactive, whereas in stimulated cells <coref ref="C5" type="PRON" id="C6">it</coref> is functional in promoting transcription and now resides in the nucleus.</sentence>
+<sentence id="S6">Thus, the regulation of the gene coding for the main T cell growth factor changes irreversibly after the first encounter of T cells with antigen.</sentence>
+<sentence id="S7">It is most likely that the presence of a silencer contributes to the more stringent activation requirements of naive CD4+ T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

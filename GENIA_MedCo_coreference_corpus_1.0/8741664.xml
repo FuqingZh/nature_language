@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8741664">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8741664</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[NGFI-B/nur77 family involved in T-cell apoptosis]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">NGFI-B/nur77</coref> is a member of the steroid receptor superfamily.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">NGFI-B/nur77</coref> and <coref ref="C2" type="PRON" id="C3">its</coref> related genes constitute <coref id="C4">a family</coref> and <coref ref="C4" type="IDENT" id="C5">the NGFI-B/nur77 family</coref> consists of <coref min="subtypes" id="C6">three subtypes</coref>, named <coref ref="C6" type="IDENT" id="C7">nur77 alpha, nur77 beta, nur77 gamma</coref>.</sentence>
+<sentence id="S4">We cloned <coref id="C8">human nur77 beta cDNA</coref>, called <coref ref="C8" type="IDENT" id="C9">TINUR</coref>.</sentence>
+<sentence id="S5">Although <coref ref="C2" type="IDENT" id="C10">NGFI-B/nur77</coref> is essential for <coref min="apoptosis" id="C13"><coref id="C23">TCR-</coref>mediated apoptosis in T-cell hybridomas</coref>, the reports on nur77 knock-out mice and nur77 dominant negative transgenic mice suggest that there is a functional redundancy among <coref ref="C5" min="family" type="IDENT" id="C11">NGFI-B/nur77 family</coref>.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C12">NGFI-B/nur77</coref> binds to the response element by <coref id="C16">monomer</coref> or heterodimer with <coref id="C20">retinoid X receptor (RXR)</coref>.</sentence>
+<sentence id="S7">Assuming that <coref id="C18">9-cis-retinoic acid (9-cis-RA)</coref> inhibits <coref ref="C13" min="apoptosis" type="IDENT" id="C14"><coref ref="C23" type="IDENT" id="C24">TCR-</coref>mediated apoptosis</coref>, <coref ref="C12" type="IDENT" id="C15">nur77</coref> may cause apoptosis by <coref ref="C16" type="IDENT" id="C17">monomer</coref> in the absence of <coref ref="C18" type="IDENT" id="C19">9-cis-RA</coref> and may inhibit apoptosis by heterodimer with <coref ref="C20" type="IDENT" id="C21">RXR</coref> in the presence of <coref ref="C19" type="IDENT" id="C22">9-cis-RA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

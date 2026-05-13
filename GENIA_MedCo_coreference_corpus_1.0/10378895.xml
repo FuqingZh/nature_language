@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10378895">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10378895</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Downregulation of <coref min="gene" id="C1">Wilms' tumor gene (WT1)</coref> is <coref min="prerequisite" id="C2">not a prerequisite for erythroid or megakaryocytic differentiation of <coref id="C3">the leukemic cell line K562</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="gene" type="IDENT" id="C4">The Wilms' tumor gene (WT1)</coref> encodes a transcription factor of the zinc finger type.</sentence>
+<sentence id="S3">A high expression of <coref ref="C4" type="IDENT" id="C5">WT1</coref> has been detected in a range of acute leukemias, and <coref ref="C5" type="IDENT" id="C6">WT1</coref> is downregulated during induced differentiation of some leukemic cell lines.</sentence>
+<sentence id="S4">Overexpression of <coref ref="C6" type="IDENT" id="C7">WT1</coref> in some myeloid cell lines confers resistance to differentiation induction.</sentence>
+<sentence id="S5">These observations suggest that a high WT1 expression in hematopoietic cells is incompatible with differentiation.</sentence>
+<sentence id="S6">In this study, each of <coref min="isoforms" id="C8">the four different isoforms of <coref ref="C7" type="IDENT" id="C9">WT1</coref></coref> was constitutively overexpressed in <coref ref="C3" type="IDENT" id="C10">the leukemic cell line K562</coref>.</sentence>
+<sentence id="S7"><coref ref="C10" min="cells" type="IDENT" id="C11">K562 cells</coref> express <coref min="wt1" id="C12">endogenous WT1</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> is downregulated as a response to induced differentiation along the erythroid and megakaryocytic pathways.</sentence>
+<sentence id="S8">We now demonstrate that a forced exogenous expression of <coref ref="C8" min="isoforms" type="IDENT" id="C14">the four different isoforms of <coref ref="C9" type="IDENT" id="C15">WT1</coref></coref> in <coref ref="C11" type="IDENT" id="C16">K562</coref> does not affect the differentiation response, as judged by accumulation of hemoglobin in response to hemin or the expression of megakaryocytic cell surface markers in response to 12-O-tetradecanoylphorbol-13-acetate (TPA).</sentence>
+<sentence id="S9">We conclude that downregulation of <coref ref="C15" type="IDENT" id="C17">WT1</coref> during induced differentiation of <coref ref="C16" min="cells" type="IDENT" id="C18">K562 cells</coref> is <coref ref="C2" min="prerequisite" type="IDENT" id="C19">not a prerequisite for erythroid or megakaryocytic differentiation of <coref ref="C18" min="cells" type="IDENT" id="C20">these cells</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

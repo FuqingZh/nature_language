@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9115394">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9115394</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A negative role for <coref min="kinase" id="C1">phosphoinositide 3-kinase</coref> in T-cell antigen receptor function.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: A delicate balance between positive and negative regulatory mechanisms during T-cell activation determines the specificity and magnitude of an immune response.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">Phosphoinositide 3-kinase (PI 3-kinase)</coref> is activated by a diverse set of <coref id="C3">receptors</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> determine T-cell function, including <coref id="C5">the T-cell antigen receptor (TCR)</coref>, the costimulatory receptor CD28, and negative regulators of T-cell activation such as CTLA-4.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C6">PI 3-kinase</coref> is also regulated by <coref min="cytokines" id="C7">the haematopoietic cytokines</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> determine T-cell differentiation and lymphocyte proliferation.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C9">PI 3-kinase</coref> can thus dynamically influence the outcome of the immune reactions at various stages.</sentence>
+<sentence id="S6">In this study, we investigated the importance of <coref ref="C9" type="IDENT" id="C10">PI 3-kinase</coref> in TCR-directed T-cell activation using activated or inhibitory versions of <coref ref="C10" type="IDENT" id="C11">PI 3-kinase</coref>.</sentence>
+<sentence id="S7">RESULTS: Certain aspects of TCR responses such as the induction of transcriptional activity of AP1 and serum response factor were not affected by expression of the mutant forms of <coref ref="C11" type="IDENT" id="C12">PI 3-kinase</coref>.</sentence>
+<sentence id="S8">We found, however, that <coref ref="C12" type="IDENT" id="C13">PI 3-kinase</coref> profoundly influenced the transactivation capacity of 'nuclear factor of activated T cells' (NF-AT) elicited by <coref ref="C5" type="IDENT" id="C14">the TCR</coref>: expression of an activated form of <coref ref="C13" type="IDENT" id="C15">PI 3-kinase</coref> inhibited TCR-mediated NF-AT responses, whereas expression of a dominant negative mutant of <coref ref="C15" type="IDENT" id="C16">PI 3-kinase</coref> potently enhanced TCR-controlled NF-AT induction.</sentence>
+<sentence id="S9">These effects of <coref ref="C16" type="IDENT" id="C17">PI 3-kinase</coref> were not mediated by previously identified PI 3-kinase effectors, such as <coref id="C18">protein kinase B</coref>, <coref ref="C18" min="regulator" type="APPOS" id="C19">a positive regulator of <coref ref="C17" type="IDENT" id="C20">PI 3-kinase</coref></coref>, or the GTPase Rac, and are therefore likely to involve a novel, as yet unknown, effector molecule.</sentence>
+<sentence id="S10">CONCLUSIONS: Our results establish that <coref ref="C20" type="IDENT" id="C21">PI 3-kinase</coref> can both positively and negatively regulate T-cell function, and uncover a previously unrecognized function for <coref ref="C21" type="IDENT" id="C22">PI 3-kinase</coref> in T cells as a selective negative regulator of TCR-signalling events and therefore as a determinant of T-cell homeostasis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

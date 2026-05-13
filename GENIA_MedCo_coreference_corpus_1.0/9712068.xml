@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9712068">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9712068</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Inducible nitric oxide</coref>: <coref ref="C1" min="inhibitor" type="APPOS" id="C2">an autoregulatory feedback inhibitor of <coref min="inflammation" id="C3">vascular inflammation</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Inducible nitric oxide (iNO)</coref> is produced at sites of <coref ref="C3" min="inflammation" type="IDENT" id="C5">vascular inflammation</coref> by resident and nonresident vascular wall cells, but <coref ref="C4" type="PRON" id="C6">its</coref> role in the inflammatory process is not known.</sentence>
+<sentence id="S3">In this study, we show that a novel function of <coref ref="C4" type="IDENT" id="C7">iNO</coref> is to terminate inflammatory processes.</sentence>
+<sentence id="S4">We find that <coref ref="C7" type="IDENT" id="C8">iNO</coref> produced by <coref min="cells" id="C9">murine macrophage-like cells</coref>, <coref ref="C9" type="APPOS" id="C10">RAW264.7</coref>, can inhibit cytokine-induced endothelial cell activation in a separated and mixed endothelial-RAW264.7 coculture system.</sentence>
+<sentence id="S5">Both iNO production and endothelial VCAM-1 expression were induced simultaneously with <coref id="C11">bacterial LPS and murine-specific IFN-gamma</coref>.</sentence>
+<sentence id="S6">Inhibition of iNO synthase (iNOS) activity with N omega-monomethyl-L-arginine in endothelial-RAW264.7 cocultures, stimulated with <coref ref="C11" type="IDENT" id="C12">murine-specific IFN-gamma and LPS</coref>, decreased iNO production by 86%, augmented VCAM-1 and iNOS expression in endothelial and RAW264.7 cells, respectively, and increased monocyte adhesion to the endothelial cell surface.</sentence>
+<sentence id="S7">Transient transfection studies using various VCAM-1 promoter constructs demonstrated that inhibitory effects of <coref ref="C8" type="IDENT" id="C13">iNO</coref> on VCAM-1 gene transcription were mediated, in part, by inhibitory effects of <coref ref="C13" type="IDENT" id="C14">iNO</coref> on kappa B cis-acting elements.</sentence>
+<sentence id="S8">Immunofluorescence studies using an Ab to the RelA (p65) subunit of <coref id="C15">nuclear factor-kappa B</coref> revealed that <coref ref="C14" type="IDENT" id="C16">iNO</coref> inhibited the activation of <coref ref="C15" type="IDENT" id="C17">nuclear factor-kappa B</coref>.</sentence>
+<sentence id="S9">These studies indicate that <coref ref="C16" type="IDENT" id="C18">iNO</coref> attenuates iNOS expression in macrophages and inhibits monocyte adhesion to endothelial cells, and suggest that <coref ref="C18" min="ino" type="IDENT" id="C19">endogenously derived iNO</coref> may be an important autoregulatory inhibitor of <coref ref="C5" min="inflammation" type="IDENT" id="C20">vascular inflammation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

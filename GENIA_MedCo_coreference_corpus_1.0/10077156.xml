@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10077156">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10077156</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glucocorticoid hormone suppression of <coref min="cytostasis" id="C1">human neutrophil-mediated tumor cell cytostasis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In the present study, we have investigated the effect of glucocorticoid hormones on <coref ref="C1" min="cytostasis" type="IDENT" id="C2">neutrophil-mediated tumor cell cytostasis</coref> and found that hydrocortisone and <coref min="hormone" id="C3">a synthetic hormone</coref>, <coref ref="C3" type="APPOS" id="C4">dexamethasone (Dex)</coref>, inhibited cytostasis in the presence or absence of tumor necrosis factor-alpha.</sentence>
+<sentence id="S3">The effect of <coref ref="C3" type="IDENT" id="C5">Dex</coref> was completely reversed by <coref min="antagonist" id="C6">a glucocorticoid receptor antagonist</coref>, <coref ref="C6" type="APPOS" id="C7">RU38486</coref>.</sentence>
+<sentence id="S4">To clarify the underlying mechanisms, we examined <coref min="effects" id="C8">effects of <coref ref="C5" type="IDENT" id="C9">Dex</coref> on the binding avidity of <coref min="integrin" id="C10">beta2 integrin</coref> on <coref min="surface" id="C11">the neutrophil surface</coref></coref> and how <coref ref="C8" type="PRON" id="C12">these</coref> might in turn affect neutrophil-to-tumor cell binding.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C13">Dex</coref> was found to inhibit these neutrophil properties, and <coref ref="C6" type="IDENT" id="C14">RU38486</coref> completely suppressed both forms of Dex inhibition.</sentence>
+<sentence id="S6">Taken together, our findings suggest that glucocorticoid hormone inhibition of <coref ref="C2" min="cytostasis" type="IDENT" id="C15">neutrophil-mediated tumor cell cytostasis</coref> is at least partially due to a lowering of the ligand binding avidity of <coref ref="C10" min="integrin" type="IDENT" id="C16">beta2 integrin</coref> on <coref ref="C11" min="surface" type="IDENT" id="C17">the neutrophil surface</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

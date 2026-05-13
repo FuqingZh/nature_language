@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9122255">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9122255</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Neuronal (type I) nitric oxide synthase regulates <coref min="activity" id="C1">nuclear factor kappaB activity</coref> and <coref min="expression" id="C2">immunologic (type II) nitric oxide synthase expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Nitric oxide</coref> subserves diverse physiologic roles in the nervous system.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">NO</coref> is produced from at least three different NO synthase (NOS) isoforms: <coref id="C5">neuronal NOS (nNOS)</coref>, endothelial NOS, and <coref id="C6">immunologic NOS (iNOS)</coref>.</sentence>
+<sentence id="S4">We show that <coref ref="C5" type="IDENT" id="C7">nNOS</coref> is the predominant isoform constitutively expressed in glia.</sentence>
+<sentence id="S5">NO derived from <coref ref="C7" type="IDENT" id="C8">nNOS</coref> in glia inhibits <coref id="C9">the transcription factor nuclear factor kappaB (NF kappaB)</coref> as NOS inhibitors enhance basal NF kappaB activation.</sentence>
+<sentence id="S6"><coref id="C10">Pyrrolidine dithiocarbamate (PDTC)</coref> is an inhibitor of <coref ref="C9" type="IDENT" id="C11">NF kappaB</coref> in most cells; however, we show that <coref ref="C10" type="IDENT" id="C12">PDTC</coref> is also a potent scavenger of <coref ref="C4" type="IDENT" id="C13">NO</coref> through formation of mononitrosyl iron complexes with <coref ref="C12" type="IDENT" id="C14">PDTC</coref>.</sentence>
+<sentence id="S7">In <coref min="cells" id="C15">Jurkat cells</coref>, <coref ref="C15" min="cell line" type="APPOS" id="C16">a human T-cell lymphoma cell line</coref>, tumor necrosis factor-alpha (TNF-alpha) induces <coref min="activation" id="C17">NF kappaB activation</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> is inhibited by <coref ref="C14" type="IDENT" id="C19">PDTC</coref>.</sentence>
+<sentence id="S8">Contrary to the results in <coref ref="C15" min="cells" type="IDENT" id="C20">Jurkat cells</coref>, <coref ref="C19" type="IDENT" id="C21">PDTC</coref> did not inhibit tumor necrosis factor-alpha-induced NF kappaB activation in <coref id="C22">astrocytes</coref>; instead <coref ref="C21" type="IDENT" id="C23">PDTC</coref> <coref ref="C23" type="PRON" id="C24">itself</coref> induces <coref min="activation" id="C25">NF kappaB activation</coref> in <coref ref="C22" type="IDENT" id="C26">astrocytes</coref>, and this may be related to scavenging of endogenously produced NO by the PDTC iron complex.</sentence>
+<sentence id="S9">In <coref ref="C26" type="IDENT" id="C27">astrocytes</coref> <coref ref="C23" type="IDENT" id="C28">PDTC</coref> also dramatically induces <coref ref="C6" min="enzyme" type="IDENT" id="C29">the NF kappaB-dependent enzyme</coref>, <coref ref="C29" type="APPOS" id="C30">iNOS</coref>, supporting the physiologic relevance of endogenous NO regulation of <coref ref="C11" type="IDENT" id="C31">NF kappaB</coref>.</sentence>
+<sentence id="S10"><coref ref="C25" min="activation" type="IDENT" id="C32">NF kappaB activation</coref> in glia from mice lacking <coref ref="C7" type="IDENT" id="C33">nNOS</coref> responds more rapidly to <coref ref="C28" type="IDENT" id="C34">PDTC</coref> compared with astrocytes from wild-type mice.</sentence>
+<sentence id="S11">Our data suggest that <coref ref="C33" type="IDENT" id="C35">nNOS</coref> in <coref ref="C27" type="IDENT" id="C36">astrocytes</coref> regulates <coref ref="C1" min="activity" type="IDENT" id="C37">NF kappaB activity</coref> and <coref ref="C2" min="expression" type="IDENT" id="C38">iNOS expression</coref>, and indicate a novel regulatory role for <coref ref="C35" type="IDENT" id="C39">nNOS</coref> in tonically suppressing central nervous system, NF kappaB-regulated genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8687429">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8687429</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C16">HIV-1 tat</coref> induces the expression of a new hematopoietic cell-specific transcription factor and downregulates <coref min="expression" id="C6">MIP-1 alpha gene expression</coref> in activated T-cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">MIP-1 alpha</coref> is <coref min="chemokine" id="C1">a secreted chemokine</coref> <coref ref="C1" type="IDENT" id="C2">which</coref> can inhibit hematopoietic stem cells and modulate inflammatory responses.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">It</coref> is also an inhibitor of HIV replication in CD8+ T-cells.</sentence>
+<sentence id="S4"><coref ref="C6" min="expression" type="IDENT" id="C5">The expression of MIP-1 alpha</coref> is induced during cellular activation of CD4+ T-cells and monocytes.</sentence>
+<sentence id="S5"><coref ref="C5" type="IDENT" id="C7">It</coref> is also expressed in <coref min="b-cells" id="C10">transformed B-cells</coref>.</sentence>
+<sentence id="S6">We have previously identified <coref min="family" id="C8">a new transcription factor family (the MNP family)</coref> <coref ref="C8" type="RELAT" id="C9">whose</coref> expression is crucial for the induction of MIP-1 alpha transcription during cellular activation and in <coref ref="C10" min="cells" type="IDENT" id="C11">transformed B cells</coref>.</sentence>
+<sentence id="S7">Monocytes and <coref ref="C11" min="b-cells" type="IDENT" id="C12">transformed B-cells</coref> normally express <coref id="C13">MNP-1</coref> strongly and <coref id="C14">MNP-2</coref> weakly, while T-cells strongly express only <coref ref="C14" type="IDENT" id="C15">MNP-2</coref>.</sentence>
+<sentence id="S8">Recently, we reported that <coref ref="C16" type="IDENT" id="C17">HIV-1 tat</coref> downregulates <coref ref="C5" min="expression" type="IDENT" id="C18">MIP-1 alpha expression</coref> in <coref min="t-cells" id="C20">Jurkat T-cells</coref>.</sentence>
+<sentence id="S9">In this report we show induction of <coref ref="C13" type="IDENT" id="C19">MNP-1</coref> in <coref ref="C20" min="t-cells" type="OTHER" id="C21">Jurkat T-cells expressing <coref ref="C17" type="IDENT" id="C22">HIV-1 tat</coref></coref>.</sentence>
+<sentence id="S10">Expression of neither HTLV-1 tax in <coref ref="C20" min="t-cells" type="IDENT" id="C23">Jurkat T-cells</coref> nor EBV in B-cells had any effect on MNP-1 or MNP-2 expression, showing that the effect is specific for <coref ref="C22" type="IDENT" id="C25">HIV-1 tat</coref>.</sentence>
+<sentence id="S11">We propose that <coref ref="C25" type="IDENT" id="C26">HIV-1 tat</coref> may inhibit <coref ref="C18" min="expression" type="IDENT" id="C27">MIP-1 alpha expression</coref> by inducing MNP-1 expression in T-cells, probably by either competing with <coref ref="C15" type="IDENT" id="C28">MNP-2</coref> for binding to the MIP-1 alpha promoter or by sequestering <coref ref="C28" type="PRON" id="C29">it</coref> into inactive forms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8143095">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8143095</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Comparative mapping of <coref id="C1">SRY</coref> in <coref id="C2">the great apes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cytogenetic studies of the primate Y chromosomes have suggested that <coref min="rearrangements" id="C3">extensive rearrangements</coref> have occurred during evolution of <coref ref="C2" type="IDENT" id="C4">the great apes</coref>.</sentence>
+<sentence id="S3">We have used in situ hybridization to define <coref ref="C3" type="IDENT" id="C5">these rearrangements</coref> at the molecular level.</sentence>
+<sentence id="S4">pHU-14, a probe including sequences from <coref ref="C1" type="IDENT" id="C6">the sex determining gene SRY</coref>, hybridizes close to the early replicating pseudoautosomal segment in a telomeric or subtelomeric position of the Y chromosomes of <coref ref="C4" type="OTHER" id="C7">all great apes</coref>.</sentence>
+<sentence id="S5">The low copy repeat detected by the probe Fr35-II is obviously included in Y chromosomal rearrangements during hominid evolution.</sentence>
+<sentence id="S6">These results, combined with previous studies, suggest that <coref min="y chromosome" id="C8">the Y chromosome in <coref ref="C7" type="OTHER" id="C9">great apes</coref></coref> has a conserved region including the pseudoautosomal region and the testis-determining region.</sentence>
+<sentence id="S7">The rest of <coref ref="C8" type="IDENT" id="C10">the Y chromosome</coref> has undergone several rearrangements in the different great apes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

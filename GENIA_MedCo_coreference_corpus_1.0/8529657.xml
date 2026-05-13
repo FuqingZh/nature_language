@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8529657">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8529657</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Transcriptional activation and repression</coref>, <coref ref="C1" min="properties" type="APPOS" id="C2">two properties of <coref min="factor" id="C3">the lymphoid-specific transcription factor Oct-2a</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="factor" type="IDENT" id="C4">The lymphoid-specific transcription factor Oct-2a</coref> contains <coref min="domains" id="C5"><coref min="domains" id="C6">two transcriptional activation domains</coref> <coref ref="C5" type="RELAT" id="C7">which</coref> are located within <coref min="regions" id="C8">the N-terminal and C-terminal regions</coref></coref>.</sentence>
+<sentence id="S3">To study <coref ref="C6" type="PRON" id="C9">their</coref> differential activation properties, we linked the isolated effector domains to the GAL4 DNA-binding domain.</sentence>
+<sentence id="S4">We have shown that <coref ref="C8" min="regions" type="IDENT" id="C10">both activating regions of <coref ref="C4" type="IDENT" id="C11">Oct-2a</coref></coref>, isolated from <coref ref="C10" type="PRON" id="C12">their</coref> natural context, can activate transcription as promoter factors.</sentence>
+<sentence id="S5">In contrast to <coref min="terminus" id="C13">the C-terminus</coref>, activation by <coref min="domain" id="C14">the N-terminal domain</coref> is dependent on a yet unidentified factor(s) binding to the simian virus 40 enhancer.</sentence>
+<sentence id="S6">The results obtained by duplication of <coref ref="C6" min="domains" type="IDENT" id="C15">activation domains</coref> or <coref ref="C15" type="PRON" id="C16">their</coref> mixed combination suggest that <coref ref="C15" min="domains" type="IDENT" id="C17">the domains</coref> are functionally independent.</sentence>
+<sentence id="S7">However, activation from a remote position could only be achieved with <coref ref="C13" min="terminus" type="IDENT" id="C18">the C-terminus of <coref ref="C11" type="IDENT" id="C19">Oct-2a</coref></coref> in B cells.</sentence>
+<sentence id="S8">In lymphoid cells, higher activation levels were observed, suggesting that distinct B-cell-specific cofactors in concert with the effector domains of <coref ref="C19" type="IDENT" id="C20">Oct-2a</coref> might be involved in mediating transcription from proximal and remote positions.</sentence>
+<sentence id="S9">Furthermore, we identified a repression domain at <coref ref="C14" min="terminus" type="IDENT" id="C21">the N-terminus of <coref ref="C20" type="IDENT" id="C22">Oct-2a</coref></coref>.</sentence>
+<sentence id="S10">When transferred to a potent activator, transcriptional stimulation was inhibited efficiently.</sentence>
+<sentence id="S11">These results underscore the modular structure of <coref ref="C22" type="IDENT" id="C23">Oct-2a</coref> with separable domains for activation and repression and suggest that <coref ref="C23" type="IDENT" id="C24">Oct-2a</coref> might have complex regulatory functions in vivo.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

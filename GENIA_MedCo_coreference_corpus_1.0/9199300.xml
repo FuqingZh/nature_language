@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9199300">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9199300</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Comparison of the transactivation domains of <coref id="C1"><coref id="C2">Stat5</coref> and <coref id="C3">Stat6</coref></coref> in lymphoid cells and <coref min="cells" id="C4">mammary epithelial cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C5">Stat (signal transducers and activators of transcription) and Jak (Janus kinases) proteins</coref> are central components in the signal transduction events in hematopoietic and epithelial cells.</sentence>
+<sentence id="S3"><coref ref="C5" type="PRON" id="C6">They</coref> are rapidly activated by various cytokines, hormones, and growth factors.</sentence>
+<sentence id="S4">Upon ligand binding and cytokine receptor dimerization, Stat proteins are phosphorylated on tyrosine residues by Jak kinases.</sentence>
+<sentence id="S5">Activated Stat proteins form homo- or heterodimers, translocate to the nucleus, and induce transcription from responsive genes.</sentence>
+<sentence id="S6"><coref ref="C1" type="IDENT" id="C7"><coref ref="C2" type="IDENT" id="C8">Stat5</coref> and <coref ref="C3" type="IDENT" id="C9">Stat6</coref></coref> are transcription factors active in <coref ref="C4" min="cells" type="IDENT" id="C10">mammary epithelial cells</coref> and immune cells.</sentence>
+<sentence id="S7">Prolactin activates <coref ref="C8" type="IDENT" id="C11">Stat5</coref>, and interleukin-4 (IL-4) activates <coref ref="C9" type="IDENT" id="C12">Stat6</coref>.</sentence>
+<sentence id="S8"><coref ref="C7" min="cytokines" type="PRON" id="C13">Both cytokines</coref> are able to stimulate cell proliferation, differentiation, and survival.</sentence>
+<sentence id="S9">We investigated <coref min="potential" id="C14">the transactivation potential of <coref ref="C12" type="IDENT" id="C15">Stat6</coref></coref> and found that <coref ref="C14" type="PRON" id="C16">it</coref> is not restricted to lymphocytes.</sentence>
+<sentence id="S10">IL-4-dependent activation of <coref ref="C15" type="IDENT" id="C17">Stat6</coref> was also observed in <coref min="cells" id="C18">HC11 mammary epithelial cells</coref>.</sentence>
+<sentence id="S11">In <coref ref="C18" min="cells" type="IDENT" id="C19">these cells</coref>, Stat6 activation led to <coref min="induction" id="C20">the induction of <coref min="promoter" id="C21">the beta-casein gene promoter</coref></coref>.</sentence>
+<sentence id="S12"><coref ref="C20" min="induction" type="IDENT" id="C22">The induction of <coref ref="C21" min="promoter" type="IDENT" id="C23">this promoter</coref></coref> was confirmed in COS7 cells.</sentence>
+<sentence id="S13">The glucocorticoid receptor was able to further enhance IL-4-induced gene transcription through the action of <coref ref="C17" type="IDENT" id="C24">Stat6</coref>.</sentence>
+<sentence id="S14">Deletion analysis of <coref min="region" id="C25">the carboxyl-terminal region of <coref ref="C24" type="IDENT" id="C26">Stat6</coref></coref> and recombination of <coref ref="C25" min="region" type="IDENT" id="C27">this region</coref> with a heterologous DNA binding domain allowed the delimitation and characterization of the transactivation domain of <coref ref="C26" type="IDENT" id="C28">Stat6</coref>.</sentence>
+<sentence id="S15">The potencies of the transactivation domains of <coref ref="C11" type="IDENT" id="C29">Stat5</coref>, <coref ref="C28" type="IDENT" id="C30">Stat6</coref>, and viral protein VP16 were compared.</sentence>
+<sentence id="S16"><coref ref="C30" type="IDENT" id="C31">Stat6</coref> had <coref min="domain" id="C32"><coref min="domain" id="C33">a transactivation domain</coref> <coref ref="C33" type="RELAT" id="C34">which</coref> was about 10-fold stronger than <coref ref="C33" type="PRON" id="C35">that</coref> of <coref ref="C29" type="IDENT" id="C36">Stat5</coref></coref>.</sentence>
+<sentence id="S17">In pre-B cells (Ba/F3), <coref ref="C32" min="domain" type="IDENT" id="C37">the transactivation domain of <coref ref="C31" type="IDENT" id="C38">Stat6</coref></coref> was IL-4 regulated, independently from <coref ref="C37" type="PRON" id="C39">its</coref> DNA binding function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

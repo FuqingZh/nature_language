@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1347914">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1347914</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of <coref min="erythroid differentiation" id="C1">normal erythroid differentiation</coref> by <coref min="receptors" id="C2">the endogenous <coref id="C3">thyroid hormone</coref> and <coref min="receptors" id="C4"><coref id="C5">retinoic acid</coref> receptors</coref></coref>: a possible target for <coref min="oncogene" id="C6">v-erbA oncogene</coref> action.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C6" min="oncogene" type="IDENT" id="C7">The v-erbA oncogene</coref>, <coref ref="C7" type="APPOS" id="C8">a mutated version of <coref id="C9">the <coref ref="C3" type="IDENT" id="C10">thyroid hormone</coref> receptor alpha (<coref id="C11">c-erbA</coref>/TR-alpha)</coref></coref>, inhibits <coref ref="C1" min="differentiation" type="IDENT" id="C12">erythroid differentiation</coref> and constitutively represses transcription of certain erythrocyte genes, suggesting a normal function of <coref ref="C11" min="proto-oncogene" type="IDENT" id="C13">the proto-oncogene c-erbA</coref> in erythropoiesis.</sentence>
+<sentence id="S3">Here we demonstrate that <coref ref="C9" type="IDENT" id="C14">the endogenous <coref ref="C10" type="IDENT" id="C15">thyroid hormone</coref> receptor alpha (<coref ref="C13" type="IDENT" id="C16">c-erbA</coref>/TR-alpha)</coref> and the closely related <coref id="C17"><coref ref="C4" min="receptor" type="IDENT" id="C18"><coref ref="C5" type="IDENT" id="C19">retinoic acid</coref> receptor</coref> alpha (RAR-alpha)</coref> play a role in the regulation of <coref ref="C12" min="erythroid differentiation" type="IDENT" id="C20">normal erythroid differentiation</coref>.</sentence>
+<sentence id="S4"><coref ref="C19" type="IDENT" id="C21">Retinoic acid (RA)</coref> distinctly modulated the erythroid differentiation program of normal erythroid progenitors and <coref id="C22">erythroblasts</coref> reversibly transformed by a conditional tyrosine kinase oncogene.</sentence>
+<sentence id="S5">When added pulsewise to immature cells, differentiation was accelerated while more mature cells underwent premature cell death.</sentence>
+<sentence id="S6"><coref ref="C15" type="IDENT" id="C23">Thyroid hormone (T3)</coref> alone caused similar but weaker effects.</sentence>
+<sentence id="S7">Interestingly, <coref ref="C23" type="IDENT" id="C24">T3</coref> strongly enhanced the action of <coref ref="C21" type="IDENT" id="C25">RA</coref>, suggesting cooperative action of <coref ref="C2" min="receptors" type="IDENT" id="C26">the two receptors</coref> in modulating <coref ref="C20" min="differentiation" type="IDENT" id="C27">erythroid differentiation</coref>.</sentence>
+<sentence id="S8">Expression of <coref ref="C17" type="OTHER" id="C28">the human RAR-alpha</coref> in <coref ref="C22" min="erythroblasts" type="OTHER" id="C29">receptor-negative erythroblasts</coref> conferred RA-induced regulation of differentiation to the otherwise unresponsive cells, thus showing that <coref ref="C17" type="IDENT" id="C30">the RAR-alpha</coref> is essential for the RA effect.</sentence>
+<sentence id="S9">Likewise, enhanced expression of <coref ref="C14" type="IDENT" id="C31">exogenous <coref ref="C16" type="IDENT" id="C32">c-erbA</coref>/TR-alpha</coref> in <coref ref="C22" type="IDENT" id="C33">erythroblasts</coref> rendered <coref ref="C33" type="PRON" id="C34">them</coref> susceptible to modulation of differentiation by <coref ref="C24" type="IDENT" id="C35">T3</coref>, suggesting a similar function of <coref ref="C26" min="receptors" type="IDENT" id="C36">both receptors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8254772">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8254772</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">transcription factor YB-1</coref> in human T-cell lymphotropic virus type I basal gene expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Sequences</coref> <coref ref="C2" type="RELAT" id="C3">which</coref> control <coref min="transcription" id="C4">basal human T-cell lymphotropic virus type I (HTLV-I) transcription</coref> likely play an important role in initiation and maintenance of virus replication.</sentence>
+<sentence id="S3">We previously identified and analyzed <coref min="sequence" id="C5">a 45-nucleotide sequence (downstream regulatory element 1 [DRE 1])</coref>, +195 to +240, at the boundary of <coref min="region" id="C6">the R/U5 region of the long terminal repeat</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> is required for <coref ref="C4" min="transcription" type="IDENT" id="C8">HTLV-I basal transcription</coref>.</sentence>
+<sentence id="S4">We identified <coref id="C9">a protein</coref>, <coref ref="C9" type="APPOS" id="C10">p37</coref>, <coref ref="C9" type="RELAT" id="C11">which</coref> specifically bound to <coref ref="C5" type="IDENT" id="C12">DRE 1</coref>.</sentence>
+<sentence id="S5">An affinity column fraction, containing <coref ref="C10" type="IDENT" id="C13">p37</coref>, stimulated <coref ref="C8" min="transcription" type="OTHER" id="C14">HTLV-I transcription</coref> approximately 12-fold in vitro.</sentence>
+<sentence id="S6">We now report the identification of a cDNA clone (15B-7), from <coref min="library" id="C15">a Jurkat expression library</coref>, <coref ref="C15" type="RELAT" id="C16">that</coref> binds specifically to <coref ref="C12" min="sequence" type="OTHER" id="C17">the DRE 1 regulatory sequence</coref>.</sentence>
+<sentence id="S7">Binding of the cDNA fusion protein, similarly to the results obtained with purified Jurkat protein, was decreased by introduction of site-specific mutations in <coref ref="C17" min="sequence" type="IDENT" id="C18">the DRE 1 regulatory sequence</coref>.</sentence>
+<sentence id="S8">In vitro transcription and translation of 15B-7 cDNA produced <coref id="C19">a fusion protein</coref> <coref ref="C19" type="RELAT" id="C20">which</coref> bound specifically to the HTLV-I +195 to +240 oligonucleotide.</sentence>
+<sentence id="S9">The partial cDNA encodes <coref id="C21">a protein</coref> <coref ref="C21" type="RELAT" id="C22">which</coref> is homologous to the C-terminal 196 amino acids of <coref ref="C1" min="factor" type="OTHER" id="C23">the 36-kDa transcription factor</coref>, <coref ref="C23" type="APPOS" id="C24">YB-1</coref>.</sentence>
+<sentence id="S10">Cotransfection of a YB-1 expression plasmid increases <coref ref="C8" min="transcription" type="IDENT" id="C25">HTLV-I basal transcription</coref> approximately 14-fold in Jurkat T lymphocytes.</sentence>
+<sentence id="S11">On the basis of the molecular weight, DNA-binding characteristics, and in vivo transactivation activity, we suggest that <coref min="protein" id="C26">the previously identified DRE 1-binding protein</coref>, <coref ref="C26" type="APPOS" id="C27">p37</coref>, is <coref ref="C24" type="IDENT" id="C28">YB-1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

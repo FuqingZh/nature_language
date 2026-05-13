@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7915519">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7915519</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signals transduced through <coref id="C1">the CD4 molecule</coref> on T lymphocytes activate <coref id="C2">NF-kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have demonstrated that <coref id="C3">native envelope glycoproteins of HIV-1</coref>, <coref ref="C3" type="APPOS" id="C4">gp160</coref> can induce <coref min="activation" id="C5">activation of <coref ref="C2" type="IDENT" id="C6">the transcription factor</coref>, <coref ref="C6" type="APPOS" id="C7">NF-kappa B</coref></coref>.</sentence>
+<sentence id="S3"><coref id="C8">The stimulatory effects of <coref ref="C4" type="IDENT" id="C9">gp160</coref></coref> are mediated through <coref ref="C1" min="molecule" type="IDENT" id="C10">the CD4 molecule</coref>, since pretreatment with soluble CD4 abrogates <coref ref="C10" type="PRON" id="C11">its</coref> activity.</sentence>
+<sentence id="S4">The gp160-induced NF-kappa B complex consists of p65, p50 and c-rel proteins.</sentence>
+<sentence id="S5"><coref ref="C8" min="effects" type="IDENT" id="C12">The stimulatory effect of <coref ref="C9" type="IDENT" id="C13">gp160</coref></coref> on <coref ref="C5" min="activation" type="IDENT" id="C14">NF-kappa B activation</coref> is protein synthesis independent, is dependent upon protein tyrosine phosphorylation, and abrogated by inhibitors of protein kinase C.</sentence>
+<sentence id="S6">The gp160-mediated activation of <coref ref="C7" type="IDENT" id="C15">NF-kappa B</coref> in CD4 positive T cells may be involved in biological effects, e.g., enhanced HIV replication, hypergammaglobulinemia, increased cytokine secretion, hypercellularity in bone marrow and apoptosis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

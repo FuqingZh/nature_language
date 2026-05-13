@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7592676">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7592676</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Multiple proteins interact with <coref min="element" id="C1">the nuclear inhibitory protein repressor element</coref> in <coref min="promoter" id="C2">the human interleukin-3 promoter</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">T cell expression of interleukin 3 (IL-3) is directed by positive and negative cis-acting DNA elements clustered within 300 base pairs of the transcriptional start site.</sentence>
+<sentence id="S3"><coref ref="C1" min="element" type="IDENT" id="C3">A strong repressor element</coref>, termed <coref ref="C3" type="IDENT" id="C4">nuclear inhibitory protein (NIP)</coref>, was previously mapped to a segment of <coref ref="C2" min="promoter" type="IDENT" id="C5">the IL-3 promoter</coref> between nucleotides -271 and -250.</sentence>
+<sentence id="S4">Functional characterization of <coref ref="C4" min="element" type="IDENT" id="C6">this element</coref> demonstrates that <coref ref="C6" type="PRON" id="C7">it</coref> can mediate repression when linked in cis to a heterologous promoter.</sentence>
+<sentence id="S5">DNA binding experiments were carried out to characterize <coref min="activity" id="C8">the repressor activity</coref>.</sentence>
+<sentence id="S6">Using varying conditions, three distinct complexes were shown to interact specifically with <coref min="region" id="C9">the NIP region</coref>, although only one correlates with <coref ref="C8" min="activity" type="IDENT" id="C10">repressor activity</coref>.</sentence>
+<sentence id="S7"><coref id="C11">Complex 1</coref> results from binding of <coref min="polypeptide" id="C12">a ubiquitous polypeptide</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> recognizes the 3' portion of <coref ref="C11" min="sequence" type="IDENT" id="C14">this sequence</coref> and is not required for repression.</sentence>
+<sentence id="S8">Complex 2 corresponds to binding of <coref id="C15">transcription factor (upstream stimulatory factor)</coref> to an E-box motif in the 5' portion of <coref ref="C9" min="region" type="IDENT" id="C16">the NIP region</coref>.</sentence>
+<sentence id="S9"><coref min="specificity" id="C17"><coref min="specificity" id="C18">DNA binding specificity</coref> of <coref id="C19">complex 3</coref></coref> overlaps with <coref ref="C18" type="PRON" id="C20">that</coref> of <coref ref="C15" type="IDENT" id="C21">upstream stimulatory factor</coref> but is clearly distinct.</sentence>
+<sentence id="S10">To determine which of the latter two complexes represents NIP activity, we incorporated <coref min="alteration" id="C22">small alterations</coref> into the NIP site of an IL-3 promoter-linked reporter construct and examined <coref ref="C22" type="PRON" id="C23">their</coref> effects on NIP-mediated repression.</sentence>
+<sentence id="S11">Functional specificity for repression matches <coref ref="C17" min="specificity" type="IDENT" id="C24">the DNA binding specificity of <coref ref="C19" type="IDENT" id="C25">complex 3</coref></coref>; both <coref ref="C10" min="activity" type="IDENT" id="C26">repressor activity</coref> and complex 3 binding require the consensus sequence CTCACNTNC.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

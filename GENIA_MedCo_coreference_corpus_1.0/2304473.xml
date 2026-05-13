@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2304473">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2304473</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="protein(s)" id="C1">The ubiquitous octamer-binding protein(s)</coref> is sufficient for <coref min="transcription" id="C2">transcription of <coref min="genes" id="C3">immunoglobulin genes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="genes" type="IDENT" id="C4">All immunoglobulin genes</coref> contain <coref id="C5">a conserved octanucleotide promoter element</coref>, <coref ref="C5" type="APPOS" id="C6">ATGCAAAT</coref>, <coref ref="C6" type="APPOS" id="C7">which</coref> has been shown to be required for their normal B-cell-specific transcription.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C8"><coref id="C9">Proteins</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> bind this octamer</coref> have been purified, and cDNAs encoding octamer-binding proteins have been cloned.</sentence>
+<sentence id="S4"><coref id="C11">Some of these proteins (referred to as OTF-2)</coref> are lymphoid specific, whereas at least one other, and <coref id="C12">possibly more (referred to as OTF-1)</coref>, is found ubiquitously in all cell types.</sentence>
+<sentence id="S5">The exact role of these different proteins in directing <coref min="expression" id="C13">the tissue-specific expression of <coref ref="C4" min="genes" type="IDENT" id="C14">immunoglobulin genes</coref></coref> is unclear.</sentence>
+<sentence id="S6">We have identified <coref min="cell lines" id="C15">two human pre-B-cell lines</coref> that contain extremely low levels of <coref ref="C11" type="IDENT" id="C16">OTF-2</coref> yet still express high levels of steady-state immunoglobulin heavy-chain mRNA in vivo and efficiently transcribe an immunoglobulin gene in vitro.</sentence>
+<sentence id="S7">Addition of <coref ref="C12" min="preparation" type="IDENT" id="C17">a highly enriched preparation of OTF-1</coref> made from <coref ref="C15" min="cells" type="IDENT" id="C18">one of these pre-B cells</coref> or from HeLa cells specifically stimulated in vitro transcription of an immunoglobulin gene.</sentence>
+<sentence id="S8">Furthermore, <coref ref="C17" type="IDENT" id="C19">OFT-1</coref> appeared to have approximately the same transactivation ability as <coref ref="C16" type="IDENT" id="C20">OTF-2</coref> when normalized for binding activity.</sentence>
+<sentence id="S9">These results suggest that <coref ref="C19" type="IDENT" id="C21">OTF-1</coref>, without <coref ref="C20" type="IDENT" id="C22">OTF-2</coref>, is sufficient for <coref ref="C2" min="transcription" type="IDENT" id="C23">transcription of <coref ref="C14" min="genes" type="IDENT" id="C24">immunoglobulin genes</coref></coref> and that <coref ref="C20" type="IDENT" id="C25">OTF-2</coref> alone is not responsible for the B-cell-specific regulation of <coref ref="C13" min="expression" type="IDENT" id="C26">immunoglobulin gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

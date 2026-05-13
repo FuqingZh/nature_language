@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9120388">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9120388</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Selective expression of <coref min="component" id="C1">an interleukin-12 receptor component</coref> by human T helper 1 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Interleukin-12 (IL-12)</coref>, <coref ref="C2" min="cytokine" type="APPOS" id="C3">a heterodimeric cytokine produced by activated monocytes and dendritic cells</coref>, plays a crucial role in regulating interferon (IFN)-gamma production and in the generation of IFN-gamma-producing T helper 1 (Th1) cells.</sentence>
+<sentence id="S3">Here we show that <coref ref="C1" min="subunit" type="IDENT" id="C4">the IL-12 receptor (IL-12R) beta 2 subunit</coref>, <coref ref="C4" min="component" type="APPOS" id="C5">a recently cloned binding and signal transducing component of the IL-12R</coref>, is expressed on human Th1 but not Th2 clones and is induced during differentiation of human naive cells along the Th1 but not the Th2 pathway.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C6">IL-12</coref> and type I but not type II interferons induce expression of the IL-12R beta 2 chain during in vitro T cell differentiation after antigen receptor triggering.</sentence>
+<sentence id="S5">The selective expression and regulation of <coref ref="C4" min="subunit" type="IDENT" id="C7">the IL-12R beta 2 subunit</coref> may help to understand the basis of Th1/Th2 differentiation and may provide therapeutic options for altering the Th1/Th2 balance in several immuno-pathological conditions such as autoimmune diseases and allergies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

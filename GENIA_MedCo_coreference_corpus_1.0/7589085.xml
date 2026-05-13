@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7589085">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7589085</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="ligation" id="C1">CD30 ligation</coref> induces <coref min="activation" id="C2">nuclear factor-kappa B activation</coref> in human T cell lines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">CD30 is a recently described member of the tumor necrosis factor/nerve growth factor receptor superfamily.</sentence>
+<sentence id="S3">In this report, we show that following incubation of L540 cells (Hodgkin's disease-derived, T cell-like, CD30+ cells) with <coref id="C3">the agonistic anti-CD30 monoclonal antibodies (mAb) M44 and M67</coref>, two nuclear factor (NF)-kappa B DNA binding activities were induced in nuclear extracts, as determined in gel retardation assays.</sentence>
+<sentence id="S4"><coref min="effect" id="C4">The effect of <coref ref="C3" type="IDENT" id="C5">the mAb</coref> towards <coref ref="C2" min="activation" type="IDENT" id="C6">NF-kappa B activation</coref></coref> was rapid, as <coref ref="C4" type="PRON" id="C7">it</coref> occurred within 20 min, and was sustained for up to 6 h.</sentence>
+<sentence id="S5">By comparison, an isotype-matched antibody had no effect on <coref ref="C6" min="activation" type="IDENT" id="C8">NF-kappa B activation</coref>.</sentence>
+<sentence id="S6">Moreover, in human T helper (Th) clones functionally characterized as being of the type 0, type 1 and type 2 (28%, &lt; 1% und 93% CD30+, respectively), the extent of CD30-mediated NF-kappa B activation correlated with the proportion of CD30+ cells.</sentence>
+<sentence id="S7">In all cell lines investigated, the NF-kappa B complexes induced following CD30 engagement were shown to contain p50 NF-kappa B1, p65 RelA, and possibly other transcription factors.</sentence>
+<sentence id="S8">Collectively, our results demonstrate that nuclear translocation and <coref ref="C8" min="activation" type="IDENT" id="C9">activation of NF-kappa B</coref> rank among the short-term cellular responses elicited following <coref ref="C1" min="ligation" type="IDENT" id="C10">CD30 ligation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

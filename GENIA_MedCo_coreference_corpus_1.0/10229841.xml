@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10229841">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10229841</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="signaling" id="C1">Signaling through <coref min="receptor" id="C2">the lymphotoxin-beta receptor</coref></coref> stimulates <coref min="replication" id="C3">HIV-1 replication alone</coref> and in cooperation with soluble or membrane-bound TNF-alpha.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The level of ongoing HIV-1 replication within an individual is critical to HIV-1 pathogenesis.</sentence>
+<sentence id="S3">Among host immune factors, the cytokine TNF-alpha has previously been shown to increase HIV-1 replication in various monocyte and T cell model systems.</sentence>
+<sentence id="S4">Here, we demonstrate that <coref ref="C1" min="signaling" type="IDENT" id="C4">signaling through <coref ref="C2" min="member" type="IDENT" id="C5">the TNF receptor family member</coref>, <coref ref="C5" min="receptor" type="APPOS" id="C6">the lymphotoxin-beta (LT-beta) receptor (LT-betaR)</coref></coref>, also regulates <coref ref="C3" min="replication" type="IDENT" id="C7">HIV-1 replication</coref>.</sentence>
+<sentence id="S5">Furthermore, <coref ref="C7" min="replication" type="IDENT" id="C8">HIV-1 replication</coref> is cooperatively stimulated when <coref min="systems" id="C9">the distinct LT-betaR and TNF receptor systems</coref> are simultaneously engaged by <coref ref="C9" type="PRON" id="C10">their</coref> specific ligands.</sentence>
+<sentence id="S6">Moreover, in a physiological coculture cellular assay system, we show that <coref id="C11">membrane-bound TNF-alpha and <coref id="C12">LT-alpha1beta2</coref></coref> act virtually identically to <coref ref="C11" type="PRON" id="C13">their</coref> soluble forms in the regulation of <coref ref="C8" min="replication" type="IDENT" id="C14">HIV-1 replication</coref>.</sentence>
+<sentence id="S7">Thus, cosignaling via the LT-beta and TNF-alpha receptors is probably involved in the modulation of <coref ref="C14" min="replication" type="IDENT" id="C15">HIV-1 replication</coref> and the subsequent determination of HIV-1 viral burden in monocytes.</sentence>
+<sentence id="S8">Intriguingly, surface expression of <coref ref="C12" type="IDENT" id="C16">LT-alpha1beta2</coref> is up-regulated on a T cell line acutely infected with HIV-1, suggesting a positive feedback loop between HIV-1 infection, LT-alpha1beta2 expression, and <coref ref="C15" min="replication" type="IDENT" id="C17">HIV-1 replication</coref>.</sentence>
+<sentence id="S9">Given the critical role that <coref ref="C16" type="IDENT" id="C18">LT-alpha1beta2</coref> plays in lymphoid architecture, we speculate that <coref ref="C18" type="IDENT" id="C19">LT-alpha1beta2</coref> may be involved in HIV-associated abnormalities of the lymphoid organs.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

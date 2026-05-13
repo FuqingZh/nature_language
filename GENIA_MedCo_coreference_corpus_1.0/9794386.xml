@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9794386">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9794386</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A mouse carrying genetic defect in the choice between <coref min="lymphocytes" id="C1">T and B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="mice" id="C2">Transgenic mice with human CD3epsilon gene</coref> have been shown to exhibit early arrest of <coref min="development" id="C3">T cell development</coref> in <coref id="C4">the thymus</coref>.</sentence>
+<sentence id="S3">The present study shows that, instead of <coref min="cells" id="C5">T cells</coref>, <coref min="cells" id="C6">B cells</coref> are generated in the thymus of <coref id="C7">a line</coref>, <coref ref="C7" type="APPOS" id="C8">tg epsilon26</coref>, of <coref ref="C2" min="mice" type="IDENT" id="C9">the human CD3epsilon transgenic mice</coref>.</sentence>
+<sentence id="S4">The accumulation of mature B cells in <coref ref="C4" type="IDENT" id="C10">the thymus</coref> was found only in <coref min="mice" id="C11">tg epsilon26 mice</coref>, not in other human CD3epsilon transgenic mouse lines or other T cell-deficient mice, including CD3-epsilon knockout mice and TCR-beta/TCR-delta double knockout mice.</sentence>
+<sentence id="S5">Hanging drop-mediated transfer into 2-deoxyguanosine-treated thymus lobes showed that lymphoid progenitor cells rather than thymus stromal cells were responsible for abnormal B cell development in tg epsilon26 thymus, and that tg epsilon26 fetal liver cells were destined to become B cells in normal thymus even in the presence of normal progenitor cells undergoing <coref ref="C3" min="development" type="IDENT" id="C12">T cell development</coref>.</sentence>
+<sentence id="S6">These results indicate that lymphoid progenitor cells in <coref ref="C11" min="mice" type="IDENT" id="C13">tg epsilon26 mice</coref> are genetically defective in thymic choice between <coref ref="C1" type="IDENT" id="C14"><coref ref="C5" min="cells" type="IDENT" id="C15">T cells</coref> and <coref ref="C6" min="cells" type="IDENT" id="C16">B cells</coref></coref>, generating B cells even in normal thymus environment.</sentence>
+<sentence id="S7">Interestingly, tg epsilon26 thymocytes expressed GATA-3 and TCF-1, but not LEF-1 and PEBP-2alpha, among <coref min="transcription factors" id="C17">T cell-specific transcription factors</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> are involved in early T cell development, indicating that GATA-3 and TCF-1 expressed during thymocyte development do not necessarily determine the cell fate into T cell lineage.</sentence>
+<sentence id="S8">Thus, <coref ref="C13" min="mice" type="IDENT" id="C19">tg epsilon26 mice</coref> provide <coref min="model" id="C20">a novel mouse model</coref> in <coref ref="C20" type="RELAT" id="C21">that</coref> lineage choice between <coref ref="C14" min="lymphocytes" type="IDENT" id="C22">T and B lymphocytes</coref> is genetically defective.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

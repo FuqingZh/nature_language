@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8666795">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8666795</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of CIITA and modification of in vivo HLA-DR promoter occupancy in normal thymic epithelial cells treated with <coref id="C1">IFN-gamma</coref>: similarities and distinctions with respect to <coref min="cells" id="C17">HLA-DR-constitutive B cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this study, <coref min="induction" id="C7">the IFN-gamma induction of <coref min="expression" id="C9">MHC class II gene expression</coref></coref> in primary cultures of <coref id="C2">thymic epithelial cells (TEC)</coref> was analyzed.</sentence>
+<sentence id="S3">This cellular system offers <coref id="C3">the advantage</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C7" min="induction" type="IDENT" id="C8">MHC class II induction</coref> is studied in <coref min="lineage" id="C5">a "physiologic" cell lineage</coref> <coref ref="C5" type="RELAT" id="C6">that</coref>, as a result of <coref ref="C9" min="expression" type="IDENT" id="C10">this expression within the thymus</coref>, is thought to participate to the selection and maturation of the T cells.</sentence>
+<sentence id="S4">It was found that <coref ref="C9" min="expression" type="IDENT" id="C11">the MHC class II gene expression</coref> was associated with the de novo transcription of the gene encoding <coref id="C12">the CIITA trans-activator</coref>, <coref ref="C12" min="factor" type="APPOS" id="C13">a crucial MHC class II gene regulatory factor</coref>.</sentence>
+<sentence id="S5">Furthermore, the anatomy of interaction between the MHC class II DRA promoter and corresponding binding factors was analyzed by in vivo DNAse I footprint.</sentence>
+<sentence id="S6">It was found that treatment with <coref ref="C1" type="IDENT" id="C14">IFN-gamma</coref> induces changes in <coref min="occupancy" id="C15">the occupancy of the DRA gene regulatory sequences</coref> by nuclear factors.</sentence>
+<sentence id="S7"><coref ref="C15" min="occupancy" type="IDENT" id="C16">The resulting occupancy</coref> displays strong similarities with the one observed in <coref ref="C17" min="cells" type="IDENT" id="C18">the MHC class II-constitutive B cells</coref>, represented by both the Burkitt lymphoma line Raji and normal tonsil- derived B cells.</sentence>
+<sentence id="S8">However, some peculiar differences were observed between <coref ref="C2" type="IDENT" id="C19">the TEC</coref>, either <coref ref="C14" type="IDENT" id="C20">IFN-gamma-</coref>induced or not, and <coref ref="C18" min="cells" type="IDENT" id="C21">the constitutive B cells</coref>.</sentence>
+<sentence id="S9">These results suggest that both common mechanisms, such as the one mediated by <coref ref="C12" type="IDENT" id="C22">the CIITA trans-activator</coref>, and distinct tissue-specific constraints contribute to the transcriptional control of constitutive and <coref ref="C20" type="IDENT" id="C23"><coref ref="C11" min="expression" type="IDENT" id="C24">IFN-gamma-</coref>induced MHC class II gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

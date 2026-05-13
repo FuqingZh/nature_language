@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2121746">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2121746</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Adherence-dependent increase in <coref min="mRNA" id="C1">human monocyte PDGF(B) mRNA</coref> is associated with increases in <coref min="mRNA" id="C2">c-fos, c-jun, and EGR2 mRNA</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Adherence is an important initial step in the transition of a circulating monocyte to a tissue macrophage.</sentence>
+<sentence id="S3">This differentiation is accompanied by an augmented capacity to generate growth factors.</sentence>
+<sentence id="S4">We hypothesized that adherence itself might be an important trigger for a sequence of gene activation culminating in cells with increased mRNA encoding profibrotic growth factors such as <coref id="C3">platelet-derived growth factor B subunit (PDGF[B])</coref> and transforming growth factor-beta (TGF-beta).</sentence>
+<sentence id="S5">After in vitro adherence, human monocytes had a biphasic increase in <coref ref="C1" min="mRNA" type="IDENT" id="C4">PDGF(B) mRNA</coref> with peaks at 6 h and 13 d.</sentence>
+<sentence id="S6">No increase in TGF-beta mRNA was observed.</sentence>
+<sentence id="S7">The 6-h increase in <coref ref="C4" min="mRNA" type="IDENT" id="C5">PDGF(B) mRNA</coref> was adherence dependent, and in addition, was abrogated when the cytoskeletal integrity was compromised by <coref id="C6">cytochalasin D</coref>.</sentence>
+<sentence id="S8">The 6-h increase in <coref ref="C5" min="mRNA" type="IDENT" id="C7">PDGF(B) mRNA</coref> was unaltered by adherence in the presence of the monocyte stimulus lipopolysaccharide.</sentence>
+<sentence id="S9">Adherence to either fibronectin or collagen-coated plastic had little consistent effect on PDGF(B) mRNA accumulation.</sentence>
+<sentence id="S10">The increased PDGF(B) mRNA observed in adherent monocytes was accompanied by increases in <coref ref="C2" min="mRNA" type="IDENT" id="C8">mRNAs of the early growth response genes c-fos (maximal at 20 min), c-jun, and EGR2 (maximal at 6-24 h)</coref>.</sentence>
+<sentence id="S11">The increase in c-jun and EGR2, but not c-fos, mRNA was also abrogated by <coref ref="C6" type="IDENT" id="C9">cytochalasin D</coref>.</sentence>
+<sentence id="S12">These observations suggest that adherence results in increases of c-fos, c-jun, EGR2, and PDGF(B) mRNA.</sentence>
+<sentence id="S13">In addition, the increases in c-jun, EGR2, and <coref ref="C3" type="IDENT" id="C10">PDGF(B)</coref> may depend on cytoskeletal rearrangement.</sentence>
+<sentence id="S14">Modulation of these events at the time of adherence offers <coref id="C11">a mechanism</coref> by <coref ref="C11" type="RELAT" id="C12">which</coref> differential priming of the cells may be accomplished.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

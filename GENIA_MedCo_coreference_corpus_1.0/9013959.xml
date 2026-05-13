@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9013959">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9013959</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential interaction of nuclear factors with <coref min="element" id="C1">the PRE-I enhancer element of <coref min="promoter" id="C2">the human IL-4 promoter</coref></coref> in different T cell subsets.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cytokine" id="C3">The immunomodulatory cytokine IL-4</coref> affects cells of most hemopoietic lineages.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">IL-4</coref> is secreted by activated Th2 but not Th1 cells and plays a major role in the immune response by modulating the differentiation of naive Th cells toward the Th2 phenotype.</sentence>
+<sentence id="S4">We have previously identified <coref ref="C1" min="element" type="IDENT" id="C5">an enhancer element</coref>, <coref ref="C5" type="APPOS" id="C6">PRE-I</coref>, <coref ref="C5" type="RELAT" id="C7">that</coref> is essential for the function of <coref ref="C2" min="promoter" type="IDENT" id="C8">the human IL-4 promoter</coref>.</sentence>
+<sentence id="S5">To investigate the mechanisms responsible for tissue-specific expression of the IL-4 gene, we analyzed <coref min="factors" id="C9">nuclear factors binding to the PRE-I site</coref> and compared the binding activities of <coref ref="C9" min="factors" type="IDENT" id="C10">these factors</coref> to the IL-4 promoter of Th1 and Th2 cells.</sentence>
+<sentence id="S6">We show that <coref ref="C5" type="IDENT" id="C11">PRE-I</coref> interacts with PMA- and PMA/ionomycin-inducible, cyclosporin A-sensitive nuclear factors.</sentence>
+<sentence id="S7">Using anti-C/EBPbeta (NF-IL6), anti-C/EBPdelta (NF-IL6beta), anti-NF-ATc, anti-NF-ATp, anti-Fos, and anti-Jun Abs we demonstrate that <coref min="pos-1" id="C12">the previously identified PRE-I binding factor POS-1</coref> is composed of different transcription factors in different Th cell subsets.</sentence>
+<sentence id="S8">In the IL-4-producing Th0-like human Jurkat and mouse EL-4 cells, POS-1 (designated POS-1a) contains <coref id="C13">NF-IL6beta</coref> and <coref id="C14">Jun</coref>.</sentence>
+<sentence id="S9">In the mouse Th2 D10 cells and in the human Th2 clones, POS-1 (designated POS-1b) contains <coref ref="C13" type="IDENT" id="C15">NF-IL6beta</coref>, <coref ref="C14" type="IDENT" id="C16">Jun</coref>, and NF-ATc/p.</sentence>
+<sentence id="S10">In contrast, <coref ref="C12" type="IDENT" id="C17">POS-1</coref> was not found in nuclear extracts of human Th1 clones.</sentence>
+<sentence id="S11">These findings suggest that <coref ref="C11" type="IDENT" id="C18">PRE-I</coref> may play a role in the differential regulation of IL-4 gene expression levels.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

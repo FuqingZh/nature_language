@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2192264">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2192264</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">cyclic AMP-dependent protein kinases</coref> in <coref id="C2">the signal transduction pathway for interleukin-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Expression of <coref id="C3">a highly specific protein inhibitor</coref> for <coref ref="C1" min="kinases" type="IDENT" id="C4">cyclic AMP-dependent protein kinases</coref> in interleukin-1 (IL-1)-responsive cells blocked <coref id="C5">IL-1-induced gene transcription</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> was driven by the kappa immunoglobulin enhancer or the human immunodeficiency virus long terminal repeat.</sentence>
+<sentence id="S3"><coref ref="C3" min="inhibitor" type="IDENT" id="C7">This inhibitor</coref> did not affect protein kinase C-mediated gene transcription, suggesting that <coref ref="C4" min="kinases" type="IDENT" id="C8">cyclic AMP-dependent protein kinases</coref> are involved in <coref ref="C2" min="pathway" type="IDENT" id="C9">the signal transduction pathway for IL-1</coref> in a number of responsive cell types.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

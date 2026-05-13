@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2156043">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2156043</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive expression of HIV-1 tat protein in human Jurkat T cells using <coref min="vector" id="C1">a BK virus vector</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The production and characterization of <coref min="cell lines" id="C2"><coref min="cell lines" id="C3">Jurkat cell lines</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> constitutively express functional human immune deficiency virus type 1 (HIV-1) tat protein</coref>, using <coref ref="C1" min="vector" type="IDENT" id="C5">a BK virus plasmid expression vector</coref> and HIV-1 tat cDNA, is described.</sentence>
+<sentence id="S3">An increased growth rate of <coref ref="C2" min="cell lines" type="IDENT" id="C6">these Jurkat-tat cell lines</coref> as compared with control cell lines was observed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8144878">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8144878</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="Expression" id="C1">Expression of v-src</coref> in T cells correlates with <coref min="Expression" id="C2">nuclear expression of <coref id="C3">NF-kappa</coref> B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">NF-kappa B</coref> is <coref min="activator" id="C5">a rapidly inducible transcriptional activator</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> responds to a variety of signals and influences the expression of many genes involved in the immune response.</sentence>
+<sentence id="S3">Protein tyrosine kinases transmit <coref min="signals" id="C7">signals from cytokine and immune receptors</coref>.</sentence>
+<sentence id="S4">Very little information exists linking <coref ref="C7" min="classes" type="OTHER" id="C8">these two important classes of signaling molecules</coref>.</sentence>
+<sentence id="S5">We now demonstrate that <coref ref="C1" min="expression" type="IDENT" id="C9">v-src expression</coref> correlates with <coref min="expression" id="C10"><coref ref="C2" min="expression" type="IDENT" id="C11">nuclear expression</coref> of <coref min="complex" id="C12">a kappa B binding complex</coref></coref> similar to <coref ref="C10" type="PRON" id="C13">that</coref> induced by phorbol ester and ionomycin, as detected by electrophoretic mobility shift assay using a variety of kappa B sites.</sentence>
+<sentence id="S6"><coref ref="C12" min="complex" type="IDENT" id="C14">This complex</coref> was blocked by <coref min="inhibitor" id="C15">the tyrosine kinase inhibitor</coref>, <coref ref="C15" type="APPOS" id="C16">herbimycin A</coref>.</sentence>
+<sentence id="S7">The v-src-induced complex comprised the p50 and p65 components of <coref ref="C4" type="IDENT" id="C17">NF-kappa B</coref>, as determined by supershift and immunoblot analysis.</sentence>
+<sentence id="S8">As a functional correlate of this finding, transient co-transfection of HIV-1 LTR reporter constructs in a different T cell line demonstrated that <coref id="C18">v-src</coref> activated <coref ref="C16" min="promoter" type="IDENT" id="C19">this promoter</coref> in a kappa B-dependent manner.</sentence>
+<sentence id="S9">We found that transactivation of the HIV-1 LTR by <coref ref="C18" type="IDENT" id="C20">v-src</coref> was more sensitive to mutations of the proximal, rather than the distal, kappa B element.</sentence>
+<sentence id="S10">The implications for T cell receptor signaling and HIV-1 gene expression are considered.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

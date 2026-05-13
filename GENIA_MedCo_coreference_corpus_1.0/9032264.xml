@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032264">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032264</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning of the novel human myeloid-cell-specific C/EBP-epsilon transcription factor.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="transcription factor" id="C1">Chicken NF-M transcription factor</coref>, in cooperation with either c-Myb or v-Myb, is active in the combinatorial activation of <coref min="genes" id="C2">myeloid-cell-specific genes</coref> in heterologous cell types, such as embryonic fibroblasts.</sentence>
+<sentence id="S3">In humans, similar effects were observed with homologous members of the CCAAT/enhancer-binding protein (C/EBP) family of transcriptional regulators, especially <coref min="homolog" id="C3">the human homolog of <coref ref="C1" type="IDENT" id="C4">chicken NF-M</coref></coref>, <coref ref="C3" type="APPOS" id="C5">C/EBP-beta (NF-IL6)</coref>.</sentence>
+<sentence id="S4">However, <coref min="gene" id="C6">the NF-IL6 gene</coref> is expressed in a variety of nonmyeloid cell types and is strongly inducible in response to inflammatory stimuli, making <coref ref="C6" type="PRON" id="C7">it</coref> an unlikely candidate to have an exclusive role as a combinatorial differentiation switch during myelopoiesis in human cells.</sentence>
+<sentence id="S5">By using a reverse transcription-PCR-based approach and a set of primers specific for the DNA-binding domains of highly homologous members of the C/EBP family of transcriptional regulators, we have cloned <coref min="gene" id="C8">a novel human gene encoding a member of the C/EBP gene family</coref>, identified as <coref ref="C8" min="homolog" type="IDENT" id="C9">the human homolog of CRP1</coref>, <coref ref="C9" type="APPOS" id="C10">C/EBP-epsilon</coref>.</sentence>
+<sentence id="S6">A 1.2-kb cDNA encoding full-length human C/EBP-epsilon was cloned from a promyelocyte-late myeloblast-derived lambda gt11 library.</sentence>
+<sentence id="S7">Molecular analysis of the cDNA and genomic clones indicated the presence of two exons encoding a protein with an apparent molecular mass of 32 kDa and a pI of 9.5.</sentence>
+<sentence id="S8">Primer extension analysis of C/EBP-epsilon mRNA detected a single major transcription start site approximately 200 bp upstream of the start codon.</sentence>
+<sentence id="S9"><coref min="area" id="C11">The putative promoter area</coref> is similar to <coref ref="C11" type="PRON" id="C12">those</coref> of several other myeloid-cell-specific genes in that <coref ref="C11" type="PRON" id="C13">it</coref> contains no TATAAA box but has a number of purine-rich stretches with multiple sites for the factors of the Ets family of transcriptional regulators.</sentence>
+<sentence id="S10">Northern blot analyses indicated a highly restricted mRNA expression pattern, with the strongest expression occurring in promyelocyte and late-myeloblast-like cell lines.</sentence>
+<sentence id="S11">Western blot and immunoprecipitation studies using rabbit anti-C/EBP-epsilon antibodies raised against the N-terminal portion of <coref ref="C9" type="IDENT" id="C14">C/EBP-epsilon</coref> (amino acids 1 to 115) showed that <coref ref="C14" type="IDENT" id="C15">C/EBP-epsilon</coref> is a 32-kDa nuclear phosphoprotein.</sentence>
+<sentence id="S12">The human C/EBP-epsilon protein exhibited strong and specific binding to double-stranded DNA containing consensus C/EBP sites.</sentence>
+<sentence id="S13">Cotransfection of the C/EBP-epsilon sense and antisense expression constructs together with chloramphenicol acetyltransferase reporter vectors containing myeloid-cell-specific c-mim and human myeloperoxidase promoters suggested a role for C/EBP-epsilon transcription factor in the regulation of a subset of <coref ref="C2" min="genes" type="IDENT" id="C16">myeloid-cell-specific genes</coref>.</sentence>
+<sentence id="S14">Transient tranfection of <coref min="line" id="C17">a promyelocyte cell line (NB4)</coref> with a C/EBP-epsilon expression plasmid increased cell growth by sevenfold, while antisense C/EBP-epsilon caused a fivefold decrease in clonal growth of <coref ref="C17" min="cells" type="IDENT" id="C18">these cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

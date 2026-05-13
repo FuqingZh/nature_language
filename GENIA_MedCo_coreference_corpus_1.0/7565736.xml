@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7565736">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7565736</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">PU.1 (Spi-1)</coref> and <coref id="C2">C/EBP alpha</coref> regulate <coref min="expression" id="C3">expression of the granulocyte-macrophage colony-stimulating factor receptor alpha gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="receptors" id="C4">Growth factor receptors</coref> play an important role in <coref id="C5">hematopoiesis</coref>.</sentence>
+<sentence id="S3">In order to further understand the mechanisms directing the expression of <coref ref="C4" min="regulators" type="IDENT" id="C6">these key regulators of <coref ref="C5" type="IDENT" id="C7">hematopoiesis</coref></coref>, we initiated a study investigating the transcription factors activating <coref ref="C3" min="expression" type="IDENT" id="C8">the expression of the granulocyte-macrophage colony-stimulating factor (GM-CSF) receptor alpha gene</coref>.</sentence>
+<sentence id="S4">Here, we demonstrate that <coref min="promoter" id="C9">the human GM-CSF receptor alpha promoter</coref> directs reporter gene activity in a tissue-specific fashion in myelomonocytic cells, which correlates with <coref ref="C9" type="PRON" id="C10">its</coref> expression pattern as analyzed by reverse transcription PCR.</sentence>
+<sentence id="S5"><coref ref="C9" min="promoter" type="IDENT" id="C11">The GM-CSF receptor alpha promoter</coref> contains <coref min="site" id="C12">an important functional site between positions -53 and -41 as identified by deletion analysis of reporter constructs</coref>.</sentence>
+<sentence id="S6">We show that <coref ref="C1" type="IDENT" id="C13">the myeloid and B cell transcription factor PU.1</coref> binds specifically to <coref ref="C12" min="site" type="IDENT" id="C14">this site</coref>.</sentence>
+<sentence id="S7">Furthermore, we demonstrate that <coref min="site" id="C15">a CCAAT site located upstream of <coref ref="C14" min="site" type="IDENT" id="C16">the PU.1 site</coref> between positions -70 and -54</coref> is involved in positive-negative regulation of <coref min="activity" id="C17">the GM-CSF receptor alpha promoter activity</coref>.</sentence>
+<sentence id="S8"><coref ref="C2" type="IDENT" id="C18">C/EBP alpha</coref> is the major CCAAT/enhancer-binding protein (C/EBP) form binding to <coref ref="C15" min="site" type="IDENT" id="C19">this site</coref> in nuclear extracts of U937 cells.</sentence>
+<sentence id="S9">Point mutations of either <coref ref="C16" min="site" type="IDENT" id="C20">the PU.1 site</coref> or <coref ref="C19" min="site" type="IDENT" id="C21">the C/EBP site</coref> that abolish the binding of the respective factors result in a significant decrease of <coref ref="C17" min="activity" type="IDENT" id="C22">GM-CSF receptor alpha promoter activity</coref> in myelomonocytic cells only.</sentence>
+<sentence id="S10">Furthermore, we demonstrate that in myeloid and B cell extracts, <coref ref="C13" type="IDENT" id="C23">PU.1</coref> forms <coref id="C24">a novel, specific, more slowly migrating complex (PU-SF)</coref> when binding the GM-CSF receptor alpha promoter PU.1 site.</sentence>
+<sentence id="S11">This is the first demonstration of a specific interaction with <coref ref="C23" type="IDENT" id="C25">PU.1</coref> on a myeloid PU.1 binding site.</sentence>
+<sentence id="S12"><coref ref="C24" min="complex" type="IDENT" id="C26">The novel complex</coref> is distinct from <coref ref="C26" type="PRON" id="C27">that</coref> described previously as binding to B cell enhancer sites and can be formed by addition of <coref ref="C25" type="IDENT" id="C28">PU.1</coref> to extracts from <coref min="cell types" id="C29">certain nonmyeloid cell types</coref> <coref ref="C29" type="RELAT" id="C30">which</coref> do not express <coref ref="C28" type="IDENT" id="C31">PU.1</coref>, including T cells and epithelial cells, but not from erythroid cells.</sentence>
+<sentence id="S13">Furthermore, we demonstrate that <coref ref="C26" min="complex" type="IDENT" id="C32">the PU-SF complex</coref> binds to <coref ref="C20" min="sites" type="IDENT" id="C33">PU.1 sites</coref> found on a number of myeloid promoters, and <coref ref="C32" type="PRON" id="C34">its</coref> formation requires an intact PU.1 site adjacent to a single-stranded region.</sentence>
+<sentence id="S14">Expression of <coref ref="C31" type="IDENT" id="C35">PU.1</coref> in <coref min="cells" id="C36">nonmyeloid cells</coref> can activate <coref ref="C11" min="promoter" type="IDENT" id="C37">the GM-CSF receptor alpha promoter</coref>.</sentence>
+<sentence id="S15">Deletion of the amino-terminal region of <coref ref="C35" type="IDENT" id="C38">PU.1</coref> results in a failure to form <coref ref="C32" min="complex" type="IDENT" id="C39">the PU-SF complex</coref> and in a concomitant loss of transactivation, suggesting that formation of <coref ref="C39" min="complex" type="IDENT" id="C40">the PU-SF complex</coref> is of functional importance for <coref ref="C22" min="activity" type="IDENT" id="C41">the activity of <coref ref="C37" min="promoter" type="IDENT" id="C42">the GM-CSF receptor alpha promoter</coref></coref>.</sentence>
+<sentence id="S16">Finally, we demonstrate that <coref ref="C18" type="IDENT" id="C43">C/EBP alpha</coref> can also active <coref ref="C42" min="promoter" type="IDENT" id="C44">the GM-CSF receptor alpha promoter</coref> in <coref ref="C36" min="cells" type="IDENT" id="C45">nonmyeloid cells</coref>.</sentence>
+<sentence id="S17">(ABSTRACT TRUNCATED AT 400 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9217290">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9217290</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Glucocorticoid receptors</coref> in <coref min="cells" id="C2">human peripheral blood mononuclear cells</coref> in relation to <coref id="C3">age</coref> and to <coref min="activity" id="C4">sport activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="receptors" type="IDENT" id="C5">Glucocorticoid receptors (GR)</coref> are ubiquitous molecules and are present also in the hippocampus and in several other nervous and immune tissues.</sentence>
+<sentence id="S3"><coref ref="C2" min="cells" type="IDENT" id="C6">Peripheral blood mononuclear cells (PBMCs)</coref> are a good model for studies of <coref ref="C5" type="IDENT" id="C7">GR</coref> in humans.</sentence>
+<sentence id="S4"><coref id="C8">Glucocorticoids</coref> are important for maintaining cellular and humoral homeostasis and are key mediators of neuroendocrine-immune regulatory interactions.</sentence>
+<sentence id="S5">The increase of cortisol is immunosuppressive and reduces GR concentration both in nervous and immune systems.</sentence>
+<sentence id="S6">Variation of <coref ref="C8" type="IDENT" id="C9">glucocorticoids</coref> in healthy aged subjects and athletes has been shown.</sentence>
+<sentence id="S7">Prompted by these results, we have investigated in <coref id="C10">man</coref> <coref min="relationship" id="C11">a possible relationship between <coref min="capacity" id="C12">GR binding capacity</coref> in <coref ref="C6" type="IDENT" id="C13">the PBMCs</coref> and <coref ref="C3" type="IDENT" id="C14">age</coref>, in relation also to <coref id="C15">plasma testosterone and cortisol</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C11" min="parameters" type="IDENT" id="C16">The same parameters</coref> have been examined in <coref min="group" id="C17">a group of soccer players</coref> for comparison with <coref min="group" id="C18">the sedentary group</coref>.</sentence>
+<sentence id="S9"><coref ref="C12" min="capacity" type="IDENT" id="C19">GR binding capacity</coref> was higher in younger subjects than in older ones, and lower in <coref ref="C17" min="athletes" type="IDENT" id="C20">the group of athletes</coref> than in <coref ref="C18" min="subjects" type="IDENT" id="C21">the younger and older sedentary subjects</coref>.</sentence>
+<sentence id="S10">In <coref ref="C21" min="group" type="IDENT" id="C22">the sedentary group</coref> a negative correlation was present between <coref ref="C19" min="capacity" type="IDENT" id="C23">GR binding capacity</coref> and <coref ref="C14" type="IDENT" id="C24">age</coref>.</sentence>
+<sentence id="S11">Plasma cortisol was higher and testosterone lower in <coref ref="C20" type="IDENT" id="C25">the athletes;</coref> <coref ref="C15" type="PRON" id="C26">they</coref> were negatively correlated in <coref ref="C25" type="IDENT" id="C27">athletes</coref> and positively correlated in <coref ref="C22" min="subjects" type="IDENT" id="C28">the sedentary subjects</coref>.</sentence>
+<sentence id="S12">The results for <coref ref="C27" type="IDENT" id="C29">athletes</coref> agree with <coref ref="C29" type="PRON" id="C30">their</coref> lower anabolic/catabolic balance.</sentence>
+<sentence id="S13">The mechanism of <coref min="levels" id="C31">reduced GR levels</coref> in relation to <coref ref="C24" type="IDENT" id="C32">age</coref> and <coref ref="C4" min="activity" type="IDENT" id="C33">sport activity</coref> could involve a loss or an involution of receptor synthesis.</sentence>
+<sentence id="S14">However other possibilities, such as altered distribution of lymphocyte subpopulations with different receptor concentrations and with different cytokine production, cannot be excluded.</sentence>
+<sentence id="S15">Several neuroendocrine-immune interactions could be responsible for <coref ref="C31" min="levels" type="IDENT" id="C34">reduced GR levels</coref> with <coref ref="C32" type="IDENT" id="C35">age</coref> and <coref ref="C33" min="activity" type="IDENT" id="C36">sport activity</coref> in <coref ref="C10" type="IDENT" id="C37">man</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

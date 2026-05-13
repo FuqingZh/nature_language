@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7826670">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7826670</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Alternate immune system targets for <coref id="C1">TCDD</coref>: lymphocyte stem cells and <coref id="C2">extrathymic <coref id="C3">T-cell</coref></coref> development.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We here summarize evidence that <coref min="ATROPHY" id="C4">thymic atrophy induced by <coref ref="C1" type="IDENT" id="C5">2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD)</coref></coref> can be mediated, at least in part, by damage to <coref ref="C2" type="IDENT" id="C6">extrathymic <coref ref="C3" type="IDENT" id="C7">T-cell</coref></coref> precursors in bone marrow and fetal liver.</sentence>
+<sentence id="S3"><coref ref="C4" type="OTHER" id="C8">This atrophy induction</coref> does not involve apoptotic mechanisms in thymocytes affected by the bcl-2 proto-oncogene.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C9">TCDD</coref> mediates <coref ref="C8" type="IDENT" id="C10">atrophy induction</coref> through <coref ref="C9" type="PRON" id="C11">its</coref> specific receptor (the AhR) and not through effects on the estrogen receptor.</sentence>
+<sentence id="S5">Both <coref ref="C9" type="IDENT" id="C12">TCDD</coref> and estradiol induce <coref ref="C6" type="IDENT" id="C13">extrathymic <coref ref="C7" type="IDENT" id="C14">T-cell</coref></coref> differentiation in the liver.</sentence>
+<sentence id="S6">These <coref ref="C13" type="IDENT" id="C15">extrathymic <coref ref="C14" type="IDENT" id="C16">T-cell</coref></coref> populations include cells expressing elevated levels of V beta <coref ref="C16" type="IDENT" id="C17">T-cell</coref> receptors that are normally deleted in thymic development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

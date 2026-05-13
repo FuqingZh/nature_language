@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1537556">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1537556</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Binding of <coref min="nuclear proteins" id="C1">erythroid and non-erythroid nuclear proteins</coref> to <coref id="C2">the silencer</coref> of <coref min="gene" id="C3">the human epsilon-globin-encoding gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To clarify the molecular mechanisms involved in the developmental control of <coref min="genes" id="C4">hemoglobin-encoding genes</coref> we have been studying the expression of <coref ref="C4" type="IDENT" id="C5">these genes</coref> in human cells in continuous culture.</sentence>
+<sentence id="S3">We have previously reported the presence of a transcriptional control element with the properties of <coref ref="C2" type="IDENT" id="C6">a silencer</coref> extending from -392 to -177 bp relative to the cap site of <coref ref="C3" min="gene" type="IDENT" id="C7">the human epsilon-globin-encoding gene</coref> [Cao et al., Proc.Natl.Acad.Sci.USA 86 (1989) 5306-5309].</sentence>
+<sentence id="S4">We also showed that <coref ref="C6" type="IDENT" id="C8">this silencer</coref> has stronger inhibitory activity in <coref min="cells" id="C9">HeLa cells</coref>, as compared to <coref min="cells" id="C10">K562 human erythroleukemia cells</coref>.</sentence>
+<sentence id="S5">Using deletion mutants and cis-cloned synthetic oligodeoxyribonucleotides in transient expression assays, <coref min="sequences" id="C11">nucleotide sequences</coref> responsible for this effect have now been further delimited to 44 bp located from -294 to -251 bp.</sentence>
+<sentence id="S6">Gel electrophoresis mobility shift assays and DNaseI footprinting assays demonstrate that <coref ref="C11" min="regulatory sequences" type="IDENT" id="C12">these negative regulatory sequences</coref> are recognized differently by <coref ref="C1" min="proteins" type="IDENT" id="C13">proteins present in nuclear extracts</coref> obtained from <coref ref="C9" type="IDENT" id="C14">HeLa</coref> and <coref ref="C10" min="cells" type="IDENT" id="C15">K562 cells</coref>.</sentence>
+<sentence id="S7"><coref ref="C13" min="proteins" type="IDENT" id="C16">Two binding proteins</coref> are detected in K562 nuclear extracts, while only one is found in extracts from <coref ref="C14" min="cells" type="IDENT" id="C17">HeLa cells</coref>.</sentence>
+<sentence id="S8">Possible mechanisms by which <coref ref="C16" type="IDENT" id="C18">these proteins</coref> may regulate transcription of <coref ref="C7" min="gene" type="IDENT" id="C19">the epsilon-globin-encoding gene</coref> in erythroid and non-erythroid cells are discussed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

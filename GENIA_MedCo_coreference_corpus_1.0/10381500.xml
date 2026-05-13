@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10381500">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10381500</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Genetic evidence for an additional factor required for erythropoietin-induced signal transduction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Erythropoietin (EPO)</coref> and <coref min="receptor" id="C2"><coref ref="C1" type="PRON" id="C3">its</coref> receptor (EPOR)</coref> are required for the development of mature erythrocytes.</sentence>
+<sentence id="S3">After binding of ligand, <coref ref="C2" type="IDENT" id="C4">the EPOR</coref> activates <coref min="variety" id="C5">a variety of <coref min="pathways" id="C6">signaling pathways</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> ultimately control cellular proliferation, survival, and specific gene expression</coref>.</sentence>
+<sentence id="S4">Although erythroid progenitors appear to be the principal EPO-responsive cell type in vivo due to the restricted expression of <coref ref="C4" type="IDENT" id="C8">the EPOR</coref>, many growth factor-dependent cell lines expressing <coref ref="C8" type="IDENT" id="C9">the EPOR</coref> can respond to <coref ref="C1" type="IDENT" id="C10">EPO</coref> by activating many or all of <coref ref="C5" min="pathways" type="IDENT" id="C11">these pathways</coref>.</sentence>
+<sentence id="S5">In the present study, we have identified <coref min="context" id="C12">a cellular context (the interleukin-2 [IL-2]-dependent HT-2 line)</coref> in <coref ref="C12" type="RELAT" id="C13">which</coref> the EPO stimulation of <coref ref="C9" type="IDENT" id="C14">the EPOR</coref> fails to support cellular proliferation, STAT-5 induction, or MAPK activation, despite efficient phosphorylation of <coref ref="C14" type="IDENT" id="C15">the EPOR</coref> and JAK2 and inhibition of apoptosis after withdrawal of IL-2.</sentence>
+<sentence id="S6">Interestingly, when we fused HT-2 cells expressing <coref ref="C15" type="IDENT" id="C16">the EPOR</coref> with <coref min="cells" id="C17">Ba/F3 cells</coref> in a complementation assay, the resulting hybridomas proliferated and potently activated STAT-5 and MAPK in response to <coref ref="C10" type="IDENT" id="C18">EPO</coref>.</sentence>
+<sentence id="S7">These data indicate that <coref min="factor" id="C19">an unidentified cellular factor</coref> is needed to mediate signaling by <coref ref="C16" type="IDENT" id="C20">the EPOR</coref>.</sentence>
+<sentence id="S8">Moreover, <coref ref="C17" min="cells" type="IDENT" id="C21">Ba/F3 cells</coref> apparently express <coref ref="C19" min="factor(s)" type="IDENT" id="C22">this factor(s)</coref> and somatic fusions can, therefore, confer EPO-responsiveness to <coref min="cells" id="C23">HT-2 cells</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> lack <coref ref="C22" min="factor" type="IDENT" id="C25">this factor</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

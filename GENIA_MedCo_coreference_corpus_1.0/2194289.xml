@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2194289">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2194289</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning of a transcriptionally active human TATA binding factor.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Transcription factor IID (TFIID) binds to the TATA box promoter element and regulates the expression of most eukaryotic genes transcribed by RNA polymerase II.</sentence>
+<sentence id="S3">Complementary DNA (cDNA) encoding <coref id="C1">a human TFIID protein</coref> has been cloned.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C2">The human TFIID polypeptide</coref> has 339 amino acids and a molecular size of 37,745 daltons.</sentence>
+<sentence id="S5">The carboxyl-terminal 181 amino acids of <coref ref="C2" type="IDENT" id="C3">the human TFIID protein</coref> shares 80% identity with the TFIID protein from Saccharomyces cerevisiae.</sentence>
+<sentence id="S6">The amino terminus contains an unusual repeat of 38 consecutive glutamine residues and an X-Thr-Pro repeat.</sentence>
+<sentence id="S7">Expression of DNA in reticulocyte lysates or in Escherichia coli yielded <coref id="C4">a protein</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> was competent for both DNA binding and transcription activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

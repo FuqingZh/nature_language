@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7489741">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7489741</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-7</coref> can induce <coref min="activation" id="C2">the activation of Jak 1, Jak 3 and STAT 5 proteins</coref> in murine T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="activation" type="IDENT" id="C3">The activation of Janus protein tyrosine kinases (Jak) and STAT (signal transducer and activator of transcription) proteins</coref> has recently been linked to <coref min="mechanism" id="C4">the signal transduction mechanism of several cytokines</coref>.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C5">IL-7</coref> was observed to induce a rapid and dose-dependent tyrosine phosphorylation of <coref id="C6">Jak 1 and Jak 3</coref> and concomitantly, the tyrosine phosphorylation and DNA binding activity of <coref min="proteins" id="C7">multiple STAT proteins</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" min="proteins" type="IDENT" id="C8"><coref min="proteins" id="C9">The STAT proteins</coref> utilized by <coref ref="C5" type="IDENT" id="C10">IL-7</coref></coref> were identical to <coref ref="C9" type="PRON" id="C11">those</coref> induced by IL-2 and could be identified as various STAT 5 isoforms.</sentence>
+<sentence id="S5">Moreover, the induction of <coref ref="C6" type="IDENT" id="C12">both Jak 1 and 3</coref>, and STAT 5 activity strongly correlated with the growth-promoting effects of <coref ref="C10" type="IDENT" id="C13">IL-7</coref>, suggesting that <coref ref="C4" min="mechanism" type="IDENT" id="C14">this signal transduction mechanism</coref> may play a key role in IL-7-induced proliferation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

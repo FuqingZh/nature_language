@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9024987">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9024987</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="inhibitor" id="C1">The NF-kappa B inhibitor</coref>, <coref ref="C1" type="APPOS" id="C2">tepoxalin</coref>, suppresses <coref min="expression" id="C23">surface expression of the cell adhesion molecules CD62E, CD11b/CD18 and CD106</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">Tepoxalin</coref>, <coref ref="C3" min="inhibitor" type="APPOS" id="C4">a dual enzyme inhibitor of cyclooxygenase and 5-lipoxygenase</coref> has been shown to inhibit T-cell activation.</sentence>
+<sentence id="S3"><coref ref="C3" type="PRON" id="C5">Its</coref> immunosuppressive property is distinct from cyclosporin because only <coref ref="C3" type="IDENT" id="C6">tepoxalin</coref>, but not cyclosporin, suppresses <coref min="activation" type="IDENT" id="C17">NF-kappa B activation</coref>.</sentence>
+<sentence id="S4">Here we report that <coref ref="C6" type="IDENT" id="C7">tepoxalin</coref> selectively inhibits intercellular adhesion molecule-1 (ICAM-1, CD54)/MAC-1 (CD11b/CD18) dependent adhesion of polymorphonuclear cells to IL-1 activated human umbilical vein endothelial cells.</sentence>
+<sentence id="S5">The mechanism of inhibition is related to <coref ref="C23" min="expression" type="OTHER" id="C20">the surface expression of several cell adhesion molecules</coref>.</sentence>
+<sentence id="S6">Flow cytometry analyses on <coref min="cells" id="C8">cultured cells</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> were treated with <coref ref="C7" type="IDENT" id="C10">tepoxalin</coref> or antisense oligonucleotides to the P65/p50 subunit of NF-kappa B, and then stimulated with PMA, revealed a reduced expression of CD11b/CD18 on monocytic HL60 cells, and endothelial adhesion molecule-1 (CD62E) and vascular adhesion molecule-1 (CD106) on human umbilical vein endothelial cells.</sentence>
+<sentence id="S7">Expression of other adhesion molecules such as lymphocyte function associated-antigen-1 (CD11a/CD18) and CD54 were unaffected.</sentence>
+<sentence id="S8"><coref ref="C10" type="IDENT" id="C11">Tepoxalin</coref> also inhibited <coref min="secretion" id="C14">the secretion of <coref min="chemokine" id="C12">a NF-kappa B regulated chemokine</coref>, <coref ref="C12" type="APPOS" id="C13">IL-8</coref></coref>, <coref ref="C14" min="inducer" type="APPOS" id="C15">a known inducer of CD11b/CD18 expression</coref>.</sentence>
+<sentence id="S9">Thus the suppression of CD11b/CD18 expression by <coref ref="C11" type="IDENT" id="C16">tepoxalin</coref> may involve IL-8.</sentence>
+<sentence id="S10">Our results suggest that by inhibiting <coref ref="C17" min="activation" type="IDENT" id="C18">NF-kappa B activation</coref>, <coref ref="C20" min="expression" type="IDENT" id="C21">surface expression of several adhesion molecules</coref> can be modulated and that <coref ref="C16" type="IDENT" id="C22">tepoxalin</coref> may be useful in treating selected adhesion mediated events such as leukocyte migration or atherosclerotic plaque formation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

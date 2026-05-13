@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7822809">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7822809</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of human thymocytes after <coref id="C1">infection by <coref id="C2">EBV</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The discovery of <coref ref="C2" type="IDENT" id="C3">EBV</coref> in certain T cell malignancies and the expression of <coref id="C4">the EBV receptor</coref>, <coref ref="C4" type="APPOS" id="C5">CR2/CD21</coref>, on a population of <coref id="C6">immature thymocytes</coref>, T lymphoblastoid cell lines, and childhood acute T lymphoblastic leukemia cells suggested that EBV-receptor interactions on T cells may be of importance.</sentence>
+<sentence id="S3">We have shown that, within the thymus, a population of large, immature cells expresses <coref id="C7">CD21</coref>.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C8">EBV</coref> altered the activation responses of <coref ref="C6" min="thymocytes" type="IDENT" id="C9">immature thymocytes</coref> in vitro.</sentence>
+<sentence id="S5">Triggering through <coref id="C10">CD2</coref> is mitogenic for mature, but not immature, T cells.</sentence>
+<sentence id="S6">However, during <coref ref="C1" type="IDENT" id="C11">infection by <coref ref="C8" type="IDENT" id="C12">EBV</coref></coref>, ligation of <coref ref="C10" type="IDENT" id="C13">CD2</coref> caused <coref id="C14">thymocytes</coref> to proliferate in the absence of exogenous cytokines.</sentence>
+<sentence id="S7">This function was a result of the interaction of <coref ref="C12" type="IDENT" id="C15">EBV</coref> with <coref ref="C15" type="PRON" id="C16">its</coref> receptor, <coref ref="C7" type="IDENT" id="C17">CD21</coref>, but was caused by infection rather than surface signaling, because neither specific mAb nor the P3HR-1 strain of virus mimicked the effect of <coref id="C18">B95-8</coref>.</sentence>
+<sentence id="S8"><coref ref="C9" min="thymocytes" type="IDENT" id="C19">Immature thymocytes</coref> were infected by <coref ref="C15" type="IDENT" id="C20">EBV</coref>, as determined by the internalization of <coref id="C21">the viral genome</coref> and <coref ref="C21" type="PRON" id="C22">its</coref> transcriptional activity.</sentence>
+<sentence id="S9">Consistent with the activity of <coref ref="C18" type="IDENT" id="C23">B95-8</coref>, EBNA-2 transcripts were identified within infected thymocyte populations.</sentence>
+<sentence id="S10">In addition, <coref id="C24">components of the viral replicative pathway</coref> were expressed during infection of <coref ref="C14" type="IDENT" id="C25">thymocytes</coref>.</sentence>
+<sentence id="S11"><coref ref="C24" min="components" type="IDENT" id="C26">These components</coref> included <coref id="C27">transcription of BZLF-1</coref>, <coref ref="C27" type="APPOS" id="C28"><coref id="C29">an early gene</coref> <coref ref="C29" type="RELAT" id="C30">that</coref> characterizes EBV-infected B cells after disruption of latency</coref>.</sentence>
+<sentence id="S12">A second transcript was identified as encoding <coref id="C31">the recently characterized RAZ</coref>, <coref ref="C31" type="RELAT" id="C32">which</coref> also is associated with replicative infection.</sentence>
+<sentence id="S13">The consequences of EBV infection of T cells at an early stage of differentiation may lead to failure of normal T cell repertoire development, autoimmunity, or malignancy.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

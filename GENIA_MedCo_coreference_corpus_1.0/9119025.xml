@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9119025">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9119025</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="contact" id="C1">Cell-to-cell contact</coref> activates <coref min="long-terminal-repeat" id="C2">the long terminal repeat of human immunodeficiency virus 1</coref> through <coref ref="C2" type="PRON" id="C3">its</coref> kappaB motif.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cell-to-cell contact between peripheral blood lymphocytes and transfected human colonic carcinoma cell line HT29 activates <coref min="transcription" id="C4">transcription of <coref ref="C2" min="long-terminal-repeats" type="IDENT" id="C5">the long terminal repeats (LTR) of human immunodeficiency virus</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="transcription" type="IDENT" id="C6">HIV-1 LTR transcription</coref> is controlled by a complex array of virus-encoded and cellular proteins.</sentence>
+<sentence id="S4">Using various constructs expressing a lacZ reporter gene under the control of the intact or three deleted forms of <coref ref="C5" min="ltr" type="IDENT" id="C7">HIV-1 LTR</coref>, we obtained <coref id="C8">evidence</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> the kappaB regulatory elements located in the U3 region are involved in cell-to-cell activation of <coref ref="C7" min="ltr" type="IDENT" id="C10">HIV-1 LTR</coref>.</sentence>
+<sentence id="S5"><coref ref="C1" min="contact" type="IDENT" id="C11">Cell-to-cell contact</coref> activates in vitro binding of the nuclear factor kappaB (NF-kappaB) p50/p65 heterodimer to an HIV-1 kappaB oligonucleotide.</sentence>
+<sentence id="S6">Cell-to-cell contact activation of NF-kappaB was only partially inhibited by 100 microM pyrrolidine dithiocarbamate and was not correlated with a significant decrease of cellular inhibitor kappaB alpha.</sentence>
+<sentence id="S7">NF-kappaB nuclear activation was not detectable before 1 h after cell contact and was dependent on protein synthesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

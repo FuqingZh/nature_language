@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9707608">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9707608</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Epstein-Barr virus-transforming protein latent infection membrane protein 1</coref> activates <coref min="transcription factor" id="C2">transcription factor NF-kappaB</coref> through <coref min="pathway" id="C3"><coref id="C4">a pathway</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> includes <coref min="kinase" id="C6">the NF-kappaB-inducing kinase</coref> and <coref min="kinases" id="C7">the IkappaB kinases IKKalpha and IKKbeta</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C8">The Epstein-Barr virus oncoprotein latent infection membrane protein 1 (LMP1)</coref> is <coref min="receptor" id="C9">a constitutively aggregated pseudo-tumor necrosis factor receptor (TNFR)</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> activates <coref ref="C2" min="transcription factor" type="IDENT" id="C11">transcription factor NF-kappaB</coref> through two sites in <coref ref="C9" type="PRON" id="C12">its</coref> C-terminal cytoplasmic domain.</sentence>
+<sentence id="S3">One site is similar to activated TNFRII in associating with TNFR-associated factors TRAF1 and TRAF2, and the second site is similar to TNFRI in associating with <coref min="protein" id="C13">the TNFRI death domain interacting protein TRADD</coref>.</sentence>
+<sentence id="S4">TNFRI has been recently shown to activate <coref ref="C11" type="IDENT" id="C14">NF-kappaB</coref> through association with <coref ref="C13" type="IDENT" id="C15">TRADD</coref>, RIP, and TRAF2; activation of <coref ref="C6" min="kinase" type="IDENT" id="C16">the NF-kappaB-inducing kinase (NIK);</coref> activation of <coref ref="C7" min="kinases" type="IDENT" id="C17">the IkappaB alpha kinases (IKKalpha and IKKbeta);</coref> and phosphorylation of <coref id="C18">IkappaB alpha</coref>.</sentence>
+<sentence id="S5">IkappaB alpha phosphorylation on Ser-32 and Ser-36 is followed by <coref ref="C18" type="PRON" id="C19">its</coref> degradation and NF-kappaB activation.</sentence>
+<sentence id="S6">In this report, we show that <coref min="activation" id="C20">NF-kappaB activation by <coref ref="C8" type="IDENT" id="C21">LMP1</coref> or by each of <coref ref="C21" type="PRON" id="C22">its</coref> effector sites</coref> is mediated by <coref ref="C3" min="pathway" type="IDENT" id="C23"><coref id="C24">a pathway</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> includes <coref ref="C16" type="IDENT" id="C26">NIK</coref>, <coref id="C27">IKKalpha</coref>, and <coref id="C28">IKKbeta</coref></coref>.</sentence>
+<sentence id="S7">Dominant negative mutants of <coref ref="C26" type="IDENT" id="C29">NIK</coref>, <coref ref="C27" type="IDENT" id="C30">IKKalpha</coref>, or <coref ref="C28" type="IDENT" id="C31">IKKbeta</coref> substantially inhibited <coref ref="C20" min="activation" type="IDENT" id="C32">NF-kappaB activation by <coref ref="C21" type="IDENT" id="C33">LMP1</coref> or by each of <coref ref="C33" type="PRON" id="C34">its</coref> effector sites</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

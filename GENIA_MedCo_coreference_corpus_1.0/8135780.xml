@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8135780">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8135780</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Calcineurin activates transcription from <coref min="promoter" id="C1">the GM-CSF promoter</coref> in synergy with either protein kinase C or <coref id="C2">NF-kappa B/AP-1</coref> in <coref id="C3">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="elements" id="C4">Two cis-acting elements GM-kappa B/GC-box and CLE0</coref>, of <coref min="gene" id="C5">the granulocyte-macrophage colony-stimulating factor (GM-CSF) gene</coref> are required for maximal induction in <coref ref="C3" min="cells" type="IDENT" id="C6">Jurkat T cells</coref> by costimulation with <coref id="C7">phorbol-12-myristate acetate (PMA)</coref> and Ca2+ ionophore (A23187).</sentence>
+<sentence id="S3">The GM-kappa B sequence is recognized by <coref id="C8">NF-kappa B</coref>, <coref ref="C8" type="IDENT" id="C9">which</coref> is mainly induced by <coref ref="C7" type="IDENT" id="C10">PMA</coref>.</sentence>
+<sentence id="S4">The CLE0 sequence interacts with factors, related to a PMA-induced AP-1 and a PMA/A23187-induced NF-AT.</sentence>
+<sentence id="S5">We examined whether signal transducing components in <coref ref="C6" min="cells" type="IDENT" id="C11">T cells</coref> can activate transcription of <coref ref="C5" min="gene" type="IDENT" id="C12">the GM-CSF gene</coref>.</sentence>
+<sentence id="S6">Cotransfection of NF-kappa B (p50/p65)- or AP-1 (c-Jun/c-Fos)- expression vectors into <coref ref="C11" min="cells" type="IDENT" id="C13">Jurkat cells</coref> with a luciferase reporter containing <coref ref="C1" min="promoter" type="IDENT" id="C14">the GM-CSF promoter</coref> did not stimulate transcription from <coref ref="C14" min="promoter" type="IDENT" id="C15">the GM-CSF promoter</coref>.</sentence>
+<sentence id="S7">In contrast, cotransfection with a combination of NF-kappa B and AP-1 significantly augmented transcription from <coref ref="C15" min="promoter" type="IDENT" id="C16">the GM-CSF promoter</coref> containing <coref ref="C4" type="IDENT" id="C17">the GM-kappa B/GC-box and the CLE0 (AP-1/NF-AT)</coref>.</sentence>
+<sentence id="S8">Expression of <coref id="C18">a constitutively active calcineurin (CN)</coref>, <coref ref="C18" type="APPOS" id="C19">a Ca2+/calmodulin-dependent protein phosphatase</coref>, potentiated by two fold the transcriptional activation by <coref ref="C2" type="IDENT" id="C20">NF-kappa B/AP-1</coref>.</sentence>
+<sentence id="S9">Both constitutively active forms of <coref ref="C18" type="IDENT" id="C21">CN</coref> and protein kinase C (PKC) synergistically activated transcription from <coref ref="C16" min="promoter" type="IDENT" id="C22">the GM-CSF promoter</coref>.</sentence>
+<sentence id="S10">These results suggest that cooperation among NF-kappa B-, AP-1- and NF-AT-binding sequences is required for induction of <coref ref="C12" min="gene" type="IDENT" id="C23">the GM-CSF gene</coref> through PKC- and Ca2+- signaling pathways downstream of T cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

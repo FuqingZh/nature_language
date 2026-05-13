@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9724034">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9724034</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="apoptosis" id="C1">Glucocorticoid-induced apoptosis</coref> and regulation of <coref min="activity" id="C2">NF-kappaB activity</coref> in human leukemic T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="apoptosis" type="IDENT" id="C3">Glucocorticoid-induced apoptosis</coref> was investigated in glucocorticoid-sensitive 6TG1.1 and resistant ICR27TK.3 human leukemic T cells.</sentence>
+<sentence id="S3">Following glucocorticoid treatment of <coref min="cells" type="IDENT" id="C4">6TG1.1 cells</coref>, <coref min="fragmentation" id="C5">chromatin fragmentation</coref> was observed after a delay of 24 h.</sentence>
+<sentence id="S4"><coref id="C6">Fragmentation</coref> was not observed in <coref min="cells" type="IDENT" id="C7">ICR27TK.3 cells containing <coref min="receptors" id="C8">mutant glucocorticoid receptors (L753F)</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> are activation-deficient but retain the ability to repress <coref min="activity" id="C10">AP-1 activity</coref></coref>.</sentence>
+<sentence id="S5">Nor was <coref ref="C6" type="IDENT" id="C11">fragmentation</coref> observed after treatment with RU38486, indicating that repression of <coref ref="C10" min="activity" type="IDENT" id="C12">AP-1 activity</coref> is not involved.</sentence>
+<sentence id="S6">As described in other systems, <coref ref="C11" type="IDENT" id="C13">fragmentation</coref> required ongoing protein synthesis.</sentence>
+<sentence id="S7">However, inhibition of protein synthesis with cycloheximide anytime during the first 18 h of steroid treatment was as effective in blocking <coref ref="C5" min="fragmentation" type="IDENT" id="C14">chromatin fragmentation</coref> as inhibition for the entire period, suggesting that synthesis of a component with a rapid turnover rate is required.</sentence>
+<sentence id="S8">Dexamethasone treatment completely blocked 12-O-tetradecanoylphorbol 13-acetate induction of <coref ref="C2" min="activity" type="IDENT" id="C15">nuclear factor-kappaB (NF-kappaB) activity</coref> and elicited an increase in the amount of <coref min="alpha" id="C16">immunoreactive IkappaB alpha</coref> in <coref ref="C4" min="cells" type="IDENT" id="C17">sensitive 6TG1.1 cells</coref> but not in <coref ref="C7" min="cells" type="IDENT" id="C18">resistant ICR27TK.3 cells</coref>.</sentence>
+<sentence id="S9">In addition, mild detergent treatment of cell extracts indicated that a substantial amount of cytoplasmic NF-kappaB is complexed with <coref ref="C16" min="alpha" type="IDENT" id="C19">IkappaB alpha</coref> or some other inhibitory factor.</sentence>
+<sentence id="S10">These results suggest that induction of a labile inhibitory factor such as <coref ref="C19" min="alpha" type="IDENT" id="C20">IkappaB alpha</coref> may contribute to <coref ref="C3" min="apoptosis" type="IDENT" id="C21">glucocorticoid-induced apoptosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

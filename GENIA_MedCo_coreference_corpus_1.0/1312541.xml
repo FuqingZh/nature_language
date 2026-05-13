@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1312541">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1312541</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Mineralocorticoids</coref> and <coref min="receptors" id="C2"><coref ref="C1" type="IDENT" id="C3">mineralocorticoid</coref> receptors</coref> in <coref id="C4">mononuclear leukocytes</coref> in <coref min="patients" id="C5">patients with <coref min="hypertension" id="C6">pregnancy-induced hypertension</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To examine the role of <coref ref="C3" type="IDENT" id="C7">mineralocorticoids</coref> in the pathophysiology of <coref ref="C6" min="hypertension" type="IDENT" id="C8">pregnancy-induced hypertension (PIH)</coref>, we studied <coref min="levels" id="C9"><coref id="C10">plasma aldosterone</coref> and 18-hydroxycorticosterone levels</coref> in <coref min="women" id="C11"><coref ref="C5" min="women" type="IDENT" id="C12">25 women with <coref ref="C8" type="IDENT" id="C13">PIH</coref></coref> and <coref min="women" id="C14">25 normal pregnant women</coref>, as controls</coref>.</sentence>
+<sentence id="S3">Furthermore, we evaluated <coref min="status" id="C15"><coref ref="C2" min="receptor" type="IDENT" id="C16">the <coref ref="C7" type="IDENT" id="C17">mineralocorticoid</coref> receptor (MR)</coref> status</coref> in <coref ref="C4" type="IDENT" id="C18">mononuclear leukocytes</coref> in <coref ref="C11" min="groups" type="IDENT" id="C19">the 2 groups</coref>.</sentence>
+<sentence id="S4">MR count was significantly (P less than 0.0005) decreased in <coref ref="C12" min="group" type="IDENT" id="C20">the <coref ref="C13" type="IDENT" id="C21">PIH</coref> group</coref> (148 +/- 9 binding sites/cell) compared with <coref ref="C14" min="group" type="IDENT" id="C22">the control group</coref> (300 +/- 17 binding sites/cell; mean +/- SEM).</sentence>
+<sentence id="S5"><coref ref="C10" type="IDENT" id="C23">Plasma aldosterone</coref> in <coref ref="C20" min="women" type="IDENT" id="C24">women with <coref ref="C21" type="IDENT" id="C25">PIH</coref></coref> was 281 +/- 61 pmol/L; in <coref ref="C22" min="women" type="IDENT" id="C26">normal pregnant women</coref> <coref ref="C23" type="PRON" id="C27">it</coref> was 697 +/- 172 pmol/L (P less than 0.025).</sentence>
+<sentence id="S6"><coref ref="C9" type="IDENT" id="C28">Plasma 18-hydroxycorticosterone</coref> was also significantly (P less than 0.025) lower (<coref ref="C25" type="IDENT" id="C29">PIH</coref>, 1071 +/- 149 pmol/L; <coref ref="C26" type="IDENT" id="C30">controls</coref>, 1907 +/- 318 pmol/L).</sentence>
+<sentence id="S7">These values were determined at the onset of clinical symptoms of <coref ref="C29" type="IDENT" id="C31">PIH</coref>.</sentence>
+<sentence id="S8">These results cannot be explained by receptor down-regulation due to higher levels of <coref ref="C17" type="IDENT" id="C32">mineralocorticoids</coref> in <coref ref="C31" type="IDENT" id="C33">PIH</coref>; a hitherto unknown <coref ref="C32" type="IDENT" id="C34">mineralocorticoid</coref> may, thus, be responsible for <coref ref="C33" type="IDENT" id="C35">the hypertension</coref> and <coref ref="C15" min="status" type="OTHER" id="C36">altered <coref ref="C16" type="IDENT" id="C37">MR</coref> status</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

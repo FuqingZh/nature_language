@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2017177">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2017177</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="GATA-3 factors" id="C1">Murine and human T-lymphocyte GATA-3 factors</coref> mediate transcription through a cis-regulatory element within <coref min="gene enhancer" id="C2">the human T-cell receptor delta gene enhancer</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="family" id="C3">A family of transcriptional activators</coref> has recently been identified in chickens; <coref ref="C3" min="activators" type="IDENT" id="C4">these transcriptional activators</coref> recognize a common consensus motif (WGATAR) through a conserved C4 zinc finger DNA-binding domain.</sentence>
+<sentence id="S3"><coref ref="C7" min="One" type="APPOS" id="C5">One of the members of <coref ref="C3" min="multigene family" type="IDENT" id="C6">this multigene family</coref></coref>, <coref id="C7">cGATA-3</coref>, is most abundantly expressed in the T-lymphocyte cell lineage.</sentence>
+<sentence id="S4">Analysis of <coref ref="C1" min="GATA-3 factors" type="OTHER" id="C8">human and murine GATA-3 factors</coref> shows a striking degree of amino acid sequence identity and similar patterns of tissue specificity of expression in these three organisms.</sentence>
+<sentence id="S5"><coref ref="C8" min="factors" type="IDENT" id="C9">The murine and human factors</coref> are abundantly expressed in a variety of human and murine T-cell lines and can activate transcription through a tissue-specific GATA-binding site identified within <coref ref="C2" min="gene enhancer" type="IDENT" id="C10">the human T-cell receptor delta gene enhancer</coref>.</sentence>
+<sentence id="S6">We infer that <coref ref="C9" min="GATA-3 proteins" type="OTHER" id="C11">the murine and human GATA-3 proteins</coref> play a central and highly conserved role in vertebrate T-cell-specific transcriptional regulation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

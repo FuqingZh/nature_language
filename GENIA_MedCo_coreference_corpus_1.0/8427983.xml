@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8427983">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8427983</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cell-type-specific transactivation of <coref min="promoter" id="C1"><coref id="C2">the parathyroid hormone-related protein</coref> gene promoter</coref> by <coref min="proteins" id="C3">the <coref id="C4"><coref min="tax" id="C5">human T-cell leukemia virus type I (HTLV-I) tax</coref> and <coref min="tax" id="C6">HTLV-II tax</coref></coref> proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="proteins" type="IDENT" id="C7">The <coref ref="C4" type="IDENT" id="C8">human T-cell leukemia virus type I (HTLV-I) and HTLV-II Tax</coref> proteins</coref> are potent transactivators of viral and cellular gene expression.</sentence>
+<sentence id="S3">Using deletion mutants, <coref ref="C1" min="promoter" type="OTHER" id="C9">the downstream <coref ref="C2" type="IDENT" id="C10">parathyroid hormone-related protein (PTHrP)</coref> promoter</coref> is shown to be responsive to <coref ref="C8" type="IDENT" id="C11">both HTLV-I and HTLV-II Tax</coref> as well as the AP1/c-jun proto-oncogene.</sentence>
+<sentence id="S4">Transactivation of <coref ref="C10" type="IDENT" id="C12">PTHrP</coref> by <coref ref="C11" type="OTHER" id="C13">Tax</coref> was seen in T cells but not in B-cell lines or fibroblasts.</sentence>
+<sentence id="S5">A carboxy terminal Tax deletion mutant was deficient in transactivation of both the <coref ref="C12" type="IDENT" id="C14">PTHrP</coref> and IL2R alpha promoters but not the HTLV-I long terminal repeat (LTR).</sentence>
+<sentence id="S6">Exogenous provision of NFkB rescued IL2R alpha expression but not the <coref ref="C14" type="IDENT" id="C15">PTHrP</coref> promoter.</sentence>
+<sentence id="S7">Thus, <coref ref="C5" min="tax" type="IDENT" id="C16">HTLV-I Tax</coref>, <coref ref="C6" min="tax" type="IDENT" id="C17">HTLV-II Tax</coref>, and c-jun transactivate <coref ref="C15" type="IDENT" id="C18">PTHrP</coref> and may contribute to the pathogenesis of hypercalcemia in adult T-cell leukemia.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

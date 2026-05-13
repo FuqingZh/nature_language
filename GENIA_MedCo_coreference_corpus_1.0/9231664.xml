@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9231664">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9231664</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Pancreatic islet expression studies and polymorphic DNA markers in <coref min="genes" id="C1">the genes encoding hepatocyte nuclear factor-3alpha, -3beta, -3gamma, -4gamma, and -6</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="genes" id="C2">The genes encoding the functionally related hepatocyte nuclear factors HNF-1alpha and HNF-4alpha</coref> play a critical role in normal pancreatic beta-cell function.</sentence>
+<sentence id="S3">Mutations in <coref ref="C2" min="transcription factors" type="IDENT" id="C3">these liver-enriched transcription factors</coref> result in <coref min="diabetes" id="C4"><coref id="C5">two forms of early-onset type 2 diabetes (maturity-onset diabetes of the young [MODY]), MODY3 and MODY1</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> are characterized by impaired glucose-stimulated insulin secretion, early disease onset, and autosomal dominant inheritance</coref>.</sentence>
+<sentence id="S4">The transcriptional hierarchy of <coref ref="C1" type="IDENT" id="C7">HNFs</coref> suggests that other proteins of the regulatory cascade might be responsible for other forms of MODY and/or late-onset type 2 diabetes.</sentence>
+<sentence id="S5">In this study, we show that <coref ref="C7" type="IDENT" id="C8">HNF-3alpha, -3beta, -3gamma, -4gamma, and -6</coref> are expressed in pancreatic beta-cells.</sentence>
+<sentence id="S6">We report the identification and characterization of simple tandem repeat DNA polymorphisms in <coref ref="C8" min="genes" type="IDENT" id="C9">the genes encoding HNF-3alpha, -3beta, -3gamma, -4gamma, and -6</coref> and the mapping of HNF-6 to chromosome bands 15q21.1-21.2 by fluorescence in situ hybridization.</sentence>
+<sentence id="S7">These markers will be useful to study the role of genetic variation in <coref ref="C9" min="genes" type="IDENT" id="C10">these genes</coref> in the pathogenesis of <coref ref="C4" min="diabetes" type="IDENT" id="C11">type 2 diabetes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

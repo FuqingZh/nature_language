@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8474068">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8474068</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Lymphocytes from the site of disease suggest adenovirus is one cause of <coref min="ARTHRITIS" id="C1">persistent or recurrent inflammatory arthritis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The assessment of synovial lymphocyte reactivity to <coref id="C2">adenovirus antigen</coref> stimulation was undertaken in patients with <coref ref="C1" min="ARTHRITIS" type="IDENT" id="C3">persistent or recurrent inflammatory arthritis</coref>.</sentence>
+<sentence id="S3">The 3H-thymidine uptake procedure was employed, incorporating multiple microbiological antigens.</sentence>
+<sentence id="S4">Five patients were found with repeated maximal responses to <coref ref="C2" type="IDENT" id="C4">adenovirus antigen</coref>; in one of these adenovirus nucleotide sequences were present in a synovial biopsy specimen.</sentence>
+<sentence id="S5">It is concluded that adenovirus may be one cause of <coref ref="C3" min="ARTHRITIS" type="IDENT" id="C5">persistent or recurrent inflammatory arthritis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

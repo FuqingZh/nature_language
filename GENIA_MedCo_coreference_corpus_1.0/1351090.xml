@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1351090">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1351090</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="susceptibility" id="C1">Reduced susceptibility to HIV-1 infection</coref> of <coref min="subclones" id="C2">ethyl-methanesulfonate-treated CEM subclones</coref> correlates with a blockade in <coref ref="C2" type="PRON" id="C3">their</coref> protein kinase C signaling pathway.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have described the isolation of <coref min="subclones" id="C4">chemically induced CEM subclones</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> express CD4 receptors and bind soluble gp120, yet show <coref ref="C1" min="susceptibility" type="IDENT" id="C6">a markedly reduced susceptibility to infection with HIV-1</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="subclones" type="OTHER" id="C7">Two subclones</coref> were found to have an abnormal response to <coref id="C8">the protein kinase C (PKC) activator PMA</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C9">PMA</coref> treatment induced CD3 and CD25 (IL-2R) receptors on <coref id="C10">the parental line</coref> and on <coref min="subclones" id="C11">other ethyl-methanesulfonate-derived subclones</coref>, but not on <coref ref="C7" min="mutants" type="IDENT" id="C12">these two mutants</coref>.</sentence>
+<sentence id="S5">Direct assays of PKC activity were conducted.</sentence>
+<sentence id="S6">Total cellular PKC enzymatic activity was found to be normal in <coref ref="C12" min="subclones" type="IDENT" id="C13">these subclones</coref>.</sentence>
+<sentence id="S7">PMA-induced CD4 down-modulation occurred normally.</sentence>
+<sentence id="S8">In addition, activation of c-raf kinase was normal.</sentence>
+<sentence id="S9">Since HIV-1 long terminal repeat contains two functional nuclear factor kB (NF-kB) regulatory elements, we studied the ability of <coref ref="C9" type="IDENT" id="C14">PMA</coref> to induce NF-kB binding activity by different assays.</sentence>
+<sentence id="S10"><coref id="C15">Chloramphenicol acetyl transferase (CAT)</coref> assays using the HIV-1 (-139)long terminal repeat-CAT construct showed no <coref ref="C14" type="IDENT" id="C16">PMA</coref> induction of <coref ref="C15" type="IDENT" id="C17">CAT</coref> activity in <coref ref="C13" min="subclones" type="IDENT" id="C18">these subclones</coref> (unlike <coref ref="C10" type="IDENT" id="C19">the parental line</coref> and <coref ref="C11" min="subclones" type="IDENT" id="C20">other subclones</coref>).</sentence>
+<sentence id="S11"><coref id="C21">Okadaic acid</coref>, <coref ref="C21" min="inhibitor" type="APPOS" id="C22">an inhibitor of phosphatases 1 and 2A</coref>, did not overcome the defect in <coref ref="C18" min="subclones" type="IDENT" id="C23">these subclones</coref>.</sentence>
+<sentence id="S12">Gel retardation assays, using a 32P-probe containing the HIV-1 NF-kB probe and nuclear extracts from PMA-treated cells, showed significantly reduced induction of <coref min="proteins" id="C24">nuclear NF-kB binding proteins</coref> in <coref ref="C23" min="subclones" type="IDENT" id="C25">these two subclones</coref> compared with wild type CEM and a control subclone.</sentence>
+<sentence id="S13">Deoxycholate treatment of cytoplasmic extracts from <coref ref="C25" min="subclones" type="IDENT" id="C26">these subclones</coref> released <coref ref="C24" min="proteins" type="OTHER" id="C27">much reduced NF-kB binding proteins</coref> from <coref ref="C26" type="PRON" id="C28">their</coref> cytoplasmic pools.</sentence>
+<sentence id="S14">Thus, reduced levels of PKC-induced nuclear NF-kB activity in <coref ref="C26" min="subclones" type="OTHER" id="C29">two T cell subclones</coref> did not affect <coref ref="C29" type="PRON" id="C30">their</coref> normal cell growth, but correlated with a pronounced reduction in <coref ref="C6" min="susceptibility" type="OTHER" id="C31"><coref ref="C29" type="PRON" id="C32">their</coref> susceptibility to HIV-1 infection</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

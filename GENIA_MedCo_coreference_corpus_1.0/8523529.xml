@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8523529">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8523529</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Protein kinase C-zeta</coref> mediates <coref min="activation" id="C2">NF-kappa B activation</coref> in human immunodeficiency virus-infected monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The molecular mechanisms regulating human immunodeficiency virus (HIV) persistence in a major cell reservoir such as the macrophage remain unknown.</sentence>
+<sentence id="S3"><coref id="C3">NF-kappa B</coref> is a transcription factor involved in the regulation of the HIV long terminal repeat and is selectively activated following HIV infection of human macrophages.</sentence>
+<sentence id="S4">Although little information as to what signal transduction pathways mediate <coref ref="C2" min="activation" type="IDENT" id="C4">NF-kappa B activation</coref> in monocytes-macrophages is available, our previous work indicated that classical protein kinase C (PKC) isoenzymes were not involved in <coref min="activation" id="C5">the HIV-mediated NF-kappa B activation</coref>.</sentence>
+<sentence id="S5">In this study, we have focused on <coref min="isoenzymes" id="C6">atypical PKC isoenzymes</coref>.</sentence>
+<sentence id="S6"><coref ref="C1" type="IDENT" id="C7">PKC-zeta</coref> belongs to <coref ref="C6" min="family" type="IDENT" id="C8">this family</coref> and is known to be an important step in <coref ref="C4" min="activation" type="IDENT" id="C9">NF-kappa B activation</coref> in other cell systems.</sentence>
+<sentence id="S7">Immunoblotting experiments with <coref min="cells" id="C10">U937 cells</coref> demonstrate that <coref ref="C7" type="IDENT" id="C11">PKC-zeta</coref> is present in <coref ref="C10" min="cells" type="IDENT" id="C12">these cells</coref>, and <coref ref="C11" type="PRON" id="C13">its</coref> expression can be downmodulated by antisense oligonucleotides (AO).</sentence>
+<sentence id="S8"><coref ref="C5" min="activation" type="IDENT" id="C14">The HIV-mediated NF-kappa B activation</coref> is selectively reduced by <coref id="C15">AO to <coref ref="C11" type="IDENT" id="C16">PKC-zeta</coref></coref>.</sentence>
+<sentence id="S9">In addition, cotransfection of a negative dominant molecule of <coref ref="C16" type="IDENT" id="C17">PKC-zeta (PKC-zeta mut)</coref> with NF-kappa B-dependent reporter genes selectively inhibits the HIV- but not phorbol myristate acetate- or lipopolysaccharide-mediated activation of <coref ref="C3" type="IDENT" id="C18">NF-kappa B</coref>.</sentence>
+<sentence id="S10">That <coref ref="C17" type="IDENT" id="C19">PKC-zeta</coref> is specific in regulating <coref ref="C18" type="IDENT" id="C20">NF-kappa B</coref> is concluded from the inability of <coref ref="C19" type="IDENT" id="C21">PKC-zeta</coref>(mut) to interfere with the basal or phorbol myristate acetate-inducible CREB- or AP1-dependent transcriptional activity.</sentence>
+<sentence id="S11">Lastly, we demonstrate a selective inhibition of p24 production by HIV-infected human macrophages when treated with <coref ref="C15" type="IDENT" id="C22">AO to <coref ref="C21" type="IDENT" id="C23">PKC-zeta</coref></coref>.</sentence>
+<sentence id="S12">Altogether, these results suggest that <coref ref="C8" min="isoenzymes" type="IDENT" id="C24">atypical PKC isoenzymes</coref>, including <coref ref="C23" type="IDENT" id="C25">PKC-zeta</coref>, participate in <coref min="pathways" id="C26">the signal transduction pathways</coref> by <coref ref="C26" type="RELAT" id="C27">which</coref> HIV infection results in <coref ref="C9" min="activation" type="IDENT" id="C28">the activation of <coref ref="C20" type="IDENT" id="C29">NF-kappa B</coref></coref> in human monocytic cells and macrophages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

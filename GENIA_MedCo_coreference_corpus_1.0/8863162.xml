@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8863162">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8863162</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Uneven X inactivation in <coref min="pair" id="C1">a female monozygotic twin pair with <coref min="disease" id="C2">Fabry disease</coref></coref> and discordant expression of a novel mutation in <coref id="C5">the alpha-galactosidase A gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We describe <coref ref="C1" min="twins" type="IDENT" id="C4">two female monozygotic (MZ) twins heterozygous for <coref ref="C2" min="disease" type="IDENT" id="C3">Fabry disease</coref></coref>, an X linked disorder resulting from the deficient activity of <coref ref="C5" type="IDENT" id="C6">alpha-galactosidase A</coref>.</sentence>
+<sentence id="S3">While <coref ref="C4" type="PART-WHOLE" id="C8">one of <coref ref="C4" type="IDENT" id="C7">the twins</coref></coref> was clinically affected, <coref ref="C4" type="PART-WHOLE" id="C9">the other</coref> was asymptomatic.</sentence>
+<sentence id="S4">Enzymatic assay of alpha-galactosidase in blood leucocytes, skin fibroblasts, Epstein-Barr virus transformed lymphoid cell lines, and hair follicles of <coref ref="C7" type="IDENT" id="C10">the twins</coref> and <coref min="parents" id="C11"><coref ref="C10" type="PRON" id="C21">their</coref> parents</coref> confirmed <coref min="status" id="C18">the heterozygous status of <coref ref="C10" type="IDENT" id="C12">the twins</coref></coref> and indicated that <coref ref="C3" min="disease" type="IDENT" id="C13">Fabry disease</coref> had occurred as a result of a de novo mutation.</sentence>
+<sentence id="S5">The son of the unaffected twin sister was shown to be hemizygous.</sentence>
+<sentence id="S6">Molecular analysis of <coref ref="C5" type="IDENT" id="C14">the alpha-galactosidase A gene</coref> permitted the identification of an as yet undescribed point mutation at <coref id="C15">position 10182 of exon 5</coref> <coref ref="C15" type="RELAT" id="C16">which</coref> causes an Asp to Asn substitution at codon 231.</sentence>
+<sentence id="S7">Single strand conformation polymorphism (SSCP) analysis again showed <coref ref="C18" min="status" type="IDENT" id="C19">the heterozygous status of <coref ref="C12" type="IDENT" id="C17">the twins</coref></coref> and a normal pattern in <coref ref="C11" min="parents" type="IDENT" id="C20"><coref ref="C17" type="PRON" id="C22">their</coref> parents</coref>.</sentence>
+<sentence id="S8">The basis for the discordant expression of this d novo mutation in <coref ref="C17" type="IDENT" id="C23">the twins</coref> was investigated by studying <coref ref="C23" type="PRON" id="C24">their</coref> X inactivation status.</sentence>
+<sentence id="S9">Analysis of the inactive X specific methylation at the androgen receptor gene showed unbalanced inactivation in <coref ref="C23" type="IDENT" id="C25">the twins'</coref> fibroblasts and in opposite directions.</sentence>
+<sentence id="S10">While the maternally derived X chromosome was preferentially active in <coref ref="C9" min="twin" type="IDENT" id="C26">the asymptomatic twin</coref>, <coref min="chromosome" id="C30">the paternal X chromosome</coref> was active in <coref ref="C8" min="twin" type="IDENT" id="C28">the other, affected twin</coref> and was found in <coref ref="C28" type="PRON" id="C29">her</coref> hemizygotic nephew.</sentence>
+<sentence id="S11">These data suggest that <coref ref="C30" min="chromosome" type="IDENT" id="C31">the paternal X chromosome</coref> carries the de novo alpha-galactosidase A mutation and that uneven X inactivation is the underlying mechanism for disease expression in <coref ref="C1" min="pair" type="IDENT" id="C32">this novel female MZ twin pair</coref>.</sentence>
+<sentence id="S12"><coref id="C34">This</coref> is <coref ref="C34" min="case" type="IDENT" id="C35">the first documented case of female twins discordant for <coref ref="C13" min="disease" type="IDENT" id="C33">Fabry disease</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

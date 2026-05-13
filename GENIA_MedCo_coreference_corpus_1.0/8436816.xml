@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8436816">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8436816</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Protease treatment of nuclear extracts distinguishes between class II MHC X1 box DNA-binding proteins in wild-type and class II-deficient B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The X box region</coref> is critical for directing the expression of class II major histocompatibility complex genes in B lymphocytes.</sentence>
+<sentence id="S3">Although several class II promoter-specific DNA binding factors have been described, only <coref id="C2">the X box region factor</coref>, <coref ref="C2" type="APPOS" id="C3">RFX</coref>, shows a genetic correlation with <coref id="C4">class II expression</coref>, being deficient in some B cell lines derived from patients with class II-deficient congenital immunodeficiency.</sentence>
+<sentence id="S4">To further evaluate the role of X box DNA-binding proteins in <coref ref="C4" min="expression" type="IDENT" id="C5">class II gene expression</coref>, the role of <coref ref="C1" min="region" type="IDENT" id="C6">the X box region</coref> was examined in both class II-positive and -negative lymphoid cells.</sentence>
+<sentence id="S5">In addition to <coref id="C7">the wild-type B cell line Raji</coref>, <coref id="C8">two class II transcriptional mutant cell lines</coref>, <coref ref="C8" type="APPOS" id="C9">SJO and RJ2.2.5</coref>, and <coref id="C10">Jurkat</coref>, <coref ref="C10" type="APPOS" id="C11">a class II negative T cell line</coref>, were examined.</sentence>
+<sentence id="S6">In contrast to <coref ref="C7" type="IDENT" id="C12">wild-type B cells</coref>, neither of the class II mutant cell lines could use <coref ref="C6" min="region" type="IDENT" id="C13">the X box region</coref> to direct the expression of a transiently transfected reporter gene, indicating that the X box-dependent transcriptional pathway is defective in <coref ref="C8" type="IDENT" id="C14">these cells</coref>.</sentence>
+<sentence id="S7">The binding activity of <coref ref="C3" type="IDENT" id="C15">the X1 box DNA-binding protein RFX</coref> was examined and found to be present in <coref ref="C12" min="cells" type="IDENT" id="C16"><coref id="C17">wild-type B cells</coref> and the mutant RJ2.2.5 but was absent in SJO and Jurkat</coref>.</sentence>
+<sentence id="S8">However, other X1 box-specific activities were detected in <coref ref="C17" type="IDENT" id="C18">all these cell lines</coref>.</sentence>
+<sentence id="S9">To determine whether these different X1 box activities represented distinct DNA binding proteins or multimeric forms of the same factor(s), protease treatment of the crude nuclear extracts followed by DNA-binding assays were carried out and demonstrated that B cell extracts contain at least two X1-specific factors.</sentence>
+<sentence id="S10">One of these cleaved products (band 1 pk) correlates with <coref id="C19">RFX activity</coref>.</sentence>
+<sentence id="S11">A similar comparison with protease-treated extracts prepared from Jurkat cells demonstrated the presence of <coref min="activity" id="C20">the band 1pk activity</coref> despite an absence of <coref ref="C19" min="activity" type="IDENT" id="C21">the native RFX activity</coref>.</sentence>
+<sentence id="S12">In contrast, protease treatment and analysis of SJO extracts showed no detectable levels of <coref ref="C20" min="activity" type="IDENT" id="C22">the band 1pk activity</coref>.</sentence>
+<sentence id="S13">These results demonstrate that multiple X1 box-specific DNA-binding activities exist in all lymphoid cells, but the presence of an actively binding RFX species correlates with class II transcription.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

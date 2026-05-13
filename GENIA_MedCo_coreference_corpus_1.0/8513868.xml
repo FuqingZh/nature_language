@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8513868">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8513868</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Dependence for the proliferative response to <coref id="C1">erythropoietin</coref> on an established erythroid differentiation program in <coref min="cell line" id="C2">a human hematopoietic cell line</coref>, <coref ref="C2" type="APPOS" id="C3">UT-7</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Erythroid differentiation</coref> involves the activation of <coref min="genes" id="C5">a number of erythroid-specific genes</coref>, most of <coref ref="C5" type="RELAT" id="C6">which</coref>, including the globin genes and the <coref min="gene" id="C7">erythropoietin receptor (Epo-R) gene</coref>, are, at least in part, regulated by <coref min="transcription factor" id="C8">the transcription factor GATA-1</coref>.</sentence>
+<sentence id="S3">In order to understand the relationship, if any, between expression of <coref ref="C8" type="IDENT" id="C9">GATA-1</coref>, response to Epo and <coref ref="C4" type="IDENT" id="C10">erythroid differentiation</coref>, we analyzed the expression of <coref ref="C9" type="IDENT" id="C11">GATA-1</coref>, <coref ref="C7" type="IDENT" id="C12">Epo-R</coref> and globin genes in <coref min="cell line" id="C13">an <coref ref="C1" type="IDENT" id="C14">Epo-</coref>dependent human cell line</coref>, <coref ref="C13" type="APPOS" id="C15">UT-7 Epo</coref>.</sentence>
+<sentence id="S4">The results were compared to those obtained with <coref min="cell line" id="C16">the parental granulocyte-macrophage colony-stimulating factor (GM-CSF)-dependent cell line</coref>, <coref ref="C16" type="APPOS" id="C17">UT-7</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> has a predominantly megakaryoblastic phenotype and is unable to proliferate continuously in the presence of <coref ref="C1" type="IDENT" id="C19">Epo</coref>.</sentence>
+<sentence id="S5"><coref ref="C15" type="IDENT" id="C20">UT-7 Epo</coref> and <coref ref="C17" type="IDENT" id="C21">UT-7</coref> expressed similar levels of GATA-1 mRNA and binding activity.</sentence>
+<sentence id="S6"><coref ref="C22" min="lines" type="IDENT" id="C22">The two lines</coref> also expressed comparable levels of Epo-R mRNA while the number of Epo-binding sites on <coref ref="C20" min="cells" type="IDENT" id="C23">UT-7 Epo cells</coref> was one-sixth the number of <coref ref="C21" min="cells" type="IDENT" id="C24">UT-7 cells</coref> (2400 +/- 3 vs. 13,800 +/- 300).</sentence>
+<sentence id="S7">This difference in the number of binding sites could be due to differences in cell surface (UT-7 cells are 20% smaller than the parental UT-7 cells) or in receptor turnover.</sentence>
+<sentence id="S8">By Northern analysis, <coref ref="C24" min="cells" type="IDENT" id="C25">UT-7 cells</coref> expressed detectable levels of beta- and gamma-globin but not alpha-globin.</sentence>
+<sentence id="S9">In comparison, <coref ref="C23" min="cells" type="IDENT" id="C26">UT-7 Epo cells</coref> expressed alpha-globin and higher levels of gamma-globin (5-fold) and beta-globin (from barely to clearly detectable).</sentence>
+<sentence id="S10">Globin chains (alpha, beta and gamma) were clearly detectable by affinity chromatography in <coref ref="C20" type="IDENT" id="C27">UT-7 Epo</coref> but not in <coref ref="C25" min="cells" type="IDENT" id="C28">UT-7 cells</coref>.</sentence>
+<sentence id="S11"><coref min="frequency" id="C29">The frequency of the cells</coref> <coref ref="C29" type="RELAT" id="C30">which</coref> expressed beta- and gamma- globin genes in <coref ref="C22" min="populations" type="OTHER" id="C31">the two cell populations</coref> was measured by immunofluorescence with beta- and gamma-specific antibodies.</sentence>
+<sentence id="S12">The number of <coref min="cells" id="C32">gamma-positive cells</coref> and <coref ref="C32" type="PRON" id="C33">their</coref> fluorescence intensity were higher in <coref ref="C27" type="IDENT" id="C34">UT-7 Epo</coref> than in <coref ref="C28" min="cells" type="IDENT" id="C35">UT-7 cells</coref> (0 to 17% barely positive cells and 23 to 40% clearly positive cells, respectively), indicating that the increase in globin mRNA observed in <coref ref="C34" type="IDENT" id="C36">UT-7 Epo</coref> is due to both an increase of gene expression per cell and an increase in numbers of cells containing gamma-globin.</sentence>
+<sentence id="S13">The levels of <coref ref="C11" type="IDENT" id="C37">GATA-1</coref>, <coref ref="C12" type="IDENT" id="C38">Epo-R</coref> and globin mRNA expressed were not affected by a 24-hour incubation of either cell line with <coref ref="C19" type="IDENT" id="C39">Epo</coref>, GM-CSF or interleukin-3 (IL-3).</sentence>
+<sentence id="S14">(ABSTRACT TRUNCATED AT 400 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

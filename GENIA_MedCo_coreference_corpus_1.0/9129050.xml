@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9129050">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9129050</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of the NF-kappaB pathway by inflammatory stimuli in <coref min="neutrophils" id="C1">human neutrophils</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activated neutrophils have the ability to upregulate the expression of <coref min="genes" id="C2">many genes</coref>, in particular those encoding <coref id="C3">cytokines</coref> and <coref id="C4">chemokines</coref>, and to subsequently release the corresponding proteins.</sentence>
+<sentence id="S3">Although little is known to date concerning the regulation of gene transcription in <coref id="C5">neutrophils</coref>, it is noteworthy that many of <coref ref="C2" min="genes" type="IDENT" id="C6">these genes</coref> depend on the activation of transcription factors, such as NF-kappaB, for inducible expression.</sentence>
+<sentence id="S4">We therefore investigated whether <coref min="proteins" id="C7">NF-kappaB/Rel proteins</coref> are expressed in <coref ref="C1" min="neutrophils" type="IDENT" id="C8">human neutrophils</coref>, as well as <coref ref="C7" type="PRON" id="C9">their</coref> fate on cell activation.</sentence>
+<sentence id="S5">We now report that <coref min="dimers" id="C10">dimers consisting of p50 NFkappaB1, p65 RelA, and/or c-Rel</coref> are present in <coref ref="C5" type="IDENT" id="C11">neutrophils</coref> and that the greater part of <coref ref="C10" min="complexes" type="IDENT" id="C12">these protein complexes</coref> is physically associated with cytoplasmic IkappaB-alpha in resting cells.</sentence>
+<sentence id="S6">Following neutrophil stimulation with <coref min="agonists" id="C13">proinflammatory agonists (such as lipopolysaccharide [LPS], tumor necrosis factor-alpha [TNF-alpha], and fMet-Leu-Phe)</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> induce the production of <coref ref="C3" type="IDENT" id="C15">cytokines</coref> and <coref ref="C4" type="IDENT" id="C16">chemokines</coref> in <coref ref="C11" min="cells" type="IDENT" id="C17">these cells</coref>, <coref ref="C7" min="proteins" type="IDENT" id="C18">NF-kappaB/Rel proteins</coref> translocated to nuclear fractions, resulting in a transient induction of NF-kappaB DNA binding activity, as determined in gel mobility shift assays.</sentence>
+<sentence id="S7">The onset of both processes was found to be closely paralleled by, and dependent on, IkappaB-alpha degradation.</sentence>
+<sentence id="S8"><coref min="stimuli" id="C19">Proinflammatory neutrophil stimuli</coref> also promoted the accumulation of IkappaB-alpha mRNA transcripts, resulting in the reexpression of the IkappaB-alpha protein.</sentence>
+<sentence id="S9">To our knowledge, this constitutes <coref min="indication" id="C20">the first indication</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> NF-kappaB activation may underlie the action of <coref ref="C19" min="stimuli" type="IDENT" id="C22">proinflammatory stimuli</coref> towards human neutrophil gene expression and, as such, adds a new facet to our understanding of neutrophil biology.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

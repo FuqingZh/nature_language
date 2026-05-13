@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10080908">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10080908</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Analysis of the modulation of transcriptional activity in myelopoiesis and leukemogenesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="leukemia" id="C1">Acute myeloid leukemia (AML)</coref> is still associated with a mortality of 60 to 80%.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">AML</coref> is characterized by a block in <coref min="differentiation" id="C3">myeloid differentiation</coref>.</sentence>
+<sentence id="S4">The transcription factors PU.1 and C/EBPalpha are responsible for normal myeloid differentiation from stem cells to <coref id="C4">monocytes</coref> or granulocytes.</sentence>
+<sentence id="S5">In particular, PU.1 induces expression of the macrophage colony-stimulating factor (M-CSF) receptor and the development of <coref ref="C4" type="IDENT" id="C5">monocytes</coref>, whereas <coref id="C6">C/EBPalpha</coref> increases the expression of the granulocyte colony-stimulating factor (G-CSF) receptor and leads to mature granulocytes.</sentence>
+<sentence id="S6">In <coref ref="C2" type="IDENT" id="C7">AML</coref>, chromosomal aberrations result in <coref min="oncoproteins" id="C8"><coref min="oncoproteins" id="C9">oncoproteins such as <coref id="C10">AML1/ETO</coref>, <coref id="C11">PML/RARalpha</coref>, or activated Ras</coref>, <coref ref="C9" type="RELAT" id="C12">which</coref> can deregulate genes important for normal myelopoiesis</coref>.</sentence>
+<sentence id="S7">Thus, <coref ref="C10" type="IDENT" id="C13">AML1/ETO</coref> can bind to <coref ref="C6" min="transcription factor" type="IDENT" id="C14">the transcription factor C/EBPalpha</coref>, inhibit C/EBPalpha-dependent transcription, and block granulocytic differentiation.</sentence>
+<sentence id="S8">However, <coref ref="C13" type="IDENT" id="C15">AML1/ETO</coref> can also synergize with the transcription factor AML1 to enhance the activity of the M-CSF receptor promoter.</sentence>
+<sentence id="S9">On the other hand, <coref ref="C11" min="protein" type="IDENT" id="C16">the PML/RARalpha fusion protein</coref> causes <coref min="repression" id="C17">transcriptional repression by recruiting the nuclear corepressor (N-CoR) histone deacetylase complex to the DNA</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> results in decreased histone acetylation and a repressive chromatin organization.</sentence>
+<sentence id="S10">Here we describe methods to investigate whether and how signaling agonists induce <coref ref="C3" min="differentiation" type="IDENT" id="C19">myeloid differentiation</coref> and how <coref ref="C8" type="IDENT" id="C20">oncoproteins</coref> might cause <coref ref="C7" type="IDENT" id="C21">AML</coref> by modulating the activity of <coref id="C22">transcription factors</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> are pivotal for normal myeloid development.</sentence>
+<sentence id="S11">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

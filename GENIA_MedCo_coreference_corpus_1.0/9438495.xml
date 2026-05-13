@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9438495">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9438495</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Replication of human immunodeficiency virus-1 in <coref min="cells" id="C1">primary human T cells</coref> is dependent on <coref min="secretion" id="C2">the autocrine secretion of tumor necrosis factor</coref> through the control of <coref min="activation" id="C3">nuclear factor-kappa B activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="alpha" id="C4">Tumor necrosis factor (TNF)-alpha</coref> controls T-cell activation and is a major inducer of human immunodeficiency virus (HIV)-1 replication in chronically infected cells.</sentence>
+<sentence id="S3">Therefore, we have investigated <coref ref="C4" type="PRON" id="C5">its</coref> role in primary cultures of HIV-infected human T lymphocytes by using <coref min="antibodies" id="C6">neutralizing anti-TNF-alpha antibodies</coref> or <coref ref="C4" min="alpha" type="IDENT" id="C7">TNF-alpha</coref>.</sentence>
+<sentence id="S4">Primary resting T lymphocytes produced <coref ref="C7" min="alpha" type="IDENT" id="C8">TNF-alpha</coref> and supported <coref min="replication" id="C9">HIV replication</coref> after T-cell receptor activation.</sentence>
+<sentence id="S5">Addition of <coref ref="C6" min="antibodies" type="IDENT" id="C10">neutralizing anti-TNF-alpha antibodies</coref> drastically reduced p24 antigen release and prevented CD4+ cell depletion associated with infection.</sentence>
+<sentence id="S6"><coref min="alpha" id="C11">Anti-TNF-alpha</coref> also prevented <coref ref="C3" min="activation" type="IDENT" id="C12">nuclear factor-kappa B (NF-kappa B) activation</coref>, and a good correlation between this inhibition and inhibition of <coref ref="C9" min="replication" type="IDENT" id="C13">HIV replication</coref> was observed.</sentence>
+<sentence id="S7">Moreover, supplementing <coref min="cultures" id="C14">the cultures with high doses of IL-2</coref> reverted anti-TNF-alpha inhibition of cell proliferation but did not affect the inhibition of HIV p24 antigen release or <coref ref="C12" min="activation" type="IDENT" id="C15">NF-kappa B activation</coref> in <coref ref="C14" min="cultures" type="IDENT" id="C16">the same cultures</coref>.</sentence>
+<sentence id="S8">Moreover, <coref ref="C11" min="alpha" type="IDENT" id="C17">anti-TNF-alpha</coref> inhibited HIV-1 long terminal repeat (LTR)-driven transcription of a reporter gene in <coref ref="C1" min="cells" type="IDENT" id="C18">primary T cells</coref> in response to activation, either in the presence or the absence of HIV-1 Tat.</sentence>
+<sentence id="S9">Our results support an important role for <coref ref="C2" min="secretion" type="IDENT" id="C19">autocrine TNF-alpha secretion</coref> in controlling <coref ref="C13" min="replication" type="IDENT" id="C20">HIV replication</coref> in <coref ref="C18" min="cells" type="IDENT" id="C21">primary T cells</coref> because of <coref ref="C19" type="PRON" id="C22">its</coref> ability to maintain NF-kappa B elevated in the nucleus of T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

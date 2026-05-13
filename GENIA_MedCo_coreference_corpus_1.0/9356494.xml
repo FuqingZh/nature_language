@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9356494">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9356494</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The Epstein-Barr virus oncogene product latent membrane protein 1</coref> engages <coref min="protein" id="C2">the tumor necrosis factor receptor-associated death domain protein</coref> to mediate B lymphocyte growth transformation and activate NF-kappaB.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">The Epstein-Barr virus latent membrane protein 1 (LMP1)</coref> is essential for the transformation of B lymphocytes into lymphoblastoid cell lines.</sentence>
+<sentence id="S3">Previous data are consistent with <coref id="C4">a model</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> <coref ref="C3" type="IDENT" id="C6">LMP1</coref> is <coref min="receptor" id="C7">a constitutively activated receptor</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> transduces signals for transformation through <coref min="tail" id="C9"><coref ref="C6" type="PRON" id="C10">its</coref> carboxyl-terminal cytoplasmic tail</coref>.</sentence>
+<sentence id="S4"><coref id="C11">One transformation effector site (TES1)</coref>, located within the membrane proximal 45 residues of <coref ref="C9" min="tail" type="IDENT" id="C12">the cytoplasmic tail</coref>, constitutively engages tumor necrosis factor receptor-associated factors.</sentence>
+<sentence id="S5">Signals from <coref ref="C11" type="IDENT" id="C13">TES1</coref> are sufficient to drive initial proliferation of infected resting B lymphocytes, but most lymphoblastoid cells infected with <coref id="C14">a virus</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> does not express the 155 residues beyond <coref ref="C13" type="IDENT" id="C16">TES1</coref> fail to grow as long-term cell lines.</sentence>
+<sentence id="S6">We now find that mutating two tyrosines to an isoleucine at the carboxyl end of <coref ref="C12" min="tail" type="IDENT" id="C17">the cytoplasmic tail</coref> cripples the ability of EBV to cause lymphoblastoid cell outgrowth, thereby marking <coref min="site" id="C18">a second transformation effector site</coref>, <coref ref="C18" type="APPOS" id="C19">TES2</coref>.</sentence>
+<sentence id="S7">A yeast two-hybrid screen identified TES2 interacting proteins, including <coref ref="C2" type="IDENT" id="C20">the tumor necrosis factor receptor-associated death domain protein (TRADD)</coref>.</sentence>
+<sentence id="S8"><coref ref="C20" type="IDENT" id="C21">TRADD</coref> was <coref min="protein" id="C22">the only protein</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> interacted with wild-type TES2 and not with isoleucine-mutated TES2.</sentence>
+<sentence id="S9"><coref ref="C21" type="IDENT" id="C24">TRADD</coref> associated with wild-type LMP1 but not with isoleucine-mutated LMP1 in mammalian cells, and <coref ref="C24" type="IDENT" id="C25">TRADD</coref> constitutively associated with LMP1 in EBV-transformed cells.</sentence>
+<sentence id="S10">In transfection assays, <coref ref="C25" type="IDENT" id="C26">TRADD</coref> and <coref ref="C18" type="IDENT" id="C27">TES2</coref> synergistically mediated <coref min="activation" id="C28">high-level NF-kappaB activation</coref>.</sentence>
+<sentence id="S11">These results indicate that <coref ref="C6" type="IDENT" id="C29">LMP1</coref> appropriates <coref ref="C26" type="IDENT" id="C30">TRADD</coref> to enable efficient long-term lymphoblastoid cell outgrowth.</sentence>
+<sentence id="S12"><coref ref="C28" min="activation" type="IDENT" id="C31">High-level NF-kappaB activation</coref> also appears to be a critical component of long-term outgrowth.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

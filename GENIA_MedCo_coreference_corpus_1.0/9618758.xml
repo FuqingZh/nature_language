@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9618758">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9618758</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HMG box containing transcription factors in <coref min="differentiation" id="C1">lymphocyte differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The identification of the mammalian sex-determining gene Sry has led to the discovery of <coref min="transcription factors" id="C2">a large family of related ('HMG box') transcription factors</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> control developmental events in yeast, C. elegans, Drosophila and vertebrates.</sentence>
+<sentence id="S3">In <coref ref="C1" min="differentiation" type="IDENT" id="C4">lymphocyte differentiation</coref>, <coref min="proteins" id="C5">several HMG box proteins</coref> play a decisive role.</sentence>
+<sentence id="S4">Sox-4 is important for very early B-cell differentiation, while TCF-1/LEF-1 play a crucial role in early thymocyte development.</sentence>
+<sentence id="S5">TCF/LEF proteins have recently been found to constitute a downstream component of <coref min="pathway" id="C6">the Wingless/Wnt signal transduction pathway</coref>.</sentence>
+<sentence id="S6">In flies, <coref ref="C6" min="pathway" type="IDENT" id="C7">this pathway</coref> controls segment polarity; in Xenopus <coref ref="C7" type="PRON" id="C8">it</coref> controls the definition of the body axis.</sentence>
+<sentence id="S7">Deregulation of <coref ref="C7" type="IDENT" id="C9">the pathway</coref> occurs in several human tumors.</sentence>
+<sentence id="S8">These insights in <coref min="events" id="C10">the molecular events</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> are involved in TCF/LEF function in these organisms may eventually lead to the understanding of the function of <coref ref="C5" min="proteins" type="IDENT" id="C12">these HMG box proteins</coref> in lymphoid development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

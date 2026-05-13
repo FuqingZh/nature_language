@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10087993">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10087993</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="elements" id="C1">upstream regulatory elements</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> repress expression of adult beta-like globin genes in a primitive erythroid environment.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Our investigations have focused on localizing <coref min="cis-elements" id="C3">cis-elements responsible for the down regulation of the adult beta-like globin genes (delta and beta) in immature, or primitive erythroid tissues</coref>.</sentence>
+<sentence id="S3">We studied <coref ref="C3" type="PRON" id="C4">their</coref> activity after transfection into <coref min="cells" id="C5">K562 cells</coref>, <coref ref="C5" min="cell line" type="APPOS" id="C6">an erythroleukemia cell line with an embryonic-fetal phenotype</coref>.</sentence>
+<sentence id="S4">Analyzed DNA sequences included delta and beta 5' flanking regions extending from approximately -500 to +50bp (promoter regions), truncated delta and beta 5' flanking regions extending from approximately -250 to +50 bp, and <coref min="constructions" id="C7">chimeric promoter constructions</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> consisted of a distal delta or beta fragment fused to a proximal beta or delta sequence.</sentence>
+<sentence id="S5">In CAT reporter constructions no appreciable level of CAT activity was supported by <coref min="promoter" id="C9">the beta globin promoter</coref>, and only low level activity by <coref min="promoter" id="C10">the delta promoter</coref>.</sentence>
+<sentence id="S6">Truncation of <coref ref="C9" min="promoter" type="IDENT" id="C11">the beta globin promoter</coref> led to a 2-3 fold increase in <coref min="activity" id="C12">promoter activity</coref>.</sentence>
+<sentence id="S7">In contrast, deletion of <coref min="portion" id="C13">the upstream portion of <coref ref="C10" min="promoter" type="IDENT" id="C14">the delta promoter</coref></coref> led to a 10 fold decrease in expression.</sentence>
+<sentence id="S8">Coupling of the upstream beta globin sequence from approximately -500 to -250 bp to the truncated delta promoter fragment led to complete extinction of transcription activity, consistent with a negative regulatory effect of the beta globin gene upstream element(s).</sentence>
+<sentence id="S9">Fusion of <coref ref="C13" min="portion" type="IDENT" id="C15">the upstream portion of <coref ref="C14" min="promoter" type="IDENT" id="C16">the delta promoter</coref></coref> to the truncated beta globin promoter yielded a modest increase in promoter strength relative to the truncated beta gene promoter, indicating the presence of a positive transcriptional element(s) in the upstream delta globin regulatory region.</sentence>
+<sentence id="S10">Site-directed mutagenesis of binding sites for the repressor proteins BP1 and BP2 in the upstream portion of the beta globin gene flanking region led to a 4-6 fold increase in <coref ref="C12" min="activity" type="IDENT" id="C17">promoter activity</coref>.</sentence>
+<sentence id="S11">DNase I footprinting of the upstream delta-globin region revealed protected sequences corresponding to consensus binding sites for GATA-1 and BP2.</sentence>
+<sentence id="S12">These results confirm that sequences in the upstream promoter region of <coref min="gene" id="C18">the adult beta globin gene</coref> contribute to <coref ref="C18" type="PRON" id="C19">its</coref> factor-mediated suppression early in development and then may modulate <coref ref="C18" type="PRON" id="C20">its</coref> expression at a later stage.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

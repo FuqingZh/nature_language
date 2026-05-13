@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9548490">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9548490</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential induction of DNA-binding activities following <coref min="cross-linking" id="C1">CD19 cross-linking</coref> in human B lineage cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The B cell-specific cell surface molecule CD19</coref> is expressed at all stages of B cell development, including normal plasma cells, and mediates signal transduction via interaction with cytoplasmic effector proteins.</sentence>
+<sentence id="S3">Cross-linking <coref ref="C2" type="IDENT" id="C3">CD19</coref> on early human B lineage cells induces the formation of a CD19/Vav/phosphatidylinositol-3 kinase complex, tyrosine phosphorylation of <coref ref="C3" type="IDENT" id="C4">CD19</coref> and Vav, and activation of the Ras pathway.</sentence>
+<sentence id="S4">To further explore the ramifications of CD19 signaling, the current study examined whether phosphorylation of Elk-1, activation of activator protein-1 (AP-1), or activation of <coref min="transcription factors" id="C5">nuclear factor-kappaB (NF-kappaB) transcription factors</coref> occurred following <coref ref="C1" min="cross-linking" type="IDENT" id="C6">CD19 cross-linking</coref>.</sentence>
+<sentence id="S5">The cells used were the BLIN-1 pre-B cell line expressing low levels of cell surface mu heavy chain associated with surrogate light chain and the 1E8 immature B cell line expressing cell surface mu/kappa.</sentence>
+<sentence id="S6">Lysates from <coref min="cells" id="C7">CD19 cross-linked 1E8 cells</coref> induced robust phosphorylation of <coref min="protein" id="C8">an Elk-1 fusion protein</coref> in vitro, whereas no phosphorylation of <coref ref="C8" min="protein" type="IDENT" id="C9">Elk-1 fusion protein</coref> occurred using lysates from <coref min="cells" id="C10">CD19 cross-linked BLIN-1 cells</coref>.</sentence>
+<sentence id="S7">An electrophoretic mobility shift assay employing AP-1 and NF-kappaB consensus oligonucleotides was used to demonstrate that AP-1 -binding activity increased, while constitutive NF-kappaB-binding activity was not enhanced, following 2 h of <coref ref="C6" min="cross-linking" type="IDENT" id="C11">CD19 cross-linking</coref> in <coref ref="C7" min="cells" type="IDENT" id="C12">1E8 cells</coref>.</sentence>
+<sentence id="S8">Supershift experiments revealed that JunD and c-Fos proteins mediated anti-CD19 induced AP-1-binding activity in <coref ref="C12" min="cells" type="IDENT" id="C13">1E8 cells</coref>.</sentence>
+<sentence id="S9">In contrast, CD19 cross-linking in <coref ref="C10" min="cells" type="IDENT" id="C14">BLIN-1 cells</coref> resulted in the induction of <coref ref="C5" type="IDENT" id="C15">NF-kappaB</coref>, but had no apparent effect on AP-1-binding activity.</sentence>
+<sentence id="S10">These data suggest that CD19-mediated signal transduction activates different transcription factors at <coref min="stages" type="IDENT" id="C16">juxtaposed stages of B cell development</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> may culminate in the activation or suppression of distinct sets of genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

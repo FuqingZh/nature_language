@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8182922">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8182922</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">Induction of proto-oncogene and cytokine expression</coref> in <coref min="monocytes" id="C2">human peripheral blood monocytes</coref> and <coref min="cell line" id="C3">the monocytic cell line THP-1</coref> after stimulation with <coref id="C4">mycoplasma-derived material MDHM</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" type="IDENT" id="C5">Mycoplasma fermentans-derived high-molecular-weight material (MDHM)</coref> was originally described to induce differentiation of murine thymocytes to cytolytic effector T-cells by stimulating IL-6 release from adherent cells.</sentence>
+<sentence id="S3">This study shows that <coref ref="C2" min="monocytes" type="IDENT" id="C6">human peripheral blood monocytes (PBMo)</coref> also respond to <coref ref="C5" type="IDENT" id="C7">MDHM</coref> with increases in IL-1 beta, IL-6 and TNF alpha expression, both at the mRNA and protein level.</sentence>
+<sentence id="S4">The induced expression of <coref id="C8">IL-1 beta and TNF alpha mRNA</coref> in <coref ref="C3" min="cell line" type="IDENT" id="C9">the monocytic THP-1 cell line</coref> increased as quickly as in primary cells.</sentence>
+<sentence id="S5">In contrast to <coref ref="C6" type="IDENT" id="C10">PBMo</coref>, THP-1 and 14 other monocytic/myeloid leukemia-derived cell lines did not secrete measurable amounts of the cytokines upon treatment with <coref ref="C7" type="IDENT" id="C11">MDHM</coref>.</sentence>
+<sentence id="S6"><coref ref="C8" min="genes" type="IDENT" id="C12">IL-1 beta and IL-6 genes</coref> contain AP-1 binding sites as regulatory elements, <coref min="protein" id="C13">the AP-1 protein</coref> being composed of c-jun and c-fos gene products.</sentence>
+<sentence id="S7">In <coref min="cells" id="C14">THP-1 cells</coref> c-jun mRNA expression increased after incubation with <coref ref="C11" type="IDENT" id="C15">MDHM</coref> while positive c-fos expression remained unaffected.</sentence>
+<sentence id="S8">Although these data suggest <coref ref="C13" type="IDENT" id="C16">AP-1</coref> regulated cytokine mRNA expression, results from <coref ref="C10" type="IDENT" id="C17">PBMo</coref> are not in accordance with this notion.</sentence>
+<sentence id="S9">In the primary cells <coref ref="C15" type="IDENT" id="C18">MDHM-</coref>induced elevation of cytokine mRNA levels was preceded by a downregulation of c-fos expression while positive c-jun expression was not modulated.</sentence>
+<sentence id="S10">c-myc mRNA expression, constitutively high in <coref ref="C14" min="cells" type="IDENT" id="C19">THP-1 cells</coref>, was induced in MDHM-stimulated PBMo.</sentence>
+<sentence id="S11">In conclusion, <coref ref="C18" type="IDENT" id="C20">MDHM-</coref>stimulated <coref ref="C1" min="induction" type="IDENT" id="C21">induction of cytokine mRNA expression</coref> was accompanied by different proto-oncogene responses in <coref ref="C17" type="IDENT" id="C22">PBMo</coref> and <coref ref="C14" min="cells" type="IDENT" id="C23">THP-1 cells</coref>.</sentence>
+<sentence id="S12">These differences may represent different regulatory pathways of the two cell systems.</sentence>
+<sentence id="S13">Alternatively, these data support <coref id="C24">the notion</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> neither AP-1 nor the c-myc protein are involved in the MDHM-induced increase in IL-1 beta, IL-6 or TNF alpha mRNA levels.</sentence>
+<sentence id="S14">Furthermore, the present results demonstrate clearly that mycoplasma products can have a profound impact on the activation status of eukaryotic cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

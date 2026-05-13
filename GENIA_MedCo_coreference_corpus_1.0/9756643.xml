@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9756643">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9756643</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of T cell anergy by <coref min="concentrations" id="C1">high concentrations of immunodominant native peptide</coref> is accompanied by IL-10 production and a block in <coref min="activity" id="C2">JNK activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The ability to induce <coref id="C3">anergy</coref> in antigen-specific T cells has potential therapeutic value for altering pathologic immune responses.</sentence>
+<sentence id="S3">This study was undertaken to further analyze changes in cytokine production and intracellular signaling during <coref min="induction" id="C4">anergy induction</coref> using high concentrations of native peptide ligand of <coref min="cell lines" id="C5">tetanus toxoid (TT)- and myelin basic protein (MBP)-specific human T cell lines</coref>.</sentence>
+<sentence id="S4"><coref min="cell line" id="C6">The TT-selected T cell line</coref> could be rendered unresponsive to <coref ref="C6" type="PRON" id="C7">its</coref> dominant epitope in a dose-dependent manner (IC50 = 0.03 microg/ml).</sentence>
+<sentence id="S5"><coref ref="C6" min="line" type="IDENT" id="C8">The TT-selected line</coref>, as well as three T cell clones established from <coref ref="C8" min="line" type="IDENT" id="C9">this line</coref>, continued to produce IFN-gamma and significantly increased IL-4 and IL-10 production when <coref ref="C3" type="IDENT" id="C10">anergy</coref> was induced with <coref ref="C1" min="concentrations" type="IDENT" id="C11">high concentrations of the immunodominant epitope</coref>.</sentence>
+<sentence id="S6"><coref ref="C2" min="activity" type="IDENT" id="C12">JNK enzymatic activity</coref> was blocked in anergized T cells.</sentence>
+<sentence id="S7">The MBP-selected line could likewise be rendered unresponsive by incubation with supraoptimal concentrations of immunodominant peptide and <coref ref="C4" min="induction" type="IDENT" id="C13">anergy induction</coref> was accompanied by IL-10 release.</sentence>
+<sentence id="S8"><coref ref="C5" min="cell lines" type="IDENT" id="C14">Both T cell lines</coref> could be anergized by the autopresentation of native peptide since <coref ref="C10" type="IDENT" id="C15">anergy</coref> was induced in cultures lacking fresh antigen-presenting cells.</sentence>
+<sentence id="S9">This study shows that the mitogen-activated protein kinase cascade is blocked when <coref ref="C15" type="IDENT" id="C16">anergy</coref> is induced to high concentrations of soluble peptide.</sentence>
+<sentence id="S10">Copyright 1998 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

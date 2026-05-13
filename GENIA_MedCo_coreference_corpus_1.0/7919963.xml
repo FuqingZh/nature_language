@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7919963">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7919963</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">A low NM23.H1 gene expression</coref> identifying high malignancy human melanomas.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The NM23 gene</coref> has been proposed as a metastasis-suppressor gene, and <coref ref="C2" type="PRON" id="C3">its</coref> use has been suggested as prognostic factor.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C4">NM23</coref> was identified in <coref id="C5">a system of murine melanoma cell lines</coref>, in <coref ref="C5" type="RELAT" id="C6">which</coref> an inverse relationship was found between <coref ref="C1" min="expression" type="IDENT" id="C7">NM23 expression</coref> and metastatic ability.</sentence>
+<sentence id="S4">In a human malignant melanoma study <coref ref="C7" min="expression" type="IDENT" id="C8">NM23 expression</coref> was found to be significantly lower in <coref id="C9">metastases</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> developed less than 24 months after diagnosis of the primary tumours.</sentence>
+<sentence id="S5">The present paper studies <coref ref="C8" min="expression" type="IDENT" id="C11">the expression of the NM23.H1 gene</coref> in <coref id="C12">cell lines</coref> <coref ref="C12" type="RELAT" id="C13">which</coref> derive from primary or metastatic human malignant melanomas in relation to staging, infiltration degree, lymphocytic infiltration, cell morphology, cell pigmentation, karyotype, and disease-free survival.</sentence>
+<sentence id="S6">The level of mRNA expression of <coref ref="C4" type="IDENT" id="C14">the NM23 gene</coref> is significantly lower in <coref id="C15">cell lines</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> derive from more infiltrating primary melanomas than in cell lines obtained from less infiltrating tumours.</sentence>
+<sentence id="S7">Moreover, cell lines derived from tumours of patients with a disease-free survival of more than 24 months (24-58 months) express <coref ref="C14" min="gene" type="IDENT" id="C17">the NM23 gene</coref> at higher levels than cell lines obtained from melanomas of patients with a disease-free survival of less than 24 months (6-15 months).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

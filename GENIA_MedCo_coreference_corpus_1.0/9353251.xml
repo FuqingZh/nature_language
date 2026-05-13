@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9353251">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9353251</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">CD30-dependent degradation of <coref id="C1">TRAF2</coref>: implications for negative regulation of TRAF signaling and the control of <coref min="survival" id="C2">cell survival</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">CD30</coref> is <coref min="receptor" id="C4">a cell-surface receptor</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> can augment lymphocyte activation and survival through <coref ref="C4" type="PRON" id="C6">its</coref> ability to induce the transcription factor NF-kappaB.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C7">CD30</coref>, however, has also been implicated in the induction of apoptotic cell death of lymphocytes.</sentence>
+<sentence id="S4">Here we show that <coref id="C8">one of the effects of <coref min="transduction" id="C9">CD30 signal transduction</coref></coref> is to render cells sensitive to apoptosis induced by <coref min="receptor" id="C10">the type 1 tumor necrosis factor receptor (TNFR1)</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" min="sensitization" type="IDENT" id="C11">This sensitization</coref> is dependent on <coref min="sites" id="C12">the TRAF-binding sites within <coref min="domain" id="C13">the CD30 cytoplasmic domain</coref></coref>.</sentence>
+<sentence id="S6">One of <coref id="C14">the proteins</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> binds to <coref ref="C12" min="sites" type="IDENT" id="C16">these sites</coref> is <coref ref="C1" type="IDENT" id="C17">TRAF2</coref>, <coref ref="C17" min="molecule" type="APPOS" id="C18"><coref min="molecule" type="IDENT" id="C19">a signal transduction molecule</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> is also utilized by <coref ref="C10" type="IDENT" id="C21">TNFR1</coref> to mediate the activation of several downstream kinases and transcription factors</coref>.</sentence>
+<sentence id="S7">During <coref ref="C9" min="transduction" type="IDENT" id="C22">CD30 signal transduction</coref>, we found that binding of <coref ref="C17" type="IDENT" id="C23">TRAF2</coref> to <coref ref="C13" min="domain" type="IDENT" id="C24">the cytoplasmic domain of <coref ref="C7" type="IDENT" id="C25">CD30</coref></coref> results in the rapid depletion of <coref ref="C23" type="IDENT" id="C26">TRAF2</coref> and <coref ref="C21" type="IDENT" id="C27">the associated protein TRAF1</coref> by proteolysis.</sentence>
+<sentence id="S8">These data suggest <coref id="C28">a model</coref> in <coref ref="C28" type="RELAT" id="C29">which</coref> <coref ref="C25" type="IDENT" id="C30">CD30</coref> limits <coref ref="C30" type="PRON" id="C31">its</coref> own ability to transduce cell survival signals through signal-coupled depletion of <coref ref="C26" type="IDENT" id="C32">TRAF2</coref>.</sentence>
+<sentence id="S9">Depletion of <coref min="traf2" id="C33">intracellular TRAF2</coref> and <coref ref="C33" type="PRON" id="C34">its</coref> coassociated proteins also increased the sensitivity of the cell to undergoing apoptosis during activation of death-inducing receptors such as <coref ref="C27" type="IDENT" id="C35">TNFR1</coref>.</sentence>
+<sentence id="S10">Consistent with this hypothesis, expression of a dominant-negative form of <coref ref="C32" type="IDENT" id="C36">TRAF2</coref> was found to potentiate TNFR1-mediated death.</sentence>
+<sentence id="S11">These studies provide <coref min="mechanism" id="C37">a potential mechanism</coref> through <coref ref="C37" type="RELAT" id="C38">which</coref> <coref ref="C30" type="IDENT" id="C39">CD30</coref>, as well as other TRAF-binding members of the TNFR superfamily, can negatively regulate <coref ref="C2" min="survival" type="IDENT" id="C40">cell survival</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

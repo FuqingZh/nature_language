@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10383940">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10383940</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">STAT1 activation during <coref min="monocyte" id="C1">monocyte to <coref min="maturation" id="C2">macrophage maturation</coref></coref>: role of adhesion molecules.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="monocytes" id="C3">Human monocytes isolated from peripheral blood of healthy donors</coref> show a time-dependent differentiation into macrophages upon in vitro cultivation, closely mimicking <coref ref="C3" type="PRON" id="C4">their</coref> in vivo migration and maturation into extravascular tissues.</sentence>
+<sentence id="S3">The mediator(s) of this maturation process has not been yet defined.</sentence>
+<sentence id="S4">We investigated the involvement of signal transducers and activators of transcription (STAT) factors in this phenomenon and reported the specific, time-dependent, activation of <coref min="protein" id="C5">STAT1 protein</coref> starting at day 0/1 of cultivation and maximally expressed at day 5.</sentence>
+<sentence id="S5">STAT1 activity was evident on the STAT binding sequences (SBE) present in the promoters of <coref id="C6">genes</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> are up-regulated during <coref ref="C1" min="monocyte" type="IDENT" id="C8">monocyte to <coref ref="C2" min="maturation" type="IDENT" id="C9">macrophage maturation</coref></coref> such as <coref id="C10">FcgammaRI and ICAM-1</coref>, and in the promoter of the transcription factor IFN regulatory factor-1.</sentence>
+<sentence id="S6">Moreover, the effect of cell adhesion to fibronectin or laminin was studied to investigate mechanisms involved in STAT1 activation.</sentence>
+<sentence id="S7">Compared with monocytes adherent on plastic surfaces, freshly isolated cells allowed to adhere either to fibronectin- or laminin-coated flasks exhibited an increased STAT1 binding activity both in control and in IFN-gamma-treated cells.</sentence>
+<sentence id="S8">The molecular events leading to enhanced STAT1 activation and cytokine responsiveness concerned both Y701 and S727 STAT1 phosphorylation.</sentence>
+<sentence id="S9">Exogenous addition of <coref min="factor-beta" id="C11">transforming growth factor-beta</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> exerts an inhibitory effect on some monocytic differentiation markers, inhibited <coref ref="C9" min="maturation" type="IDENT" id="C13">macrophage maturation</coref>, integrin expression and STAT1 binding activity.</sentence>
+<sentence id="S10">Taken together these results indicate that <coref ref="C5" type="IDENT" id="C14">STAT1</coref> plays a pivotal role in the differentiation/maturation process of monocytes as an early transcription factor initially activated by adherence and then able to modulate the expression of functional genes, such as <coref ref="C10" type="IDENT" id="C15">ICAM-1 and FcgammaRI</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

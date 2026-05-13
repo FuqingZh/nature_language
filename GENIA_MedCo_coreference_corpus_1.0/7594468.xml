@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7594468">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7594468</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="Regulation" id="C1">Regulation of <coref id="C2">IkB alpha phosphorylation</coref></coref> by <coref min="pathways" id="C3">PKC- and Ca(2+)-dependent signal transduction pathways</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">The Ca(2+)-dependent phosphatase calcineurin</coref>, <coref ref="C4" min="target" type="APPOS" id="C5">a target of FK506 and CsA</coref>, synergizes with PKC-induced activation of <coref id="C6">nuclear factor (NF)-kappa B</coref> in <coref min="lines" id="C7">T cell lines</coref>.</sentence>
+<sentence id="S3">We have investigated whether <coref min="synergy" id="C8">this synergy</coref> is present in other cell types and <coref min="mechanism" id="C9">the mechanism(s)</coref> by <coref ref="C9" type="RELAT" id="C10">which</coref> <coref ref="C3" min="pathways" type="IDENT" id="C11">these two pathways</coref> lead to NF-kappa B activation.</sentence>
+<sentence id="S4">While <coref ref="C8" min="synergy" type="IDENT" id="C12">this synergy</coref> is present in other cell types, in <coref min="line" id="C13">the monocytic cell line U937</coref> calcineurin is also sufficient to activate <coref ref="C6" type="IDENT" id="C14">NF-kappa B</coref>.</sentence>
+<sentence id="S5">Having previously shown that <coref ref="C11" min="pathways" type="IDENT" id="C15">Ca(2+)- and PKC-dependent pathways</coref> synergize by accelerating <coref min="degradation" id="C16">the degradation of IkB alpha</coref>, we focused on <coref ref="C1" min="Regulation" type="IDENT" id="C17">the regulation of <coref ref="C2" min="phosphorylation" type="IDENT" id="C18">IkB alpha phosphorylation</coref></coref>.</sentence>
+<sentence id="S6">While PKC-dependent pathways sequentially result in <coref ref="C18" min="phosphorylation" type="IDENT" id="C19">the phosphorylation</coref> and in an incomplete degradation of <coref id="C20">IkB alpha</coref> in <coref ref="C7" min="lines" type="IDENT" id="C21">T cell lines</coref>, co-activation of <coref min="pathways" id="C22">Ca(2+)-dependent pathways</coref> accelerates the rate of <coref ref="C18" min="phosphorylation" type="IDENT" id="C23">IkB alpha phosphorylation</coref> and results in <coref ref="C16" min="degradation" type="IDENT" id="C24"><coref ref="C20" type="PRON" id="C25">its</coref> complete degradation</coref>.</sentence>
+<sentence id="S7">Activation of <coref ref="C22" min="pathways" type="IDENT" id="C26">Ca(2+)-dependent pathways</coref> alone do not result in <coref id="C27">the phosphorylation and/or degradation of <coref ref="C20" type="IDENT" id="C28">IkB alpha</coref></coref> in Jurkat T or in <coref ref="C13" min="cells" type="IDENT" id="C29">U937 cells</coref>.</sentence>
+<sentence id="S8">Treatment of <coref ref="C21" min="cells" type="IDENT" id="C30">T cells</coref> with the selective PKC inhibitor GF109203X abrogates the PMA-induced IkB alpha phosphorylation/degradation irrespective of activation of <coref ref="C22" min="pathways" type="IDENT" id="C31">Ca(2+)-dependent pathways</coref>, but not the phosphorylation and degradation of IkB alpha induced by <coref id="C32">TNF-alpha</coref>, <coref ref="C32" min="stimulus" type="APPOS" id="C33">a PKC-independent stimulus</coref>.</sentence>
+<sentence id="S9">Contrary to the interaction with PKC, <coref ref="C31" min="pathways" type="IDENT" id="C34">Ca(2+)-dependent pathways</coref> synergize with <coref ref="C32" type="IDENT" id="C35">TNF-alpha</coref> not at the level of <coref ref="C23" min="phosphorylation" type="IDENT" id="C36">IkB alpha phosphorylation</coref>, but at the level of <coref ref="C28" type="PRON" id="C37">its</coref> degradation.</sentence>
+<sentence id="S10">These results indicate that <coref ref="C34" min="pathways" type="IDENT" id="C38">Ca(2+)-dependent pathways</coref>, including <coref ref="C4" type="IDENT" id="C39">the phosphatase calcineurin</coref>, participate in the regulation of <coref ref="C14" type="IDENT" id="C40">NF-kappa B</coref> in a cell specific fashion and synergize with PKC-dependent and -independent pathways at the level of <coref ref="C27" type="IDENT" id="C41">IkB alpha phosphorylation and degradation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

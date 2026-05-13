@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9815258">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9815258</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo function of an interleukin 2 receptor beta chain (IL-2Rbeta)/IL-4Ralpha cytokine receptor chimera potentiates allergic airway disease.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="strength" id="C1">Strength of T cell receptor (TCR) signaling, coreceptors, costimulation, antigen-presenting cell type, and cytokines</coref> all play crucial roles in determining the efficiency with <coref ref="C1" type="RELAT" id="C2">which</coref> <coref id="C3">type 2 T lymphocytes (Th2, Tc2)</coref> develop from uncommitted precursors.</sentence>
+<sentence id="S3">To investigate <coref min="mechanisms" id="C4">in vivo regulatory mechanisms</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> control the population of <coref ref="C3" type="IDENT" id="C6">type 2 T cells</coref> and disease susceptibility, we have created <coref min="lines" id="C7">lines of transgenic mice</coref> in <coref ref="C7" type="RELAT" id="C8">which</coref> expression of a chimeric cytokine receptor (the mouse interleukin 2 receptor beta chain [IL-2Rbeta] extracellular domain fused to the cytoplasmic tail of IL-4Ralpha) is targeted to the T lymphoid lineage using the proximal lck promoter.</sentence>
+<sentence id="S4">This chimera transduced IL-4-specific signals in response to IL-2 binding and dramatically enhanced type 2 responses (IL-4, IL-5, and immunoglobulin E production) upon in vitro TCR stimulation or in vivo antigen challenge.</sentence>
+<sentence id="S5">Thus, type 2 effector function was augmented by IL-4 signals transduced through a chimeric receptor expressed in a T cell-specific manner.</sentence>
+<sentence id="S6">This influence was sufficient for establishment of antigen-induced allergic airway hyperresponsiveness on a disease-resistant background(C57BL/6).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

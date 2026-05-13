@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8325950">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8325950</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="analysis" id="C1">Single strand conformation polymorphism analysis</coref> of <coref min="mutations" id="C2">androgen receptor gene mutations in patients</coref> with <coref min="syndromes" id="C3">androgen insensitivity syndromes</coref>: application for diagnosis, genetic counseling, and therapy.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent studies indicate that <coref ref="C2" min="mutations" type="IDENT" id="C4">mutations in <coref id="C5">the androgen receptor gene</coref></coref> are associated with <coref ref="C3" min="syndromes" type="IDENT" id="C6">androgen insensitivity syndromes</coref>, <coref ref="C6" min="group" type="APPOS" id="C7">a heterogeneous group of related disorders involving defective sexual differentiation in karyotypic males</coref>.</sentence>
+<sentence id="S3">In this report, we address the possibility of rapid mutational analysis of <coref ref="C5" type="IDENT" id="C8">the androgen receptor gene</coref> for initial diagnosis, genetic counseling, and molecular subclassification of <coref min="patiens" id="C9">affected patients</coref> and <coref ref="C9" type="PRON" id="C10">their</coref> families.</sentence>
+<sentence id="S4">DNA from peripheral blood leukocytes of <coref ref="C9" min="patients" type="PART-WHOLE" id="C11">six patients from five families with various degrees of androgen insensitivity</coref> was studied.</sentence>
+<sentence id="S5">Exons 2 to 8 of <coref ref="C8" type="IDENT" id="C12">the androgen receptor gene</coref> were analyzed using a combination of <coref ref="C1" min="analysis" type="IDENT" id="C13">single strand conformation polymorphism analysis</coref> and direct DNA sequencing.</sentence>
+<sentence id="S6"><coref ref="C11" min="members" type="PART-WHOLE" id="C14">Female family members</coref> were also studied to identify heterozygote carriers.</sentence>
+<sentence id="S7">Point mutations in the AR gene were identified in <coref ref="C11" min="patients" type="IDENT" id="C15">all six patients</coref>, and all mutations caused amino acid substitutions.</sentence>
+<sentence id="S8"><coref ref="C15" min="patient" type="PART-WHOLE" id="C16">One patient with incomplete androgen insensitivity</coref> was a mosaic for the mutation.</sentence>
+<sentence id="S9"><coref ref="C14" type="PART-WHOLE" id="C17">Four of <coref ref="C14" min="mothers" type="PART-WHOLE" id="C18">the five mothers</coref>, as well as a young sister of <coref ref="C15" type="PART-WHOLE" id="C19">one patient</coref></coref>, were carriers of the mutation present in the affected child.</sentence>
+<sentence id="S10">Our data show that new mutations may occur in <coref ref="C12" type="IDENT" id="C20">the androgen receptor gene</coref> leading to sporadic androgen insensitivity syndrome.</sentence>
+<sentence id="S11">Molecular genetic characterization of the variant allele can serve as a primary tool for diagnosis and subsequent therapy, and can provide a basis for distinguishing heterozygous carriers in familial androgen resistance.</sentence>
+<sentence id="S12">The identification of carriers is of substantial clinical importance for genetic counseling.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

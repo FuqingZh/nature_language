@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1535455">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1535455</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="domain" id="C1">Cytoplasmic domain</coref> heterogeneity and functions of <coref min="receptors" id="C2">IgG Fc receptors</coref> in <coref id="C3">B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">B lymphocytes</coref> and <coref id="C5">macrophages</coref> express <coref ref="C2" min="receptors" type="OTHER" id="C6">closely related immunoglobulin G (IgG) Fc receptors (Fc gamma RII)</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> differ only in the structures of <coref ref="C1" min="domain" type="OTHER" id="C8"><coref ref="C6" type="PRON" id="C9">their</coref> cytoplasmic domains</coref>.</sentence>
+<sentence id="S3">Because of cell type-specific alternative messenger RNA splicing, <coref ref="C2" type="IDENT" id="C10">B-cell Fc gamma RII</coref> contains <coref min="insertion" id="C11">an insertion of 47 amino acids</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> participates in determining receptor function in <coref ref="C4" min="cells" type="OTHER" id="C13">these cells</coref>.</sentence>
+<sentence id="S4">Transfection of an <coref ref="C10" type="OTHER" id="C14">Fc gamma RII</coref>-negative B-cell line with complementary DNA's encoding the two splice products and various receptor mutants indicated that <coref ref="C11" type="IDENT" id="C15">the insertion</coref> was responsible for preventing both <coref ref="C14" type="IDENT" id="C16">Fc gamma RII</coref>-mediated endocytosis and <coref ref="C16" type="IDENT" id="C17">Fc gamma RII</coref>-mediated antigen presentation.</sentence>
+<sentence id="S5"><coref ref="C15" type="IDENT" id="C18">The insertion</coref> was not required for <coref ref="C17" type="IDENT" id="C19">Fc gamma RII</coref> to modulate <coref min="activation" id="C20">surface immunoglobulin-triggered B-cell activation</coref>.</sentence>
+<sentence id="S6">Instead, regulation of <coref ref="C20" type="OTHER" id="C21">activation</coref> involved a region of <coref ref="C8" min="domain" type="OTHER" id="C22">the cytoplasmic domain common to both the <coref ref="C4" type="OTHER" id="C23">lymphocyte</coref> and <coref ref="C5" type="IDENT" id="C24">macrophage</coref> receptor isoforms</coref>.</sentence>
+<sentence id="S7">In contrast, <coref ref="C18" type="IDENT" id="C25">the insertion</coref> did contribute to the formation of caps in response to receptor cross-linking, consistent with <coref id="C26">suggestions</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> the <coref ref="C23" type="IDENT" id="C28">lymphocyte</coref> but not <coref ref="C24" type="IDENT" id="C29">macrophage</coref> form of the receptor can associate with the detergent-insoluble cytoskeleton.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

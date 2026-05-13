@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7914194">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7914194</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A novel human homeobox gene distantly related to proboscipedia is expressed in lymphoid and pancreatic tissues.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gene" id="C1">A novel human homeobox gene</coref>, <coref ref="C1" type="APPOS" id="C2">HB9</coref>, was isolated from a cDNA library prepared from in vitro stimulated human tonsil B lymphocytes and from a human genomic library.</sentence>
+<sentence id="S3"><coref ref="C2" min="gene" type="IDENT" id="C3">The HB9 gene</coref> is composed of 3 exons spread over 6 kilobases of DNA.</sentence>
+<sentence id="S4">An open reading frame of 1206 nucleotides is in frame with a diverged homeodomain.</sentence>
+<sentence id="S5"><coref ref="C3" min="protein" type="IDENT" id="C4">The predicted HB9 protein</coref> has a molecular mass of 41 kilodaltons and is enriched for alanine, glycine, and leucine.</sentence>
+<sentence id="S6"><coref min="homeodomain" id="C5">The HB9 homeodomain</coref> is most similar to <coref ref="C5" type="PRON" id="C6">that</coref> of the Drosophila melanogaster homeobox gene proboscipedia.</sentence>
+<sentence id="S7">Northern blot analysis of <coref id="C7">poly(A) RNA</coref> purified from the human B cell line RPMI 8226 and from activated T cells revealed a major mRNA transcript of 2.2 kilobases.</sentence>
+<sentence id="S8">Similar analysis of <coref ref="C7" type="IDENT" id="C8">poly(A) RNA</coref> from a variety of adult tissues demonstrated <coref min="transcripts" id="C9">HB9 transcripts</coref> in pancreas, small intestine, and colon.</sentence>
+<sentence id="S9">Reverse transcriptase-polymerase chain reaction was used to examine <coref ref="C9" min="transcripts" type="IDENT" id="C10">HB9 RNA transcripts</coref> in hematopoietic cell lines.</sentence>
+<sentence id="S10"><coref ref="C10" min="transcripts" type="IDENT" id="C11">HB9 RNA transcripts</coref> were most prevalent in several human B cell lines and K562 cells.</sentence>
+<sentence id="S11">In addition, <coref id="C12">transcripts</coref> were detected in RNA prepared from tonsil B cells and in situ hybridization studies localized <coref ref="C12" type="PRON" id="C13">them</coref> in the germinal center region of adult tonsil.</sentence>
+<sentence id="S12">These findings suggest the involvement of <coref ref="C2" type="IDENT" id="C14">HB9</coref> in regulating gene transcription in lymphoid and pancreatic tissues.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

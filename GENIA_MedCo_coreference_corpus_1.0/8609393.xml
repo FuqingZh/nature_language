@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8609393">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8609393</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Herpesvirus saimiri</coref> immortalized gamma delta T cell line activated by <coref id="C2">IL-12</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">IL-12</coref> is a novel heterodimeric cytokine important for the regulation and differentiation of lymphocytes and NK cells.</sentence>
+<sentence id="S3">Like other cytokines, <coref ref="C3" type="IDENT" id="C4">IL-12</coref> mediates <coref ref="C4" type="PRON" id="C5">its</coref> biologic activity through high-affinity receptors expressed on responsive cells.</sentence>
+<sentence id="S4">To date, a large number of receptors for <coref ref="C4" type="IDENT" id="C6">IL-12</coref> have been found only on PBMC following activation with PHA or IL-2.</sentence>
+<sentence id="S5">To gain further knowledge of the IL-12R complex and the IL-12 signal transduction pathway in cytotoxic T cells, we studied <coref min="t cell lines" id="C7">a number of human T cell lines</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> had been transformed to permanent growth with <coref ref="C1" type="IDENT" id="C9">Herpesvirus saimiri</coref>, <coref ref="C9" type="APPOS" id="C10">an oncogenic virus of nonhuman primates</coref>.</sentence>
+<sentence id="S6">This paper reports the expression of IL-12R on <coref min="t cell line" id="C11">a human gamma delta T cell line</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> responds to <coref ref="C6" type="IDENT" id="C13">IL-12</coref> with enhanced cytolytic activity and increased expression of cytolytic effector molecules granzyme B and perforin.</sentence>
+<sentence id="S7">Using <coref ref="C11" type="IDENT" id="C14">these T cells</coref> as a model of IL-12 signal transduction, we confirmed that these events involve members of the Janus kinase family of nonreceptor tyrosine kinases JAK2, TYK2, and signal transducer and activator of transcription 4.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

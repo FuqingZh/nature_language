@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8853896">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8853896</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Suppression of <coref id="C1">c-jun</coref> by antisense oligonucleotides inhibits cell adhesion but not respiratory burst during phorbol ester-induced differentiation of <coref min="cells" id="C3">U937 human monoblastic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We studied the role of <coref ref="C1" type="IDENT" id="C2">the immediate early gene c-jun</coref> in cell proliferation and <coref id="C12">phorbol 12-myristate 13-acetate (PMA)-</coref>induced differentiation in <coref ref="C3" min="cells" type="IDENT" id="C4">U937 human monoblastic cells</coref>, using <coref ref="C2" type="IDENT" id="C16"><coref min="oligonucleotides" id="C5">c-jun-</coref>specific antisense (AS) phosphorothioate oligonucleotides</coref>.</sentence>
+<sentence id="S3">In selecting the most specific and potent oligonucleotide sequence, we performed extensive analyses for the binding specificity between all candidates of <coref ref="C5" min="oligonucleotides" type="IDENT" id="C6">c-jun AS oligonucleotides</coref> and the whole sequences in GenBank database, using a computer program.</sentence>
+<sentence id="S4">Among the 20 selected oligonucleotides, two potent 15-mer AS oligonucleotides (C-JUN AS oligonucleotides) exhibited significant inhibition of cell growth in a dose-dependent manner between 2 and 10 microM.</sentence>
+<sentence id="S5">Reverse transcription-PCR and Western blot analysis demonstrated that 10 microM of <coref ref="C6" min="oligonucleotides" type="IDENT" id="C7">C-JUN AS oligonucleotides</coref> reduced c-jun expression at both the mRNA and protein levels.</sentence>
+<sentence id="S6">More importantly, <coref ref="C7" min="oligonucleotides" type="IDENT" id="C8">C-JUN AS oligonucleotides</coref> showed distinct effects on two markers of PMA-induced differentiation; <coref ref="C8" min="oligonucleotides" type="IDENT" id="C9">the C-JUN AS oligonucleotides</coref> inhibited cell adhesion, whereas <coref ref="C9" type="PRON" id="C10">they</coref> did not affect another marker of differentiation, respiratory burst (measured by nitro blue tetrazolium reduction assay).</sentence>
+<sentence id="S7">These results suggest a critical role of <coref ref="C16" type="IDENT" id="C11">c-jun</coref> in both cell proliferation and <coref ref="C12" type="IDENT" id="C13">PMA-</coref>induced cell adhesion but not in <coref ref="C13" type="IDENT" id="C14">PMA-</coref>induced respiratory burst in <coref ref="C4" min="cells" type="IDENT" id="C15">U937 cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

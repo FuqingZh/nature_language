@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10370372">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10370372</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">C/EBP beta in rheumatoid arthritis: correlation with inflammation, not disease specificity.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Rheumatoid arthritis synovial tissue was examined and compared with osteoarthritis tissue for the presence of <coref id="C1">the nuclear transcription factor C/EBP beta (NF-IL-6)</coref>.</sentence>
+<sentence id="S3">The region (lining or sublining), cell type, and subcellular distribution (cytoplasmic or nuclear) of the expression of <coref type="IDENT" id="C2">C/EBP beta</coref> was characterized.</sentence>
+<sentence id="S4">Rheumatoid arthritis synovial fluid and blood and normal peripheral blood were also examined.</sentence>
+<sentence id="S5"><coref ref="C2" type="IDENT" id="C3">C/EBP beta</coref> was detected in <coref min="lining" id="C4">the synovial lining</coref> and in sublining cells of synovial tissue from patients with <coref id="C5">both rheumatoid and osteoarthritis</coref>.</sentence>
+<sentence id="S6">A significant (P &lt; 0.001 and &lt; 0.05, respectively) increase in the percentage of cells with nuclear staining was seen in the lining layer, compared to cells in the sublining region, in <coref ref="C5" type="IDENT" id="C6">rheumatoid and osteoarthritis</coref>.</sentence>
+<sentence id="S7">In both diseases a strong correlation (r = 0.79, P &lt; 0.001) was observed between the percentage of <coref min="cells" id="C7">cells in <coref ref="C4" min="lining" type="IDENT" id="C8">the synovial lining</coref></coref> <coref ref="C7" type="RELAT" id="C9">that</coref> were positive for <coref ref="C1" type="IDENT" id="C10">nuclear C/EBP beta</coref> and lining cell depth.</sentence>
+<sentence id="S8">Two-color immunohistochemistry demonstrated that both macrophages and fibroblast-like synoviocytes were positive for <coref ref="C10" type="IDENT" id="C11">nuclear C/EBP beta</coref>.</sentence>
+<sentence id="S9">The presence of <coref ref="C3" type="IDENT" id="C12">C/EBP beta</coref> was confirmed by immunohistochemistry and <coref min="analysis" id="C13">Western blot analysis</coref> with isolated synovial fibroblasts.</sentence>
+<sentence id="S10"><coref ref="C11" type="IDENT" id="C14">Nuclear C/EBP beta</coref> was also detected in <coref id="C15">rheumatoid synovial fluid monocytes/macrophages</coref>, but not in lymphocytes or neutrophils.</sentence>
+<sentence id="S11"><coref ref="C13" min="analysis" type="IDENT" id="C16">Western blot analysis</coref> confirmed the presence of <coref ref="C12" type="IDENT" id="C17">C/EBP beta</coref> in <coref ref="C15" min="cells" type="IDENT" id="C18">these cells</coref>.</sentence>
+<sentence id="S12">The intensity of C/EBP beta staining was greater (P &lt; 0.001) in synovial fluid monocytes than in those from normal or rheumatoid peripheral blood.</sentence>
+<sentence id="S13">In conclusion, the enhanced nuclear staining for <coref ref="C17" type="IDENT" id="C19">C/EBP beta</coref> in <coref ref="C8" min="lining" type="IDENT" id="C20">the synovial lining</coref>, compared to the sublining, suggesting activation in <coref ref="C20" type="IDENT" id="C21">the lining</coref>, and the positive correlation of lining layer depth with the percentage of cells in the lining positive for <coref ref="C14" type="IDENT" id="C22">nuclear C/EBP beta</coref>, suggest a potential role for <coref ref="C19" type="IDENT" id="C23">C/EBP beta</coref> in chronic inflammation.</sentence>
+<sentence id="S14">The regulation of the production or activity of <coref ref="C23" type="IDENT" id="C24">C/EBP beta</coref>, to inhibit inflammatory mediator expression by synovial macrophages and fibroblasts, offers a novel approach to therapeutic intervention.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

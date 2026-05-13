@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7673194">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7673194</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Microtubules</coref> mediate <coref min="trafficking" id="C2">cellular 25-hydroxyvitamin D3 trafficking</coref> and the genomic response to <coref id="C3">1,25-dihydroxyvitamin D3</coref> in <coref min="monocytes" id="C4">normal human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The genomic actions of <coref ref="C3" type="IDENT" id="C5">1,25-dihydroxyvitamin D3 (1,25(OH)2D3)</coref> are mediated by the intracellular vitamin D receptor (VDR).</sentence>
+<sentence id="S3">Although immunocytochemistry has shown that disruption of microtubular assembly prevents nuclear access of the sterol-VDR complex, the role of <coref ref="C1" type="IDENT" id="C6">microtubules</coref> in the response to <coref ref="C5" type="IDENT" id="C7">1,25(OH)2D3</coref> has not been studied in viable cells.</sentence>
+<sentence id="S4">Our studies examined this interaction in <coref ref="C4" min="monocytes" type="IDENT" id="C8">normal human monocytes</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C9">Monocytes</coref> convert <coref id="C10">25(OH)D3</coref> to <coref ref="C7" type="IDENT" id="C11">1,25(OH)2D3</coref> and to 24-hydroxylated metabolites more polar than <coref ref="C11" type="IDENT" id="C12">1,25(OH)2D3</coref>.</sentence>
+<sentence id="S6"><coref min="disruption" id="C13">Microtubule disruption</coref> totally abolished the ability of <coref min="1,25(oh)2d3" id="C14">exogenous 1,25(OH)2D3</coref> to suppress <coref ref="C14" type="PRON" id="C15">its</coref> own synthesis and to induce 24-hydroxylase mRNA and activity, without affecting either total 1,25(OH)2D3 uptake or maximal 1,25(OH)2D3-VDR binding.</sentence>
+<sentence id="S7">Thus, intact microtubules are essential for 1,25(OH)2D3-dependent modulation of gene transcription.</sentence>
+<sentence id="S8">Interestingly, <coref ref="C13" min="disruption" type="IDENT" id="C16">microtubule disruption</coref> also decreased monocyte 1,25(OH)2D3 synthesis, not by decreasing the Vmax of monocyte mitochondrial 1 alpha-hydroxylase but through an increase in the Km for 25(OH)2D3.</sentence>
+<sentence id="S9">We examined 25(OH)D3 transport.</sentence>
+<sentence id="S10"><coref ref="C16" min="disruption" type="IDENT" id="C17">Microtubule disruption</coref> did not affect total cellular 25(OH)D3 uptake but reduced <coref ref="C2" min="trafficking" type="IDENT" id="C18"><coref ref="C10" type="PRON" id="C19">its</coref> intracellular trafficking</coref> to the mitochondria.</sentence>
+<sentence id="S11">Thus, <coref ref="C6" type="IDENT" id="C20">microtubules</coref> participate in intracellular 25(OH)D3 transport, and <coref ref="C20" type="PRON" id="C21">their</coref> integrity determines normal 1,25(OH)2D3 synthesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

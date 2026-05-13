@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1560002"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>1560002</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The B cell-specific nuclear factor OTF-2</coref> positively regulates <coref min="transcription" id="C2">transcription of <coref min="transplantation gene" id="C3">the human class II transplantation gene</coref>, <coref ref="C3" id="C4" type="APPOS">DRA</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The promoter of <coref ref="C4" id="C5" type="IDENT">the major histocompatibility class II gene DRA</coref> contains <coref id="C6">an octamer element (ATTTGCAT)</coref> <coref ref="C6" id="C7" type="RELAT">that</coref> is required for efficient DRA expression in B cells.</sentence>
+<sentence id="S3">Several DNA-binding proteins are known to bind <coref min="sequence" ref="C6" id="C8" type="IDENT">this sequence</coref>.</sentence>
+<sentence id="S4">The best characterized are <coref min="OTF-2" ref="C1" id="C9" type="OTHER">the B cell-specific OTF-2</coref> and <coref min="OTF-1" id="C10">the ubiquitous OTF-1</coref>.</sentence>
+<sentence id="S5">This report directly demonstrates that <coref ref="C9" id="C11" type="IDENT">OTF-2</coref> but not <coref ref="C10" id="C12" type="IDENT">OTF-1</coref> regulates <coref ref="C5" id="C13" type="IDENT">the DRA gene</coref>.</sentence>
+<sentence id="S6">In vitro transcription analysis using protein fractions enriched for <coref min="OTF-2" ref="C11" id="C14" type="OTHER">the octamer-binding protein OTF-2</coref> demonstrate a positive functional role for <coref ref="C14" id="C15" type="OTHER">OTF-2</coref> in <coref min="transcription" ref="C2" id="C16" type="IDENT"><coref ref="C13" id="C17" type="IDENT">DRA gene</coref> transcription</coref>.</sentence>
+<sentence id="S7">In contrast, <coref min="protein fractions" id="C18">OTF-1-enriched protein fractions</coref> did not affect <coref min="transcription" ref="C16" id="C19" type="IDENT"><coref ref="C17" id="C20" type="IDENT">DRA gene</coref> transcription</coref> although <coref ref="C18" id="C21" type="PRON">it</coref> functionally enhanced the transcription of another gene.</sentence>
+<sentence id="S8">Recombinant OTF-2 protein produced by in vitro transcription/translation could also enhance <coref min="transcription" ref="C19" id="C22" type="OTHER"><coref ref="C20" id="C23" type="IDENT">DRA gene</coref> transcription in vitro</coref>.</sentence>
+<sentence id="S9">In vivo transient transfection studies utilizing an OTF-2 expression vector resulted in similar findings: that OTF-2 protein enhanced <coref min="transcription" ref="C19" id="C24" type="IDENT"><coref ref="C23" id="C25" type="IDENT">DRA gene</coref> transcription</coref>, and that this effect requires an intact octamer element.</sentence>
+<sentence id="S10">Together these results constitute the first direct evidence of a positive role for <coref min="octamer-binding factor" ref="C14" id="C28" type="OTHER">the lymphoid-specific octamer-binding factor</coref> in <coref min="transcription" ref="C24" id="C26" type="IDENT"><coref ref="C25" id="C27" type="IDENT">DRA gene</coref> transcription</coref>.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

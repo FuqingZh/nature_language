@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9357137">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9357137</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Switching gears during <coref min="maturation" id="C1">T-cell maturation</coref>: RANTES and late transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although much is understood about the induction of genes expressed early (within 24 h) after T-cell activation, little is known about <coref min="regulation" id="C2">the regulation of expression of genes expressed 'late' (three or more days) post-stimulation</coref>.</sentence>
+<sentence id="S3">A better understanding of <coref ref="C2" min="regulation" type="IDENT" id="C3">transcriptional regulation at this important stage of <coref ref="C1" min="maturation" type="IDENT" id="C4">T-cell maturation</coref></coref> may yield new insights into T-cell development and new immunotherapeutic targets.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

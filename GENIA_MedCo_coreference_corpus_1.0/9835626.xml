@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9835626">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9835626</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vitro suppression of programmed cell death of <coref id="C1">B cells</coref> by <coref min="inhibitor" id="C2">tissue inhibitor of <coref id="C3">metalloproteinases-1</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="pathways" id="C4">Cellular pathways for induction of <coref id="C5">programmed cell death (PCD)</coref></coref> have been identified, but little is known about <coref min="processes" id="C6">specific extracellular matrix processes</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> may affect <coref id="C8">apoptosis</coref> along <coref ref="C4" min="pathways" type="IDENT" id="C9">those pathways</coref>.</sentence>
+<sentence id="S3">In this study, <coref min="series" id="C10">a series of Burkitt's lymphoma (BL) cell lines</coref> were assayed for <coref ref="C10" type="PRON" id="C11">their</coref> expression of <coref ref="C2" min="inhibitor" type="IDENT" id="C12">tissue inhibitor of <coref ref="C3" type="IDENT" id="C13">metalloproteinases (TIMP)-1</coref></coref>.</sentence>
+<sentence id="S4">Results indicate that TIMP-1-positive BL lines show resistance to cold-shock-induced apoptosis.</sentence>
+<sentence id="S5">Furthermore, recombinant TIMP-1, but not TIMP-2 or a synthetic metalloproteinase inhibitor (BB-94), confers resistance to apoptosis induced by both CD95-dependent and -independent (cold shock, serum deprivation, and gamma-radiation) pathways in TIMP-1-negative BL lines.</sentence>
+<sentence id="S6">TIMP-1 suppression of <coref ref="C5" type="IDENT" id="C14">PCD</coref> is not due to <coref min="inhibition" id="C15">metalloproteinase inhibition</coref>, as reduction and alkylation of <coref ref="C13" type="IDENT" id="C16">the TIMP-1</coref> did not abolish <coref ref="C15" min="activity" type="IDENT" id="C17">this activity</coref>.</sentence>
+<sentence id="S7">Retroviral induction of <coref ref="C16" type="IDENT" id="C18">TIMP-1</coref> not only resulted in cell survival but also in continued DNA synthesis for up to 5 d in the absence of serum, while <coref id="C19">controls</coref> underwent <coref ref="C8" type="IDENT" id="C20">apoptosis</coref>.</sentence>
+<sentence id="S8">This resistance to <coref ref="C20" type="IDENT" id="C21">apoptosis</coref> is reversed by anti-TIMP-1 antibodies, demonstrating that secreted TIMP-1 is active in blocking <coref ref="C21" type="IDENT" id="C22">apoptosis</coref>.</sentence>
+<sentence id="S9">Furthermore, TIMP-1 upregulation induced expression of Bcl-XL but not Bcl-2 as well as decreased NF-kappaB activity as compared with <coref ref="C19" type="IDENT" id="C23">controls</coref>.</sentence>
+<sentence id="S10">These results demonstrate that <coref ref="C18" type="IDENT" id="C24">TIMP-1</coref> suppresses apoptosis in <coref ref="C1" type="IDENT" id="C25">B cells</coref> and suggests a novel activity for <coref ref="C24" type="IDENT" id="C26">TIMP-1</coref> in tissue homeostasis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

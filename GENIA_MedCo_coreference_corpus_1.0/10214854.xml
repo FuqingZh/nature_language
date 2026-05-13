@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10214854">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10214854</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of the immune response and <coref min="growth" id="C1">tumor growth</coref> by <coref ref="C3" min="ras" type="IDENT" id="C2">activated Ras</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">As a result of <coref ref="C2" type="PRON" id="C3">its</coref> transforming abilities, <coref ref="C2" min="ras" type="IDENT" id="C4">activated Ras</coref> is expressed in a great number of cancers.</sentence>
+<sentence id="S3">The ras mutation frequency varies between 95% in pancreatic cancer and 5% in breast cancer.</sentence>
+<sentence id="S4">In leukemia, the highest frequency (30%) is found in acute myeloid leukemia.</sentence>
+<sentence id="S5">The presence of ras mutations has been correlated with a poor prognosis and negative clinical outcome.</sentence>
+<sentence id="S6">This suggests that <coref min="ras" id="C5">mutated Ras</coref> activates <coref id="C6">mechanisms</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> favor <coref ref="C1" min="growth" type="IDENT" id="C8">tumor growth</coref>, enhance the metastatic capacity of tumors or modulate tumor-specific immune responses.</sentence>
+<sentence id="S7">Several new functions of Ras, such as downregulation of major histocompatibility complex molecules, upregulation of certain cytokines, growth factors and degradative enzymes have been uncovered in the last decade.</sentence>
+<sentence id="S8">Additionally, <coref ref="C5" min="ras" type="IDENT" id="C9">mutated Ras</coref> can also serve as a primary target for the development of immunotherapy or drug therapy.</sentence>
+<sentence id="S9"><coref min="review" id="C10">This review</coref> will discuss <coref id="C11">the mechanisms</coref> by <coref ref="C11" type="RELAT" id="C12">which</coref> <coref min="tumors" type="IDENT" id="C13">Ras expressing tumors</coref> are able to evade destruction by the immune system and enhance <coref ref="C13" type="PRON" id="C14">their</coref> growth and metastatic potential.</sentence>
+<sentence id="S10"><coref ref="C10" type="PRON" id="C15">It</coref> will further elaborate on the attempts to develop successful immunotherapy and drug therapy targeting <coref ref="C13" min="tumors" type="IDENT" id="C16">Ras expressing tumors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

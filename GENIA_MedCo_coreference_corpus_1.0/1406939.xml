@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1406939">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1406939</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The candidate oncoprotein Bcl-3</coref> is an antagonist of <coref min="inhibition" id="C2"><coref id="C3">p50/NF-kappa B</coref>-mediated inhibition</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The candidate oncogene bcl-3 was discovered as a translocation into the immunoglobulin alpha-locus in some cases of B-cell chronic lymphocytic leukaemias.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C4">The protein Bcl-3</coref> contains seven so-called ankyrin repeats.</sentence>
+<sentence id="S4">Similar repeat motifs are found in a number of diverse regulatory proteins but <coref id="C5">the motifs</coref> of <coref ref="C4" type="IDENT" id="C6">Bcl-3</coref> are most closely related to <coref ref="C5" type="PRON" id="C7">those</coref> found in <coref min="proteins" id="C8">I kappa B proteins</coref> in <coref ref="C8" type="RELAT" id="C9">which</coref> the ankyrin repeat domain is thought to be directly involved in <coref ref="C2" min="inhibition" type="OTHER" id="C10">inhibition of NF-kappa B activity</coref>.</sentence>
+<sentence id="S5">No biological function has yet been described for <coref ref="C6" type="IDENT" id="C11">Bcl-3</coref>, but it was noted recently that <coref ref="C11" type="IDENT" id="C12">Bcl-3</coref> interferes with DNA-binding of <coref ref="C3" min="subunit" type="OTHER" id="C13">the p50 subunit of NF-kappa B</coref> in vitro.</sentence>
+<sentence id="S6">Here we demonstrate that <coref ref="C12" type="IDENT" id="C14">Bcl-3</coref> can aid kappa B site-dependent transcription in vivo by counteracting <coref ref="C10" min="inhibitory effects" type="OTHER" id="C15">the inhibitory effects of <coref ref="C13" type="OTHER" id="C16">p50/NF-kappa B</coref> homodimers</coref>.</sentence>
+<sentence id="S7"><coref ref="C14" type="IDENT" id="C17">Bcl-3</coref> may therefore aid activation of <coref min="genes" id="C18">select NF-kappa B-regulated genes</coref>, including <coref ref="C18" type="PRON" id="C19">those</coref> of the human immunodeficiency virus.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

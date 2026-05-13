@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8977128">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8977128</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="INHIBITION" id="C1">Glucocorticoid-mediated inhibition of <coref id="C3"><coref id="C13">RANTES</coref> expression</coref></coref> in <coref id="C6">human T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The chemokine <coref ref="C13" type="IDENT" id="C14">RANTES</coref> has been implicated in the pathogenesis of <coref min="DISEASES" id="C18">allergic inflammatory diseases including asthma and rhinitis</coref> <coref ref="C18" type="RELAT" id="C12">which</coref> are frequently treated with <coref id="C10">glucocorticoids</coref>.</sentence>
+<sentence id="S3">We observed that dexamethasone dramatically inhibited <coref ref="C14" type="IDENT" id="C15">RANTES</coref> mRNA expression dose dependently in anti-CD3 activated Hut-78 T cells and human PBMCs.</sentence>
+<sentence id="S4"><coref ref="C1" min="INHIBITION" type="OTHER" id="C2">Inhibition of <coref ref="C3" type="IDENT" id="C4"><coref ref="C15" type="IDENT" id="C16">RANTES</coref> expression</coref></coref> did not appear to be secondary to IL-2 inhibition and required binding to the intracellular glucocorticoid receptor.</sentence>
+<sentence id="S5">The down-regulation of <coref ref="C4" type="IDENT" id="C5"><coref ref="C16" type="IDENT" id="C17">RANTES</coref> expression</coref> by <coref ref="C10" type="IDENT" id="C11">glucocorticoids</coref> in <coref ref="C6" type="IDENT" id="C7">T cells</coref> may directly contribute to the efficacy of <coref ref="C10" type="IDENT" id="C8">these agents</coref> in suppressing cellular infiltration and to <coref ref="C8" type="PRON" id="C9">their</coref> anti-inflammatory properties.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

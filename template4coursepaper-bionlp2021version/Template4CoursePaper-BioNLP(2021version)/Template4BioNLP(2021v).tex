@@ -1,0 +1,247 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{url}
+\usepackage{enumerate}
+\usepackage{graphicx}
+\usepackage[a4paper,hmargin=0.75in,vmargin=1in]{geometry}
+\usepackage{color}
+\usepackage{enumerate}
+\usepackage{subfigure}
+\usepackage{graphicx}
+\usepackage{comment}
+\newtheorem{thm}{Theorem}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{setspace}
+\usepackage{bigints}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{amsfonts}
+\usepackage{listings} %插入代码
+\usepackage{xcolor} %代码高亮
+\lstset{basicstyle=\footnotesize, %\tiny or \small or \footnotesize etc.
+        numbers=left, %设置行号位置
+        numberstyle=\tiny, %设置行号大小
+        keywordstyle=\color{blue}, %设置关键字颜色
+        commentstyle=\color[cmyk]{1,0,1,0}, %设置注释颜色
+        frame=single, %设置边框格式
+        escapeinside=``, %逃逸字符(1左面的键)，用于显示中文
+        breaklines, %自动折行
+        extendedchars=false, %解决代码跨页时，章节标题，页眉等汉字不显示的问题
+        xleftmargin=0.5em,xrightmargin=0.5em, aboveskip=0.1em, %设置边距
+        tabsize=2, %设置tab空格数
+        showspaces=false %不显示空格
+       }
+
+%Use Chinese
+\usepackage[UTF8]{ctex}
+
+
+\title{Chip-Seq数据分析实验报告}% Force line breaks with \\
+
+
+\author{张富卿$^{1}$}
+
+\date{
+\textsuperscript{1}华中农业大学信息学院，2018317220101，武汉，湖北，中国\\
+}
+
+\begin{document}
+
+\maketitle
+
+\section{课题概况}
+
+染色质免疫共沉淀技术（Chromatin Immunoprecipitation，ChiP）也称结合位点分析法，用于研究体内蛋白质与DNA的相互作用，常见于转录因子结合位点或组蛋白特异性修饰位点的研究。\par
+
+\paragraph{技术原理}
+\paragraph{}
+1、在生理状态下，把细胞内的DNA与蛋白质交联后裂解细胞，分离染色体，通过超声或酶处理将染色质随机切割。\par
+2、利用抗原抗体的特异性识别反应，将与目的蛋白相结合的DNA片段沉淀下来。\par
+3、再通过反交联释放结合蛋白的DNA片段。\par
+4、纯化。\par
+5、测序获得DNA片段的序列，再将这些DNA片段比对到对应的参考基因组上。\par
+
+\section{数据}
+
+所选数据为黑腹果蝇的基因组，采用chip-seq测序方式，在NCBI库中编号为SRR12045577，单端测序，质量值格式为phred33，
+通过NCBI自带的“sratoolkit.2.11.0-centos\_linux64”工具下载“sratoolkit.2.11.0-centos\_linux64”工具下载。
+
+\section{研究方法}
+
+\subsection{质量分析}
+
+\subsubsection{Fastqc分析}
+
+通过Fastqc工具对所选数据进行质量控制
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210330190831854.png}
+    \caption{}
+    \label{fig:example}
+\end{figure}
+
+{\it 图 \ref{fig:example}}展示了长度至少20bp，数量占总数0.1\%之上的reads碱基组合。
+
+\subsubsection{Trimmomatic}
+
+设置参数为：“ILLUMINACLIP:~/Trimmomatic-0.39/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 MINLEN:25”，表示去除illumina测序平台下的TruSeq3接头序列，
+在比对接头序列时允许有两个位置的碱基发生错配，双端测序的两条reads与接头序列匹配率超过30\%的话，就会被切除掉，单条reads如果与接头序列的匹配率超过10\%，也会被切除掉。
+切除reads 5’端质量值低于5的碱基，直到某一个碱基的质量值大于3；切除reads 3’端质量值低于5的碱基，直到某一个碱基的质量值大于3。去除过滤后长度低于25的reads。
+
+\paragraph{再次进行fastqc质量分析}
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210330201037705.png}
+    \caption{}
+    \label{fig:example2}
+\end{figure}
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210330201354511.png}
+    \caption{}
+    \label{fig:example3}
+\end{figure}
+
+{\it 图 \ref{fig:example2}}是测序仪测出的序列长度，理论上每次测得的结果应该是完全相同的，此次结果中50bp是主要的，有少量的49和51bp，但数量较少，不影响后续分析，
+{\it 图 \ref{fig:example3}}结果中占主要成分的序列与之前分析结果相同，说明该序列占多数。
+
+\subsection{序列对比}
+
+下载果蝇的参考基因组：ftp://ftp.flybase.net/genomes/Drosophila\_melanogaster/dmel\_r5.55\_FB2014\_01/
+
+\subsubsection{BWA比对}
+
+BWA 是一种能够将差异度较小的序列比对到一个较大的参考基因组上的软件包。首先通过BWT(Burrows-Wheeler Transformation，BWT压缩算法)为大型参考基因组建立索引，然后将reads比对到基因组。
+特点是快速、准确、省内存。\par
+
+有三个不同的算法：\par
+1、BWA-backtrack: 是用来比对 Illumina 的序列的，reads 长度最长能到 100bp。\par
+2、BWA-SW: 用于比对 long-read ，支持的长度为 70bp-1Mbp；同时支持剪接性比对。\par
+3、BWA-MEM: 推荐使用的算法，支持较长的read长度，同时支持剪接性比对（split alignments)，但是BWA-MEM是更新的算法，也更快，更准确，
+且 BWA-MEM 对于 70bp-100bp 的 Illumina 数据来说，效果也更好些。
+
+\begin{lstlisting}[]
+$ ~/bwa-0.7.17/bwa index ~/dmel-all-chromosome-r5.55.fasta &
+#建立索引
+
+$ ~/bwa-0.7.17/bwa mem ~/dmel-all-chromosome-r5.55.fasta ~/SRR12045577.fastq > 1.sam
+#与参考基因组比对
+\end{lstlisting} 
+
+\subsubsection{samtools进行比对结果分析}
+
+\begin{lstlisting}[]
+$/root/app/samtools-0.1.19/samtools view -Sb 1.sam > 1.bam 
+$/root/app/samtools-0.1.19/samtools flagstat 1.bam > 1.txt
+$cat 1.txt
+\end{lstlisting} 
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210331173739977.png}
+    \caption{}
+    \label{fig:example4}
+\end{figure}
+
+由{\it 图 \ref{fig:example4}}可知，比对后，QC-pass的reads的数量是35404069个，而重复reads的数量为0个，比对到参考基因组上的reads数量为32931556个，pair-reads、
+reads1、reads2数量皆为0。本次实验采用的数据为但端测序，比对结果符合单端测序情况。
+
+\subsubsection{qualimap进行质量评估}
+
+\subsection{Peak calling}
+
+\subsubsection{MACS2进行peak calling}
+
+peak-calling即利用计算的方法找到Chip-seq中reads富集的基因组区域。\par
+
+根据产生的R文件，得到可视化模型。
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210419232501276.png}
+    \caption{}
+    \label{fig:example5}
+\end{figure}
+
+{\it 图 \ref{fig:example5}中\
+“Peak model”反映了MAC2模型中正向和反向标签的单峰，与样本数据的测序方式（SE）吻合。\par
+
+“Cross-Correlation”图，为了有效地衡量偏移过程，用泊松相关系数来分析正负链测序深度的相关性，当正负链的中心点重合时，相关系数最高。
+对所有peak采取这种逐步偏移的方式，可以得到偏移距离和相关系数之间的对应关系，对所有结果汇总，将偏移距离和对应的cross-correlation绘制曲线，即得图。
+本图中有两个峰值，一个为phantom-peak，偏移距离对应测序读长；第二个对应chip-peak，代表真实结合位点，偏移距离对应插入片段长度。
+本图中，chip-peak对应的峰最高，phantom-peak对应的较矮，说明数据质量较高。
+
+\subsection{Homer进行motif分析}
+
+HOMER是一套基于C++和Perl语言的用于motif查找和二代数据分析的工具。\par	
+motif：反复出现的模式，即一种特征序列。有可能有一定的生物学功能。
+
+\subsection{Chipseeker进行可视化处理和注释}
+
+作了ChIP-seq试验，经过初步下机处理并比对参考基因组之后，获得了目标蛋白在基因组区域的结合峰位置。接下来，就需要对峰位置进行注释，获得这些峰结合在了哪些基因上，位于基因的上下游还是内部，以便了解目标蛋白的功能。\par
+
+下载果蝇的基因组注释文件GFF:\par
+ftp://ftp.flybase.net/genomes/Drosophila\_melanogaster/dmel\_r5.55\_FB2014\_01/gff/dmel-all-r5.55.gff\par
+基因组注释文件是包含GFF，GTF两种主要格式，用于高通量测序中对已经map到参考基因组的reads做注释。这些文件是将各物种的每个染色体编号，并将其每个碱基位点编号，然后人们将已知的元件区间用起始位点和终止位点记录。
+这样就可以知道reads是落在哪个基因，转录本上，准确的是落在了基因内，基因间，内含子，外显子上，亦或是在正链还是负链上。进一步将各个区域的reads统计counts，算出每个基因或元件的RPKM和TPM用于后续分析
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210419222323854.png}
+    \caption{}
+    \label{fig:example6}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210419222241419.png}
+    \caption{}
+    \label{fig:example7}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210419222228207.png}
+    \caption{}
+    \label{fig:example8}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210419221232551.png}
+    \caption{}
+    \label{fig:example9}
+\end{figure}
+
+\subsection{Go富集分析}
+
+Gene Ontology可分为分子功能（Molecular Function），生物过程（biological process）和细胞组成（cellular component）三个部分。
+蛋白质或者基因可以通过ID对应或者序列注释的方法找到与之对应的GO号，而GO号可对于到Term，即功能类别或者细胞定位。\par
+
+功能富集分析: 功能富集需要有一个参考数据集，通过该项分析可以找出在统计上显著富集的GO Term。该功能或者定位有可能与研究的目前有关。\par
+
+GO功能分类是在某一功能层次上统计蛋白或者基因的数目或组成，往往是在GO的第二层次。此外也有研究都挑选一些Term，而后统计直接对应到该Term的基因或蛋白数。
+结果一般以柱状图或者饼图表示。\par
+
+根据挑选出的差异基因，计算这些差异基因同GO 分类中某（几）个特定的分支的超几何分布关系，GO 分析会对每个有差异基因存在的GO 返回一个p-value，
+小的p 值表示差异基因在该GO 中出现了富集。
+GO 分析对实验结果有提示的作用，通过差异基因的GO 分析，可以找到富集差异基因的GO分类条目，寻找不同样品的差异基因可能和哪些基因功能的改变有关。\par
+
+使用https://david.ncifcrf.gov/网站进行go富集分析。\par
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{C:/Users/13474/AppData/Roaming/Typora/typora-user-images/image-20210513014543026.png}
+    \caption{}
+    \label{fig:example9}
+\end{figure}
+
+
+
+\end{document}

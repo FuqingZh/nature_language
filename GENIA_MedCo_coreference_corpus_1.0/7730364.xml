@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7730364">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7730364</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Analysis of the role of protein kinase C-alpha, -epsilon, and -zeta in <coref min="activation" id="C1">T cell activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">T cells</coref> express multiple isotypes of <coref id="C3">protein kinase C (PKC)</coref> and although it is well accepted that <coref ref="C3" type="IDENT" id="C4">PKCs</coref> have an important role in <coref ref="C1" min="activation" type="IDENT" id="C5">T cell activation</coref>, little is known about the function of individual PKC isotypes.</sentence>
+<sentence id="S3">To address this issue, <coref min="PKC-alpha, -epsilon, or -zeta" id="C6">mutationally active PKC-alpha, -epsilon, or -zeta</coref> have been transfected into <coref ref="C2" min="cells" type="IDENT" id="C7">T cells</coref> and the consequences for <coref ref="C5" min="activation" type="IDENT" id="C8">T cell activation</coref> determined.</sentence>
+<sentence id="S4"><coref id="C9">p21ras</coref> plays an essential role in <coref ref="C8" min="activation" type="IDENT" id="C10">T cell activation</coref>.</sentence>
+<sentence id="S5">Accordingly, the effects of <coref ref="C6" min="PKCs" type="IDENT" id="C11">the constitutively active PKCs</coref> were compared to <coref min="effects" id="C12">the effects of <coref id="C13">mutationally activated p21ras</coref></coref>.</sentence>
+<sentence id="S6">The data indicate that <coref id="C14">PKC-epsilon</coref> and, to a lesser extent PKC-alpha but not -zeta, can regulate <coref id="C15">the transcription factors AP-1 and nuclear factor of activated T cells (NF-AT-1)</coref>.</sentence>
+<sentence id="S7">The ability of <coref ref="C14" type="IDENT" id="C16">PKC-epsilon</coref> to induce transactivation of <coref ref="C15" type="IDENT" id="C17">NF-AT-1 and AP-1</coref> was similar to <coref ref="C12" min="effect" type="IDENT" id="C18">the stimulatory effect of <coref ref="C13" type="IDENT" id="C19">a constitutively activated p21ras</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C16" type="IDENT" id="C20">PKC-epsilon</coref>, but not <coref id="C21">PKC-alpha</coref> nor <coref ref="C19" type="IDENT" id="C22">activated p21ras</coref>, was able to induce NF-KB activity.</sentence>
+<sentence id="S9">Phorbol esters induce <coref min="expression" id="C23">expression of CD69</coref> whereas none of <coref ref="C11" min="isotypes" type="IDENT" id="C24">the activated PKC isotypes tested</coref> were able to have this effect.</sentence>
+<sentence id="S10">Activated Src and p21ras were able to induce <coref ref="C23" min="expression" type="IDENT" id="C25">CD69 expression</coref>.</sentence>
+<sentence id="S11">These results indicate selective functions for different PKC isotypes in <coref ref="C7" type="IDENT" id="C26">T cells</coref>.</sentence>
+<sentence id="S12">Moreover, the data comparing the effects of activated Ras and PKC mutants suggest that <coref ref="C21" type="IDENT" id="C27">PKC-alpha</coref>, <coref ref="C9" type="IDENT" id="C28">p21ras</coref>, and <coref ref="C20" type="IDENT" id="C29">PKC-epsilon</coref> are not positioned linearly on a single signal transduction pathway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

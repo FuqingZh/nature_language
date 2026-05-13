@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1532661">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1532661</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An 11-base-pair DNA sequence motif apparently unique to <coref min="gene" id="C1">the human interleukin 4 gene</coref> confers responsiveness to T-cell activation signals.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have identified <coref min="segment" id="C2">a DNA segment</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> confers responsiveness to antigen stimulation signals on <coref ref="C1" min="gene" type="IDENT" id="C4">the human interleukin (IL) 4 gene</coref> in Jurkat cells.</sentence>
+<sentence id="S3"><coref ref="C4" min="gene" type="IDENT" id="C5">The human IL-4 gene</coref>, <coref ref="C5" min="kilobases" type="APPOS" id="C6">of 10 kilobases</coref>, is composed of four exons and three introns.</sentence>
+<sentence id="S4">A cis-acting element (<coref id="C7">P sequence</coref>) resides in the 5' upstream region; no additional DNA segments with enhancer activity were identified in <coref ref="C5" min="gene" type="IDENT" id="C8">the human IL-4 gene</coref>.</sentence>
+<sentence id="S5">For further mapping purposes, a fusion promoter was constructed with the granulocyte/macrophage colony-stimulating factor basic promoter containing 60 base pairs of sequence upstream from the cap site of the mouse granulocyte/macrophage colony-stimulating factor gene and various lengths of the 5' upstream sequence of <coref ref="C8" min="gene" type="IDENT" id="C9">the IL-4 gene</coref>.</sentence>
+<sentence id="S6"><coref ref="C7" type="IDENT" id="C10">The P sequence</coref> was located between <coref min="positions" id="C11">positions -79 and -69 relative to the transcription start site of <coref ref="C9" min="gene" type="IDENT" id="C12">the human IL-4 gene</coref></coref>, and <coref ref="C11" type="IDENT" id="C13">this location</coref> was confirmed by base-substitution mutations.</sentence>
+<sentence id="S7">The plasmids carrying multiple copies of <coref ref="C10" type="IDENT" id="C14">the P sequence</coref> showed higher responsiveness to the stimulation.</sentence>
+<sentence id="S8"><coref id="C15">The binding protein(s)</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> recognize <coref ref="C14" type="IDENT" id="C17">the P sequence</coref> of <coref ref="C12" min="gene" type="IDENT" id="C18">the IL-4 gene</coref> were identified by DNA-mobility-shift assays.</sentence>
+<sentence id="S9">The binding of NF(P) (<coref min="binding protein" id="C19">a DNA binding protein</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> specifically recognizes <coref ref="C17" type="IDENT" id="C21">the P sequence</coref>) to <coref ref="C21" type="IDENT" id="C22">the P sequence</coref> was abolished when oligonucleotides carrying base substitutions were used, indicating that the NF(P) interaction is sequence-specific and that binding specificity of <coref ref="C19" type="IDENT" id="C23">the protein</coref> paralleled the sequence requirements for IL-4 expression in vivo.</sentence>
+<sentence id="S10"><coref ref="C22" type="IDENT" id="C24">The P sequence</coref> does not share homology with the 5' upstream sequence of <coref min="gene" id="C25">the IL-2 gene</coref>, even though surrounding sequences of <coref ref="C18" min="gene" type="IDENT" id="C26">the IL-4 gene</coref> share high homology with <coref ref="C25" min="gene" type="IDENT" id="C27">the IL-2 gene</coref>.</sentence>
+<sentence id="S11">We conclude that a different set of proteins recognize <coref ref="C27" type="IDENT" id="C28">IL-2</coref> and <coref ref="C26" min="genes" type="IDENT" id="C29">IL-4 genes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

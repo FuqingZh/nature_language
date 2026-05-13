@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8566023">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8566023</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of an ionomycin/cyclosporin A-responsive element within <coref min="enhancer" id="C1">the human T cell receptor gamma enhancer</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation through the Ca2+/calcineurin pathway is essential to the transcription of many cytokine genes.</sentence>
+<sentence id="S3"><coref min="sequence" id="C2">The conserved cis-acting sequence</coref>, <coref ref="C2" type="APPOS" id="C3">GGAAAA</coref>, and transcription factors binding to <coref ref="C3" type="IDENT" id="C4">this sequence</coref> are involved in the response to increased intracellular Ca2+ concentrations.</sentence>
+<sentence id="S4">Here we report the identification and importance of <coref ref="C4" min="sequence" type="IDENT" id="C5">the same sequence in <coref ref="C1" min="gene" type="IDENT" id="C6">a non-cytokine gene</coref></coref>, <coref ref="C6" min="enhancer" type="APPOS" id="C7">the human T cell receptor gamma (TCRG) enhancer</coref>.</sentence>
+<sentence id="S5">Results from site-directed mutations and electrophoretic mobility shift assays strongly suggest that <coref ref="C5" type="IDENT" id="C8">this sequence</coref> mediates the ionomycin-induced activation of <coref ref="C7" min="enhancer" type="IDENT" id="C9">the TCRG enhancer</coref>.</sentence>
+<sentence id="S6">Our studies provide an explanation for <coref min="observation" id="C10">a previous observation</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> TCRG mRNA levels, but not mRNA levels for T cell receptor alpha and -beta, are increased by ionomycin treatment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

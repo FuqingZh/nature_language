@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9428793">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9428793</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Cyclosporin A</coref> inhibits early mRNA expression of <coref id="C2">G0/G1 switch gene 2 (G0S2)</coref> in <coref min="cells" id="C3">cultured human blood mononuclear cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Cyclosporin A (CsA)</coref> may achieve <coref ref="C4" type="PRON" id="C5">its</coref> immunosuppressive effects by inhibiting <coref min="calcineurin" id="C6">the calcium- and calmodulin-dependent phosphatase calcineurin</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> is required for activation of <coref min="genes" id="C8">target genes</coref> by members of the NFAT (nuclear factor of activated T cells) transcription factor family.</sentence>
+<sentence id="S3">Among <coref ref="C8" min="genes" type="IDENT" id="C9">these target genes</coref> is the gene encoding <coref id="C10">interleukin-2 (IL2)</coref>, <coref ref="C10" min="cytokine" type="APPOS" id="C11">a cytokine facilitating progression through <coref min="phase" id="C12">the G1 phase of the cell cycle</coref></coref>.</sentence>
+<sentence id="S4">However, <coref ref="C10" type="IDENT" id="C13">IL2</coref> does not reverse CsA inhibition, suggesting that at least one other NFAT-sensitive gene may be involved.</sentence>
+<sentence id="S5"><coref ref="C2" min="gene" type="IDENT" id="C14"><coref id="C15">The human G0/G1 switch gene</coref>, <coref ref="C15" type="APPOS" id="C16">G0S2</coref></coref>, has potential NFAT-binding sites in the 5' flank and encodes a small basic potential phosphoprotein of unknown function.</sentence>
+<sentence id="S6">Using a sensitive, reverse transcription-polymerase chain reaction (RT-PCR) assay, G0S2 mRNA levels were assayed in <coref ref="C3" min="cells" type="IDENT" id="C17">cultured blood mononuclear cells</coref>.</sentence>
+<sentence id="S7">Freshly isolated cells contain high levels of <coref min="mrna" id="C18">G0S2 mRNA</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> rapidly decline.</sentence>
+<sentence id="S8">This "spontaneous stimulation" is also noted with some other G0S genes and has been attributed to some aspect of the isolation procedure.</sentence>
+<sentence id="S9">In <coref id="C20">cells</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> have been preincubated to lower mRNA levels, there is a transient increase in <coref ref="C18" min="mrna" type="IDENT" id="C22">G0S2 mRNA</coref>, peaking between 1-2 h, in response to Concanavalin-A (ConA), or to the combination of phorbol ester (TPA), and <coref min="ionophore" id="C23">the calcium ionophore</coref>, <coref ref="C23" type="APPOS" id="C24">ionomycin</coref>.</sentence>
+<sentence id="S10">Both these responses are inhibited by <coref ref="C4" type="IDENT" id="C25">CsA</coref>.</sentence>
+<sentence id="S11">Our results suggest that <coref min="expression" id="C26">G0S2 expression</coref> is required to commit cells to enter <coref ref="C12" min="phase" type="IDENT" id="C27">the G1 phase of the cell cycle</coref>, and that, while not excluding other possible targets, early inhibition of <coref ref="C26" min="expression" type="IDENT" id="C28">G0S2 expression</coref> by <coref ref="C25" type="IDENT" id="C29">CsA</coref> may be important in achieving immunosuppression.</sentence>
+<sentence id="S12"><coref ref="C14" type="IDENT" id="C30">G0S2</coref> may be of value as a reporter gene for analyzing the mechanism of action of <coref ref="C29" type="IDENT" id="C31">CsA</coref> and <coref ref="C30" type="PRON" id="C32">its</coref> influence on the positive and negative selection of lymphocytes in response to self and not-self antigens.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

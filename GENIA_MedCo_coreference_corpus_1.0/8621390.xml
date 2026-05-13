@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8621390">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8621390</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional regulation of the interleukin-2 gene in <coref min="cells" id="C1">normal human peripheral blood T cells</coref>.</sentence>
+<sentence id="S2">Convergence of costimulatory signals and differences from transformed T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">To study transcriptional regulation in <coref ref="C1" min="cells" type="IDENT" id="C2">normal human T cells</coref>, we have optimized conditions for transient transfection.</sentence>
+<sentence id="S4">Interleukin-2 (IL-2) promoter-reporter gene behavior closely parallels the endogenous gene in response to T cell receptor and costimulatory signals.</sentence>
+<sentence id="S5">As assessed with mutagenized promoters, <coref min="elements" id="C3">the most important IL-2 cis-regulatory elements in <coref ref="C2" min="cells" type="IDENT" id="C4">normal T cells</coref></coref> are <coref ref="C3" min="site" type="IDENT" id="C5">the proximal AP-1 site and the NF- kappaB site</coref>.</sentence>
+<sentence id="S6">Both primary activation, with phytohemagglutinin or antibodies to CD3, and costimulation, provided by pairs of CD2 antibodies or B7-positive (B cells) or B7-negative (endothelial) accessory cells, are mediated through <coref ref="C3" min="elements" type="IDENT" id="C6">the same cis-elements</coref>.</sentence>
+<sentence id="S7">Interestingly, the nuclear factor of activated T cell sites are much less important in <coref ref="C4" min="cells" type="IDENT" id="C7">normal T cells</coref> than in Jurkat T cells.</sentence>
+<sentence id="S8">We conclude that IL-2 transcriptional regulation differs in tumor cell lines compared with <coref ref="C7" min="cells" type="IDENT" id="C8">normal T cells</coref> and that different costimulatory signals converge on <coref ref="C6" min="elements" type="IDENT" id="C9">the same cis-elements in the IL-2 promoter</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

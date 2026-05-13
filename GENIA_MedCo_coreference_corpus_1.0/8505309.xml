@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8505309">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8505309</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Lipopolysaccharide</coref> induces <coref min="phosphorylation" id="C2">phosphorylation of <coref id="C3">MAD3</coref></coref> and activation of c-Rel and related NF-kappa B proteins in <coref id="C4">human monocytic THP-1 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Many effects of <coref ref="C1" type="IDENT" id="C5">lipopolysaccharide (LPS)</coref> on gene expression, including that of human immunodeficiency virus (HIV), in monocytic cells are mediated by activation of kappa B DNA-binding proteins.</sentence>
+<sentence id="S3">However, the specific members of the NF-kappa B/Rel transcription factor family involved in the LPS response, and <coref id="C6">the mechanisms</coref> through <coref ref="C6" type="RELAT" id="C7">which</coref> LPS-generated signals are transduced remain unclear.</sentence>
+<sentence id="S4">Here we show that <coref ref="C5" type="IDENT" id="C8">LPS</coref> induces <coref min="expression" id="C9">nuclear expression of <coref id="C10">c-Rel/p50 heterodimers as well as p50/p65 (NF-kappa B) kappa B DNA-binding complexes in <coref ref="C4" type="IDENT" id="C11">human monocytic THP-1 cells</coref></coref></coref>.</sentence>
+<sentence id="S5">Nuclear localization of <coref ref="C10" type="IDENT" id="C12">these proteins</coref> occurred concomitantly with a rapid decrease in <coref ref="C12" type="PRON" id="C13">their</coref> cytosolic levels and was independent of phorbol ester-sensitive protein kinase C.</sentence>
+<sentence id="S6">Within 24 h following LPS stimulation there was <coref min="increase" id="C14">a striking increase in the levels of <coref id="C15">c-Rel, p105, and p50 in the cytosol</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C14" min="levels" type="IDENT" id="C16">The increased levels of <coref ref="C15" type="IDENT" id="C17">these proteins</coref></coref> correlated with increases in the amounts of <coref ref="C17" type="PRON" id="C18">their</coref> mRNAs during <coref min="activation" id="C19">LPS activation of <coref ref="C11" type="IDENT" id="C20">THP-1 cells</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C19" min="activation" type="IDENT" id="C21">LPS activation of THP-1 cells</coref> resulted in <coref ref="C2" min="phosphorylation" type="IDENT" id="C22">phosphorylation of <coref ref="C3" type="IDENT" id="C23">MAD3</coref> (an I kappa B-like protein)</coref>, a rapid increase in MAD3 mRNA, and an increase in <coref ref="C23" type="IDENT" id="C24">MAD3 protein</coref> by 2 h.</sentence>
+<sentence id="S9">Thus, <coref ref="C21" type="IDENT" id="C25">LPS activation of human monocytic cells</coref> results in <coref ref="C9" min="expression" type="IDENT" id="C26">nuclear expression of c-Rel/p50 and p50/p65 (NF-kappa B)</coref> and induces <coref ref="C22" min="phosphorylation" type="IDENT" id="C27">phosphorylation of <coref ref="C23" type="IDENT" id="C28">MAD3</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

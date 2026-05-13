@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1972889">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1972889</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stimulation of <coref id="C1">the human immunodeficiency virus type 2 (HIV-2) gene expression</coref> by <coref id="C2">the cytomegalovirus</coref> and <coref id="C3">HIV-2 transactivator gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Human immunodeficiency virus (HIV) often causes latent infection.</sentence>
+<sentence id="S3">Transactivation by some DNA viruses has been implicated in inducing HIV-1 replication and pathogenesis.</sentence>
+<sentence id="S4"><coref id="C4">The transactivator (IE-2) gene of <coref ref="C2" type="IDENT" id="C5">the human cytomegalovirus (CMV)</coref></coref> can enhance HIV-2 as well as HIV-1 gene expression in vitro.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C6">This inducer</coref> can act in concert with <coref ref="C3" min="gene" type="IDENT" id="C7">the HIV-2 tat gene</coref> and T-cell activation in enhancing gene expression in <coref id="C8">human CD4+ lymphocytes</coref>.</sentence>
+<sentence id="S6">While the HIV-2 and HIV-1 tat genes and <coref id="C9">T-cell activators</coref> apparently employ independent modes of action, <coref ref="C4" min="transactivator" type="IDENT" id="C10">the CMV transactivator</coref> in combination with <coref ref="C7" type="IDENT" id="C11">the HIV-2 tat</coref> or <coref ref="C9" min="activators" type="IDENT" id="C12">T-cell activators</coref> may employ a gene activation pathway with some common and some distinct components.</sentence>
+<sentence id="S7">Both <coref ref="C11" type="IDENT" id="C13">HIV-2</coref> and <coref ref="C10" min="transactivator" type="IDENT" id="C14">CMV transactivators</coref> enhance <coref ref="C1" min="expression" type="IDENT" id="C15">HIV-2 gene expression</coref> by transcriptional activation involving transcript initiation as well as elongation, with <coref ref="C14" min="transactivator" type="IDENT" id="C16">CMV transactivator</coref> affecting elongation more than the initiation.</sentence>
+<sentence id="S8">A significant proportion of transcripts appear to terminate prematurely in the absence of transactivators.</sentence>
+<sentence id="S9">Deletion mutation analysis of the HIV-2 long terminal repeat (LTR) suggests that <coref id="C17">the element</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> responds to CMV transactivation in <coref ref="C8" type="IDENT" id="C19">human CD4+ lymphocytes</coref> is either a diffuse one or located downstream of the HIV-2 enhancer element.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

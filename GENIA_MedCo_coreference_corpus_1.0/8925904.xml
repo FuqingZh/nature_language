@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8925904">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8925904</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Second messenger up-regulation of <coref id="C1">androgen receptor gene transcription</coref> is absent in <coref min="cell lines" id="C2">androgen insensitive human prostatic carcinoma cell lines</coref>, <coref ref="C2" type="APPOS" id="C3">PC-3 and DU-145</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A theoretical pathway of transcriptional regulation of <coref id="C4">the androgen receptor (AR) gene</coref> is via a cAMP response element (CRE) present in <coref ref="C4" type="PRON" id="C5">its</coref> promoter region (-508 to -501).</sentence>
+<sentence id="S3">After 20 h of stimulation with 8-bromo-cAMP, AR mRNA was upregulated in LNCaP but not in <coref ref="C3" min="cell lines" type="IDENT" id="C6">either PC-3 or DU-145 cell lines</coref>.</sentence>
+<sentence id="S4">We have demonstrated that the level of <coref id="C7">CRE binding protein (CREB)</coref> was the same in all cell lines and that the putative AR-CRE forms specific and compatible protein interactions with <coref ref="C7" type="IDENT" id="C8">CREB</coref>.</sentence>
+<sentence id="S5">The ability to regulate <coref ref="C1" type="IDENT" id="C9">AR gene transcription</coref> via the second messenger pathway is lost in <coref ref="C3" min="cell lines" type="IDENT" id="C10">the PC-3 and DU-145 cell lines</coref>.</sentence>
+<sentence id="S6">This may be an important primary mechanism of androgen insensitivity in prostate cancer.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

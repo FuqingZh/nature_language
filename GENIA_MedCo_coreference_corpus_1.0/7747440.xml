@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7747440">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7747440</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C5">Epstein-Barr virus</coref> replicative gene transcription during <coref min="infection" id="C40">de novo infection of <coref min="thymocytes" id="C39">human thymocytes</coref></coref>: simultaneous early expression of <coref id="C1">BZLF-1</coref> and <coref ref="C1" type="IDENT" id="C2">its</coref> repressor RAZ.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" type="IDENT" id="C4">Epstein-Barr virus (EBV)</coref> is known to <coref min="b cells" id="C28">infect B cells</coref> and epithelial cells.</sentence>
+<sentence id="S3">We and others have shown that <coref ref="C4" type="IDENT" id="C6">EBV</coref> can also infect a subset of <coref ref="C39" type="IDENT" id="C7">thymocytes</coref>.</sentence>
+<sentence id="S4">Infection of <coref ref="C7" type="IDENT" id="C8">thymocytes</coref> was accompanied by the appearance of <coref min="genome" id="C9">linear EBV genome</coref> within <coref min="hr" id="C17">8 hr of infection</coref>.</sentence>
+<sentence id="S5">Circularization of <coref ref="C9" min="genome" type="IDENT" id="C10">the EBV genome</coref> was not detected.</sentence>
+<sentence id="S6">This is in contrast to the infection in <coref id="C11">B cells</coref> <coref ref="C11" type="RELAT" id="C12">where</coref> <coref ref="C10" type="IDENT" id="C13">the genome</coref> can circularize within 24 hr of infection.</sentence>
+<sentence id="S7">The appearance of <coref min="gene product" id="C15">the BamHI ZLF-1 gene product</coref>, <coref ref="C15" type="APPOS" id="C16">ZEBRA</coref>, by <coref id="C21">RT-PCR</coref>, was observed within <coref ref="C17" min="hr" type="IDENT" id="C18">8 hr of infection</coref>.</sentence>
+<sentence id="S8">The appearance of <coref min="transcript" id="C19">a novel fusion transcript (RAZ)</coref>, <coref ref="C19" type="RELAT" id="C20">which</coref> comprised regions of the BZLF-1 locus and the adjacent BRLF-1 locus, was detected by <coref ref="C21" type="IDENT" id="C22">RT-PCR</coref>.</sentence>
+<sentence id="S9"><coref ref="C16" type="IDENT" id="C23">ZEBRA protein</coref> was also identified in <coref ref="C8" min="thymocytes" type="OTHER" id="C24">infected thymocytes</coref> by immunoprecipitation.</sentence>
+<sentence id="S10">In addition, we demonstrated that the EBNA-1 gene in <coref ref="C24" min="thymocytes" type="IDENT" id="C25">infected thymocytes</coref> was transcribed from the Fp promoter, rather than from <coref min="promoter" id="C26">the Cp/Wp promoter</coref> <coref ref="C26" type="RELAT" id="C27">which</coref> is used in <coref ref="C28" min="b cells" type="OTHER" id="C29">latently infected B cells</coref>.</sentence>
+<sentence id="S11">Transcripts encoding gp350/220, the major coat protein of <coref ref="C6" type="IDENT" id="C30">EBV</coref>, were identified, but we did not find any evidence of transcription from the LMP-2A or EBER-1 loci in <coref ref="C25" min="thymocytes" type="IDENT" id="C31">infected thymocytes</coref>.</sentence>
+<sentence id="S12">These observations suggest that <coref ref="C40" min="infection" type="IDENT" id="C41">de novo EBV infection of <coref ref="C31" type="OTHER" id="C32">thymocytes</coref></coref> differs from infection of <coref ref="C11" type="IDENT" id="C33">B cells</coref>.</sentence>
+<sentence id="S13">The main difference is that with <coref ref="C32" type="IDENT" id="C34">thymocytes</coref>, no evidence could be found that <coref ref="C30" type="IDENT" id="C35">the virus</coref> ever circularizes.</sentence>
+<sentence id="S14">Rather, <coref ref="C35" type="IDENT" id="C36">EBV</coref> remains in <coref min="configuration" id="C37">a linear configuration</coref> from <coref ref="C37" type="RELAT" id="C38">which</coref> replicative genes are transcribed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

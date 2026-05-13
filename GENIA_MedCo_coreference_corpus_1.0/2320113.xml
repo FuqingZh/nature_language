@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2320113">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2320113</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="lineages" id="C1">Megakaryocytic and erythrocytic lineages</coref> share specific transcription factors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Erythroid-specific genes contain binding sites for <coref id="C2">NF-E1 (also called GF-1 and Eryf-1; refs 1-3 respectively)</coref>, <coref ref="C2" min="protein" type="APPOS" id="C3">the principal DNA-binding protein of <coref min="lineage" id="C4">the erythrocytic lineage</coref></coref>.</sentence>
+<sentence id="S3">NF-E1 expression seems to be restricted to <coref ref="C4" min="lineage" type="IDENT" id="C5">the erythrocytic lineage</coref>.</sentence>
+<sentence id="S4"><coref min="protein" id="C6">A closely related (if not identical) protein</coref> is found in both a human megakaryocytic cell line and purified human megakaryocytes; <coref ref="C6" type="PRON" id="C7">it</coref> binds to promoter regions of two megakaryocytic-specific genes.</sentence>
+<sentence id="S5"><coref id="C8">The binding sites and partial proteolysis profile</coref> of <coref ref="C6" min="protein" type="IDENT" id="C9">this protein</coref> are indistinguishable from <coref ref="C8" type="PRON" id="C10">those</coref> of the erythroid protein; also, NF-E1 messenger RNA is the same size in both the megakaryocytic and erythroid cell lines.</sentence>
+<sentence id="S6">Furthermore, <coref id="C11">point mutations</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> abolish binding of <coref ref="C2" type="IDENT" id="C13">NF-E1</coref> result in a 70% decrease in the transcriptional activity of a megakaryocytic-specific promoter.</sentence>
+<sentence id="S7">We also find that <coref id="C14">NF-E2</coref>, <coref ref="C14" min="factor" type="APPOS" id="C15">another trans-acting factor of <coref ref="C5" min="lineage" type="IDENT" id="C16">the erythrocytic lineage</coref></coref>, is present in megakaryocytes.</sentence>
+<sentence id="S8">Transcriptional effects in <coref ref="C1" min="lineages" type="IDENT" id="C17">both lineages</coref> might then be mediated in part by the same specific trans-acting factors.</sentence>
+<sentence id="S9">Our data strengthen the idea of a close association between <coref ref="C17" min="lineages" type="IDENT" id="C18">the erythrocytic and the megakaryocytic lineages</coref> and could also explain the expression of markers specific to <coref ref="C18" min="lineages" type="IDENT" id="C19">the erythrocytic and megakaryocytic lineages</coref> in most erythroblastic and megakaryoblastic permanent cell lines.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

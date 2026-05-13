@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8649779">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8649779</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref id="C5">p105 processing</coref> by NF-kappaB proteins in transiently transfected cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Regulation of <coref id="C3">the transcription factor NF-kappaB</coref> involves <coref min="processing" id="C1">proteasome-mediated processing of the NF-kappaB1 p105 precursor protein</coref>, <coref ref="C1" type="RELAT" id="C2">which</coref> generates the p50 subunit of <coref ref="C3" type="IDENT" id="C4">NF-kappaB</coref>.</sentence>
+<sentence id="S3"><coref ref="C5" type="IDENT" id="C7">The processing of <coref id="C15">p105</coref></coref> occurs constitutively in vivo but can be markedly enhanced by various cellular activation agents, although the underlying regulatory mechanism is not yet clear.</sentence>
+<sentence id="S4">In the present study, we demonstrate that signal-mediated induction of <coref ref="C7" type="OTHER" id="C8">p105 processing in human T cells</coref> is associated with de novo synthesis of <coref ref="C8" type="IDENT" id="C9">this precursor protein</coref>.</sentence>
+<sentence id="S5">Transient transfection studies performed in COS7 cells revealed that <coref min="protein" id="C10">the newly synthesized p105 protein</coref> appears to be more rapidly processed compared to <coref min="form" id="C12"><coref ref="C10" type="PRON" id="C11">its</coref> accumulated form</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> is already associated with <coref id="C14">the processed product p50</coref>.</sentence>
+<sentence id="S6">Interestingly, the processing rate of <coref ref="C15" type="IDENT" id="C16">p105</coref> is markedly inhibited in cells co-transfected with <coref ref="C14" type="IDENT" id="C18"><coref min="subunits" id="C19">p50</coref> or other NF-kappaB subunits, including RelA and c-Rel</coref>, <coref ref="C19" type="RELAT" id="C20">that</coref> physically interact with <coref ref="C16" type="IDENT" id="C17">p105</coref>.</sentence>
+<sentence id="S7">These findings suggest that <coref ref="C7" type="IDENT" id="C21">the processing of <coref ref="C17" type="IDENT" id="C22">p105</coref></coref> is subject to negative regulation by the various NF-kappaB subunits.</sentence>
+<sentence id="S8">We further demonstrate that <coref ref="C22" type="IDENT" id="C23">p105</coref> undergoes degradation in lipopolysaccharide-stimulated human monocytic cells.</sentence>
+<sentence id="S9">However, the inducible degradation of <coref ref="C23" type="IDENT" id="C24">p105</coref> is not coupled with the generation of <coref ref="C18" type="IDENT" id="C25">p50</coref>.</sentence>
+<sentence id="S10">Together, these studies demonstrate that the processing and inducible degradation of <coref ref="C24" type="IDENT" id="C26">p105</coref> are differentially regulated.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

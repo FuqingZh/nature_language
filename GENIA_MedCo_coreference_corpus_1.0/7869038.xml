@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7869038">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7869038</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Calcium/calmodulin-dependent protein kinase II downregulates both calcineurin and protein kinase C-mediated pathways for <coref min="transcription" id="C1">cytokine gene transcription in <coref min="cells" id="C2">human T cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Engagement of the T cell receptor for antigen activates phospholipase C resulting in an increase in intracellular free calcium concentration ([Ca2+]i) and activation of <coref id="C3">protein kinase C (PKC)</coref>.</sentence>
+<sentence id="S3">Increased [Ca2+]i activates <coref min="kinases" id="C4">Ca2+/calmodulin-dependent kinases</coref> including <coref min="kinase" id="C5">the multifunctional Ca2+/calmodulin-dependent protein kinase II (CaM-K II)</coref>, as well as <coref id="C6">calcineurin</coref>, <coref ref="C6" min="phosphatase" type="APPOS" id="C7">a type 2B protein phosphatase</coref>.</sentence>
+<sentence id="S4">Recent studies have identified <coref ref="C6" type="IDENT" id="C8">calcineurin</coref> as a key enzyme for interleukin (IL)-2 and IL-4 promoter activation.</sentence>
+<sentence id="S5">However, the role of <coref ref="C5" type="IDENT" id="C9">CaM-K II</coref> remains unknown.</sentence>
+<sentence id="S6">We have used mutants of <coref id="C10"><coref ref="C4" min="kinases" type="IDENT" id="C11">these kinases</coref> and phosphatases (gamma B*CaM-K and delta CaM-AI, respectively)</coref> to explore <coref ref="C10" type="PRON" id="C12">their</coref> relative role in cytokine gene transcription and <coref ref="C10" type="PRON" id="C13">their</coref> interactions with PKC-dependent signaling systems.</sentence>
+<sentence id="S7"><coref id="C14">gamma B*CaM-K</coref> and <coref id="C15">delta CaM-AI</coref>, known to exhibit constitutive Ca(2+)-independent activity, were cotransfected (alone or in combination) in <coref ref="C2" min="cells" type="IDENT" id="C16">Jurkat T cells</coref> with a plasmid containing <coref min="promoter" id="C17">the intact IL-2 promoter</coref> driving the expression of the chloramphenicol acetyltransferase reporter gene.</sentence>
+<sentence id="S8">Cotransfection of <coref ref="C14" type="IDENT" id="C18">gamma B*CaM-K</coref> with the IL-2 promoter construct downregulated <coref ref="C18" type="PRON" id="C19">its</coref> transcription in response to stimulation with ionomycin and <coref id="C20">phorbol myristate acetate (PMA)</coref>.</sentence>
+<sentence id="S9">The inhibitory effect of <coref ref="C9" type="IDENT" id="C21">CaM-K II</coref> on <coref ref="C17" min="promoter" type="IDENT" id="C22">IL-2 promoter</coref> was associated with decreased transcription of its AP-1 and NF-AT transactivating pathways.</sentence>
+<sentence id="S10">Under the same conditions, <coref ref="C15" type="IDENT" id="C23">delta CaM-AI</coref> superinduced IL-2 promoter activity (approximately twofold increase).</sentence>
+<sentence id="S11">When both mutants were used in combination, <coref ref="C18" type="IDENT" id="C24">gamma B*CaM-K</coref> inhibited the induction of <coref ref="C22" min="promoter" type="IDENT" id="C25">the IL-2 promoter</coref> by <coref ref="C23" type="IDENT" id="C26">delta CaM-AI</coref>.</sentence>
+<sentence id="S12">Similar results were obtained when a construct containing the IL-4 promoter also was used.</sentence>
+<sentence id="S13"><coref ref="C24" type="IDENT" id="C27">gamma B*CaM-K</coref> also downregulated the activation of AP-1 in response to transfection with a constitutively active mutant of <coref ref="C3" type="IDENT" id="C28">PKC</coref> or stimulation with <coref ref="C20" type="IDENT" id="C29">PMA</coref>.</sentence>
+<sentence id="S14">These results suggest that <coref ref="C21" type="IDENT" id="C30">CaM-K II</coref> may exert negative influences on <coref ref="C1" min="transcription" type="IDENT" id="C31">cytokine gene transcription in <coref ref="C16" min="cells" type="IDENT" id="C32">human T cells</coref></coref>, and provide preliminary evidence for negative cross-talk with the calcineurin- and PKC- dependent signaling systems.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

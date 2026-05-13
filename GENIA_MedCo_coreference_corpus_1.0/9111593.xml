@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9111593">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9111593</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">High levels of <coref min="activity" id="C1">the DNA-binding activity of <coref id="C2">E2F</coref></coref> in adult T-cell leukemia and human T-cell leukemia virus type I-infected cells: possible enhancement of DNA-binding of <coref ref="C2" type="IDENT" id="C3">E2F</coref> by <coref min="protein" id="C4">the human T-cell leukemia virus I transactivating protein</coref>, <coref ref="C4" type="APPOS" id="C5">Tax</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C6">Transcription factor E2F</coref> binds to cellular promoters of certain growth- and cell cycle-controlling genes and forms distinct heteromeric complexes with other nuclear proteins.</sentence>
+<sentence id="S3">It has therefore been proposed that <coref ref="C6" type="IDENT" id="C7">E2F</coref> is involved in cellular proliferation control.</sentence>
+<sentence id="S4"><coref id="C8">Human T-cell leukemia virus type I (HTLV-I)</coref> is an etiological agent of <coref id="C9">adult T-cell leukemia (ATL)</coref>.</sentence>
+<sentence id="S5">We show here by mobility-shift assay that <coref min="complexes" id="C10">E2F-containing DNA-binding complexes</coref> were detected in HTLV-I-infected T-cell lines and leukemic cells obtained from ATL patients but not in <coref min="T-cell line" id="C11">an uninfected T-cell line</coref>, <coref ref="C11" type="APPOS" id="C12">Jurkat</coref>, and normal peripheral blood mononuclear cells.</sentence>
+<sentence id="S6"><coref ref="C4" type="IDENT" id="C13">The Tax protein</coref>, encoded by <coref ref="C8" type="IDENT" id="C14">HTLV-I</coref>, is a potent transcription activator of viral and several cellular genes.</sentence>
+<sentence id="S7">We demonstrate that expression of <coref ref="C13" type="IDENT" id="C15">Tax</coref> can induce <coref ref="C10" min="complexes" type="IDENT" id="C16">the E2F-containing DNA-binding complexes</coref> in <coref ref="C11" min="cells" type="IDENT" id="C17">Jurkat T cells</coref>.</sentence>
+<sentence id="S8">Thus, <coref ref="C15" type="IDENT" id="C18">Tax</coref>, through enhancement of <coref ref="C1" min="activity" type="IDENT" id="C19">the DNA-binding activity of <coref ref="C7" type="IDENT" id="C20">E2F</coref></coref>, may be capable of regulating cellular gene expression implicated in the proliferation and transformation of T cells in <coref ref="C9" type="IDENT" id="C21">ATL</coref>.</sentence>
+<sentence id="S9">This activity may be relevant to the mechanisms whereby <coref ref="C14" type="IDENT" id="C22"><coref id="C23">HTLV-I</coref> <coref ref="C23" type="RELAT" id="C24">which</coref> does not contain oncogenes</coref> induces neoplasia.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

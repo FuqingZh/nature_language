@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10075873">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10075873</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Detection of intracellular phosphorylated STAT-1 by <coref id="C1">flow cytometry</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have applied <coref ref="C1" type="IDENT" id="C2">flow cytometry</coref> to the investigation of interferon-gamma activation of human monocytes.</sentence>
+<sentence id="S3"><coref ref="C2" min="approach" type="IDENT" id="C3">This approach</coref> uses <coref min="antibodies" id="C4">monoclonal antibodies</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> distinguish between the native and phosphorylated forms of STAT-1.</sentence>
+<sentence id="S4"><coref ref="C3" type="PRON" id="C6">It</coref> enables rapid and quantitative assessment of STAT-1 phosphorylation on a discrete cell basis and is both more sensitive and less time consuming than immunoblotting.</sentence>
+<sentence id="S5">Furthermore, <coref ref="C3" type="PRON" id="C7">it</coref> allows for discrimination between a mixture of <coref id="C8">cells</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> differ in <coref ref="C8" type="PRON" id="C10">their</coref> response to interferon-gamma.</sentence>
+<sentence id="S6"><coref ref="C3" min="approach" type="IDENT" id="C11">This approach</coref> should allow for the evaluation of different intracellular signaling pathways using a combination of <coref min="reagents" id="C12">monoclonal reagents</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> are specific for native and activation modified proteins.</sentence>
+<sentence id="S7">Application of this form of testing should prove valuable in screening for signaling defects in selected patients with recurrent infections.</sentence>
+<sentence id="S8">In addition, <coref ref="C11" min="technique" type="IDENT" id="C14">this technique</coref> should permit dissection of a full range of cellular signaling pathways at the protein level.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

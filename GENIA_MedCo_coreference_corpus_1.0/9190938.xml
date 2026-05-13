@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9190938">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9190938</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="domain" id="C1">The IL-4 receptor alpha-chain cytoplasmic domain</coref> is sufficient for <coref min="activation" id="C2">activation of JAK-1 and STAT6</coref> and the induction of <coref min="expression" id="C3">IL-4-specific gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gamma chain" id="C4">The common gamma-chain (gamma(c))</coref> is a functional component of <coref type="IDENT" id="C5">the IL-4R</coref>, yet <coref min="cells" id="C6">cells lacking <coref ref="C4" type="IDENT" id="C7">gamma(c)</coref></coref> are able to respond to <coref id="C8">IL-4</coref>.</sentence>
+<sentence id="S3">This has led to the suggestion that <coref min="gamma'-chain" id="C9">a surrogate gamma'-chain</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> can interact with <coref ref="C5" min="chain" type="IDENT" id="C11">the IL-4R alpha chain</coref> to mediate signaling, is expressed on <coref ref="C6" min="cells" type="IDENT" id="C12">cells lacking <coref ref="C7" type="IDENT" id="C13">gamma(c)</coref></coref>.</sentence>
+<sentence id="S4"><coref min="possibility" id="C14">An alternative possibility</coref> is <coref ref="C14" type="RELAT" id="C15">that</coref> in the absence of <coref ref="C13" type="IDENT" id="C16">gamma(c)</coref>, <coref ref="C11" min="chain" type="IDENT" id="C17">the IL-4R alpha chain</coref> is able to transduce signals by homodimerization.</sentence>
+<sentence id="S5">To test this latter possibility, <coref min="receptor" id="C18">a chimeric receptor containing the extracellular domain of <coref id="C19">c-kit</coref> (the stem cell factor (SCF) receptor)</coref> and the cytoplasmic and transmembrane domains of <coref ref="C17" min="chain" type="IDENT" id="C20">the IL-4R alpha chain</coref> was generated.</sentence>
+<sentence id="S6">Treatment of <coref min="cells" id="C21">cells expressing <coref ref="C18" min="receptor" type="IDENT" id="C22">the chimeric receptor kit/IL-4R alpha with <coref ref="C19" type="IDENT" id="C23">SCF</coref></coref></coref> induces <coref ref="C2" min="activation" type="IDENT" id="C24">activation of the IL-4R alpha-associated kinase JAK-1 and the transcription factor STAT6</coref>.</sentence>
+<sentence id="S7">However, <coref min="phosphorylation" id="C25">tyrosine phosphorylation of <coref id="C26">JAK-3</coref></coref>, <coref ref="C25" type="RELAT" id="C27">which</coref> associates with <coref ref="C16" type="IDENT" id="C28">gamma(c)</coref>, is not induced by <coref ref="C23" type="IDENT" id="C29">SCF</coref> in <coref ref="C21" min="cells" type="IDENT" id="C30">these cells</coref>.</sentence>
+<sentence id="S8"><coref min="ligation" id="C31">SCF-mediated ligation of <coref min="alpha" id="C32">kit/IL-4R alpha</coref></coref> is sufficient to elicit <coref ref="C3" min="expression" type="IDENT" id="C33">IL-4-specific gene expression</coref>, including up-regulation of CD23 and synthesis of germ-line epsilon transcripts.</sentence>
+<sentence id="S9">In the T cell line CTLL2, <coref ref="C31" min="ligation" type="IDENT" id="C34">ligation of <coref ref="C32" min="alpha" type="IDENT" id="C35">kit/IL-4R alpha</coref></coref> induces cellular proliferation.</sentence>
+<sentence id="S10">Finally, in JAK-1-deficient HeLa cells, STAT6 activation by <coref ref="C8" type="IDENT" id="C36">IL-4</coref> is completely abolished.</sentence>
+<sentence id="S11">Together, these data demonstrate that <coref ref="C1" min="domain" type="IDENT" id="C37">the IL-4R alpha cytoplasmic domain</coref> is sufficient to activate JAK-1 and STAT6 and to induce <coref ref="C33" min="expression" type="IDENT" id="C38">expression of IL-4 target genes</coref>, thus identifying <coref id="C39">a mechanism</coref> by <coref ref="C39" type="RELAT" id="C40">which</coref> IL-4 signaling can proceed in the absence of <coref ref="C26" type="IDENT" id="C41">JAK-3</coref> and <coref ref="C28" type="IDENT" id="C42">gamma(c)</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

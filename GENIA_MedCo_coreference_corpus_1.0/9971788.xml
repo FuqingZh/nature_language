@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9971788">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9971788</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">High-level replication of human immunodeficiency virus in <coref id="C1">thymocytes</coref> requires <coref min="activation" id="C2">NF-kappaB activation</coref> through interaction with <coref min="cells" id="C3">thymic epithelial cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously demonstrated that interaction of infected thymocytes with autologous thymic epithelial cells (TEC) is a prerequisite for <coref min="level" id="C4">a high level of <coref min="replication" id="C5">human immunodeficiency virus type 1 (HIV-1) replication in <coref ref="C1" type="IDENT" id="C6">thymocytes</coref></coref></coref> (M.Rothe, L.Chene, M.Nugeyre, F.Barre-Sinoussi, and N.Israel, J.Virol.72:5852-5861, 1998).</sentence>
+<sentence id="S3">We report here that this activation of <coref ref="C5" min="replication" type="IDENT" id="C7">HIV replication</coref> takes place at the transcriptional level through activation of the Rel/NF-kappaB transcription factors.</sentence>
+<sentence id="S4">We first demonstrate that <coref min="provirus" id="C8">an HIV-1 provirus (SF-2 strain)</coref> very effectively replicates in thymocytes cocultured with <coref ref="C3" type="IDENT" id="C9">TEC</coref> whereas <coref ref="C8" min="provirus" type="IDENT" id="C10">this provirus</coref>, with kappaB sites deleted, fails to replicate.</sentence>
+<sentence id="S5">We provide <coref id="C11">evidence</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> several NF-kappaB complexes are constitutively found in the nuclei of <coref ref="C6" type="IDENT" id="C13">thymocytes</coref> either freshly isolated from the thymus or maintained in coculture with autologous or heterologous TEC.</sentence>
+<sentence id="S6">The prevalent complex is the heterodimer p50-p65.</sentence>
+<sentence id="S7"><coref min="activity" id="C14">NF-kappaB activity</coref> is tightly correlated with the transcriptional activity of <coref min="repeat" id="C15">a long terminal repeat (LTR) of HIV-1 transfected in <coref ref="C13" type="IDENT" id="C16">thymocytes</coref></coref>.</sentence>
+<sentence id="S8">The cotransfection of <coref ref="C15" min="ltr" type="IDENT" id="C17">this LTR</coref> with a mutated IkappaBalpha molecule formally demonstrates that LTR transactivation is regulated by members of the Rel/NF-kappaB family in <coref ref="C16" type="IDENT" id="C18">thymocytes</coref>.</sentence>
+<sentence id="S9">We also showed that <coref min="factor" id="C19">tumor necrosis factor (TNF)</coref> and to a lesser extent <coref id="C20">interleukin-1 (IL-1)</coref>, secreted within the coculture, induce <coref ref="C14" min="activity" type="IDENT" id="C21">NF-kappaB activity</coref> and a correlative LTR transactivation.</sentence>
+<sentence id="S10">However <coref id="C22">IL-7</coref>, <coref ref="C22" min="factor" type="APPOS" id="C23">a crucial factor for <coref id="C24">thymopoiesis</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> is secreted mainly by <coref ref="C9" type="IDENT" id="C26">TEC</coref></coref>, is a necessary cofactor for <coref ref="C2" min="activation" type="IDENT" id="C27">NF-kappaB activation</coref> elicited by <coref ref="C19" type="IDENT" id="C28">TNF</coref> or <coref ref="C20" type="IDENT" id="C29">IL-1</coref>.</sentence>
+<sentence id="S11">Together, these data indicate that <coref ref="C27" min="activation" type="IDENT" id="C30">NF-kappaB activation</coref>, required for <coref ref="C4" min="level" type="IDENT" id="C31">a high level of <coref ref="C7" min="replication" type="IDENT" id="C32">HIV replication in <coref ref="C18" type="IDENT" id="C33">thymocytes</coref></coref></coref>, is regulated in a specific manner in <coref min="microenvironment" id="C34">the thymic microenvironment</coref> <coref ref="C34" type="RELAT" id="C35">which</coref> provides <coref min="cytokines" id="C36">the necessary cytokines</coref>: <coref ref="C36" type="APPOS" id="C37"><coref ref="C28" type="IDENT" id="C38">TNF</coref>, <coref ref="C29" type="IDENT" id="C39">IL-1</coref>, and <coref ref="C22" type="IDENT" id="C40">IL-7</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

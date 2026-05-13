@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10435586">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10435586</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Block of granulocytic differentiation of 32Dcl3 cells by <coref id="C4">AML1/ETO(MTG8)</coref> but not by highly expressed Bcl-2.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gene" id="C1">The chimeric gene</coref>, <coref ref="C1" type="APPOS" id="C2">AML1/ETO (MTG8)</coref>, generated in t(8;21) acute myeloid leukemia enhances <coref min="expression" id="C13">the expression of <coref id="C3">Bcl-2</coref></coref>.</sentence>
+<sentence id="S3">To evaluate whether this enhancement is the primary role of <coref ref="C4" type="IDENT" id="C5">AML1/ETO</coref> in leukemogenesis, effects of over-expression of <coref ref="C3" type="IDENT" id="C6">Bcl-2</coref> in <coref min="cell line" id="C7">the murine myeloid precursor cell line</coref>, <coref ref="C7" type="APPOS" id="C8">32Dcl3</coref>, were examined.</sentence>
+<sentence id="S4">When 32Dcl3 cells expressing exogenous Bcl-2 were induced to differentiate, the onset of morphological differentiation was delayed.</sentence>
+<sentence id="S5">However, even the cells expressing very high levels of exogenous Bcl-2 eventually underwent differentiation without a significant decrease in the synthesis of <coref ref="C6" type="IDENT" id="C9">Bcl-2</coref>.</sentence>
+<sentence id="S6">On the contrary, 32Dcl3 cells stably expressing AML1/ETO were completely resistant to differentiation and continued to grow in the presence of G-CSF.</sentence>
+<sentence id="S7">These results are consistent with <coref id="C11">the interpretation</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> stimulation of <coref ref="C13" min="expression" type="IDENT" id="C14">Bcl-2 expression</coref> is not the primary target of <coref ref="C5" type="IDENT" id="C15">AML1/ETO</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

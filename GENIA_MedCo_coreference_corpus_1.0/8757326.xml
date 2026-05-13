@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8757326">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8757326</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription" id="C15">Defective transcription of the IL-2 gene</coref> is associated with impaired expression of <coref id="C7">c-Fos</coref>, <coref id="C9">FosB</coref>, and <coref id="C11">JunB</coref> in anergic T helper 1 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Anergic CD4+ Th cells do not produce IL-2 when challenged with Ag-pulsed accessory cells because of a transcriptional defect.</sentence>
+<sentence id="S3">In this work, we report that <coref min="t cells" id="C1">these anergic T cells</coref> are defective in <coref ref="C1" type="PRON" id="C2">their</coref> ability to up-regulate protein binding and transactivation at <coref min="elements" id="C3">two critical IL-2 DNA enhancer elements</coref>: <coref ref="C3" type="APPOS" id="C4">NF-AT (nuclear factor of activated T cells;</coref> <coref id="C5">a sequence</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> binds a heterotrimeric NFATp, Fos, and Jun protein complex) and Activator Protein-1 (AP-1) (that binds Fos and Jun heterodimers).</sentence>
+<sentence id="S4">Western blot analysis of nuclear extracts showed that the impaired DNA-protein interactions in <coref min="t cells" id="C13">anergic T cells</coref> were associated with poor expression of the inducible AP-1 family members <coref ref="C7" type="IDENT" id="C8">c-Fos</coref>, <coref ref="C9" type="IDENT" id="C10">FosB</coref>, and <coref ref="C11" type="IDENT" id="C12">JunB</coref>.</sentence>
+<sentence id="S5">However, the reduced expression of these proteins was not the result of a global TCR/CD3-signaling defect because CD3 cross-linking induced an equivalent increase in intracellular-free calcium ions, as well as NFATp dephosphorylation, translocation to the nucleus, and DNA binding in both normal and <coref ref="C13" min="t cells" type="IDENT" id="C14">anergic T cells</coref>.</sentence>
+<sentence id="S6">Thus, <coref ref="C15" min="transcription" type="IDENT" id="C16">defective IL-2 gene transcription</coref> appears to be due, at least in part, to a selective block in the expression of the AP-1 Fos and Jun family members in <coref ref="C14" min="t cells" type="IDENT" id="C17">anergic T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

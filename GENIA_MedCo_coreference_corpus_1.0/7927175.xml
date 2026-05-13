@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7927175">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7927175</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[<coref id="C1">An overexpression of <coref id="C2">retinoic acid receptor alpha</coref></coref> blocks <coref id="C3">myeloid cell differentiation</coref> at <coref id="C4">the promyelocyte stage</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">Retinoic acid (RA)</coref>, <coref ref="C5" type="APPOS" id="C6">a vitamin A derivative</coref>, exerts a wide range of biological effects related to cell proliferation and differentiation.</sentence>
+<sentence id="S3">The pleiotropic effects of <coref ref="C5" type="IDENT" id="C7">RA</coref> are thought to be mediated through specific <coref id="C8">nuclear RA receptors (RARs)</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C9">RARs</coref> are members of the steroid/thyroid hormone receptor superfamily and exhibit <coref id="C10">a molecular structure</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> possess discrete DNA-binding and RA (ligand)-binding domains.</sentence>
+<sentence id="S5">In hematopoietic system, <coref id="C12">RA and RARs</coref>, predominantly <coref ref="C2" type="IDENT" id="C13">RAR alpha</coref> may play key roles for the proliferation and differentiation of hematopoietic progenitors.</sentence>
+<sentence id="S6">However, it is currently unknown how <coref ref="C12" type="IDENT" id="C14">RA and RARs</coref> are involved in regulating normal hematopoietic differentiation.</sentence>
+<sentence id="S7">To make clear the roles of <coref ref="C7" type="IDENT" id="C15">RA</coref> and <coref ref="C13" type="IDENT" id="C16">RAR alpha</coref> in the normal hematopoiesis, I have introduced the construct of <coref id="C17">human RAR alpha (hRAR alpha)</coref> into <coref id="C18">murine bone marrow cells with retroviral vector</coref>, and <coref id="C19">selected infected cells</coref> with drug resistant marker (Neo(r)) cultured on the stroma cell line (PA6-neo), and analyzed the behavior of <coref ref="C19" min="cells" type="IDENT" id="C20">infected cells</coref>.</sentence>
+<sentence id="S8">All of procedure were done in vitro.</sentence>
+<sentence id="S9"><coref ref="C18" min="cells" type="IDENT" id="C21">Most cells</coref> infected with <coref ref="C17" type="IDENT" id="C22">hRAR alpha</coref> exhibited promyelocytic morphology and were thought to be blocked at <coref ref="C4" min="stage" type="IDENT" id="C23">the promyelocytic stage</coref> in <coref ref="C21" type="PRON" id="C24">their</coref> myeloid differentiation.</sentence>
+<sentence id="S10">Furthermore, <coref ref="C21" min="cells" type="IDENT" id="C25">these immature cells</coref> differentiated terminally into mature granulocytes by adding with RA (10(-6) M).</sentence>
+<sentence id="S11"><coref ref="C25" min="cells" type="IDENT" id="C26">RAR alpha infected cells</coref> were also able to differentiate into mature macrophages in the both of long term culture and IL3 colony.</sentence>
+<sentence id="S12">These observations suggest that <coref ref="C1" min="overexpression" type="IDENT" id="C27">an overexpression of <coref ref="C16" type="IDENT" id="C28">RAR alpha alone</coref></coref> is effective to suppress <coref ref="C3" min="differentiation" type="IDENT" id="C29">myeloid cell differentiation</coref> and <coref ref="C28" type="IDENT" id="C30">RAR alpha</coref> plays a crucial role in the terminal differentiation of myeloid precursors.</sentence>
+<sentence id="S13">The system described here may serve as a model for studying the the essential genes for differentiation of normal bone marrow cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1332912">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1332912</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref id="C2">Reticuloendotheliosis virus</coref> <coref id="C3">long terminal repeat</coref></coref> elements are efficient promoters in <coref min="cells" id="C4">cells of various species and tissue origin</coref>, including <coref id="C5">human lymphoid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Promiscuous transcriptional activity of <coref ref="C1" type="IDENT" id="C6">the <coref ref="C2" type="IDENT" id="C7">reticuloendotheliosis virus (REV)</coref> <coref ref="C3" type="IDENT" id="C8">long terminal repeat (LTR)</coref></coref> was detected in transient expression assays using LTR-chloramphenicol acetyltransferase-encoding gene chimeras, and <coref ref="C4" min="cells" type="IDENT" id="C9">cells of diverse species and tissue type</coref>; levels of expression from <coref ref="C6" type="OTHER" id="C10">two different REV LTRs</coref> correlate with reports of pathogenicity of the respective viruses in vivo.</sentence>
+<sentence id="S3"><coref ref="C7" type="IDENT" id="C11">REVs</coref> do not encode a transactivator targeted to <coref ref="C8" min="LTR" type="OTHER" id="C12">the viral LTR</coref>, and cells infected with <coref id="C13">Marek's disease virus</coref>, <coref ref="C13" min="herpesvirus" type="APPOS" id="C14">a herpesvirus with an overlapping host range</coref>, do not express <coref id="C15">factors</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> preferentially enhance expression from <coref ref="C11" type="IDENT" id="C17">REV</coref> or avian sarcoma/leukemia virus LTRs.</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C18">REV LTRs</coref> work efficiently in <coref ref="C5" type="IDENT" id="C19">human lymphoid cells</coref>, and are viable alternatives to promoters commonly used for expression of cloned genes.</sentence>
+<sentence id="S5"><coref ref="C18" type="PRON" id="C20">They</coref> may also prove useful in the identification of new, ubiquitous cellular transcription factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

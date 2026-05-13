@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9838061">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9838061</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="anaphylatoxins" id="C1">Anaphylatoxins C5a and C3a</coref> induce nuclear factor kappaB activation in <coref min="monocytes" id="C2">human peripheral blood monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="anaphylatoxins" type="IDENT" id="C3">The anaphylatoxins C5a and C3a</coref> are involved in the regulation of cytokine production.</sentence>
+<sentence id="S3">In this study the capability of <coref ref="C3" type="IDENT" id="C4"><coref id="C5">C5a</coref> and C3a</coref> to induce transcription factor activation was examined.</sentence>
+<sentence id="S4">C5a and C3a stimulation of <coref ref="C2" min="monocytes" type="IDENT" id="C6">human peripheral blood monocytes</coref> resulted in nuclear expression of a DNA binding activity with specificity to <coref min="sequence" id="C7">the kappaB sequence</coref>.</sentence>
+<sentence id="S5"><coref min="proteins" id="C8">The p50 and p65 proteins</coref>, <coref ref="C8" min="constituents" type="APPOS" id="C9">constituents of the prototypic nuclear factor kappaB</coref>, were identified as components of the DNA-protein complexes by anti-peptide antibodies in gel supershift assays.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C10">C5a</coref> induced kappaB binding activity was detected 15 min after agonist stimulation, peaked at 30-40 min, and remained detectable at 2 h.</sentence>
+<sentence id="S7">Binding to <coref ref="C7" min="sequence" type="IDENT" id="C11">kappaB sequence</coref> was accompanied by an initial decrease and subsequent increase in the cytoplasmic IkappaBalpha levels, as detected by Western blotting using an anti-IkappaBalpha antibody.</sentence>
+<sentence id="S8">Pertussis toxin treatment markedly decreased kappaB binding activities induced by <coref ref="C4" type="IDENT" id="C12">both C5a and C3a</coref>, whereas cholera toxin displayed no inhibitory effect.</sentence>
+<sentence id="S9">Neither of <coref ref="C12" min="toxins" type="IDENT" id="C13">the two toxins</coref> affected kappaB binding activity induced by TNFalpha in the same cells.</sentence>
+<sentence id="S10">These results imply a potential role of <coref ref="C13" min="anaphylatoxins" type="IDENT" id="C14">the anaphylatoxins C5a and C3a</coref> in regulating leukocytes gene expression through G protein-coupled transcription factor activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7883965">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7883965</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Missense mutation in exon 7 of <coref min="gene" id="C1">the common gamma chain gene</coref> causes a moderate form of X-linked combined immunodeficiency.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Clinical and immunologic features of <coref min="disease" id="C2">a recently recognized X-linked combined immunodeficiency disease (XCID)</coref> suggested that <coref ref="C2" type="IDENT" id="C3">XCID</coref> and <coref id="C4">X-linked severe combined immunodeficiency (XSCID)</coref> might arise from different genetic defects.</sentence>
+<sentence id="S3">The recent discovery of mutations in <coref ref="C1" min="gene" type="IDENT" id="C5">the common gamma chain (gamma c) gene</coref>, <coref ref="C5" min="constituent" type="APPOS" id="C6">a constituent of several cytokine receptors</coref>, in <coref ref="C4" type="IDENT" id="C7">XSCID</coref> provided an opportunity to test directly whether a previously unrecognized mutation in <coref ref="C5" min="gene" type="IDENT" id="C8">this same gene</coref> was responsible for <coref ref="C3" type="IDENT" id="C9">XCID</coref>.</sentence>
+<sentence id="S4">The status of <coref min="inactivation" id="C10">X chromosome inactivation</coref> in blood leukocytes from <coref min="carriers" id="C11">obligate carriers of <coref ref="C9" type="IDENT" id="C12">XCID</coref></coref> was determined from the polymorphic, short tandem repeats (CAG), in <coref min="gene" id="C13">the androgen receptor gene</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> also contains a methylation-sensitive HpaII site.</sentence>
+<sentence id="S5">As in <coref ref="C7" type="IDENT" id="C15">XSCID</coref>, <coref ref="C10" min="inactivation" type="IDENT" id="C16">X-chromosome inactivation</coref> in <coref ref="C11" min="carriers" type="IDENT" id="C17">obligate carriers of XCID</coref> was nonrandom in T and B lymphocytes.</sentence>
+<sentence id="S6">In addition, <coref ref="C16" min="inactivation" type="IDENT" id="C18">X chromosome inactivation</coref> in PMNs was variable.</sentence>
+<sentence id="S7">Findings from this analysis prompted sequencing of the gamma c gene in this pedigree.</sentence>
+<sentence id="S8">A missense mutation in the region coding for the cytoplasmic portion of <coref ref="C5" min="gene" type="IDENT" id="C19">the gamma c gene</coref> was found in three affected males but not in a normal brother.</sentence>
+<sentence id="S9">Therefore, this point mutation in <coref ref="C19" min="gene" type="IDENT" id="C20">the gamma c gene</coref> leads to a less severe degree of <coref min="deficiency" id="C21">deficiency in cellular and humoral immunity</coref> than <coref ref="C21" type="PRON" id="C22">that</coref> seen in <coref ref="C15" type="IDENT" id="C23">XSCID</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

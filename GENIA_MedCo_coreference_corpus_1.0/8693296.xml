@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8693296">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8693296</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signals leading to the activation of <coref min="factor" id="C1">NF-kappa B transcription factor</coref> are stronger in neonatal than <coref min="t lymphocytes" id="C9">adult T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The molecular background of the defects in the immune reactivity of human neonates has not been fully elucidated.</sentence>
+<sentence id="S3">As <coref ref="C1" min="factor" type="IDENT" id="C2">the NF-kappa B transcription factor</coref> has a central role in the control of transcription of several genes involved in immune and inflammatory responses, the authors have analysed the activation of <coref ref="C2" type="IDENT" id="C3">NF-kappa B</coref> in human umbilical cord T lymphocytes.</sentence>
+<sentence id="S4">The activity was tested by quantitating the nuclear proteins binding to an oligonucleotide containing the consensus kappa B binding sequence (electrophoretic mobility shift assay).</sentence>
+<sentence id="S5">The data obtained demonstrate that phorbol dibutyrate/calcium ionophore A23187 (PDBu/iono) combination induced <coref min="translocation" id="C5">a clearly higher nuclear translocation of <coref ref="C3" type="IDENT" id="C4">NF-kappa B</coref> in neonatal than <coref ref="C9" min="t cells" type="IDENT" id="C10">adult T cells</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C5" min="activity" type="IDENT" id="C6">This higher NF-kappa B activity</coref> was restricted to the CD4+ T-cell subset.</sentence>
+<sentence id="S7">Analysis of the nuclear extracts with antibodies directed against the major components of <coref ref="C4" type="IDENT" id="C7">NF-kappa B</coref> the p50 and RelA (p65) proteins, indicated that the composition of <coref ref="C7" type="IDENT" id="C8">NF-kappa B</coref> was similar in neonatal and <coref ref="C10" min="cells" type="IDENT" id="C11">adult cells</coref>.</sentence>
+<sentence id="S8">These results suggest that neonatal T cells are exposed to oxidative stress-inducing signals during delivery and/or are inherently more sensitive to NF-kappa B activating signals than <coref ref="C10" min="t cells" type="IDENT" id="C12">adult T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

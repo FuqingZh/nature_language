@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8759733">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8759733</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of T lymphocyte activation by cAMP is associated with down-regulation of <coref min="pathways" id="C1">two parallel mitogen-activated protein kinase pathways</coref>, <coref ref="C1" min="kinase" type="APPOS" id="C2">the extracellular signal-related kinase and c-Jun N-terminal kinase</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The induction of T cell proliferation requires signals from <coref id="C3">the TCR</coref> and <coref min="molecule" id="C4">a co-receptor molecule</coref>, such as CD28, <coref ref="C4" type="RELAT" id="C5">that</coref> activate <coref min="pathways" id="C6">parallel and partially cross-reactive signaling pathways</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" min="pathways" type="IDENT" id="C7">These pathways</coref> are disrupted by <coref id="C8">agonists</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> utilize <coref min="cyclase" id="C10">adenylate cyclase</coref> and <coref min="kinase" id="C11">cAMP-dependent protein kinase A (PKA)</coref>.</sentence>
+<sentence id="S4">We found that <coref min="activator" id="C12">the adenylate cyclase activator</coref>, <coref ref="C12" type="APPOS" id="C13">forskolin</coref>, inhibits anti-CD3-induced shift in Lck electrophoretic mobility, suggesting <coref min="intervention" id="C14">an intervention at the TCR-coupled phosphoinositide turnover</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> precedes the activation of PKC.</sentence>
+<sentence id="S5"><coref min="shift" id="C16">The shift of Lck following direct PKC activation by <coref id="C17">12-O-tetradecanoyl phorbol 13-acetate</coref></coref>, <coref ref="C16" type="RELAT" id="C18">which</coref> bypasses early receptor-triggered biochemical events, is insensitive to <coref id="C19">forskolin</coref>.</sentence>
+<sentence id="S6">Nevertheless, <coref ref="C19" type="IDENT" id="C20">forskolin</coref> also inhibits PKC downstream events, such as <coref min="expression" id="C21">c-jun expression</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> is critical for the activation process of <coref min="cells" id="C23">T cells</coref>.</sentence>
+<sentence id="S7">To further analyze potential cross points between positively and negatively regulating signaling pathways in <coref ref="C23" min="cells" type="IDENT" id="C24">T cells</coref>, we tested the effects of activators of <coref ref="C10" min="cyclase" type="IDENT" id="C25">the adenylate cyclase</coref> or <coref ref="C11" type="IDENT" id="C26">PKA</coref> on <coref ref="C1" min="pathways" type="IDENT" id="C27">two parallel mitogen-activated protein kinase signaling pathways</coref> mediated by <coref ref="C2" type="IDENT" id="C28">extracellular signal-regulated kinase (ERK) and c-Jun N-terminal kinase</coref>.</sentence>
+<sentence id="S8">Using <coref min="inhibitor" id="C29">a PKC-specific inhibitor</coref>, <coref ref="C29" type="APPOS" id="C30">GF109203X</coref>, or PKC-depleted T cells, we found that a large part of the anti-CD3-induced ERK activation is PKC dependent.</sentence>
+<sentence id="S9">Both PKC- dependent and -independent activation of ERK were sensitive to inhibition by <coref ref="C20" type="IDENT" id="C31">forskolin</coref> or <coref min="analogue" id="C32">a cell-permeable cAMP analogue</coref>, <coref ref="C32" type="APPOS" id="C33">dbcAMP</coref>.</sentence>
+<sentence id="S10">Furthermore, <coref min="effect" id="C34">the effect of <coref ref="C17" type="IDENT" id="C35">12-O-tetradecanoyl phorbol 13-acetate</coref> and ionomycin</coref>, <coref ref="C34" type="RELAT" id="C36">which</coref> synergized to fully activate c-Jun N-terminal kinase, was also sensitive to inhibition by <coref ref="C31" type="IDENT" id="C37">forskolin</coref>.</sentence>
+<sentence id="S11">Our results suggest that <coref ref="C26" type="IDENT" id="C38">PKA</coref> inhibits T cell activation by interfering with multiple events along <coref ref="C27" min="pathways" type="IDENT" id="C39">the two signaling pathways operating downstream of <coref ref="C3" type="IDENT" id="C40">the TCR</coref> and the CD28 co-receptor molecules</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

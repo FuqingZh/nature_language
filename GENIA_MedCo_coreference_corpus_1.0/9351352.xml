@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9351352">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9351352</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Dysregulation of monocytic nuclear factor-kappa B by <coref min="lipoprotein" id="C1">oxidized low-density lipoprotein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Nuclear factor-kappa B (NF-kappa B)/Rel transcription factors</coref> may be involved in atherosclerosis, as is suggested by the presence of activated NF-kappa B in human atherosclerotic lesions.</sentence>
+<sentence id="S3">The aim of the present study was to investigate the effects of <coref ref="C1" min="ldl" type="IDENT" id="C3">oxidized LDL (oxLDL)</coref> on the NF-kappa B system in <coref id="C4">human THP-1 monocytic cells as well as adherent monocytes</coref>.</sentence>
+<sentence id="S4">Our results demonstrate that short-term incubation of <coref ref="C4" min="cells" type="IDENT" id="C5">these cells</coref> with <coref ref="C3" type="IDENT" id="C6">oxLDL</coref> activated p50/p65 containing NF-kappa B dimers and induced the expression of the target gene IL-8.</sentence>
+<sentence id="S5"><coref min="activation" id="C7">This activation of NF-kappa B</coref> was inhibited by the antioxidant and H2O2 scavenger pyrrolidine dithiocarbamate and the proteasome inhibitor PSI.</sentence>
+<sentence id="S6"><coref ref="C7" min="activation" type="IDENT" id="C8">The oxLDL-induced NF-kappa B activation</coref> was accompanied by an initial depletion of <coref id="C9">I kappa B-alpha</coref> followed by a slight transient increase in the level of <coref ref="C9" type="IDENT" id="C10">this inhibitor protein</coref>.</sentence>
+<sentence id="S7">In contrast, long-term treatment with <coref ref="C6" type="IDENT" id="C11">oxLDL</coref> prevented the lipopolysaccharide-induced depletion of <coref ref="C10" type="IDENT" id="C12">I kappa B-alpha</coref>, accompanied by an inhibition of both NF-kappa B activation and the expression of tumor necrosis factor-alpha and interleukin-1 beta genes.</sentence>
+<sentence id="S8">These observations provide <coref min="evidence" id="C13">additional evidence</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> <coref ref="C11" type="IDENT" id="C15">oxLDL</coref> is a potent modulator of gene expression and suggest that (dys)regulation of <coref ref="C2" type="IDENT" id="C16">NF-kappa B/Rel</coref> is likely to play an important role in atherogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

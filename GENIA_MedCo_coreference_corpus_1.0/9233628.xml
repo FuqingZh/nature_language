@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9233628">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9233628</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of Rel, Fos, and Jun proteins in binding activity to the IL-2 promoter CD28 response element/AP-1 sequence in <coref min="cells" id="C1">human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">CD28</coref> is an important costimulatory molecule in the activation of <coref ref="C1" min="cells" type="IDENT" id="C3">human T cells</coref>.</sentence>
+<sentence id="S3">Costimulation of <coref ref="C3" type="IDENT" id="C4">T cells</coref> through both the Ag receptor and <coref ref="C2" type="IDENT" id="C5">CD28</coref> leads to <coref min="production" id="C6">high level IL-2 production</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is vital to the development of an immune response in vivo.</sentence>
+<sentence id="S4">Previous reports have suggested the CD28 stimulation contributes to the activation of <coref min="promoter" id="C8">the IL-2 promoter</coref> by up-regulating the activity of several transcription factors, including AP-1 and <coref id="C9">nuclear factor-kappaB (NF-kappaB)/Rel family members</coref> as well as an uncharacterized transcription factor called <coref min="complex" id="C10">CD28 response complex</coref>.</sentence>
+<sentence id="S5">While several lines of investigation have suggested that <coref ref="C9" type="IDENT" id="C11">NF-kappaB/Rel family members</coref> make up <coref ref="C10" min="transcription factor" type="IDENT" id="C12">the CD28 response complex transcription factor</coref>, other work has not supported this conclusion.</sentence>
+<sentence id="S6">Recent studies suggest that <coref min="element" id="C13">the CD28 response element (CD28RE)</coref> does not function independently but works instead in conjunction with <coref min="site" id="C14">the adjacent promoter proximal AP-1-binding site</coref> and this hypothesis is confirmed here.</sentence>
+<sentence id="S7">Also in the current study, binding activity to <coref min="sequence" id="C15">the CD28RE/AP-1 sequence of <coref ref="C8" min="promoter" type="IDENT" id="C16">the IL-2 promoter</coref></coref> is evaluated.</sentence>
+<sentence id="S8">Although <coref min="complexes" id="C17">four specific complexes</coref> can be detected binding to <coref ref="C15" min="sequence" type="IDENT" id="C18">this sequence</coref>, only one of <coref ref="C17" min="complexes" type="IDENT" id="C19">these complexes</coref> is specific for both <coref ref="C13" type="IDENT" id="C20">the CD28RE</coref> and <coref ref="C14" min="site" type="IDENT" id="C21">the adjacent AP-1 site</coref>.</sentence>
+<sentence id="S9">Of <coref ref="C11" type="IDENT" id="C22">the NF-kappaB/Rel family members</coref> tested, <coref min="complex" id="C23">this CD28RE/AP-1-specific complex</coref> contains predominantly c-Rel, despite <coref id="C24">the fact</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> both p50 and RelA can efficiently bind to <coref ref="C20" type="IDENT" id="C26">the CD28RE</coref>.</sentence>
+<sentence id="S10">c-Fos and c-Jun are also found in <coref ref="C23" min="complex" type="IDENT" id="C27">this CD28RE/AP-1-specific complex</coref>.</sentence>
+<sentence id="S11">These data indicate that functional complexes encompassing both <coref ref="C26" type="IDENT" id="C28">the CD28RE</coref> and the AP-1-binding sites influence IL-2 promoter activity in CD28-costimulated T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7565683">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7565683</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="sequences" id="C1">N- and C-terminal sequences</coref> control <coref min="degradation" id="C2">degradation of <coref id="C3">MAD3/I kappa B alpha</coref></coref> in response to <coref min="inducers" id="C4">inducers of NF-kappa B activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="degradation" type="IDENT" id="C5">The proteolytic degradation of <coref ref="C3" type="IDENT" id="C6">the inhibitory protein MAD3/I kappa B alpha</coref></coref> in response to extracellular stimulation is a prerequisite step in the activation of the transcription factor NF-kappa B.</sentence>
+<sentence id="S3">Analysis of the expression of <coref min="protein" id="C7">human I kappa B alpha protein</coref> in stable transfectants of <coref min="cells" id="C8">mouse 70Z/3 cells</coref> shows that, as for the endogenous murine protein, exogenous I kappa B alpha is degraded in response to <coref ref="C4" min="inducers" type="IDENT" id="C9">inducers of NF-kappa B activity</coref>, such as phorbol myristate acetate or lipopolysaccharide.</sentence>
+<sentence id="S4">In addition, pretreatment of <coref ref="C8" type="IDENT" id="C10">the cells</coref> with the proteasome inhibitor N-Ac-Leu-Leu-norleucinal inhibits <coref ref="C5" min="degradation" type="IDENT" id="C11">this ligand-induced degradation</coref> and, in agreement with previous studies, stabilizes a hyperphosphorylated form of <coref ref="C7" min="protein" type="IDENT" id="C12">the human I kappa B alpha protein</coref>.</sentence>
+<sentence id="S5">By expressing mutant forms of <coref ref="C12" min="protein" type="IDENT" id="C13">the human protein</coref> in <coref ref="C8" min="cell line" type="IDENT" id="C14">this cell line</coref>, we have been able to delineate <coref ref="C1" min="sequences" type="IDENT" id="C15">the sequences responsible for both the ligand-induced phosphorylation and the degradation of <coref ref="C12" type="IDENT" id="C16">I kappa B alpha</coref></coref>.</sentence>
+<sentence id="S6">Our results show that deletion of the C terminus of the I kappa B alpha molecule up to amino acid 279 abolishes constitutive but not ligand-inducible phosphorylation and inhibits <coref ref="C11" min="degradation" type="IDENT" id="C17">ligand-inducible degradation</coref>.</sentence>
+<sentence id="S7">Further analysis reveals that <coref min="phosphorylation" id="C18">the inducible phosphorylation of <coref ref="C16" type="IDENT" id="C19">I kappa B alpha</coref></coref> maps to <coref min="serines" id="C20">two serines in the N terminus of <coref ref="C19" type="IDENT" id="C21">the protein</coref> (residues 32 and 36)</coref> and that the mutation of either residue is sufficient to abolish <coref ref="C17" min="degradation" type="IDENT" id="C22">ligand-induced degradation</coref>, whereas <coref ref="C20" min="residue" type="IDENT" id="C23">both residues</coref> must be mutated to abolish <coref ref="C18" min="phosphorylation" type="IDENT" id="C24">inducible phosphorylation of <coref ref="C21" type="IDENT" id="C25">the protein</coref></coref>.</sentence>
+<sentence id="S8">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

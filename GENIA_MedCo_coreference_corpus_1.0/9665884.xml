@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9665884">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9665884</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Uncoupling of <coref min="kinases" id="C1">nonreceptor tyrosine kinases</coref> from <coref id="C2">PLC-gamma1</coref> in an SLP-76-deficient T cell.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of <coref ref="C1" type="IDENT" id="C3">nonreceptor protein tyrosine kinases (PTKs)</coref> is essential for T cell receptor (TCR) responsiveness; however, the function of <coref min="substrates" id="C4">individual PTK substrates</coref> is often uncertain.</sentence>
+<sentence id="S3"><coref min="cell line" id="C5">A mutant T cell line</coref> was isolated <coref ref="C5" type="RELAT" id="C6">that</coref> lacked expression of <coref id="C7">SLP-76</coref> (SH2 domain-containing leukocyte protein of 76 kilodaltons), a hematopoietically expressed adaptor protein and <coref ref="C4" min="substrate" type="IDENT" id="C8">PTK substrate</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C9">SLP-76</coref> was not required for TCR-induced tyrosine phosphorylation of most proteins, but was required for optimal tyrosine phosphorylation and activation of <coref ref="C2" type="IDENT" id="C10">phospholipase C-gamma1 (PLC-gamma1)</coref>, as well as Ras pathway activation.</sentence>
+<sentence id="S5">TCR-inducible gene expression was dependent on <coref ref="C9" type="IDENT" id="C11">SLP-76</coref>.</sentence>
+<sentence id="S6">Thus, coupling of TCR-regulated PTKs to downstream signaling pathways requires <coref ref="C11" type="IDENT" id="C12">SLP-76</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

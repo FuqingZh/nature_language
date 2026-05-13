@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7828599">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7828599</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">B-cell proliferation and induction of early G1-regulating proteins by <coref min="mutants" id="C1">Epstein-Barr virus mutants</coref> conditional for <coref id="C2">EBNA2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Infection of <coref min="lymphocytes" id="C3">primary B-lymphocytes</coref> by <coref min="virus" id="C4">Epstein-Barr virus (EBV)</coref> leads to growth transformation of <coref ref="C3" min="cells" type="IDENT" id="C5">these B-cells</coref> in vitro.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C6">EBV nuclear antigen 2 (EBNA2)</coref>, <coref ref="C6" type="IDENT" id="C7">one of the first genes expressed after EBV infection of B-cells</coref>, is a transcriptional activator of viral and cellular genes and is essential for the transforming potential of <coref ref="C4" min="virus" type="IDENT" id="C8">the virus</coref>.</sentence>
+<sentence id="S4">We generated <coref ref="C1" min="mutants" type="IDENT" id="C9">conditional EBV mutants</coref> by expressing <coref ref="C6" type="IDENT" id="C10">EBNA2</coref> as <coref min="protein" id="C11">chimeric fusion protein</coref> with the hormone binding domain of the estrogen receptor on the genetic background of <coref ref="C8" min="virus" type="IDENT" id="C12">the virus</coref>.</sentence>
+<sentence id="S5">Growth transformation of <coref ref="C3" min="cells" type="IDENT" id="C13">primary normal B-cells</coref> by mutant virus resulted in estrogen-dependent lymphoblastoid cell lines expressing <coref ref="C11" min="protein" type="IDENT" id="C14">the chimeric EBNA2 protein</coref>.</sentence>
+<sentence id="S6">In the absence of estrogen about half of <coref ref="C13" min="cells" type="IDENT" id="C15">the cells</coref> enter a quiescent non-proliferative state whereas the others die by apoptosis.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C16">EBNA2</coref> is thus required not only for initiation but also for maintenance of transformation.</sentence>
+<sentence id="S8">Growth arrest occurred at G1 and G2 stages of the cell cycle, indicating that functional EBNA2 is required at different restriction points of the cell cycle.</sentence>
+<sentence id="S9">Growth arrest is reversible for G1/G0 cells as indicated by the sequential accumulation and modification of <coref min="proteins" id="C17">cell cycle regulating proteins</coref>.</sentence>
+<sentence id="S10"><coref ref="C4" type="IDENT" id="C18">EBV</coref> induces <coref ref="C17" min="proteins" type="IDENT" id="C19">the same cell cycle regulating proteins</coref> as polyclonal stimuli in <coref ref="C3" min="cells" type="IDENT" id="C20">primary B-cells</coref>.</sentence>
+<sentence id="S11">These data suggest that <coref ref="C18" type="IDENT" id="C21">EBV</coref> is using a common pathway for B-cell activation bypassing the requirement for antigen, T-cell signals and growth factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

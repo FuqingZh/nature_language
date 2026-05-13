@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8175894">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8175894</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interferon alpha</coref> selectively affects expression of <coref id="C2">the human myeloid cell nuclear differentiation antigen</coref> in late stage cells in the monocytic but not the granulocytic lineage.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">The human myeloid cell nuclear differentiation antigen (MNDA)</coref> is expressed constitutively in cells of the myeloid lineage, appearing in myeloblast cells in some cases of acute myeloid leukemia and consistently being detected in promyelocyte stage cells as well as in all later stage cells including peripheral blood monocytes and granulocytes.</sentence>
+<sentence id="S3"><coref min="cell lines" id="C4">The human myeloid leukemia cell lines</coref>, <coref ref="C4" type="APPOS" id="C5">HL-60, U937, and THP-1</coref>, express similar levels of immunochemically detectable MNDA.</sentence>
+<sentence id="S4">Although, <coref min="level" id="C6">the level of <coref min="mnda mrna" id="C7">MNDA mRNA in primary monocytes</coref></coref> is very low it was up-regulated at 6 h following the addition of <coref ref="C1" type="IDENT" id="C8">interferon alpha</coref>.</sentence>
+<sentence id="S5">The effect of <coref ref="C8" type="IDENT" id="C9">interferon alpha</coref> on <coref ref="C7" type="OTHER" id="C10">the MNDA mRNA</coref> is also observed in <coref ref="C5" min="cell lines" type="IDENT" id="C11">the cell lines HL-60, U937, and THP-1</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" min="level" type="OTHER" id="C12">The MNDA mRNA level in primary granulocytes</coref> was unaffected by addition of <coref ref="C8" type="IDENT" id="C13">interferon alpha</coref> and other agents including <coref id="C14">interferon gamma, endotoxin, poly (I).poly (C), and FMLP</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" min="level" type="OTHER" id="C15">The MNDA mRNA level in <coref min="cell lines" id="C16">the myeloid cell lines</coref></coref> was also unaffected by <coref ref="C14" min="agents" type="IDENT" id="C17">the latter four agents</coref>.</sentence>
+<sentence id="S8">Induction of differentiation in <coref ref="C16" min="cell lines" type="IDENT" id="C18">the myeloid cell lines</coref> with <coref id="C19">phorbol ester</coref> induces <coref id="C20">monocyte differentiation</coref> <coref ref="C20" type="RELAT" id="C21">which</coref> was accompanied by <coref min="decrease" id="C22">a decrease in MNDA mRNA level</coref>.</sentence>
+<sentence id="S9"><coref ref="C22" min="level" type="IDENT" id="C23">This reduced level of mRNA</coref> could then be elevated with subsequent interferon alpha treatment.</sentence>
+<sentence id="S10">The effects of <coref ref="C19" type="IDENT" id="C24">phorbol ester</coref> on <coref ref="C10" type="IDENT" id="C25">MNDA mRNA</coref> appeared to be associated with induced differentiation since inhibiting cell proliferation did not alter <coref ref="C15" type="OTHER" id="C26">the level of MNDA mRNA</coref> and cell cycle variation in MNDA mRNA levels were not observed.</sentence>
+<sentence id="S11">The ability of <coref ref="C13" type="IDENT" id="C27">interferon alpha</coref> to up-regulate MNDA mRNA in <coref ref="C24" type="IDENT" id="C28">phorbol ester</coref> treated myeloid cell lines is consistent with the observations made in primary monocytes.</sentence>
+<sentence id="S12">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1805423">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1805423</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Hormonal interactions and glucocorticoid receptors in patients with the nephrotic syndrome]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">As many as <coref id="C1">27 children aged 6 to 15 years with morphologically verified nephropathies</coref> were examined.</sentence>
+<sentence id="S3">Four variants of changes in the thyroid status, characteristic of <coref ref="C1" min="children" type="IDENT" id="C2">children with different variants of nephrotic syndrome</coref> were distinguished: 1) biochemical signs of primary hypothyroidism, 2) biochemical signs of secondary hypothyroidism, 3) low content of T3, 4) dysfunction of the hypophyseal and thyroid system.</sentence>
+<sentence id="S4">It is shown that <coref id="C3">the low level of steroid receptors, thyroid hormones</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C3" type="IDENT" id="C5">the low level of steroid receptors, thyroid hormones (T3 and T4)</coref> and cortisol is typical of children with the signs of renal dysplasia.</sentence>
+<sentence id="S5">It is assumed that superaddition under such conditions of immune glomerulopathy (glomerulonephritis and nephrotic syndrome) gives rise to the resistance to the treatment with glucocorticoids.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

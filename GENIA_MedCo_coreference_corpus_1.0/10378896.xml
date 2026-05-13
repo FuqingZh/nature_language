@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10378896">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10378896</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signal transduction pathways in normal human monocytes stimulated by cytokines and mediators: comparative study with normal human neutrophils or <coref min="cells" id="C1">transformed cells</coref> and the putative roles in functionality and cell biology.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref> and <coref id="C3">interleukin (IL) -3</coref> induced tyrosine phosphorylation of <coref min="protein" id="C4">92-kDa protein</coref> in normal human monocytes.</sentence>
+<sentence id="S3">We identified <coref ref="C4" min="protein" type="IDENT" id="C5">this 92-kDa protein</coref> as <coref id="C6">STAT5</coref>, but not as STATs1, 3, and 6 nor c-fes and vav protooncogene products, and demonstrated <coref ref="C5" type="PRON" id="C7">its</coref> translocation to the nucleus, enhancement of specific DNA binding capacity, and potentiation of trancriptional activity by <coref ref="C2" type="IDENT" id="C8">GM-CSF</coref>.</sentence>
+<sentence id="S4"><coref id="C9">N-formyl-methionyl-leucyl-phenylalanine (FMLP)</coref> and phorbol myristate acetate (PMA) induced tyrosine phosphorylation of <coref min="proteins" id="C10">42- and 44-kDa proteins</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> were identified as <coref min="kinase" id="C12">extracellular signal-regulated kinase (ERK)</coref>, in <coref min="monocytes" id="C13">human monocytes</coref>.</sentence>
+<sentence id="S5">In marked contrast to <coref id="C14">neutrophils</coref> and <coref min="cells" id="C15">MO7e cells</coref>, <coref ref="C8" type="IDENT" id="C16">GM-CSF</coref> did not induce tyrosine phosphorylation and activation of <coref ref="C12" type="IDENT" id="C17">ERK</coref> in <coref ref="C13" type="IDENT" id="C18">monocytes</coref>.</sentence>
+<sentence id="S6">Among upstream signaling molecules of <coref ref="C17" type="IDENT" id="C19">ERK</coref>, Shc was constitutively associated with Grb2 and was not tyrosine-phosphorylated by <coref id="C20"><coref ref="C16" type="IDENT" id="C21">GM-CSF</coref> and <coref ref="C9" type="IDENT" id="C22">FMLP</coref></coref>, and Sos1 and c-Raf-1 were not phosphorylated by <coref ref="C21" type="IDENT" id="C23">GM-CSF</coref>, <coref ref="C3" type="IDENT" id="C24">IL-3</coref>, TNF, and <coref ref="C22" type="IDENT" id="C25">FMLP</coref> in <coref ref="C18" type="IDENT" id="C26">monocytes</coref>, whereas all these signaling molecules were affected and/or utilized by <coref ref="C23" type="IDENT" id="C27">GM-CSF</coref> in <coref ref="C15" min="cells" type="IDENT" id="C28">MO7e cells</coref>.</sentence>
+<sentence id="S7">In contrast to <coref ref="C14" type="IDENT" id="C29">neutrophils</coref>, <coref id="C30">p38</coref> was constitutively phosphorylated and agonist-dependent phosphorylation and activation was not detected in <coref ref="C26" min="monocytes" type="IDENT" id="C31">human monocytes</coref>.</sentence>
+<sentence id="S8">Superoxide release stimulated by <coref ref="C25" type="IDENT" id="C32">FMLP</coref> was inhibited partially by <coref id="C33"><coref id="C34">PD98059</coref> or SB203580</coref>, <coref ref="C33" min="inhibitor" type="APPOS" id="C35">a specific inhibitor of ERK or p38 pathway</coref>, and was almost completely inhibited by the combination of <coref min="inhibitors" id="C36">both inhibitors</coref>, whereas PMA-induced superoxide release was resistant to <coref ref="C36" min="inhibitors" type="IDENT" id="C37">these two inhibitors</coref> in <coref ref="C31" type="IDENT" id="C38">monocytes</coref>.</sentence>
+<sentence id="S9"><coref ref="C34" type="IDENT" id="C39">PD98059</coref> inhibited GM-CSF-dependent proliferation of <coref ref="C28" min="cells" type="IDENT" id="C40">MO7e cells</coref>.</sentence>
+<sentence id="S10">Present results indicate trancriptional roles of <coref ref="C6" type="IDENT" id="C41">STAT5</coref> and functional roles of <coref ref="C19" type="IDENT" id="C42">ERK</coref> and/or <coref ref="C30" type="IDENT" id="C43">p38</coref> in normal human monocytes stimulated by <coref ref="C20" type="IDENT" id="C44">physiological receptor-mediated agonists GM-CSF and FMLP</coref>.</sentence>
+<sentence id="S11">Possible roles of <coref ref="C42" type="IDENT" id="C45">ERK</coref> in proliferation of <coref ref="C1" min="cells" type="IDENT" id="C46">transformed cells</coref> were also suggested.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

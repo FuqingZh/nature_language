@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9387623">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9387623</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[The value of the clinical test of <coref id="C11"><coref ref="C11" min="receptor" id="C9">glucocorticoid receptors</coref> of <coref min="leukocytes" id="C7">peripheral blood leukocytes</coref> in <coref min="patients" id="C3">patients with <coref min="disease" id="C1">chronic pulmonary heart disease]</coref></coref></coref></sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to inquire into the functional state of adrenal cortex in <coref ref="C3" min="patients" type="OTHER" id="C4">patients with <coref ref="C1" min="disease" type="OTHER" id="C2">pulmonary heart disease</coref></coref>, the number of <coref ref="C9" type="IDENT" id="C10"><coref ref="C11" min="gcr" type="IDENT" id="C12">glucocorticoid receptors(GCR)</coref> of <coref ref="C7" min="leukocytes" type="IDENT" id="C8">peripheral blood leukocytes</coref> in <coref ref="C3" min="patients" type="IDENT" id="C6">patients with <coref ref="C1" min="disease" type="IDENT" id="C5">chronic pulmonary heart disease</coref></coref></coref> was determined with radioligand-binding assay and the corresponding plasma cortisol levels were assessed with radioimmune assays.</sentence>
+<sentence id="S3">The results showed that <coref min="number" id="C16">the number of <coref ref="C10" type="IDENT" id="C13">GCR</coref> in <coref ref="C6" type="IDENT" id="C14">the patients</coref></coref> was significantly reduced (P &lt; 0.01) and <coref ref="C16" type="PRON" id="C15">it</coref> was increased when <coref ref="C14" type="PRON" id="C17">their</coref> health state was improved.</sentence>
+<sentence id="S4">However, <coref ref="C16" type="IDENT" id="C18">it</coref> was still lower than <coref ref="C16" type="IDENT" id="C19">that</coref> in <coref min="subjects" id="C24">healthy subjects</coref> (P &lt; 0.01).</sentence>
+<sentence id="S5"><coref ref="C16" min="number" type="IDENT" id="C22">The number of <coref ref="C13" type="IDENT" id="C21">GCR</coref> in <coref ref="C14" type="IDENT" id="C20">the patients</coref></coref> was greatly increased when <coref ref="C20" type="IDENT" id="C23">these patients</coref> were treated with oxygen (P &lt; 0.01).</sentence>
+<sentence id="S6">No difference in plasma cortisol was found between <coref ref="C23" type="IDENT" id="C26">the patients</coref> and <coref ref="C24" min="subjects" type="IDENT" id="C25">the healthy subjects</coref> (P &gt; 0.05).</sentence>
+<sentence id="S7">These results indicate that the function of adrenal cortex may be improved by the compensation mechanism of <coref ref="C26" type="IDENT" id="C27">the patients</coref>, but <coref ref="C16" min="number" type="IDENT" id="C29">the lower GCR number</coref> was the result of lacking of oxygen in <coref ref="C27" type="IDENT" id="C28">the patients</coref>.</sentence>
+<sentence id="S8"><coref ref="C22" type="IDENT" id="C31">The number of <coref ref="C21" type="IDENT" id="C30">GCR</coref></coref> may be improved by inhalation of oxygen.</sentence>
+<sentence id="S9">Therefore oxygen therapy is helpful in raising the activity of <coref ref="C30" type="IDENT" id="C32">glucocorticoid receptors</coref> and controlling the development of <coref ref="C5" type="IDENT" id="C33">the disease</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9874515">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9874515</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="secretion" id="C1">X-rays-induced secretion of cellular factor(s)</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> enhance(s) HIV-1 promoter transcription in various non-irradiated transfected cell lines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Various cellular stress agents like ionizing radiation exposure could activate human immunodeficiency virus type 1 (HIV- 1) replication or reporter gene expression.</sentence>
+<sentence id="S3">In addition, extracellular factor(s) released by X-ray-treated human colonic carcinoma cell line (HT29) might activate <coref min="repeat" id="C3">the long terminal repeat (LTR) of HIV-1</coref> in non-irradiated HT29 cells.</sentence>
+<sentence id="S4">In the present report we show that in <coref min="cell lines" id="C4">various transiently or stably transfected cell lines</coref>, X-ray irradiation up-regulates HIV-1 LTR transcription through the kappaB regulatory elements.</sentence>
+<sentence id="S5"><coref id="C5">A factor(s)</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> is processed by and acts upon a variety of cell types, was detected by addition to non-irradiated cells of either X-ray-treated cells or a conditioned medium taken from irradiated cultures.</sentence>
+<sentence id="S6">The magnitude of responsiveness is cell type dependent.</sentence>
+<sentence id="S7">In addition, X-ray activation of <coref ref="C3" min="ltr" type="IDENT" id="C7">HIV-1 LTR</coref> in <coref ref="C4" min="cell lines" type="IDENT" id="C8">transiently or stably transfected cell lines</coref> is inhibited by <coref min="drug" id="C9">a potent antioxidant drug</coref>, <coref ref="C9" type="APPOS" id="C10">pyrrolidine dithiocarbamate</coref> and by <coref min="drug" id="C11">another drug</coref>, known for <coref ref="C11" type="PRON" id="C12">its</coref> role in the trapping of growth factors, <coref ref="C11" type="IDENT" id="C13">suramin</coref>.</sentence>
+<sentence id="S8">The importance of these observations in the pathophysiology of patients with AIDS-related cancers treated by radiotherapy remains to be established.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

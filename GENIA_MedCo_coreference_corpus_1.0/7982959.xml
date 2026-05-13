@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7982959">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7982959</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref id="C1">NFATp</coref> in cyclosporin A-sensitive tumor necrosis factor-alpha gene transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The tumor necrosis factor-alpha (TNF alpha) gene</coref> is <coref id="C3">an immediate early gene in activated T cells</coref>, in <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C2" type="PRON" id="C5">it</coref> is rapidly induced without a requirement for protein synthesis.</sentence>
+<sentence id="S3">Maximal induction of TNF alpha mRNA can be induced by treatment of <coref id="C6">T cells</coref> with calcium ionophores alone, via <coref id="C7">a calcineurin-dependent process</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> is blocked by cyclosporin A.</sentence>
+<sentence id="S4">We have previously identified <coref id="C9">a promoter element</coref>, <coref ref="C9" type="APPOS" id="C10">kappa 3</coref>, <coref ref="C9" type="RELAT" id="C11">that</coref> is required for calcium-stimulated, cyclosporin A-sensitive induction of <coref ref="C2" min="gene" type="IDENT" id="C12"><coref ref="C12" min="gene" type="IDENT" id="C13">the TNF alpha gene</coref> in activated T cells</coref>.</sentence>
+<sentence id="S5">Here, we demonstrate that the kappa 3 binding factor contains <coref ref="C1" type="IDENT" id="C14">NFATp</coref>, <coref ref="C14" type="APPOS" id="C15">a cyclosporin-sensitive DNA-binding protein required for interleukin-2 gene transcription</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C16">NFATp</coref> binds to <coref id="C17">two sites within <coref ref="C9" min="element" type="IDENT" id="C18">the kappa 3 element</coref></coref>, and occupancy of <coref ref="C17" min="sites" type="IDENT" id="C19">both sites</coref> is required for TNF alpha gene induction.</sentence>
+<sentence id="S7">Thus, although <coref ref="C18" min="element" type="IDENT" id="C20">the kappa 3 element</coref> has little sequence similarity to other NFATp-binding sites, <coref ref="C20" type="PRON" id="C21">it</coref> appears to function as a cyclosporin-sensitive promoter element in <coref ref="C6" min="cells" type="IDENT" id="C22">T cells</coref> by virtue of <coref ref="C20" type="PRON" id="C23">its</coref> ability to bind <coref ref="C16" type="IDENT" id="C24">NFATp</coref>.</sentence>
+<sentence id="S8">The involvement of <coref ref="C24" type="IDENT" id="C25">NFATp</coref> in transcriptional activation of both the interleukin-2 and TNF alpha genes suggests that <coref ref="C25" type="IDENT" id="C26">this factor</coref> plays an important role in the coordinate induction of multiple cytokine genes, starting at the earliest stages of T cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

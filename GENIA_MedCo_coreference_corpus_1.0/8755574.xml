@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8755574">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8755574</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transgenic expression of <coref id="C19">PML/RARalpha</coref> impairs <coref id="C5">myelopoiesis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The translocation found in acute promyelocytic leukemia rearranges the promyelocytic leukemia gene (PML) on chromosome 15 with the retinoic acid receptor alpha (RARalpha) on chromosome 17.</sentence>
+<sentence id="S3">This yields <coref ref="C19" min="transcript" type="IDENT" id="C2">a fusion transcript</coref>, <coref ref="C2" type="APPOS" id="C3">PML/RARalpha</coref>, <coref ref="C3" min="transcription factor" type="APPOS" id="C4">a transcription factor with reported dominant negative functions in the absence of hormone</coref>.</sentence>
+<sentence id="S4">Clinical remissions induced with all-trans retinoic acid (RA) treatment in acute promyelocytic leukemia are linked to <coref min="expression" id="C17">PML/RARalpha expression</coref> in leukemic cells.</sentence>
+<sentence id="S5">To evaluate the PML/RARalpha role in <coref ref="C5" type="IDENT" id="C6">myelopoiesis</coref>, <coref min="mice" id="C8">transgenic mice expressing <coref ref="C3" type="IDENT" id="C7">PML/RARalpha</coref></coref> were engineered.</sentence>
+<sentence id="S6">A full-length PML/RARalpha cDNA driven by the CD11b promoter was expressed in <coref ref="C8" min="mice" type="IDENT" id="C9">transgenic mice</coref>.</sentence>
+<sentence id="S7">Expression was confirmed in the bone marrow with a reverse transcription PCR assay.</sentence>
+<sentence id="S8">Basal total white blood cell and granulocyte counts did not appreciably differ between PML/RARalpha transgenic and control mice.</sentence>
+<sentence id="S9">Cell sorter analysis of CD11b+ bone marrow cells revealed similar CD11b+ populations in transgenic and control mice.</sentence>
+<sentence id="S10">However, in vitro clonal growth assays performed on peripheral blood from <coref min="mice" id="C13">transgenic versus control mice</coref> revealed a marked reduction of myeloid progenitors, especially in those responding to <coref min="factor" id="C10">granulocyte/ macrophage colony-stimulating factor</coref>.</sentence>
+<sentence id="S11"><coref ref="C10" min="factor" type="IDENT" id="C11">Granulocyte/macrophage colony-stimulating factor</coref> and kit ligand cotreatment did not overcome this inhibition.</sentence>
+<sentence id="S12">Impaired myelopoiesis in vivo was shown by stressing <coref ref="C13" min="mice" type="IDENT" id="C14">these mice</coref> with sublethal irradiation.</sentence>
+<sentence id="S13">Following irradiation, <coref ref="C8" min="mice" type="IDENT" id="C12">PML/RARalpha transgenic mice</coref>, as compared with controls, more rapidly depressed peripheral white blood cell and granulocyte counts.</sentence>
+<sentence id="S14">As expected, nearly all control mice (94.4%) survived irradiation, yet this irradiation was lethal to 45.8% of <coref ref="C12" min="mice" type="IDENT" id="C15">PML/RARalpha transgenic mice</coref>.</sentence>
+<sentence id="S15">Lethality was associated with more severe leukopenia in <coref ref="C13" min="mice" type="IDENT" id="C16">transgenic versus control mice</coref>.</sentence>
+<sentence id="S16">Retinoic acid treatment of irradiated PML/RARalpha mice enhanced granulocyte recovery.</sentence>
+<sentence id="S17">These data suggest that abnormal myelopoiesis due to <coref ref="C17" min="expression" type="IDENT" id="C18">PML/RARalpha expression</coref> is an early event in oncogenic transformation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

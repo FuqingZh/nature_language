@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9234679">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9234679</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A conserved tissue-specific structure at <coref min="promoter" id="C1">a human T-cell receptor beta-chain core promoter</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="promoters" type="IDENT" id="C2">The T-cell receptor (TCR) beta-chain promoters</coref> have been characterized as <coref min="promoters" id="C3">nonstructured basal promoters</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> carry a single conserved ubiquitous cyclic AMP-responsive element.</sentence>
+<sentence id="S3">Our investigation of the human TCR beta gene uncovers a surprisingly complex and tissue-specific structure at the TCR Vbeta 8.1 promoter.</sentence>
+<sentence id="S4">The core of the promoter (positions -42 to +11) is recognized by <coref min="transcription factors" id="C5">the lymphoid cell-specific transcription factors <coref id="C6">Ets-1</coref>, <coref id="C7">LEF1</coref>, and <coref id="C8">AML1</coref> as well as by CREB/ATF-1</coref>, as is demonstrated in gel shift and footprinting experiments.</sentence>
+<sentence id="S5">With the exception of <coref ref="C7" type="IDENT" id="C9">LEF1</coref>, <coref ref="C5" min="factors" type="IDENT" id="C10">these factors</coref> activate transcription in T cells.</sentence>
+<sentence id="S6">Binding sites at <coref min="region" id="C11">the core region</coref> show little conservation with consensus sites.</sentence>
+<sentence id="S7">Nonetheless, CREB, <coref ref="C6" type="IDENT" id="C12">Ets-1</coref>, and <coref ref="C8" type="IDENT" id="C13">AML1</coref> bind and activate cooperatively and very efficiently through the nonconsensus binding sites at <coref ref="C11" min="region" type="IDENT" id="C14">the core promoter region</coref>.</sentence>
+<sentence id="S8">Moderate ubiquitous activation is further induced by CREB/ATF and Sp1 factors through proximal upstream elements.</sentence>
+<sentence id="S9">The tissue-specific core promoter structure is apparently conserved in other T-cell-specifically expressed genes such as the CD4 gene.</sentence>
+<sentence id="S10">Our observations suggest that both the enhancer and the promoter have <coref min="structure" id="C15">a complex tissue-specific structure</coref> <coref ref="C15" type="RELAT" id="C16">whose</coref> functional interplay potentiates T-cell-specific transcription.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

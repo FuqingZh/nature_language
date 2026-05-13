@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9259316">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9259316</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="glucocorticoids" id="C1">Synthetic glucocorticoids</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> dissociate <coref id="C3">transactivation</coref> and AP-1 transrepression exhibit antiinflammatory activity in vivo.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Some of the most potent antiinflammatory and immunosuppressive agents are <coref ref="C1" min="glucocorticoids" type="IDENT" id="C4">synthetic glucocorticoids</coref>.</sentence>
+<sentence id="S3">However, major side effects severely limit <coref ref="C4" type="PRON" id="C5">their</coref> therapeutic use.</sentence>
+<sentence id="S4">The development of improved glucocorticoid-based drugs will require <coref min="separation" id="C6">the separation of beneficial from deleterious effects</coref>.</sentence>
+<sentence id="S5">One possibility toward <coref ref="C6" min="goal" type="IDENT" id="C7">this goal</coref> is to try to dissociate <coref min="activities" id="C8">two main activities of glucocorticoids</coref>, i.e. <coref ref="C8" type="IDENT" id="C9"><coref ref="C3" type="IDENT" id="C10">transactivation</coref> and transrepression</coref>.</sentence>
+<sentence id="S6">Screening of a library of compounds using transactivation and AP-1 transrepression models in transiently transfected cells identified <coref min="glucocorticoids" id="C11"><coref min="glucocorticoids" id="C12">dissociated glucocorticoids</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> exert strong AP-1 inhibition but little or no <coref ref="C10" type="IDENT" id="C14">transactivation</coref></coref>.</sentence>
+<sentence id="S7">Importantly, despite high ligand binding affinity, <coref min="compound" id="C15">the prototypic dissociated compound</coref>, <coref ref="C15" type="APPOS" id="C16">RU24858</coref>, acted as a weak agonist and did not efficiently antagonize dexamethasone-induced transcription in transfected cells.</sentence>
+<sentence id="S8">Similar results were obtained in hepatic HTC cells for the transactivation of <coref id="C17">the endogenous tyrosine amino transferase gene (TAT)</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> encodes one of the enzymes involved in the glucocorticoid-dependent stimulation of neoglucogenesis.</sentence>
+<sentence id="S9">To investigate whether <coref ref="C11" min="glucocorticoids" type="IDENT" id="C19">dissociated glucocorticoids</coref> retained the antiinflammatory and immunosuppressive potential of classic glucocorticoids, several in vitro and in vivo models were used.</sentence>
+<sentence id="S10">Indeed, secretion of the proinflammatory lymphokine interleukin-1beta was severely inhibited by dissociated glucocorticoids in human monocytic THP 1 cells.</sentence>
+<sentence id="S11">Moreover, in two in vivo models, <coref ref="C19" min="compounds" type="IDENT" id="C20">these compounds</coref> exerted an antiinflammatory and immunosuppressive activity as potent as <coref ref="C20" type="PRON" id="C21">that</coref> of the classic glucocorticoid prednisolone.</sentence>
+<sentence id="S12">These results may lead to an improvement of antiinflammatory and immunosuppressive therapies and provide a novel concept for drug discovery.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

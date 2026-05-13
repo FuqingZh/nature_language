@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10224223">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10224223</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">Estrogen and progesterone induction of survival of monoblastoid cells undergoing <coref min="apoptosis" id="C2">TNF-alpha-induced apoptosis</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Induction of apoptosis of mononucleated cells is a physiological process for regulating the intensity of <coref min="response" id="C3">the immune response</coref>.</sentence>
+<sentence id="S3"><coref id="C4">The female steroid hormones estrogen (E2) and progesterone (Prog)</coref> are known to modulate the reactivity of the immune system; recently it has been demonstrated that <coref ref="C4" type="PRON" id="C5">they</coref> can regulate induction of apoptosis of endothelial cells and osteoblasts.</sentence>
+<sentence id="S4">TNF-alpha-mediated induction of <coref id="C6">apoptosis</coref> has been well characterized in myeloid cells.</sentence>
+<sentence id="S5">We investigated whether <coref ref="C4" type="IDENT" id="C7"><coref id="C8">E2</coref> and <coref id="C9">Prog</coref></coref> could interfere with TNF-alpha-induced apoptosis of the monoblastoid U937 cell line.</sentence>
+<sentence id="S6">Treatment with <coref ref="C8" type="IDENT" id="C10">E2</coref> or <coref ref="C9" type="IDENT" id="C11">Prog</coref> increased survival and prevented apoptosis induced by TNF-alpha in both undifferentiated and macrophage-like PMA-differentiated U937 cells, as assessed by trypan blue exclusion cell counting, thymidine incorporation, AnnexinV labeling, followed by flow cytometry and DNA fragmentation studies.</sentence>
+<sentence id="S7">This effect can be associated with the activation of specific hormone receptors, since we observed the expression of the estrogen receptor alpha (ER-alpha), ER-beta, and progesterone receptor (PR) mRNAs; the ER-alpha protein expression was confirmed by immunocytochemical analysis.</sentence>
+<sentence id="S8">In addition, hormone-mediated survival against <coref ref="C6" type="IDENT" id="C12">apoptosis</coref> was concentration dependent, reaching the half-maximal effect at 10 nM and blocked by the ER antagonist ICI 182,780 in undifferentiated cells, further supporting a receptor-mediated mechanism of cell survival.</sentence>
+<sentence id="S9">Other steroid receptor drugs such as Raloxifene, RU486, or the ICI 182,780 in PMA-differentiated cells displayed agonist activity by preventing <coref ref="C2" min="apoptosis" type="IDENT" id="C13">TNF-alpha-induced apoptosis</coref> as efficiently as the hormones alone, providing further evidence to <coref id="C14">the notion</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> <coref min="drugs" id="C16">steroid receptor drugs</coref> may manifest agonist or antagonist activities depending on <coref min="context" id="C17">the cellular context</coref> in <coref ref="C17" type="RELAT" id="C18">which</coref> <coref ref="C16" type="PRON" id="C19">they</coref> are studied.</sentence>
+<sentence id="S10">Treatment with <coref ref="C10" type="IDENT" id="C20">E2</coref> was also associated with a time-dependent decrease in the mRNA level of the proapoptotic Nip-2 protein, supporting <coref id="C21">the hypothesis</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> hormone responsiveness of <coref min="cells" id="C23">U937 cells</coref> is mediated by target gene transcription.</sentence>
+<sentence id="S11">Together, these results demonstrate that ER and PR can be activated by endogenous or exogenous ligands to induce <coref min="response" id="C24">a genetic response</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> impairs TNF-alpha-induced apoptosis in <coref ref="C23" min="cells" type="IDENT" id="C26">U937 cells</coref>.</sentence>
+<sentence id="S12">The data presented here suggest that the female steroid receptors play a role in regulation of <coref ref="C3" min="response" type="IDENT" id="C27">the immune response</coref> by preventing apoptosis of monoblastoid cells; this effect might have important consequences in the clinical use of <coref ref="C16" min="drugs" type="IDENT" id="C28">steroid receptor drugs</coref>.</sentence>
+<sentence id="S13">--Vegeto, E., Pollio, G., Pellicciari, C., Maggi, A.</sentence>
+<sentence id="S14"><coref ref="C1" min="induction" type="IDENT" id="C29">Estrogen and progesterone induction of survival of monoblastoid cells undergoing <coref ref="C13" min="apoptosis" type="IDENT" id="C30">TNF-alpha-inuced apoptosis</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

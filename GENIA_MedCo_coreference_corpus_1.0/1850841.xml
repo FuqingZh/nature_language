@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1850841">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1850841</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role for <coref min="virus" id="C1">the Epstein-Barr virus</coref> nuclear antigen 2 in viral promoter switching during initial stages of infection.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">During latent <coref ref="C1" min="virus" type="IDENT" id="C2">Epstein-Barr virus (EBV)</coref> infection of <coref min="lymphocytes" id="C3">human B lymphocytes</coref>, six <coref id="C4">viral nuclear antigen (EBNAs)</coref> are expressed from long primary transcripts by means of alternative splicing and alternative polyadenylylation sites.</sentence>
+<sentence id="S3">These transcripts initiate from <coref ref="C6" min="promoters" type="APPOS" id="C5">one of two promoters</coref>, <coref id="C6"><coref id="C7">Cp</coref> or <coref id="C8">Wp</coref></coref>, <coref ref="C6" type="RELAT" id="C9">that</coref> function in a mutually exclusive fashion.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C10">Wp</coref> is exclusively utilized during the initial stages of infection of <coref ref="C3" min="lymphocytes" type="OTHER" id="C11">primary B lymphocytes</coref>, followed by a switch to <coref ref="C7" type="IDENT" id="C12">Cp</coref> usage.</sentence>
+<sentence id="S5">These studies have been extended to show that (i) <coref ref="C2" type="OTHER" id="C13">a mutant EBV</coref> strain lacking the gene encoding <coref id="C14">EBNA 2</coref> fails to switch from <coref ref="C10" type="IDENT" id="C15">Wp</coref> to <coref ref="C12" type="IDENT" id="C16">Cp</coref> usage in <coref ref="C11" min="lymphocytes" type="IDENT" id="C17">primary B lymphocytes</coref>, although the virus contains <coref ref="C16" type="OTHER" id="C18">a functional Cp</coref>; (ii) <coref min="region" id="C19">a region from -429 to -245 base pairs upstream of <coref ref="C16" type="IDENT" id="C20">Cp</coref></coref> is essential for Cp activity in <coref ref="C17" min="lymphocytes" type="OTHER" id="C21">B lymphocytes</coref>, but only in the context of upstream and downstream sequences; (iii) <coref ref="C19" type="IDENT" id="C22">this region</coref> contains <coref ref="C14" min="enhancer" type="OTHER" id="C23">an <coref ref="C14" type="IDENT" id="C24">EBNA 2</coref>-dependent enhancer</coref>; and (iv) DNase I protection employing nuclear extracts from B and T lymphocytes revealed a B-cell-specific footprint in the region of <coref ref="C23" min="enhancer" type="IDENT" id="C25">the <coref ref="C24" type="IDENT" id="C26">EBNA 2</coref>-dependent enhancer</coref>.</sentence>
+<sentence id="S6">These results support a model for viral promoter switching during the initial stages of infection in which Wp activity leads to the expression of <coref ref="C26" type="IDENT" id="C27">EBNA 2</coref>, followed by activation of <coref ref="C20" type="IDENT" id="C28">Cp</coref> through <coref ref="C25" min="enhancer" type="IDENT" id="C29">the <coref ref="C27" type="IDENT" id="C30">EBNA 2</coref>-dependent enhancer</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

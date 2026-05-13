@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9094628">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9094628</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="interactions" id="C1">Physical interactions between <coref min="proteins" id="C2">Ets and NF-kappaB/NFAT proteins</coref></coref> play an important role in <coref ref="C2" type="PRON" id="C3">their</coref> cooperative activation of the human immunodeficiency virus enhancer in T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The transcriptional regulatory elements of many inducible T-cell genes contain adjacent or overlapping binding sites for the Ets and NF-kappaB/NFAT families of transcription factors.</sentence>
+<sentence id="S3">Similar arrays of functionally important NF-kappaB/NFAT and Ets binding sites are present in <coref min="enhancers" id="C4">the transcriptional enhancers of human immunodeficiency viruses types 1 and 2 (HIV-1 and HIV-2)</coref>, suggesting that this pattern of nuclear protein binding sites reflects an evolutionarily conserved mechanism for regulating <coref min="expression" id="C5">inducible T-cell gene expression</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> has been co-opted during HIV evolution.</sentence>
+<sentence id="S4">Despite these findings, <coref min="mechanisms" id="C7">the molecular mechanisms</coref> by <coref ref="C7" type="RELAT" id="C8">which</coref> <coref ref="C2" min="proteins" type="IDENT" id="C9">Ets and NF-kappaB/NFAT proteins</coref> cooperatively regulate inducible T-cell gene expression remained unknown.</sentence>
+<sentence id="S5">In the studies described in this report, we demonstrated <coref ref="C1" min="interaction" type="IDENT" id="C10">a physical interaction between <coref ref="C9" min="proteins" type="IDENT" id="C11">multiple Ets and NF-kappaB/NFAT proteins</coref></coref> both in vitro and in activated normal human T cells.</sentence>
+<sentence id="S6"><coref ref="C10" min="interaction" type="IDENT" id="C12">This interaction</coref> is mediated by the Ets domain of <coref min="proteins" id="C13">Ets proteins</coref> and the C-terminal region of the Rel homology domains of NF-kappaB/NFAT proteins.</sentence>
+<sentence id="S7">In addition, <coref ref="C12" min="interaction" type="IDENT" id="C14">the Ets-NF-kappaB/NFAT interaction</coref> requires the presence of <coref min="sites" id="C15">DNA binding sites for <coref ref="C11" min="proteins" type="IDENT" id="C16">both proteins</coref></coref>, as <coref ref="C14" type="PRON" id="C17">it</coref> is abolished by the DNA intercalating agents propidium iodide and ethidium bromide and enhanced by the presence of synthetic oligonucleotides containing <coref ref="C15" min="sites" type="IDENT" id="C18">binding sites for <coref ref="C16" min="proteins" type="IDENT" id="C19">Ets and NF-kappaB proteins</coref></coref>.</sentence>
+<sentence id="S8"><coref min="mutant" id="C20">A dominant-negative mutant of NF-kappaB p50</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> binds DNA but fails to interact with <coref ref="C13" min="proteins" type="IDENT" id="C22">Ets proteins</coref> inhibits the synergistic activation of <coref ref="C4" min="enhancers" type="IDENT" id="C23">the HIV-1 and HIV-2 enhancers</coref> by NF-kappaB (p50 + p65) and Ets-1, suggesting that <coref ref="C14" min="interaction" type="IDENT" id="C24">physical interaction between <coref ref="C19" min="proteins" type="IDENT" id="C25">Ets and NF-kappaB proteins</coref></coref> is required for the transcriptional activity of <coref ref="C23" min="enhancers" type="IDENT" id="C26">the HIV-1 and HIV-2 enhancers</coref>.</sentence>
+<sentence id="S9">Taken together, these findings suggest that <coref min="interactions" id="C27">evolutionarily conserved physical interactions between <coref ref="C25" min="proteins" type="IDENT" id="C28">Ets and NF-kappaB/NFAT proteins</coref></coref> are important in regulating the inducible expression of T-cell genes and viruses.</sentence>
+<sentence id="S10"><coref ref="C27" min="interactions" type="IDENT" id="C29">These interactions</coref> represent a potential target for the development of novel immunosuppressive and antiviral therapies.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

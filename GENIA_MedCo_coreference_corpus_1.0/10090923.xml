@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10090923">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10090923</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="hypermutation" id="C1">Nonimmunoglobulin gene hypermutation in germinal center B cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Somatic hypermutation is the most critical mechanism underlying the diversification of Ig genes.</sentence>
+<sentence id="S3">Although <coref id="C2">mutation</coref> occurs specifically in B cells during the germinal center reaction, <coref ref="C2" type="PRON" id="C3">it</coref> remains a matter of debate whether the mutation machinery also targets non-Ig genes.</sentence>
+<sentence id="S4">We have studied <coref min="mutations" id="C4">mutations in the 5' noncoding region of the Bcl6 gene in different subtypes of lymphomas</coref>.</sentence>
+<sentence id="S5">We found frequent hypermutation in follicular lymphoma (25 of 59 = 42%) (germinal center cell origin) and mucosa-associated lymphoid tissue (MALT) lymphoma (19 of 45 = 42%) (postgerminal center), but only occasionally in mantle cell lymphoma (1 of 21 = 4.8%) (pregerminal center).</sentence>
+<sentence id="S6">Most mutations were outside the motifs potentially important for transcription, suggesting <coref ref="C4" type="PRON" id="C5">they</coref> were not important in <coref id="C6">lymphomagenesis</coref> but may, like Ig mutation, represent an inherent feature of the lymphoma precursor cells.</sentence>
+<sentence id="S7">Therefore, we investigated <coref ref="C4" type="PRON" id="C7">their</coref> normal cell counterparts microdissected from a reactive tonsil.</sentence>
+<sentence id="S8"><coref min="mutation" id="C8">Bcl6 mutation</coref> was found in 13 of 24 (54%) clones from the germinal centre but only in 1 of 24 (4%) clones from the naive B cells of the mantle zone.</sentence>
+<sentence id="S9"><coref id="C9">The frequency, distribution, and nature</coref> of <coref ref="C8" min="mutations" type="IDENT" id="C10">these mutations</coref> were similar to <coref ref="C9" type="PRON" id="C11">those</coref> resulting from the Ig hypermutation process.</sentence>
+<sentence id="S10">The results show unequivocal evidence of <coref ref="C1" min="hypermutation" type="IDENT" id="C12">non-Ig gene hypermutation in germinal center B cells</coref> and provide fresh insights into the process of hypermutation and <coref ref="C6" type="IDENT" id="C13">lymphomagenesis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

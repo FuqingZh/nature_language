@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8699118">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8699118</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive expression of specific interferon isotypes in peripheral blood leukocytes from normal individuals and in promonocytic U937 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Constitutive expression of <coref id="C1">IFN-alpha5</coref> and <coref id="C3">IFN-beta</coref> was detected in different lymphoid cells including peripheral blood mononuclear cells from normal individuals following amplification of IFN mRNA by reverse transcriptase-polymerase chain reaction and direct sequencing of the amplified product.</sentence>
+<sentence id="S3">The activated form of the interferon-induced transcription factor complex ISGF3 was also detected in nuclear extracts from uninduced cells.</sentence>
+<sentence id="S4">Culture supernatants from uninduced U937 cells were also found to activate an ISRE cloned upstream of the luciferase reporter gene, indicating the presence of endogenous IFN activity equivalent to approximately 0.3 to 0.5 IU/mL.</sentence>
+<sentence id="S5">This endogenous IFN was also shown to play a role in maintaining the basal level of expression of the major histocompatibility class I genes in lymphoid cells.</sentence>
+<sentence id="S6">These results suggest that <coref ref="C1" type="IDENT" id="C2">IFN-alpha5</coref> and <coref ref="C3" type="IDENT" id="C4">IFN-beta</coref> are produced at low levels in normal tissues and play an important role in the regulation of cell function and in the maintenance of homeostasis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

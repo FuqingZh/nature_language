@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10364193">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10364193</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="stress" id="C1">Oxidative stress</coref> triggers STAT3 tyrosine phosphorylation and nuclear translocation in <coref min="lymphocytes" id="C2">human lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="agents" id="C3">Oxidizing agents</coref> are powerful activators of factors responsible for the transcriptional activation of cytokine-encoding genes involved in tissue injury.</sentence>
+<sentence id="S3">In this study we show evidence that <coref id="C4">STAT3</coref> is <coref id="C5">a transcription factor</coref> <coref ref="C5" type="RELAT" id="C6">whose</coref> activity is modulated by <coref min="h202" id="C7">H2O2 in <coref ref="C2" min="lymphocytes" type="IDENT" id="C8">human lymphocytes</coref></coref>, in <coref ref="C7" type="RELAT" id="C9">which</coref> endogenous catalase had previously been inhibited.</sentence>
+<sentence id="S4">H2O2-induced nuclear translocation of <coref ref="C4" type="IDENT" id="C10">STAT3</coref> to form sequence-specific DNA-bound complexes was evidenced by immunoblotting of nuclear fractions and electrophoretic mobility shift assays, and <coref id="C11">vanadate</coref> was found to strongly synergize with <coref id="C12">H2O2</coref>.</sentence>
+<sentence id="S5">Moreover, anti-STAT3 antibodies specifically precipitated <coref min="protein" id="C13">a protein of 92 kDa</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> becomes phosphorylated on tyrosine upon lymphocyte treatment with <coref ref="C12" type="IDENT" id="C15">H2O2</coref>.</sentence>
+<sentence id="S6"><coref id="C16">Phenylarsine oxide</coref>, <coref ref="C16" min="inhibitor" type="APPOS" id="C17">a tyrosine phosphatase inhibitor</coref>, and <coref id="C18">genistein</coref>, <coref ref="C18" min="inhibitor" type="APPOS" id="C19">a tyrosine kinase inhibitor</coref>, cooperated and cancelled, respectively, the H2O2-promoted STAT3 nuclear translocation.</sentence>
+<sentence id="S7">Evidence is also presented, using Fe2+/Cu2+ ions, that.OH generated from <coref ref="C15" type="IDENT" id="C20">H2O2</coref> through Fenton reactions could be a candidate oxygen reactive species to directly activate <coref ref="C10" type="IDENT" id="C21">STAT3</coref>.</sentence>
+<sentence id="S8">Present data suggest that <coref ref="C20" type="IDENT" id="C22">H2O2</coref> and <coref ref="C11" type="IDENT" id="C23">vanadate</coref> are likely to inhibit the activity of intracellular tyrosine phosphatase(s), leading to enhanced STAT3 tyrosine phosphorylation and hence <coref ref="C21" type="PRON" id="C24">its</coref> translocation to the nucleus.</sentence>
+<sentence id="S9">These results demonstrate that the DNA binding activity of <coref ref="C21" type="IDENT" id="C25">STAT3</coref> can be modulated by <coref ref="C3" min="agents" type="IDENT" id="C26">oxidizing agents</coref> and provide a framework to understand the effects of <coref ref="C1" min="stress" type="IDENT" id="C27">oxidative stress</coref> on the JAK-STAT signaling pathway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

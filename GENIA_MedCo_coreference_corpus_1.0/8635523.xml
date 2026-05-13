@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8635523">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8635523</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reversible differentiation of <coref min="cells" id="C1">human monoblastic leukemia U937 cells</coref> by <coref id="C2">ML-9</coref>, <coref ref="C2" min="inhibitor" type="APPOS" id="C3">an inhibitor of myosin light chain kinase</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="cells" type="IDENT" id="C4">Human monoblastic leukemia U937 cells</coref> are induced to differentiate into monocytes and macrophages by various agents.</sentence>
+<sentence id="S3">We have shown that <coref ref="C2" type="IDENT" id="C5">1-(5-chloronaphthalene-1-sulfonyl)-1H-hexahydro-1,4-diazepine hydrochloride (ML-9)</coref>, <coref ref="C5" min="inhibitor" type="APPOS" id="C6">an inhibitor of myosin light chain kinase</coref>, induces differentiation of <coref ref="C4" min="cell lines" type="IDENT" id="C7">monocytoid leukemia cell lines U937</coref> and THP-1 but not of myeloblastic leukemic ML-1 cell or erythroleukemia K562 cells.</sentence>
+<sentence id="S4">In the present study, we further analyzed <coref id="C8">the effect</coref> of <coref ref="C5" type="IDENT" id="C9">ML-9</coref> in comparison with <coref ref="C8" type="PRON" id="C10">that</coref> of <coref id="C11">1 alpha, 25-dihydroxyvitamin D3 (VD3)</coref> <coref ref="C11" min="inducer" type="APPOS" id="C12">a typical inducer of monocytic differentiation</coref>.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C13">ML-9</coref> induced <coref min="activity" id="C14">nitroblue tetrazolium (NBT)-reducing activity of <coref ref="C4" type="IDENT" id="C15">U937 cell</coref></coref> more rapidly than <coref id="C16">VD3</coref>: <coref ref="C14" min="marker" type="IDENT" id="C17">This differentiation marker</coref> was induced significantly after incubation with <coref ref="C13" type="IDENT" id="C18">ML-9</coref> and <coref ref="C16" type="IDENT" id="C19">VD3</coref> for 4 hours and 1 day, respectively.</sentence>
+<sentence id="S6"><coref ref="C13" type="IDENT" id="C20">ML-9</coref> also induced <coref id="C21">alpha-naphthyl acetate esterase (ANAE) activity</coref>, <coref ref="C21" min="marker" type="APPOS" id="C22">another monocytic differentiation marker</coref>, more rapidly than <coref ref="C19" type="IDENT" id="C23">VD3</coref>.</sentence>
+<sentence id="S7"><coref min="levels" id="C24">The maximum levels</coref> of <coref ref="C19 C24" min="markers" type="WHOLE-PART" id="C25">these markers induced by <coref ref="C20" type="IDENT" id="C26">ML-9</coref></coref> were comparable to <coref ref="C24" type="PRON" id="C27">those</coref> induced by <coref ref="C23" type="IDENT" id="C28">VD3</coref>, but after removal of <coref ref="C26" type="IDENT" id="C29">ML-9</coref> from the medium by washing the cells, the expressions of <coref ref="C25" type="IDENT" id="C30">theses markers</coref> decreased within 4 hours and reached basal levels in 1 day, indicating that <coref ref="C29" type="IDENT" id="C31">ML-9's</coref> induction of expression of differentiation-associated phenotypes was reversible.</sentence>
+<sentence id="S8">The growth inhibition of <coref ref="C4" type="IDENT" id="C32">U937 cells</coref> by <coref ref="C31" type="IDENT" id="C33">ML-9</coref> was also reversible.</sentence>
+<sentence id="S9">Similar effects were observed in <coref min="cells" id="C34">another line of human monoblastic cells</coref>, <coref ref="C34" type="APPOS" id="C35">THP-1</coref>.</sentence>
+<sentence id="S10"><coref ref="C33" type="IDENT" id="C36">ML-9</coref> had little or no effect on the morphology of <coref ref="C32" type="IDENT" id="C37">U937 cells</coref> but increased <coref min="expression" id="C38">the expression of monocyte-macrophage lineage-associated surface antigen</coref>, <coref ref="C38" type="APPOS" id="C39">CD14</coref>, to some extent.</sentence>
+<sentence id="S11">Irreversible terminal differentiation induced by <coref ref="C28" type="IDENT" id="C40">VD3</coref> is associated with down regulation of the expression of <coref id="C41">c-myc</coref> and upregulation of the expression of <coref id="C42">c-fos</coref> and <coref id="C43">c-jun</coref>, but <coref ref="C36" type="IDENT" id="C44">ML-9</coref> did not affect the expression of <coref ref="C42 C43 C44" type="WHOLE-PART" id="C45">these oncogenes</coref> appreciably.</sentence>
+<sentence id="S12"><coref ref="C44" type="IDENT" id="C46"><coref min="differentiation" id="C47">ML-9-</coref>induced differentiation</coref> was also reversible when the cells were cultured with cultured with <coref ref="C46" type="IDENT" id="C48">ML-9</coref> plus an anti-cancer drug such as 1-beta-D-arabino-furanosylcytosine or daunomycin.</sentence>
+<sentence id="S13"><coref ref="C47" type="PRON" id="C49">it</coref> became irreversible, however, upon <coref min="treatment" id="C50">simultaneous treatment with dexamethasone and transforming growth factor-beta 1 (TGF-beta 1)</coref>, <coref ref="C50" type="RELAT" id="C51">which</coref> did not induce differentiation of <coref ref="C37" type="IDENT" id="C52">U937 cells</coref> but caused growth arrest of <coref ref="C52" type="IDENT" id="C53">the cells</coref> in the G0/G1 phase of the cell cycle.</sentence>
+<sentence id="S14">These results suggest that <coref ref="C48" type="IDENT" id="C54">ML-9</coref> should be useful for studying the mechanisms of monocytic differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

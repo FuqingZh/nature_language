@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9209372">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9209372</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="gene" id="C1">An acute myeloid leukemia gene</coref>, <coref ref="C1" type="APPOS" id="C2">AML1</coref>, regulates transcriptional activation and <coref min="differentiation" id="C3">hemopoietic myeloid cell differentiation</coref> antagonistically by two alternative spliced forms.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="gene" type="IDENT" id="C4">The AML1 gene</coref> on chromosome 21 is disrupted in the (8;21)(q22;q22) and (3;21)(q26;q22) translocations associated with myelogenous leukemias and encodes a DNA-binding protein.</sentence>
+<sentence id="S3">From <coref ref="C4" min="gene" type="IDENT" id="C5">AML1 gene</coref>, <coref min="proteins" id="C6"><coref min="proteins" id="C7">two representative forms of proteins</coref>, <coref ref="C7" type="APPOS" id="C8"><coref id="C9">AML1a</coref> and <coref id="C10">AML1b</coref></coref></coref>, are produced by an alternative splicing.</sentence>
+<sentence id="S4"><coref ref="C6" type="PRON" id="C11">Both forms</coref> have DNA-binding domain, but <coref ref="C9" type="IDENT" id="C12">AML1a</coref> lacks <coref min="domain" id="C13">a putative transcriptional activation domain</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> <coref ref="C10" type="IDENT" id="C15">AML1b</coref> has.</sentence>
+<sentence id="S5">Here we demonstrate that <coref ref="C12" type="IDENT" id="C16">AML1a</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> solely has no effects as a transcriptional regulator, dominantly suppresses transcriptional activation by <coref ref="C15" type="IDENT" id="C18">AML1b</coref>, and that <coref ref="C16" type="IDENT" id="C19">AML1a</coref> exhibits the higher affinity for DNA-binding than <coref ref="C18" type="IDENT" id="C20">AML1b</coref>.</sentence>
+<sentence id="S6">Furthermore <coref min="form" id="C21">a dominant negative form of AML1</coref>, <coref ref="C21" type="APPOS" id="C22">AML1a</coref>, totally suppressed granulocytic differentiation otherwise induced by granulocyte colony-stimulating factor when <coref ref="C22" type="IDENT" id="C23">AML1a</coref> was overexpressed in 32Dc13 murine myeloid cells.</sentence>
+<sentence id="S7">Such differentiation block by <coref ref="C23" type="IDENT" id="C24">AML1a</coref> was canceled by the concomitant overexpression of <coref ref="C20" type="IDENT" id="C25">AML1b</coref>.</sentence>
+<sentence id="S8">These data strongly suggest that a transcriptionally active form of <coref type="IDENT" id="C26">AML1</coref> is essential for <coref ref="C3" min="differentiation" type="IDENT" id="C27">the myeloid cell differentiation</coref>.</sentence>
+<sentence id="S9">In addition, we observed an altered expression level of <coref ref="C26" type="IDENT" id="C28">AML1</coref> along with <coref ref="C27" min="differentiation" type="IDENT" id="C29">the myeloid differentiation</coref> in several hemopoietic cell lines.</sentence>
+<sentence id="S10">In these cases, at least, the AML1 expression level is a potential regulator for <coref ref="C29" min="differentiation" type="IDENT" id="C30">myeloid cell differentiation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

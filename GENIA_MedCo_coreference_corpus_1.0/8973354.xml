@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8973354">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8973354</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="p27kip1" id="C1">the murine cyclin-dependent kinase inhibitor gene p27Kip1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="p27kip1" type="IDENT" id="C2">The cyclin-dependent kinase inhibitor p27Kip1</coref> plays an important role in regulating cell-cycle progression.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C3">p27Kip1</coref> directly inhibits the catalytic activity of cyclin/cdks (cyclin-dependent kinase) complexes and/or interferes physically with cyclin/cdks activation by CAK.</sentence>
+<sentence id="S4">Interestingly, the expression level of p27Kip1 mRNA was maximal in resting Go T-cells and rapidly declined following anti-CD3 activation.</sentence>
+<sentence id="S5">We report here the cloning of <coref ref="C3" min="gene" type="IDENT" id="C4">p27Kip1 gene</coref> from murine genomic DNA and the functional analysis of the promoter of <coref ref="C4" min="gene" type="IDENT" id="C5">the p27Kip1 gene</coref>.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C6">The gene</coref> consists of at least three exons and spans more than 5.6 kb of DNA.</sentence>
+<sentence id="S7">Primer extension and nuclease S1 protection analysis revealed two major transcription initiation sites.</sentence>
+<sentence id="S8">The promoter region lacked a TATA box but contained potential binding sites for the transcriptional factors including two Sp1, CRE, Myb and NFkB located at positions -153, -178, -286, -875, and -1011, respectively.</sentence>
+<sentence id="S9">To analyze the regulatory mechanisms controlling p27Kip1 gene expression, we characterized the 5'-flanking region from nt -1609 to +178.</sentence>
+<sentence id="S10">The -326 to -615 region contained positive regulatory elements.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

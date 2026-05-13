@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1914170">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1914170</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Glucocorticoid receptors</coref> in normal leukocytes: effects of age, gender, season, and plasma cortisol concentrations.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We measured <coref ref="C1" min="receptors" type="IDENT" id="C2">glucocorticoid receptors (GR)</coref> in <coref id="C3">mononuclear leukocytes (MNL)</coref> isolated from peripheral blood of <coref min="volunteers" id="C4">145 apparently healthy volunteers (86 men and <coref min="women" id="C5">59 women</coref>)</coref>.</sentence>
+<sentence id="S3">An age-related decrease in the number of <coref ref="C2" type="IDENT" id="C6">GR</coref> was suggested between <coref ref="C4" min="subjects" type="OTHER" id="C7">subjects younger than 20 years and elderly subjects</coref>; there was no apparent seasonal variation in <coref ref="C6" type="IDENT" id="C8">GR</coref>.</sentence>
+<sentence id="S4">Gender difference in the number of <coref ref="C8" type="IDENT" id="C9">GR</coref> was not significant, although <coref ref="C5" type="IDENT" id="C10">women</coref> showed slightly fewer <coref ref="C9" type="IDENT" id="C11">GR</coref>.</sentence>
+<sentence id="S5"><coref min="patients" id="C12">Eight patients</coref> with dermatomyositis/polymyositis were examined to determine whether the number of <coref ref="C11" type="IDENT" id="C13">GR</coref> in <coref ref="C3" type="IDENT" id="C14">MNL</coref> could be down-regulated by their cognate ligands.</sentence>
+<sentence id="S6">The number of <coref ref="C13" type="IDENT" id="C15">GR</coref> in <coref ref="C14" type="IDENT" id="C16">MNL</coref> from <coref ref="C12" min="patients" type="IDENT" id="C17">these patients</coref> was significantly decreased one month after the initiation of prednisolone therapy.</sentence>
+<sentence id="S7">However, in <coref ref="C4" min="subjects" type="IDENT" id="C18">normal subjects</coref>, <coref ref="C15" type="IDENT" id="C19">the GR</coref> in <coref ref="C16" type="IDENT" id="C20">MNL</coref> did not demonstrate circadian variation, in contrast to concentrations of plasma cortisol.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

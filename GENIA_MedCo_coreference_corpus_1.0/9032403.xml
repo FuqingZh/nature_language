@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032403">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032403</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="sequences" id="C1">nucleotide sequences</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> regulate transcription of <coref min="long terminal repeat" id="C3">the MCF13 murine leukemia virus long terminal repeat</coref> in <coref min="cells" id="C4">activated T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="region" id="C5">The region downstream of the enhancer (DEN) of <coref ref="C3" min="long-terminal-repeat" type="IDENT" id="C6">the long terminal repeat of the mink cell focus-forming murine leukemia virus</coref></coref> is important for viral pathogenicity.</sentence>
+<sentence id="S3"><coref min="activity" id="C7">Another important activity of <coref ref="C5" type="IDENT" id="C8">DEN</coref></coref> is <coref ref="C8" type="PRON" id="C9">its</coref> control of transcription in <coref ref="C4" min="cells" type="IDENT" id="C10">activated T cells</coref>, and we have determined that an NF-kappaB site is critical for <coref ref="C7" min="activity" type="IDENT" id="C11">this activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

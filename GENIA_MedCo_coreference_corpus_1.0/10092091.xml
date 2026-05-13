@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092091"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>10092091</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">NF-kappaB</coref> regulates Fas/APO-1/CD95- and TCR- mediated apoptosis of T lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The maintenance of lymphocyte homeostasis by apoptosis is a critical regulatory mechanism in the normal immune system.</sentence>
+<sentence id="S3"><coref ref="C1" min="transcription factor" type="IDENT" id="C2">The transcription factor NF-kappaB</coref> has been shown to play a role in protecting cells against death mediated by <coref id="C3">TNF</coref></sentence>
+<sentence id="S4">We show here that <coref ref="C2" type="IDENT" id="C4">NF-kappaB</coref> also has a role in regulating <coref min="death" id="C5">Fas/APO-1/CD95-mediated death</coref>, <coref ref="C5" min="pathway" type="APPOS" id="C6">a major pathway of peripheral T cell death</coref>.</sentence>
+<sentence id="S5">Transfection of <coref min="cells" id="C7">Jurkat cells</coref> with <coref min="subunits" id="C8">the NF-kappaB subunits p50 and p65</coref> confers resistance against <coref min="apoptosis" id="C9">Fas-mediated apoptosis</coref>.</sentence>
+<sentence id="S6">Reciprocally, inhibition of <coref min="activation" id="C10">NF-kappaB activation</coref> by <coref min="inhibitor" id="C11">a soluble peptide inhibitor</coref> or <coref min="form" id="C12">a dominant form of the NF-kappaB inhibitor</coref>, <coref ref="C12" type="APPOS" id="C13">IkappaB</coref>, makes <coref ref="C7" type="IDENT" id="C14">the cells</coref> more susceptible to <coref ref="C9" min="apoptosis" type="IDENT" id="C15">Fas-mediated apoptosis</coref>.</sentence>
+<sentence id="S7">Furthermore, inhibition of <coref ref="C10" min="activation" type="IDENT" id="C16">NF-kappaB activation</coref> by <coref ref="C11" min="inhibitor" type="IDENT" id="C17">a soluble peptide inhibitor</coref> rendered a T cell hybridoma more susceptible to <coref min="apoptosis" id="C18">TCR-mediated apoptosis</coref>.</sentence>
+<sentence id="S8">Correspondingly, transfection of <coref ref="C8" type="IDENT" id="C19">p50 and p65</coref> provided considerable protection from <coref ref="C18" min="apoptosis" type="IDENT" id="C20">TCR-mediated apoptosis</coref>.</sentence>
+<sentence id="S9">These observations were corroborated by studies on Fas-mediated death in <coref min="cells" id="C21">primary T cells</coref>.</sentence>
+<sentence id="S10">Concanavalin A-activated cycling T cell blasts from <coref id="C22">mice</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> are transgenic for the dominant IkappaB molecule have increased sensitivity to <coref ref="C15" min="apoptosis" type="IDENT" id="C24">Fas-mediated apoptosis</coref>, associated with a down-regulation of NF-kappaB complexes in the nucleus.</sentence>
+<sentence id="S11">In addition, blocking <coref ref="C3" type="IDENT" id="C25">TNF</coref>, <coref ref="C25" type="APPOS" id="C26"><coref ref="C25" type="PRON" id="C27">itself</coref> a positive regulator of <coref ref="C4" type="IDENT" id="C28">NF-kappaB</coref></coref>, with neutralizing antibodies renders <coref ref="C21" type="IDENT" id="C29">the cells</coref> more susceptible to anti-Fas-mediated apoptosis.</sentence>
+<sentence id="S12">In summary, our results provide <coref min="evidence" id="C30">compelling evidence</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> <coref ref="C28" type="IDENT" id="C32">NF-kappaB</coref> protects against Fas-mediated death and is likely to be an important regulator of T cell homeostasis and tolerance.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

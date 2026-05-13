@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9247567">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9247567</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Cyclosporin A</coref> interferes with the inducible degradation of NF-kappa B inhibitors, but not with the processing of p105/NF-kappa B1 in <coref id="C2">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The transcription factor NF-kappa B controls the induction of numerous cytokine promoters during <coref min="activation" id="C3">the activation of <coref ref="C2" type="IDENT" id="C4">T lymphocytes</coref></coref>.</sentence>
+<sentence id="S3">Inhibition of <coref ref="C3" min="activation" type="IDENT" id="C5">T cell activation</coref> by <coref ref="C1" type="IDENT" id="C6">the immunosuppressants cyclosporin A (CsA)</coref> and FK506 exerts a suppressive effect on the induction of these NF-kappa B-controlled cytokine promoters.</sentence>
+<sentence id="S4">We show for human Jurkat T leukemia cells, as well as human and mouse primary T lymphocytes, that this inhibitory effect is accompanied by an impaired nuclear translocation of <coref min="proteins" id="C7">the Rel proteins c-Rel, RelA/p65 and NF-kappa B1/p50</coref>, whereas the nuclear appearance of RelB remains unaffected.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C8">CsA</coref> does not interfere with the synthesis of <coref ref="C7" min="proteins" type="IDENT" id="C9">Rel proteins</coref>, but prevents the inducible degradation of <coref min="inhibitors" id="C10">cytosolic NF-kappa B inhibitors I kappa B alpha and I kappa B beta</coref> upon <coref ref="C5" min="activation" type="IDENT" id="C11">T cell activation</coref>.</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C12">CsA</coref> neither inhibits <coref min="processing" id="C13">the processing of the NF-kappa B1 precursor p105 to p50</coref>, nor does it "stabilize" the <coref min="portion" id="C14">C-terminal portion of p105</coref>, <coref ref="C14" type="APPOS" id="C15">I kappa B gamma</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> is degraded during p105 processing to mature p50.</sentence>
+<sentence id="S7">These results indicate that <coref ref="C12" type="IDENT" id="C17">CsA</coref> interferes with a specific event in the signal-induced degradation of <coref ref="C10" type="IDENT" id="C18">I kappa B alpha and I kappa B beta</coref>, but does not affect <coref ref="C13" min="processing" type="IDENT" id="C19">the processing of NF-kappa B1/p105 to p50</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

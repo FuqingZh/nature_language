@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1719551">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1719551</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">cAMP-dependent regulation of <coref id="C1">proenkephalin</coref> by <coref id="C2">JunD</coref> and <coref id="C3">JunB</coref>: positive and negative effects of <coref min="proteins" id="C4">AP-1 proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We demonstrate that <coref ref="C2" type="IDENT" id="C5">JunD</coref>, <coref ref="C5" min="component" type="APPOS" id="C6">a component of <coref min="transcription factor complex" id="C7">the AP-1 transcription factor complex</coref></coref>, activates transcription of <coref ref="C1" min="gene" type="IDENT" id="C8">the human proenkephalin gene</coref> in <coref id="C9">a fashion</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> is completely dependent upon <coref ref="C12" min="protein kinase" type="APPOS" id="C11">the cAMP-dependent protein kinase</coref>, <coref id="C12">protein kinase A</coref>.</sentence>
+<sentence id="S3">Activation of proenkephalin transcription by <coref ref="C5" type="IDENT" id="C13">JunD</coref> is dependent upon <coref min="enhancer" id="C14">a previously characterized cAMP-, phorbol ester-, and Ca(2+)-inducible enhancer</coref>, and <coref ref="C13" type="IDENT" id="C15">JunD</coref> is shown to bind <coref ref="C14" type="IDENT" id="C16">the enhancer</coref> as a homodimer.</sentence>
+<sentence id="S4">Another component of <coref ref="C7" min="transcription complex" type="IDENT" id="C17">the AP-1 transcription complex</coref>, <coref ref="C3" type="IDENT" id="C18">JunB</coref>, is shown to inhibit activation mediated by <coref ref="C15" type="IDENT" id="C19">JunD</coref>.</sentence>
+<sentence id="S5">As <coref ref="C18" type="IDENT" id="C20">a homodimer JunB</coref> is unable to bind <coref ref="C16" type="IDENT" id="C21">the enhancer</coref>; however in the presence of c-Fos, high-affinity binding is observed.</sentence>
+<sentence id="S6">Furthermore, <coref ref="C19" type="IDENT" id="C22">JunD</coref> is shown to activate transcription of genes linked to <coref min="response elements" id="C23">both cAMP and phorbol ester response elements</coref> in a protein kinase A-dependent fashion, further blurring the distinction between <coref ref="C23" type="IDENT" id="C24">these response elements</coref>.</sentence>
+<sentence id="S7">These results demonstrate that the transcriptional activity of <coref ref="C4" min="protein" type="OTHER" id="C25">an AP-1-related protein</coref> is regulated by the cAMP-dependent second-messenger pathway and suggest that <coref ref="C22" type="IDENT" id="C26">JunD</coref> and <coref ref="C25" min="protein" type="IDENT" id="C27">other AP-1-related proteins</coref> may play an important role in the regulation of gene expression by cAMP-dependent intracellular signaling pathways.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

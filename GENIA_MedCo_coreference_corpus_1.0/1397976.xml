@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1397976"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>1397976</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="binding sites" id="C1">Estrogen binding sites</coref> in <coref min="monocytes" id="C2">peripheral blood monocytes</coref> and <coref min="effects" id="C3">effects of <coref id="C4">danazol</coref> on <coref ref="C1" min="sites" type="OTHER" id="C5">their sites</coref> in vitro</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">1. This study was designed to investigate the presence of <coref ref="C1" min="binding sites" type="OTHER" id="C6">estrogen type I (high affinity, low capacity) and type II (low affinity, high capacity) binding sites</coref> in <coref ref="C2" min="monocytes" type="OTHER" id="C7">human peripheral blood monocytes</coref> and <coref ref="C3" min="effects" type="IDENT" id="C8">the effects of <coref ref="C4" type="IDENT" id="C9">danazol</coref> on <coref ref="C6" min="sites" type="IDENT" id="C10">these sites</coref></coref>.</sentence>
+<sentence id="S3">2. <coref ref="C6" min="types" type="OTHER" id="C11">These two types of estrogen binding sites</coref> existed in <coref ref="C7" min="monocytes" type="IDENT" id="C12">human peripheral blood monocytes</coref>.</sentence>
+<sentence id="S4">3. <coref ref="C9" type="IDENT" id="C13">Danazol</coref> bound to <coref ref="C10" min="sites" type="IDENT" id="C14">these sites</coref> in high concentration (10(-6) M, clinical serum concentration during danazol therapy) and decreased the number of <coref ref="C14" min="sites" type="OTHER" id="C15">both sites</coref>.</sentence>
+<sentence id="S5">4. It is suggested that <coref ref="C13" type="IDENT" id="C16">danazol</coref> has an anti-estrogenic action to <coref ref="C12" type="OTHER" id="C17">the monocytes</coref> through the competition and suppression of <coref ref="C15" min="binding sites" type="OTHER" id="C18">estrogen binding sites</coref> as seen in the estrogen target organ.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

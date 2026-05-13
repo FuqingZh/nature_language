@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9867255">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9867255</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effect of <coref min="estrogens" id="C1">environmental estrogens</coref> on <coref min="activity" id="C2">IL-1beta promoter activity</coref> in a macrophage cell line.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="estrogens" type="IDENT" id="C3">Environmental estrogens</coref> or <coref ref="C3" min="disrupters" type="IDENT" id="C4">estrogen disrupters</coref> have recently received a great deal of attention because of <coref ref="C4" type="PRON" id="C5">their</coref> potential health impact on reproductive tissues.</sentence>
+<sentence id="S3">Few, if any, studies have been made on the impact of <coref ref="C5" min="compounds" type="IDENT" id="C6">these compounds</coref> on the immune system.</sentence>
+<sentence id="S4">We sought to determine the activities of <coref ref="C6" min="estrogens" type="IDENT" id="C7">various environmental estrogens</coref> on the modulation of the interleukin-1beta (IL-1beta) gene in <coref min="cell line" id="C8">a model monocytic cell line</coref>, <coref ref="C8" type="APPOS" id="C9">hER + IL-1beta-CAT+</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" min="cell line" type="IDENT" id="C10">This cell line</coref> stably transfected with the human estrogen receptor, and an IL-1beta promoter construct fused to the CAT reporter gene allows us to monitor the effect of <coref ref="C7" min="compounds" type="IDENT" id="C11">estrogenic compounds</coref> on <coref ref="C2" min="activity" type="IDENT" id="C12">IL-1beta promoter activity</coref>.</sentence>
+<sentence id="S6"><coref id="C13">17beta-estradiol (E2)</coref> markedly enhanced lipopolysaccharide- (LPS) induced IL-1beta promoter-driven CAT activity in a dose-dependent manner.</sentence>
+<sentence id="S7"><coref min="mycotoxins" id="C14">The mycotoxins <coref id="C15">alpha-zearalenol</coref> and <coref id="C16">zearalenone</coref></coref> <coref ref="C14" type="PRON" id="C17">both</coref> exhibited <coref min="activity" id="C18">full agonist activity</coref>, but at lower potencies, with EC50 values of 1.8 and 54 nM, respectively, compared with <coref ref="C13" type="IDENT" id="C19">E2</coref> at 0.5 nM.</sentence>
+<sentence id="S8">In addition, <coref id="C20">genistein</coref> was a very low-potency agonist, having an EC50 of 1.5 microM.</sentence>
+<sentence id="S9">Similar to <coref min="response" id="C21">the E2 response</coref>, the slope factors for <coref ref="C15" type="IDENT" id="C22">alpha-zearalenol</coref>, <coref ref="C16" type="IDENT" id="C23">zearalenone</coref>, and <coref ref="C20" type="IDENT" id="C24">genistein</coref> were close to 3.0, suggesting positive cooperativity in the estrogenic response.</sentence>
+<sentence id="S10">The activity of <coref ref="C14" type="IDENT" id="C25">the mycotoxins</coref> appeared to be mediated through the estrogen receptor, since <coref id="C26">both the antiestrogens <coref id="C27">H1285</coref> and ICI 182,780</coref> effectively inhibited <coref ref="C26" type="PRON" id="C28">their</coref> <coref ref="C18" min="activity" type="IDENT" id="C29">agonist activity</coref> in a dose-dependent manner.</sentence>
+<sentence id="S11"><coref min="compounds" id="C30">Representative environmental estrogenic compounds</coref> both from plant and industrial sources were also tested.</sentence>
+<sentence id="S12">Unlike the mycoestrogens, <coref ref="C30" min="compounds" type="IDENT" id="C31">none of the compounds</coref>, with the exception of <coref ref="C24" type="IDENT" id="C32">genistein</coref>, synergized with LPS to enhance <coref ref="C12" min="activity" type="IDENT" id="C33">IL-1beta promoter activity</coref>.</sentence>
+<sentence id="S13">When tested for antiestrogenic activity, the industrial compound 4-octylphenol was able to antagonize <coref ref="C21" type="IDENT" id="C34">the response to <coref ref="C19" type="IDENT" id="C35">E2;</coref></coref> however, <coref ref="C34" type="IDENT" id="C36">the response</coref> was three orders of magnitude less potent than <coref ref="C27" type="IDENT" id="C37">H 1285</coref>.</sentence>
+<sentence id="S14"><coref id="C38">Naringenin</coref>, <coref ref="C38" min="flavonoid" type="APPOS" id="C39">a plant flavonoid</coref>, showed little or no ability to antagonize <coref ref="C36" type="IDENT" id="C40">the response to <coref ref="C35" type="IDENT" id="C41">E2</coref></coref>.</sentence>
+<sentence id="S15">Overall, the results show that <coref ref="C11" min="estrogens" type="IDENT" id="C42">some environmental estrogens</coref> <coref ref="C42" type="RELAT" id="C43">that</coref> display <coref ref="C29" min="activity" type="IDENT" id="C44">agonist activity</coref> in reproductive tissue also have an effect on IL-1 gene expression in hemopoietic-derived tissue.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9095577">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9095577</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Oxidant-regulation of gene expression in the chronically inflamed intestine.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It is becoming increasingly apparent that the chronic gut inflammation observed in the idiopathic inflammatory bowel diseases (e.g. ulcerative colitis, Crohn's disease) is associated with enhanced production of leukocyte-derived oxidants.</sentence>
+<sentence id="S3">Oxidants such as hydrogen peroxide are known to activate certain transcription factors such as <coref id="C1">nuclear transcription factor kappa beta</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C2">Nuclear transcription factor kB (NF-kappa B)</coref> is a ubiquitous transcription factor and pleiotropic regulator of numerous genes involved in the immune and inflammatory responses.</sentence>
+<sentence id="S5"><coref ref="C2" min="transcription factor" type="IDENT" id="C3">This transcription factor</coref> is activated via the selective phosphorylation, ubiquination and degradation of <coref ref="C3" type="PRON" id="C4">its</coref> inhibitor protein I-kB thereby allowing translocation of <coref ref="C3" type="IDENT" id="C5">NF-kappa B</coref> into the nucleus where <coref ref="C5" type="PRON" id="C6">it</coref> upregulates the transcription of a variety of adhesion molecules (e.g. ICAM-1, VCAM-1), cytokines (TNF, IL-1, IL-6) and enzymes (iNOS).</sentence>
+<sentence id="S6">The proteolytic degradation of the post-translationally modified I-kappa B is known to be mediated by the 26S proteasome complex.</sentence>
+<sentence id="S7">Based upon work from our laboratory, we propose that inhibition of NF-kappa B activation produces <coref min="activity" id="C7">significant anti inflammatory activity</coref> <coref ref="C7" type="RELAT" id="C8">which</coref> may be mediated by the inhibition of transcription of certain pro-inflammatory mediators and adhesion molecules.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

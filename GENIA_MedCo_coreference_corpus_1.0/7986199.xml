@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7986199">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7986199</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Pyrrolidine dithiocarbamate</coref>, <coref ref="C1" type="APPOS" id="C2">a potent inhibitor of nuclear factor kappa B (NF-kappa B) activation</coref>, prevents <coref id="C3">apoptosis</coref> in <coref min="cells" id="C4">human promyelocytic leukemia HL-60 cells</coref> and <coref id="C5">thymocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We examined <coref id="C6">the effect of <coref ref="C1" type="IDENT" id="C7">pyrrolidine dithiocarbamate (PDTC)</coref></coref>, <coref ref="C6" type="RELAT" id="C8">which</coref> potently blocks <coref id="C9">the activation of nuclear factor kappa B (NF-kappa B)</coref>, on <coref id="C10">the induction of <coref ref="C3" type="IDENT" id="C11">apoptosis</coref></coref> by a variety of agents.</sentence>
+<sentence id="S3">Treatment of <coref ref="C4" min="cell line" type="IDENT" id="C12">a human promyelocytic leukemia cell line</coref>, <coref ref="C12" type="APPOS" id="C13">HL-60</coref>, with 10 micrograms/mL etoposide or 2 microM 1-beta-D-arabinofuranosylcytosine induced <coref ref="C9" min="activation" type="IDENT" id="C14">NF-kappa B activation</coref> within 1 hr and subsequently caused <coref ref="C11" type="IDENT" id="C15">apoptosis</coref> within 3-4 hr.</sentence>
+<sentence id="S4">The simultaneous addition of 50-500 microM PDTC with these agents blocked <coref ref="C14" min="activation" type="IDENT" id="C16">NF-kappa B activation</coref> and completely abrogated both morphologically apoptotic changes and internucleosomal DNA fragmentation for up to 6 hr.</sentence>
+<sentence id="S5">However, <coref ref="C7" type="IDENT" id="C17">PDTC</coref> failed to inhibit the endonuclease activity contained in the whole cell lysates.</sentence>
+<sentence id="S6">The inhibitory effect of <coref ref="C17" type="IDENT" id="C18">PDTC</coref> was also observed in <coref id="C19">etoposide</coref>- and dexamethasone-induced <coref ref="C15" type="IDENT" id="C20">apoptosis</coref> in human thymocytes at a concentration of 1-10 microM.</sentence>
+<sentence id="S7">Since <coref ref="C18" type="IDENT" id="C21">PDTC</coref> has both antioxidant and metal-ion chelating activities, we tested the effects of N-acetyl-L-cysteine (NAC) (antioxidant) or o-phenanthroline (OP) (metal-ion chelator) on <coref ref="C10" min="induction" type="IDENT" id="C22">the induction of <coref ref="C20" type="IDENT" id="C23">apoptosis</coref></coref>.</sentence>
+<sentence id="S8">Pretreatment of <coref ref="C12" type="IDENT" id="C24">HL-60 cells</coref> or <coref ref="C5" type="IDENT" id="C25">thymocytes</coref> with 100-500 microM OP for 2 hr, but not 10-60 mM NAC, suppressed subsequent occurrence of <coref ref="C23" type="IDENT" id="C26">apoptosis</coref> induced by <coref ref="C19" type="IDENT" id="C27">etoposide</coref>.</sentence>
+<sentence id="S9">These results suggest that <coref ref="C16" min="activation" type="IDENT" id="C28">the activation of NF-kappa B</coref> plays an important role in the apoptotic process of human hematopoietic cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

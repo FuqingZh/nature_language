@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8195215">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8195215</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An intricate arrangement of binding sites for <coref min="family" id="C1">the Ets family of transcription factors</coref> regulates activity of <coref min="promoter" id="C2">the alpha 4 integrin gene promoter</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="integrins" id="C3">alpha 4 integrins</coref> mediate <coref min="interactions" id="C4">cell-cell and cell-extracellular matrix interactions</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> are critical for maturation and function of the immune system as well as differentiation of skeletal muscle.</sentence>
+<sentence id="S3">Here we examine molecular mechanisms controlling <coref min="pattern" id="C6">the pattern of alpha 4 expression</coref>.</sentence>
+<sentence id="S4">The activity of constructs containing 5' deletion mutants of <coref ref="C2" min="promoter" type="IDENT" id="C7">the alpha 4 gene promoter</coref> was compared in transfection assays into <coref id="C8">cell lines</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> express <coref id="C10">alpha 4</coref> and <coref id="C11">cell lines</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> do not.</sentence>
+<sentence id="S5"><coref min="sequence" id="C13">The sequence between position -42 and -76 base pairs (bp)</coref> was required for efficient transcription in <coref id="C14">cells</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> express <coref ref="C10" type="IDENT" id="C16">alpha 4</coref>, but <coref ref="C13" type="PRON" id="C17">it</coref> showed no activity in <coref min="cells" id="C18">HeLa cells</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> do not express <coref ref="C16" type="IDENT" id="C20">alpha 4</coref>.</sentence>
+<sentence id="S6"><coref min="sites" id="C21">Three binding sites for <coref ref="C1" min="family" type="IDENT" id="C22">the Ets family of transcription factors</coref></coref> are found in <coref ref="C13" type="IDENT" id="C23">this region</coref>: <coref ref="C21" min="sites" type="IDENT" id="C24">two adjacent sites at positions -50 and -54 bp and a more 5' site at position -67 bp</coref>.</sentence>
+<sentence id="S7">Using a series of constructs containing deletions and mutations in <coref ref="C23" min="region" type="IDENT" id="C25">this region</coref>, we found that <coref ref="C25" type="IDENT" id="C26">the 3'-most site</coref> alone was sufficient for binding <coref id="C27">GA-binding protein alpha (GABP alpha)/GABP beta</coref> and for a low level of transcriptional activation.</sentence>
+<sentence id="S8">When <coref ref="C21" min="sites" type="IDENT" id="C28">all three sites</coref> were present, <coref min="complex" id="C29">a second complex "a"</coref> was detected, <coref ref="C29" type="RELAT" id="C30">which</coref> contains an unknown member of <coref ref="C22" min="family" type="IDENT" id="C31">the Ets family</coref>.</sentence>
+<sentence id="S9">Formation of <coref ref="C29" min="complex" type="IDENT" id="C32">complex a</coref> was cell-type specific and correlated with a high level of transcription.</sentence>
+<sentence id="S10">Deletion of the 5'-most Ets site had no effect on binding to <coref ref="C27" type="IDENT" id="C33">GABP alpha/GABP beta</coref>, but it eliminated <coref ref="C32" type="IDENT" id="C34">a</coref>.</sentence>
+<sentence id="S11">Concomitant with this loss of <coref ref="C34" type="IDENT" id="C35">a</coref>, <coref id="C36">a new Ets-1-containing complex "c"</coref> appeared.</sentence>
+<sentence id="S12"><coref ref="C36" min="complex" type="IDENT" id="C37">Complex c</coref> substituted efficiently for <coref ref="C35" type="IDENT" id="C38">complex a</coref> in transcriptional activation.</sentence>
+<sentence id="S13">We conclude that although <coref min="site" id="C39">neither of the two 5'-most Ets sites</coref> alone binds nuclear protein, <coref ref="C39" type="PRON" id="C40">they</coref> appear to act as <coref id="C41">modulators</coref> <coref ref="C41" type="RELAT" id="C42">which</coref> control the pattern of <coref min="proteins" id="C43">Ets proteins</coref> <coref ref="C43" type="RELAT" id="C44">that</coref> bind <coref ref="C7" min="promoter" type="IDENT" id="C45">the alpha 4 gene promoter</coref>.</sentence>
+<sentence id="S14">This arrangement of <coref ref="C21" min="sites" type="IDENT" id="C46">Ets sites</coref>, coupled with the tissue- and developmental-specific expression of Ets members, likely play a key role in defining <coref ref="C6" min="pattern" type="IDENT" id="C47">the pattern of <coref ref="C3" min="integrin" type="IDENT" id="C48">alpha 4 integrin</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

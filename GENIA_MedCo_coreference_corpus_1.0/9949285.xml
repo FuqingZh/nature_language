@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9949285">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9949285</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Granulosa cell tumor of the ovary.</sentence>
+<sentence id="S2">Immunohistochemical evidence of low proliferative activity and virtual absence of mutation of the p53 tumor-suppressor gene.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">BACKGROUND AND METHODS: Because the use of immunohistochemistry in <coref min="diagnosis" id="C1">the diagnosis of <coref min="tumor" id="C2">granulosa cell tumor (GCT)</coref></coref> has not been fully explored, <coref min="tissue" id="C3">routinely processed (formalin-fixed, paraffin-embedded) tissue from 11 GCT</coref>, <coref ref="C3" min="type" type="APPOS" id="C4">adult type</coref>, was investigated immunohistochemically (ABC method) with a broad spectrum of antibodies against various markers, including p53 and Ki-67.</sentence>
+<sentence id="S4"><coref min="all" id="C5">All of the tumors</coref> exhibited typical morphology, were limited to the ovary (stage I), and 7 cases followed a benign clinical course.</sentence>
+<sentence id="S5">RESULTS: <coref ref="C5" min="tumors" type="IDENT" id="C6">All the tumors</coref> exhibited strong expression of vimentin, but most other antigens (including smooth muscle actin) were expressed infrequently by a minority of tumor cells or not at all.</sentence>
+<sentence id="S6">Tumor cells in 9 GCT expressed inhibin A.</sentence>
+<sentence id="S7"><coref ref="C6" min="tumors" type="IDENT" id="C7">All the tumors</coref> exhibited very low proliferative activity, fewer than 10% of the tumor cell nuclei being stained by the antibody MIB-1 (Ki-67 antigen).</sentence>
+<sentence id="S8">The antibody D07 revealed marked overexpression of <coref min="protein" id="C8">p53 protein</coref> in only one tumor.</sentence>
+<sentence id="S9">Clinical outcome was not found to be related to immunophenotypic differences.</sentence>
+<sentence id="S10">CONCLUSIONS: <coref ref="C1" min="diagnosis" type="IDENT" id="C9">The diagnosis of <coref ref="C2" type="IDENT" id="C10">GCT</coref></coref> should be based primarily on the typical morphology revealed by conventional stains, but additional immunohistochemical staining with a small panel of selected antibodies (for example, against keratin, vimentin, and inhibin A) may be helpful in a few cases.</sentence>
+<sentence id="S11">The very low proliferative activity and the lack of overexpression of <coref ref="C8" min="protein" type="IDENT" id="C11">p53 protein</coref> are consistent with the benign clinical behavior of the majority of <coref ref="C10" type="IDENT" id="C12">GCT</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

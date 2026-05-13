@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9037375">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9037375</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The synthesis and immunogenicity of <coref id="C1">varicella-zoster virus glycoprotein E</coref> and <coref id="C2">immediate-early protein (IE62)</coref> expressed in <coref id="C3">recombinant herpes simplex virus-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to evaluate the conditions for optimal expression and immunogenicity of <coref min="proteins" id="C4">varicella-zoster virus (VZV) proteins</coref> in a herpes simplex virus-1 (HSV-1) vector, we selected <coref ref="C1" type="IDENT" id="C5">the VZV glycoprotein E (gE)</coref>, encoded by ORF 68 and <coref ref="C2" min="product" type="IDENT" id="C6">the VZV product of ORF 62</coref>, <coref ref="C6" type="APPOS" id="C7">an immediate-early major tegument protein (IE62)</coref>.</sentence>
+<sentence id="S3">Three HSV/VZV recombinants were generated: (1) VZV gE protein coding sequences along with the promoter region were inserted into the thymidine kinase (TK) gene of HSV-1 strain KOS; (2) VZV gE expressed from <coref min="promoter" id="C8">the HSV-1 ICP4 promoter</coref> was inserted into <coref min="gene" id="C9">the glycoprotein C (gC) gene of HSV-1 strain F</coref>; and (3) VZV IE62 protein coding sequences under the control of <coref ref="C8" min="promoter" type="IDENT" id="C10">the HSV-1 ICP4 promoter</coref> were inserted into <coref ref="C9" min="gene" type="IDENT" id="C11">the gC gene of HSV-1 strain F</coref>.</sentence>
+<sentence id="S4">Immunoblot analysis and immunoperoxidase staining of infected cell monolayers demonstrated vector expression of <coref ref="C4" min="proteins" type="IDENT" id="C12">VZV proteins</coref>.</sentence>
+<sentence id="S5">Following intracranial inoculation in mice, both VZV gE-HSV (TK) and VZV IE62-HSV (gC) induced an IgG response against <coref ref="C5" type="IDENT" id="C13">VZV gE</coref> or <coref ref="C6" type="IDENT" id="C14">VZV IE62</coref>.</sentence>
+<sentence id="S6">When tested in cytotoxicity assays using T-lymphocytes from VZV immune human donors, the range of precursor frequencies for <coref min="lymphocytes" id="C15">T-lymphocytes</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> recognized <coref ref="C13" type="IDENT" id="C17">VZV gE</coref> or <coref ref="C14" type="IDENT" id="C18">VZV IE62</coref> was similar whether <coref min="proteins" id="C19">these proteins</coref> were expressed by <coref ref="C3" type="IDENT" id="C20">HSV-1</coref> or a vaccinia vector.</sentence>
+<sentence id="S7">These experiments demonstrate that <coref ref="C20" type="IDENT" id="C21">HSV-1</coref> is a competent vector for expression of <coref ref="C19" min="proteins" type="IDENT" id="C22">these VZV proteins</coref> and support the feasibility of engineering a combined vaccine for these closely related alpha-herpesviruses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

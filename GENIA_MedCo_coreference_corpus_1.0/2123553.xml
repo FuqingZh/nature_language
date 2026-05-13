@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2123553">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2123553</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Two distinct signal transmission pathways in <coref id="C1">T lymphocytes</coref> are inhibited by complexes formed between <coref id="C2">an immunophilin</coref> and either <coref id="C3">FK506</coref> or <coref id="C4">rapamycin</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Proliferation and immunologic function of <coref ref="C1" min="lymphocytes" type="IDENT" id="C5">T lymphocytes</coref> are initiated by <coref id="C6">signals from the antigen receptor</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> are inhibited by <coref ref="C3" type="IDENT" id="C8">the immunosuppressant FK506</coref> but not by <coref ref="C4" min="analog" type="IDENT" id="C9"><coref ref="C6" type="PRON" id="C10">its</coref> structural analog</coref>, <coref ref="C9" type="APPOS" id="C11">rapamycin</coref>.</sentence>
+<sentence id="S3">On the other hand, <coref id="C12">interleukin 2 (IL-2)-induced signals</coref> are blocked by <coref ref="C11" type="IDENT" id="C13"><coref id="C14">rapamycin</coref> but not by <coref ref="C8" type="IDENT" id="C15">FK506</coref></coref>.</sentence>
+<sentence id="S4">Remarkably, <coref ref="C14" type="IDENT" id="C16">these two drugs</coref> inhibit each other's actions, raising <coref id="C17">the possibility</coref> <coref ref="C17" type="IDENT" id="C18">that</coref> <coref ref="C16" type="IDENT" id="C19">both</coref> act by means of <coref ref="C2" min="immunophilin" type="IDENT" id="C20">a common immunophilin (immunosuppressant binding protein)</coref>.</sentence>
+<sentence id="S5">We find that the dissociation constant of <coref ref="C13" type="IDENT" id="C21">rapamycin</coref> to <coref id="C22">the FK506 binding protein FKBP</coref> (Kd = 0.2 nM) is close to the dissociation constant of <coref ref="C15" type="IDENT" id="C23">FK506</coref> to <coref ref="C22" type="IDENT" id="C24">FKBP</coref> (Kd = 0.4 nM) and to <coref ref="C24" type="PRON" id="C25">their</coref> effective biologic inhibitory concentrations.</sentence>
+<sentence id="S6">However, an excess of rapamycin is needed to revert FK506-mediated inhibition of IL-2 production, apoptosis, and transcriptional activation of <coref id="C26">NF-AT</coref>, <coref ref="C26" type="APPOS" id="C27">a T-cell-specific transcription factor necessary for IL-2 gene activation</coref>.</sentence>
+<sentence id="S7">Similarly, an excess of <coref ref="C23" type="IDENT" id="C28">FK506</coref> is needed to revert rapamycin-mediated inhibition of IL-2-induced proliferation.</sentence>
+<sentence id="S8">The drug concentrations required for antagonism may be explained by the relative affinity of <coref ref="C16" min="drugs" type="IDENT" id="C29">the drugs</coref> to, and by the abundance of, <coref ref="C24" type="IDENT" id="C30">the immunophilin FKBP</coref>.</sentence>
+<sentence id="S9"><coref ref="C30" type="IDENT" id="C31">FKBP</coref> has been shown to catalyze the interconversion of the cis- and trans-rotamers of the peptidyl-prolyl amide bond of peptide substrates; here we show that <coref ref="C21" type="IDENT" id="C32">rapamycin</coref>, like <coref ref="C28" type="IDENT" id="C33">FK506</coref>, is a potent inhibitor of the rotamase activity of <coref ref="C31" type="IDENT" id="C34">FKBP</coref> (Ki = 0.2 nM).</sentence>
+<sentence id="S10">Neither FKBP binding nor inhibition of rotamase activity of <coref ref="C34" type="IDENT" id="C35">FKBP</coref> alone is sufficient to explain the biologic actions of <coref ref="C29" type="IDENT" id="C36">these drugs</coref>.</sentence>
+<sentence id="S11">Rather, these findings suggest that <coref ref="C20" type="IDENT" id="C37">immunophilin</coref> bound to <coref ref="C33" type="IDENT" id="C38">FK506</coref> interferes with <coref ref="C6" min="signals" type="IDENT" id="C39">antigen receptor-induced signals</coref>, while <coref ref="C32" type="IDENT" id="C40">rapamycin</coref> bound to <coref ref="C37" type="IDENT" id="C41">the immunophilin</coref> interferes with <coref ref="C12" min="signals" type="IDENT" id="C42">IL-2-induced signals</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

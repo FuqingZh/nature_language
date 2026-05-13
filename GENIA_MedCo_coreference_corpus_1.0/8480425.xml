@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8480425">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8480425</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="protein" id="C1">HIV-1 Nef protein</coref> inhibits the recruitment of AP-1 DNA-binding activity in human T-cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The human immunodeficiency virus type 1 long terminal repeat</coref>, <coref ref="C2" type="APPOS" id="C3">HIV-1-LTR</coref>, contains binding sites for <coref min="transcription factors" id="C4">several cellular transcription factors</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> contribute to <coref min="expression" id="C6">HIV-1 gene expression</coref>.</sentence>
+<sentence id="S3">Our previous studies on the function of <coref ref="C1" type="OTHER" id="C7">the HIV-1-encoded Nef protein</coref> suggested that <coref id="C8">Nef</coref> may be an inhibitor HIV-1 transcription.</sentence>
+<sentence id="S4">To determine whether <coref ref="C8" type="IDENT" id="C9">Nef</coref> affects the binding of cellular factors implicated in HIV-1 regulation, 32P-labeled oligonucleotides corresponding to the binding sites were incubated with nuclear extracts prepared from <coref min="T-cell lines" id="C10">Nef-expressing T-cell lines</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> were not stimulated or were stimulated with T-cell mitogens.</sentence>
+<sentence id="S5">We found that <coref ref="C9" type="IDENT" id="C12">Nef</coref> inhibited the recruitment of AP-1 DNA-binding activity in mitogen-stimulated human T-cells.</sentence>
+<sentence id="S6">Additionally, <coref ref="C10" min="cells" type="OTHER" id="C13">Nef expressing cells</coref> were transiently transfected with <coref id="C14">a plasmid</coref> in <coref ref="C14" type="RELAT" id="C15">which</coref> HIV-1 AP-1 DNA recognition sequences were cloned downstream of <coref id="C16">the chloramphenicol acetyltransferase (CAT) gene</coref>.</sentence>
+<sentence id="S7">Mitogen-mediated transcriptional activation of <coref ref="C16" type="IDENT" id="C17">the CAT gene</coref> in this construct was inhibited in <coref ref="C13" type="IDENT" id="C18">Nef-expressing cells</coref> but not in control cells.</sentence>
+<sentence id="S8">These studies suggest that, by inhibiting AP-1 activation, <coref ref="C12" type="IDENT" id="C19">Nef</coref> may play a role in regulating <coref ref="C6" min="expression" type="IDENT" id="C20">HIV-1 gene expression</coref> in infected T-cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

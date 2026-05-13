@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7833370">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7833370</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Evaluation of <coref min="epithelium" id="C1">the respiratory epithelium of <coref id="C2">normals</coref> and <coref min="individuals" id="C3">individuals with <coref min="fibrosis" id="C4">cystic fibrosis</coref></coref></coref> for the presence of <coref min="sequences" id="C5">adenovirus E1a sequences</coref> relevant to the use of E1a- adenovirus vectors for gene therapy for the respiratory manifestations of <coref ref="C4" min="fibrosis" type="IDENT" id="C6">cystic fibrosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Lung disease associated with disorders such as <coref min="fibrosis" id="C7">cystic fibrosis (CF)</coref> may be amenable to <coref min="therapy" id="C8">somatic gene therapy</coref> in <coref ref="C8" type="RELAT" id="C9">which</coref> there is delivery of the normal gene directly to the respiratory epithelium using <coref min="vectors" id="C10">E1a- adenovirus (Ad) type 2- or 5-based vectors</coref>.</sentence>
+<sentence id="S3">For safety reasons, <coref ref="C10" min="vectors" type="IDENT" id="C11">the Ad vectors</coref> are rendered replication deficient by deletion of the E1a region.</sentence>
+<sentence id="S4">Because there is the theoretical possibility of an E1a- replication-deficient vector replicating as a result of recombination or complementation with <coref ref="C5" min="sequences" type="IDENT" id="C12">Ad 2/5 E1a sequences</coref> present in the target cell, this study is directed toward evaluating <coref ref="C1" min="epithelium" type="IDENT" id="C13">respiratory epithelium of <coref ref="C2" type="IDENT" id="C14">normals</coref> and <coref ref="C3" min="individuals" type="IDENT" id="C15">individuals with <coref ref="C7" type="IDENT" id="C16">CF</coref></coref></coref> for the presence of <coref min="sequences" id="C17">E1a sequences</coref>.</sentence>
+<sentence id="S5">Using Ad 2/5 E1a-specific primers and the polymerase chain reaction to evaluate DNA recovered from freshly isolated nasal and bronchial epithelium recovered by brushing, <coref ref="C17" min="sequences" type="IDENT" id="C18">E1a sequences</coref> were detected in respiratory epithelium of 19 of 91 normals (21%).</sentence>
+<sentence id="S6">In the E1a-positive samples, the average of E1a copy number was 55 +/- 18/10(3) recovered cells.</sentence>
+<sentence id="S7">In <coref ref="C15" min="individuals" type="IDENT" id="C19">CF individuals</coref>, 7 of 52 (13%) had detectable <coref ref="C18" min="sequences" type="IDENT" id="C20">E1a sequences</coref> in the respiratory epithelium, with E1a copy number in the positive samples of 80 +/- 21/10(3) recovered cells.</sentence>
+<sentence id="S8">These results demonstrate that there are <coref ref="C12" min="sequences" type="IDENT" id="C21">detectable Ad 2/5 E1a sequences</coref> in <coref ref="C13" min="epithelium" type="IDENT" id="C22">the respiratory epithelium of a small percentage of normals and individuals with <coref ref="C16" type="IDENT" id="C23">CF</coref></coref>.</sentence>
+<sentence id="S9">Because of the theoretical potential of <coref ref="C21" min="sequences" type="IDENT" id="C24">such sequences</coref> supporting replication of <coref ref="C10" min="vectors" type="IDENT" id="C25">E1a- Ad vectors</coref>, human gene therapy protocols for <coref ref="C23" type="IDENT" id="C26">CF</coref> utilizing <coref ref="C25" min="vectors" type="IDENT" id="C27">such vectors</coref> should consider evaluating study individuals for the presence of <coref ref="C12" min="sequences" type="IDENT" id="C28">Ad 2/5 E1a sequences</coref> in the respiratory epithelium.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

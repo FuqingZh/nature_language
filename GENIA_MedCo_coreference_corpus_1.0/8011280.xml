@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8011280">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8011280</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Function and activation of <coref id="C1">NF-kappa B</coref> in the immune system.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">NF-kappa B</coref> is a ubiquitous transcription factor.</sentence>
+<sentence id="S3">Nevertheless, <coref id="C3"><coref ref="C2" type="PRON" id="C4">its</coref> properties</coref> seem to be most extensively exploited in cells of the immune system.</sentence>
+<sentence id="S4">Among <coref ref="C3" min="properties" type="IDENT" id="C5">these properties</coref> are <coref ref="C2" type="IDENT" id="C6">NF-kappa B</coref>'s rapid posttranslational activation in response to many pathogenic signals, <coref ref="C6" type="PRON" id="C7">its</coref> direct participation in cytoplasmic/nuclear signaling, and <coref ref="C6" type="PRON" id="C8">its</coref> potency to activate transcription of a great variety of genes encoding immunologically relevant proteins.</sentence>
+<sentence id="S5">In vertebrates, <coref id="C9">five distinct DNA binding subunits</coref> are currently known <coref ref="C9" type="RELAT" id="C10">which</coref> might extensively heterodimerize, thereby forming complexes with distinct transcriptional activity, DNA sequence specificity, and cell type- and cell stage-specific distribution.</sentence>
+<sentence id="S6">The activity of DNA binding NF-kappa B dimers is tightly controlled by <coref id="C11">accessory proteins</coref> called <coref id="C12">I kappa B subunits</coref> of <coref ref="C12" type="RELAT" id="C13">which</coref> there are also five different species currently known in vertebrates.</sentence>
+<sentence id="S7"><coref ref="C11" min="proteins" type="IDENT" id="C14">I kappa B proteins</coref> inhibit DNA binding and prevent nuclear uptake of NF-kappa B complexes.</sentence>
+<sentence id="S8">An exception is <coref min="protein" id="C15">the Bcl-3 protein</coref> <coref ref="C15" type="RELAT" id="C16">which</coref> in addition can function as a transcription activating subunit in th nucleus.</sentence>
+<sentence id="S9">Other I kappa B proteins are rather involved in terminating NF-kappa B's activity in the nucleus.</sentence>
+<sentence id="S10"><coref id="C17"><coref id="C18">The intracellular events</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> lead to the inactivation of I kappa B</coref>, i.e. the activation of <coref ref="C6" type="IDENT" id="C20">NF-kappa B</coref>, are complex.</sentence>
+<sentence id="S11"><coref ref="C17" type="PRON" id="C21">They</coref> involve phosphorylation and proteolytic reactions and seem to be controlled by the cells' redox status.</sentence>
+<sentence id="S12">Interference with the activation or activity of <coref ref="C20" type="IDENT" id="C22">NF-kappa B</coref> may be beneficial in suppressing toxic/septic shock, graft-vs-host reactions, acute inflammatory reactions, acute phase response, and radiation damage.</sentence>
+<sentence id="S13">The inhibition of NF-kappa B activation by antioxidants and specific protease inhibitors may provide a pharmacological basis for interfering with these acute processes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

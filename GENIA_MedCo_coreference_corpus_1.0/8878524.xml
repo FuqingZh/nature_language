@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8878524">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8878524</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Inorganic lead</coref> activates <coref id="C26">NF-kappa B</coref> in <coref min="t lymphocytes" id="C25">primary human CD4+ T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Inorganic lead (Pb)</coref> is <coref min="contaminant" id="C3">a ubiquitous environmental contaminant</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> produces a variety of effects on humoral and cell mediated immune responses.</sentence>
+<sentence id="S3">The underlying molecular mechanism for <coref ref="C2" type="IDENT" id="C5"><coref min="effects" id="C9">Pb's</coref> complex effects on <coref id="C7">the immune system</coref></coref> remain obscure.</sentence>
+<sentence id="S4"><coref ref="C10" type="PART-WHOLE" id="C11">Many</coref> of <coref ref="C9" min="effects" type="IDENT" id="C10"><coref ref="C5" type="IDENT" id="C6">Pb's</coref> effects on <coref ref="C7" type="IDENT" id="C8">the immune system</coref></coref> could be explained through activation of <coref ref="C26" type="IDENT" id="C12">the transcription factor</coref>, <coref ref="C12" type="APPOS" id="C13">NF-kappa B</coref>.</sentence>
+<sentence id="S5"><coref ref="C13" type="IDENT" id="C14">NF-kappa B</coref> is critical for T lymphocyte function and is a strong inducer of HIV-LTR activation.</sentence>
+<sentence id="S6">We demonstrate that <coref ref="C6" type="IDENT" id="C15">Pb</coref> at physiologically relevant concentrations activates <coref ref="C14" type="IDENT" id="C16">NF-kappa B</coref> in <coref ref="C25" min="t lymphocytes" type="IDENT" id="C20">primary human CD4+ T lymphocytes</coref>.</sentence>
+<sentence id="S7"><coref ref="C15" type="IDENT" id="C17">Pb-</coref>induced activation of <coref ref="C16" type="IDENT" id="C18">NF-kappa B</coref> is blocked by antibodies for p65 and p50 subunits but not cRel, indicating that the p65:p50 heterodimer (NF-kappa B) is involved.</sentence>
+<sentence id="S8">Functional activation of gene expression by <coref ref="C17" type="IDENT" id="C19">Pb</coref> was confirmed using <coref ref="C20" min="t cells" type="IDENT" id="C21">primary CD4+ T cells</coref> transfected with an NF-kappa B dependent reporter gene construct.</sentence>
+<sentence id="S9"><coref ref="C19" type="IDENT" id="C22">Pb</coref> did not activate <coref ref="C18" type="IDENT" id="C23">NF-kappa B</coref> in 4 different T cell lines, suggesting that lymphoid cell lines may not be reliable surrogates for the study of transcriptional activation in human T cells.</sentence>
+<sentence id="S10">These data suggest that <coref ref="C23" type="IDENT" id="C27">NF-kappa B</coref> may be an important molecular mediator of <coref ref="C22" type="IDENT" id="C28">Pb-</coref>induced immunotoxicity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7849291">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7849291</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Posttranscriptional regulation of <coref id="C1">macrophage tissue factor expression</coref> by <coref id="C2">antioxidants</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="expression" type="IDENT" id="C3">Tissue factor (TF) expression</coref> by cells of monocyte/macrophage lineage represents an important mechanism underlying the initiation of fibrin deposition at sites of extravascular inflammation.</sentence>
+<sentence id="S3">Recent evidence suggests a role for <coref id="C4">oxidant stress in the signalling pathway of various cell types</coref> by virtue of <coref ref="C4" type="PRON" id="C5">its</coref> ability to induce DNA binding of various transcription factors, including nuclear factor kappa B and AP-1.</sentence>
+<sentence id="S4">The effect of antioxidant treatment on lipopolysaccharide (LPS)-induced TF expression was examined in murine peritoneal macrophages and human monocytes.</sentence>
+<sentence id="S5">Both <coref id="C6">pyrrolidine dithiocarbamate</coref>, <coref ref="C6" type="APPOS" id="C7">an oxidant scavenger</coref>, and <coref id="C8">N-acetyl-cysteine</coref>, <coref ref="C8" type="APPOS" id="C9">a precursor of the endogenous antioxidant glutathione</coref>, inhibited stimulation of macrophage procoagulant activity by <coref id="C10">LPS</coref>.</sentence>
+<sentence id="S6">Northern blot analysis showed that neither of these agents reduced LPS-stimulated TF mRNA accumulation, thereby suggesting a posttranscriptional mechanism for the effect.</sentence>
+<sentence id="S7">Immunofluorescence studies of <coref id="C11">human monocytes</coref> using polyclonal anti-TF antibody showed that N-acetyl-cysteine treatment prevented <coref id="C12">the characteristic plasmalemmal localization of TF antigen</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> occurs in response to <coref ref="C10" type="IDENT" id="C14">LPS</coref>.</sentence>
+<sentence id="S8">Western blot analysis showed that <coref ref="C8" type="IDENT" id="C15">N-acetyl-cysteine</coref> reduced the accumulation of the 47-kD mature glycoprotein in LPS-treated cells, a finding consistent with the results of the immunofluorescence studies.</sentence>
+<sentence id="S9">Furthermore, these conditions did not result in an accumulation of the less mature forms of TF.</sentence>
+<sentence id="S10">When considered together, these data suggest that <coref ref="C2" type="IDENT" id="C16">antioxidants</coref> exert <coref ref="C16" type="PRON" id="C17">their</coref> effects by impairing translation and/or by causing degradation of newly translated protein.</sentence>
+<sentence id="S11">The effect of <coref ref="C16" type="IDENT" id="C18">antioxidants</coref> on tumor necrosis factor appeared to be species specific, with no effect on LPS-induced tumor necrosis factor in murine cells, but with inhibition in <coref ref="C11" min="monocytes" type="IDENT" id="C19">human monocytes</coref>.</sentence>
+<sentence id="S12">The posttranscriptional effect of <coref ref="C18" type="IDENT" id="C20">antioxidants</coref> on <coref ref="C3" min="expression" type="IDENT" id="C21">TF expression</coref> data suggests <coref id="C22">a novel mechanism</coref> <coref ref="C22" type="RELAT" id="C23">whereby</coref> <coref ref="C20" type="IDENT" id="C24">these agents</coref> might modulate monocyte/macrophage activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8561779">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8561779</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of NF-AT signal transduction events by <coref min="calcineurin" id="C1">a dominant-negative form of calcineurin</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="calcineurin" type="OTHER" id="C2">An inhibitory, "dominant-negative," form of the calcineurin catalytic (A) subunit</coref> was prepared, <coref ref="C2" type="RELAT" id="C3">which</coref> lacks the calmodulin-binding domain, <coref min="domain" id="C4">autoinhibitory domain</coref> and most of <coref ref="C4" type="PRON" id="C5">its</coref> catalytic core but possesses the regulatory (B) subunit binding domain.</sentence>
+<sentence id="S3">When tested for <coref ref="C8" type="PRON" id="C6">its</coref> ability to block calcineurin-dependent signaling in <coref id="C7">Jurkat cells</coref>, expression of <coref min="construct" id="C8">this "B-subunit knock-out" (BKO) construct</coref> suppressed reporter gene activity driven by <coref id="C9">NF-AT</coref>, <coref ref="C9" min="element" type="APPOS" id="C10">the pivotal promoter element for interleukin (IL)-2 gene induction</coref>.</sentence>
+<sentence id="S4">Immunoprecipitation of epitope-labeled BKO demonstrated for the formation of a tight complex with <coref min="b subunit" id="C11">endogenous B subunit in <coref ref="C7" type="IDENT" id="C12">Jurkat cells</coref></coref>, consistent with <coref min="mechanism" id="C13">an inhibitory mechanism</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> involves the sequestration of <coref ref="C11" type="IDENT" id="C15">the B subunit</coref>.</sentence>
+<sentence id="S5">Furthermore, the sharply reduced NF-AT activity produced by co-transfecting BKO could be "rescued" by overexpression of <coref min="b subunit" id="C16">transfected B subunit</coref>, suggesting that depletion of <coref ref="C16" type="IDENT" id="C17">this subunit</coref> was responsible for the inhibition.</sentence>
+<sentence id="S6">These data suggest the potential utility of <coref id="C18">agents</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> disrupt calcineurin-mediated signal transduction pathways by blocking formation of the catalytically active dimer of calcineurin A and B subunits.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

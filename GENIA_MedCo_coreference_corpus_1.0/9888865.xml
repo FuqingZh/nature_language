@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9888865">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9888865</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tissue factor expression of <coref min="monocytes" id="C1">human monocytes</coref> is suppressed by <coref id="C2">lysophosphatidylcholine</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of <coref id="C3">tissue factor (TF)</coref>, <coref ref="C3" min="initiator" type="APPOS" id="C4">the principal initiator of coagulation</coref>, is increased during <coref id="C5">inflammation and atherosclerosis</coref>.</sentence>
+<sentence id="S3"><coref ref="C5" min="both" type="PRON" id="C6">Both conditions</coref> are promoted by <coref ref="C2" type="IDENT" id="C7">lysophosphatidylcholine (lysoPC)</coref>.</sentence>
+<sentence id="S4">We observed in the present study that <coref ref="C7" type="IDENT" id="C8">lysoPC</coref> (1 to 10 micromol/L) dose-dependently reduced TF activity in <coref ref="C1" min="monocytes" type="IDENT" id="C9">human monocytes</coref>, as elicited by <coref id="C10">lipopolysaccharide (LPS)</coref>.</sentence>
+<sentence id="S5"><coref id="C11">Lysophosphatidylethanolamine (lysoPE)</coref> and other lysophospholipids did not affect LPS-induced TF activity of <coref ref="C9" min="monocytes" type="IDENT" id="C12">human monocytes</coref>.</sentence>
+<sentence id="S6">TF antigen expression as elicited by <coref ref="C10" type="IDENT" id="C13">LPS</coref> was also lowered by <coref ref="C8" type="IDENT" id="C14">lysoPC</coref>.</sentence>
+<sentence id="S7">Phospholipid analyses indicated a selective increase in the lysoPC content of <coref ref="C12" type="IDENT" id="C15">the monocytes</coref> after preincubation with <coref ref="C11" type="IDENT" id="C16">the lysophospholipid</coref>.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C17">LysoPC</coref> inhibited the TF activity of Mono Mac-6 cells to a similar extent as in <coref ref="C15" type="IDENT" id="C18">the monocytes</coref>.</sentence>
+<sentence id="S9">LPS binding to plasma membrane receptors and internalization of <coref ref="C13" type="IDENT" id="C19">LPS</coref> into <coref ref="C18" type="IDENT" id="C20">monocytes</coref> were not affected by <coref ref="C17" type="IDENT" id="C21">lysoPC</coref>.</sentence>
+<sentence id="S10">In contrast, LPS-mediated nuclear binding of nuclear factor-kappaB/Rel to a TF-specific kappaB site was inhibited by <coref ref="C21" type="IDENT" id="C22">lysoPC</coref>.</sentence>
+<sentence id="S11">Induction of TF mRNA expression by <coref ref="C19" type="IDENT" id="C23">LPS</coref> tended to be partially reduced by <coref ref="C16" type="IDENT" id="C24">the lysophospholipid</coref>.</sentence>
+<sentence id="S12">Preincubation with <coref ref="C22" type="IDENT" id="C25">lysoPC</coref> increased monocytic cAMP levels.</sentence>
+<sentence id="S13">Inhibition of adenylyl cyclase by pretreatment with 2'-deoxy-3'-adenosine monophosphate partially reversed the inhibition of TF activity promoted by <coref ref="C25" type="IDENT" id="C26">lysoPC</coref>.</sentence>
+<sentence id="S14">In conclusion, <coref ref="C26" type="IDENT" id="C27">lysoPC</coref> markedly decreases LPS-mediated TF expression of <coref ref="C20" min="monocytes" type="IDENT" id="C28">human monocytes</coref>, the effect probably being mediated by both transcriptional and posttranscriptional mechanisms.</sentence>
+<sentence id="S15"><coref ref="C27" type="IDENT" id="C29">LysoPC</coref> may thus attenuate activation of coagulation during <coref ref="C6" type="IDENT" id="C30">inflammation and atherosclerosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

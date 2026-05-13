@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9277478">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9277478</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="succinate" id="C1">alpha-Tocopheryl succinate</coref> inhibits <coref min="adhesion" id="C2">monocytic cell adhesion to <coref min="cells" id="C3">endothelial cells</coref></coref> by suppressing NF-kappa B mobilization.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The adherence of monocytes to activated endothelium is an early event in atherogenesis.</sentence>
+<sentence id="S3">Because antioxidants have been considered to be of antiatherosclerotic potential, we investigated the effects of <coref id="C4">alpha-tocopherol (TCP)</coref> and <coref ref="C4" type="PRON" id="C5">its</coref> acetate and succinate esters on <coref ref="C2" min="adhesion" type="IDENT" id="C6">monocyte adhesion to <coref ref="C3" type="IDENT" id="C7">cytokine-stimulated human umbilical vein endothelial cells (HUVEC)</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C7" min="cells" type="IDENT" id="C8">Endothelial cells</coref> were treated with <coref id="C9"><coref ref="C4" type="IDENT" id="C10">TCP</coref>, <coref min="acetate" id="C11">alpha-tocopherol acetate (TCP acetate)</coref>, or <coref ref="C1" min="succinate" type="IDENT" id="C12">alpha-tocopheryl succinate (TCP succinate)</coref></coref> before stimulation with tumor necrosis factor-alpha (TNF-alpha; 10 U/ml, 6 h) or interleukin-1 beta (IL-1 beta; 10 U/ml, 6 h).</sentence>
+<sentence id="S5">Cytokine-stimulated cell surface expression of vascular cell adhesion molecule-1 (VCAM-1, CD106) and E-selectin (ELAM-1, CD62E), but not of intercellular adhesion molecule-1 (ICAM-1, CD54), was time- and dose-dependently inhibited by <coref ref="C12" min="succinate" type="IDENT" id="C13">TCP succinate</coref> but not by <coref ref="C10" type="IDENT" id="C14">TCP</coref> or <coref ref="C11" min="acetate" type="IDENT" id="C15">TCP acetate</coref>.</sentence>
+<sentence id="S6">TCP succinate (200 microM, 24 h) reduced TNF-induced VCAM-1 and E-selectin expression from a specific mean fluorescence intensity of 151 +/- 28 to 12 +/- 4 channels and from 225 +/- 38 to 79 +/- 21 channels, respectively.</sentence>
+<sentence id="S7">Succinate alone had no effect.</sentence>
+<sentence id="S8">Decreased adhesion molecule expression was associated with a reduction of monocytic cell adhesion.</sentence>
+<sentence id="S9">TCP succinate (20 microM, 72 h), but not TCP (200 microM, 72 h), reduced U-937 cell adhesion to TNF-alpha-stimulated (10 U/ml, 6 h) HUVEC by 30% (P &lt; 0.025) and to IL-1 beta-stimulated HUVEC by 56% (P &lt; 0.010).</sentence>
+<sentence id="S10">Electrophoretic mobility-shift assays of HUVEC nuclear proteins revealed a decrease in TNF-alpha-stimulated nuclear factor-kappa B (NF-kappa B) activation after pretreatment of <coref ref="C8" type="IDENT" id="C16">HUVEC</coref> with <coref ref="C13" min="succinate" type="IDENT" id="C17">TCP succinate</coref> but not with <coref ref="C9" type="IDENT" id="C18">TCP, TCP acetate, or succinate</coref> alone.</sentence>
+<sentence id="S11">In conclusion, we demonstrate that the vitamin E derivative TCP succinate prevents <coref ref="C6" min="adhesion" type="IDENT" id="C19">monocytic cell adhesion to <coref ref="C16" min="cells" type="IDENT" id="C20">cytokine-stimulated endothelial cells</coref></coref> by inhibiting the activation of NF-kappa B, further emphasizing the antiatherosclerotic potential of lipid soluble antioxidants.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

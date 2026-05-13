@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9616163">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9616163</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">MLL</coref> and <coref id="C2">CALM</coref> are fused to <coref id="C3">AF10</coref> in <coref min="subsets" id="C4">morphologically distinct subsets of acute leukemia</coref> with <coref id="C5">translocation t(10;11)</coref>: both rearrangements are associated with a poor prognosis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">The translocation t(10;11)(p13;q14)</coref> has been observed in acute lymphoblastic leukemia (ALL) as well as <coref min="leukemia" id="C7">acute myeloid leukemia (AML)</coref>.</sentence>
+<sentence id="S3">A recent study showed a MLL/AF10 fusion in all cases of <coref ref="C7" type="IDENT" id="C8">AML</coref> with <coref ref="C5" type="IDENT" id="C9">t(10;11)</coref> and various breakpoints on chromosome 11 ranging from q13 to q23.</sentence>
+<sentence id="S4">We recently cloned <coref ref="C2" type="IDENT" id="C10">CALM (Clathrin Assembly Lymphoid Myeloid leukemia gene)</coref>, <coref ref="C10" min="partner" type="APPOS" id="C11">the fusion partner of <coref ref="C3" type="IDENT" id="C12">AF10</coref></coref> at 11q14 in the monocytic cell line U937.</sentence>
+<sentence id="S5">To further define the role of these genes in acute leukemias, 10 cases (9 AML and 1 ALL) with cytogenetically proven t(10;11)(p12-14;q13-21) and well-characterized morphology, immunophenotype, and clinical course were analyzed.</sentence>
+<sentence id="S6">Interphase fluorescence in situ hybridization (FISH) was performed with <coref id="C13">2 YACs flanking <coref min="region" id="C14">the CALM region</coref>, a YAC contig of the MLL region, and a YAC spanning the AF10 breakpoint</coref>.</sentence>
+<sentence id="S7">Rearrangement of <coref ref="C13" min="genes" type="IDENT" id="C15">at least one of these genes</coref> was detected in all cases with balanced t(10;11).</sentence>
+<sentence id="S8">In 4 cases, including 3 AML with immature morphology (1 AML-M0 and 2 AML-M1) and 1 ALL, the signals of the CALM YACS were separated in interphase cells, indicating a translocation breakpoint within <coref ref="C14" min="region" type="IDENT" id="C16">the CALM region</coref>.</sentence>
+<sentence id="S9"><coref ref="C1" type="IDENT" id="C17">MLL</coref> was rearranged in 3 AML with myelomonocytic differentiation (2 AML-M2 and 1 AML-M5), including 1 secondary AML.</sentence>
+<sentence id="S10">In all 3 cases, a characteristic immunophenotype was identified (CD4+, CD13-, CD33+, CD65s+).</sentence>
+<sentence id="S11"><coref ref="C12" type="IDENT" id="C18">AF-10</coref> was involved in 5 of 6 evaluable cases, including 1 case without detectable CALM or <coref min="rearrangement" id="C19">MLL rearrangement</coref>.</sentence>
+<sentence id="S12">In 2 complex translocations, <coref ref="C15" min="genes" type="IDENT" id="C20">none of the three genes</coref> was rearranged.</sentence>
+<sentence id="S13">All cases had a remarkably poor prognosis, with a mean survival of 9.6 +/- 6.6 months.</sentence>
+<sentence id="S14">For <coref min="cases" id="C21">the 7 AML cases</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> were uniformly treated according to the AMLCG86/92 protocols, disease-free and overall survival was significantly worse than for the overall study group (P = .03 and P = .01, respectively).</sentence>
+<sentence id="S15">We conclude that <coref ref="C6" type="IDENT" id="C23">the t(10;11)(p13;q14)</coref> indicates CALM and <coref ref="C19" min="rearrangements" type="IDENT" id="C24">MLL rearrangements</coref> in <coref ref="C4" min="subsets" type="IDENT" id="C25">morphologically distinct subsets of acute leukemia</coref> and may be associated with a poor prognosis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

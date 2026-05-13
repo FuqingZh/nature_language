@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9374642">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9374642</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Hypoxia</coref> enhances induction of <coref id="C2">endothelial ICAM-1</coref>: role for metabolic acidosis and proteasomes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Intercellular adhesion molecule 1 (ICAM-1)</coref> is an important molecule in promotion of polymorphonuclear neutrophil transendothelial migration during inflammation.</sentence>
+<sentence id="S3">Coincident with many inflammatory diseases is tissue hypoxia.</sentence>
+<sentence id="S4">Thus we hypothesized that combinations of <coref ref="C1" type="IDENT" id="C4">hypoxia</coref> and inflammatory stimuli may differentially regulate expression of <coref ref="C2" type="IDENT" id="C5">endothelial ICAM-1</coref>.</sentence>
+<sentence id="S5">Human endothelial cells were exposed to <coref ref="C4" type="IDENT" id="C6">hypoxia</coref> in the presence or absence of added lipopolysaccharide (LPS) and examined for expression of functional ICAM-1.</sentence>
+<sentence id="S6">Although <coref ref="C6" type="IDENT" id="C7">hypoxia</coref> alone did not induce <coref ref="C3" type="IDENT" id="C8">ICAM-1</coref>, <coref min="combination" id="C9">the combination of <coref id="C10">LPS</coref> and <coref ref="C7" type="IDENT" id="C11">hypoxia</coref></coref> enhanced (3 +/- 0.4-fold over normoxia) ICAM-1 expression.</sentence>
+<sentence id="S7"><coref ref="C9" min="combinations" type="IDENT" id="C12">Combinations of <coref ref="C11" type="IDENT" id="C13">hypoxia</coref> and <coref ref="C10" type="IDENT" id="C14">LPS</coref></coref> significantly increased lymphocyte binding, and such increases were inhibited by addition of anti-ICAM-1 antibodies or antisense oligonucleotides.</sentence>
+<sentence id="S8">Hypoxic endothelia showed a &gt; 10-fold increase in sensitivity to inhibitors of <coref min="activation" id="C15">proteasome activation</coref>, and <coref ref="C12" min="combinations" type="IDENT" id="C16">combinations of <coref ref="C13" type="IDENT" id="C17">hypoxia</coref> and <coref ref="C14" type="IDENT" id="C18">LPS</coref></coref> enhanced proteasome-dependent cytoplasmic-to-nuclear localization of the nuclear transcription factor-kappa B p65 (Rel A) subunit.</sentence>
+<sentence id="S9"><coref ref="C15" min="activation" type="IDENT" id="C19">Such proteasome activation</coref> correlated with hypoxia-evoked decreases in both extracellular and intracellular pH.</sentence>
+<sentence id="S10">We conclude from these studies that endothelial hypoxia provides a novel, proteasome-dependent stimulus for ICAM-1 induction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

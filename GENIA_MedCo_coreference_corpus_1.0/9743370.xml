@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9743370">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9743370</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Human T cell leukemia virus-I (HTLV-I) Tax-mediated apoptosis in activated T cells requires an enhanced intracellular prooxidant state.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have shown that an estradiol-dependent activation of <coref min="tax" id="C1">human T cell leukemia virus-I Tax</coref> leads to the inhibition of cell proliferation and to the induction of <coref id="C2">apoptosis</coref>.</sentence>
+<sentence id="S3">The present study demonstrates that a hormone-dependent activation of <coref ref="C1" type="IDENT" id="C3">Tax</coref> promotes an enhanced prooxidant state in stably transfected Jurkat cells as measured by changes in the intracellular levels of glutathione and H2O2; these changes are followed by apoptotic cell death.</sentence>
+<sentence id="S4">Additional stimulation of the CD3/TCR pathway enhances the oxidative and apoptotic effects.</sentence>
+<sentence id="S5">Both Tax-mediated apoptosis and oxidative stress can be potently suppressed by antioxidants, as is seen with the administration of recombinant thioredoxin (adult T cell leukemia-derived factor) or pyrrolidine dithiocarbamate.</sentence>
+<sentence id="S6">Hormone-induced Tax activation induces <coref min="activation" id="C4">a long-lasting activation of NF-kappaB</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> is a major target of reactive oxygen intermediates.</sentence>
+<sentence id="S7">The long-term exposure of <coref min="cells" id="C6">Jurkat cells</coref> to hormone eventually results in a selection of <coref min="clones" id="C7"><coref min="clones" id="C8">cell clones</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> have lost Tax activity</coref>.</sentence>
+<sentence id="S8">A subsequent transfection of <coref ref="C7" min="clones" type="IDENT" id="C10">these apparently "nonresponsive" clones</coref> allows the recovery of Tax responses in <coref ref="C6" min="cells" type="IDENT" id="C11">these cells</coref>.</sentence>
+<sentence id="S9">Our observations indicate that changes in the intracellular redox status may be a determining factor in Tax-mediated DNA damage, <coref ref="C2" type="IDENT" id="C12">apoptosis</coref>, and selection against the long-term expression of Tax function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

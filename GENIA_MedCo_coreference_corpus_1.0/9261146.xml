@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9261146">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9261146</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Critical cytoplasmic domains of human interleukin-9 receptor alpha chain in interleukin-9-mediated cell proliferation and signal transduction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Interleukin-9 receptor (IL-9R) complex consists of a ligand-specific alpha chain and IL-2R gamma chain.</sentence>
+<sentence id="S3">In this study, two regions in the cytoplasmic domain of human IL-9Ralpha were found to be important for <coref min="growth" id="C1">IL-9-mediated cell growth</coref>.</sentence>
+<sentence id="S4"><coref min="region" id="C2"><coref min="region" id="C3">A membrane-proximal region</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> contains the BOX1 consensus sequence</coref> is required for <coref min="proliferation" id="C5">IL-9-induced cell proliferation</coref> and tyrosine phosphorylation of Janus kinases (JAKs).</sentence>
+<sentence id="S5">Deletion of <coref ref="C2" min="region" type="IDENT" id="C6">this region</coref> or internal deletion of <coref min="motif" id="C7">the BOX1 motif</coref> abrogated <coref ref="C5" min="proliferation" type="IDENT" id="C8">IL-9-induced cell proliferation</coref> and signal transduction.</sentence>
+<sentence id="S6">However, substitution of the Pro-X-Pro in <coref ref="C7" min="motif" type="IDENT" id="C9">the BOX1 motif</coref> with Ala-X-Ala failed to abolish <coref ref="C8" min="proliferation" type="IDENT" id="C10">IL-9-induced cell proliferation</coref> but decreased IL-9-mediated tyrosine phosphorylation of <coref min="kinases" id="C11">JAK kinases</coref>, <coref id="C12">insulin receptor substrate-2</coref>, and <coref id="C13">signal transducer and activator of transcription 3 (STAT3) and expression of c-myc</coref> and junB.</sentence>
+<sentence id="S7"><coref min="region" id="C14">Another important region</coref> is downstream of <coref ref="C9" min="motif" type="IDENT" id="C15">the BOX1 motif</coref> and contains <coref min="motif" id="C16">a STAT3 binding motif YLPQ</coref>.</sentence>
+<sentence id="S8">Deletion of <coref ref="C14" min="region" type="IDENT" id="C17">this region</coref> significantly impaired IL-9-induced cell growth, activation of <coref ref="C11" min="kinases" type="IDENT" id="C18">JAK kinases</coref>, <coref ref="C12" type="IDENT" id="C19">insulin receptor substrate-2</coref>, and STAT3 and expression of early response genes.</sentence>
+<sentence id="S9">A point mutation changing <coref ref="C16" type="IDENT" id="C20">YLPQ</coref> into YLPA greatly reduced IL-9-induced activation of <coref ref="C13" type="IDENT" id="C21">STAT3 and expression of c-myc</coref> but did not affect cell proliferation.</sentence>
+<sentence id="S10">These results suggest that cooperation or cross-talk of signaling molecules associated with different domains of IL-9Ralpha other than STAT3 is essential for <coref ref="C1" min="growth" type="IDENT" id="C22">IL-9-mediated cell growth</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

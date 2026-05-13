@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8419644">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8419644</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human immunodeficiency viruses</coref> containing <coref id="C2">heterologous enhancer/promoters</coref> are replication competent and exhibit different lymphocyte tropisms.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The human immunodeficiency virus (HIV) type 1 long terminal repeat (LTR)</coref> contains <coref id="C4">binding sites for <coref id="C5">nuclear factor kappa B (NF-kappa B) and the constitutively expressed transcription factor Sp1</coref></coref>, <coref ref="C5" type="PRON" id="C6">both</coref> of <coref ref="C5" type="RELAT" id="C7">which</coref> are highly conserved in HIV and simian immunodeficiency virus isolates.</sentence>
+<sentence id="S3">To delineate the effects of <coref ref="C5" type="IDENT" id="C8">these motifs</coref> on the replicative capacity of <coref ref="C1" type="IDENT" id="C9">HIV</coref> and to explore the possibility of extending the virus host range, <coref ref="C2" type="IDENT" id="C10">known heterologous enhancer/promoters</coref> were inserted into <coref ref="C3" type="IDENT" id="C11">the HIV-1 LTR</coref> in place of <coref ref="C4" min="sites" type="IDENT" id="C12">the NF-kappa B and Sp1 binding sites</coref>.</sentence>
+<sentence id="S4">The effects of these substitutions on viral replication in transfected HeLa cells and on HIV infection of human peripheral blood lymphocytes or continuous T-leukemia cell lines were evaluated.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C13">HIVs</coref> in <coref ref="C13" type="RELAT" id="C14">which</coref> <coref ref="C12" type="IDENT" id="C15">the NF-kappa B/Sp1 enhancer</coref> plus the downstream TATA element were replaced with <coref ref="C10" type="IDENT" id="C16">heterologous enhancer/promoters</coref> were also constructed.</sentence>
+<sentence id="S6">Viruses containing the human cytomegalovirus immediate-early enhancer exhibited <coref min="kinetics" id="C17">infectious kinetics</coref> similar to <coref ref="C17" type="PRON" id="C18">that</coref> of wild-type HIV in activated human peripheral blood lymphocytes and AA2 cells but replicated less efficiently in H9 and CEM cells.</sentence>
+<sentence id="S7">These studies indicate that heterologous enhancer elements are capable of restoring Tat responsiveness to <coref ref="C11" type="IDENT" id="C19">the HIV LTR</coref> in the context of directing reporter gene expression as well as in the production of infectious progeny virions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

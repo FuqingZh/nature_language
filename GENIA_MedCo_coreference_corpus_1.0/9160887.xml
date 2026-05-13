@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9160887">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9160887</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of peripheral blood T-lymphocytes transduced with <coref min="mutants" id="C1">HTLV-I Tax mutants with different trans-activating phenotypes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Tax1</coref>, <coref ref="C2" min="trans-activator" type="APPOS" id="C3">a transcriptional trans-activator of <coref id="C4">the Human T-cell leukemia virus type I (HTLV-I)</coref></coref>, induces the expression of many cellular genes through interaction with at least <coref min="transcription factors" id="C5">three distinct cellular transcription factors</coref>; <coref ref="C5" type="APPOS" id="C6">CREB/ATF, NF-kappaB, and SRF</coref>.</sentence>
+<sentence id="S3">This Tax1-induced activation of cellular genes is considered to be a critical event in <coref min="transformation" id="C7">T-cell transformation</coref> by <coref ref="C4" type="IDENT" id="C8">HTLV-I</coref>.</sentence>
+<sentence id="S4">To elucidate the role of each Tax1-inducible transcriptional pathway in <coref ref="C7" min="transformation" type="IDENT" id="C9">T-cell transformation</coref>, we introduced <coref ref="C1" min="mutants" type="IDENT" id="C10">Tax1 mutants with different trans-activating phenotypes</coref> into <coref id="C11">peripheral blood lymphocytes (PBL)</coref> by retroviral vectors.</sentence>
+<sentence id="S5">Analysis of <coref ref="C11" min="pbls" type="IDENT" id="C12">these PBLs</coref> revealed that activation of the NF-kappaB pathway is sufficient to promote the growth response to IL-2.</sentence>
+<sentence id="S6">However, for <coref min="expansion" id="C13">the clonal expansion of CD4+ T-cells</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> is a characteristic result of HTLV-I infection, activation of the CREB/ATF and SRF pathways is also required.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

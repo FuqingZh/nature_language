@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10080948">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10080948</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="phosphorylation" id="C1">Phosphorylation of <coref id="C2">TRAF2</coref></coref> inhibits binding to <coref min="domain" id="C3">the CD40 cytoplasmic domain</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">TRAF2</coref> is <coref min="molecule" id="C5">a signal transducing adaptor molecule</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> binds to <coref ref="C3" min="domain" type="IDENT" id="C7">the CD40 cytoplasmic domain</coref>.</sentence>
+<sentence id="S3">We have found that <coref ref="C4" type="PRON" id="C8">it</coref> is phosphorylated, predominantly on serine residues, when transiently overexpressed in 293 cells.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C9">The phosphorylation</coref> appears to be related to <coref min="events" id="C10">the signaling events</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> are activated by <coref ref="C4" type="IDENT" id="C12">TRAF2</coref> under these circumstances, since two nonfunctional mutants were found to be phosphorylated significantly less than <coref ref="C12" min="protein" type="IDENT" id="C13">the wild-type protein</coref>.</sentence>
+<sentence id="S5">Furthermore, the phosphorylation status of <coref ref="C13" type="IDENT" id="C14">TRAF2</coref> had significant effects on the ability of <coref ref="C14" type="IDENT" id="C15">the protein</coref> to bind to <coref ref="C7" type="IDENT" id="C16">CD40</coref>, as evidenced by <coref min="observations" id="C17">our observations</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref ref="C16" min="domain" type="IDENT" id="C19">the CD40 cytoplasmic domain</coref> interacted preferentially with underphosphorylated TRAF2 and <coref ref="C17" type="RELAT" id="C20">that</coref> phosphatase treatment significantly enhanced the binding of <coref ref="C14" type="IDENT" id="C21">TRAF2</coref> to <coref ref="C19" type="IDENT" id="C22">CD40</coref>.</sentence>
+<sentence id="S6">We conclude from these studies that <coref ref="C9" min="phosphorylation" type="IDENT" id="C23">the phosphorylation of <coref ref="C21" type="IDENT" id="C24">TRAF2</coref></coref> is likely to play an important role in regulating signaling by virtue of <coref ref="C23" type="PRON" id="C25">its</coref> ability to influence the CD40-TRAF2 interaction.</sentence>
+<sentence id="S7">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

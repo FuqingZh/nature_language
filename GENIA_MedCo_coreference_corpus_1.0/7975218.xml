@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7975218">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7975218</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Epstein-Barr virus SM protein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The protein products of the Epstein-Barr virus (EBV) BMLF1 open reading frame have been characterized in the early productive cycle in B95-8 and Akata cells.</sentence>
+<sentence id="S3"><coref id="C2">The SM protein</coref> derived from the spliced RNA joining BSLF2 to BMLF1 is much the most abundant protein.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C3">SM</coref> is a phosphoprotein in EBV-infected cells and can be phosphorylated in vitro with <coref id="C4">casein kinase II (CKII)</coref>.</sentence>
+<sentence id="S5">Computer analysis of the SM protein sequence showed a C terminal section of <coref ref="C3" type="IDENT" id="C5">SM</coref> to be related to genome positional homologues of four other herpesviruses and revealed <coref id="C6">consensus CKII sites near the N termini of <coref ref="C1" min="protein" type="IDENT" id="C7">the EBV SM protein</coref></coref>, the herpes simplex virus (HSV) ICP27 protein and the herpesvirus saimiri (HVS) open reading frame 57 protein.</sentence>
+<sentence id="S6">Site-directed mutagenesis of <coref ref="C6" min="site" type="IDENT" id="C8">the consensus CKII site in EBV SM</coref> greatly reduced the in vitro phosphorylation of <coref ref="C5" type="IDENT" id="C9">SM</coref> by <coref ref="C4" type="IDENT" id="C10">CKII</coref>.</sentence>
+<sentence id="S7">The mechanism of transactivation by BMLF1 proteins has been controversial but <coref ref="C9" type="IDENT" id="C11">SM</coref> was shown to transactivate gene expression from a CAT reporter construct by increasing the amount of cytoplasmic CAT mRNA.</sentence>
+<sentence id="S8">Mutagenesis of <coref ref="C8" min="site" type="IDENT" id="C12">the CKII site in <coref ref="C11" type="IDENT" id="C13">SM</coref></coref> made no difference to the transactivation in this transient transfection assay.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

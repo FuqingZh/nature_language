@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9115366">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9115366</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="system" id="C1">A novel genetic system to isolate a dominant negative effector on <coref min="activity" id="C2">DNA-binding activity of <coref id="C3">Oct-2</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent studies have revealed that interactions between transcription factors play an important role in regulation of gene expression in eukaryotic cells.</sentence>
+<sentence id="S3">To isolate <coref min="clones" id="C4">cDNA clones</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> dominantly inhibit <coref ref="C2" min="activity" type="IDENT" id="C6">the DNA-binding activity of <coref ref="C3" type="IDENT" id="C7">Oct-2</coref></coref>, chosen as a representative factor, we have developed <coref ref="C1" min="system" type="IDENT" id="C8">a novel screening system</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="PRON" id="C9">This</coref> employs <coref min="strain" id="C10">an Escherichia coli tester strain carrying a modified lac operon as a reporter gene</coref>, with the lac operator sequence replaced by an octamer sequence.</sentence>
+<sentence id="S5">Oct-2 expressed in <coref ref="C10" min="strain" type="IDENT" id="C11">this tester strain</coref> represses the expression of the reporter gene and changes the phenotype of the cell from Lac+to Lac-.</sentence>
+<sentence id="S6">Introduction of a cDNA expression library prepared from a human T-cell line into <coref ref="C11" min="strain" type="IDENT" id="C12">the Oct-2-harboring tester strain</coref> allowed selection of <coref min="clones" id="C13">three Lac+clones</coref> out of 1 x 10(5) transformants.</sentence>
+<sentence id="S7"><coref min="one" id="C14">One of <coref ref="C13" type="PRON" id="C15">them</coref></coref>, <coref ref="C14" type="APPOS" id="C16">hT86</coref>, encoding a putative zinc finger protein was found to derepress beta-galactosidase activity in <coref ref="C12" min="strain" type="IDENT" id="C17">the Oct-2-harboring tester strain</coref> at the transcriptional level.</sentence>
+<sentence id="S8">In gel mobility shift assays, <coref ref="C14" type="IDENT" id="C18">hT86</coref> attenuated the intensity of the retarded band composed of the octamer probe and <coref ref="C7" type="IDENT" id="C19">Oct-2</coref>, suggesting a dominant negative effect on <coref ref="C6" min="activity" type="IDENT" id="C20">the DNA-binding activity of <coref ref="C19" type="IDENT" id="C21">Oct-2</coref></coref>.</sentence>
+<sentence id="S9">The strategy described here provides a new approach for studying <coref min="interactions" id="C22">protein-protein interactions</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> govern the complex regulation of gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1734865">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1734865</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="extension method" id="C1">A novel primer extension method</coref> to detect the number of <coref min="repeats" id="C2"><coref id="C3">CAG</coref> repeats</coref> in <coref min="gene" id="C4">the androgen receptor gene</coref> in families with <coref min="atrophy" id="C5">X-linked spinal and bulbar muscular atrophy</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" min="atrophy" type="IDENT" id="C6">X-linked spinal and bulbar muscular atrophy (SBMA)</coref>, <coref ref="C6" min="form" type="APPOS" id="C7">an adult-onset form of motor neuron disease</coref>, was recently reported to be caused by amplification of <coref ref="C2" min="repeats" type="IDENT" id="C8">the <coref ref="C3" type="IDENT" id="C9">CAG</coref> repeats</coref> in <coref ref="C4" min="gene" type="IDENT" id="C10">the androgen receptor gene</coref>.</sentence>
+<sentence id="S3">We report here <coref ref="C1" min="strategy" type="IDENT" id="C11">a simple and rapid strategy</coref> to detect the precise number of <coref ref="C9" type="IDENT" id="C12">the CAGs</coref>.</sentence>
+<sentence id="S4">After the DNA fragment containing <coref ref="C8" min="repeats" type="IDENT" id="C13">the <coref ref="C12" type="IDENT" id="C14">CAG</coref> repeats</coref> is amplified by the polymerase chain reaction, <coref min="extension" id="C15">a primer extension</coref> is carried out; <coref ref="C15" type="IDENT" id="C16">the extension</coref> of the end-labelled reverse primer adjacent to 3' end of <coref ref="C13" min="repeats" type="IDENT" id="C17"><coref ref="C14" type="IDENT" id="C18">CAG</coref> repeats</coref> stops at the first T after <coref ref="C17" min="repeats" type="IDENT" id="C19"><coref ref="C18" type="IDENT" id="C20">CAG</coref> repeats</coref> with the incorporation of dideoxy ATP in the reaction mixture.</sentence>
+<sentence id="S5">The resultant primer products are analysed by denaturing polyacrylamide gel electrophoresis and autoradiography.</sentence>
+<sentence id="S6"><coref ref="C11" type="IDENT" id="C21">This method</coref> could be quite useful to detect not only <coref ref="C19" min="repeats" type="IDENT" id="C22"><coref ref="C20" type="IDENT" id="C23">CAG</coref> repeats</coref> in <coref ref="C6" type="IDENT" id="C24">SBMA</coref> but also other polymorphic dinucleotide and trinucleotide repeats.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

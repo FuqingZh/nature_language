@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10087185">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10087185</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Decreased proteasome-mediated degradation in <coref min="cells" id="C1">T cells from <coref id="C2">the elderly</coref></coref>: A role in immune senescence.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="induction" id="C3">Induction of NFkappaB</coref> is a highly regulated process requiring phosphorylation, ubiquitination, and proteasome-mediated degradation of <coref min="inhibitor" id="C4">the cytosolic inhibitor IkappaBalpha</coref>.</sentence>
+<sentence id="S3">Analyses of the regulation of <coref ref="C4" type="IDENT" id="C5">IkappaBalpha</coref> in <coref min="lymphocytes" id="C6">TNF-alpha-treated T lymphocytes from young and elderly donors</coref> revealed severely compromised degradation of <coref ref="C5" type="IDENT" id="C7">IkappaBalpha</coref> in <coref ref="C1" min="cells" type="IDENT" id="C8">T cells from <coref ref="C2" type="IDENT" id="C9">the elderly</coref></coref>.</sentence>
+<sentence id="S4">Examination of activation-induced phosphorylation and ubiquitination of <coref ref="C7" type="IDENT" id="C10">IkappaBalpha</coref> did not demonstrate any significant age-related alterations.</sentence>
+<sentence id="S5">However, examination of proteasome activity in <coref ref="C6" min="cells" type="IDENT" id="C11">these T cells</coref> using fluorogenic peptide assays revealed a significant age-related decline in chymotryptic activity.</sentence>
+<sentence id="S6">These results suggest that a decline in proteasome activity results in <coref min="failure" id="C12">a failure to fully degrade IkappaBalpha in <coref ref="C9" type="IDENT" id="C13">the elderly</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C12" min="failure" type="IDENT" id="C14">This failure to degrade <coref ref="C10" type="IDENT" id="C15">IkappaBalpha</coref></coref> may underlie both the observed decrease in <coref ref="C3" min="induction" type="IDENT" id="C16">NFkappaB induction</coref> and the IL-2 receptor expression in TNF-treated T cells during <coref id="C17">aging</coref>.</sentence>
+<sentence id="S8">Thus, decreased proteasome-mediated degradation may be central to <coref min="dysfunction" id="C18">immune dysfunction</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> accompanies <coref ref="C17" type="IDENT" id="C20">aging</coref>.</sentence>
+<sentence id="S9">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2268558">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2268558</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Synthesis of 4,19-disubstituted derivatives of DOC.</sentence>
+<sentence id="S2">Radioreceptor assay of some corticosteroid derivatives in <coref id="C1">human mononuclear leukocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Several new 4,19-substituted steroids and previously synthesized corticosteroids were assayed for affinity to type 1 receptors in <coref ref="C1" min="leukocytes" type="IDENT" id="C2">human mononuclear leukocytes</coref>.</sentence>
+<sentence id="S4">11 beta,19-epoxy-4,21-dihydroxypregn-4-ene-3,20-dione (2) was hydrogenated with Pd-C to yield a mixture of all four dihydro derivatives 5, accompanied by 4,21-diacetoxy-11 beta,19-epoxy-3-hydroxypregnan-20-one (6) and 21-acetoxy-11 beta,19-epoxy-4-hydroxypregnane-3,20-dione (7).</sentence>
+<sentence id="S5">With hot acetic + p-toluenesulfonic acid 5 underwent rearrangement to 21-acetoxy-11 beta,19-epoxypregn-5-ene-4,20-dione (8) Pd-C hydrogenation of 3,21-diacetoxy-5 beta,19-cyclopregna-2,9(11)-diene-4,20-dione (10) gave 3,21-diacetoxy-5 beta,19-cyclopregn-5-ene-4,20-dione (11) and the 9,11-dihydro derivative of the latter.</sentence>
+<sentence id="S6">Treatment of 10 with warm HCl furnished 19-chloro-4,21-dihydroxypregna-4,9(11)-diene-3,20-dione (13).</sentence>
+<sentence id="S7"><coref id="C3">Pd-C</coref> hydrogenation of <coref ref="C3" type="PRON" id="C4">its</coref> diacetate 14 afforded the 4,5-dihydro derivative 18, 19-chloro-21-acetoxypregn-9(11)-en-20-one (15), <coref ref="C3" type="PRON" id="C5">its</coref> 4-acetoxy derivative 16 and the 3,4-diacetoxy derivative 17.</sentence>
+<sentence id="S8">When tested in a radioreceptor assay in <coref ref="C2" min="leukocytes" type="IDENT" id="C6">human mononuclear leukocytes</coref> the synthesized compounds showed only low relative binding affinities (RBA) to type 1 receptor, the highest being 0.72% for 13 (aldosterone = 100%).</sentence>
+<sentence id="S9">For comparison, other RBA in this system were: 19-noraldosterone, 20%; 18-deoxyaldosterone, 5.8%; 18-deoxy-19-noraldosterone, 4.7%; 18,21-anhydroaldosterone, 0.37%; 17-isoaldosterone, 7.6% and apoaldosterone, 4.3%</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

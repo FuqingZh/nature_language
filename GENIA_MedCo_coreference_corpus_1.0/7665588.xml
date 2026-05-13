@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7665588">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7665588</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Ubiquitin-mediated processing of <coref id="C1">NF-kappa B transcriptional activator precursor p105</coref>.</sentence>
+<sentence id="S2"><coref min="reconstitution" id="C2">Reconstitution of a cell-free system</coref> and identification of <coref min="protein" id="C3">the ubiquitin-carrier protein</coref>, <coref ref="C3" type="APPOS" id="C4">E2</coref>, and <coref min="ligase" id="C5">a novel ubiquitin-protein ligase</coref>, <coref ref="C5" type="APPOS" id="C6">E3</coref>, involved in conjugation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">In most cases, the transcriptional factor NF-kappa B is a heterodimer consisting of <coref min="subunits" id="C7">two subunits</coref>, <coref ref="C7" type="APPOS" id="C8">p50 and p65</coref>, <coref ref="C7" type="RELAT" id="C9">which</coref> are encoded by two distinct genes of the Rel family.</sentence>
+<sentence id="S4"><coref id="C10">p50</coref> is translated as <coref ref="C1" min="precursor" type="IDENT" id="C11">a precursor of 105 kDa</coref>.</sentence>
+<sentence id="S5">The C-terminal domain of <coref ref="C11" type="IDENT" id="C12">the precursor</coref> is rapidly degraded, forming the mature p50 subunit consisted of the N-terminal region of the molecule.</sentence>
+<sentence id="S6">The mechanism of generation of <coref ref="C10" type="IDENT" id="C13">p50</coref> is not known.</sentence>
+<sentence id="S7">It has been suggested that the ubiquitin-proteasome system is involved in the process; however, the specific enzymes involved and the mechanism of <coref id="C14">limited proteolysis</coref>, in <coref ref="C14" type="RELAT" id="C15">which</coref> half of the molecule is spared, have been obscure.</sentence>
+<sentence id="S8"><coref id="C16">Palombella and colleagues</coref> (Palombella, V.J., Rando, O.J., Goldberg, A.L., and Maniatis, T.(1994) Cell 78, 773-785) have shown that <coref id="C17">ubiquitin</coref> is required for the processing in a cell-free system of a truncated, artificially constructed, 60-kDa precursor.</sentence>
+<sentence id="S9"><coref ref="C16" type="PRON" id="C18">They</coref> have also shown that proteasome inhibitors block the processing both in vitro and in vivo.</sentence>
+<sentence id="S10">In this study, we demonstrate <coref ref="C2" min="reconstitution" type="IDENT" id="C19">reconstitution of a cell-free processing system</coref> and demonstrate directly that: (a) the ubiquitin-proteasome system is involved in processing of <coref min="precursor" id="C20">the intact p105 precursor</coref>, (b) conjugation of <coref ref="C17" type="IDENT" id="C21">ubiquitin</coref> to <coref ref="C20" type="IDENT" id="C22">the precursor</coref> is an essential intermediate step in the processing, (c) the recently discovered novel species of <coref min="protein" id="C23">the ubiquitin-carrier protein</coref>, <coref ref="C23" type="APPOS" id="C24">E2-F1</coref>, <coref ref="C23" type="RELAT" id="C25">that</coref> is involved in the conjugation and degradation of p53, is also required for the limited processing of <coref ref="C22" min="precursor" type="IDENT" id="C26">the p105 precursor</coref>, and (d) <coref min="ligase" id="C27">a novel, approximately 320-kDa species of ubiquitin-protein ligase</coref>, is involved in the process.</sentence>
+<sentence id="S11"><coref ref="C27" min="enzyme" type="IDENT" id="C28">This novel enzyme</coref> is distinct from <coref id="C29">E6-AP</coref>, <coref ref="C29" min="ligase" type="APPOS" id="C30">the p53-conjugating ligase</coref>, and from <coref id="C31">E3 alpha</coref>, <coref ref="C31" min="ligase" type="APPOS" id="C32">the "N-end rule" ligase</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

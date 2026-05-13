@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9722600">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9722600</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of E2F-mediated transcription by human T-cell leukemia virus type I Tax protein in a p16(INK4A)-negative T-cell line.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The human T-cell leukemia virus type I (HTLV-I)</coref> is a causative agent of adult T-cell leukemia.</sentence>
+<sentence id="S3">Although <coref min="mechanism" id="C2">the exact mechanism</coref> by <coref ref="C2" type="RELAT" id="C3">which</coref> <coref ref="C1" type="IDENT" id="C4">HTLV-I</coref> contributes to <coref id="C5">leukemogenesis</coref> is still unclear, <coref min="protein" id="C6">the Tax protein</coref> is thought to play a major role in <coref ref="C5" min="process" type="IDENT" id="C7">this process</coref>.</sentence>
+<sentence id="S4"><coref ref="C6" min="polypeptide" type="IDENT" id="C8">This 40-kDa polypeptide</coref> is able to interact with <coref min="suppressor" id="C9">the tumor suppressor p16(INK4A)</coref>.</sentence>
+<sentence id="S5">Consequently, <coref id="C10">Tax</coref> can activate <coref min="pathway" id="C11">the signaling pathway</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> lead to the release of <coref id="C13">E2F</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> in turn induces expression of factors required for cell cycle progression.</sentence>
+<sentence id="S6">In this paper, we demonstrate that <coref ref="C10" type="IDENT" id="C15">Tax</coref> can also activate E2F-mediated transcription independently of <coref ref="C9" type="IDENT" id="C16">p16(INK4A)</coref>.</sentence>
+<sentence id="S7">Indeed, when <coref ref="C15" type="IDENT" id="C17">Tax</coref> is coexpressed with the E2F-1 transcription factor in <coref id="C18">CEM T-cells</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> lack expression of <coref ref="C16" type="IDENT" id="C20">p16(INK4A)</coref>, <coref ref="C17" type="PRON" id="C21">it</coref> strongly potentiates the E2F-dependent activation of a reporter construct driven by a promoter containing <coref min="sites" id="C22">E2F binding sites</coref>.</sentence>
+<sentence id="S8">This stimulation is abrogated by mutations affecting <coref ref="C22" min="sites" type="IDENT" id="C23">the E2F-binding sites</coref>.</sentence>
+<sentence id="S9">In addition, <coref ref="C21" type="IDENT" id="C24">Tax</coref> also stimulates the transcription of <coref min="gene" id="C25">the E2F-1 gene itself</coref>.</sentence>
+<sentence id="S10">Using <coref min="mutants" id="C26">Tax mutants</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> fail to activate either ATF- or NF-kappaB-dependent promoters and different 5' truncation mutants of <coref min="promoter" id="C28">the E2F-1 promoter</coref>, we show that the Tax-dependent transcriptional control of <coref ref="C25" min="gene" type="IDENT" id="C29">the E2F1 gene</coref> involves, at least in part, the ATF binding site located in <coref ref="C28" min="promoter" type="IDENT" id="C30">the E2F-1 promoter</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

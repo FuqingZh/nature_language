@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9862666">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9862666</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factor" id="C1">Nuclear factor of <coref min="cells" id="C2">activated T cells</coref></coref> and AP-1 are insufficient for <coref min="activation" id="C3">IL-2 promoter activation</coref>: requirement for CD28 up-regulation of <coref id="C4">RE/AP</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">IL-2 gene transcription in <coref ref="C2" min="cells" type="IDENT" id="C5">T cells</coref> requires both TCR and costimulatory signals.</sentence>
+<sentence id="S3"><coref ref="C3" min="activation" type="IDENT" id="C6">IL-2 promoter activation in <coref ref="C5" min="cells" type="IDENT" id="C7">Jurkat T cells</coref></coref> stimulated with superantigen presented by Raji B cells requires CD28 activation.</sentence>
+<sentence id="S4">The addition of <coref id="C8">rCTLA4Ig</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> blocks <coref id="C10">CD28</coref> binding to <coref ref="C10" type="PRON" id="C11">its</coref> ligand, to the cultures decreased <coref ref="C6" min="activation" type="IDENT" id="C12">IL-2 promoter activation</coref> by &gt;80%.</sentence>
+<sentence id="S5">Interestingly, <coref id="C13">CTLA4Ig</coref> did not significantly inhibit the activation of either <coref ref="C1" type="IDENT" id="C14">NF of activated T cells (NFAT)</coref> or AP-1 reporters.</sentence>
+<sentence id="S6">Therefore, activation of NFAT and AP-1 is insufficient for <coref ref="C12" min="activation" type="IDENT" id="C15">IL-2 promoter activation</coref>.</sentence>
+<sentence id="S7">In contrast, an RE/AP reporter was blocked by <coref ref="C13" type="IDENT" id="C16">CTLA4Ig</coref> by &gt;90%.</sentence>
+<sentence id="S8">Thus, the requirement for CD28 in <coref ref="C15" min="activation" type="IDENT" id="C17">IL-2 promoter activation</coref> appears to be due to <coref ref="C4" type="IDENT" id="C18">RE/AP</coref> and not <coref type="IDENT" id="C19">the NFAT</coref> or AP-1 sites.</sentence>
+<sentence id="S9">In addition, these data suggest that transcriptional activation of <coref ref="C18" type="IDENT" id="C20">RE/AP</coref> is not mediated by <coref ref="C19" type="IDENT" id="C21">NFAT</coref>, because activation of a NFAT reporter is not affected by the addition of <coref ref="C16" type="IDENT" id="C22">CTLA4Ig</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8955173">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8955173</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref id="C1">nuclear factor-kappaB</coref> via <coref id="C2">T cell receptor</coref> requires a Raf kinase and Ca2+ influx.</sentence>
+<sentence id="S2">Functional synergy between Raf and <coref id="C43">calcineurin</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Signals transduced via <coref ref="C2" type="IDENT" id="C3">the TCR</coref> activate <coref ref="C1" min="transcription factor" type="IDENT" id="C4">the transcription factor nuclear factor-kappaB (NF-kappaB)</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref>, in turn, is critical to the transcriptional induction of many genes important for the proliferation and expression of a differentiated phenotype.</sentence>
+<sentence id="S4">Treatment of T cells with <coref min="activator" id="C6">the protein kinase C activator PMA</coref> in combination with <coref id="C7">Ca2+ ionophores</coref> mimics this process, and <coref ref="C6 C7" min="agents" type="WHOLE-PART" id="C8">the two agents</coref> are often substituted for <coref min="stimulation" id="C11">TCR stimulation</coref>, bypassing <coref ref="C3" type="IDENT" id="C9">the TCR</coref>.</sentence>
+<sentence id="S5">Here we identify intracellular signaling components involved in <coref min="activation" id="C39">activation of <coref ref="C4" type="IDENT" id="C10">NF-kappaB</coref> following <coref ref="C11" min="stimulation" type="IDENT" id="C12">TCR stimulation</coref></coref>.</sentence>
+<sentence id="S6">TCR signaling was triggered by treating Jurkat T cells with <coref id="C18">PHA</coref> or anti-CD3 Abs, and <coref ref="C39" min="activation" type="IDENT" id="C45">NF-kappaB activation</coref> was monitored by electrophoretic mobility shift assays and/or by kappaB-dependent reporter assays.</sentence>
+<sentence id="S7">Contrary to <coref id="C13">the idea</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> protein kinase C is involved in <coref ref="C9" type="IDENT" id="C15"><coref ref="C39" min="activation" type="IDENT" id="C28">TCR-mediated</coref> activation of <coref ref="C10" type="IDENT" id="C16">NF-kappaB</coref></coref>, <coref min="doses" id="C23">high doses of <coref id="C21">staurosporine</coref></coref> did not interfere with activation of <coref ref="C16" type="IDENT" id="C17">NF-kappaB</coref> by <coref ref="C18" type="IDENT" id="C19">PHA</coref>, while <coref ref="C23" min="dose" type="IDENT" id="C24">the same dose of <coref ref="C21" type="IDENT" id="C22">staurosporine</coref></coref> completely blocked activation by <coref ref="C6" type="IDENT" id="C20">PMA</coref>.</sentence>
+<sentence id="S8"><coref ref="C19" type="IDENT" id="C25">PHA-induced</coref> kappaB-dependent reporter activity was, however, effectively blocked by a dominant negative form of <coref id="C41">Raf-1</coref>, suggesting a critical role for a Raf kinase.</sentence>
+<sentence id="S9"><coref ref="C28" min="activation" type="IDENT" id="C29">The <coref ref="C15" type="IDENT" id="C26">TCR-mediated</coref> activation of <coref ref="C16" type="IDENT" id="C27">NF-kappaB</coref></coref> was also dependent on <coref min="influx" id="C31">a Ca2+ influx</coref>, because <coref min="blocker" id="C33">the Ca2+ channel blocker</coref>, <coref ref="C33" type="APPOS" id="C34">SK&amp;F 96365</coref>, as well as <coref min="agents" id="C35">other agents</coref> <coref ref="C35" type="RELAT" id="C36">that</coref> prevented <coref ref="C31" min="influx" type="IDENT" id="C37">the Ca2+ influx</coref>, inhibited <coref ref="C29" min="activation" type="IDENT" id="C38">NF-kappaB activation</coref>.</sentence>
+<sentence id="S10">Cotransfection of a constitutively active form of calcineurin largely substituted for the Ca2+ requirement and reversed the blockade by <coref ref="C34" type="IDENT" id="C40">SK&amp;F 96365</coref>.</sentence>
+<sentence id="S11">Consistent with these observations, coexpression of constitutively active forms of <coref ref="C41" type="IDENT" id="C42">Raf-1</coref> and <coref ref="C43" type="IDENT" id="C44">calcineurin</coref> synergistically induced kappaB-dependent reporter activity, suggesting a physiologically relevant functional interaction between the kinase and the phosphatase.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

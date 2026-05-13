@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9285527">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9285527</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The carboxyl-terminal cytoplasmic domain of <coref id="C1">CD36</coref> is required for oxidized low-density lipoprotein modulation of <coref min="activity" id="C2">NF-kappaB activity</coref> by tumor necrosis factor-alpha.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The binding of <coref id="C3">oxidized low-density lipoprotein (Ox LDL)</coref> by <coref id="C4">monocyte-macrophages</coref> causes pleiotropic effects, including changes in gene expression, and is thought to represent an early event in atherogenesis.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C5">The integral membrane glycoprotein CD36</coref> appears to play a physiological role in binding and uptake of <coref ref="C3" type="IDENT" id="C6">Ox LDL</coref> by <coref ref="C4" type="IDENT" id="C7">monocyte-macrophages</coref>, although the molecular events associated with CD36-Ox LDL interaction are unknown.</sentence>
+<sentence id="S4">To approach this issue, we used <coref min="cells" id="C8">CD36 transfected Chinese hampster ovary (CHO) cells</coref>, exposed <coref ref="C8" type="PRON" id="C9">them</coref> to <coref ref="C6" type="IDENT" id="C10">Ox LDL</coref>, and determined changes in <coref ref="C2" min="activity" type="IDENT" id="C11">the activity of the transcription factor NF-kappaB</coref>.</sentence>
+<sentence id="S5">We report here that <coref ref="C10" type="IDENT" id="C12">Ox LDL</coref> enhanced DNA binding activity of nuclear extracts to an NF-kappaB sequence following activation of CD36-producing CHO cells with the proinflammatory cytokine tumor necrosis factor-alpha (TNF-alpha).</sentence>
+<sentence id="S6">This enhanced DNA binding activity was inhibited by coincubation of <coref ref="C8" min="cells" type="IDENT" id="C13">CD36 transfected cells</coref> with the human CD36-specific antibody OKM5.</sentence>
+<sentence id="S7">We also determined that activation of NF-kappaB DNA binding activity required an intact carboxyl-terminal cytoplasmic segment on CD36.</sentence>
+<sentence id="S8">Our results support <coref id="C14">the idea</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> human CD36 mediates signal transduction events in response to <coref ref="C12" type="IDENT" id="C16">Ox LDL</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

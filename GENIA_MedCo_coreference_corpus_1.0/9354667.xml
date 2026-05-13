@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9354667">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9354667</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">PU.1/Pip and basic helix loop helix zipper transcription factors interact with binding sites in <coref min="promoter" id="C1">the CD20 promoter</coref> to help confer <coref min="expression" id="C2">lineage- and stage-specific expression of <coref min="cd20" id="C3">CD20 in B lymphocytes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">CD20</coref> is a B-lineage-specific gene expressed at <coref min="development" id="C5">the pre-B-cell stage of B-cell development</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> disappears on differentiation to plasma cells.</sentence>
+<sentence id="S3">As such, <coref ref="C4" type="PRON" id="C7">it</coref> serves as an excellent paradigm for the study of lineage and developmental stage-specific gene expression.</sentence>
+<sentence id="S4">Using in vivo footprinting we identified <coref min="sites" id="C8">two sites in the promoter at -45 and -160</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> were occupied only in CD20+ B cells.</sentence>
+<sentence id="S5">The -45 site is <coref id="C10">an E box</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> binds basic helix-loop-helix-zipper proteins whereas the -160 site is <coref min="site" id="C12">a composite PU.1 and Pip binding site</coref>.</sentence>
+<sentence id="S6">Transfection studies with reporter constructs and various expression vectors verified the importance of <coref ref="C8" min="sites" type="IDENT" id="C13">these sites</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" min="site" type="IDENT" id="C14">The composite PU.1 and Pip site</coref> likely accounts for <coref ref="C2" min="expression" type="IDENT" id="C15">both lineage and stage-specific expression of <coref ref="C4" type="IDENT" id="C16">CD20</coref></coref> whereas the CD20 E box binding proteins enhance overall promoter activity and may link <coref ref="C1" type="IDENT" id="C17">the promoter</coref> to a distant enhancer.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

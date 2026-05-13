@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8196620">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8196620</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">Lipopolysaccharide induction of tissue factor gene expression in <coref min="cells" id="C2">monocytic cells</coref></coref> is mediated by <coref min="binding" id="C3">binding of <coref min="heterodimers" id="C4">c-Rel/p65 heterodimers</coref> to <coref min="site" id="C5">a kappa B-like site</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Exposure of <coref ref="C2" min="cells" type="IDENT" id="C6">monocytic cells</coref> to <coref id="C7">bacterial lipopolysaccharide (LPS)</coref> activates the NF-kappa B/Rel family of proteins and leads to the rapid induction of inflammatory gene products, including <coref id="C8">tissue factor (TF)</coref>.</sentence>
+<sentence id="S3"><coref ref="C8" type="IDENT" id="C9">TF</coref> is the primary cellular initiator of the coagulation protease cascades.</sentence>
+<sentence id="S4">Here we report the characterization of <coref min="complex" id="C10">a nuclear complex from <coref ref="C6" min="cells" type="IDENT" id="C11">human monocytic cells</coref></coref> <coref ref="C11" type="RELAT" id="C12">that</coref> bound to <coref ref="C5" min="site" type="IDENT" id="C13">a kappa B-like site</coref>, <coref ref="C13" type="APPOS" id="C14">5'-CGGAGTTTCC-3</coref>', in the 5'-flanking region of <coref min="gene" id="C15">the human TF gene</coref>.</sentence>
+<sentence id="S5"><coref ref="C10" min="complex" type="IDENT" id="C16">This nuclear complex</coref> was activated by <coref id="C17"><coref ref="C7" type="IDENT" id="C18">LPS</coref> with kinetics</coref> <coref ref="C17" type="RELAT" id="C19">that</coref> preceded induction of <coref ref="C15" min="gene" type="IDENT" id="C20">the TF gene</coref>.</sentence>
+<sentence id="S6">In vitro binding studies demonstrated that <coref ref="C13" min="site" type="IDENT" id="C21">the TF site</coref> bound translated c-Rel and p65 homodimers but not p50/p65 heterodimers or p50 homodimers.</sentence>
+<sentence id="S7">Base-pair substitutions in <coref ref="C21" min="site" type="IDENT" id="C22">the TF site</coref> indicated that the presence of a cytosine at position 1 precluded binding of NF-kappa B.</sentence>
+<sentence id="S8">In fact, under low-ionic-strength conditions, <coref ref="C20" min="complex" type="IDENT" id="C23">the TF complex</coref> did not migrate with translated p50/p65 dimers but instead comigrated with <coref ref="C4" type="IDENT" id="C24">c-Rel/p65 dimers</coref>.</sentence>
+<sentence id="S9">Antibodies against the NF-kappa B and Rel proteins and UV cross-linking studies revealed the presence of <coref ref="C24" type="IDENT" id="C25">c-Rel and p65</coref> and the absence of p50 in <coref ref="C23" min="complex" type="IDENT" id="C26">the TF complex</coref> and further showed that <coref ref="C24" min="heterodimers" type="IDENT" id="C27">c-Rel/p65 heterodimers</coref> selectively bound to <coref ref="C22" min="site" type="IDENT" id="C28">the TF kappa B-like site</coref>.</sentence>
+<sentence id="S10">Functional studies indicated that <coref ref="C28" min="site" type="IDENT" id="C29">the TF site</coref> conferred LPS inducibility on a heterologous promoter and was transactivated by <coref ref="C27" type="IDENT" id="C30">c-Rel or p65</coref>.</sentence>
+<sentence id="S11">Taken together, our results demonstrated that <coref ref="C3" min="binding" type="IDENT" id="C31">binding of <coref ref="C30" min="heterodimers" type="IDENT" id="C32">c-Rel/p65 heterodimers</coref> to <coref ref="C28" min="site" type="IDENT" id="C33">a novel kappa B-like site</coref></coref> mediated <coref ref="C1" min="induction" type="IDENT" id="C34">LPS induction of TF gene expression in <coref ref="C11" min="cells" type="IDENT" id="C35">monocytic cells</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

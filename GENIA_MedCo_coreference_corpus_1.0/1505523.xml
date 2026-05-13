@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1505523">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1505523</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transactivation" id="C1">TAR-independent transactivation</coref> by <coref id="C2">Tat</coref> in <coref min="cells" id="C3">cells derived from the CNS</coref>: a novel mechanism of <coref id="C4">HIV-1</coref> gene regulation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="Tat protein" type="IDENT" id="C5">The Tat protein of <coref ref="C4" type="IDENT" id="C6">human immunodeficiency virus type 1 (HIV-1)</coref></coref> is essential for productive infection and is a potential target for antiviral therapy.</sentence>
+<sentence id="S3"><coref ref="C5" type="IDENT" id="C7">Tat</coref>, <coref ref="C7" min="activator" type="APPOS" id="C8">a potent activator of <coref ref="C6" type="IDENT" id="C9">HIV-1</coref> gene expression</coref>, serves to greatly increase the rate of transcription directed by <coref min="promoter" id="C10">the viral promoter</coref>.</sentence>
+<sentence id="S4"><coref min="induction" id="C11">This induction</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> seems to be an important component in the progression of acquired immune deficiency syndrome (AIDS), may be due to <coref id="C13">increased transcriptional initiation, increased transcriptional elongation</coref>, or a combination of <coref ref="C13" min="processes" type="IDENT" id="C14">these processes</coref>.</sentence>
+<sentence id="S5">Much attention has been focused on the interaction of <coref ref="C7" type="IDENT" id="C15">Tat</coref> with <coref min="RNA target" id="C16">a specific RNA target termed TAR (transactivation responsive)</coref> <coref ref="C16" type="RELAT" id="C17">which</coref> is present in the leader sequence of all <coref ref="C9" type="IDENT" id="C18">HIV-1</coref> mRNAs.</sentence>
+<sentence id="S6">This interaction is believed to be an important component of the mechanism of transactivation.</sentence>
+<sentence id="S7">In this report we demonstrate that in <coref ref="C3" min="cells" type="IDENT" id="C19">certain CNS-derived cells</coref> <coref ref="C15" type="IDENT" id="C20">Tat</coref> is capable of activating <coref ref="C18" type="IDENT" id="C21">HIV-1</coref> through a TAR-independent pathway.</sentence>
+<sentence id="S8"><coref min="element" id="C22">A Tat-responsive element</coref> is found upstream within <coref ref="C10" min="promoter" type="IDENT" id="C23">the viral promoter</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> in glial-derived cell lines allows transactivation in the absence of <coref ref="C16" type="IDENT" id="C25">TAR</coref>.</sentence>
+<sentence id="S9">Deletion mapping and hybrid promoter constructs demonstrate that <coref ref="C22" min="element" type="IDENT" id="C26">the newly identified Tat-responsive element</coref> corresponds to a sequence within the viral long terminal repeat (LTR) previously identified as <coref min="enhancer" id="C27">the <coref ref="C21" type="IDENT" id="C28">HIV-1</coref> enhancer</coref>, or <coref ref="C27" min="domain" type="OTHER" id="C29">NF-kappa B domain</coref>.</sentence>
+<sentence id="S10">DNA band-shift analysis reveals <coref min="activity" id="C30"><coref min="activity" id="C31">NF-kappa B binding activity</coref> in <coref id="C32">glial cells</coref></coref> <coref ref="C30" type="RELAT" id="C33">that</coref> differs from <coref ref="C31" type="PRON" id="C34">that</coref> present in T lymphoid cells.</sentence>
+<sentence id="S11">Further, we observe that TAR-deleted mutants of <coref ref="C28" type="IDENT" id="C35">HIV-1</coref> demonstrate normal late gene expression in <coref ref="C32" type="IDENT" id="C36">glial cells</coref> as evidenced by syncytia formation and production of viral p24 antigen.</sentence>
+<sentence id="S12">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

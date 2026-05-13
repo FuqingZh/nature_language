@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9765256">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9765256</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Prostaglandin E2</coref> Up-regulates HIV-1 long terminal repeat-driven gene activity in T cells via <coref min="pathways" id="C2">NF-kappaB-dependent and -independent signaling pathways</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Replication of <coref id="C3">human immunodeficiency virus type-1 (HIV-1)</coref> is highly dependent on the state of activation of the infected cells and is modulated by interactions between viral and host cellular factors.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C4">Prostaglandin E2 (PGE2)</coref>, <coref ref="C4" min="molecule" type="APPOS" id="C5">a pleiotropic immunomodulatory molecule</coref>, is observed at elevated levels during HIV-1 infection as well as during the course of other pathogenic infections.</sentence>
+<sentence id="S4">In 1G5, a Jurkat-derived T cell line stably transfected with a luciferase gene driven by HIV-1 long terminal repeat (LTR), we found that <coref ref="C4" type="IDENT" id="C6">PGE2</coref> markedly enhanced HIV-1 LTR-mediated reporter gene activity.</sentence>
+<sentence id="S5">Experiments have been conducted to identify second messengers involved in this PGE2-dependent up-regulating effect on the regulatory element of <coref ref="C3" type="IDENT" id="C7">HIV-1</coref>.</sentence>
+<sentence id="S6">In this study, we present evidence indicating that signal transduction pathways induced by <coref ref="C6" type="IDENT" id="C8">PGE2</coref> necessitate the participation of cyclic AMP, protein kinase A, and Ca2+.</sentence>
+<sentence id="S7">Experiments conducted with different HIV-1 LTR-based vectors suggested that PGE2-mediated activation effect on <coref min="transcription" id="C9">HIV-1 transcription</coref> was transduced via <coref ref="C2" min="pathways" type="IDENT" id="C10">both NF-kappaB-dependent and -independent signaling pathways</coref>.</sentence>
+<sentence id="S8">The involvement of NF-kappaB in the PGE2-dependent activating effect on <coref ref="C9" min="transcription" type="IDENT" id="C11">HIV-1 transcription</coref> was further confirmed using a kappaB-regulated luciferase encoding vector and by electrophoretic mobility shift assays.</sentence>
+<sentence id="S9">Results from Northern blot and flow cytometric analyses, as well as the use of a selective antagonist indicated that PGE2 modulation of HIV-1 LTR-driven reporter gene activity in studied T lymphoid cells is transduced via the EP4 receptor subtype.</sentence>
+<sentence id="S10">These results suggest that secretion of <coref ref="C8" type="IDENT" id="C12">PGE2</coref> by macrophages in response to infection or inflammatory activators could induce signaling events resulting in activation of proviral DNA present into T cells latently infected with <coref ref="C7" type="IDENT" id="C13">HIV-1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

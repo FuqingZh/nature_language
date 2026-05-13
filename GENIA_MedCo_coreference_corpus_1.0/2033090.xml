@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2033090">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2033090</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Demonstration of <coref min="receptors" id="C1">estrogen and progesterone receptors</coref> as well as <coref min="antigens" id="C2">Ki-67 and p-145 antigens</coref> in <coref min="cells" id="C3">single tumor cells</coref> from blood and <coref id="C4">pleural effusions</coref> using <coref id="C5">a slide assay</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We describe <coref ref="C5" type="IDENT" id="C6">a slide assay</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> allows the demonstration of antigens localized in the nucleus from isolated white blood cells as well as from <coref ref="C3" min="cells" type="IDENT" id="C8">single tumor cells</coref> derived from <coref id="C9">malignant effusions</coref>.</sentence>
+<sentence id="S3">With <coref ref="C2" min="antibodies" type="IDENT" id="C10">the antibodies Ki-67 and anti-p-145</coref> an increased rate of nuclear and nucleolar staining resulted in cells from highly malignant lymphomas.</sentence>
+<sentence id="S4">An almost identical reaction was obtained when <coref min="cells" id="C11">tumor cells from <coref ref="C9" type="IDENT" id="C12">malignant effusions</coref></coref> were tested.</sentence>
+<sentence id="S5">Cells isolated from the blood of patients with leukemic spread of lymphomas of low malignancy yielded <coref min="staining" id="C13">a weak staining</coref> comparable to <coref ref="C13" type="PRON" id="C14">that</coref> of normal mesothelial cells from non-tumorous cavity fluids.</sentence>
+<sentence id="S6">The detection of <coref ref="C1" min="receptors" type="IDENT" id="C15">estrogen and progesterone receptors (<coref ref="C15" type="OTHER" id="C16">ER</coref> and <coref ref="C15" type="OTHER" id="C17">PR</coref>)</coref> localized in the cell nucleus can be achieved by <coref ref="C6" min="assay" type="IDENT" id="C18">the same assay</coref>.</sentence>
+<sentence id="S7">The reaction is enhanced by incubation of <coref ref="C11" min="cells" type="IDENT" id="C19">the tumor cells</coref> for 30 min at 37 degrees C prior to fixation.</sentence>
+<sentence id="S8"><coref ref="C4" type="IDENT" id="C20">Pleural effusions</coref> from 20 patients with breast cancer were tested.</sentence>
+<sentence id="S9"><coref ref="C16" type="IDENT" id="C21">ER</coref> was positive in 13 and <coref ref="C17" type="IDENT" id="C22">PR</coref> was positive in 12 of the 20 samples.</sentence>
+<sentence id="S10">In 5 cases there was a divergent reaction with <coref ref="C21" type="IDENT" id="C23">ER</coref> and <coref ref="C22" type="IDENT" id="C24">PR</coref> antibody.</sentence>
+<sentence id="S11">The hormone receptors of <coref min="tumor" id="C25">the primary tumor</coref> were known in 15 <coref ref="C23" type="IDENT" id="C26">(ER)</coref> and 14 <coref ref="C24" type="IDENT" id="C27">(PR)</coref> patients, respectively.</sentence>
+<sentence id="S12">In each cohort there was only one case with a negative reaction of <coref ref="C25" type="IDENT" id="C28">the primary tumor</coref> and a positive reaction with <coref ref="C19" min="cells" type="IDENT" id="C29">the isolated tumor cells</coref> from <coref ref="C20" type="IDENT" id="C30">the pleural effusions</coref>.</sentence>
+<sentence id="S13">These results indicate that the demonstration of hormone receptor proteins in cells from <coref ref="C12" type="IDENT" id="C31">malignant effusions</coref> is possible and that there is a correlation with the status of the primary site of cancer.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

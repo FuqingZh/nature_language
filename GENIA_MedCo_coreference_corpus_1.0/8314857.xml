@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8314857">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8314857</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref id="C2">1,25-Dihydroxy vitamin D3</coref> and <coref id="C3">12-O-tetradecanoyl phorbol-13-acetate</coref></coref> synergistically induce monocytic cell differentiation: <coref id="C4">FOS</coref> and <coref id="C5">RB expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C6"><coref ref="C2" type="IDENT" id="C7">1,25-dihydroxy vitamin D3</coref> and <coref ref="C3" min="acetate" type="IDENT" id="C8">12-O-tetradecanoyl phorbol-13-acetate (TPA)</coref></coref> interact synergistically to induce monocytic differentiation of U937 histiocytic lymphoma cells.</sentence>
+<sentence id="S3">Addition of <coref ref="C8" type="IDENT" id="C9">TPA</coref> causes an otherwise ineffective dose of <coref ref="C7" type="IDENT" id="C10">1,25-dihydroxy vitamin D3</coref> to induce <coref id="C11">differentiation</coref>.</sentence>
+<sentence id="S4"><coref ref="C11" min="differentiation" type="IDENT" id="C12">The induced differentiation</coref> depends on the simultaneous (vs. sequential) presence of <coref ref="C6" type="IDENT" id="C13">both agents</coref>.</sentence>
+<sentence id="S5">The kinetics of <coref ref="C12" min="differentiation" type="IDENT" id="C14">induced differentiation</coref> are consistent with a G1 specific cellular response to initiate the metabolic cascade culminating in cell differentiation.</sentence>
+<sentence id="S6"><coref ref="C14" min="differentiation" type="IDENT" id="C15">The induced differentiation</coref> occurs with down-regulation of <coref ref="C4" type="IDENT" id="C16">c-fos protein</coref> and an accompanying up-regulation of <coref ref="C5" min="expression" type="IDENT" id="C17">RB protein expression</coref>, consistent with a possible need for up-regulated RB expression to maintain a given differentiated phenotype and suppress <coref id="C18">transcriptional activators</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> might typically be associated with proliferation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

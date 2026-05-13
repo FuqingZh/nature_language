@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9925930">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9925930</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcription factor effects on chromosome constitution of cell hybrids.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">When immunoglobulin (Ig)-secreting plasmacytomas are fused to a T-cell lymphoma, Ig gene expression ceases in greater than 95% of the resulting hybrids.</sentence>
+<sentence id="S3">In <coref min="hybrids" id="C1"><coref min="hybrids" id="C2">the rare hybrids</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> continue to express Ig</coref>, all other tested B lymphocyte-specific genes also remain active.</sentence>
+<sentence id="S4"><coref min="frequency" id="C4">The low frequency</coref> with <coref ref="C4" type="RELAT" id="C5">which</coref> <coref ref="C1" min="hybrids" type="IDENT" id="C6">these Ig-expressing hybrids</coref> are recovered, along with <coref id="C7">the fact</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> cell fusions can lead to <coref min="loss" id="C9">chromosome loss</coref>, led us to propose that this rare phenotype was due to loss of a T-cell-derived chromosome encoding a factor or factors with gene silencing activity.</sentence>
+<sentence id="S5">To identify the relevant chromosome, we have used a polymerase chain reaction (PCR)-assisted method of chromosome mapping to analyze <coref min="hybrids" id="C10">both Ig-silenced (common) and Ig-expressing (rare) hybrids</coref>.</sentence>
+<sentence id="S6">Although no single chromosome was found to correlate with Ig gene silencing, we discovered that <coref ref="C10" min="types" type="IDENT" id="C11">the two types of <coref id="C12">hybrids</coref></coref> had undergone distinct patterns of <coref ref="C9" min="loss" type="IDENT" id="C13">chromosome loss</coref>.</sentence>
+<sentence id="S7">Moreover, we found that ectopic expression of a B-cell-specific transcription factor (Oct-2) dramatically altered both the phenotype and chromosome constitution of <coref ref="C12" type="IDENT" id="C14">hybrids</coref> arising in these cell fusions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

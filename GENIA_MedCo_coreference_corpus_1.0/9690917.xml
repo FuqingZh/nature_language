@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9690917">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9690917</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of gamma-IFN responsive genes in scavenger receptor over-expressing monocytes is associated with <coref id="C1">xanthomatosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have recently described an inherited over-expression of <coref id="C2">the macrophage scavenger receptor (SR)</coref> in <coref min="monocytes" id="C3">blood monocytes from members of a kindred</coref>, only two of <coref ref="C3" type="PRON" id="C4">whom</coref> displayed extensive xanthomatosis.</sentence>
+<sentence id="S3">Using mRNA differential display we demonstrated abnormally high expression of the signal transducer and activator of transcription (STAT1alpha) in <coref min="monocytes" id="C5">monocytes from the proband II-2</coref>.</sentence>
+<sentence id="S4">Expression of <coref id="C6">gamma-interferon inducible protein 10 (IP-10)</coref>, <coref ref="C6" type="APPOS" id="C7">a STAT1alpha-responsive gene and mediator of inflammatory response</coref>, was also abnormally expressed in <coref ref="C5" min="monocytes" type="IDENT" id="C8">the monocytes from II-2</coref>.</sentence>
+<sentence id="S5"><coref id="C9">Over-expression</coref> of both genes was restricted to <coref ref="C8" min="monocytes" type="IDENT" id="C10">monocytes from II-2</coref> and was not observed in monocytes from the clinically unaffected family members, unlike <coref ref="C9" type="PRON" id="C11">that</coref> of <coref ref="C2" type="IDENT" id="C12">SR</coref>.</sentence>
+<sentence id="S6">Gel retardation assays with THP-1 cell extracts identified gamma-IFN inducible DNA binding activity to three potential STATI DNA binding elements in the human IP-10 promoter region from nucleotides - 245 to - 188.</sentence>
+<sentence id="S7">Taken together these results suggest that gamma-interferon mediated cell activation is responsible for STAT1alpha-induced transcription of <coref ref="C6" min="gene" type="IDENT" id="C13">the IP-10 gene</coref> in THP-1 macrophages as well as in <coref ref="C10" min="monocytes" type="IDENT" id="C14">monocytes from II-2</coref>.</sentence>
+<sentence id="S8">Analysis of monocytes from <coref min="subjects" id="C15">familial hypercholesterolemic (FH) subjects</coref>, <coref ref="C15" type="RELAT" id="C16">who</coref> frequently develop <coref ref="C1" type="IDENT" id="C17">xanthomatosis</coref>, revealed a significant number of subjects with elevated STAT1alpha and IP-10 expression.</sentence>
+<sentence id="S9">Our data suggest that the inflammatory effects of gamma-IFN signaling could play a role in foam cell formation and <coref ref="C17" type="IDENT" id="C18">xanthomatosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

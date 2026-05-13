@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10329625">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10329625</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Disruption of alpha beta but not of gamma delta T cell development by overexpression of <coref id="C1">the helix-loop-helix protein Id3</coref> in committed T cell progenitors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="expression" id="C2">Enforced expression of <coref ref="C1" type="IDENT" id="C3">Id3</coref></coref>, <coref ref="C2" type="RELAT" id="C4">which</coref> has the capacity to inhibit many basic helix-loop-helix (bHLH) transcription factors, in <coref min="cells" id="C5">human CD34(+) hematopoietic progenitor cells</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> have not undergone <coref min="rearrangements" id="C7">T cell receptor (TCR) gene rearrangements</coref> inhibits development of the transduced cells into <coref min="cells" id="C8">TCRalpha beta and gamma delta cells</coref> in <coref min="culture" id="C9">a fetal thymic organ culture (FTOC)</coref>.</sentence>
+<sentence id="S3">Here we document that <coref min="overexpression" id="C10">overexpression of <coref ref="C3" type="IDENT" id="C11">Id3</coref></coref>, in <coref id="C12">progenitors</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> have initiated <coref ref="C7" min="rearrangements" type="IDENT" id="C14">TCR gene rearrangements (pre-T cells)</coref>, inhibits development into TCRalpha beta but not into TCRgamma delta T cells.</sentence>
+<sentence id="S4">Furthermore, <coref ref="C11" type="IDENT" id="C15">Id3</coref> impedes expression of recombination activating genes and downregulates pre-Talpha mRNA.</sentence>
+<sentence id="S5">These observations suggest <coref min="mechanisms" id="C16">possible mechanisms</coref> by <coref ref="C16" type="PRON" id="C17">which</coref> <coref ref="C10" min="overexpression" type="IDENT" id="C18">Id3 overexpression</coref> can differentially affect development of <coref ref="C14" min="cells" type="IDENT" id="C19">pre-T cells</coref> into <coref ref="C8" min="cells" type="IDENT" id="C20">TCRalpha beta and gamma delta cells</coref>.</sentence>
+<sentence id="S6">We also observed that <coref min="cells" id="C21">cell surface CD4(-)CD8(-)CD3(-) cells with rearranged TCR genes</coref> developed from Id3-transduced but not from control-transduced pre-T cells in <coref ref="C9" type="IDENT" id="C22">an FTOC</coref>.</sentence>
+<sentence id="S7"><coref ref="C21" min="cells" type="IDENT" id="C23">These cells</coref> had properties of both natural killer (NK) and pre-T cells.</sentence>
+<sentence id="S8">These findings suggest that bHLH factors are required to control T cell development after the T/NK developmental checkpoint.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8631821">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8631821</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Structural and functional characterization of <coref min="promoter" id="C1">the human CD36 gene promoter</coref>: identification of <coref min="site" id="C2">a proximal PEBP2/CBF site</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">CD36</coref> is a cell surface glycoprotein composed of <coref min="chain" id="C4">a single polypeptide chain</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> interacts with thrombospondin, collagens type I and IV, oxidized low density lipoprotein, fatty acids, anionic phospholipids, and erythrocytes parasitized with Plasmodium falciparum.</sentence>
+<sentence id="S3"><coref ref="C3" type="PRON" id="C6">Its</coref> expression is restricted to <coref min="types" id="C7">a few cell types, including monocyte/macrophages</coref>.</sentence>
+<sentence id="S4">In <coref ref="C7" type="IDENT" id="C8">these cells</coref>, <coref ref="C3" type="IDENT" id="C9">CD36</coref> is involved in phagocytosis of apoptotic cells, and foam cell formation by uptake of oxidized low density lipoprotein.</sentence>
+<sentence id="S5">To study <coref min="mechanisms" id="C10">the molecular mechanisms</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> control the transcription of <coref min="gene" id="C12">the CD36 gene in <coref id="C13">monocytic cells</coref></coref> we have isolated and analyzed <coref ref="C1" min="promoter" type="IDENT" id="C14">the CD36 promoter</coref>.</sentence>
+<sentence id="S6">Transient expression experiments of 5'-deletion fragments of <coref ref="C14" min="promoter" type="IDENT" id="C15">the CD36 promoter</coref> coupled to luciferase demonstrated that as few as 158 base pairs upstream from <coref min="site" id="C16">the transcription initiation site</coref> were sufficient to direct the monocyte-specific transcription of the reporter gene.</sentence>
+<sentence id="S7">Within <coref ref="C16" min="region" type="IDENT" id="C17">the above region</coref>, the fragment spanning nucleotides -158 to -90 was required for optimal transcription in <coref ref="C13" type="IDENT" id="C18">monocytic cells</coref>.</sentence>
+<sentence id="S8">Biochemical analysis of <coref ref="C17" min="region" type="IDENT" id="C19">the region -158/-90</coref> revealed <coref ref="C2" min="site" type="OTHER" id="C20">a binding site for transcription factors of <coref min="family" id="C21">the polyomavirus enhancer-binding protein 2/core-binding factor (PEBP2/CBF) family</coref> at position -103</coref>.</sentence>
+<sentence id="S9">Disruption of <coref ref="C2" min="site" type="IDENT" id="C22">the PEBP2/CBF site</coref> markedly diminished the role of the PEBP2/CBF factors in the constitutive transcription of <coref ref="C12" min="gene" type="IDENT" id="C23">the CD36 gene</coref>.</sentence>
+<sentence id="S10">The involvement of <coref min="members" id="C24">members of <coref ref="C21" min="family" type="IDENT" id="C25">the PEBP2/CBF family</coref></coref> in chromosome translocations associated with acute myeloid leukemia, and in the transcriptional regulation of the myeloid-specific genes encoding for myeloperoxidase, elastase, and the colony-stimulating factor receptor, highlights the relevance of the regulation of <coref ref="C15" min="promoter" type="IDENT" id="C26">the CD36 gene promoter in <coref ref="C18" type="IDENT" id="C27">monocytic cells</coref></coref> by <coref ref="C24" min="members" type="IDENT" id="C28">members of <coref ref="C25" min="family" type="IDENT" id="C29">the PEBP2/CBF family</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

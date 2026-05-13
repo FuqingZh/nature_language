@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8468462">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8468462</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Costimulation of peripheral blood T cell activation by <coref id="C1">human endothelial cells</coref>.</sentence>
+<sentence id="S2"><coref id="C2">Enhanced IL-2 transcription</coref> correlates with increased c-fos synthesis and increased Fos content of <coref id="C3">AP-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref ref="C1" min="cells" type="IDENT" id="C4">Endothelial cells (EC)</coref> act as APC for <coref id="C5">resting PBL</coref> in vitro, and may have important roles in vivo in the pathogenesis of allograft rejection and delayed hypersensitivity.</sentence>
+<sentence id="S4">We previously reported that <coref ref="C4" type="IDENT" id="C6">human umbilical vein EC</coref> provide costimulatory signals to PHA-stimulated PBL via <coref id="C7">CD2:lymphocyte function-associated Ag-3</coref> and an unidentified ligand pair, resulting in <coref id="C8">a three- to eight-fold enhancement of IL-2 production</coref>.</sentence>
+<sentence id="S5">The physiologic relevance of <coref ref="C8" type="IDENT" id="C9">this increase</coref> was demonstrated by the proliferative advantage provided by <coref ref="C4" type="IDENT" id="C10">EC</coref> to <coref id="C11">PBL</coref> suboptimally stimulated with mAb OKT3.</sentence>
+<sentence id="S6">We now report that EC costimulation causes increased levels of IL-2 mRNA as a result of <coref ref="C2" min="transcription" type="IDENT" id="C12">increased IL-2 transcription</coref> in <coref ref="C11" type="IDENT" id="C13">PBL</coref>.</sentence>
+<sentence id="S7">We therefore examined the effects of <coref ref="C10" type="IDENT" id="C14">EC</coref> on T cell nuclear factors known to regulate <coref min="transcription" id="C15">IL-2 transcription</coref>, including c-jun and c-fos-two components of <coref id="C16">the transcription factor AP-1</coref>, <coref ref="C16" type="APPOS" id="C17">NFAT</coref>, and others.</sentence>
+<sentence id="S8"><coref ref="C13" type="IDENT" id="C18">PBL</coref> constitutively express c-jun transcripts, and the level of c-jun mRNA is not altered by <coref id="C19">PHA activation</coref> in the absence or presence of <coref ref="C14" type="IDENT" id="C20">EC</coref>.</sentence>
+<sentence id="S9">In contrast, <coref id="C21">c-fos mRNA</coref> is absent from resting T cells and is induced on <coref ref="C19" min="activation" type="IDENT" id="C22">PHA activation</coref>.</sentence>
+<sentence id="S10"><coref ref="C20" type="IDENT" id="C23">EC alone</coref> do not induce <coref ref="C21" type="IDENT" id="C24">c-fos mRNA</coref> but augment the level of <coref ref="C24" type="IDENT" id="C25">c-fos mRNA</coref> in PHA-activated T cells by 3- to 10-fold.</sentence>
+<sentence id="S11">This effect is largely independent of <coref ref="C7" type="IDENT" id="C26">the CD2:lymphocyte function-associated Ag-3 pathway</coref>.</sentence>
+<sentence id="S12">Gel-shift analysis reveals the constitutive presence of <coref id="C27">nuclear factors in <coref ref="C5" type="IDENT" id="C28">resting PBL</coref></coref> <coref ref="C27" type="IDENT" id="C29">that</coref> bind to the proximal AP-1 site of the IL-2 promoter and that contain immunoreactive c-Jun but not c-Fos protein.</sentence>
+<sentence id="S13">In contrast, <coref ref="C3" type="IDENT" id="C30">AP-1</coref> from PHA-activated cells contains c-Jun and low levels of c-Fos.</sentence>
+<sentence id="S14">Strikingly, costimulation with <coref ref="C20" type="IDENT" id="C31">EC</coref> results in a dramatic increase (up to 15-fold) in the c-Fos content of <coref ref="C30" type="IDENT" id="C32">AP-1</coref>.</sentence>
+<sentence id="S15">Levels of other nuclear factors involved in IL-2 regulation were not altered by <coref ref="C31" type="IDENT" id="C33">EC</coref>, although NFAT-DNA complexes migrated at a slightly different mobility.</sentence>
+<sentence id="S16">In summary, our data suggest that changes in the composition of <coref ref="C32" type="IDENT" id="C34">transcription factor AP-1</coref> is a key molecular mechanism for increasing <coref ref="C15" min="transcription" type="IDENT" id="C35">IL-2 transcription</coref> and may underlie the phenomenon of costimulation by <coref ref="C33" type="IDENT" id="C36">EC</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

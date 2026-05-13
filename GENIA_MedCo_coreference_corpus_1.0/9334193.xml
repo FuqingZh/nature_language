@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9334193">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9334193</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Monochloramine</coref> inhibits phorbol ester-inducible neutrophil respiratory burst activation and T cell interleukin-2 receptor expression by inhibiting <coref min="activity" id="C2">inducible protein kinase C activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Monochloramine derivatives are long lived physiological oxidants produced by neutrophils during the respiratory burst.</sentence>
+<sentence id="S3">The effects of <coref ref="C1" min="monochloramine" type="IDENT" id="C3">chemically prepared monochloramine (NH2Cl)</coref> on protein kinase C (PKC) and <coref min="responses" id="C4">PKC-mediated cellular responses</coref> were studied in elicited rat peritoneal neutrophils and human Jurkat T cells.</sentence>
+<sentence id="S4"><coref min="neutrophils" id="C5">Neutrophils pretreated with NH2Cl (30-50 microM)</coref> showed a marked decrease in the respiratory burst activity induced by <coref id="C6">phorbol 12-myristate 13-acetate (PMA)</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is a potent PKC activator.</sentence>
+<sentence id="S5"><coref ref="C5" min="cells" type="IDENT" id="C8">These cells</coref>, however, were viable and showed <coref min="burst" id="C9">a complete respiratory burst</coref> upon <coref min="stimulation" id="C10">arachidonic acid stimulation</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> induces <coref ref="C9" min="burst" type="IDENT" id="C12">the respiratory burst</coref> by a PKC-independent mechanism.</sentence>
+<sentence id="S6"><coref ref="C8" min="neutrophils" type="IDENT" id="C13">The NH2Cl-treated neutrophils</coref> showed a decrease in both PKC activity and PMA-induced phosphorylation of <coref min="protein" id="C14">a 47-kDa protein</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> corresponds to <coref min="factor" id="C16">the cytosolic factor of NADPH oxidase</coref>, <coref ref="C16" type="APPOS" id="C17">p47(phox)</coref>.</sentence>
+<sentence id="S7">Jurkat T cells pretreated with NH2Cl (20-70 microM) showed <coref min="decrease" id="C18">a decrease in the expression of the interleukin-2 receptor alpha chain following PMA stimulation</coref>.</sentence>
+<sentence id="S8"><coref ref="C18" type="PRON" id="C19">This</coref> was also accompanied by a decrease in both PKC activity and nuclear transcription factor-kappaB activation, also without loss of cell viability.</sentence>
+<sentence id="S9">These results show that <coref ref="C3" type="IDENT" id="C20">NH2Cl</coref> inhibits <coref ref="C4" min="responses" type="IDENT" id="C21">PKC-mediated cellular responses</coref> through inhibition of <coref ref="C2" min="activity" type="IDENT" id="C22">the inducible PKC activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

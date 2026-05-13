@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8579748">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8579748</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">BSAP</coref>: <coref ref="C1" min="regulator" type="APPOS" id="C2">a key regulator of B-cell development and differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">B-cell-specific activator protein (BSAP)</coref> is a recently identified member of the Pax-gene family of transcription factors; in the lymphoid system, <coref ref="C3" type="IDENT" id="C4">BSAP</coref> is produced only in <coref min="cells" id="C5">B cells</coref>.</sentence>
+<sentence id="S3">Here, <coref id="C6">Markus Neurath, Eckhard Stuber and Warren Strober</coref> describe the molecular structure of <coref ref="C4" type="IDENT" id="C7">BSAP</coref> and focus on the ability of <coref ref="C7" min="protein" type="IDENT" id="C8">this protein</coref> to regulate the expression of B-cell-specific genes.</sentence>
+<sentence id="S4"><coref ref="C6" type="PRON" id="C9">They</coref> propose that <coref ref="C7" type="IDENT" id="C10">BSAP</coref> is a key protein of <coref ref="C5" min="cells" type="IDENT" id="C11">B cells</coref> and that <coref ref="C10" type="PRON" id="C12">it</coref> not only influence B-cell development but also influences the balance between B-cell proliferation and immunoglobulin secretion at later stages of B-cell differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

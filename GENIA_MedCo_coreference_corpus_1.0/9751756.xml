@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9751756">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9751756</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The PEBP2betaMYH11 fusion created by <coref id="C1">Inv(16)(p13;q22)</coref> in myeloid leukemia impairs <coref min="maturation" id="C2">neutrophil maturation</coref> and contributes to <coref min="dysplasia" id="C3">granulocytic dysplasia</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Chromosomal translocations involving the genes encoding the alpha and beta subunits of the Pebp2/Cbf transcription factor have been associated with human acute myeloid leukemia and <coref min="condition" id="C4">the preleukemic condition</coref>, <coref ref="C4" type="APPOS" id="C5">myelodysplasia</coref>.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C6">Inv(16)(p13;q22)</coref> fuses the gene encoding the beta subunit of <coref id="C7">Pebp2</coref> to the MYH11 gene encoding a smooth muscle myosin heavy chain (Smmhc).</sentence>
+<sentence id="S4">To examine the effect of <coref ref="C6" type="IDENT" id="C8">the inv(16)(p13;q22)</coref> on myelopoiesis, we used the hMRP8 promoter element to generate transgenic mice expressing the Pebp2beta Smmhc chimeric fusion protein in myeloid cells.</sentence>
+<sentence id="S5"><coref ref="C2" min="maturation" type="IDENT" id="C9">Neutrophil maturation</coref> was impaired in <coref min="mice" id="C10">PEBP2betaMYH11 transgenic mice</coref>.</sentence>
+<sentence id="S6">Although <coref ref="C10" min="mice" type="IDENT" id="C11">the transgenic mice</coref> had normal numbers of circulating neutrophils, <coref ref="C11" type="PRON" id="C12">their</coref> bone marrow contained <coref min="numbers" id="C13">increased numbers of immature neutrophilic cells</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> exhibited abnormal characteristics.</sentence>
+<sentence id="S7">In addition, <coref id="C15">PEBP2betaMYH11</coref> inhibited neutrophilic differentiation in colonies derived from hematopoietic progenitors.</sentence>
+<sentence id="S8">Coexpression of both PEBP2betaMYH11 and activated NRAS induced a more severe phenotype characterized by abnormal nuclear morphology indicative of <coref ref="C3" min="dysplasia" type="IDENT" id="C16">granulocytic dysplasia</coref>.</sentence>
+<sentence id="S9">These results show that <coref ref="C15" type="IDENT" id="C17">PEBP2betaMYH11</coref> can impair neutrophil development and provide <coref id="C18">evidence</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> alterations of <coref ref="C7" type="IDENT" id="C20">Pebp2</coref> can contribute to the genesis of <coref ref="C4" type="IDENT" id="C21">myelodysplasia</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

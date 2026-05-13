@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2283805">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2283805</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[<coref id="C1">Glucocorticoid receptors</coref> in <coref id="C2">peripheral blood lymphocytes of patients with bronchial asthma</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Quantitation of <coref ref="C1" min="receptors" type="IDENT" id="C3">glucocorticoid receptors (GCR)</coref> and the study of <coref ref="C3" type="PRON" id="C4">their</coref> affinity for glucocorticosteroids (GCS) were made in <coref ref="C2" min="lymphocytes" type="IDENT" id="C5">peripheral blood lymphocytes of bronchial asthma (BA) patients</coref> in consideration of GCR treatment and serum levels of endogenous cortisol.</sentence>
+<sentence id="S3">It is stated that <coref id="C6">GCR</coref> of healthy controls and GCS-untreated patients outnumbered <coref ref="C6" type="PRON" id="C7">those</coref> of cortisol-dependent BA patients on hormone therapy.</sentence>
+<sentence id="S4">Following discontinuation of glucocorticoid drugs GCR count in cortisol-dependent BA tends to rise.</sentence>
+<sentence id="S5">Endogenous cortisol has no effect on GCR level estimated by 3H-triamcinolone acetonide.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10318814">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10318814</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Bacterial peptidoglycan induces CD14-dependent activation of <coref id="C1">transcription factors CREB/ATF and AP-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Peptidoglycan (PGN)</coref>, <coref ref="C2" min="component" type="APPOS" id="C3">the major cell wall component of <coref min="bacteria" id="C4">Gram-positive bacteria</coref></coref>, induces secretion of cytokines in macrophages through <coref id="C5">CD14</coref>, <coref ref="C5" min="receptor" type="APPOS" id="C6"><coref min="receptor" id="C7">the pattern recognition receptor</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> binds lipopolysaccharide and other microbial products</coref>.</sentence>
+<sentence id="S3">To begin to elucidate <coref id="C9">the mechanisms</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> regulate the transcription of cytokine genes, we wanted to determine which transcription factors are activated by <coref ref="C2" type="IDENT" id="C11">PGN</coref> in mouse RAW264.7 and human THP-1 macrophage cells.</sentence>
+<sentence id="S4">Our results demonstrated that: (i) <coref ref="C11" type="IDENT" id="C12">PGN</coref> induced phosphorylation of <coref id="C13">the transcription factors ATF-1 and CREB;</coref> (ii) <coref ref="C13" type="IDENT" id="C14">ATF-1 and CREB</coref> bound DNA as a dimer and induced <coref min="activation" id="C15">transcriptional activation of a CRE reporter plasmid</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> was inhibited by dominant negative CREB and ATF-1; (iii) <coref ref="C12" type="IDENT" id="C17">PGN</coref> induced phosphorylation of c-Jun, protein synthesis of JunB and c-Fos, and <coref min="activation" id="C18">transcriptional activation of the AP-1 reporter plasmid</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> was inhibited by dominant negative c-Fos; and (iv) PGN-induced activation of <coref ref="C1" type="IDENT" id="C20">CREB/ATF and AP-1</coref> was mediated through <coref ref="C5" type="IDENT" id="C21">CD14</coref>.</sentence>
+<sentence id="S5">This is the first study to demonstrate activation of <coref ref="C20" type="IDENT" id="C22">CREB/ATF and AP-1 transcription factors</coref> by <coref ref="C17" type="IDENT" id="C23">PGN</coref> or by any other component of <coref ref="C4" min="bacteria" type="IDENT" id="C24">Gram-positive bacteria</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

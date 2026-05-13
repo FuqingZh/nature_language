@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7636977">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7636977</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="proteins" id="C1">C/EBP proteins</coref> activate <coref min="transcription" id="C2">transcription from <coref min="long terminal repeat" id="C3">the human immunodeficiency virus type 1 long terminal repeat</coref></coref> in <coref id="C4">macrophages/monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="sites" id="C5">Three binding sites for <coref ref="C1" min="proteins" type="IDENT" id="C6">C/EBP proteins</coref></coref> are found in <coref ref="C3" type="IDENT" id="C7">the human immunodeficiency virus type 1 (HIV-1) long terminal repeat (LTR)</coref> (V.M. Tesmer, A.Rajadhyaksha, J.Babin, and M.Bina, Proc.Natl.Acad.Sci. USA 90:7298-7302, 1993).</sentence>
+<sentence id="S3">We have determined the functional role of <coref ref="C6" min="proteins" type="IDENT" id="C8">C/EBP proteins</coref> and <coref ref="C5" min="sites" type="IDENT" id="C9">C/EBP sites</coref> in regulating <coref ref="C2" min="transcription" type="IDENT" id="C10">transcription from <coref ref="C7" min="ltr" type="IDENT" id="C11">the HIV- 1 LTR</coref></coref> in <coref ref="C4" type="IDENT" id="C12">monocytes/macrophages</coref>.</sentence>
+<sentence id="S4">Inhibition of endogenous C/EBP proteins, using either an excess of <coref ref="C9" min="sites" type="IDENT" id="C13">C/EBP binding sites</coref> or a trans- dominant negative inhibitor, demonstrated that <coref ref="C8" min="proteins" type="IDENT" id="C14">C/EBP proteins</coref> are required for basal and activated levels of <coref ref="C10" min="transcription" type="IDENT" id="C15">HIV-1 LTR transcription</coref> in <coref id="C16">the promonocytic cell line U937</coref>.</sentence>
+<sentence id="S5">Northern (RNA) blots and binding assays showed that NF-IL6 is <coref min="member" id="C17">the only known C/EBP family member</coref> <coref ref="C17" type="RELAT" id="C18">which</coref> is increased when <coref ref="C16" min="cells" type="IDENT" id="C19">U937 cells</coref> are activated.</sentence>
+<sentence id="S6">Mutational analyses of <coref ref="C11" min="ltr" type="IDENT" id="C20">the HIV-1 LTR</coref> showed that one C/EBP site is required for normal LTR transcription both before and after cellular activation and that the two 3' C/EBP sites are functionally equivalent.</sentence>
+<sentence id="S7">However, transcription from crippled HIV-1 LTRs lacking <coref ref="C13" min="sites" type="IDENT" id="C21">C/EBP sites</coref> can still be induced following activation of <coref ref="C19" min="cells" type="IDENT" id="C22">U937 cells</coref>.</sentence>
+<sentence id="S8">Several models are suggested for how elevated NF-IL6 may participate in an autostimulatory loop involving HIV infection, macrophage activation, cytokine expression, and HIV replication.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

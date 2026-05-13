@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10358764">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10358764</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Development and maturation of <coref min="tissues" id="C1">secondary lymphoid tissues</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="tissues" type="IDENT" id="C2">The secondary lymphoid tissues</coref> are located at <coref min="sites" id="C3">strategic sites</coref> <coref ref="C3" type="RELAT" id="C4">where</coref> foreign antigens can be efficiently brought together with immune system regulatory and effector cells.</sentence>
+<sentence id="S3">The organized structure of <coref ref="C2" min="tissues" type="IDENT" id="C5">the secondary lymphoid tissues</coref> is thought to enhance the sensitivity of antigen recognition and to support proper regulation of the activation and maturation of the antigen-responsive lymphoid cells.</sentence>
+<sentence id="S4">Although a substantial amount is known about <coref min="elements" id="C6">the cellular elements</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> compose the lymphoid and nonlymphoid components of <coref ref="C5" min="tissues" type="IDENT" id="C8">the secondary lymphoid tissues</coref>, information concerning <coref id="C9">the signals</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> control <coref min="development" id="C11">the development of <coref ref="C8" type="IDENT" id="C12">the tissues</coref></coref> and <coref ref="C9" type="RELAT" id="C13">that</coref> maintain the organized tissue microenvironment remain undefined.</sentence>
+<sentence id="S5">Studies over the past few years have identified lymphotoxin as a critical signaling molecule not only for the organogenesis of <coref ref="C12" min="tissues" type="IDENT" id="C14">secondary lymphoid tissues</coref> but for the maintenance of aspects of <coref ref="C14" type="PRON" id="C15">their</coref> microarchitecture as well.</sentence>
+<sentence id="S6"><coref min="molecules" id="C16">Additional signaling molecules</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> contribute to the formation of normal lymphoid tissue structure are being identified at an accelerating pace.</sentence>
+<sentence id="S7">Analyses of mouse strains with congenital defects in different aspects of <coref ref="C11" min="development" type="IDENT" id="C18">secondary lymphoid tissue development</coref> are beginning to clarify the role of <coref ref="C14" min="tissues" type="IDENT" id="C19">these tissues</coref> in immune responses and host defense.</sentence>
+<sentence id="S8"><coref min="review" id="C20">This review</coref> focuses on studies defining recently identified crucial signals for the biogenesis of <coref min="organs" id="C21">secondary lymphoid organs</coref> and for the maintenance of <coref ref="C21" type="PRON" id="C22">their</coref> proper microarchitecture.</sentence>
+<sentence id="S9"><coref ref="C20" type="PRON" id="C23">It</coref> also discusses new insights into how the structure of <coref ref="C19" min="tissues" type="IDENT" id="C24">these tissues</coref> supports effective immune responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

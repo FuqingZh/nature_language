@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10472343">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10472343</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Polyamines</coref> in <coref min="cancer" id="C24">human breast cancer</coref> and <coref ref="C1" type="PRON" id="C17">its</coref> relations to classical prognostic features: clinical implications.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Experimental evidence suggest an important role of <coref ref="C1" type="IDENT" id="C2">polyamines</coref> in breast cancer development.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C3">Polyamines</coref> have been determined in tissue and erythrocyte samples from <coref min="patients" id="C20">100 patients with primary invasive breast cancer</coref> and <coref min="patients" id="C21">30 patients with fibroadenomas</coref>.</sentence>
+<sentence id="S4">Statistical analysis was performed in order to determine the prognostic value of the polyamine patterns of tumor tissues and erythrocytes in comparison with clinical and histological prognostic factors.</sentence>
+<sentence id="S5">In malignant tissues, <coref min="levels" id="C18">polyamine levels</coref> were significantly higher than in benign tissues.</sentence>
+<sentence id="S6"><coref ref="C18" type="PRON" id="C19">They</coref> correlated with markers of tumor aggressivity (axillary node involvement and especially with markers of high mitotic rate as Ki-67 staining, histological grade).</sentence>
+<sentence id="S7">No correlation was found between estrogen and progesterone status, tumor size and polyamine concentrations.</sentence>
+<sentence id="S8">Erythrocyte polyamines levels were identical between <coref ref="C20" min="patients" type="IDENT" id="C22">cancer patients</coref> and <coref ref="C21" type="IDENT" id="C23">controls</coref>.</sentence>
+<sentence id="S9">The knowledge of the polyamine pattern in <coref ref="C24" min="cancer" type="IDENT" id="C15">breast cancer</coref> could become useful in clinical practice particularly if polyamine metabolism is targeted as a therapeutic approach.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

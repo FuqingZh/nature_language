@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8755566">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8755566</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C12">Peptide vaccination</coref> can lead to enhanced tumor growth through specific T-cell tolerance induction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Vaccination with synthetic peptides representing cytotoxic T lymphocyte (CTL) epitopes can lead to a protective CTL-mediated immunity against tumors or viruses.</sentence>
+<sentence id="S3">We now report that vaccination with <coref min="epitope" id="C2">a CTL epitope derived from the human adenovirus type 5 E1A-region (Ad5E1A234-243)</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> can serve as a target for tumor-eradicating CTL, enhances rather than inhibits the growth of <coref min="tumors" id="C10">Ad5E1A-expressing tumors</coref>.</sentence>
+<sentence id="S4">This adverse effect of <coref ref="C12" type="IDENT" id="C8">peptide vaccination</coref> was rapidly evoked, required low doses of peptide (10 micrograms), and was achieved by <coref min="mode" id="C4">a mode of peptide delivery</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> induces protective T-cell-mediated immunity in other models.</sentence>
+<sentence id="S5"><coref min="activity" id="C6">Ad5E1A-specific CTL activity</coref> could no longer be isolated from mice after injection of Ad5E1A-peptide, indicating that tolerization of <coref ref="C6" min="activity" type="IDENT" id="C7">Ad5E1A-specific CTL activity</coref> causes the enhanced tumor outgrowth.</sentence>
+<sentence id="S6">In contrast to <coref ref="C8" type="IDENT" id="C9">peptide vaccination</coref>, immunization with adenovirus, expressing Ad5E1A, induced Ad5E1A-specific immunity and prevented the outgrowth of <coref ref="C10" min="tumors" type="IDENT" id="C11">Ad5E1A-expressing tumors</coref>.</sentence>
+<sentence id="S7">These results show that immunization with synthetic peptides can lead to the elimination of anti-tumor CTL responses.</sentence>
+<sentence id="S8">These findings are important for the design of safe peptide-based vaccines against tumors, allogeneic organ transplants, and T-cell-mediated autoimmune diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

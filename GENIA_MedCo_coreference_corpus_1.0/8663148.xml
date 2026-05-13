@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8663148">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8663148</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A 3' --&gt; 5' XPB helicase defect in repair/transcription factor TFIIH of xeroderma pigmentosum group B affects both DNA repair and transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">XPB</coref> is a subunit of <coref id="C2">the basal transcription factor TFIIH</coref>, <coref ref="C2" type="IDENT" id="C4">which</coref> is also involved in nucleotide excision repair (NER) and potentially in cell cycle regulation.</sentence>
+<sentence id="S3"><coref min="mutation" id="C12">A frameshift mutation in the 3'-end of <coref ref="C1" type="IDENT" id="C5">the XPB gene</coref></coref> is responsible for a concurrence of <coref min="disorders" id="C6">two disorders</coref>: <coref ref="C6" type="PART-WHOLE" id="C7">xeroderma pigmentosum (XP)</coref> and <coref ref="C6" type="PART-WHOLE" id="C8">Cockayne's syndrome (CS)</coref>.</sentence>
+<sentence id="S4">We have isolated <coref ref="C2" type="IDENT" id="C9">TFIIH</coref> from cells derived from <coref id="C10">a patient (XP11BE)</coref> <coref ref="C10" type="IDENT" id="C11">who</coref> carries <coref ref="C12" min="mutation" type="IDENT" id="C13">this frameshift mutation (TFIIHmut)</coref> and from <coref min="mother" id="C17">the mother of <coref ref="C10" type="IDENT" id="C14">this patient</coref> (TFIIHwt)</coref> to determine the biochemical consequences of the mutation.</sentence>
+<sentence id="S5">Although identical in composition and stoichiometry to <coref ref="C17" type="IDENT" id="C15">TFIIHwt</coref>, <coref ref="C13" type="IDENT" id="C16">TFIIHmut</coref> shows a reduced 3' --&gt; 5' XPB helicase activity.</sentence>
+<sentence id="S6">A decrease in helicase and DNA-dependent ATPase activities was also observed with the mutated recombinant XPB protein.</sentence>
+<sentence id="S7">The XPB mutation causes a severe NER defect.</sentence>
+<sentence id="S8">In addition, we provide evidence for a decrease in basal transcription activity in vitro.</sentence>
+<sentence id="S9">The latter defect may provide an explanation for <coref id="C18">many of the XP and CS symptoms</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> are difficult to rationalize based solely on an NER defect.</sentence>
+<sentence id="S10">Thus, this work presents the first detailed analysis of a naturally occurring mutation in a basal transcription factor and supports <coref id="C20">the concept</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> the combined XP/CS clinical entity is actually the result of a combined transcription/repair deficiency.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

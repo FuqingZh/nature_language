@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1675604">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1675604</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of transcription factors belonging to <coref min="family" id="C1">the rel/NF-kappa B family</coref> by a transdominant negative mutant.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="factor" id="C2">The KBF1 factor</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> binds to the enhancer A located in <coref min="promoter" id="C4">the promoter of the mouse MHC class I gene H-2Kb</coref>, is indistinguishable from the p50 DNA binding subunit of the transcription factor <coref id="C5">NF-kappa B</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> regulates a series of genes involved in immune and inflammatory responses.</sentence>
+<sentence id="S3"><coref ref="C2" min="factor" type="IDENT" id="C7">The KBF1/p50 factor</coref> binds as a homodimer but can also form <coref id="C8">heterodimers</coref> with the products of other members of <coref ref="C1" min="family" type="IDENT" id="C9">the same family</coref>, like the c-rel and v-rel (proto)oncogenes.</sentence>
+<sentence id="S4">The dimerization domain of <coref ref="C7" type="IDENT" id="C10">KBF1/p50</coref> is contained between amino acids 201 and 367.</sentence>
+<sentence id="S5"><coref min="mutant" id="C11">A mutant of <coref ref="C10" type="IDENT" id="C12">KBF1/p50</coref> (delta SP)</coref>, unable to bind to DNA but able to form homo- or <coref ref="C8" type="IDENT" id="C13">heterodimers</coref>, has been constructed.</sentence>
+<sentence id="S6"><coref ref="C11" type="IDENT" id="C14">This protein</coref> reduces or abolishes in vitro the DNA binding activity of wild-type proteins of <coref ref="C9" min="family" type="IDENT" id="C15">the same family (<coref ref="C12" type="IDENT" id="C16">KBF1/p50</coref>, c- and v-rel)</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" type="IDENT" id="C17">This mutant</coref> also functions in vivo as a trans-acting dominant negative regulator: the transcriptional inducibility of <coref id="C18">the HIV long terminal repeat</coref> (<coref ref="C18" type="RELAT" id="C19">which</coref> contains two potential NF-kappa B binding sites) by phorbol ester (PMA) is inhibited when it is co-transfected into CD4+ T cells with <coref ref="C11" min="mutant" type="IDENT" id="C20">the delta SP mutant</coref>.</sentence>
+<sentence id="S8">Similarly the basal as well as TNF or IL1-induced activity of <coref ref="C4" min="promoter" type="IDENT" id="C21">the MHC class I H-2Kb promoter</coref> can be inhibited by <coref ref="C20" type="IDENT" id="C22">this mutant</coref> in two different cell lines.</sentence>
+<sentence id="S9">These results constitute the first formal demonstration that these genes are regulated by <coref ref="C15" min="members" type="OTHER" id="C23">members of the rel/NF-kappa B family</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

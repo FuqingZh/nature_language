@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1533441">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1533441</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="nuclear factor" id="C1">Nuclear factor of <coref min="T cells" id="C2">activated T cells</coref></coref> contains <coref id="C3">Fos and Jun</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="OTHER" id="C4">The nuclear factor NF-AT</coref> (ref. 1) is induced in <coref ref="C2" min="T cells" type="OTHER" id="C5">T cells stimulated through the T-cell receptor/CD3 complex</coref>, and is required for interleukin-2 (IL-2) gene induction.</sentence>
+<sentence id="S3">Although <coref ref="C4" type="IDENT" id="C6">NF-AT</coref> has not been cloned or purified, there is evidence that <coref ref="C6" type="PRON" id="C7">it</coref> is a major target for immunosuppression by <coref id="C8">cyclosporin A (CsA)</coref> and FK506 (refs 2-7).</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C9">NF-AT</coref> induction may require two activation-dependent events: the <coref ref="C8" type="IDENT" id="C10">CsA</coref>-sensitive translocation of a pre-existing component and the <coref ref="C10" type="IDENT" id="C11">CsA</coref>-resistant synthesis of <coref id="C12">a nuclear component</coref>.</sentence>
+<sentence id="S5">Here we report that <coref ref="C12" min="nuclear component" type="OTHER" id="C13">the newly synthesized nuclear component of <coref ref="C9" type="IDENT" id="C14">NF-AT</coref></coref> is <coref ref="C13" type="IDENT" id="C15">the transcription factor AP-1</coref>.</sentence>
+<sentence id="S6">We show that the inducible nuclear form of <coref ref="C14" type="IDENT" id="C16">NF-AT</coref> contains <coref ref="C3" min="proteins" type="IDENT" id="C17">Fos and Jun proteins</coref>.</sentence>
+<sentence id="S7">Furthermore, we identify <coref min="factor" id="C18">a pre-existing NF-AT-binding factor</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> is present in hypotonic extracts of unstimulated T cells.</sentence>
+<sentence id="S8">On the basis of binding, reconstitution and cotransfection experiments, we propose that activation of <coref ref="C16" type="IDENT" id="C20">NF-AT</coref> occurs in at least two stages: a <coref ref="C11" type="IDENT" id="C21">CsA</coref>-sensitive stage involving modification and/or translocation of <coref min="complex" id="C22">the pre-existing NF-AT complex</coref>, and a <coref ref="C21" type="IDENT" id="C23">CsA</coref>-insensitive stage involving the addition of newly synthesized Fos or Fos/Jun proteins to <coref ref="C22" min="complex" type="IDENT" id="C24">the pre-existing complex</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

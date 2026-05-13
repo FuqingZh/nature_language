@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2394747">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2394747</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cell type specificity and activation requirements for <coref id="C1">NFAT-1 (nuclear factor of activated T-cells) transcriptional activity</coref> determined by a new method using <coref id="C2">transgenic mice</coref> to assay transcriptional activity of an individual nuclear factor.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Nuclear factor of activated T-cells (NFAT-1)</coref> is <coref id="C4">a transcription factor</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> is considered to be an important regulator in early T-cell activation.</sentence>
+<sentence id="S3">We have developed a system to monitor <coref ref="C1" min="activity" type="IDENT" id="C6">the transcriptional activity of <coref ref="C3" type="IDENT" id="C7">NFAT-1</coref></coref> at the single cell level in whole animals.</sentence>
+<sentence id="S4">The system is based on the use of <coref id="C8">an oligomerized NFAT-1 binding motif</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> directs transcription of SV40 T-antigen in <coref ref="C2" min="mice" type="IDENT" id="C10">transgenic mice</coref>.</sentence>
+<sentence id="S5">This report represents <coref id="C11">the first demonstration</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> a multimerized short binding motif can function appropriately in <coref ref="C10" min="mice" type="IDENT" id="C13">transgenic mice</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" min="activity" type="IDENT" id="C14">NFAT-1 activity</coref> had previously been thought to be confined to activated T-lymphocytes upon release of <coref id="C15">intracellular calcium</coref>.</sentence>
+<sentence id="S7">By targeting NFAT-1-dependent gene expression in <coref ref="C13" min="mice" type="IDENT" id="C16">transgenic mice</coref> we discovered new sites of <coref ref="C14" min="activity" type="IDENT" id="C17">NFAT-1 activity</coref>.</sentence>
+<sentence id="S8">Besides in <coref id="C18">T-lymphocytes</coref> <coref ref="C17" min="activity" type="IDENT" id="C19">NFAT-1 activity</coref> could also be induced in T-lymphocyte-depleted spleen cells and purified B-lymphocytes and requires <coref id="C20">agents</coref> <coref ref="C20" type="IDENT" id="C21">that</coref> both release <coref ref="C15" type="IDENT" id="C22">intracellular calcium</coref> and activate protein kinase C.</sentence>
+<sentence id="S9">A difference in the time course of appearance of <coref ref="C19" min="activity" type="IDENT" id="C23">NFAT-1 activity</coref> between <coref ref="C18" type="IDENT" id="C24">T-lymphocytes</coref> and non-T-lymphocytes was revealed.</sentence>
+<sentence id="S10">Constitutive expression was observed in a small population of cells in the dermis and <coref ref="C16" min="mice" type="IDENT" id="C25">some mice</coref> have developed skin lesions.</sentence>
+<sentence id="S11">Interestingly, the tissue pattern of expression of <coref ref="C23" min="activity" type="IDENT" id="C26">the NFAT-1 activity</coref> resembles the expression pattern described for <coref id="C27">HIV-LTR</coref>/tat transgenic mice (Vogel, J., Hinrichs, S. H., Reynolds, R. K., Luciw, P. A., and Jay, G. (1988) Nature 335, 606-611).</sentence>
+<sentence id="S12">This similarity in expression and <coref id="C28">the fact</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> <coref ref="C7" type="IDENT" id="C30">NFAT-1</coref> has been shown to bind functional sequences in <coref ref="C27" type="IDENT" id="C31">HIV-LTR</coref> suggest a role for <coref ref="C30" type="IDENT" id="C32">NFAT-1</coref> in dermal activation of the <coref ref="C31" type="IDENT" id="C33">HIV-LTR</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

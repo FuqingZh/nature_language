@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7554389">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7554389</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signalling via <coref id="C1">CD28</coref> of <coref min="lymphocytes" id="C2">human naive neonatal T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Accessory molecules play a crucial role in the development of the T cell response to antigenic challenge.</sentence>
+<sentence id="S3">We have examined <coref min="role" id="C3">the role of <coref ref="C1" type="IDENT" id="C4">CD28</coref></coref> in modulating the 'naive' neonatal T cell response to anti-CD2-mediated activation.</sentence>
+<sentence id="S4">To compare <coref ref="C3" min="role" type="IDENT" id="C5">the role of <coref ref="C4" type="IDENT" id="C6">CD28</coref></coref>, neonatal and adult T cells were stimulated with <coref min="pair" id="C7">a pair of mitogenic anti-CD2 antibodies</coref> in the presence or absence of <coref id="C8">anti-CD28 MoAb</coref>.</sentence>
+<sentence id="S5">With <coref ref="C7" type="IDENT" id="C9">anti-CD2</coref> alone, <coref ref="C2" min="cells" type="IDENT" id="C10">neonatal T cells</coref> proliferated slightly but produced no detectable IL-2, whereas <coref min="cells" id="C11">adult T cells</coref> proliferated vigorously, with significant IL-2 production.</sentence>
+<sentence id="S6"><coref min="costimulation" id="C12">Costimulation with <coref ref="C8" type="IDENT" id="C13">anti-CD28 MoAb</coref></coref> greatly enhanced the proliferative response of <coref ref="C10" min="cells" type="IDENT" id="C14">neonatal T cells</coref> to <coref id="C15">levels</coref> equivalent to <coref ref="C15" type="PRON" id="C16">those</coref> of <coref ref="C11" min="cells" type="IDENT" id="C17">adult T cells</coref>, whereas <coref ref="C17" min="cells" type="IDENT" id="C18">adult T cells</coref> showed only slight increases.</sentence>
+<sentence id="S7">Although IL-2 secretion was increased in the presence of <coref ref="C13" type="IDENT" id="C19">anti-CD28 MoAb</coref>, neonatal T cell IL-2 production remained lower than in <coref id="C20">adults</coref>.</sentence>
+<sentence id="S8">In contrast, enhancement of IL-2 mRNA expression in <coref id="C21">neonates</coref> was similar to adult levels.</sentence>
+<sentence id="S9"><coref ref="C12" min="costimulation" type="IDENT" id="C22">Anti-CD28 MoAb costimulation</coref> increased NF kappa B levels in <coref ref="C21" type="IDENT" id="C23">neonates</coref>, albeit to <coref id="C24">levels</coref> lower than <coref ref="C24" type="PRON" id="C25">that</coref> of <coref ref="C20" type="IDENT" id="C26">adults</coref>.</sentence>
+<sentence id="S10">The cellular mechanism governing the diminished proliferative response of <coref ref="C14" min="lymphocytes" type="IDENT" id="C27">neonatal T lymphocytes</coref> to <coref ref="C9" type="IDENT" id="C28">anti-CD2</coref> may therefore be due to decreased NF kappa B induction, reduced IL-2 mRNA expression and deficient IL-2 production.</sentence>
+<sentence id="S11">Although anti-CD28 MoAb costimulation enhances all of the above signals, NF kappa B and IL-2 levels remain lower than in <coref ref="C26" type="IDENT" id="C29">adults</coref>, suggesting the need for further activation requirements in the neonate.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

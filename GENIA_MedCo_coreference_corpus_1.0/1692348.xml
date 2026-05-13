@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1692348">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1692348</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mapping of B-cell epitopes of <coref min="protein" id="C1">the human hepatitis B virus X protein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The immune response to <coref ref="C1" min="protein" type="IDENT" id="C2">the X protein of human hepatitis B virus (HBV)</coref> was studied by epitope mapping by using a set of MS2-HBx fusion proteins and <coref min="peptides" id="C3">synthetic peptides</coref>.</sentence>
+<sentence id="S3">Antibodies in sera of patients with acute and chronic HBV infection showed a multispecific immune response.</sentence>
+<sentence id="S4">Each serum contained <coref min="antibodies" id="C4">antibodies to <coref min="set" id="C5">a different set of epitopes</coref></coref>, <coref ref="C4" type="RELAT" id="C6">which</coref> taken together cover most of the HBx sequence.</sentence>
+<sentence id="S5">Some of <coref ref="C5" type="IDENT" id="C7">the epitopes</coref> were detectable only by immunoblotting with fusion proteins; others were detectable only by <coref id="C8">an enzyme-linked immunosorbent assay (ELISA) with <coref ref="C3" min="peptites" type="IDENT" id="C9">synthetic peptides</coref></coref>.</sentence>
+<sentence id="S6">The carboxy-terminal half of <coref ref="C2" min="protein" type="IDENT" id="C10">the HBx protein</coref> was preferentially recognized by antibodies from <coref min="patients" id="C11">patients with chronic hepatitis</coref> and contained a short immunodominant antigenic region with at least two major nonoverlapping epitopes.</sentence>
+<sentence id="S7">Anti-HBx antibody titers as revealed by <coref ref="C8" type="IDENT" id="C12">peptide ELISAs</coref> were highest and most frequent in <coref ref="C11" min="patients" type="IDENT" id="C13">patients with chronic hepatitis</coref> and usually low in acutely infected patients and asymptomatic carriers.</sentence>
+<sentence id="S8">The data demonstrate a remarkable qualitative and quantitative heterogeneity of <coref id="C14">the humoral HBx immune response</coref> <coref ref="C14" type="RELAT" id="C15">which</coref> can be monitored by HBx-specific peptide ELISAs.</sentence>
+<sentence id="S9">Such tests may become useful diagnostic tools.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

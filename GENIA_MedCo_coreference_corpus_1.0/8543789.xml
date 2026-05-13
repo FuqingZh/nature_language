@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8543789">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8543789</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Polymorphic nucleotides within <coref id="C1">the human IL-4 promoter</coref> <coref ref="C1" type="IDENT" id="C2">that</coref> mediate <coref min="overexpression" id="C3">overexpression of <coref ref="C1" type="OTHER" id="C4">the gene</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">Atopy</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> predisposes individuals to develop asthma, severe systemic anaphylaxis, and atopic dermatitis, is usually associated with dramatically elevated <coref min="levels" id="C7">total serum IgE levels</coref> and is thought to be controlled by <coref min="gene" id="C8">a major susceptibility gene</coref> and multiple minor susceptibility genes.</sentence>
+<sentence id="S3">A recent sib-pair analysis revealed <coref min="linkage" id="C9">a tight linkage between markers on 5q31.1 and <coref ref="C8" min="gene" type="OTHER" id="C10">a major susceptibility gene controlling <coref ref="C7" min="levels" type="IDENT" id="C11">total serum IgE levels</coref></coref></coref>.</sentence>
+<sentence id="S4">Due to <coref ref="C15" type="PRON" id="C12">its</coref> location within <coref ref="C9" type="IDENT" id="C13">this cluster</coref> and <coref ref="C15" type="PRON" id="C14">its</coref> biologic role in Ig class switching and Th2 cell differentiation, <coref id="C15">the IL-4 gene</coref> has emerged as one major candidate for <coref ref="C5" type="IDENT" id="C16">the atopy gene</coref>.</sentence>
+<sentence id="S5">In one model, polymorphisms within IL-4 regulatory elements might result in <coref ref="C3" min="overexpression" type="IDENT" id="C17">overexpression of <coref ref="C15" type="IDENT" id="C18">the gene</coref></coref>, amplifying Th2 cell differentiation and class switching to IgE.</sentence>
+<sentence id="S6">In support of this model, we report that <coref ref="C1" type="IDENT" id="C19">the human IL-4 promoter</coref> exists in <coref min="forms" id="C20">multiple allelic forms</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> exhibit distinct transcriptional activities in IL-4-positive T cells.</sentence>
+<sentence id="S7"><coref min="allele" id="C22">A particular allele</coref> has an unusually high transcriptional activity.</sentence>
+<sentence id="S8">A nucleotide substitution within a recently described OAP40 element located just upstream of an NF-AT site (P sequence) appears to be largely responsible for the increased promotor strength of <coref ref="C22" min="allellic form" type="IDENT" id="C23">this particular allelic form of <coref ref="C19" type="IDENT" id="C24">the IL-4 promoter</coref></coref>.</sentence>
+<sentence id="S9">In EMSAs, this substitution results in a markedly enhanced affinity for sequence-specific complexes exhibiting an AP-1 specificity.</sentence>
+<sentence id="S10">The identification of <coref id="C25">allelic nucleotides</coref>, <coref ref="C25" type="RELAT" id="C26">which</coref> results in <coref ref="C17" min="overexpression" type="IDENT" id="C27">overexpression of <coref ref="C15" type="IDENT" id="C28">the IL-4 gene</coref></coref>, provides specific targets for a comprehensive screening of atopic and nonatopic individuals and may provide a clue for genetic predisposition for <coref ref="C5" type="IDENT" id="C29">atopy</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7637809">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7637809</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An IRF-1-dependent pathway of <coref min="apoptosis" id="C1">DNA damage-induced apoptosis</coref> in <coref min="lymphocytes" id="C2">mitogen-activated T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Lymphocytes</coref> are particularly susceptible to <coref ref="C1" min="apoptosis" type="IDENT" id="C4">DNA damage-induced apoptosis</coref>, <coref ref="C4" min="response" type="APPOS" id="C5"><coref id="C6">a response</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> may serve as a form of 'altruistic suicide' to counter <coref ref="C3" type="PRON" id="C8">their</coref> intrinsic high potential for mutation and clonal expansion</coref>.</sentence>
+<sentence id="S3">The tumour suppressor p53 has been shown to regulate <coref ref="C4" min="type" type="IDENT" id="C9">this type of apoptosis</coref> in thymocytes, but an as yet unknown, p53-independent pathway(s) appears to mediate <coref ref="C9" min="event" type="IDENT" id="C10">the same event</coref> in <coref ref="C2" min="lymphocytes" type="IDENT" id="C11">mitogen-activated mature T lymphocytes</coref>.</sentence>
+<sentence id="S4">Here we show <coref ref="C10" min="apoptosis" type="IDENT" id="C12">DNA damage-induced apoptosis</coref> in <coref ref="C11" min="lymphocytes" type="IDENT" id="C13">these T lymphocytes</coref> is dependent on <coref id="C14">the antioncogenic transcription factor interferon regulatory factor (IRF)-1</coref>.</sentence>
+<sentence id="S5">Thus <coref min="transcription factors" id="C15">two different anti-onco-genic transcription factors</coref>, <coref ref="C15" type="APPOS" id="C16">p53 and IRF-1</coref>, are required for distinct apoptotic pathways in T lymphocytes.</sentence>
+<sentence id="S6">We also show that mitogen induction of <coref min="gene" id="C17">the interleukin-1 beta converting enzyme (ICE) gene</coref>, <coref ref="C17" min="homologue" type="APPOS" id="C18">a mammalian homologue of the Caenorhabditis elegans cell death gene ced-3</coref>, is IRF-1-dependent.</sentence>
+<sentence id="S7">Ectopic overexpression of <coref ref="C14" type="IDENT" id="C19">IRF-1</coref> results in the activation of the endogenous gene for ICE and enhances the sensitivity of cells to radiation-induced apoptosis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

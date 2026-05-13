@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9885213">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9885213</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The activity of <coref min="factor" id="C1">the CCAAT-box binding factor NF-Y</coref> is modulated through the regulated expression of <coref min="subunit" id="C2"><coref ref="C1" type="PRON" id="C3">its</coref> A subunit</coref> during monocyte to macrophage differentiation: regulation of tissue-specific genes through a ubiquitous transcription factor.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this study, we analyzed the regulation of NF-Y expression during human monocyte to macrophage maturation.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C4">NF-Y</coref> is a ubiquitous and evolutionarily conserved transcription factor <coref ref="C4" type="RELAT" id="C5">that</coref> binds specifically to <coref min="motif" id="C6">the CCAAT motif</coref> present in the 5' promoter region of a wide variety of genes.</sentence>
+<sentence id="S4">We show here that in <coref min="monocytes" id="C7">circulating monocytes</coref>, <coref min="activity" id="C8">NF-Y binding activity</coref> is not detected on <coref ref="C6" min="motif" type="IDENT" id="C9">the CCAAT motif</coref> present in <coref min="promoters" id="C10">the promoters of genes such as major histocompatibility complex (MHC) class II, gp91-phox, mig, and fibronectin</coref>, whereas during macrophage differentiation, a progressive increase in <coref ref="C8" min="activity" type="IDENT" id="C11">NF-Y binding activity</coref> is observed on <coref ref="C10" min="promoters" type="IDENT" id="C12">these promoters</coref>.</sentence>
+<sentence id="S5">Analysis of NF-Y subunit expression indicates that the absence of NF-Y activity in <coref ref="C7" min="monocytes" type="IDENT" id="C13">circulating monocytes</coref> is caused by a lack of <coref ref="C2" min="subunit" type="IDENT" id="C14">the A subunit</coref>.</sentence>
+<sentence id="S6">Furthermore, addition of the recombinant NF-YA subunit restores <coref min="binding" id="C15">NF-Y binding</coref>.</sentence>
+<sentence id="S7">We show that the lack of <coref min="protein" id="C16">NF-YA protein</coref> is due to posttranscriptional regulation and not to a specific proteolytic activity.</sentence>
+<sentence id="S8">In fact, NF-YA mRNA is present at the same level at all days of monocyte cultivation, whereas <coref ref="C16" type="IDENT" id="C17">the protein</coref> is absent in freshly isolated monocytes but is progressively synthesized during the maturation process.</sentence>
+<sentence id="S9">We thus conclude that <coref ref="C14" min="subunit" type="IDENT" id="C18">the NF-YA subunit</coref> plays a relevant role in activating transcription of genes highly expressed in mature monocytes.</sentence>
+<sentence id="S10">In line with this conclusion, we show that <coref min="protein" id="C19">the cut/CDP protein</coref>, <coref ref="C19" type="APPOS" id="C20"><coref id="C21">a transcriptional repressor</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> inhibits gpc91-phox gene expression by preventing <coref ref="C15" min="binding" type="IDENT" id="C23">NF-Y binding</coref> to the CAAT box</coref>, is absent in monocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

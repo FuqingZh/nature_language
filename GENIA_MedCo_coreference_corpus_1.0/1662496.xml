@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1662496">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1662496</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="aldosterone" id="C1">High affinity aldosterone</coref> binding to plasma membrane rich fractions from <coref min="leukocytes" id="C2">mononuclear leukocytes</coref>: is there <coref min="receptor" id="C3">a membrane receptor</coref> for mineralocorticoids?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In vitro effects of <coref ref="C1" type="OTHER" id="C4">aldosterone</coref> on the intracellular concentrations of sodium, potassium and calcium, cell volume and <coref id="C5">the sodium-proton-antiport</coref> have been described in intact <coref ref="C2" min="leukocytes" type="IDENT" id="C6">human mononuclear leukocytes (HML)</coref>.</sentence>
+<sentence id="S3">In the present paper, the binding of a [125I]-labeled aldosterone derivative to plasma membrane rich fractions of <coref ref="C6" type="IDENT" id="C7">HML</coref> was studied.</sentence>
+<sentence id="S4">High affinity binding of the radioligand with an apparent Kd of approximately 0.1 nM was found.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C8">Aldosterone</coref> displaced the tracer at a similar Kd.</sentence>
+<sentence id="S6">Both canrenone and <coref id="C9">cortisol</coref> were inactive as ligands up to concentrations of 0.1 microM.</sentence>
+<sentence id="S7">The findings are the first to demonstrate membrane binding sites with <coref ref="C1" min="high affinity" type="IDENT" id="C10">a high affinity for <coref ref="C8" type="IDENT" id="C11">aldosterone</coref></coref>, but not for <coref ref="C9" type="IDENT" id="C12">cortisol</coref>.</sentence>
+<sentence id="S8">These data are perfectly compatible with major properties of steroidal effects on <coref ref="C5" type="IDENT" id="C13">the sodium-proton-antiport</coref> in <coref ref="C7" type="IDENT" id="C14">HML</coref> and thus very likely represent <coref ref="C3" min="receptors" type="IDENT" id="C15">membrane receptors</coref> for <coref ref="C11" type="IDENT" id="C16">aldosterone</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

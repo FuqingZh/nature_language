@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8868069">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8868069</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning and characterization of <coref min="COACTIVATOR" id="C1">the murine B-cell specific transcriptional coactivator Bob1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">From a murine B-cell cDNA-library we have cloned <coref min="cDNA" id="C2">a cDNA encoding <coref ref="C1" min="COACTIVATOR" type="IDENT" id="C3">the murine B-cell specific coactivator mBob1</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C2" type="OTHER" id="C4">The protein</coref> is the murine homologue to the recently described human coactivator Bob1 (hBob1), also referred to as OBF-1 or OCA-B.</sentence>
+<sentence id="S4">We have also characterized <coref min="CLONE" id="C5">the genomic <coref ref="C1" type="OTHER" id="C6">mBob1</coref> clone</coref>.</sentence>
+<sentence id="S5">Analysis of <coref ref="C5" type="PRON" id="C7">its</coref> intron-exon structure has allowed identification of a C-terminal splice variant.</sentence>
+<sentence id="S6"><coref ref="C6" type="IDENT" id="C8">mBob1</coref> is B-cell restricted, and is found in all B-cell lines representing different stages of B-cell differentiation.</sentence>
+<sentence id="S7"><coref ref="C8" type="IDENT" id="C9">mBob1</coref> interacts with <coref min="FACTORS" id="C10">the octamer transcription factors Oct-1 and Oct-2</coref> and stimulates transcription mediated by <coref ref="C10" min="FACTORS" type="IDENT" id="C11">these factors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

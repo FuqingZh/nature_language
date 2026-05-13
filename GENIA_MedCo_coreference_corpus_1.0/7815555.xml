@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7815555">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7815555</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref id="C1">the CD48 gene</coref> demonstrates <coref id="C2">a positive element</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> is specific to Epstein-Barr virus-immortalized B-cell lines and contains <coref id="C4">an essential NF-kappa B site</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Epstein-Barr virus (EBV) infection of <coref id="C5">mature, resting B cells</coref> drives <coref ref="C5" type="PRON" id="C6">them</coref> to become lymphoblasts expressing high levels of cell surface molecules, such as <coref id="C7">CD48</coref>, characteristically expressed on normal activated B cells.</sentence>
+<sentence id="S3">Here, we report on the identification of <coref id="C8"><coref id="C9">an enhancer element in <coref ref="C7" min="gene" type="IDENT" id="C10">the CD48 gene</coref></coref> <coref ref="C9" type="RELAT" id="C11">which</coref> reproducibly confers strong transcriptional activity only in EBV-positive B-lymphoblastoid cell lines</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" min="element" type="IDENT" id="C12">The element</coref> is not activated upon infection of <coref id="C13">established EBV-negative B-cell lines</coref>, indicating that <coref id="C14">EBV</coref> fails to drive <coref ref="C13" type="IDENT" id="C15">these cells</coref> to a fully lymphoblastoid phenotype.</sentence>
+<sentence id="S5"><coref ref="C4" min="site" type="IDENT" id="C16">An NF-kappa B binding site</coref> is an essential component of <coref ref="C12" type="IDENT" id="C17">the element</coref> but alone is not sufficient to account for the activity or the specificity of <coref ref="C17" type="IDENT" id="C18">the element</coref>.</sentence>
+<sentence id="S6">We have detected <coref id="C19">a specific nuclear protein complex</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> binds to <coref ref="C18" type="IDENT" id="C21">the element</coref> and show that NF-kappa B1 (p50) is a part of <coref ref="C19" min="complex" type="IDENT" id="C22">this complex</coref>.</sentence>
+<sentence id="S7">The EBV-encoded latent membrane protein 1 is capable of transactivating the isolated CD48 NF-kappa B site but not the intact element, suggesting that the latent membrane protein 1-driven activation of NF-kappa B/Rel must interact with other regulatory pathways to control expression of cellular genes as <coref ref="C14" type="IDENT" id="C23">EBV</coref> drives <coref ref="C5" min="cells" type="IDENT" id="C24">resting B cells</coref> into the cell cycle.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

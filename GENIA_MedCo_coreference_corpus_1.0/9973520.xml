@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9973520">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9973520</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cross-linking of <coref id="C1">CD44</coref> on <coref min="cells" id="C2">rheumatoid synovial cells</coref> up-regulates <coref id="C3">VCAM-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">CD44</coref> is a ubiquitous molecule also known as <coref min="acid" id="C5">hyaluronic acid</coref> or homing receptor.</sentence>
+<sentence id="S3">However, the cellular functions and <coref ref="C4" type="PRON" id="C6">its</coref> role in <coref id="C7">inflammation</coref>, for example, rheumatoid synovitis, are currently unknown.</sentence>
+<sentence id="S4">In this study, we propose a novel function for <coref ref="C4" type="IDENT" id="C8">CD44</coref>.</sentence>
+<sentence id="S5">Using synovial cells from rheumatoid arthritis (RA) patients, we demonstrated that CD44 cross-linking and binding to <coref id="C9">hyaluronan</coref> augmented <coref min="expression" id="C10">VCAM-1 expression</coref> and subsequently VCAM-1-mediated cell adhesion.</sentence>
+<sentence id="S6">Briefly, we found that 1) <coref ref="C2" min="cells" type="IDENT" id="C11">rheumatoid synovial cells</coref> highly expressed <coref ref="C8" type="IDENT" id="C12">CD44;</coref> 2) <coref min="cross-linking" id="C13">cross-linking of <coref ref="C12" type="IDENT" id="C14">CD44</coref></coref> markedly but transiently augmented <coref ref="C10" min="expression" type="IDENT" id="C15">VCAM-1 expression</coref> and <coref ref="C14" type="PRON" id="C16">its</coref> mRNA transcription much more than did IL-1beta and TNF-alpha; 3) <coref ref="C9" type="IDENT" id="C17">hyaluronan</coref>, especially when fragmented, also up-regulated <coref ref="C3" type="IDENT" id="C18">VCAM-1;</coref> 4) <coref ref="C14" type="IDENT" id="C19">CD44</coref> activated the transcription factor AP-1; and 5) the integrin-dependent adhesive function of <coref min="cells" id="C20">RA synovial cells</coref> to <coref min="cells" id="C21">T cells</coref> was also amplified by <coref ref="C13" min="cross-linking" type="IDENT" id="C22">CD44 cross-linking</coref>.</sentence>
+<sentence id="S7">These results indicate that the adhesion of <coref ref="C20" min="cells" type="IDENT" id="C23">RA synovial cells</coref> to matrices such as <coref ref="C5" min="acid" type="IDENT" id="C24">hyaluronic acid</coref> through <coref ref="C19" type="IDENT" id="C25">CD44</coref> could up-regulate <coref id="C26"><coref ref="C15" min="expression" type="IDENT" id="C27">VCAM-1 expression</coref> and VCAM-1-mediated adhesion to <coref ref="C21" min="cells" type="IDENT" id="C28">T cells</coref></coref>, <coref ref="C26" type="RELAT" id="C29">which</coref> might in turn cause activation of <coref ref="C28" min="cells" type="IDENT" id="C30">T cells</coref> and synovial cells in <coref min="synovitis" id="C31">RA synovitis</coref>.</sentence>
+<sentence id="S8">We therefore propose that such cross-talking among distinct adhesion molecules may be involved in the pathogenesis of <coref ref="C7" type="IDENT" id="C32">inflammation</coref>, including <coref ref="C31" min="synovitis" type="IDENT" id="C33">RA synovitis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

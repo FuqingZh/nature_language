@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8810619">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8810619</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Tyloxapol</coref> inhibits NF-kappa B and cytokine release, scavenges HOCI, and reduces viscosity of cystic fibrosis sputum.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cystic fibrosis (CF) patients develop progressive cytokine-mediated inflammatory lung disease, with <coref min="production" id="C2">abundant production of thick, tenacious, protease- and oxidant-rich purulent airway secretions</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> are difficult to clear even with physiotherapy.</sentence>
+<sentence id="S3">In the search for a potential treatment, we have tested <coref ref="C1" type="IDENT" id="C4">tyloxapol</coref>, <coref ref="C4" min="detergent" type="APPOS" id="C5">an alkylaryl polyether alcohol polymer detergent previously used as a mucolytic agent in adult chronic bronchitis</coref>.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C6">Tyloxapol</coref> inhibits activation of the transcription factor nuclear factor-kappa B (NK-kappa B), reduces resting secretion of <coref id="C7">the cytokine interleukin-8 (IL-8)</coref> in cultured human monocytes, and inhibits lipopolysaccharide (LPS)-stimulated release of tumor necrosis factor-alpha (TNF-alpha), IL-1 beta, IL-6, <coref ref="C7" type="IDENT" id="C8">IL-8</coref>, granulocyte-macrophage colony-stimulating factor (GM-CSF), and the eiconsanoids thromboxane A2 and leukotriene B4 (LTB4).</sentence>
+<sentence id="S5">We have previously shown that <coref ref="C6" type="IDENT" id="C9">tyloxapol</coref> is a potent antioxidant for hydroxyl radicals ( OH).</sentence>
+<sentence id="S6"><coref ref="C9" type="IDENT" id="C10">Tyloxapol</coref> (0.05 to 0.1% wt/vol) effectively scavenges the oxidant hypochlorous acid (HOCl; 1 to 7.5 mM) in vitro, and protects from HOCl-mediated lung injury in rats.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C11">Tyloxapol</coref> also reduces the viscosity of CF sputum (from 463 +/- 133 to 128 +/- 52 centipoise).</sentence>
+<sentence id="S8">We conclude that <coref ref="C11" type="IDENT" id="C12">tyloxapol</coref> is potentially useful as a new antiinflammatory therapy for CF lung disease, and could possibly promote clearance of secretions in the CF airway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

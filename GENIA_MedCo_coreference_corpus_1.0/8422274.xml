@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8422274">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8422274</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="gene" id="C1">A human putative lymphocyte G0/G1 switch gene homologous to a rodent gene encoding a zinc-binding potential transcription factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">G0S24</coref> is a member of <coref min="set" id="C3">a set of genes (putative G0/G1 switch regulatory genes)</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> are expressed transiently within 1-2 hr of the addition of lectin or cycloheximide to human blood mononuclear cells.</sentence>
+<sentence id="S3">Comparison of a full-length cDNA sequence with the corresponding genomic sequence reveals an open reading frame of 326 amino acids, distributed across two exons.</sentence>
+<sentence id="S4">Potential phosphorylation sites include <coref id="C5">the sequence PSPTSPT</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> resembles an RNA polymerase II repeat reported to be a target of the cell cycle control kinase cdc2.</sentence>
+<sentence id="S5">Comparison of <coref min="protein sequence" id="C7">the derived protein sequence</coref> with <coref ref="C7" type="PRON" id="C8">those</coref> of rodent homologs allows classification into <coref min="groups" id="C9">three groups</coref>.</sentence>
+<sentence id="S6"><coref ref="C9" type="OTHER" id="C10">Group 1</coref> contains <coref id="C11"><coref ref="C2" type="IDENT" id="C12">G0S24</coref> and the rat and mouse TIS11 genes (also known as TTP, Nup475, and Zfp36)</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" min="members" type="IDENT" id="C13">Members of <coref ref="C10" min="group" type="IDENT" id="C14">this group</coref></coref> have three tetraproline repeats.</sentence>
+<sentence id="S8"><coref ref="C9" type="OTHER" id="C15">Groups 1 and 2</coref> have a serine-rich region and an "arginine element" (RRLPIF) at the carboxyl terminus.</sentence>
+<sentence id="S9"><coref ref="C9" min="groups" type="IDENT" id="C16">All groups</coref> contain cysteine- and histidine-rich putative zinc finger domains and a serine-phenylalanine "SFS" domain similar to part of the large subunit of eukaryotic RNA polymerase II.</sentence>
+<sentence id="S10">Comparison of <coref ref="C10" type="IDENT" id="C17">group 1</coref> human and mouse genomic sequences shows high conservation in <coref id="C18">the 5' flank</coref> and exons.</sentence>
+<sentence id="S11">A CpG island suggests expression in the germ line.</sentence>
+<sentence id="S12"><coref ref="C12" type="IDENT" id="C19">G0S24</coref> has <coref min="sites" id="C20">potential sites for transcription factors in <coref ref="C18" type="IDENT" id="C21">the 5' flank</coref> and intron</coref>; <coref ref="C20" type="PRON" id="C22">these</coref> include a serum response element.</sentence>
+<sentence id="S13"><coref min="sequences" id="C23">Protein and genomic sequences</coref> show similarities with <coref ref="C23" type="PRON" id="C24">those</coref> of a variety of proteins involved in transcription, suggesting that the <coref ref="C19" type="IDENT" id="C25">G0S24</coref> product has a similar role.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

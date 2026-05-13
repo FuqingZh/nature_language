@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9005984">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9005984</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Shared gamma(c) subunit within the human interleukin-7 receptor complex.</sentence>
+<sentence id="S2">A molecular basis for the pathogenesis of <coref id="C1">X-linked severe combined immunodeficiency</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Genetic evidence suggests that mutations in <coref min="subunit" id="C2">the gamma(c) receptor subunit</coref> cause <coref ref="C1" type="IDENT" id="C3">X-linked severe combined immunodeficiency (X-SCID)</coref>.</sentence>
+<sentence id="S4"><coref ref="C2" min="subunit" type="IDENT" id="C4">The gamma(c) subunit</coref> can be employed in <coref min="complexes" id="C5">receptor complexes for IL-2, -4, -7, -9, and -15</coref>, and <coref min="defects" id="C6">the multiple signaling defects</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> would result from a defective gamma(c) chain in <coref ref="C5" min="receptors" type="IDENT" id="C8">these receptors</coref> are proposed to cause the severe phenotype of X-SCID patients.</sentence>
+<sentence id="S5">Interestingly, gene disruption of either IL-7 or the IL-7 receptor (IL-7R) alpha subunit in mice leads to <coref min="defects" id="C9">immunological defects</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> are similar to human X-SCID.</sentence>
+<sentence id="S6">These observations suggest the functional importance of <coref id="C11">gamma(c)</coref> in <coref min="complex" id="C12">the IL-7R complex</coref>.</sentence>
+<sentence id="S7">In the present study, structure/function analyses of <coref ref="C12" min="complex" type="IDENT" id="C13">the IL-7R complex</coref> using a chimeric receptor system demonstrated that <coref ref="C11" type="IDENT" id="C14">gamma(c)</coref> is indeed critical for IL-7R function.</sentence>
+<sentence id="S8">Nonetheless, only a limited portion of <coref min="domain" id="C15">the cytoplasmic domain of <coref ref="C14" type="IDENT" id="C16">gamma(c)</coref></coref> is necessary for <coref min="transduction" id="C17">IL-7R signal transduction</coref>.</sentence>
+<sentence id="S9">Furthermore, replacement of <coref ref="C15" min="domain" type="IDENT" id="C18">the gamma(c) cytoplasmic domain</coref> by a severely truncated erythropoeitin receptor does not affect measured IL-7R signaling events.</sentence>
+<sentence id="S10">These findings support <coref id="C19">a model</coref> in <coref ref="C19" type="RELAT" id="C20">which</coref> <coref ref="C16" type="IDENT" id="C21">gamma(c)</coref> serves primarily to activate <coref ref="C17" min="transduction" type="IDENT" id="C22">signal transduction by <coref ref="C13" min="complex" type="IDENT" id="C23">the IL-7R complex</coref></coref>, while <coref id="C24">IL-7R alpha</coref> determines specific signaling events through <coref ref="C24" type="PRON" id="C25">its</coref> association with cytoplasmic signaling molecules.</sentence>
+<sentence id="S11">Finally, these studies are consistent with <coref id="C26">the hypothesis</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> the molecular pathogenesis of <coref ref="C3" type="IDENT" id="C28">X-SCID</coref> is due primarily to gamma(c)-mediated defects in the IL-7/IL-7R system.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

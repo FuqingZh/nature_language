@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7727787">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7727787</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of a major positive regulatory element located 5' to <coref id="C1">the human zeta-globin gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The function of <coref id="C2">the zeta-globin promoter</coref> was studied using <coref id="C3">a series of zeta-globin promoter deletion constructs</coref> to drive luciferase expression in transiently transfected human erythroleukemia cells.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">The promoters</coref> were used without enhancers, or with enhancers derived from the beta-globin locus control region and the alpha-globin HS-40 enhancer.</sentence>
+<sentence id="S4">When transfected into <coref id="C5">K562 cells</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> express <coref ref="C1" type="IDENT" id="C7">zeta-globin</coref>, comparable amounts of activity were obtained <coref id="C8">from the -557 and -417 zeta-luciferase constructs and the alpha-luciferase constructs</coref> when no enhancers or the alpha-globin locus enhancers were used.</sentence>
+<sentence id="S5">When <coref ref="C8" min="constructs" type="IDENT" id="C9">the constructs</coref> were transfected into <coref id="C10">OCIM1 cells</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> do not express <coref ref="C7" type="IDENT" id="C12">zeta-globin</coref>, <coref ref="C2" min="promoter" type="IDENT" id="C13">the zeta-globin promoters</coref> were at best 20% as active as the alpha-globin promoters.</sentence>
+<sentence id="S6">When <coref id="C14">sequences from <coref id="C15">-417 to -207 5' to the zeta-globin mRNA cap site</coref></coref> were deleted, up to 95% of the zeta-globin promoter activity was lost in <coref ref="C5" min="cells" type="IDENT" id="C16">K562 cells</coref>.</sentence>
+<sentence id="S7">Reinsertion of <coref ref="C14" min="sequences" type="IDENT" id="C17">these sequences</coref> into zeta-luciferase constructs missing the -417 to -207 region showed that <coref ref="C17" min="sequences" type="IDENT" id="C18">the sequences</coref> lack classical enhancer activity.</sentence>
+<sentence id="S8">Point mutation of <coref id="C19">a GATA-1 site at -230</coref> reduced promoter activity by 37%.</sentence>
+<sentence id="S9">Point mutation of a CCACC site at -240 had no effect.</sentence>
+<sentence id="S10">Electrophoretic mobility shift assays indicated that <coref ref="C19" min="site" type="IDENT" id="C20">the -230 GATA-1 site</coref> has a relatively low affinity for <coref id="C21">GATA-1</coref>.</sentence>
+<sentence id="S11">These experiments show the presence of a strong positive-acting element, located between <coref ref="C15" min="site" type="IDENT" id="C22">-417 and -207 bp 5' to the zeta-globin mRNA cap site</coref>, is necessary for high-level promoter activity in <coref ref="C16" min="cells" type="IDENT" id="C23">K562 cells</coref>.</sentence>
+<sentence id="S12">This element requires <coref ref="C21" type="IDENT" id="C24">GATA-1</coref> and additional unknown factors for maximal activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

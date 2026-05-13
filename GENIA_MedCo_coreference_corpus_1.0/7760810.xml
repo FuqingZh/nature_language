@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7760810">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7760810</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Ligand-dependent repression of <coref min="transcrption factor" id="C10">the erythroid transcription factor GATA-1</coref> by <coref min="receptor" id="C1">the estrogen receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">High-dose estrogen administration induces anemia in mammals.</sentence>
+<sentence id="S3">In chickens, <coref id="C4">estrogens</coref> stimulate outgrowth of <coref min="cells" id="C2">bone marrow-derived erythroid progenitor cells</coref> and delay <coref ref="C2" type="PRON" id="C3">their</coref> maturation.</sentence>
+<sentence id="S4">This delay is associated with down-regulation of many erythroid cell-specific genes, including alpha- and beta-globin, band 3, band 4.1, and the erythroid cell-specific histone H5.</sentence>
+<sentence id="S5">We show here that <coref ref="C4" type="IDENT" id="C5">estrogens</coref> also reduce the number of erythroid progenitor cells in primary human bone marrow cultures.</sentence>
+<sentence id="S6">To address <coref min="mechanisms" id="C6">potential mechanisms</coref> by <coref ref="C6" type="RELAT" id="C7">which</coref> <coref ref="C5" type="IDENT" id="C8">estrogens</coref> suppress erythropoiesis, we have examined <coref ref="C6" type="PRON" id="C9">their</coref> effects on <coref ref="C10" type="IDENT" id="C11">GATA-1</coref>, <coref ref="C11" min="transcrption factor" type="APPOS" id="C12"><coref min="transcrption factor" id="C13">an erythroid transcription factor</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> participates in the regulation of the majority of erythroid cell-specific genes and is necessary for full maturation of erythrocytes</coref>.</sentence>
+<sentence id="S7">We demonstrate that <coref min="activity" id="C18">the transcriptional activity of <coref ref="C11" type="IDENT" id="C15">GATA-1</coref></coref> is strongly repressed by <coref ref="C1" type="IDENT" id="C16">the estrogen receptor (ER)</coref> in a ligand-dependent manner and that this repression is reversible in the presence of 4-hydroxytamoxifen.</sentence>
+<sentence id="S8"><coref ref="C16" type="IDENT" id="C17">ER-</coref>mediated repression of <coref ref="C18" min="activity" type="IDENT" id="C19">GATA-1 activity</coref> occurs on an artificial promoter containing a single GATA-binding site, as well as in the context of <coref min="promoter" id="C20">an intact promoter</coref> <coref ref="C20" type="RELAT" id="C21">which</coref> is normally regulated by <coref ref="C15" type="IDENT" id="C22">GATA-1</coref>.</sentence>
+<sentence id="S9"><coref ref="C22" type="IDENT" id="C23">GATA-1</coref> and <coref ref="C17" type="IDENT" id="C24">ER</coref> bind to each other in vitro in the absence of DNA.</sentence>
+<sentence id="S10">In coimmunoprecipitation experiments using transfected COS cells, <coref ref="C23" type="IDENT" id="C25">GATA-1</coref> and <coref ref="C24" type="IDENT" id="C26">ER</coref> associate in a ligand-dependent manner.</sentence>
+<sentence id="S11">Mapping experiments indicate that <coref ref="C25" type="IDENT" id="C27">GATA-1</coref> and <coref ref="C26" type="IDENT" id="C28">the ER</coref> form at least <coref min="contacts" id="C29">two contacts</coref>, <coref ref="C29" type="RELAT" id="C30">which</coref> involve the finger region and the N-terminal activation domain of <coref ref="C27" type="IDENT" id="C31">GATA-1</coref>.</sentence>
+<sentence id="S12">We speculate that <coref ref="C8" type="IDENT" id="C32">estrogens</coref> exert effects on erythropoiesis by modulating <coref ref="C19" min="activity" type="IDENT" id="C33">GATA-1 activity</coref> through protein-protein interaction with <coref ref="C28" type="IDENT" id="C34">the ER</coref>.</sentence>
+<sentence id="S13">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

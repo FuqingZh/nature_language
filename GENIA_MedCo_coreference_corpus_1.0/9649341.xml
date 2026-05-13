@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9649341">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9649341</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Ro 09-2210</coref> exhibits potent anti-proliferative effects on activated T cells by selectively blocking MKK activity.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">By using high throughput screening of microbial broths, we have identified <coref ref="C1" type="IDENT" id="C2">a compound</coref>, designated <coref ref="C2" type="IDENT" id="C3">Ro 09-2210</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref> is able to block anti-CD3 induced peripheral blood T cell activation with an IC50 = 40 nM.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C5">Ro 09-2210</coref> was also able to block antigen-induced IL-2 secretion with an IC50 = 30 nM, but was considerably less potent at blocking Ca2+ flux stimulated by anti-CD3 treatment.</sentence>
+<sentence id="S4">To determine the mechanism of action of <coref ref="C5" type="IDENT" id="C6">Ro 09-2210</coref>, we set up a transient expression system in Jurkat T cells using a variety of reporter gene constructs and showed effective inhibition of phorbol ester/ionomycin-induced NF-AT activation and anti-CD3 induced NF-AT with IC50 = 7.7 and 10 nM, respectively.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C7">Ro 09-2210</coref> was also able to inhibit phorbol ester/ionomycin-induced activation of <coref id="C8">AP1</coref> with IC50 = &lt;10 nM.</sentence>
+<sentence id="S6">We further showed that <coref ref="C7" type="IDENT" id="C9">Ro 09-2210</coref> was unable to inhibit c-jun induced expression of AP1-dependent reporter constructs (IC50 &gt; 500 nM), but was able to potently inhibit ras-induced AP1 activation (IC50 = 20 nM).</sentence>
+<sentence id="S7">This suggested that <coref ref="C9" type="IDENT" id="C10">Ro 09-2210</coref> was inhibiting <coref min="activator" id="C11">an activator of <coref ref="C8" type="IDENT" id="C12">AP-1</coref></coref> <coref ref="C11" type="RELAT" id="C13">which</coref> was upstream of c-jun and downstream of ras signaling.</sentence>
+<sentence id="S8">To investigate further, we then purified <coref min="kinases" id="C14">a number of different kinases</coref>, including <coref ref="C14" type="IDENT" id="C15">PKC, PhK, ZAP-70, ERK, and <coref id="C16">MEK 1 (a MKK)</coref></coref>, and showed that <coref ref="C10" type="IDENT" id="C17">Ro 09-2210</coref> was a selective inhibitor of <coref ref="C16" type="IDENT" id="C18">MEK1</coref> in vitro (IC50 = 59 nM).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

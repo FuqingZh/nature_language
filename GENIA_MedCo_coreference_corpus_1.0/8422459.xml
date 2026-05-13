@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8422459">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8422459</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-4</coref> inhibits the lipopolysaccharide-induced expression of <coref min="messenger RNA" id="C2"><coref id="C3">c-jun and c-fos</coref> messenger RNA</coref> and <coref id="C4">activator protein-1</coref> binding activity in <coref min="monocytes" id="C5">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We studied the effect of <coref ref="C1" type="IDENT" id="C6">interleukin-4 (IL-4)</coref> on the <coref id="C7">lipopolysaccharide (LPS)</coref> induction of <coref ref="C3" type="IDENT" id="C8">two immediate early genes c-fos and c-jun</coref>.</sentence>
+<sentence id="S3"><coref ref="C8" min="genes" type="IDENT" id="C9">These genes</coref> encode <coref id="C10">proteins</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> form <coref ref="C4" type="IDENT" id="C12">the dimeric complex activator protein-1 (AP-1)</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> is active as a transcriptional factor.</sentence>
+<sentence id="S4">Maximal accumulation of either <coref ref="C2" min="messenger RNA" type="OTHER" id="C14"><coref ref="C9" type="IDENT" id="C15">c-fos and c-jun</coref> messenger RNA (mRNA)</coref> occurred 30 minutes after <coref ref="C7" type="IDENT" id="C16">LPS</coref> addition.</sentence>
+<sentence id="S5">When <coref id="C17">cells</coref> were treated with <coref ref="C6" type="IDENT" id="C18">IL-4</coref> for 5 hours before <coref ref="C16" type="IDENT" id="C19">LPS</coref> activation, <coref ref="C14" min="mRNA" type="IDENT" id="C20">both the <coref ref="C15" type="IDENT" id="C21">c-fos and the c-jun</coref> mRNA</coref> expression was decreased.</sentence>
+<sentence id="S6">The inhibition of <coref ref="C21" type="IDENT" id="C22">c-fos and c-jun</coref> expression by <coref ref="C18" type="IDENT" id="C23">IL-4</coref> in <coref ref="C23" min="cells" type="OTHER" id="C24">LPS-treated cells</coref> was shown to be due to a lower transcription rate of <coref ref="C22" min="genes" type="IDENT" id="C25">the c-fos and c-jun genes</coref>.</sentence>
+<sentence id="S7"><coref ref="C23" type="IDENT" id="C26">IL-4</coref> did not affect the stability of the <coref ref="C25" type="IDENT" id="C27">c-fos and c-jun</coref> transcripts.</sentence>
+<sentence id="S8">Finally, using electrophoretic mobility shift assays, evidence was obtained that <coref ref="C26" type="IDENT" id="C28">IL-4</coref> inhibits LPS-induced expression of <coref ref="C12" type="IDENT" id="C29">AP-1 protein</coref>.</sentence>
+<sentence id="S9">These data indicate that <coref ref="C28" type="IDENT" id="C30">IL-4</coref> suppresses the induction of transcription factors in <coref ref="C5" min="monocytes" type="OTHER" id="C31">human activated monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

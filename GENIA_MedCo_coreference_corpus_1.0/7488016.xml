@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7488016">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7488016</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">the chemokine receptor BLR2/EBI1</coref> is specifically transactivated by <coref id="C2">Epstein-Barr virus nuclear antigen 2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In our attempt to identify <coref id="C3">chemokine receptors</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> are related to Burkitt's lymphoma receptor 1 (BLR1) and are expressed in activated lymphocytes we used RT-PCR resulting in the isolation of a cDNA encoding <coref ref="C1" min="receptor" type="IDENT" id="C5">a seven transmembrane receptor</coref> termed <coref ref="C5" type="IDENT" id="C6">BLR2</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C7">The protein</coref> shows significant sequence similarities to the family of G-protein coupled chemokine receptors and turned out to be identical to <coref ref="C7" type="IDENT" id="C8">the recently described receptor EBI1</coref>.</sentence>
+<sentence id="S4">Northern blot analysis revealed that BLR2 mRNA could be highly stimulated in mitogen- and anti-CD3-treated peripheral blood lymphocytes.</sentence>
+<sentence id="S5">BLR2-specific mRNA could be detected in all Epstein-Barr virus positive B cell lines.</sentence>
+<sentence id="S6">We show that transcription of the BLR2 gene could be specifically induced in Epstein-Barr virus negative BL 41 cells via estrogen-mediated activation of <coref ref="C2" type="IDENT" id="C9">Epstein-Barr virus nuclear antigen 2</coref>, <coref ref="C9" min="regulator" type="APPOS" id="C10">a key regulator of viral and cellular genes in immortalized B cells</coref>.</sentence>
+<sentence id="S7">Our data suggest an involvement of <coref ref="C8" type="IDENT" id="C11">BLR2</coref> in the regulation of migration in activated lymphocytes and in viral pathogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

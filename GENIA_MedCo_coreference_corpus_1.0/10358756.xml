@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10358756">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10358756</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="regulation" id="C1">Transcriptional regulation of <coref min="development and function" id="C2">T lymphocyte development and function</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="development and function" type="IDENT" id="C3">The development and function of T lymphocytes</coref> are regulated tightly by <coref min="pathways" id="C4">signal transduction pathways</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> include specific cell-surface receptors, intracellular signaling molecules, and nuclear transcription factors.</sentence>
+<sentence id="S3">Since 1988, <coref min="families" id="C6">several families of functionally important T cell transcription factors</coref> have been identified.</sentence>
+<sentence id="S4"><coref ref="C6" type="PRON" id="C7">These</coref> include the Ikaros, LKLF, and GATA3 zinc-finger proteins; the Ets, CREB/ATF, and NF-kappa B/Rel/NFAT transcription factors; the Stat proteins; and HMG box transcription factors such as LEF1, TCF1, and Sox4.</sentence>
+<sentence id="S5">In this review, we summarize our current understanding of <coref ref="C1" min="regulation" type="IDENT" id="C8">the transcriptional regulation of <coref ref="C3" min="development and function" type="IDENT" id="C9">T cell development and function</coref></coref> with particular emphasis on the results of recent gene targeting and transgenic experiments.</sentence>
+<sentence id="S6">In addition to increasing our understanding of <coref min="pathways" id="C10">the molecular pathways</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> regulate <coref ref="C9" min="development and function" type="IDENT" id="C12">T cell development and function</coref>, these results have suggested novel targets for genetic and pharmacological manipulation of T cell immunity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

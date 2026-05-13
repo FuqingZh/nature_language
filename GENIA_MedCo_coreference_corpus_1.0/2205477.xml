@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2205477">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2205477</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Two glucocorticoid binding sites</coref> on <coref id="C2">the human glucocorticoid receptor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Glucocorticoids are known to have a lytic effect in leukemic cells via interactions with <coref min="receptor" id="C3">the glucocorticoid receptor (GR)</coref>.</sentence>
+<sentence id="S3">Cortisol and various synthetic glucocorticoids bind to <coref ref="C3" type="IDENT" id="C4">the GR</coref> with one-site kinetics.</sentence>
+<sentence id="S4"><coref id="C5">Cortivazol (CVZ)</coref> is <coref id="C6">a unique, high potency synthetic glucocorticoid</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> has a phenylpyrazol fused to the A-ring of the steroid nucleus and displays binding consistent with two or more sites in the cytosol from <coref id="C8">CEM C7 cells (a human acute lymphoblastic T-cell line)</coref>.</sentence>
+<sentence id="S5">It has previously been shown that the lower affinity <coref id="C9">class of sites</coref> are similar in affinity and site molarity to <coref ref="C9" type="PRON" id="C10">those</coref> recognized by <coref id="C11">dexamethasone</coref>.</sentence>
+<sentence id="S6"><coref min="sites" id="C12">The higher affinity sites</coref> bind <coref ref="C5" type="IDENT" id="C13">CVZ</coref> with 20- to 50-fold greater affinity, consistent with <coref ref="C13" type="IDENT" id="C14">CVZ</coref>'s enhanced biological effects.</sentence>
+<sentence id="S7">In <coref id="C15">mutant leukemic cells resistant to the lytic effects of <coref ref="C11" type="IDENT" id="C16">dexamethasone</coref></coref>, <coref ref="C14" type="IDENT" id="C17">CVZ</coref> both lyses <coref ref="C15" min="cells" type="IDENT" id="C18">the cells</coref> and recognizes a single class of sites similar to the high affinity site in <coref ref="C8" min="cells" type="IDENT" id="C19">CEM C7 cells</coref>.</sentence>
+<sentence id="S8">We have carried out experiments to define the nature of <coref ref="C12" min="sites" type="IDENT" id="C20">the higher affinity CVZ binding site</coref>.</sentence>
+<sentence id="S9">We now show that: 1) <coref ref="C17" type="IDENT" id="C21">CVZ</coref> has more than one binding site in <coref min="B-cell line" id="C22">a second, independent, B-cell line</coref>, <coref ref="C22" type="APPOS" id="C23">IM-9</coref>; 2) the antiglucocorticoid RU 38486 is able to block both <coref ref="C21" type="IDENT" id="C24">CVZ</coref>'s higher and lower affinity sites; 3) <coref min="sites" id="C25">all of <coref ref="C24" type="IDENT" id="C26">CVZ</coref>'s binding sites</coref> are on a protein immunologically indistinguishable from the human GR; and 4) freshly isolated clones of CVZ-resistant cells have lost <coref ref="C25" min="sites" type="IDENT" id="C27">all binding sites for <coref ref="C26" type="IDENT" id="C28">CVZ</coref></coref>.</sentence>
+<sentence id="S10">These data indicate that <coref ref="C28" type="IDENT" id="C29">CVZ</coref> is recognizing <coref ref="C1" min="sites" type="IDENT" id="C30">two glucocorticoid binding sites</coref> on <coref ref="C2" type="IDENT" id="C31">the human GR</coref> or a protein very similar to it.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

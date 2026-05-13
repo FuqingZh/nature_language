@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1386962">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1386962</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="development" id="C1">The development of functionally responsive <coref id="C2">T cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The work reviewed in this article separates <coref ref="C1" min="development" type="OTHER" id="C3">T cell development</coref> into four phases.</sentence>
+<sentence id="S3">First is <coref min="phase" id="C4">an expansion phase prior to <coref min="rearrangement" id="C5">TCR rearrangement</coref></coref>, <coref ref="C4" type="RELAT" id="C6">which</coref> appears to be correlated with programming of at least some response genes for inducibility.</sentence>
+<sentence id="S4"><coref ref="C4" min="phase" type="IDENT" id="C7">This phase</coref> can occur to some extent outside of <coref id="C8">the thymus</coref>.</sentence>
+<sentence id="S5">However, the profound T cell deficit of nude mice indicates that <coref ref="C8" type="IDENT" id="C9">the thymus</coref> is by far the most potent site for inducing the expansion per se, even if other sites can induce some response acquisition.</sentence>
+<sentence id="S6">Second is a controlled phase of <coref ref="C5" min="rearrangement" type="IDENT" id="C10">TCR gene rearrangement</coref>.</sentence>
+<sentence id="S7">The details of <coref min="mechanism" id="C11">the regulatory mechanism</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> selects particular loci for rearrangement are still not known.</sentence>
+<sentence id="S8">It seems that the rearrangement of the TCR gamma loci in <coref ref="C15" min="lineage" type="OTHER" id="C13">the gamma delta lineage</coref> may not always take place at a developmental stage strictly equivalent to the rearrangement of TCR beta in <coref ref="C15" min="lineage" type="OTHER" id="C14">the alpha beta lineage</coref>, and it is not clear just how early <coref min="lineages" id="C15">the two lineages</coref> diverge.</sentence>
+<sentence id="S9">In <coref ref="C14" min="lineage" type="OTHER" id="C16">the TCR alpha beta lineage</coref>, however, the final gene rearrangement events are accompanied by rapid proliferation and an interruption in cellular response gene inducibility.</sentence>
+<sentence id="S10">The loss of conventional responsiveness is probably caused by alterations at the level of signaling, and may be a manifestation of <coref min="state" id="C17">the physiological state</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> is a precondition for selection.</sentence>
+<sentence id="S11">Third is the complex process of selection.</sentence>
+<sentence id="S12">Whereas <coref ref="C2" min="T cells" type="OTHER" id="C19">peripheral T cells</coref> can undergo forms of <coref id="C20">positive selection (by antigen-driven clonal expansion) and <coref min="selection" id="C21">negative selection (by abortive stimulation leading to anergy or death)</coref></coref>, <coref ref="C20" type="PRON" id="C22">neither</coref> is exactly <coref min="phenomenon" id="C23">the same phenomenon</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> occurs in <coref min="cortex" id="C25">the thymic cortex</coref>.</sentence>
+<sentence id="S13"><coref ref="C21" min="selection" type="OTHER" id="C26">Negative selection in <coref ref="C25" type="IDENT" id="C27">the cortex</coref></coref> appears to be a suicidal inversion of antigen responsiveness: instead of turning on IL-2 expression, <coref min="cell" id="C28">the activated cell</coref> destroys <coref ref="C28" type="PRON" id="C29">its</coref> own chromatin.</sentence>
+<sentence id="S14"><coref id="C30">The genes</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> need to be induced for this response are not yet identified, but it is unquestionably a form of activation.</sentence>
+<sentence id="S15">It is interesting that in humans and rats, cortical thymocytes undergoing <coref ref="C26" min="selection" type="OTHER" id="C32">negative selection</coref> can still induce IL-2R alpha expression and even be rescued in vitro, if exogenous IL-2 is provided.</sentence>
+<sentence id="S16">Perhaps <coref id="C33">murine thymocytes</coref> are denied this form of rescue because <coref ref="C33" type="PRON" id="C34">they</coref> shut off IL-2R beta chain expression at an earlier stage or because <coref ref="C33" type="PRON" id="C35">they</coref> may be uncommonly Bcl-2 deficient (cf. Sentman et al., 1991; Strasser et al., 1991).</sentence>
+<sentence id="S17">Even so, medullary thymocytes remain at least partially susceptible to negative selection even as they continue to mature .</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8666812"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>8666812</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Antisense inhibition of <coref min="expression" id="C1"><coref id="C2">vitamin D receptor</coref> expression</coref> induces <coref id="C3">apoptosis</coref> in <coref id="C4">monoblastoid U937 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">The active vitamin D3 metabolite 1,25-dihydroxycholecalciferol (1,25(OH)2D3)</coref> acts as an antiproliferative and differentiating agent for <coref ref="C4" id="C6" type="OTHER">the monoblastoid cell line U937</coref> and as an important immunologic mediator implicated particularly in the function of cells belonging to <coref min="lineage" id="C7">the monocyte/macrophage lineage</coref>.</sentence>
+<sentence id="S3">These effects are controlled by <coref ref="C2" id="C8" type="IDENT">the vitamin D receptor (VDR)</coref>, <coref min="member" ref="C8" id="C9" type="APPOS">a member of the steroid hormone receptor family</coref>.</sentence>
+<sentence id="S4">The objective of this study was to develop <coref min="transfectants" id="C10"><coref ref="C6" id="C11" type="IDENT">U937</coref> transfectants expressing antisense <coref ref="C8" id="C12" type="IDENT">VDR</coref> mRNA</coref>, and to use <coref ref="C10" id="C13" type="PRON">these</coref> to examine the role of 1,25(OH)2D3-VDR interaction in <coref min="lineage" ref="C7" id="C14" type="IDENT">this lineage</coref>.</sentence>
+<sentence id="S5">A 2-kb <coref ref="C12" id="C15" type="IDENT">VDR</coref> cDNA insert (including the complete <coref ref="C15" id="C16" type="IDENT">VDR</coref> coding region) was cloned in an antisense orientation into the EBV episomal vector pMEP4 under the control of an inducible promoter and transfected into <coref ref="C14" id="C17" type="IDENT">U937</coref>.</sentence>
+<sentence id="S6"><coref min="cell line" id="C18">The resultant cell line</coref>, <coref ref="C18" id="C19" type="APPOS">DH42</coref>, was hygromycin resistant, contained <coref ref="C16" id="C20" type="IDENT">VDR</coref> cDNA, expressed <coref min="VDRs" ref="C20" id="C21" type="OTHER">fewer VDRs</coref> than controls, and showed a substantial decrease in antiproliferative response to <coref ref="C5" id="C22" type="IDENT">1,25(OH)2D3</coref>.</sentence>
+<sentence id="S7">However, <coref ref="C22" id="C23" type="IDENT">1,25(OH)2D3</coref> increased the number of cells expressing macrophage cell surface Ags, including CD14 and CD11b.</sentence>
+<sentence id="S8">A subpopulation of smaller cells did not express the differentiation markers after cadmium stimulation.</sentence>
+<sentence id="S9">Cell cycle analysis showed shifts in the distribution of <coref min="cells" id="C24">cells from G1 to S phase</coref>, <coref ref="C24" id="C25" type="RELAT">which</coref> were more pronounced after cadmium treatment.</sentence>
+<sentence id="S10">A considerable proportion of cells were outside the cycle and DNA fragmentation confirmed <coref ref="C3" id="C26" type="IDENT">apoptosis</coref>.</sentence>
+<sentence id="S11">Thus, the functional outcome of the <coref ref="C20" id="C27" type="IDENT">VDR</coref> antisense transfection suggests that in the myelomonocytic lineage, <coref min="expression" ref="C1" id="C29" type="IDENT"><coref ref="C27" id="C28" type="IDENT">VDR</coref> expression</coref> may act as a protective mechanism against programmed cell death.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8887687">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8887687</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C20">Calcium-dependent immediate-early gene induction in lymphocytes</coref> is negatively regulated by p21Ha-ras.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C20" min="induction" type="OTHER" id="C19">The induction of <coref min="genes" id="C1">immediate-early (IE) response genes</coref>, such as <coref ref="C1" type="PART-WHOLE" id="C2">egr-1, c-fos, and c-jun</coref></coref>, occurs rapidly after <coref min="activation" id="C3">the activation of T lymphocytes</coref>.</sentence>
+<sentence id="S3">The process of <coref ref="C3" type="IDENT" id="C4">activation</coref> involves calcium mobilization, activation of <coref id="C7">protein kinase C (PKC)</coref>, and phosphorylation of tyrosine kinases.</sentence>
+<sentence id="S4"><coref id="C5">p21(ras)</coref>, <coref ref="C5" type="APPOS" id="C6">a guanine nucleotide binding factor</coref>, mediates T-cell signal transduction through <coref ref="C7" type="IDENT" id="C8">PKC-</coref>dependent and <coref ref="C8" type="IDENT" id="C9">PKC-</coref>independent pathways.</sentence>
+<sentence id="S5">The involvement of <coref ref="C5" type="IDENT" id="C10">p21(ras)</coref> in the regulation of calcium-dependent signals has been suggested through analysis of <coref ref="C10" type="PRON" id="C11">its</coref> role in the activation of NF-AT.</sentence>
+<sentence id="S6">We have investigated the inductions of <coref ref="C1" min="genes" type="IDENT" id="C12">the IE genes</coref> in response to calcium signals in Jurkat cells (in the presence of activated p21(ras)) and <coref ref="C12" type="IDENT" id="C13">their</coref> correlated consequences.</sentence>
+<sentence id="S7">The expression of activated p21(ras) negatively regulated <coref ref="C19" min="induction" type="IDENT" id="C15">the induction of <coref ref="C12" min="genes" type="IDENT" id="C14">IE genes</coref> by calcium ionophore</coref>.</sentence>
+<sentence id="S8">This inhibition of <coref ref="C15" min="induction" type="IDENT" id="C16">calcium-activated IE gene induction</coref> was reversed by treatment with cyclosporin A, suggesting the involvement of calcineurin in this regulation.</sentence>
+<sentence id="S9">A later result of inhibition of this activation pathway by <coref ref="C10" type="IDENT" id="C17">p21(ras)</coref> was down-regulation of the activity of the transcription factor AP-1 and subsequent coordinate reductions in IL-2 gene expression and protein production.</sentence>
+<sentence id="S10">These results suggest that <coref ref="C17" type="IDENT" id="C18">p2l(ras)</coref> is an essential mediator in generating not only positive but also negative modulatory mechanisms controlling the competence of T cells in response to inductive stimulations.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

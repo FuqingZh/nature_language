@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9271588">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9271588</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Epstein-Barr virus binding to <coref id="C1">CD21</coref> activates the initial viral promoter via NF-kappaB induction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Epstein-Barr virus (EBV)</coref>, <coref ref="C2" min="herpesvirus" type="APPOS" id="C3">an oncogenic human herpesvirus</coref>, binds to and infects normal human B lymphocytes via <coref ref="C1" type="IDENT" id="C4">CD21</coref>, <coref ref="C4" min="receptor" type="APPOS" id="C5">the CR2 complement receptor</coref>.</sentence>
+<sentence id="S3">Studies of <coref id="C6">the mechanisms</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> enable <coref ref="C2" type="IDENT" id="C8">EBV</coref> to infect nonactivated, noncycling B cells provide compelling evidence for <coref min="sequence" id="C9">a sequence of events</coref> in <coref ref="C9" type="RELAT" id="C10">which</coref> EBV binding to <coref ref="C4" type="IDENT" id="C11">CD21</coref> on purified resting human B cells rapidly activates <coref min="transcription factor" id="C12">the NF-kappaB transcription factor</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref>, in turn, binds to and mediates transcriptional activation of <coref id="C14">Wp</coref>, <coref ref="C14" min="promoter" type="APPOS" id="C15">the initial viral latent gene promoter</coref>.</sentence>
+<sentence id="S4">Thus, <coref ref="C8" type="IDENT" id="C16">EBV</coref> binding to <coref ref="C16" type="PRON" id="C17">its</coref> cellular receptor on resting B cells triggers <coref min="pathway" id="C18">an NF-kappaB-dependent intracellular signaling pathway</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> is required for infection.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7579405">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7579405</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="overexpression" id="C1">Constitutive overexpression of <coref min="gene" id="C2">the L-selectin gene</coref></coref> in <coref min="cells" id="C3">fresh leukemic cells of adult T-cell leukemia</coref> <coref ref="C1" type="RELAT" id="C4">that</coref> can be transactivated by <coref min="tax" id="C5">human T-cell lymphotropic virus type 1 Tax</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">L-selectin</coref> is <coref min="molecule" id="C7">an adhesion molecule of the selectin family</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> mediates the initial step of leukocyte adhesion to vascular endothelium.</sentence>
+<sentence id="S3">Upon cellular activation, expression of <coref ref="C2" min="gene" type="IDENT" id="C9">the L-selectin gene</coref> is downregulated at both the protein and mRNA levels.</sentence>
+<sentence id="S4">To understand the mechanism of leukemic cell infiltration into organs, we studied the expression and regulation of <coref min="mrna" id="C10">L-selectin mRNA</coref> in <coref ref="C3" min="cells" type="IDENT" id="C11">fresh leukemic cells of <coref min="patients" id="C12">adult T-cell leukemia (ATL) patients</coref></coref> and investigated the response of <coref min="promoter" id="C13">the L-selectin promoter</coref> to <coref ref="C5" min="tax" type="IDENT" id="C14">human T-cell lymphotropic virus type 1 (HTLV-1) Tax</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> is a viral transcriptional transactivator.</sentence>
+<sentence id="S5">Flow cytometry showed that <coref ref="C6" type="IDENT" id="C16">L-selectin</coref> was expressed on <coref ref="C11" min="cells" type="IDENT" id="C17">fresh ATL cells</coref> along with other activation antigens.</sentence>
+<sentence id="S6">Northern blot analysis showed that <coref min="cells" id="C18">ATL cells</coref> overexpressed <coref ref="C10" min="mrna" type="IDENT" id="C19">that L-selectin mRNA</coref> and that the level was aberrantly upregulated after PMA stimulation.</sentence>
+<sentence id="S7">Studies using in situ hybridization showed expression of <coref ref="C19" min="mrna" type="IDENT" id="C20">the L-selectin mRNA</coref> in the infiltrating leukemic cells in the liver of two ATL patients.</sentence>
+<sentence id="S8">Intravenous injection of <coref min="T-cell line" id="C21">a rat T-cell line</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> overexpresses <coref ref="C16" type="IDENT" id="C23">L-selectin</coref> showed increased organ infiltration.</sentence>
+<sentence id="S9">The induction of Tax expression in JPX9 cells resulted in about a twofold increase in the mRNA expression levels compared with the basal level.</sentence>
+<sentence id="S10">Chloramphenicol acetyltransferase (CAT) assay after transient cotransfection showed about a fivefold transactivation of <coref ref="C13" min="promoter" type="IDENT" id="C24">the L-selectin promoter</coref> by <coref ref="C14" type="IDENT" id="C25">Tax</coref>.</sentence>
+<sentence id="S11"><coref min="level" id="C26">The serum level of the shed form of <coref ref="C23" type="IDENT" id="C27">L-selectin</coref></coref> was significantly increased in <coref ref="C12" min="patients" type="IDENT" id="C28">ATL patients</coref> (mean +/- SD, 4,215.4 +/- 4,111 ng/mL) compared with <coref ref="C26" type="PRON" id="C29">those</coref> of asymptomatic carriers and healthy blood donors (mean +/- SD, 1,148.0 +/- 269.0 ng/mL and 991.9 +/- 224 ng/mL, respectively).</sentence>
+<sentence id="S12">These results indicated that <coref ref="C18" min="cells" type="IDENT" id="C30">ATL cells</coref> constitutively overexpress <coref ref="C9" min="gene" type="IDENT" id="C31"><coref min="gene" id="C32">the L-selectin gene</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> can be transactivated by <coref ref="C25" min="tax" type="IDENT" id="C34">HTLV-1 Tax</coref></coref>.</sentence>
+<sentence id="S13">The overexpression of <coref ref="C27" type="IDENT" id="C35">L-selectin</coref>, as well as of inflammatory cytokines, by <coref ref="C30" min="cells" type="IDENT" id="C36">ATL cells</coref> may provide a basis for <coref ref="C36" min="cells" type="IDENT" id="C37">ATL cells</coref> to attach the vascular endothelium, leading to transmigration and organ infitration.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

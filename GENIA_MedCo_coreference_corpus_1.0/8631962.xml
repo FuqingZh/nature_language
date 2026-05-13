@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8631962">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8631962</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Granulocyte-macrophage colony-stimulating factor</coref> stimulates JAK2 signaling pathway and rapidly activates p93fes, <coref id="C2">STAT1 p91</coref>, and <coref id="C3">STAT3 p92</coref> in polymorphonuclear leukocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref>, supports proliferation, differentiation, and functional activation of hemopoietic cells by <coref ref="C4" type="PRON" id="C5">its</coref> interaction with a heterodimeric receptor.</sentence>
+<sentence id="S3">Although GM-CSF receptor is devoid of tyrosine kinase enzymatic activity, <coref ref="C4" type="IDENT" id="C6">GM-CSF-</coref>induced peripheral blood polymorphonuclear leukocytes (PMN) functional activation is mediated by the phosphorylation of a large number of intracellular signaling molecules.</sentence>
+<sentence id="S4">We have previously shown that <coref id="C7">JAK2</coref> becomes tyrosine-phosphorylated in response to <coref ref="C6" type="IDENT" id="C8">GM-CSF</coref> in PMN.</sentence>
+<sentence id="S5">In the present study we demonstrate that also the signal transducers and activators of transcription (STAT) family members <coref ref="C2" type="IDENT" id="C9">STAT1 p91</coref> and <coref ref="C3" type="IDENT" id="C10">STAT3 p92</coref> and the product of the c-fps/fes protooncogene become tyrosine-phosphorylated upon GM-CSF stimulation and physically associated with both <coref min="subunit" id="C11">GM-CSF receptor beta common subunit</coref> and <coref ref="C7" type="IDENT" id="C12">JAK2</coref>.</sentence>
+<sentence id="S6">Moreover <coref ref="C8" type="IDENT" id="C13">GM-CSF</coref> was able to induce <coref ref="C12" type="IDENT" id="C14">JAK2</coref> and p93fes catalytic activity.</sentence>
+<sentence id="S7">We also demonstrate that the association of <coref ref="C11" min="subunit" type="IDENT" id="C15">the GM-CSF receptor beta common subunit</coref> with <coref ref="C12" type="IDENT" id="C16">JAK2</coref> is ligand-dependent.</sentence>
+<sentence id="S8">Finally we demonstrate that <coref ref="C13" type="IDENT" id="C17">GM-CSF</coref> induces <coref id="C18">a DNA-binding complex</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> contains both <coref ref="C9" type="IDENT" id="C20">p91</coref> and <coref ref="C10" type="IDENT" id="C21">p92</coref>.</sentence>
+<sentence id="S9">These results identify a new signal transduction pathway activated by <coref ref="C17" type="IDENT" id="C22">GM-CSF</coref> and provide a mechanism for rapid activation of gene expression in <coref ref="C22" type="IDENT" id="C23">GM-CSF-</coref>stimulated PMN.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

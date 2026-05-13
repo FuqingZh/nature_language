@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7591095">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7591095</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="nonopsonic phagocytosis" id="C1">Nonopsonic phagocytosis of Pseudomonas aeruginosa</coref> by <coref id="C2">macrophages</coref> and polymorphonuclear leukocytes requires <coref min="presence" id="C3">the presence of <coref min="flagellum" id="C4">the bacterial flagellum</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Whereas the mechanism of <coref ref="C1" min="nonopsonic phagocytosis" type="IDENT" id="C5">nonopsonic phagocytosis of Pseudomonas aeruginosa</coref> has been described, <coref min="ligands" id="C6">the bacterial ligands required</coref> are poorly understood.</sentence>
+<sentence id="S3">To identify <coref ref="C6" min="ligands" type="IDENT" id="C7">the requisite bacterial ligands</coref>, studies with isogenic mutants of P. aeruginosa PAK lacking <coref id="C8">pili</coref>, flagella, and the RpoN sigma factor were undertaken.</sentence>
+<sentence id="S4">The RpoN mutant, lacking <coref ref="C8" type="IDENT" id="C9">pili</coref>, flagella, and nonpilus adhesins, bound poorly and was resistant to ingestion by both <coref ref="C2" type="IDENT" id="C10">macrophages</coref> and neutrophils.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C11">Pili</coref> were not absolutely required for binding or phagocytosis of P. aeruginosa.</sentence>
+<sentence id="S6"><coref ref="C3" min="presence" type="IDENT" id="C12">The presence of <coref ref="C4" type="IDENT" id="C13">a flagellum</coref></coref> was not required for binding of P. aeruginosa to <coref ref="C10" type="IDENT" id="C14">macrophages</coref> but was critical for the subsequent internalization of the bacterium, suggesting that <coref ref="C13" min="factor" type="IDENT" id="C15">this factor</coref> or a surface ligand associated with <coref ref="C15" type="PRON" id="C16">its</coref> assembly was responsible for stimulation of <coref ref="C5" type="IDENT" id="C17">nonopsonic phagocytosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

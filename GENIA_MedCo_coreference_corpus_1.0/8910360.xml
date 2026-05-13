@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8910360">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8910360</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of a <coref id="C5">CD43/leukosialin-</coref>mediated pathway for inducing <coref id="C1">apoptosis</coref> in human T-lymphoblastoid cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The monoclonal antibody (mAb) J393</coref> induces <coref ref="C1" type="IDENT" id="C2">apoptosis</coref> in Jurkat T-cells.</sentence>
+<sentence id="S3">NH2-terminal amino acid sequence analysis identified the 140-kDa surface antigen for <coref ref="C3" type="IDENT" id="C4">mAb J393</coref> as <coref ref="C5" type="IDENT" id="C6">CD43/leukosialin</coref>, <coref ref="C6" min="sialoglycoprotein" type="APPOS" id="C7">the major sialoglycoprotein of leukocytes</coref>.</sentence>
+<sentence id="S4">While Jurkat cells co-expressed two discrete cell-surface isoforms of <coref id="C19">CD43</coref>, recognized by <coref ref="C4" type="IDENT" id="C8">mAb J393</coref> and mAb G10-2, respectively, only <coref id="C11">J393/CD43</coref> signaled <coref ref="C2" type="IDENT" id="C10">apoptosis</coref>.</sentence>
+<sentence id="S5"><coref ref="C11" type="IDENT" id="C12">J393/CD43</coref> was found to be hyposialylated, bearing predominantly O-linked monosaccharide glycans, whereas G10-2/CD43 bore complex sialylated tetra- and hexasaccharide chains.</sentence>
+<sentence id="S6">Treatment with soluble, bivalent mAb J393 killed 25-50% of the cell population, while concomitant engagement of either the CD3.TcR complex or the integrins CD18 and CD29 significantly potentiated this effect.</sentence>
+<sentence id="S7">Treatment of Jurkat cells with <coref ref="C8" type="IDENT" id="C14">mAb J393</coref> induced tyrosine phosphorylation of <coref min="substrates" id="C15">specific protein substrates</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> underwent hyperphosphorylation upon antigen receptor costimulation.</sentence>
+<sentence id="S8">Tyrosine kinase inhibition by herbimycin A diminished <coref ref="C12" type="IDENT" id="C17">J393/CD43-</coref>mediated apoptosis, whereas inhibition of phosphotyrosine phosphatase activity by bis(maltolato)oxovanadium-IV enhanced cell death.</sentence>
+<sentence id="S9">Signal transduction through tyrosine kinase activation may lead to altered gene expression, as J393/CD43 ligation prompted decreases in the nuclear localization of the transcriptional regulatory protein NF-kappaB and proteins binding the interferon-inducible regulatory element.</sentence>
+<sentence id="S10">Since peripheral blood T-lymphocytes express cryptic epitopes for <coref ref="C14" type="IDENT" id="C18">mAb J393</coref>, these findings demonstrate the existence of a tightly regulated <coref ref="C19" type="IDENT" id="C20">CD43-</coref>mediated pathway for inducing <coref ref="C10" type="IDENT" id="C21">apoptosis</coref> in human T-cell lineages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

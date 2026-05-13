@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9808320">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9808320</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">YM268</coref> increases the <coref min="uptake" id="C2">glucose uptake</coref>, cell differentiation, and mRNA expression of glucose transporter in <coref min="adipocytes" id="C3">3T3-L1 adipocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The purpose of this study was to examine the effects of <coref ref="C1" type="IDENT" id="C4">bis[4-[2,4-dioxo-5-thiazolidinyl)methyl]phenyl]methane (YM-268)</coref>, <coref ref="C4" min="derivative" type="APPOS" id="C5">a thiazolidinedione derivative</coref>, on <coref ref="C2" min="uptake" type="IDENT" id="C6">glucose uptake</coref>, <coref min="differentiation" id="C7">adipocyte differentiation</coref> through peroxisome proliferator-activated receptor gamma(PPARgamma), and phosphatidylinositol 3-kinase (PI 3-kinase) activity in cultured cells.</sentence>
+<sentence id="S3"><coref id="C8"><coref ref="C4" type="IDENT" id="C9">YM268</coref> and <coref id="C10">pioglitazone</coref></coref> dose-dependently increased the 2-deoxyglucose uptake in 3T3-L1 cells.</sentence>
+<sentence id="S4"><coref ref="C9" type="IDENT" id="C11">YM268</coref> facilitated the insulin-stimulated triglyceride accumulation in <coref ref="C3" min="adipocytes" type="IDENT" id="C12">3T3-L1 adipocytes</coref> and increased the mRNA expression of fatty acid-binding protein.</sentence>
+<sentence id="S5"><coref ref="C11" type="IDENT" id="C13">YM268, with and without <coref id="C14">insulin</coref></coref>, increased the mRNA expression of glucose transporter isoforms such as GLUT1 and GLUT4, indicating enhancement of <coref ref="C7" min="differentiation" type="IDENT" id="C15">adipocyte differentiation</coref>.</sentence>
+<sentence id="S6">Additionally, <coref ref="C8" type="IDENT" id="C16"><coref ref="C13" type="IDENT" id="C17">YM268</coref> and <coref ref="C10" type="IDENT" id="C18">pioglitazone</coref></coref> showed activity of <coref min="ligand" id="C19">the PPARgamma ligand</coref>, <coref ref="C19" min="member" type="APPOS" id="C20">a member of the nuclear receptor superfamily responsible for adipogenesis</coref>.</sentence>
+<sentence id="S7">To examine the possible involvement of the increased activity of PI 3-kinase in YM268-stimulated glucose uptake, the enzyme activity was estimated by measuring the phosphatidylinositol-3,4,5-trisphosphate (PI-3,4,5-P3) concentration in human monocytic cells.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C21">Insulin</coref> dose-dependently increased the PI-3,4,5-P3 production but <coref ref="C17" type="IDENT" id="C22">YM268</coref> had no significant effect on the insulin-dependent and -independent PI 3-kinase activation.</sentence>
+<sentence id="S9">These results indicate that <coref id="C23">the mechanism</coref> by <coref ref="C23" type="RELAT" id="C24">which</coref> <coref ref="C22" type="IDENT" id="C25">YM268</coref> increased <coref ref="C6" min="uptake" type="IDENT" id="C26">glucose uptake</coref>, may be accounted for in part by the enhancement of GLUT1 and GLUT4 expression through PPARgamma activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

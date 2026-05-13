@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9062356">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9062356</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Common and distinct intracellular signaling pathways in <coref min="neutrophils" id="C1">human neutrophils</coref> utilized by <coref id="C2">platelet activating factor</coref> and <coref id="C3">FMLP</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of <coref ref="C1" min="neutrophils" type="IDENT" id="C4">human neutrophils</coref> with chemoattractants FMLP or platelet activating factor (PAF) results in different but overlapping functional responses.</sentence>
+<sentence id="S3">We questioned whether these differences might reflect patterns of intracellular signal transduction.</sentence>
+<sentence id="S4">Stimulation with either <coref ref="C2" type="IDENT" id="C5">PAF</coref> or <coref ref="C3" type="IDENT" id="C6">FMLP</coref> resulted in equivalent phosphorylation and activation of the mitogen-activated protein kinase (MAPk) homologue 38-kD murine MAP kinase homologous to <coref id="C7">HOG-1 (p38) MAPk</coref>.</sentence>
+<sentence id="S5">Neither <coref ref="C6" type="IDENT" id="C8">FMLP</coref> nor <coref ref="C5" type="IDENT" id="C9">PAF</coref> activated c-jun NH2-terminal MAPk (JNKs).</sentence>
+<sentence id="S6">Under identical conditions, <coref ref="C8" type="IDENT" id="C10">FMLP</coref> but not <coref ref="C9" type="IDENT" id="C11">PAF</coref>, resulted in significant p42/44 (ERK) MAPk activation.</sentence>
+<sentence id="S7">Both <coref ref="C10" type="IDENT" id="C12">FMLP</coref> and <coref ref="C11" type="IDENT" id="C13">PAF</coref> activated <coref id="C14">MAP kinase kinase-3 (MKK3)</coref>, <coref ref="C14" min="activator" type="APPOS" id="C15">a known activator of <coref ref="C7" type="IDENT" id="C16">p38 MAPk</coref></coref>.</sentence>
+<sentence id="S8">Both MAP ERK kinase kinase-1 (MEKK1) and Raf are activated strongly by <coref ref="C12" type="IDENT" id="C17">FMLP</coref>, but minimally by <coref ref="C13" type="IDENT" id="C18">PAF</coref>.</sentence>
+<sentence id="S9">Pertussis toxin blocked FMLP-induced <coref id="C19">activation</coref> of the p42/44 (ERK) MAPk cascade, but not <coref ref="C19" type="PRON" id="C20">that</coref> of <coref ref="C16" type="IDENT" id="C21">p38 MAPk</coref>.</sentence>
+<sentence id="S10">A specific p38 MAPk inhibitor (SK&amp;F 86002) blocked superoxide anion production in response to <coref ref="C17" type="IDENT" id="C22">FMLP</coref> and reduced adhesion and chemotaxis in response to <coref ref="C18" type="IDENT" id="C23">PAF</coref> or <coref ref="C22" type="IDENT" id="C24">FMLP</coref>.</sentence>
+<sentence id="S11">These results demonstrate distinct patterns of intracellular signaling for two chemoattractants and suggest that selective activation of intracellular signaling cascades may underlie different patterns of functional responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

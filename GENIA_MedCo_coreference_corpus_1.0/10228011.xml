@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10228011">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10228011</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">HLA class I-mediated induction of <coref min="proliferation" id="C2">cell proliferation</coref></coref> involves cyclin E-mediated inactivation of Rb function and induction of E2F activity.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Chronic rejection of transplanted organs is manifested as atherosclerosis of the blood vessels of the allograft.</sentence>
+<sentence id="S3">HLA class I Ags have been implicated to play a major role in this process, since <coref min="signaling" id="C3">signaling via HLA class I molecules</coref> can induce the proliferation of aortic endothelial as well as smooth muscle cells.</sentence>
+<sentence id="S4">In this study, we show that <coref ref="C1" min="induction" type="IDENT" id="C4">HLA class I-mediated induction of <coref ref="C2" min="proliferation" type="IDENT" id="C5">cell proliferation</coref></coref> correlates with inactivation of <coref min="protein" id="C6">the Rb protein</coref> in the T cell line Jurkat as well as human aortic endothelial cells.</sentence>
+<sentence id="S5"><coref min="inactivation" id="C7">HLA class I-mediated inactivation of <coref ref="C6" type="IDENT" id="C8">Rb</coref></coref> can be inhibited specifically by neutralizing Abs to basic fibroblast growth factor (bFGF), suggesting a role for FGF receptors in the signaling process.</sentence>
+<sentence id="S6"><coref ref="C3" min="signaling" type="IDENT" id="C9">Signaling through HLA class I molecules</coref> induced cyclin E-associated kinase activity within 4 h in quiescent endothelial cells, and appeared to mediate <coref min="inactivation" id="C10">the inactivation of <coref ref="C8" type="IDENT" id="C11">Rb</coref></coref>.</sentence>
+<sentence id="S7"><coref min="inhibitor" id="C12">A cdk2 inhibitor</coref>, <coref ref="C12" type="APPOS" id="C13">Olomoucine</coref>, as well as a dominant-negative cdk2 construct prevented <coref ref="C7" min="inactivation" type="IDENT" id="C14">HLA class I-mediated inactivation of <coref ref="C11" type="IDENT" id="C15">Rb;</coref></coref> in contrast, dominant-negative cdk4 and cdk6 constructs had no effect.</sentence>
+<sentence id="S8">Furthermore, there was no increase in cyclin D-associated kinase activity upon HLA class I ligation, suggesting that cyclin E-dependent kinase activity mediates <coref ref="C10" min="inactivation" type="IDENT" id="C16">Rb inactivation</coref>, leading to E2F activation and <coref ref="C5" min="proliferation" type="IDENT" id="C17">cell proliferation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

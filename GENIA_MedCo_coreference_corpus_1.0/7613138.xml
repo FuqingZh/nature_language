@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7613138">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7613138</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The interleukin-5/receptor interaction activates Lyn and Jak2 tyrosine kinases and propagates signals via the Ras-Raf-1-MAP kinase and the Jak-STAT pathways in <coref id="C1">eosinophils</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have shown that the interaction of <coref id="C2">interleukin (IL)-5</coref> with the receptor activates Lyn tyrosine kinase within 1 min and <coref min="kinase" id="C3">Jak2 tyrosine kinase</coref> within 1-3 min.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C4">IL-5</coref> also stimulates GTP binding to p21ras.</sentence>
+<sentence id="S4">The signal is subsequently propagated through the activation of <coref min="kinases" id="C5">Raf-1, MEK, and MAP kinases</coref> as shown by <coref ref="C5" type="PRON" id="C6">their</coref> increased autophosphorylation in vitro and phosphorylation in situ.</sentence>
+<sentence id="S5"><coref ref="C3" min="kinase" type="IDENT" id="C7">Jak2 kinase</coref> has been shown to phosphorylate STAT nuclear proteins.</sentence>
+<sentence id="S6">The activation of STAT nuclear factors was studied by electrophoretic mobility shift assay using a gamma activation site (GAS) probe.</sentence>
+<sentence id="S7">We found that <coref ref="C4" type="IDENT" id="C8">IL-5</coref> induces <coref min="proteins" id="C9">two GAS-binding proteins in <coref ref="C1" type="IDENT" id="C10">eosinophils</coref></coref>, one of <coref ref="C9" type="RELAT" id="C11">which</coref> is STAT1.</sentence>
+<sentence id="S8">We conclude that IL-5 induced signals are propagated through two distinct pathways: (1) Lyn--&gt;Ras--&gt;Raf-1--&gt;MEK--&gt;MAP kinase and (2) Jak2--&gt;STAT1.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

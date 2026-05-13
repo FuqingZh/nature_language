@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8663230">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8663230</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mapping of <coref min="domain" id="C17">the transcriptional repression domain of <coref min="factor" id="C1">the lymphoid-specific transcription factor oct-2A</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="factor" type="IDENT" id="C2">The lymphoid-specific transcription factor Oct-2a</coref> is implicated in B cell-specific transcriptional activity via the octamer motif.</sentence>
+<sentence id="S3">Structure/function analysis of various Oct-2a effector regions in the context of the GAL4 DNA-binding domain revealed that <coref ref="C2" type="IDENT" id="C3">Oct-2a</coref> contains <coref min="domains" id="C4">two functionally different activation domains at the N and the C termini</coref>.</sentence>
+<sentence id="S4">The transcriptional activity of <coref ref="C4" type="IDENT" id="C5">both domains</coref> is strongly potentiated by interactions with distinct B cell-specific coactivators.</sentence>
+<sentence id="S5">Recently, we have identified <coref ref="C17" min="domain" type="IDENT" id="C7">a repression domain located within the N terminus of <coref ref="C3" type="IDENT" id="C6">Oct-2a</coref> (amino acids 2-99)</coref>.</sentence>
+<sentence id="S6">When <coref ref="C7" type="IDENT" id="C8">this domain</coref> was transferred to a potent activator, transcription was strongly inhibited.</sentence>
+<sentence id="S7">In this study we present a deletion analysis of the N-terminal region of <coref ref="C6" type="IDENT" id="C9">Oct-2a</coref> to determine <coref ref="C8" min="domain" type="IDENT" id="C10">the minimal repression domain</coref>.</sentence>
+<sentence id="S8">We identified <coref min="strech" id="C11">a stretch of 23 amino acids, rich in serine and threonine residues</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> was responsible for most of the repression activity.</sentence>
+<sentence id="S9">We show that repression is strongly dependent on the type of enhancer present in the reporter plasmid as well as on the cell line tested.</sentence>
+<sentence id="S10"><coref id="C14">The possibility</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> <coref ref="C9" type="IDENT" id="C13">Oct-2a</coref> can act as an activator and/or a repressor may have important consequences for the function of <coref ref="C9" type="IDENT" id="C16">Oct-2a</coref> in B cell differentiation and other developmental processes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

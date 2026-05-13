@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2163347">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2163347</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Sequence-specific DNA binding of the proto-oncoprotein ets-1 defines a transcriptional activator sequence within <coref id="C1">the long terminal repeat of the Moloney murine sarcoma virus</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The ets proto-oncogene family is <coref id="C2">a group of sequence-related genes</coref> <coref ref="C2" type="RELAT" id="C3">whose</coref> normal cellular function is unknown.</sentence>
+<sentence id="S3">In a study of cellular proteins involved in the transcriptional regulation of murine retroviruses in T lymphocytes, we have discovered that a member of the ets gene family encodes a sequence-specific DNA-binding protein.</sentence>
+<sentence id="S4">A mouse ets-1 cDNA clone was obtained by screening a mouse thymus cDNA expression library with a double-stranded oligonucleotide probe representing 20 bp of <coref ref="C1" type="IDENT" id="C4">the Moloney murine sarcoma virus (MSV) long terminal repeat (LTR)</coref>.</sentence>
+<sentence id="S5">The cDNA sequence has <coref id="C5">an 813-bp open reading frame (ORF)</coref> <coref ref="C5" type="RELAT" id="C6">whose</coref> predicted amino acid sequence is 97.6% identical to the 272 carboxy-terminal amino acids of the human ets-1 protein.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C7">The ORF</coref> was expressed in bacteria, and the 30-kD protein product was shown to bind DNA in a sequence-specific manner by mobility-shift assays, Southwestern blot analysis, and methylation interference.</sentence>
+<sentence id="S7">A mutant LTR containing four base pair substitutions in the ets-1 binding site was constructed and was shown to have reduced binding in vitro.</sentence>
+<sentence id="S8">Transcriptional efficiency of the MSV LTR promoter containing this disrupted ets-1 binding site was compared to the activity of a wild-type promoter in mouse T lymphocytes in culture, and 15- to 20-fold reduction in expression of a reporter gene was observed.</sentence>
+<sentence id="S9">We propose that ets-1 functions as a transcriptional activator of mammalian type-C retroviruses and speculate that ets-related genes constitute a new group of eukaryotic DNA-binding proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

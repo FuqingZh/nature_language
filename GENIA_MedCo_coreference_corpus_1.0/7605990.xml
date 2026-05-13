@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7605990">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7605990</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Positive and negative regulation of <coref min="activity" id="C26">granulocyte-macrophage colony-stimulating factor promoter activity</coref> by <coref min="transcription factor" id="C1">AML1-related transcription factor</coref>, <coref ref="C1" type="APPOS" id="C2">PEBP2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="promoter" id="C3">The granulocyte-macrophage colony-stimulating factor (GM-CSF) gene promoter</coref> contains <coref min="sequence" id="C4">a consensus sequence for the polyomavirus enhancer binding-protein 2 (PEBP2) transcription factor</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> consists of <coref min="subunits" id="C6">alpha and beta subunits</coref>.</sentence>
+<sentence id="S3">There are at least <coref min="genes" id="C8">two genes</coref>, <coref ref="C8" type="PART-WHOLE" id="C10">alpha A</coref> and <coref ref="C8" type="PART-WHOLE" id="C11">alpha B</coref>, encoding <coref ref="C6" type="PART-WHOLE" id="C7">the alpha subunit</coref>.</sentence>
+<sentence id="S4"><coref ref="C11" type="IDENT" id="C12">alpha B</coref> is the mouse homologue of human AML1 gene detected at the breakpoints of t(8;21) and t(3;21) myeloid leukemias.</sentence>
+<sentence id="S5">We examined <coref id="C13"><coref id="C16">alpha A1 (an alpha A-gene product)</coref> and <coref id="C14">alpha B1</coref> and <coref id="C15">alpha B2</coref> (two alpha B-encoded isomers)</coref> for <coref ref="C16" type="PRON" id="C17">their</coref> effects on <coref ref="C3" min="promoter" type="IDENT" id="C18">the GM-CSF promoter</coref>.</sentence>
+<sentence id="S6"><coref ref="C13" type="IDENT" id="C19">PEBP2 alpha A1</coref>, <coref ref="C14" type="IDENT" id="C20">alpha B1</coref>, and <coref ref="C15" type="IDENT" id="C21">alpha B2</coref> proteins bound the PEBP2 site within <coref ref="C18" min="promoter" type="IDENT" id="C22">the mouse GM-CSF promoter</coref>.</sentence>
+<sentence id="S7"><coref ref="C19" type="IDENT" id="C23">PEBP2 alpha A1</coref> and <coref ref="C20" type="IDENT" id="C24">alpha B1</coref> enhanced the expression of <coref ref="C22" type="IDENT" id="C25">the GM-CSF promoter-driven</coref> reporter plasmid in unstimulated and 12-O-tetradecanoylphorbol 13-acetate/phytohemagglutinin-stimulated human Jurkat T cells.</sentence>
+<sentence id="S8">In contrast, <coref ref="C26" min="activity" type="IDENT" id="C27">the promoter activity</coref> was suppressed by <coref ref="C21" type="IDENT" id="C28">alpha B2</coref>.</sentence>
+<sentence id="S9">Coexpression of <coref ref="C24" type="IDENT" id="C29">alpha B1</coref> and <coref ref="C28" type="IDENT" id="C30">alpha B2</coref> showed that <coref ref="C27" min="activity" type="IDENT" id="C31">the promoter activity</coref> could be determined by the alpha B1/alpha B2 ratio.</sentence>
+<sentence id="S10">Jurkat cell extract contained <coref min="protein(s)" id="C32">PEBP2 site-binding protein(s)</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> cross-reacted with antimouse alpha A1 antibodies.</sentence>
+<sentence id="S11">Northern blot analysis indicated the expression of <coref ref="C10" type="IDENT" id="C34">human PEBP2 alpha A</coref>, <coref ref="C11" type="IDENT" id="C35">alpha B (AML1)</coref>, and beta genes in Jurkat cells.</sentence>
+<sentence id="S12">Although further studies are required to determine the precise role of <coref ref="C2" type="IDENT" id="C36">PEBP2</coref> in <coref ref="C31" min="activity" type="IDENT" id="C37">the GM-CSF promoter activity</coref>, the present findings suggested the importance of the relative ratio of different PEBP2 isoforms in regulating the levels of <coref ref="C37" min="activity" type="IDENT" id="C38">the promoter activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

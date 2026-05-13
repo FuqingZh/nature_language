@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1676267">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1676267</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Towards a molecular understanding of <coref min="differentiation" id="C1">T-cell differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Lymphoid differentiation is one of the best studied examples of mammalian development.</sentence>
+<sentence id="S3">Here Hans Clevers and Michael Owen describe how the cloning of <coref id="C2">the genes</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> encode T-cell-specific membrane proteins allows the identification of <coref id="C4">transcription factors</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> control the expression of <coref ref="C2" min="genes" type="IDENT" id="C6">these T-cell genes</coref>.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C7">Such transcription factors</coref> play a key role in the development of the mature T-cell phenotype by functioning as 'master regulators of <coref ref="C1" min="differentiation" type="IDENT" id="C8">T-cell differentiation</coref>'.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

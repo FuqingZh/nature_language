@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9278455">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9278455</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of inosine-5'-monophosphate dehydrogenase type II gene expression in <coref min="t cells" id="C1">human T cells</coref>.</sentence>
+<sentence id="S2">Role for a novel 5' palindromic octamer sequence.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref min="expression" id="C2">Expression of <coref min="gene" id="C3">the gene encoding <coref id="C4">human inosine- 5'-monophosphate dehydrogenase (IMPDH) type II</coref>, <coref ref="C4" min="enzyme" type="APPOS" id="C5">an enzyme catalyzing the rate-limiting step in the generation of guanine nucleotides</coref></coref></coref>, is increased more than 10-fold in <coref min="lymphocytes" id="C6">activated peripheral blood T lymphocytes</coref> and is required for <coref min="activation" id="C7">T cell activation</coref>.</sentence>
+<sentence id="S4">We have examined <coref min="sequences" id="C8">the 5'-regulatory sequences</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> are important for the transcriptional regulation of <coref ref="C3" min="gene" type="IDENT" id="C10">this gene</coref> in <coref ref="C1" type="IDENT" id="C11">T cells</coref>.</sentence>
+<sentence id="S5">DNase I mapping of genomic DNA identified a hypersensitive element near the transcription initiation site.</sentence>
+<sentence id="S6">Fine mapping by in vivo footprinting demonstrated <coref min="sites" id="C12"><coref min="sites" id="C13">five transcription factor binding sites</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> are occupied in both resting and <coref ref="C6" min="lymphocytes" type="IDENT" id="C15">activated peripheral blood T lymphocytes;</coref></coref> <coref ref="C12" type="PRON" id="C16">these</coref> are tandem CRE motifs, a Sp1 site, an overlapping Egr-1/Sp1 site, and a novel palindromic octamer sequence (POS).</sentence>
+<sentence id="S7">The tandem CRE and POS sites are of major functional importance as judged by mutational and electrophoretic mobility shift analyses.</sentence>
+<sentence id="S8">These data provide <coref id="C17">evidence</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> <coref ref="C2" min="expression" type="IDENT" id="C19">expression of the human IMPDH type II gene</coref> is predominantly regulated by the nuclear factors ATF-2 and an as yet unidentified POS-binding protein.</sentence>
+<sentence id="S9">Additional major protein-DNA interactions do not occur within the promoter region after <coref ref="C7" min="activation" type="IDENT" id="C20">T lymphocyte activation</coref>, indicating a requirement for additional protein-protein interactions and/or post-translational modifications of pre-bound transcription factors to account for the observed increase in <coref ref="C19" min="expression" type="IDENT" id="C21">IMPDH type II gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

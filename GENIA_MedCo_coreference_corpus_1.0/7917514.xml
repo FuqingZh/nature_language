@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7917514">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7917514</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Role of HIV-1 Nef expression in activation pathways in CD4+ T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="role" type="IDENT" id="C2">The role of the human immunodeficiency virus (HIV-1) Nef protein in T cell activation pathways</coref> was investigated using a Jurkat CD4+ cell line stably transfected with a Nef expression vector.</sentence>
+<sentence id="S3">Secretion of IL-2 and TNF-alpha, surface expression of IL-2R, and DNA-binding activity of NF-kappa B and AP-1 (Fos/Jun) complex in response to <coref id="C3">phorbol myristate acetate, TNF-alpha, or immobilized antibodies to CD3</coref> were monitored.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C4">These parameters</coref> were not modified by Nef expression in <coref id="C5">Jurkat cells</coref>, whereas stimulation with the same stimuli resulted in <coref id="C6">partial inhibition of <coref id="C7">LTR activation</coref> in Nef+ Jurkat cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C6" min="inhibition" type="IDENT" id="C8">This inhibition</coref> was not mediated through Nef phosphorylation on Thr-15 or GTP-binding activity because mutations in critical sites did not alter <coref ref="C8" min="inhibition" type="IDENT" id="C9">this inhibition</coref>.</sentence>
+<sentence id="S6">Analysis of truncated LTRs confirmed that inhibition of <coref ref="C7" min="activation" type="IDENT" id="C10">LTR activation</coref> was not mediated through NF-kappa B-binding activity but through the region containing the negative responding elements (NREs).</sentence>
+<sentence id="S7">These results suggest that Nef downmodulates <coref ref="C10" min="activation" type="IDENT" id="C11">LTR activation</coref> without significantly inhibiting the capacity of <coref ref="C5" min="cells" type="IDENT" id="C12">T cells</coref> to respond to immunological activations.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

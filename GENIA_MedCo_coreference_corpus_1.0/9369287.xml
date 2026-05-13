@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9369287">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9369287</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Impaired cortisol binding to glucocorticoid receptors in <coref min="patients" id="C1">hypertensive patients</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We compared glucocorticoid receptor binding characteristics and <coref min="responsiveness" id="C2">glucocorticoid responsiveness of <coref id="C3">human mononuclear leukocytes (HML)</coref></coref> from <coref ref="C1" min="patients" type="IDENT" id="C4">hypertensive patients</coref> and <coref min="volunteers" id="C5">matched normotensive volunteers</coref>.</sentence>
+<sentence id="S3">We also considered associations of these variables with plasma renin activity, aldosterone, <coref id="C6">cortisol</coref>, corticotropin, and electrolyte concentrations.</sentence>
+<sentence id="S4">We calculated binding affinity (Kd; nmol/L) and capacity (Bmax; sites/cell) for <coref id="C7"><coref id="C8">dexamethasone</coref> and <coref ref="C6" type="IDENT" id="C9">cortisol</coref></coref> from homologous and heterologous competition curves for specific [3H]dexamethasone binding sites on HML isolated from the blood of <coref ref="C5" min="volunteers" type="IDENT" id="C10">normotensive volunteers</coref> and <coref min="subjects" id="C11">subjects with essential hypertension</coref>.</sentence>
+<sentence id="S5"><coref ref="C2" min="responsiveness" type="IDENT" id="C12">Glucocorticoid responsiveness of <coref ref="C3" type="IDENT" id="C13">HML</coref></coref> was evaluated as IC50 values (nmol/L) for <coref ref="C7" type="IDENT" id="C14"><coref ref="C8" type="IDENT" id="C15">dexamethasone</coref> and <coref ref="C9" type="IDENT" id="C16">cortisol</coref></coref> for the inhibition of lysozyme release.</sentence>
+<sentence id="S6">We measured plasma hormones by radioimmunoassay.</sentence>
+<sentence id="S7">Kd values (mean+/-SE) for <coref ref="C16" type="IDENT" id="C17">cortisol</coref> in HML of <coref ref="C4" min="patients" type="IDENT" id="C18">hypertensive patients</coref> were higher than in <coref ref="C10" min="subjects" type="IDENT" id="C19">control subjects</coref> (24.6+/-2.4 versus 17.5+/-1.7 nmol/L, P&lt;.04).</sentence>
+<sentence id="S8">Binding capacity (4978+/-391 versus 4131+/-321 sites/cell), Kd values for <coref ref="C15" type="IDENT" id="C20">dexamethasone</coref> (6.7+/-0.5 versus 5.7+/-0.3 nmol/L), and IC50 values for <coref ref="C20" type="IDENT" id="C21">dexamethasone</coref> (3.4+/-0.3 versus 3.1+/-0.2 nmol/L) and <coref ref="C17" type="IDENT" id="C22">cortisol</coref> (12.2+/-1.6 versus 9.5+/-0.3 nmol/L) were not significantly different.</sentence>
+<sentence id="S9"><coref min="patients" id="C23">Patients with renin values less than 0.13 ng angiotensin I/L per second</coref> were markedly less sensitive to <coref ref="C22" type="IDENT" id="C24">cortisol</coref> than those with higher values.</sentence>
+<sentence id="S10">Both Kd (30.3+/-2.5 versus 19.2+/-2.4 nmol/L) and IC50 values (15.5+/-1.8 versus 8.9+/-1.2 nmol/L) for <coref ref="C24" type="IDENT" id="C25">cortisol</coref> were significantly higher in <coref ref="C23" min="patients" type="IDENT" id="C26">patients with lower renin values (P&lt;.03)</coref>.</sentence>
+<sentence id="S11">Other variables, including plasma hormone and electrolyte values and binding characteristics for <coref ref="C21" type="IDENT" id="C27">dexamethasone</coref>, were not different.</sentence>
+<sentence id="S12">These data suggest that cortisol binding to <coref min="receptor" id="C28">glucocorticoid receptor</coref> is slightly impaired in <coref ref="C11" min="patients" type="IDENT" id="C29">patients with essential hypertension</coref>.</sentence>
+<sentence id="S13">In vivo, this could lead to inappropriate binding of <coref ref="C25" type="IDENT" id="C30">cortisol</coref> to mineralocorticoid receptors.</sentence>
+<sentence id="S14">Hence, decreased sensitivity to <coref ref="C30" type="IDENT" id="C31">cortisol</coref> is associated with renin suppression.</sentence>
+<sentence id="S15">This hypothesis is supported by <coref min="evidence" id="C32">evidence of hypertension and low renin activity</coref>, <coref ref="C32" type="RELAT" id="C33">which</coref> others have described in patients with primary glucocorticoid resistance due to mutations of <coref ref="C28" min="receptor" type="IDENT" id="C34">the glucocorticoid receptor</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

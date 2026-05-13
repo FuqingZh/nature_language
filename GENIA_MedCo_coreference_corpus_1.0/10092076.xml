@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092076">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10092076</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Apoptosis-resistant T cells have a deficiency in NF-kappaB-mediated induction of Fas ligand transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Apoptosis induced through the TCR in CD4+ T cells is mostly mediated by <coref min="expression" id="C1">the inducible expression of Fas ligand (FasL) as a primary event leading to the commitment to death</coref>.</sentence>
+<sentence id="S3">To gain a better understanding of <coref min="events" id="C2">the transcriptional events</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> regulate <coref ref="C1" min="expression" type="IDENT" id="C4">this expression</coref>, we took advantage of <coref min="cells" id="C5">our previously described mutant Jurkat cells</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" min="cells" type="IDENT" id="C6">These cells</coref> are deficient in <coref min="expression" id="C7">FasL expression</coref> and apoptosis induced upon TCR triggering, although <coref ref="C6" type="PRON" id="C8">their</coref> cytokine (IL-2 and IFN-gamma) production is normal.</sentence>
+<sentence id="S5">Here we show that both a FasL- and a consensus NF-kappaB- reporter construct are inefficiently induced in <coref ref="C6" min="cells" type="IDENT" id="C9">these cells</coref> compared to wild-type cells.</sentence>
+<sentence id="S6">In addition, we demonstrate that the inducible transcriptional activity of the FasL reporter is abolished by specific inhibitors of NF-kappaB activation.</sentence>
+<sentence id="S7">Thus, we could trace the deficit of <coref ref="C9" min="cells" type="IDENT" id="C10">the mutant cells</coref> to an inefficient NF-kappaB activation, evidencing a relevant role for NF-kappaB in the regulation of <coref ref="C7" min="expression" type="IDENT" id="C11">FasL expression</coref> in activated T cells.</sentence>
+<sentence id="S8">Furthermore, our results suggest that the induction of FasL versus cytokine gene expression is differentially sensitive to NF-kappaB deprivation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

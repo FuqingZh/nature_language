@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9166418">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9166418</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activator" id="C1"><coref min="activator" id="C2">An isotype-specific activator of major histocompatibility complex (MHC) class II genes</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> is independent of <coref id="C4">class II transactivator</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Patients with one type of major histocompatibility complex class II combined immunodeficiency have mutations in <coref ref="C4" min="gene" type="IDENT" id="C5">a gene termed class II transactivator (CIITA)</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> coordinately controls the transcription of <coref min="genes" id="C7">the three major human class II genes</coref>, <coref ref="C7" type="APPOS" id="C8">HLA-DR, -DQ, and -DP</coref>.</sentence>
+<sentence id="S3">However, <coref min="cell line" id="C9">the experimentally derived B-lymphoblastoid cell line</coref>, <coref ref="C9" type="APPOS" id="C10">clone 13</coref>, expresses high levels of <coref id="C11">HLADQ</coref> in the absence of HLA-DR and HLA-DP, despite <coref ref="C11" type="PRON" id="C12">its</coref> mapping by complementation analysis to this group.</sentence>
+<sentence id="S4">It was possible that one of the clone 13 CIITA alleles bore <coref id="C13">a mutation</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> allowed HLA-DQ, but not HLA-DR or -DP transcription.</sentence>
+<sentence id="S5">Alternatively, another factor, distinct from <coref ref="C5" type="IDENT" id="C15">CIITA</coref>, might control <coref min="expression" id="C16">HLA-DQ expression</coref>.</sentence>
+<sentence id="S6">We report here that ectopic expression of CIITA cDNAs derived by reverse transcriptase polymerase chain reaction from <coref ref="C9" type="IDENT" id="C17">clone 13</coref> do not restore <coref ref="C16" min="expression" type="IDENT" id="C18">expression of <coref ref="C11" type="IDENT" id="C19">HLA-DQ</coref></coref> in <coref min="cell line" id="C20">another CIITA-deficient cell line</coref>, <coref ref="C20" type="APPOS" id="C21">RJ2.2.5</coref>.</sentence>
+<sentence id="S7">In addition, no CIITA protein is detectable in clone 13 nuclear extracts.</sentence>
+<sentence id="S8">In contrast, somatic cell fusion between <coref ref="C17" type="IDENT" id="C22">clone 13</coref> and <coref ref="C20" type="IDENT" id="C23">RJ2.2.5</coref> restored expression of the HLA-DQ haplotype encoded by the RJ2.2.5 DQB gene.</sentence>
+<sentence id="S9">Taken together, these data demonstrate the existence of <coref ref="C1" min="factor" type="IDENT" id="C24">an HLA-DQ isotype-specific trans-acting factor</coref>, <coref ref="C24" type="IDENT" id="C25">which</coref> functions independently of <coref ref="C15" type="IDENT" id="C26">CIITA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

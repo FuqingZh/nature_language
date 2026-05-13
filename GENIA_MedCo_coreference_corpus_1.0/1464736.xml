@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1464736">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1464736</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Phorbol ester</coref> reduces <coref id="C2">constitutive nuclear NF kappa B</coref> and inhibits <coref id="C3">HIV-1</coref> production in <coref min="cells" id="C4">mature human monocytic cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="OTHER" id="C5">NF kappa B</coref> is a potent mediator of specific gene expression in <coref ref="C4" min="monocytes" type="OTHER" id="C6">human monocytes</coref> and has been shown to play a role in transcription of the <coref ref="C3" type="IDENT" id="C7">HIV-1</coref> genome in promonocytic leukemias.</sentence>
+<sentence id="S3">There is little information available on the response of <coref ref="C5" type="IDENT" id="C8">NF kappa B</coref> to cytokines in <coref ref="C6" min="monocytes" type="OTHER" id="C9">normal human monocytes</coref>.</sentence>
+<sentence id="S4">We have used <coref min="32P-labeled oligonucleotide" id="C10">a 32P-labeled oligonucleotide derived from <coref ref="C7" type="IDENT" id="C11">human immunodeficiency virus (HIV-1)</coref> long terminal repeat</coref>, <coref ref="C10" type="RELAT" id="C12">which</coref> contains a tandem repeat of the <coref ref="C8" type="IDENT" id="C13">NF kappa B</coref> binding sequence, as a probe in <coref min="assay" id="C14">a gel retardation assay</coref> to study <coref ref="C13" min="transcription factor" type="IDENT" id="C15">this transcription factor</coref>.</sentence>
+<sentence id="S5">Using <coref ref="C14" min="assay" type="IDENT" id="C16">this assay</coref>, we have detected <coref ref="C15" type="IDENT" id="C17">NF kappa B</coref> in <coref min="extracts" id="C18">extracts of nuclei from <coref ref="C9" min="monocytes" type="IDENT" id="C19">normal human monocytes</coref></coref>.</sentence>
+<sentence id="S6">Treatment of <coref ref="C19" min="monocytes" type="IDENT" id="C20">normal monocytes</coref> with <coref id="C21">12-0-tetradecanoyl phorbol-13-acetate (TPA)</coref> for 4-24 h caused the complete disappearance of <coref ref="C17" type="IDENT" id="C22">NF kappa B</coref> from <coref ref="C18" min="extracts" type="IDENT" id="C23">nuclear extracts of <coref ref="C20" type="OTHER" id="C24">monocytes</coref></coref>.</sentence>
+<sentence id="S7">A similar result was obtained with <coref id="C25">the mature monocytic leukemia cell line THP-1</coref>.</sentence>
+<sentence id="S8">The constitutive transcription factor SP1 was unaffected by addition of <coref ref="C21" type="IDENT" id="C26">TPA</coref>.</sentence>
+<sentence id="S9">The disappearance of <coref ref="C22" type="IDENT" id="C27">NF kappa B</coref> from the nucleus was concentration dependent between 10 and 50 ng/ml of <coref ref="C1" type="IDENT" id="C28">phorbol ester</coref>.</sentence>
+<sentence id="S10">In <coref ref="C25" type="OTHER" id="C29">THP-1 cells</coref>, <coref ref="C26" type="IDENT" id="C30">TPA</coref> also induced a new, faster-migrating <coref ref="C27" type="IDENT" id="C31">NF kappa B</coref> species not induced in <coref ref="C24" type="IDENT" id="C32">monocytes</coref>.</sentence>
+<sentence id="S11">Protein kinase C inhibitor staurosporine, but not cyclic nucleotide-dependent protein kinase inhibitor HA-1004, also dramatically reduced constitutive levels of <coref ref="C31" type="OTHER" id="C33">nuclear NF kappa B</coref>.</sentence>
+<sentence id="S12">Finally, <coref ref="C30" type="IDENT" id="C34">TPA</coref> addition to monocytes infected with <coref ref="C11" type="IDENT" id="C35">HIV-1</coref> inhibited <coref min="replication" id="C36"><coref ref="C35" type="IDENT" id="C37">HIV-1</coref> replication</coref>, as determined by reverse transcriptase assays, in a concentration-dependent manner.</sentence>
+<sentence id="S13">These results are in striking contrast to the increase in <coref ref="C33" type="IDENT" id="C38">nuclear NF kappa B</coref> and <coref ref="C36" min="replication" type="IDENT" id="C39"><coref ref="C37" type="IDENT" id="C40">HIV-1</coref> replication</coref> induced by <coref ref="C28" type="IDENT" id="C41">phorbol esters</coref> in promonocytic leukemia cells U937 and HL-60, and emphasize the importance of studying cytokine regulation of <coref ref="C40" type="IDENT" id="C42">HIV-1</coref> in <coref ref="C32" min="monocytes" type="OTHER" id="C43">normal monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

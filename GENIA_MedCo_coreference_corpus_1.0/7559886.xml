@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7559886">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7559886</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Up-regulation of high-affinity dehydroepiandrosterone binding activity by <coref id="C1">dehydroepiandrosterone</coref> in activated human T lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although evidence indicates that <coref ref="C1" type="IDENT" id="C2">dehydroepiandrosterone (DHEA)</coref> exerts direct physiological effects, <coref ref="C2" type="PRON" id="C3">its</coref> mechanism of action remains unknown.</sentence>
+<sentence id="S3">DHEA binding sites were examined using a whole-cell binding assay in <coref min="cell line" id="C4">a human T lymphoid cell line</coref>, <coref ref="C4" type="APPOS" id="C5">PEER</coref>, revealing that a single class of high-affinity binding sites for <coref ref="C2" type="IDENT" id="C6">DHEA</coref> (dissociation constant = 7.4 +/- 0.53 nmol/L, mean +/- SE, n = 4) was greatly increased when treated with <coref ref="C6" type="IDENT" id="C7">DHEA</coref>, phorbol-12-myristate-13-acetate, and the Ca2+ ionophore A23187.</sentence>
+<sentence id="S4">Bound [3H]DHEA was displaced sensitively by <coref ref="C7" type="IDENT" id="C8">DHEA</coref> and secondarily by dihydrotestosterone, but not effectively by other steroids, including DHEA sulfate.</sentence>
+<sentence id="S5">These results not only indicate the existence of a DHEA receptor, but also suggest that T cells become susceptible to regulation by <coref ref="C8" type="IDENT" id="C9">DHEA</coref> during the process of signal-induced activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

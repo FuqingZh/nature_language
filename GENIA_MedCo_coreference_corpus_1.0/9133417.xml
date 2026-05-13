@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9133417">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9133417</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Jak3</coref> is associated with <coref id="C2">CD40</coref> and is critical for CD40 induction of gene expression in <coref min="cells" id="C3">B cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">CD40</coref> is <coref id="C5">a receptor</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> is critical for the survival, growth, differentiation, and isotype switching of B lymphocytes.</sentence>
+<sentence id="S3">Although <coref ref="C4" type="IDENT" id="C7">CD40</coref> lacks intrinsic tyrosine kinase activity, <coref ref="C7" type="PRON" id="C8">its</coref> ligation induces <coref min="phosphorylation" id="C9">protein tyrosine phosphorylation</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> is necessary for several CD40-mediated events.</sentence>
+<sentence id="S4">We show that engagement of <coref ref="C7" type="IDENT" id="C11">CD40</coref> induces tyrosine phosphorylation and activation of <coref ref="C1" type="IDENT" id="C12">Jak3</coref> as well as of STAT3.</sentence>
+<sentence id="S5"><coref ref="C12" type="IDENT" id="C13">Jak3</coref> is constitutively associated with <coref ref="C11" type="IDENT" id="C14">CD40</coref>, and this interaction requires <coref min="sequence" id="C15">a proline-rich sequence in the membrane-proximal region of <coref ref="C14" type="IDENT" id="C16">CD40</coref></coref>.</sentence>
+<sentence id="S6">Deletion of <coref ref="C15" min="sequence" type="IDENT" id="C17">this sequence</coref> abolishes the capacity of <coref ref="C16" type="IDENT" id="C18">CD40</coref> to induce expression of CD23, ICAM-1, and lymphotoxin-alpha genes in <coref ref="C3" min="cells" type="IDENT" id="C19">B cells</coref>.</sentence>
+<sentence id="S7">These results indicate that signaling through <coref ref="C13" type="IDENT" id="C20">Jak3</coref> is activated by <coref ref="C18" type="IDENT" id="C21">CD40</coref> and plays an important role in CD40-mediated functions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

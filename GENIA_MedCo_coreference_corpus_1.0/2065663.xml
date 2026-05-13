@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2065663">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2065663</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Reactive oxygen intermediates</coref> as apparently widely used messengers in the activation of <coref min="transcription factor" id="C2">the NF-kappa B transcription factor</coref> and <coref id="C3">HIV-1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Hydrogen peroxide and oxygen radicals are agents commonly produced during inflammatory processes.</sentence>
+<sentence id="S3">In this study, we show that micromolar concentrations of <coref id="C4">H2O2</coref> can induce the expression and replication of <coref ref="C3" type="IDENT" id="C5">HIV-1</coref> in a human T cell line.</sentence>
+<sentence id="S4">The effect is mediated by <coref ref="C2" min="transcription factor" type="IDENT" id="C6">the NF-kappa B transcription factor</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> is potently and rapidly activated by <coref ref="C4" min="treatment" type="OTHER" id="C8">an <coref ref="C4" type="IDENT" id="C9">H2O2</coref> treatment</coref> of cells from <coref ref="C9" type="PRON" id="C10">its</coref> inactive cytoplasmic form.</sentence>
+<sentence id="S5"><coref id="C11">N-acetyl-L-cysteine (NAC)</coref>, <coref ref="C11" min="antioxidant" type="APPOS" id="C12">a well characterized antioxidant <coref ref="C12" type="RELAT" id="C13">which</coref> counteracts the effects of <coref ref="C1" type="IDENT" id="C14">reactive oxygen intermediates (ROI)</coref> in living cells</coref>, prevented the activation of <coref ref="C6" type="IDENT" id="C15">NF-kappa B</coref> by <coref ref="C9" type="IDENT" id="C16">H2O2</coref>.</sentence>
+<sentence id="S6">NAC and other thiol compounds also blocked the activation of <coref ref="C15" type="IDENT" id="C17">NF-kappa B</coref> by cycloheximide, double-stranded RNA, calcium ionophore, TNF-alpha, active phorbol ester, interleukin-1, lipopolysaccharide and lectin.</sentence>
+<sentence id="S7">This suggests that diverse agents thought to activate <coref ref="C17" type="IDENT" id="C18">NF-kappa B</coref> by distinct intracellular pathways might all act through a common mechanism involving the synthesis of <coref ref="C14" type="IDENT" id="C19">ROI</coref>.</sentence>
+<sentence id="S8"><coref ref="C19" type="IDENT" id="C20">ROI</coref> appear to serve as messengers mediating directly or indirectly the release of the inhibitory subunit I kappa B from <coref ref="C18" type="IDENT" id="C21">NF-kappa B</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

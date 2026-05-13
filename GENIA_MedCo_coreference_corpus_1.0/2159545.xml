@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2159545">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2159545</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The Epstein-Barr virus (EBV) ORI1yt enhancer is not B-cell specific and does not respond synergistically to the EBV transcription factors R and Z.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="promoter" id="C1">The Epstein-Barr virus DR promoter</coref> is located upstream of the PstI repeats, and in addition to the TATA box, <coref ref="C1" type="PRON" id="C2">it</coref> contains an upstream region (positions -69 to -220) responsive to <coref id="C3">EB1 (Z) (the BZLF1-encoded transcription factor)</coref> and an enhancer with <coref min="domains" id="C4">two functionally distinct domains</coref>, <coref ref="C4" type="APPOS" id="C5">A and B</coref>.</sentence>
+<sentence id="S3"><coref id="C6">Domain B</coref> has been described as <coref min="element" id="C7">a B-cell-specific EB1-responsive element</coref> (P.M.Lieberman, J.M.Hardwick, and S.D.Hayward, J.Virol.63:3040-3050, 1989) activated synergistically by <coref ref="C3" type="IDENT" id="C8">EB1</coref> and <coref id="C9">R</coref>, <coref ref="C9" min="product" type="APPOS" id="C10">an EBV early product encoded by the open reading frame BRLF1</coref> (M.A. Cox, J.Leahy, and J.M.Hardwick, J.Virol.64:313-321, 1990).</sentence>
+<sentence id="S4">We show here that <coref ref="C6" type="IDENT" id="C11">domain B</coref> is <coref min="element" id="C12">an R-responsive element</coref> in HeLa cells and is therefore not <coref ref="C7" min="element" type="IDENT" id="C13">an EB1-responsive B-cell-specific element</coref>.</sentence>
+<sentence id="S5">However, there is <coref id="C14">an EB1-binding site (ZRE-B)</coref> located within the R-responsive enhancer region.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C15">ZRE-B</coref> can be deleted without affecting the R-dependent enhancer activity.</sentence>
+<sentence id="S7">Moreover, there is no cooperation or synergy between <coref ref="C9" type="IDENT" id="C16">R</coref> and EB1 when activating <coref ref="C11" min="domain" type="IDENT" id="C17">the B domain</coref> (<coref ref="C14" type="IDENT" id="C18">ZRE-B</coref> plus <coref ref="C12" min="element" type="IDENT" id="C19">the R-responsive element</coref>) positioned as an enhancer.</sentence>
+<sentence id="S8"><coref ref="C15" type="IDENT" id="C20">ZRE-B</coref> is therefore not part of the R- inducible enhancer.</sentence>
+<sentence id="S9">We have tested <coref min="subregions" id="C21">several subregions of <coref ref="C17" min="domain" type="IDENT" id="C22">the DR enhancer B domain</coref></coref>, either alone or in combination, for <coref ref="C21" type="PRON" id="C23">their</coref> capacity to transmit the R-activating signal to the rabbit beta-globin promoter.</sentence>
+<sentence id="S10">We found that <coref ref="C19" min="element" type="IDENT" id="C24">the R-responsive element</coref> is composed of <coref min="protoenhancers" id="C25"><coref min="protoenhancers" id="C26">four protoenhancers</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> span the whole B domain</coref>.</sentence>
+<sentence id="S11"><coref ref="C25" min="protoenhancers" type="IDENT" id="C28">These protoenhancers</coref> alone are weakly or not responsive to <coref ref="C16" type="IDENT" id="C29">R</coref>.</sentence>
+<sentence id="S12">One of <coref ref="C28" type="IDENT" id="C30">the protoenhancers</coref> contains <coref id="C31">the overlapping palindromes 5'-TTGTCCcgtGGACAAaTGTCC-3'</coref>.</sentence>
+<sentence id="S13">However, one palindrome, either alone or duplicated, or <coref ref="C31" min="palindromes" type="IDENT" id="C32">the overlapping palindromes</coref> did not respond to <coref ref="C29" type="IDENT" id="C33">R</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

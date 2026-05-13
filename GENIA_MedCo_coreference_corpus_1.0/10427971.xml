@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10427971">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10427971</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Diminished responses to <coref id="C1">IL-13</coref> by human monocytes differentiated in vitro: role of <coref min="chain" id="C2">the IL-13Ralpha1 chain</coref> and <coref id="C3">STAT6</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The primary IL-13 receptor complex on <coref min="monocytes" id="C4">human monocytes</coref> is believed to be a heterodimer comprised of <coref min="chain" id="C5">the IL-4R alpha chain</coref> and <coref ref="C2" min="molecule" type="IDENT" id="C6">the IL-2R gamma chain (gamma(c))-like molecule</coref>, <coref ref="C6" type="APPOS" id="C7">IL-13R alpha1</coref>.</sentence>
+<sentence id="S3">mRNA levels for <coref ref="C6" type="IDENT" id="C8">IL-13R alpha1</coref>, but not IL-4R alpha, were markedly decreased in in vitro monocyte-derived macrophages (MDMac), and with increasing time of <coref ref="C4" type="IDENT" id="C9">monocytes</coref> in culture correlated with the loss of IL-13 regulation of lipopolysaccharide-induced TNF-alpha production.</sentence>
+<sentence id="S4">Analysis of <coref id="C10">cell lines Daudi and THP-1</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> differentially express gamma(c) and <coref ref="C8" type="IDENT" id="C12">IL-13R alpha1</coref> showed that <coref ref="C1" type="IDENT" id="C13">IL-13</coref> can activate STAT6 in IL-13R alpha1-positive THP-1 cells but not in gamma(c)-positive, IL-13R alpha1-negative Daudi cells.</sentence>
+<sentence id="S5">IL-13 activation of <coref ref="C3" type="IDENT" id="C14">STAT6</coref> was reduced in <coref min="mdmac" id="C15"><coref type="IDENT" id="C16">MDMac</coref> <coref ref="C16" type="RELAT" id="C17">which</coref> was associated with diminished IL-13-induced expression of CD23 and MHC class II</coref>.</sentence>
+<sentence id="S6">However, with reduced IL-13R alpha1 expression and low nuclear STAT6 activity, some IL-13-induced responses were unaltered in magnitude in <coref ref="C15" type="IDENT" id="C18">MDMac</coref>.</sentence>
+<sentence id="S7">In the absence of functional IL-13R alpha1 and gamma(c), <coref ref="C13" type="IDENT" id="C19">IL-13</coref> must signal through an alternative receptor complex on <coref ref="C18" type="IDENT" id="C20">MDMac</coref>.</sentence>
+<sentence id="S8">Experiments with a blocking antibody to <coref ref="C5" type="IDENT" id="C21">IL-4R alpha</coref> showed that <coref ref="C21" min="chain" type="IDENT" id="C22">this chain</coref> remains an essential component of the IL-13 receptor complex on <coref ref="C20" type="IDENT" id="C23">MDMac</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

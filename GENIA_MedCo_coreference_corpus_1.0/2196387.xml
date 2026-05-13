@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2196387">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2196387</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inducible nuclear factor binding to the kappa B elements of <coref id="C1">the human immunodeficiency virus enhancer</coref> in <coref id="C2">T cells</coref> can be blocked by <coref id="C3">cyclosporin A</coref> in a signal-dependent manner.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">Cyclosporin A (CsA)</coref> is thought to exert <coref ref="C4" type="PRON" id="C5">its</coref> immunosuppressive effects by inhibiting the expression of a distinct set of <coref id="C6">lymphokine genes</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> are induced upon T-cell activation, among <coref ref="C6" type="PRON" id="C8">them</coref> the gene coding for interleukin-2.</sentence>
+<sentence id="S3">In addition, the activation of the human immunodeficiency virus (HIV) is partially suppressed.</sentence>
+<sentence id="S4">To better understand the molecular mechanisms underlying suppression by <coref ref="C4" type="IDENT" id="C9">CsA</coref>, we have investigated the effects of <coref ref="C9" type="IDENT" id="C10">this drug</coref> on transcription factors in <coref ref="C2" type="IDENT" id="C11">T cells</coref>.</sentence>
+<sentence id="S5">Here we report that <coref id="C12">the formation of two distinct mitogen-inducible DNA-binding complexes</coref>, <coref ref="C12" type="APPOS" id="C13">the kappa B complex within <coref ref="C1" min="enhancer" type="IDENT" id="C14">the HIV enhancer</coref> and the NFAT-1 complex within the interleukin-2 enhancer</coref>, is inhibited in the presence of <coref ref="C9" type="IDENT" id="C15">CsA</coref>.</sentence>
+<sentence id="S6">The kappa B-binding activity with <coref ref="C14" min="enhancer" type="IDENT" id="C16">the HIV enhancer</coref> is inhibited only if <coref ref="C16" type="PRON" id="C17">it</coref> is activated via the mitogen phytohemagglutinin whereas phorbol myristate acetate-mediated activation is completely insensitive to <coref ref="C15" type="IDENT" id="C18">the drug</coref>.</sentence>
+<sentence id="S7">This suggests a model in which functionally indistinguishable kappa B complexes can be activated via two separate pathways of signal transduction distinguishable by <coref ref="C15" type="IDENT" id="C19">CsA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

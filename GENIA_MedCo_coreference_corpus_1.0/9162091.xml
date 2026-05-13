@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9162091">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9162091</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">phosphatidylinositol 3-kinase</coref> in <coref min="activation" id="C2">NFAT activation</coref> in <coref min="cells" id="C3">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Phosphatidylinositol 3-kinase (PI3-K)</coref> has been implicated in the regulation of cell proliferation in many cell types.</sentence>
+<sentence id="S3">We have previously shown that in <coref ref="C3" min="cells" type="IDENT" id="C5">T cells</coref> <coref min="inhibitor" id="C6">the PI3-K inhibitor</coref>, <coref ref="C6" type="APPOS" id="C7">wortmannin</coref>, interferes with activation of <coref min="kinase" id="C8">the mitogen-activated kinase</coref>, <coref ref="C8" type="APPOS" id="C9">Erk2</coref>, after <coref min="stimulation" id="C10">T cell receptor (TcR) stimulation</coref>.</sentence>
+<sentence id="S4">To further explore the involvement of <coref ref="C4" type="IDENT" id="C11">PI3-K</coref> in T cell activation, we created <coref min="set" id="C12">a set of potentially dominant negative PI3-K constructs comprising individual or tandem domains of <coref min="subunit" id="C13">the regulatory p85 subunit</coref></coref> and tested <coref ref="C12" type="PRON" id="C14">their</coref> effect on downstream signaling events like <coref min="activation" id="C15">Erk2 activation</coref> and transcription from an NFAT (nuclear factor of activated T cells) element taken from the interleukin-2 promoter.</sentence>
+<sentence id="S5">Following <coref ref="C10" min="stimulation" type="IDENT" id="C16">TcR stimulation</coref>, <coref ref="C15" min="activation" type="IDENT" id="C17">activation of <coref ref="C9" type="IDENT" id="C18">Erk2</coref></coref> was only inhibited by <coref min="form" id="C19">a previously described truncated form of <coref ref="C13" type="IDENT" id="C20">p85</coref></coref> <coref ref="C19" type="RELAT" id="C21">that</coref> cannot bind the catalytic subunit, but not by other constructs of <coref ref="C20" type="IDENT" id="C22">p85</coref>.</sentence>
+<sentence id="S6">In contrast, several mutant p85 alleles had dramatic effects on <coref ref="C2" min="activation" type="IDENT" id="C23">NFAT activation</coref>.</sentence>
+<sentence id="S7">Most interestingly, the N-terminal SH2 domain had an inhibitory effect, whereas a mutant p85 containing only <coref min="domains" id="C24">the two SH2 domains</coref> enhanced basal NFAT activity in a Ras-dependent manner.</sentence>
+<sentence id="S8">Ionomycin induced synergistic activation of NFAT in cells expressing <coref min="mutants" id="C25">p85 mutants</coref> <coref ref="C25" type="RELAT" id="C26">that</coref> contained the C-terminal SH2 domain.</sentence>
+<sentence id="S9">Analysis of phosphotyrosine-containing proteins bound to truncated p85 constructs revealed cooperative binding of <coref ref="C24" min="domains" type="IDENT" id="C27">the two SH2 domains</coref> but no apparent differences between <coref ref="C27" min="domains" type="IDENT" id="C28">the N- and C- terminal SH2 domains</coref>.</sentence>
+<sentence id="S10"><coref ref="C6" type="IDENT" id="C29">Wortmannin</coref> did not interfere with <coref ref="C23" min="activation" type="IDENT" id="C30">NFAT activation</coref>, although <coref ref="C29" type="PRON" id="C31">it</coref> inhibited PI3-K and Erk2 activation in the same experiment.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C11" type="IDENT" id="C32">PI3-K</coref> is involved in <coref ref="C30" min="activation" type="IDENT" id="C33">NFAT activation</coref> through a complex adaptor function of <coref ref="C22" min="subunit" type="IDENT" id="C34"><coref ref="C32" type="PRON" id="C35">its</coref> regulatory subunit</coref> and that <coref ref="C32" type="PRON" id="C36">its</coref> lipid kinase activity is dispensable for this effect.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

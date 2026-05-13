@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10403770">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10403770</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="overexpression" id="C1">ICSAT overexpression</coref> is not sufficient to cause <coref id="C2">adult T-cell leukemia or multiple myeloma</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">ICSAT (Interferon Consensus Sequence binding protein for Activated T cells)</coref> is a lymphocyte-specific member of the interferon regulatory factor (IRF) family of transcription factors, originally identified through Southwestern screening of the ATL(Adult T-cell leukemia)-16T expression library.</sentence>
+<sentence id="S3">In this study, we created <coref min="icsat" id="C4">transgenic mice overexpressing ICSAT</coref> in <coref id="C5">lymphocytes</coref>.</sentence>
+<sentence id="S4">Although spontaneous tumorigenesis was not observed, IL-2 production with Concanavalin A stimulation was significantly increased in <coref ref="C4" min="icsat" type="IDENT" id="C6">transgenic mice overexpressing ICSAT</coref>.</sentence>
+<sentence id="S5">ICSAT overexpression in <coref ref="C5" type="IDENT" id="C7">lymphocytes</coref> seems insufficient for the leukemogenesis of <coref ref="C2" type="IDENT" id="C8">ATL or multiple myeloma (MM)</coref>, however, <coref ref="C3" type="PRON" id="C9">it</coref> may regulate T cell activation and <coref ref="C1" min="overexpression" type="IDENT" id="C10"><coref ref="C3" type="PRON" id="C11">its</coref> overexpression</coref> may lead to leukemogenesis via controlling IL-2 production.</sentence>
+<sentence id="S6">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

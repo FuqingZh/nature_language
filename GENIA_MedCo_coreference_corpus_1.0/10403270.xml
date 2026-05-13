@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10403270">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10403270</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="antibodies" id="C1">Monoclonal anti-endothelial cell antibodies from <coref min="patient" id="C2">a patient with <coref min="arteritis" id="C3">Takayasu arteritis</coref></coref></coref> activate endothelial cells from large vessels.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: To create <coref ref="C1" min="antibodies" type="IDENT" id="C4">monoclonal anti-endothelial cell antibodies (mAECA) from <coref ref="C2" min="patient" type="IDENT" id="C5">a patient with <coref ref="C3" min="arteritis" type="IDENT" id="C6">Takayasu arteritis</coref></coref></coref> to evaluate <coref ref="C4" type="PRON" id="C7">their</coref> ability to activate <coref min="cells" id="C8">human umbilical vein endothelial cells (HUVEC)</coref>, and to characterize the mechanism of <coref min="activation" id="C9">EC activation</coref>.</sentence>
+<sentence id="S3">METHODS: A panel of <coref id="C10">mAECA</coref> was generated from peripheral blood lymphocytes of <coref ref="C5" min="patient" type="IDENT" id="C11">a patient with <coref ref="C6" min="arteritis" type="IDENT" id="C12">Takayasu arteritis</coref></coref>, using Epstein-Barr virus transformation.</sentence>
+<sentence id="S4">Activity against macrovascular EC (HUVEC) and microvascular EC (human bone marrow EC immortalized by SV40) antigens was detected by enzyme-linked immunosorbent assay.</sentence>
+<sentence id="S5">Inhibition studies were used to select <coref min="antibodies" id="C13">the monoclonal antibodies (mAECA)</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> share the same EC epitope binding specificity as the total IgG-AECA from <coref ref="C11" min="patient" type="IDENT" id="C15">the Takayasu arteritis patient</coref>.</sentence>
+<sentence id="S6">The binding of <coref ref="C10" type="IDENT" id="C16">the mAECA</coref> to human aortic EC was studied by immunohistochemistry.</sentence>
+<sentence id="S7">The secretion levels of interleukin-6 (IL-6) and von Willebrand factor (vWF) were determined, to serve as markers for <coref ref="C9" min="activation" type="IDENT" id="C17">EC activation</coref>.</sentence>
+<sentence id="S8">The activated EC were examined for the adherence of <coref min="cell line" id="C18">a monocytic cell line (U937)</coref>, as well as for expression of vascular cell adhesion molecule 1, intercellular adhesion molecule 1, and E-selectin.</sentence>
+<sentence id="S9">In addition, nuclear extracts of the mAECA-treated EC were analyzed for the induction of <coref min="translocation" id="C19">translocation of nuclear factor kappaB (NF-kappaB)</coref>, using a specific NF-kappaB oligoprobe in an electrophoretic mobility shift assay.</sentence>
+<sentence id="S10">RESULTS: <coref min="maeca" id="C20">Six mAECA</coref> were selected, the mixture of <coref ref="C20" type="PRON" id="C21">which</coref> produced 100% inhibition of binding of the original IgG (from the patient with Takayasu arteritis) to <coref ref="C8" type="IDENT" id="C22">HUVEC</coref>.</sentence>
+<sentence id="S11"><coref ref="C20" min="maeca" type="IDENT" id="C23">All mAECA</coref> possessed high activity against macrovascular EC, but none had significant antimicrovascular EC activity.</sentence>
+<sentence id="S12"><coref ref="C23" type="IDENT" id="C24">The mAECA</coref>, but not normal human IgG, had anti-human aortic EC activity.</sentence>
+<sentence id="S13"><coref min="four" id="C25">Four of <coref ref="C24" min="maeca" type="IDENT" id="C26">the 6 mAECA</coref></coref> activated <coref id="C27">EC</coref>, manifested by increased IL-6 and vWF secretion.</sentence>
+<sentence id="S14"><coref ref="C25" min="maeca" type="IDENT" id="C28">The 4 mAECA</coref> induced EC expression of adhesion molecules and increased adhesion of <coref ref="C18" min="cells" type="IDENT" id="C29">U937 monocytic cells</coref> to <coref ref="C27" type="IDENT" id="C30">EC</coref>.</sentence>
+<sentence id="S15">In addition, <coref ref="C28" min="maeca" type="IDENT" id="C31">these mAECA</coref> stimulated <coref ref="C19" min="translocation" type="IDENT" id="C32">the nuclear translocation of the NF-kappaB transcription factor</coref>.</sentence>
+<sentence id="S16">CONCLUSION: Our findings suggest that AECA may directly stimulate EC in <coref ref="C12" min="arteritis" type="IDENT" id="C33">Takayasu arteritis</coref> through elevation of adhesion molecule expression associated with NF-kappaB activation and adhesion of monocytes, and may therefore play a pathogenic role in the development of the vasculopathy in <coref ref="C33" min="arteritis" type="IDENT" id="C34">Takayasu arteritis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

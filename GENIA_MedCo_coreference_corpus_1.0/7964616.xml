@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7964616">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7964616</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">DNA-binding studies of <coref id="C1">the Epstein-Barr virus nuclear antigen 2 (EBNA-2)</coref>: evidence for complex formation by <coref min="proteins" id="C2">latent membrane protein gene promoter-binding proteins</coref> in EBNA-2-positive cell lines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="protein" type="IDENT" id="C3">The Epstein-Barr virus (EBV) nuclear antigen 2 (EBNA-2) protein</coref> is essential for the immortalization of human primary B cells by EBV.</sentence>
+<sentence id="S3">EBNA-2 trans-activates cellular and viral genes like CD23, c-fgr, latent membrane protein 1 (LMP1) and terminal protein 1 (TP1).</sentence>
+<sentence id="S4">Trans-activation of <coref min="promoter" id="C4">the TP1 promoter</coref> and of the BamHI C promoter has already been investigated in detail and appears to be mediated via <coref min="interactions" id="C5">protein-protein interactions</coref> and not by direct binding of <coref id="C6">EBNA-2 type A (of EBV type 1)</coref> to <coref id="C7">the DNA</coref>.</sentence>
+<sentence id="S5"><coref ref="C3" type="IDENT" id="C8">EBNA-2</coref> is able to trans-activate the expression of the LMP gene in several cell lines.</sentence>
+<sentence id="S6">Various reports have delineated <coref min="elements" id="C9">the cis-acting elements of <coref min="promoter" id="C10">the LMP promoter</coref></coref> through <coref ref="C9" type="RELAT" id="C11">which</coref> <coref ref="C8" type="IDENT" id="C12">EBNA-2</coref> mediates trans-activation.</sentence>
+<sentence id="S7">To determine whether <coref ref="C12" type="IDENT" id="C13">EBNA-2</coref> also trans-activates <coref ref="C10" min="promoter" type="IDENT" id="C14">the LMP promoter</coref> by <coref ref="C5" min="interactions" type="IDENT" id="C15">protein-protein interactions</coref>, we performed a series of gel retardation assays and competition experiments with LMP promoter fragments of different sizes.</sentence>
+<sentence id="S8">We determined that the protein-binding region on <coref ref="C14" min="promoter" type="IDENT" id="C16">the LMP promoter</coref> was within a 42 bp fragment encompassing nucleotides -135 to -176 relative to the LMP transcriptional start site.</sentence>
+<sentence id="S9">None of the DNA fragments investigated indicated interaction of <coref ref="C13" type="IDENT" id="C17">EBNA-2</coref> with <coref ref="C7" type="IDENT" id="C18">the DNA</coref> via <coref ref="C15" min="interactions" type="IDENT" id="C19">protein-protein interactions</coref>.</sentence>
+<sentence id="S10">No significant differences between EBNA-2-positive and EBNA-2-negative nuclear extracts could be seen in <coref min="assay" id="C20">the gel retardation assay</coref> under <coref id="C21">conditions</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> clearly showed binding of <coref ref="C6" type="IDENT" id="C23">EBNA-2A</coref> to <coref ref="C4" min="promoter" type="IDENT" id="C24">the TP1 promoter</coref>.</sentence>
+<sentence id="S11">However, analysis of sucrose gradient fractions in <coref ref="C20" min="assay" type="IDENT" id="C25">the gel retardation assay</coref> provided <coref id="C26">evidence</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> <coref ref="C2" min="proteins" type="IDENT" id="C28">the LMP promoter-binding proteins</coref> form <coref min="complex" id="C29">a complex of higher M(r) in <coref min="extracts" id="C30">EBNA-2-positive cell extracts</coref></coref>.</sentence>
+<sentence id="S12"><coref ref="C29" min="complexes" type="IDENT" id="C31">These complexes</coref> were destroyed by detergent.</sentence>
+<sentence id="S13">We deduce from these results that <coref ref="C30" min="cells" type="IDENT" id="C32">EBNA-2-positive cells</coref> might indeed contain <coref min="complexes" id="C33">specific complexes bound to <coref ref="C16" min="promoter" type="IDENT" id="C34">the LMP promoter</coref></coref> <coref ref="C33" type="RELAT" id="C35">which</coref> are, however, too labile to be detected in a standard gel retardation assay.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

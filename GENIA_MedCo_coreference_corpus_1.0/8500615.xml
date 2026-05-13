@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8500615">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8500615</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Calcium dependent activation of the NF-AT transcription factor by p59fyn.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="REPORTER GENE" id="C1">A reporter gene under the control of a T-cell <coref id="C2">antigen receptor</coref> element</coref> was activated in Jurkat cells by <coref ref="C2" type="IDENT" id="C3">antigen receptor</coref> triggering or by <coref min="COMBINATION" id="C4">a combination of phorbol myristate acetate</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> activates <coref id="C6">protein kinase C</coref>, and <coref id="C7">a calcium ionophore</coref>.</sentence>
+<sentence id="S3">Both these signals were necessary for expression of <coref ref="C1" type="IDENT" id="C8">the reporter gene</coref>.</sentence>
+<sentence id="S4">When co-transfected with a construct capable of overexpressing the tyrosine kinase p59fyn, <coref ref="C8" type="IDENT" id="C9">the reporter gene</coref> was activated by PMA alone.</sentence>
+<sentence id="S5">Thus p59fyn could replace <coref ref="C7" type="IDENT" id="C10">the calcium ionophore</coref> but not activation of <coref ref="C6" type="IDENT" id="C11">protein kinase C</coref>.</sentence>
+<sentence id="S6">The activation by p59fyn plus PMA was blocked by EGTA and by the immunosuppressant drug cyclosporin A.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

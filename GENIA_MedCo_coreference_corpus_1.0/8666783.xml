@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8666783">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8666783</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of <coref min="expression" id="C32">the expression of <coref min="beta-chain" id="C15">the IFN-gamma receptor beta-chain</coref></coref> controls responsiveness to <coref min="ifn-gamma" id="C5">IFN-gamma in <coref min="t cells" id="C6">human peripheral blood T cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" type="IDENT" id="C31">IFN-gamma</coref> has <coref min="effects" id="C1">potent antiproliferative and apoptotic effects in <coref ref="C6" type="IDENT" id="C7">T cells</coref></coref> <coref ref="C1" type="RELAT" id="C2">that</coref> are important in determining T cell development and polarized differentiation.</sentence>
+<sentence id="S3">Therefore, <coref min="event" id="C3">any event</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> enables <coref ref="C7" type="IDENT" id="C8">T cells</coref> to become less responsive to <coref ref="C5" type="IDENT" id="C9">IFN- gamma</coref> may potentially alter immune responsiveness to Ag.</sentence>
+<sentence id="S4">In this work, we show that <coref ref="C6" min="t cells" type="IDENT" id="C10">human peripheral blood T cells</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> are stimulated through the TCR and expanded with IL-2 are unresponsive to <coref ref="C9" type="IDENT" id="C12">IFN-gamma</coref>, as determined by a lack of activation of jak kinases and <coref id="C13">the transcription factor</coref>, <coref ref="C13" type="APPOS" id="C14">STAT1(alpha)</coref>, a signal transducer and activator of transcription.</sentence>
+<sentence id="S5">This nonresponsiveness occurs because of a lack of <coref ref="C32" min="expression" type="IDENT" id="C17">expression of <coref ref="C15" min="beta-chain" type="IDENT" id="C16">the beta- chain (accessory factor) of the IFN-gamma receptor</coref></coref>, while at the same time maintaining IFN-gamma receptor alpha-chain expression.</sentence>
+<sentence id="S6"><coref ref="C17" min="expression" type="IDENT" id="C19">Expression of <coref ref="C16" type="IDENT" id="C18">the beta-chain</coref></coref> can be restored by <coref id="C26">secondary TCR ligation</coref> or PMA treatment.</sentence>
+<sentence id="S7">T cell blasts treated with PMA are now responsive to <coref ref="C12" type="IDENT" id="C20">IFN-gamma</coref>.</sentence>
+<sentence id="S8">When <coref min="t cells" id="C21">freshly isolated, highly enriched (&gt;98%) T cells</coref> are examined for IFN-gamma responsiveness; <coref ref="C21" type="IDENT" id="C22">these cells</coref> can respond to <coref ref="C20" type="IDENT" id="C23">IFN-gamma</coref> and express <coref ref="C18" type="IDENT" id="C24">beta-chain</coref>.</sentence>
+<sentence id="S9">Therefore, as <coref ref="C10" type="IDENT" id="C25">T cells</coref> progress from primary TCR activation through IL-2-dependent proliferation, followed by <coref ref="C26" type="IDENT" id="C27">secondary TCR stimulation</coref>, <coref ref="C25" type="PRON" id="C28">their</coref> responsiveness to <coref ref="C23" type="IDENT" id="C29">IFN-gamma</coref> varies, and this may affect <coref ref="C25" type="PRON" id="C30">their</coref> ability to participate in an ongoing immune response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

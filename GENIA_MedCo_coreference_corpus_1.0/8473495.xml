@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8473495">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8473495</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Negative transcriptional regulation of <coref id="C1">human interleukin 2 (IL-2) gene</coref> by glucocorticoids through <coref min="interference" id="C2">interference with <coref min="transcription factors" id="C3">nuclear transcription factors <coref id="C4">AP-1</coref> and <coref id="C5">NF-AT</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gene transcription" id="C6">IL-2 gene transcription</coref> is affected by several nuclear proteins.</sentence>
+<sentence id="S3">We asked whether <coref id="C7">dexamethasone (Dex)</coref> and <coref id="C8">cyclosporin A (CsA)</coref> inhibit <coref ref="C6" min="gene transcription" type="IDENT" id="C9">IL-2 gene transcription</coref> by interfering with the activity of nuclear proteins that bind to <coref min="promoter" id="C10">the IL-2 promoter</coref>.</sentence>
+<sentence id="S4">Nuclear extracts from <coref min="T lymphocytes " id="C11">primary human T lymphocytes</coref> were analyzed by electrophoretic <coref id="C12">DNA</coref> mobility shift assays.</sentence>
+<sentence id="S5">Both <coref ref="C7" type="IDENT" id="C13">Dex</coref> and <coref ref="C8" type="IDENT" id="C14">CsA</coref> inhibited the binding of <coref ref="C3" min="transcription factors" type="IDENT" id="C15">transcription factors <coref ref="C4" type="IDENT" id="C16">AP-1</coref> and <coref ref="C5" type="IDENT" id="C17">NF-AT</coref></coref>, but not of <coref id="C18">NF-kB</coref> and OCT-1/OAF, to their corresponding sites on <coref ref="C10" min="promoter" type="IDENT" id="C19">the IL-2 gene promoter</coref>.</sentence>
+<sentence id="S6">To correlate changes in nuclear factor binding in vitro with transcriptional activity in vivo and define the structural requirements for IL-2 promoter repression, we used transient <coref ref="C12" type="IDENT" id="C20">DNA</coref> transfections.</sentence>
+<sentence id="S7">Jurkat cells were transfected with <coref min="plasmids" id="C21">plasmids containing either <coref ref="C19" min="promoter" type="OTHER" id="C22">the intact IL-2 promoter</coref> or <coref ref="C22" type="PRON" id="C23">its</coref> <coref ref="C16" type="IDENT" id="C24">AP-1</coref>, <coref ref="C17" type="IDENT" id="C25">NF-AT</coref>, and <coref ref="C18" type="IDENT" id="C26">NF-kB</coref> motifs</coref>.</sentence>
+<sentence id="S8"><coref ref="C13" type="IDENT" id="C27">Dex</coref> inhibited <coref ref="C22" type="IDENT" id="C28">the IL-2 promoter</coref> and <coref ref="C24" type="IDENT" id="C29">the AP-1</coref>, but not <coref ref="C21" min="plasmids" type="PART-WHOLE" id="C30">the <coref ref="C25" type="IDENT" id="C31">NF-AT</coref> and <coref min="plasmids" id="C32"><coref ref="C18" type="IDENT" id="C33">NF-kB</coref> plasmids</coref></coref>.</sentence>
+<sentence id="S9">In contrast, <coref ref="C14" type="IDENT" id="C34">CsA</coref> inhibited <coref ref="C28" type="IDENT" id="C35">the IL-2 promoter</coref> and the <coref ref="C31" type="IDENT" id="C36">NF-AT</coref>, but not <coref ref="C30" min="plasmids" type="IDENT" id="C37"><coref ref="C29" type="IDENT" id="C38">the AP-1</coref> and <coref ref="C32" min="plasmids" type="IDENT" id="C39"><coref ref="C33" type="IDENT" id="C40">NF-kB</coref> plasmids</coref></coref>.</sentence>
+<sentence id="S10">These results suggest that in <coref ref="C11" min="T lymphocytes" type="OTHER" id="C41">human T lymphocytes</coref> both <coref ref="C27" type="IDENT" id="C42">Dex</coref> and <coref ref="C34" type="IDENT" id="C43">CsA</coref> inhibited <coref ref="C9" type="IDENT" id="C44">IL-2 gene transcription</coref> through <coref ref="C2" min="interference" type="IDENT" id="C45">interference with <coref ref="C15" min="transcription factors" type="IDENT" id="C46">transcription factors <coref ref="C29" type="IDENT" id="C47">AP-1</coref> and <coref ref="C36" type="IDENT" id="C48">NF-AT</coref></coref></coref>.</sentence>
+<sentence id="S11">We propose that, while maximum inhibition may involve interaction with <coref ref="C46" type="IDENT" id="C49">both transcription factors</coref>, <coref ref="C47" type="IDENT" id="C50">AP-1</coref> is <coref ref="C50" type="IDENT" id="C51">the primary target of <coref ref="C42" type="IDENT" id="C52">Dex</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

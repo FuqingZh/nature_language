@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1851861">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1851861</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transactivation of <coref min="promoter" id="C1">the human immunodeficiency virus promoter</coref> by <coref id="C2">human herpesvirus 6 (HHV-6)</coref> strains <coref id="C3">GS</coref> and <coref id="C4">Z-29</coref> in <coref id="C5">primary human T lymphocytes</coref> and identification of transactivating <coref ref="C2" type="OTHER" id="C6">HHV-6(GS)</coref> gene fragments.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C7">Human herpesvirus 6 (HHV-6)</coref> can activate <coref ref="C1" min="promoter" type="IDENT" id="C8">the human immunodeficiency virus (HIV) promoter</coref> and accelerate cytopathic effects in HIV-infected <coref ref="C5" type="OTHER" id="C9">human T cells</coref>.</sentence>
+<sentence id="S3">This study examines the regions of <coref ref="C8" min="promoter" type="IDENT" id="C10">the HIV promoter</coref> required for <coref ref="C7" type="IDENT" id="C11">HHV-6</coref> transactivation in a heterogeneous population of <coref ref="C5" type="IDENT" id="C12">primary human T lymphocytes</coref> with or without antigenic stimulation.</sentence>
+<sentence id="S4">Two different strains of <coref ref="C11" type="IDENT" id="C13">HHV-6</coref>, <coref ref="C3" type="IDENT" id="C14">GS</coref> and <coref ref="C4" type="IDENT" id="C15">Z29</coref>, transactivated <coref ref="C10" min="promoter" type="IDENT" id="C16">the HIV promoter</coref>.</sentence>
+<sentence id="S5"><coref ref="C14" min="strain" type="OTHER" id="C17">The GS strain</coref> transactivated <coref ref="C16" type="IDENT" id="C18">the promoter</coref> in both stimulated and resting T cells, while <coref ref="C15" min="strain" type="OTHER" id="C19">the Z29 strain</coref> increased <coref min="activity" id="C20"><coref ref="C18" type="IDENT" id="C21">HIV promoter</coref> activity</coref> only in stimulated T cells.</sentence>
+<sentence id="S6">Three DNA clones containing <coref ref="C6" type="IDENT" id="C22">HHV-6(GS)</coref> genomic fragments transactivated <coref ref="C21" min="promoter" type="IDENT" id="C23">the HIV promoter</coref> in cotransfected T cells.</sentence>
+<sentence id="S7"><coref ref="C25" min="clone" type="APPOS" id="C24">A 21.4-kb DNA clone</coref>, <coref id="C25">pZVB70</coref>, showed the highest transactivating ability, while two other <coref ref="C27" min="fragments" type="APPOS" id="C26">DNA fragments</coref>, <coref id="C27"><coref id="C28">pZVB10 (6.2 kb)</coref> and pZVH14 (8.7 kb)</coref>, showed lower activity.</sentence>
+<sentence id="S8">One of these clones, pZVH14, activated <coref ref="C23" min="promoter" type="IDENT" id="C29">the HIV promoter</coref> construct containing a mutation in <coref min="site" id="C30">the NF kappa B site</coref>.</sentence>
+<sentence id="S9">However, this mutated NF kappa B promoter was not transactivated during <coref ref="C22" type="IDENT" id="C31">HHV-6(GS)</coref> infection or after cotransfection with <coref ref="C25" type="IDENT" id="C32">pZVB70</coref> or <coref ref="C28" type="IDENT" id="C33">pZVB10</coref>.</sentence>
+<sentence id="S10">These data indicate that <coref ref="C30" min="sites" type="IDENT" id="C34">the NF kappa B sites</coref> of <coref ref="C29" min="promoter" type="IDENT" id="C35">the HIV promoter</coref> are essential for <coref ref="C35" type="PRON" id="C36">its</coref> transactivation during <coref ref="C31" type="IDENT" id="C37">HHV-6(GS)</coref> infection.</sentence>
+<sentence id="S11">By increasing <coref ref="C20" min="activity" type="IDENT" id="C38"><coref ref="C35" type="IDENT" id="C39">HIV promoter</coref> activity</coref> in <coref ref="C12" type="IDENT" id="C40">primary T lymphocytes</coref>, <coref ref="C13" type="IDENT" id="C41">HHV-6</coref> may consequently increase HIV replication, leading to an increase in the cytopathic effect on coinfected human T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

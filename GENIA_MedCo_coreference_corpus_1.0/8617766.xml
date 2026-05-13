@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8617766">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8617766</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="ubiquitinylation" id="C1">Ubiquitinylation of transcription factors <coref id="C2">c-Jun</coref> and <coref id="C3">c-Fos</coref></coref> using reconstituted ubiquitinylating enzymes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recombinant c-Jun and c-Fos were ubiquitinylated by the ubiquitin carrier enzymes <coref id="C4">E214K</coref>, <coref id="C5">E220K</coref>, or E232K in the presence of <coref min="enzyme" id="C6">the ubiquitin-activating enzyme</coref>, <coref ref="C6" type="APPOS" id="C7">E1</coref>.</sentence>
+<sentence id="S3">Addition of <coref id="C8">ubiquitin protein ligase E3</coref> substantially enhanced <coref ref="C4" type="IDENT" id="C9">the E214K-mediated</coref> ubiquitinylation of <coref ref="C2" type="IDENT" id="C10">c-Jun</coref> and <coref ref="C3" type="IDENT" id="C11">c-Fos</coref>.</sentence>
+<sentence id="S4">Truncated c-Jun and c-Fos mutant proteins including wbJun and wbFos were also ubiquitinylated under the same conditions, suggesting the sites of ubiquitinylation are located within the dimerization and DNA binding domains of <coref ref="C10" type="IDENT" id="C12">c-Jun</coref> and <coref ref="C11" type="IDENT" id="C13">c-Fos</coref>.</sentence>
+<sentence id="S5">The <coref ref="C8" type="IDENT" id="C14">E3-</coref>dependent ubiquitinylation of <coref ref="C12" type="IDENT" id="C15">c-Jun</coref> was inhibited upon the heterodimerization of <coref ref="C15" type="IDENT" id="C16">c-Jun</coref> with <coref ref="C13" type="IDENT" id="C17">c-Fos</coref>.</sentence>
+<sentence id="S6">Further addition of <coref ref="C5" type="IDENT" id="C18">E220K</coref> significantly enhanced ubiquitinylation of <coref ref="C16" type="IDENT" id="C19">c-Jun</coref> in the heterodimer suggesting a regulatory role of <coref ref="C18" type="IDENT" id="C20">E220K</coref>.</sentence>
+<sentence id="S7">Polyubiquitinylated c-Jun, wbFos, and wbJun, but not <coref ref="C20" type="IDENT" id="C21">E220K-</coref>ubiquitinylated c-Jun, were readily degraded by the ATP-dependent 26 S multicatalytic proteases.</sentence>
+<sentence id="S8">These results suggest that the temporal control of <coref ref="C19" type="IDENT" id="C22">c-Jun</coref> and <coref ref="C17" type="IDENT" id="C23">c-Fos</coref> may be regulated through the ubiquitinylation pathways, and <coref ref="C1" min="ubiquitinylation" type="IDENT" id="C24">the ubiquitinylation of <coref ref="C22" type="IDENT" id="C25"><coref id="C26">c-Jun</coref> and <coref ref="C23" type="IDENT" id="C27">c-Fos</coref></coref></coref> may in turn be regulated in response to the heterodimerization between <coref ref="C26" type="PRON" id="C28">them</coref> and the cooperation between <coref ref="C21" type="IDENT" id="C29">E220K</coref> and <coref ref="C14" type="IDENT" id="C30">E3</coref> mediated polyubiquitinylation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

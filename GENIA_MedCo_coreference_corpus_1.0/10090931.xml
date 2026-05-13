@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10090931">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10090931</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">1,25-Dihydroxyvitamin D3</coref> induces differentiation of a retinoic acid-resistant acute promyelocytic leukemia cell line (UF-1) associated with expression of <coref id="C2">p21(WAF1/CIP1)</coref> and p27(KIP1).</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="resistance" id="C3">Retinoic acid (RA) resistance</coref> is a serious problem for <coref min="patients" id="C4">patients with acute promyelocytic leukemia (APL)</coref> <coref ref="C4" type="RELAT" id="C5">who</coref> are receiving <coref min="ra" id="C6">all-trans RA</coref>.</sentence>
+<sentence id="S3">However, the mechanisms and strategies to overcome <coref ref="C3" min="resistance" type="IDENT" id="C7">RA resistance</coref> by APL cells are still unclear.</sentence>
+<sentence id="S4">The biologic effects of <coref id="C8">RA</coref> are mediated by <coref min="families" id="C9">two distinct families of transcriptional factors</coref>: <coref ref="C9" type="APPOS" id="C10">RA receptors (RARs) and <coref min="receptors" id="C11">retinoid X receptors (RXRs)</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C11" type="IDENT" id="C12">RXRs</coref> heterodimerize with 1, 25-dihydroxyvitamin D3 [1,25(OH)2D3] receptor (VDR), enabling <coref ref="C12" type="PRON" id="C13">their</coref> efficient transcriptional activation.</sentence>
+<sentence id="S6"><coref ref="C2" min="inhibitor" type="IDENT" id="C14">The cyclin-dependent kinase (cdk) inhibitor p21(WAF1/CIP1)</coref> has a vitamin D3-responsive element (VDRE) in <coref ref="C14" type="PRON" id="C15">its</coref> promoter, and <coref ref="C1" type="IDENT" id="C16">1,25(OH)2D3</coref> enhances the expression of <coref ref="C14" type="IDENT" id="C17">p21(WAF1/CIP1)</coref> and induces differentiation of selected myeloid leukemic cell lines.</sentence>
+<sentence id="S7">We have recently established a novel APL cell line (UF-1) with features of <coref ref="C7" min="resistance" type="IDENT" id="C18">RA resistance</coref>.</sentence>
+<sentence id="S8"><coref ref="C16" type="IDENT" id="C19">1,25(OH)2D3</coref> can induce growth inhibition and G1 arrest of <coref min="cells" id="C20">UF-1 cells</coref>, resulting in differentiation of <coref ref="C20" min="cells" type="IDENT" id="C21">these cells</coref> toward granulocytes.</sentence>
+<sentence id="S9">This 1, 25(OH)2D3-induced G1 arrest is enhanced by <coref ref="C6" min="ra" type="IDENT" id="C22">all-trans RA</coref>.</sentence>
+<sentence id="S10">Also, 1, 25(OH)2D3 (10(-10) to 10(-7) mol/L) in combination with <coref ref="C8" type="IDENT" id="C23">RA</coref> markedly inhibits cellular proliferation in a dose- and time-dependent manner.</sentence>
+<sentence id="S11">Associated with these findings, the levels of <coref id="C24">p21(WAF1/CIP1) and p27(KIP1) mRNA and protein</coref> increased in <coref ref="C21" min="cells" type="IDENT" id="C25">these cells</coref>.</sentence>
+<sentence id="S12"><coref min="analysis" id="C26">Northern blot analysis</coref> showed that <coref ref="C24" type="IDENT" id="C27">p21(WAF1/CIP1) and p27(KIP1) mRNA and protein</coref> increased in <coref ref="C25" min="cells" type="IDENT" id="C28">these cells</coref>.</sentence>
+<sentence id="S13"><coref ref="C26" min="analysis" type="IDENT" id="C29">Northern blot analysis</coref> showed that p21(WAF1/CIP1) and p27(KIP1) transcripts were induced after 6 hours' exposure to <coref ref="C19" type="IDENT" id="C30">1,25(OH)2D3</coref> and then decreased to basal levels over 48 hours.</sentence>
+<sentence id="S14">Western blot experiments showed that p21(WAF1/CIP1) protein levels increased and became detectable after 12 hours of 1,25(OH)2D3 treatment and induction of p27(KIP1) protein was much more gradual and sustained in <coref ref="C28" min="cells" type="IDENT" id="C31">UF-1 cells</coref>.</sentence>
+<sentence id="S15">Interestingly, the combination of <coref ref="C30" type="IDENT" id="C32">1, 25(OH)2D3</coref> and <coref ref="C23" type="IDENT" id="C33">RA</coref> markedly enhanced the levels of p27(KIP1) transcript and protein as compared with levels induced by <coref ref="C32" min="1,25(oh)2d3" type="IDENT" id="C34">1, 25(OH)2D3 alone</coref>.</sentence>
+<sentence id="S16">In addition, exogenous p27(KIP1) expression can enhance the level of CD11b antigen in myeloid leukemic cells.</sentence>
+<sentence id="S17">In contrast, <coref ref="C33" min="ra" type="IDENT" id="C35">RA alone</coref> can induce G1 arrest of <coref ref="C31" min="cells" type="IDENT" id="C36">UF-1 cells;</coref> however, <coref ref="C35" type="PRON" id="C37">it</coref> did not result in an increase of p21(WAF1/CIP1) and p27(KIP1) transcript and protein expression in RA-resistant cells.</sentence>
+<sentence id="S18">Taken together, we conclude that <coref ref="C34" type="IDENT" id="C38">1,25(OH)2D3</coref> induces <coref min="expression" id="C39">increased expression of cdk inhibitors</coref>, <coref ref="C39" type="RELAT" id="C40">which</coref> mediates a G1 arrest, and this may be associated with differentiation of RA-resistant UF-1 cells toward mature granulocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9548483">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9548483</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Delta-opioid receptors</coref> expressed by <coref min="cells" id="C2">Jurkat T cells</coref> enhance <coref min="secretion" id="C3">IL-2 secretion</coref> by increasing AP-1 complexes and activity of the NF-AT/AP-1-binding promoter element.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent molecular evidence points to transient and/or stage-specific expression of delta- and kappa-opioid receptors by thymic and peripheral T lymphocytes.</sentence>
+<sentence id="S3">Since medical treatments or stress commonly increase opioid levels, it is important to understand <coref id="C4">the mechanisms</coref> by <coref ref="C4" type="RELAT" id="C5">which</coref> opioids affect T lymphocyte functions.</sentence>
+<sentence id="S4">We therefore created and studied a T cell line expressing <coref ref="C1" min="receptor" type="IDENT" id="C6">the cloned delta-opioid receptor (DOR1)</coref>.</sentence>
+<sentence id="S5">DOR1 ligation by <coref id="C7">a specific DOR1 agonist</coref>, <coref ref="C7" type="APPOS" id="C8">deltorphin</coref>, augmented <coref ref="C3" min="secretion" type="IDENT" id="C9">IL-2 secretion</coref> by synergizing with signals from TCR-CD3 and CD28.</sentence>
+<sentence id="S6">Reporter gene constructs were used to map this effect of <coref ref="C7" type="IDENT" id="C10">deltorphin</coref> to the AP-1- and NF-AT/AP-1-binding sites of the IL-2 promoter.</sentence>
+<sentence id="S7">Although DOR1 signaling increased [Ca2+]i, deltorphin enhanced transcriptional activity of the NF-AT/AP-1-binding site via a mechanism independent of calcineurin and distinct from the effects of elevated [Ca2+]i.</sentence>
+<sentence id="S8"><coref ref="C10" type="IDENT" id="C11">Deltorphin</coref> also increased accumulation of AP-1 transcription factor complexes, suggesting that <coref ref="C6" type="IDENT" id="C12">DOR1</coref> augments <coref ref="C9" min="secretion" type="IDENT" id="C13">IL-2 secretion</coref> by increasing the AP-1 component of the NF-AT/AP-1 transcription factor.</sentence>
+<sentence id="S9">These results advance the molecular understanding of opioid effects on <coref ref="C2" type="IDENT" id="C14">lymphocytes</coref>, and in addition, demonstrate regulation of IL-2 synthesis and secretion by the novel mechanism of receptor-mediated AP-1 induction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

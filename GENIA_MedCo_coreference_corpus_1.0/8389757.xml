@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8389757">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8389757</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Defective translocation of <coref id="C1">protein kinase C</coref> in <coref min="cells" id="C2">multidrug-resistant HL-60 cells</coref> confers a reversible loss of phorbol ester-induced monocytic differentiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previous studies have demonstrated that human HL-60 myeloid leukemia cells differentiate in response to phorbol esters.</sentence>
+<sentence id="S3">This event is associated with induction of the c-jun early response gene and appearance of a monocytic phenotype.</sentence>
+<sentence id="S4">The present studies have examined the effects of vincristine-selected, multidrug resistance on <coref id="C3">12-O-tetradecanoylphorbol-13-acetate (TPA)-</coref>induced HL-60 cell differentiation.</sentence>
+<sentence id="S5">The results demonstrate that <coref ref="C2" min="cells" type="IDENT" id="C4">multidrug-resistant HL-60 cells</coref>, designated <coref id="C5">HL-60/vinc</coref>, fail to respond to <coref ref="C3" type="IDENT" id="C6">TPA</coref> with an increase in c-jun transcripts or other phenotypic characteristics of monocytic differentiation.</sentence>
+<sentence id="S6">By contrast, treatment of <coref ref="C5" min="cells" type="IDENT" id="C7">HL-60/vinc cells</coref> with <coref id="C8">okadaic acid</coref>, <coref ref="C8" min="inhibitor" type="APPOS" id="C9">an inhibitor of serine/threonine protein phosphatases</coref>, induces c-jun transcription, growth arrest, and expression of the c-fms gene.</sentence>
+<sentence id="S7">Studies were also performed with <coref id="C10"><coref id="C11">an HL-60/vinc revertant (HL-60/vinc/R) line</coref> <coref ref="C10" type="RELAT" id="C12">that</coref> has regained partial sensitivity to vincristine</coref>.</sentence>
+<sentence id="S8">The finding that <coref ref="C11" type="OTHER" id="C13">HL-60/vinc/R cells</coref> respond to <coref ref="C6" type="IDENT" id="C14">TPA</coref> with induction of a monocytic phenotype, but not c-jun expression, suggests that c-jun induction is not obligatory for monocytic differentiation.</sentence>
+<sentence id="S9">Other studies further demonstrate that the jun-B and fra-1 genes are induced by <coref ref="C14" type="IDENT" id="C15">TPA</coref> in both <coref ref="C5" type="IDENT" id="C16">HL-60/vinc</coref> and <coref ref="C13" type="IDENT" id="C17">HL-60/vinc/R cells</coref>, whereas c-fos expression is attenuated in <coref ref="C10" type="IDENT" id="C18">the HL-60/vinc line</coref>.</sentence>
+<sentence id="S10">Since <coref ref="C15" type="IDENT" id="C19">TPA</coref> activates <coref ref="C1" type="IDENT" id="C20">protein kinase C (PKC)</coref>, we examined translocation of <coref ref="C20" type="IDENT" id="C21">PKC</coref> from the cytosol to the membrane fraction.</sentence>
+<sentence id="S11">Although HL-60 and <coref ref="C17" type="IDENT" id="C22">HL-60/vinc/R cells</coref> demonstrated translocation of PKC activity, this subcellular redistribution was undetectable in <coref ref="C18" type="IDENT" id="C23">HL-60/vinc cells</coref>.</sentence>
+<sentence id="S12">Activity of the mitogen-activated protein kinase family with associated phosphorylation of c-Jun Y-peptide was markedly diminished in <coref ref="C15" type="IDENT" id="C24">TPA-</coref>treated HL-60/vinc cells, but not in response to okadaic acid.</sentence>
+<sentence id="S13">Taken together, these findings suggest that vincristine resistance confers insensitivity to <coref ref="C24" type="IDENT" id="C25">TPA-</coref>induced differentiation and can include defects in <coref ref="C21" type="IDENT" id="C26">PKC-</coref>mediated signaling events and induction of jun/fos early response gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

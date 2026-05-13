@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1740667">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1740667</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="site" id="C1">The <coref id="C2">AP-1</coref> site</coref> at <coref id="C3">-150 bp</coref>, but not <coref min="site" id="C4">the <coref id="C5">NF-kappa B</coref> site</coref>, is likely to represent the major target of <coref id="C6">protein kinase C</coref> in <coref min="promoter" id="C7">the <coref id="C8">interleukin 2</coref> promoter</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of <coref id="C9">T cells</coref> with antigen results in activation of several kinases, including <coref ref="C6" type="IDENT" id="C10">protein kinase C (PKC)</coref>, <coref ref="C10" type="RELAT" id="C11">that</coref> may mediate the later induction of activation-related genes.</sentence>
+<sentence id="S3">We have examined the potential role of <coref ref="C10" type="IDENT" id="C12">PKC</coref> in induction of <coref ref="C8" min="gene" type="IDENT" id="C13">the interleukin 2 (IL-2) gene</coref> in <coref ref="C9" type="IDENT" id="C14">T cells</coref> stimulated through the T cell receptor/CD3 complex.</sentence>
+<sentence id="S4">We have previously shown that prolonged treatment of <coref min="clone" id="C15">the untransformed T cell clone Ar-5</coref> with <coref id="C16">phorbol esters</coref> results in downmodulation of the alpha and beta isozymes of <coref ref="C12" type="IDENT" id="C17">PKC</coref>, and abrogates induction of IL-2 mRNA and protein.</sentence>
+<sentence id="S5">Here we show that <coref min="treatment" id="C18"><coref ref="C16" type="IDENT" id="C19">phorbol ester</coref> treatment</coref> also abolishes induction of chloramphenicol acetyltransferase activity in <coref ref="C15" min="cells" type="OTHER" id="C20">Ar-5 cells</coref> transfected with a plasmid containing <coref ref="C7" min="promoter" type="IDENT" id="C21">the <coref ref="C13" type="IDENT" id="C22">IL-2</coref> promoter</coref> linked to <coref ref="C20" min="gene" type="IDENT" id="C23">this reporter gene</coref>.</sentence>
+<sentence id="S6"><coref ref="C21" min="promoter" type="IDENT" id="C24">The <coref ref="C22" type="IDENT" id="C25">IL-2</coref> promoter</coref> contains <coref min="binding sites" id="C26">binding sites for nuclear factors including NFAT-1, Oct, <coref ref="C5" type="IDENT" id="C27">NF-kappa B</coref>, and <coref ref="C2" type="IDENT" id="C28">AP-1</coref></coref>, <coref ref="C26" type="RELAT" id="C29">which</coref> are all potentially sensitive to activation of <coref ref="C17" type="IDENT" id="C30">PKC</coref>.</sentence>
+<sentence id="S7">We show that induction of a trimer of <coref ref="C26" min="sites" type="OTHER" id="C31">the NFAT and Oct sites</coref> is not sensitive to <coref ref="C18" min="treatment" type="IDENT" id="C32"><coref ref="C19" type="IDENT" id="C33">phorbol ester</coref> treatment</coref>, and that mutations in <coref ref="C4" min="site" type="IDENT" id="C34">the <coref ref="C27" type="IDENT" id="C35">NF-kappa B</coref> site</coref> have no effect on inducibility of <coref ref="C24" min="promoter" type="IDENT" id="C36">the <coref ref="C25" type="IDENT" id="C37">IL-2</coref> promoter</coref>.</sentence>
+<sentence id="S8">In contrast, mutations in <coref ref="C1" min="site" type="IDENT" id="C38">the <coref ref="C28" type="IDENT" id="C39">AP-1</coref> site</coref> located at <coref ref="C3" type="IDENT" id="C40">-150 bp</coref> almost completely abrogate induction of <coref ref="C36" min="promoter" type="IDENT" id="C41">the <coref ref="C37" type="IDENT" id="C42">IL-2</coref> promoter</coref>, and appearance of an inducible nuclear factor binding to <coref ref="C38" type="IDENT" id="C43">this site</coref> is sensitive to PKC depletion.</sentence>
+<sentence id="S9">Moreover, cotransfections with c-fos and c-jun expression plasmids markedly enhance induction of <coref ref="C41" min="promoter" type="IDENT" id="C44">the <coref ref="C42" type="IDENT" id="C45">IL-2</coref> promoter</coref> in <coref ref="C14" min="T cells" type="OTHER" id="C46">minimally stimulated T cells</coref>.</sentence>
+<sentence id="S10">Our results indicate that <coref ref="C38" min="site" type="IDENT" id="C47">the <coref ref="C39" type="IDENT" id="C48">AP-1</coref> site</coref> at <coref ref="C40" type="IDENT" id="C49">-150 bp</coref> represents a major, if not the only, site of PKC responsiveness in <coref ref="C44" min="promoter" type="IDENT" id="C50">the <coref ref="C45" type="IDENT" id="C51">IL-2</coref> promoter</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

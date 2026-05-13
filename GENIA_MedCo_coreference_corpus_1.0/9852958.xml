@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9852958">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9852958</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular cloning of <coref id="C1">FKHRL1P2</coref>, <coref ref="C1" min="member" type="APPOS" id="C2">a member of the developmentally regulated fork head domain transcription factor family</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Here we report the expression of a fork head domain protein in human T helper cells.</sentence>
+<sentence id="S3">We cloned and characterized <coref min="cdna" id="C3">a fork head cDNA from human T helper cell mRNA</coref> using differential display RT-PCR.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C4">The cDNA</coref> contains <coref min="orf" id="C5"><coref min="orf" id="C6">a 546-nucleotide (nt) open reading frame (ORF)</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> codes for the carboxyl-terminal 180 amino acids (aa) of <coref min="gene" id="C8">the recently identified fkhrl1 gene</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C5" min="orf" type="IDENT" id="C9">This ORF</coref> does not contain the characteristic DNA-binding domain found in members of the forkhead protein family.</sentence>
+<sentence id="S6">In-vitro transcription/translation of <coref ref="C4" min="cdna" type="IDENT" id="C10">this cDNA</coref> expressed a protein of approximately 20 kDa.</sentence>
+<sentence id="S7">We have generated <coref min="antibodies" id="C11"><coref id="C12">antibodies</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> specifically immunoprecipitated the in-vitro-translated 20-kDa protein</coref>.</sentence>
+<sentence id="S8"><coref ref="C11" min="antibody" type="IDENT" id="C14">This antibody</coref> also recognizes in human T lymphocytes a 70-kDa protein corresponding in size to that predicted for the fkhrl1 gene product.</sentence>
+<sentence id="S9">The mRNA levels for <coref ref="C8" type="IDENT" id="C15">fkhrl1</coref> is elevated in T helper-induced lymphocytes in comparison to PHA-stimulated T lymphocytes.</sentence>
+<sentence id="S10">Further characterization of <coref id="C16"><coref ref="C15" type="IDENT" id="C17">FKHRL1</coref> and <coref ref="C17" type="PRON" id="C18">its</coref> related family members</coref> should shed light on the transcriptional mechanisms of this fork head gene subfamily and <coref ref="C16" type="PRON" id="C19">their</coref> role in T helper cell differentiation and regulation of cell growth.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

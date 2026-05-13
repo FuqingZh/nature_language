@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8628295">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8628295</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of <coref id="C1">EGR1</coref> in regulation of stimulus-dependent CD44 transcription in <coref id="C2">B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The immediate-early gene egr-1 encodes <coref ref="C1" type="IDENT" id="C3">a transcription factor (EGR1)</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> links <coref id="C5">B-cell antigen receptor (BCR) signals</coref> to downstream activation events through the regulation of previously unidentified target genes.</sentence>
+<sentence id="S3">Here we identify the gene encoding <coref id="C6">the lymphocyte homing and migration protein CD44</coref> as a target of EGR1 regulation in <coref ref="C2" type="IDENT" id="C7">B cells</coref>.</sentence>
+<sentence id="S4">BCR-induced increases in CD44 mRNA expression and transcription levels are shown to occur in EGR1-expressing but not in nonexpressing subclones of the B-cell line WEHI-231.</sentence>
+<sentence id="S5">Kinetics of egr-1 transcription and the appearance of nuclear EGR1 protein precede CD44 induction and occur within 30 min after stimulation in the <coref ref="C3" type="IDENT" id="C8">EGR1-expressing</coref> subclone.</sentence>
+<sentence id="S6">A single EGR1 binding motif is demonstrated at bp -301 of <coref id="C9">the human CD44 promoter</coref>.</sentence>
+<sentence id="S7">Cotransfection of <coref min="construct" id="C10">a CD44 promoter-chloramphenicol acetyltransferase reporter construct</coref> with an egr-1 expression vector resulted in a 6.5- to 8.5-fold induction of transcriptional activity relative to an empty expression vector.</sentence>
+<sentence id="S8">The EGR1 binding motif was shown to be necessary for stimulus-induced expression of <coref ref="C10" min="construct" type="IDENT" id="C11">a CD44 promoter-chloramphenicol acetyltransferase reporter construct</coref> in nontransformed B lymphocytes and was required for transactivation by an EGR1 expression vector in a B-cell line.</sentence>
+<sentence id="S9">These studies identify <coref ref="C8" type="IDENT" id="C12">EGR1</coref> as an intermediary linking BCR-derived signals to the induction of <coref ref="C6" type="IDENT" id="C13">CD44</coref>.</sentence>
+<sentence id="S10">The relevance of these molecular events to BCR signal transduction and antigen-stimulated B-cell-mediated immune responses is discussed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

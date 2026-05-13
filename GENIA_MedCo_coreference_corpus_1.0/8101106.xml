@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8101106">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8101106</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Antisense oligonucleotides to the p65 subunit of NF-kappa B block CD11b expression and alter adhesion properties of differentiated HL-60 granulocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">NF-kappa B</coref> is a pleiotropic regulator of a variety of genes implicated in the cellular response to injury.</sentence>
+<sentence id="S3">This function has been attributed to the coordinated binding of subunits of <coref ref="C1" type="IDENT" id="C2">NF-kappa B</coref> to distinct regions of the promoter elements of numerous genes, including cytokines, growth factor receptors, and adhesion molecules.</sentence>
+<sentence id="S4">Antisense phosphorothioate oligonucleotides to the p50 and p65 subunits of <coref id="C3">the NF-kappa B complex</coref> were used to define the physiologic role of <coref ref="C3" type="IDENT" id="C4">this transcription factor</coref> in resting and stimulated granulocytes.</sentence>
+<sentence id="S5"><coref min="reduction" id="C5">A reduction in the expression of p65</coref> was produced by treatment with the phosphorothioate antisense oligodeoxynucleotide.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C6">This reduction</coref> was accompanied by rapid changes in the cellular adhesion of dimethyl sulfoxide-differentiated HL-60 leukemia cells stimulated by <coref id="C7">12-O-tetradecanoylphorbol 13-acetate (TPA)</coref>.</sentence>
+<sentence id="S7">These effects were characterized by a marked reduction in CD11b integrin expression on the surface of treated cells.</sentence>
+<sentence id="S8">Furthermore, <coref id="C8">the p65 antisense oligomer</coref> effectively abolished an upregulation of CD11b that was produced by formyl-met-leu-phe and <coref ref="C7" type="IDENT" id="C9">TPA</coref>.</sentence>
+<sentence id="S9">However, the p65 antisense phosphorothioate oligodeoxynucleotide had no significant effect on the production of reactive oxygen intermediates or on phagocytosis by these cells.</sentence>
+<sentence id="S10">These findings indicate that <coref ref="C8" type="IDENT" id="C10">antisense oligomers to p65</coref> can be used to define the role of <coref ref="C2" type="IDENT" id="C11">NF-kappa B</coref> in the activation pathways of neutrophils.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9722631">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9722631</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The MHC class II transactivator (CIITA) requires conserved leucine charged domains for interactions with the conserved W box promoter element.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The class II transactivator CIITA</coref> is required for transcriptional activation of the major histocompatibility complex (MHC) class II genes.</sentence>
+<sentence id="S3">Aside from an N-terminal acidic transcriptional activation domain, little is known about how <coref ref="C1" min="factor" type="IDENT" id="C2">this factor</coref> functions.</sentence>
+<sentence id="S4">Extensive mutagenesis of <coref ref="C2" type="IDENT" id="C3">CIITA</coref> was undertaken to identify structural motifs required for <coref id="C4">function</coref>.</sentence>
+<sentence id="S5">The ability of mutants to activate a reporter gene under the control of MHC class II conserved W-X-Y or X-Y regulatory elements was determined.</sentence>
+<sentence id="S6">Two mutants displayed differential activity between the two promoters, activating transcription with the W-X-Y but not the X-Y elements.</sentence>
+<sentence id="S7"><coref min="mutants" id="C5">All mutants</coref> were tested for <coref ref="C5" type="PRON" id="C6">their</coref> ability to interfere with <coref min="activity" id="C7">wild-type CIITA activity</coref>.</sentence>
+<sentence id="S8">Five CIITA mutant constructions were able to down-regulate <coref ref="C7" min="activity" type="IDENT" id="C8">wild-type CIITA activity</coref>.</sentence>
+<sentence id="S9">Three of these mutants contained targeted disruptions of <coref min="motifs" id="C9">potential functional motifs</coref>: <coref ref="C9" type="APPOS" id="C10">the acidic activation domain, a putative GTP-binding motif and two leucine charged domains (LCD motifs)</coref>.</sentence>
+<sentence id="S10">The other two contained mutations in <coref id="C11">regions</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> do not have homology to described proteins.</sentence>
+<sentence id="S11">The characterization of <coref ref="C5" min="mutants" type="IDENT" id="C13">CIITA mutants</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> are able to discriminate between promoters with or without the W box strongly suggests that <coref ref="C3" type="IDENT" id="C15">CIITA</coref> requires such interactions for <coref ref="C4" type="IDENT" id="C16">function</coref>.</sentence>
+<sentence id="S12">The identification of LCD motifs required for <coref min="function" id="C17">CIITA function</coref> brings to light a previously undefined role of these motifs in <coref ref="C17" min="function" type="IDENT" id="C18">CIITA function</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

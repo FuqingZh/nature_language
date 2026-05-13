@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10069428">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10069428</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Evidence for suppressed activity of <coref min="transcription factor" id="C1">the transcription factor NFAT1</coref> at <coref min="element" id="C2"><coref ref="C1" type="PRON" id="C3">its</coref> proximal binding element P0 in the IL-4 promoter</coref> associated with enhanced IL-4 gene transcription in T cells of <coref min="patients" id="C4">atopic patients</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Allergen-specific T cells in <coref ref="C4" min="patients" type="IDENT" id="C5">atopic patients</coref> are polarized IL-4-producing Th2 cells, promoting IgE synthesis by B cells.</sentence>
+<sentence id="S3">The molecular basis for increased IL-4 gene expression in <coref id="C6">atopy</coref> is not fully understood.</sentence>
+<sentence id="S4">IL-4 gene regulation in general involves <coref min="family" id="C7">the nuclear factor of activated T cells (NFAT) family of transcription factors</coref>, of <coref ref="C7" type="RELAT" id="C8">which</coref> <coref ref="C1" type="IDENT" id="C9">NFAT1</coref> and <coref id="C10">NFAT2</coref> are most prominent in peripheral T cells.</sentence>
+<sentence id="S5">Recently, a unique inhibitory role of <coref ref="C9" type="IDENT" id="C11">NFAT1</coref> in IL-4 gene control was shown in the mouse.</sentence>
+<sentence id="S6">In a series of electrophoretic mobility shift assays with protein extracts of highly polarized Th2 clones from <coref ref="C5" type="IDENT" id="C12">atopics</coref> and Th1 clones from controls we compared DNA-binding activities at the two NFAT-binding elements P0 and P1 of the crucial proximal human IL-4 promoter.</sentence>
+<sentence id="S7">At the most proximal P0 site, NFAT-containing complexes devoid of <coref ref="C10" type="IDENT" id="C13">NFAT2</coref> were readily inducible in the Th1 clones, but hardly or not in <coref min="clones" id="C14">the Th2 clones</coref>.</sentence>
+<sentence id="S8">In contrast, both in <coref min="clones" id="C15">Th1 and Th2 clones</coref> NFAT-containing complexes were strongly inducible at the P1 site, consisting of <coref ref="C13" type="IDENT" id="C16">NFAT2</coref> and a P0-compatible NFAT activity, without apparent differences between <coref ref="C15" min="clones" type="IDENT" id="C17">Th1 and Th2 clones</coref>.</sentence>
+<sentence id="S9">Like in <coref ref="C14" min="clones" type="IDENT" id="C18">Th2 clones</coref>, suppressed NFAT-P0 complex formation was observed also at the polyclonal level in peripheral blood mononuclear cells (PBMC) of three of five severe atopic dermatitis patients with strongly elevated serum IgE levels, but not in control PBMC.</sentence>
+<sentence id="S10">These findings suggest that high-level IL-4 production in atopic Th2 cells is associated with selective reduction of suppressive NFAT1 activity at <coref ref="C2" min="element" type="IDENT" id="C19">the IL-4 P0 element</coref> and that some patients with <coref ref="C6" min="disease" type="IDENT" id="C20">this multifactorial disease</coref> may have a putative systemic disorder at this level.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

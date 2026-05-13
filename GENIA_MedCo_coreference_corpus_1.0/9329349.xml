@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9329349">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9329349</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Glucocorticoids</coref> and <coref min="function" id="C2">the immune function in <coref id="C3">the human immunodeficiency virus infection</coref></coref>: a study in hypercortisolemic and cortisol-resistant patients.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Immunological studies in human immunodeficiency virus (HIV)-positive patients suggest that the disease progression is accompanied by a defective production of type 1 cytokines (interleukin-2 (IL-2) and IL-12], an increased production of type 2 cytokines (IL-4, IL-6, and IL-10), and an increased production of <coref id="C4">IgE</coref>.</sentence>
+<sentence id="S3"><coref ref="C3" min="infection" type="IDENT" id="C5">HIV infection</coref> is also associated with activation of the hypothalamo-pituitary-adrenal axis function and increased plasma and urinary cortisol concentrations.</sentence>
+<sentence id="S4">As <coref id="C6">cortisol</coref> is involved in the physiological regulation of cytokines, a study was conducted to examine cytokine patterns in <coref min="groups" id="C7">two groups of hypercortisolemic patients</coref>, <coref ref="C7" type="APPOS" id="C8">one with normal sensitivity to <coref ref="C1" type="IDENT" id="C9">glucocorticoids</coref> and the other with glucocorticoid resistance</coref>.</sentence>
+<sentence id="S5"><coref min="patients" id="C10">Ten HIV-infected patients with normal receptor affinity to <coref ref="C9" type="IDENT" id="C11">glucocorticoids</coref> (AIDS-C)</coref>, <coref min="patients" id="C12">10 HIV-infected patients with low receptor affinity to <coref ref="C11" type="IDENT" id="C13">glucocorticoids</coref> (AIDS-GR)</coref>, and 20 healthy subjects were studied.</sentence>
+<sentence id="S6">Receptor characteristics of peripheral blood mononuclear cells were evaluated by [3H]dexamethasone binding.</sentence>
+<sentence id="S7">Serum cortisol and urinary free cortisol were measured by RIA.</sentence>
+<sentence id="S8">Serum ACTH and <coref ref="C4" type="IDENT" id="C14">IgE</coref> were measured by immunoradiometric assay, and IL-2, IL-4, and IL-10 cytokines and interferon-gamma were measured by enzyme-linked immunosorbent assay.</sentence>
+<sentence id="S9"><coref ref="C10" min="patients" type="IDENT" id="C15">AIDS-C patients</coref> showed low IL-2 and high IL-4, IL-10, and IgE concentratios; conversely, <coref ref="C12" min="patients" type="IDENT" id="C16">AIDS-GR patients</coref> showed high IL-2 and low IL-4 and IgE concentrations.</sentence>
+<sentence id="S10">Thus, in <coref ref="C5" min="infection" type="IDENT" id="C17">HIV infection</coref>, elevated cortisol levels suppress cell-mediated immunity and stimulate humoral immunity, whereas this response is not detected in cortisol-resistant patients.</sentence>
+<sentence id="S11">These findings indicate that <coref ref="C6" type="IDENT" id="C18">cortisol</coref> and <coref ref="C18" type="PRON" id="C19">its</coref> receptors are critically involved in the regulation of <coref ref="C2" min="function" type="IDENT" id="C20">immune function in <coref ref="C17" min="infection" type="IDENT" id="C21">HIV infection</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

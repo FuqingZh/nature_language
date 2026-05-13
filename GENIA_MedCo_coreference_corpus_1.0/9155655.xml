@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9155655">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9155655</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="status" id="C1">Cellular redox status</coref> influences both cytotoxic and NF-kappa B activation in <coref min="cells" id="C2">natural killer cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The role of <coref ref="C1" min="status" type="IDENT" id="C3">cellular redox status</coref> in both <coref min="activity" id="C4">cytotoxic activity</coref> and <coref min="activation" id="C5">NF-kappa B activation</coref> in <coref ref="C2" min="cells" type="IDENT" id="C6">natural killer (NK) cells</coref> was investigated.</sentence>
+<sentence id="S3">The results indicate that stimulation of <coref ref="C6" min="cells" type="IDENT" id="C7">NK cells</coref>, either freshly isolated from peripheral blood lymphocytes (PBL) or long-term cultured NK clones, with specific cell targets results in an increased binding activity of <coref id="C8">NF-kappa B</coref> and AP-1 transcription factors measured by gel retardation.</sentence>
+<sentence id="S4">Pretreatment of <coref ref="C7" min="cells" type="IDENT" id="C9">NK cells</coref> with <coref id="C10">the antioxidant pyrrolidine dithiocarbarmate (PDTC)</coref> leads to the inhibition of <coref ref="C5" min="activation" type="IDENT" id="C11">NF-kappa B activation</coref> but the AP-1 binding to DNA was superinduced.</sentence>
+<sentence id="S5">The inhibition of <coref ref="C8" type="IDENT" id="C12">NF-kappa B</coref> by <coref ref="C10" type="IDENT" id="C13">PDTC</coref> paralleled with an inhibition of spontaneous cytotoxicity mediated by <coref ref="C9" min="cells" type="IDENT" id="C14">NK cells</coref>.</sentence>
+<sentence id="S6">Moreover, <coref min="inhibitors" id="C15">the inhibitors of serine proteases</coref>, <coref ref="C15" type="APPOS" id="C16">N-alpha-tosyl-L-lysine chloromethyl ketone and N-alpha-tosyl-L-phenylalanine chloromethyl ketone</coref>, also blocked <coref ref="C4" min="activity" type="IDENT" id="C17">the cytolytic activity of <coref ref="C14" min="cells" type="IDENT" id="C18">NK cells</coref></coref> against the sensitive target K562.</sentence>
+<sentence id="S7">In contrast, NK activity was not affected by pretreatment of the effector cells with <coref id="C19">the proteasome inhibitor N-acetyl-leu-leu-norleucinal</coref> <coref ref="C19" type="RELAT" id="C20">which</coref> selectively inhibits <coref ref="C11" min="activation" type="IDENT" id="C21">NF-kappa B activation</coref>.</sentence>
+<sentence id="S8">Altogether, these results support <coref id="C22">the hypothesis</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> the activation of <coref ref="C18" min="cells" type="IDENT" id="C24">NK cells</coref> involved transcriptional and post-transcriptional events, and <coref ref="C22" type="RELAT" id="C25">that</coref> reactive intermediates may play an important role in the molecular processes related with the generation of a cytotoxic response by <coref ref="C24" min="cells" type="IDENT" id="C26">NK cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

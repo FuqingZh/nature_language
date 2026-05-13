@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1718025">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1718025</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">T-helper-cell determinants in <coref min="antigens" id="C1">protein <coref id="C2">antigens</coref></coref> are preferentially located in cysteine-rich antigen segments resistant to proteolytic cleavage by <coref id="C3"><coref id="C4">cathepsin B, L</coref>, and <coref id="C5">D</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We report on <coref min="algorithm" id="C6">a computer algorithm</coref> capable of predicting the location of T-helper-cell epitopes in <coref ref="C1" min="antigen" type="IDENT" id="C7">protein <coref ref="C2" type="IDENT" id="C8">antigen (Ag)</coref></coref> by analysing the Ag amino acid sequence.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C9">The algorithm</coref> was constructed with the aim of identifying segments in <coref ref="C8" type="IDENT" id="C10">Ag</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> are resistant to proteolytic degradation by <coref ref="C3" min="enzymes" type="IDENT" id="C12">the enzymes <coref ref="C4" type="IDENT" id="C13">cathepsin B, L</coref>, and D</coref>.</sentence>
+<sentence id="S4"><coref ref="C12" type="PRON" id="C14">These</coref> are <coref ref="C12" min="enzymes" type="IDENT" id="C15">prominent enzymes</coref> in the endocytic pathway through which <coref ref="C7" min="protein" type="IDENT" id="C16">soluble protein <coref ref="C10" type="IDENT" id="C17">Ag</coref></coref> enter APC, and resistant segments in <coref ref="C17" type="IDENT" id="C18">Ag</coref> may, therefore, be expected to contain more T-cell determinants than susceptible segments.</sentence>
+<sentence id="S5">From information available in the literature on the substrate specificity of <coref ref="C12" min="enzymes" type="IDENT" id="C19">the three enzymes</coref>, it is clear that <coref id="C20">a cysteine</coref> is not accepted in any of the S2, S1, <coref min="subsites" id="C21">S1', and S2' subsites</coref> of <coref ref="C13" type="IDENT" id="C22">cathepsin B and L</coref>, and not in <coref ref="C21" min="subsites" type="IDENT" id="C23">the S1 and S1' subsites</coref> of <coref ref="C5" type="IDENT" id="C24">cathepsin D</coref>.</sentence>
+<sentence id="S6">Moreover, we have noticed that cysteine-containing T-cell determinants in a number of <coref ref="C16" type="IDENT" id="C25">protein <coref ref="C18" type="IDENT" id="C26">Ag</coref></coref> are particularly rich in <coref min="amino acids" id="C27">the <coref id="C28">amino acids</coref> alanine, glycine, lysine, leucine, serine, threonine, and valine</coref>.</sentence>
+<sentence id="S7">By searching <coref ref="C25" type="IDENT" id="C29">protein <coref ref="C26" type="IDENT" id="C30">Ag</coref></coref> for clusters of <coref ref="C28" type="IDENT" id="C31">amino acids</coref> containing <coref ref="C20" type="IDENT" id="C32">cysteine</coref> and <coref ref="C27" min="two" type="OTHER" id="C33">two of the other <coref ref="C31" type="IDENT" id="C34">amino acids</coref></coref> we were able to predict 17 out of 23 empirically known T-cell determinants in <coref ref="C30" type="IDENT" id="C35">the Ag</coref> with a relatively low number of <coref min="predictions" id="C36">false (positive) predictions</coref>.</sentence>
+<sentence id="S8">Furthermore, we present a new principle for searching <coref ref="C35" type="IDENT" id="C37">Ag</coref> for <coref min="segments" id="C38">potential amphipatic alpha-helical protein segments</coref>.</sentence>
+<sentence id="S9"><coref ref="C38" min="segments" type="IDENT" id="C39">Such segments</coref> accord well with empirically known T-cell determinants and <coref ref="C9" type="IDENT" id="C40">our algorithm</coref> produces a lower number of <coref ref="C36" min="predictions" type="IDENT" id="C41">false positive predictions</coref> than the principle based on discrete Fourier transformations previously described.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

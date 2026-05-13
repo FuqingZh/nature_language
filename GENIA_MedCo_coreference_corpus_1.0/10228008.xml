@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10228008">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10228008</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The evolutionarily conserved sequence upstream of the human Ig heavy chain S gamma 3 region is an inducible promoter: synergistic activation by <coref id="C1"><coref min="ligand" id="C2">CD40 ligand</coref> and <coref id="C3">IL-4</coref></coref> via cooperative NF-kappa B and STAT-6 binding sites.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="transcription" id="C4">Germline C gamma gene transcription</coref> is <coref min="event" id="C5">a crucial event in the process</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> leads to switch DNA recombination to IgG, but <coref ref="C4" type="PRON" id="C7">its</coref> regulation in the human is poorly understood.</sentence>
+<sentence id="S3">We took advantage of <coref min="model" id="C8">our monoclonal model of germinal center B cell differentiation</coref>, <coref ref="C8" min="cells" type="APPOS" id="C9">IgM+ IgD+ CL-01 cells</coref>, to define the role of <coref min="ecs" id="C10">the I gamma 3 evolutionarily conserved sequence (ECS)</coref> in the germline transcriptional activation of <coref min="gene" id="C11">the human C gamma 3 gene</coref>.</sentence>
+<sentence id="S4"><coref ref="C10" min="ecs" type="IDENT" id="C12">The I gamma 3 ECS</coref> lies upstream of the major I gamma 3 transcription initiation site and displays more than 90% identity with the corresponding human I gamma 1, I gamma 2, and I gamma 4 regions.</sentence>
+<sentence id="S5">Reporter luciferase gene vectors containing <coref min="ecs" id="C13">the human gamma 3 ECS</coref> were used to transfect <coref min="cells" id="C14">CL-01 cells</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> have been shown to undergo Smu--&gt;S gamma 3 DNA recombination, upon engagement of CD40 by <coref ref="C2" min="ligand" type="IDENT" id="C16">CD40 ligand (CD40L)</coref> and <coref min="exposure" id="C17">exposure to <coref ref="C3" type="IDENT" id="C18">IL-4</coref></coref>.</sentence>
+<sentence id="S6">In these transfected CL-01 cells, CD40:CD40L engagement and <coref ref="C17" min="exposure" type="IDENT" id="C19">exposure to <coref ref="C18" type="IDENT" id="C20">IL-4</coref></coref> synergistically induced gamma 3 ECS-dependent luciferase reporter gene activation.</sentence>
+<sentence id="S7">Targeted mutational analysis demonstrated that a tandem NF-kappa B/Rel binding motif is critical for the gamma 3 ECS responsiveness to <coref ref="C1" type="IDENT" id="C21">both CD40L and IL-4</coref>, while a STAT-6-binding site is additionally required for IL-4 inducibility.</sentence>
+<sentence id="S8">Electrophoretic mobility shift assays showed that p50/p65/c-Rel and STAT-6 are effectively induced by <coref ref="C21" type="IDENT" id="C22"><coref ref="C16" type="IDENT" id="C23">CD40L</coref> and <coref ref="C20" type="IDENT" id="C24">IL-4</coref></coref>, respectively, and bind to specific DNA motifs within the ECS.</sentence>
+<sentence id="S9">These partially overlapping <coref min="elements" id="C25">CD40L and IL-4 responsive elements</coref> are functionally cooperative as the disruption of one of <coref ref="C25" type="PRON" id="C26">them</coref> prevents synergistic promoter activation.</sentence>
+<sentence id="S10">Thus, <coref ref="C13" min="ecs" type="IDENT" id="C27">the gamma 3 ECS</coref> is an inducible promoter containing <coref min="elements" id="C28">cis elements</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> critically mediate CD40L and IL-4-triggered transcriptional activation of <coref ref="C11" min="gene" type="IDENT" id="C30">the human C gamma 3 gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

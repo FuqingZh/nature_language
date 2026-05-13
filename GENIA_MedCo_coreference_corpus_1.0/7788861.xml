@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7788861">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7788861</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">Ah receptor (TCDD receptor)</coref> during <coref min="differentiation" id="C2">human monocytic differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously found a high expression of <coref id="C3">human Ah receptor (TCDD receptor) mRNA</coref> in peripheral blood cells of individuals.</sentence>
+<sentence id="S3">In this paper, the expression of <coref min="gene" id="C4">this gene</coref> in blood cells was first investigated in fractions of nucleated cells, revealing predominant expression of <coref ref="C4" min="gene" type="IDENT" id="C5">the Ah receptor gene</coref> in the monocyte fraction.</sentence>
+<sentence id="S4">Then <coref min="levels" id="C6"><coref min="levels" id="C7">the expression levels</coref> of <coref ref="C3" type="IDENT" id="C8">AhR mRNA</coref></coref> in various hematopoietic cell lines were examined together with <coref ref="C7" type="PRON" id="C9">those</coref> of Arnt and P450IA1.</sentence>
+<sentence id="S5"><coref ref="C1" type="IDENT" id="C10">AhR</coref> was expressed at high levels in monocytoid U937, THP1, and HEL/S cells, and at moderate levels in promyelocytic HL60 cells and erythroblastic HEL cells.</sentence>
+<sentence id="S6">However, <coref ref="C10" type="PRON" id="C11">it</coref> was not detected in lymphoid cells MOLT4 (T cell) and BALL1 (B cell), nor in K562 erythroblasts.</sentence>
+<sentence id="S7">Furthermore, a specific induction of <coref ref="C10" type="IDENT" id="C12">AhR</coref> during <coref ref="C2" min="differentiation" type="IDENT" id="C13">monocytic differentiation</coref> was investigated in HL60 and HEL cells.</sentence>
+<sentence id="S8">HL60 cells were induced to differentiate toward <coref id="C14">monocytes-macrophages</coref> by incubation with phorbol ester, showing a 5- to 2-fold increase of <coref ref="C8" type="IDENT" id="C15">AhR mRNA</coref>.</sentence>
+<sentence id="S9">The incubation with transforming growth factor beta 1 and 1 alpha,25-dihydroxyvitamin D3 resulted in a 5- to 7-fold increase of <coref ref="C15" type="IDENT" id="C16">AhR mRNA</coref>.</sentence>
+<sentence id="S10"><coref min="cells" id="C17">The HEL cells</coref> also exhibited a similar elevation of <coref ref="C6" min="level" type="IDENT" id="C18">AhR mRNA level</coref>, when <coref ref="C17" type="PRON" id="C19">they</coref> had differentiated toward <coref ref="C14" min="cells" type="IDENT" id="C20">monocyte-macrophage cells</coref> by these combined inducers, but little change in <coref ref="C18" min="level" type="IDENT" id="C21">the mRNA level</coref> was observed when <coref ref="C17" type="IDENT" id="C22">the cells</coref> were induced to differentiate into other cell types.</sentence>
+<sentence id="S11">Treatment of the differentiated HL60 cells with <coref id="C23">3-methylcholanthrene</coref>, <coref ref="C23" min="ligand" type="APPOS" id="C24">a ligand of <coref ref="C12" type="IDENT" id="C25">AhR</coref></coref>, induced the expression of the P450IA1 gene.</sentence>
+<sentence id="S12">These results indicated that expression of <coref ref="C16" type="IDENT" id="C26">AhR mRNA</coref> was significantly induced during <coref ref="C13" min="differentiation" type="IDENT" id="C27">monocytic differentiation</coref> and that the differentiated cells were responsive to xenobiotics.</sentence>
+<sentence id="S13">Our results suggest that <coref ref="C25" type="IDENT" id="C28">AhR</coref> may play an important role in the function of monocytes and also in the eventual activation of environmental carcinogens.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

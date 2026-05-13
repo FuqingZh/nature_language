@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10425206">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10425206</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C8">PPARgamma activation</coref> induces the expression of the adipocyte fatty acid binding protein gene in human monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gamma" id="C1">The peroxisome-proliferator activated receptor gamma (PPARgamma)</coref>, <coref ref="C1" min="member" type="APPOS" id="C2">a member of the nuclear receptor superfamily of ligand activated transcription factors</coref>, plays a key role in the anti-diabetic actions of the thiazolidinediones (TZDs).</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C3">PPARgamma</coref> induces the expression of many genes involved in lipid anabolism, including the adipocyte fatty acid binding protein (aP2), and is a key regulator of adipocyte differentiation.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C5">PPARgamma</coref> is also expressed in hematopoietic cells and is up-regulated in activated monocytes/macrophages.</sentence>
+<sentence id="S5"><coref ref="C8" min="activation" type="IDENT" id="C7">Activation of <coref ref="C5" type="IDENT" id="C6">PPARgamma</coref></coref> may play a role in the induction of differentiation of macrophages to foam <coref id="C9">cells</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> are associated with atherosclerotic lesions.</sentence>
+<sentence id="S6">We report that both natural and synthetic PPARgamma agonists induce time- and dose-dependent increases in aP2 mRNA in both primary human monocytes and <coref min="cell line" id="C11">the monocytic cell line</coref>, <coref ref="C11" type="APPOS" id="C12">THP-1</coref>.</sentence>
+<sentence id="S7">These data suggest that <coref ref="C7" min="activation" type="IDENT" id="C13">PPARgamma activation</coref> may play a role in monocyte differentiation and function analogous to <coref ref="C13" type="PRON" id="C14">its</coref> well-characterized role in adipocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

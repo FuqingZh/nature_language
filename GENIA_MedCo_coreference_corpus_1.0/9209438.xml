@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9209438">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9209438</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Of <coref min="proteins" id="C1">the GATA-binding proteins</coref>, only <coref id="C2">GATA-4</coref> selectively regulates <coref min="promoter" id="C3"><coref min="promoter" id="C4">the human IL-5 gene promoter</coref> in IL-5 producing cells <coref ref="C4" type="RELAT" id="C5">which</coref> express <coref ref="C1" min="proteins" type="IDENT" id="C6">multiple GATA-binding proteins</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C7">Interleukin-5 (IL-5)</coref> is produced by T lymphocytes and known to support B cell growth and eosinophilic differentiation of the progenitor cells.</sentence>
+<sentence id="S3">Using <coref min="cells" id="C8"><coref min="cells" id="C9">ATL-16T cells</coref> <coref ref="C9" type="APPOS" id="C10">which</coref> express IL-5 mRNA</coref>, we have identified <coref min="region" id="C11">a region, within <coref ref="C3" min="promoter" type="IDENT" id="C12">the human IL-5 gene promoter</coref></coref>, <coref ref="C11" type="RELAT" id="C13">that</coref> regulates IL-5 gene transcription.</sentence>
+<sentence id="S4">This cis-acting sequence contains <coref min="motif" id="C14">the core binding motif</coref>, <coref ref="C14" type="APPOS" id="C15">(A/T)GATA(A/G)</coref>, for <coref ref="C6" min="proteins" type="IDENT" id="C16">GATA-binding family proteins</coref> and thus suggests the involvement of <coref ref="C16" min="members" type="IDENT" id="C17">these family members</coref>.</sentence>
+<sentence id="S5">In this report, we describe the cloning of <coref min="gata-4" id="C18">human GATA-4 (hGATA-4)</coref> and show that <coref ref="C18" type="IDENT" id="C19">hGATA-4</coref> selectively interacts with <coref min="site" id="C20">the -70 GATA site</coref> within <coref min="region" id="C21">the IL-5 proximal promoter region</coref>.</sentence>
+<sentence id="S6">By promoter deletion and mutation analyses, we established <coref ref="C21" min="region" type="IDENT" id="C22">this region</coref> as a positive regulatory element.</sentence>
+<sentence id="S7">Cotransfection experiments revealed that both hGATA-4 and PMA/A23187 stimulation are necessary for the IL-5 promoter activation.</sentence>
+<sentence id="S8">The requirement of <coref min="element" id="C23">another regulatory element called CLE0</coref>, <coref ref="C23" type="RELAT" id="C24">which</coref> lies downstream of <coref ref="C20" min="site" type="IDENT" id="C25">the -70 GATA site</coref>, was also demonstrated.</sentence>
+<sentence id="S9"><coref ref="C8" min="cells" type="IDENT" id="C26">ATL-16T cells</coref> express mRNA of <coref id="C27"><coref id="C28">three GATA-binding proteins</coref>, <coref ref="C28" type="APPOS" id="C29">hGATA-2, hGATA-3 and hGATA-4</coref></coref>, and <coref ref="C28" min="each" type="IDENT" id="C30">each of them</coref> has a potential to bind to the consensus (A/T)GATA(G/ A) motif.</sentence>
+<sentence id="S10">However, using ATL-16T nuclear extract, we demonstrated that <coref ref="C2" type="IDENT" id="C31">GATA-4</coref> is <coref ref="C31" min="protein" type="IDENT" id="C32">the only GATA-binding protein</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> forms specific DNA-protein complex with <coref ref="C25" min="site" type="IDENT" id="C34">the -70 GATA site</coref>.</sentence>
+<sentence id="S11">The electrophoretic mobility shift assay with extracts of COS cells expressing <coref ref="C17" min="proteins" type="IDENT" id="C35">GATA-binding proteins</coref> showed that <coref ref="C31" type="IDENT" id="C36">GATA-4</coref> has the highest binding affinity to <coref ref="C34" min="site" type="IDENT" id="C37">the -70 GATA site</coref> among <coref ref="C27" min="proteins" type="IDENT" id="C38">the three GATA-binding proteins</coref>.</sentence>
+<sentence id="S12">When the transactivation ability was compared among <coref ref="C38" type="IDENT" id="C39">the three</coref>, <coref ref="C36" type="IDENT" id="C40">GATA-4</coref> showed the highest activity.</sentence>
+<sentence id="S13">These results demonstrate the selective role of <coref ref="C40" type="IDENT" id="C41">GATA-4</coref> in the transcriptional regulation of <coref ref="C7" min="gene" type="IDENT" id="C42">the IL-5 gene</coref> in a circumstance where multiple members of <coref ref="C35" min="proteins" type="IDENT" id="C43">the GATA-binding proteins</coref> are expressed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

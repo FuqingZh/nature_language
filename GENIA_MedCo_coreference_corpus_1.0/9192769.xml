@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9192769">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9192769</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular cloning and characterization of <coref id="C1">a cDNA</coref>, <coref ref="C1" type="APPOS" id="C2">CHEMR1</coref>, encoding a chemokine receptor with a homology to <coref min="receptor" id="C3">the human C-C chemokine receptor</coref>, <coref ref="C3" type="APPOS" id="C4">CCR-4</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">Chemokines</coref> refer to <coref ref="C5" min="cytokines" type="IDENT" id="C6"><coref ref="C5" min="family" type="IDENT" id="C7">a rapidly expanding family of small cytokines</coref> <coref ref="C7" type="RELAT" id="C8">whose</coref> primary function is recruitment of leukocytes to inflammatory sites</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" type="PRON" id="C9">These</coref> are known to bind to seven-transmembrane-domain containing receptors.</sentence>
+<sentence id="S4"><coref ref="C2" min="clone" type="IDENT" id="C10">A cDNA clone</coref>, <coref ref="C10" type="APPOS" id="C11">CHEMR1</coref>, resembling the typical G protein-coupled receptor, was isolated from a mouse cytotoxic T-lymphocyte (CTL) library.</sentence>
+<sentence id="S5">Northern blot analysis in mouse cell lines suggests that <coref ref="C10" type="PRON" id="C12">its</coref> expression is found in a variety of cells, including T cells, B cells, and macrophages.</sentence>
+<sentence id="S6">The CHEMR1 gene Scya3r2 is <coref min="gene" id="C13">a single-copy gene</coref> <coref ref="C13" type="RELAT" id="C14">whose</coref> open reading frame may be in a single exon and maps to <coref min="region" id="C15">the distal region of mouse Chr 9</coref> <coref ref="C15" type="RELAT" id="C16">where</coref> the mouse macrophage inflammatory protein-1alpha (MIP-1alpha) receptor gene Scya3r and two related C-C chemokine receptor-like genes reside.</sentence>
+<sentence id="S7">Amino acid sequence comparison shows that <coref ref="C10" type="IDENT" id="C17">CHEMR1</coref> is 84% identical to <coref ref="C3" min="ccr-4" type="IDENT" id="C18">human CCR-4</coref>, indicating that <coref ref="C17" type="IDENT" id="C19">CHEMR1</coref> is likely to be a mouse CCR-4.</sentence>
+<sentence id="S8">Binding assays using 125I-labeled C-C chemokines in mammalian cells indicated that <coref ref="C19" type="IDENT" id="C20">CHEMR1</coref> did not bind <coref id="C21">MIP-1alpha</coref>, <coref id="C22">RANTES</coref>, or MIP-1beta, whereas CCR-1 binds <coref ref="C21" type="IDENT" id="C23">MIP-1alpha</coref> and <coref ref="C22" type="IDENT" id="C24">RANTES</coref>.</sentence>
+<sentence id="S9">Our result is different from the reported properties of <coref ref="C18" min="ccr-4" type="IDENT" id="C25">human CCR-4</coref>.</sentence>
+<sentence id="S10">This suggests that <coref ref="C20" type="IDENT" id="C26">CHEMR1</coref> may be a receptor for unidentified C-C chemokine or a low-affinity receptor for MIP-1alpha.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1964061">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1964061</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Sex and age distribution of <coref id="C1">1,25(OH)2D3 receptors in <coref min="cells" id="C2">peripheral blood mononuclear cells from <coref min="subjects" id="C3">normal human subjects</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="receptors" type="IDENT" id="C4">Specific receptors for 1,25 Dihydroxyvitamin D3</coref> have been described in <coref ref="C2" min="cells" type="IDENT" id="C5">human peripheral blood mononuclear cells (PBMC)</coref>.</sentence>
+<sentence id="S3">We have tried to find out whether <coref ref="C4" min="receptors" type="IDENT" id="C6">these receptors</coref> could show any difference in sex or age distribution.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C7">Twenty two healthy men aged 21-66 yr (mean +/- SD 41.0 +/- 13.6) and nineteen healthy women aged 22-60 yr (38.9 +/- 13.9)</coref> have been studied.</sentence>
+<sentence id="S5"><coref id="C8">The mean dissociation constant (Kd)</coref> was similar in <coref ref="C7" type="IDENT" id="C9">both sexes</coref> (1.35 +/- 0.70 x 10(-10) M in males, 1.13 +/- 0.66 x 10(-10) M in females), but <coref id="C10">the concentration of binding sites (Nmax)</coref> was significantly lower in females (2.32 +/- 0.92 fmol/10(7) PBMC vs 4.43 +/- 1.38 fmol/10(7) PBMC in males; p = 0.0001).</sentence>
+<sentence id="S6">Neither <coref ref="C8" type="IDENT" id="C11">Kd</coref> nor <coref ref="C10" type="IDENT" id="C12">Nmax</coref> were significantly correlated with age.</sentence>
+<sentence id="S7">No difference was found between pre and postmenopausal women.</sentence>
+<sentence id="S8">Further studies are needed to elucidate if this sex difference in <coref ref="C6" min="rceptors" type="IDENT" id="C13">PBMC receptors for 1.25 Dihydroxyvitamin D3</coref> is of any pathophysiological relevance.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

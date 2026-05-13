@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8805630">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8805630</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Multifactor cis-dominant negative regulation of IL-2 gene expression in anergized T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The molecular mechanism underlying IL-2 transcriptional blockade in anergic T cell clones is not fully understood.</sentence>
+<sentence id="S3">To examine whether an active negative regulatory process occurs, we created <coref min="construct" id="C1">a reporter construct containing as an enhancer four copies of the NF-AT site and one copy of the octamer site (4X NF-AT-Oct)</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C2">This construct</coref> was only slightly reduced (1.3-fold) in <coref ref="C2" type="PRON" id="C3">its</coref> expression when stimulated under anergic conditions, while a whole mouse IL-2 enhancer construct showed a reduction of 4.3-fold.</sentence>
+<sentence id="S5">Addition of the -176 to -96 sequence to the 4X NF-AT-Oct construct did not impart the ability to be affected by anergy, but addition of <coref min="sequence" id="C4">the -236 to -96 sequence</coref> did, demonstrating that <coref id="C6">anergy</coref> is an active inhibitory process and that more than the presence of the -150 AP-1 binding site (-152 to -147) is required to mediate the effect.</sentence>
+<sentence id="S6">Mutational studies of <coref ref="C4" min="sequence" type="IDENT" id="C5">the -236 to -96 sequence</coref> indicated that the presence of both the -130 AP-1-like site (-187 to -181) and the -150 proximal AP-1 site were necessary to observe <coref ref="C6" type="IDENT" id="C7">anergy</coref>.</sentence>
+<sentence id="S7">Because <coref min="site" id="C8">the -180 site</coref> is not required for trans-activation, it was possible to confirm by mutation in the normal mouse IL-2 enhancer that <coref ref="C8" type="IDENT" id="C9">this site</coref> is absolutely essential for anergy induction.</sentence>
+<sentence id="S8">The simplest model to explain these results is that <coref ref="C7" type="IDENT" id="C10">anergy</coref> is mediated by <coref min="complex" id="C11">a complex of multiple transcription factors</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> exert a cis-acting dominant negative regulatory effect on the trans-activation of the IL-2 gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10430025">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10430025</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Monoallelic expression of <coref id="C1">Pax5</coref>: a paradigm for <coref min="haploinsufficiency" id="C28">the haploinsufficiency of <coref min="genes" id="C26">mammalian Pax genes</coref></coref>?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It is generally assumed that most mammalian genes are transcribed from <coref id="C4">both alleles</coref>.</sentence>
+<sentence id="S3">Hence, the diploid state of the genome offers <coref id="C2">the advantage</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> a loss-of-function mutation in <coref ref="C4" min="allele" type="PART-WHOLE" id="C5">one allele</coref> can be compensated for by <coref ref="C4" min="allele" type="PART-WHOLE" id="C6">the remaining wild-type allele of the same gene</coref>.</sentence>
+<sentence id="S4">Indeed, the vast majority of human disease syndromes and engineered mutations in the mouse genome are recessive, indicating that recessiveness is the 'default' state.</sentence>
+<sentence id="S5">However, <coref min="minority" id="C7">a minority of genes</coref> are semi-dominant, as heterozygous loss-of-function mutation in <coref ref="C7" type="IDENT" id="C8">these genes</coref> leads to phenotypic abnormalities.</sentence>
+<sentence id="S6"><coref id="C10">This condition</coref>, known as <coref ref="C10" type="IDENT" id="C11">haploinsufficiency</coref>, has been described for five of <coref min="genes" id="C12">the nine mammalian Pax genes</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> are associated with mouse developmental mutants and human disease syndromes.</sentence>
+<sentence id="S7">Recently we have reported that <coref ref="C1" min="gene" type="IDENT" id="C14">the Pax5 gene</coref> is subject to <coref min="regulation" id="C20">allele-specific regulation</coref> during B cell development.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C15">Pax5</coref> is predominantly transcribed from only one of <coref ref="C15" type="PRON" id="C17">its</coref> two alleles in early B-lymphoid progenitors and mature B cells, while it transiently switches to a biallelic mode of transcription in pre-B and immature B cells.</sentence>
+<sentence id="S9">As a consequence, B-lymphoid tissues are mosaic with regard to the transcribed allele, and heterozygous mutation of <coref ref="C15" type="IDENT" id="C18">Pax5</coref> therefore results in deletion of B lymphocytes expressing only the mutant allele.</sentence>
+<sentence id="S10"><coref ref="C20" min="regulation" type="OTHER" id="C21">The allele-specific regulation of <coref ref="C18" type="IDENT" id="C19">Pax5</coref></coref> raises <coref min="possibility" id="C22">the intriguing possibility</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> monoallelic expression may also be the mechanism causing <coref ref="C11" type="IDENT" id="C24">the haploinsufficiency</coref> of other Pax genes.</sentence>
+<sentence id="S11">In this review, we discuss different models accounting for <coref ref="C28" min="haploinsufficiency" type="IDENT" id="C29">the haploinsufficiency of <coref ref="C26" min="genes" type="IDENT" id="C27">mammalian Pax genes</coref></coref>, provide further evidence in support of <coref ref="C21" min="regulation" type="IDENT" id="C31">the allele-specific regulation of <coref ref="C19" type="IDENT" id="C30">Pax5</coref></coref> and discuss the implication of these findings in the context of the recent literature describing the stochastic and monoallelic activation of other hematopoietic genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

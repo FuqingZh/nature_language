@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8814238">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8814238</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Abnormality of Oct-1 DNA binding in T cells from Sjogren's syndrome patients.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Primary Sjogren's syndrome (SS) is an autoimmune rheumatic disease characterized by T cell hypoactivity.</sentence>
+<sentence id="S3">To understand the diminished T cell response to activation signals, we measured nucleoprotein DNA-binding activities regulating gene expression during T cell activation using the electrophoretic mobility shift assay.</sentence>
+<sentence id="S4"><coref min="lymphocytes" id="C1">Peripheral blood lymphocytes from 9/19 SS patients</coref> were found to be defective in <coref ref="C1" type="PRON" id="C2">their</coref> ability to bind an october sequence (Oct-1).</sentence>
+<sentence id="S5">This Oct-1-binding phenotype remained stable in culture for up to 3 days prior to activation.</sentence>
+<sentence id="S6">This abnormality was not seen in resting T cells nor T cells from patients with systemic lupus erythematosus, <coref id="C3">rheumatoid arthritis (RA)</coref>, or SS accompanied by <coref ref="C3" type="IDENT" id="C4">RA</coref>.</sentence>
+<sentence id="S7">The SS Oct-1 DNA-binding abnormality correlated significantly with an inability of cells to exit the Gzero/G1 cell cycle phase when stimulated in vitro.</sentence>
+<sentence id="S8">Importantly, nucleoprotein extracts showing decreased DNA-binding activity had normal amounts of Oct-1 proteins as determined by immunoprecipitation, implying a functional defect in the Oct-1 protein.</sentence>
+<sentence id="S9">Moreover, defective DNA binding was corrected by treatment with acid phosphatase.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

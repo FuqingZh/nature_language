@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9306134">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9306134</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Abnormal apoptosis and <coref min="progression" id="C1">cell cycle progression in humans</coref> exposed to <coref id="C2">methyl tertiary-butyl ether</coref> and benzene contaminating water.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">1. In <coref min="study" id="C3">this study</coref> we hypothesized that in <coref min="individuals" id="C4">individuals with certain genetic makeup</coref>, <coref ref="C2" type="IDENT" id="C5">MTBE</coref>, <coref id="C6">benzene</coref> or <coref ref="C4" type="PRON" id="C7">their</coref> metabolites act as adducts and may induce <coref min="death" id="C8">programmed cell death</coref>.</sentence>
+<sentence id="S3">2. <coref ref="C3" min="study" type="IDENT" id="C9">Our study</coref> involved a group of <coref min="subjects" id="C10"><coref min="subjects" id="C11">60 male and female subjects</coref> <coref ref="C11" type="RELAT" id="C12">who</coref> were exposed to <coref ref="C5" type="IDENT" id="C13">MTBE</coref> and benzene-contaminated water concentrations up to 76 PPB for <coref ref="C13" type="IDENT" id="C14">MTBE</coref> and 14 PPB for <coref ref="C6" type="IDENT" id="C15">benzene</coref>, for a period of 5 to 8 years</coref>.</sentence>
+<sentence id="S4">For comparison, we recruited <coref min="group" id="C16">a control group consisting of 32 healthy males and females with similar age distribution and without a history of exposure to <coref ref="C14" type="IDENT" id="C17">MTBE</coref> or <coref ref="C15" type="IDENT" id="C18">benzene</coref></coref>.</sentence>
+<sentence id="S5">3. Peripheral blood lymphocytes (PBL) of both groups were tested for the percentage of apoptotic cells and <coref ref="C1" min="progression" type="IDENT" id="C19">cell cycle progression</coref> using flow cytometry.</sentence>
+<sentence id="S6">4. When apoptotic lymphocytes from <coref ref="C10" min="individuals" type="IDENT" id="C20">exposed individuals</coref> were compared to apoptotic lymphocytes from <coref ref="C16" min="group" type="IDENT" id="C21">the control group</coref>, statistically-significant differences between each mean group were detected (26.4 +/- 1.8 and 12.1 +/- 1.3, respectively), indicating an increased rate of apoptosis in 80.5% of <coref ref="C20" min="individuals" type="IDENT" id="C22">exposed individuals</coref> (P &lt; 0.0001, Mann-Whitney U-Test).</sentence>
+<sentence id="S7"><coref ref="C17" type="IDENT" id="C23">MTBE</coref> and benzene-induced apoptosis is attributed to a discrete block within <coref ref="C19" min="progression" type="IDENT" id="C24">the cell cycle progression</coref>.</sentence>
+<sentence id="S8">Because cell cycle analysis showed that in PBL from <coref ref="C22" min="individuals" type="IDENT" id="C25">chemically-exposed individuals</coref>, between 20-50% of cells were accumulated at the S-G2/M boundaries.</sentence>
+<sentence id="S9">5. <coref min="one" id="C26">One of the signaling molecules</coref> <coref ref="C26" type="RELAT" id="C27">which</coref> mediates <coref ref="C8" min="death" type="IDENT" id="C28">programmed cell death</coref> is <coref id="C29">nuclear factor Kappa-B (NF-kappa B)</coref>.</sentence>
+<sentence id="S10"><coref ref="C29" type="IDENT" id="C30">NF-kappa B</coref> was examined as one of the many molecular mechanisms for mediating cell death by <coref ref="C23" type="IDENT" id="C31">MTBE</coref> and <coref ref="C18" type="IDENT" id="C32">benzene</coref>.</sentence>
+<sentence id="S11">Indeed, addition of <coref min="inhibitors" id="C33">inhibitors of NF-kappa B activation pyrrolidine dithiocarbamate (PDTC)</coref>, to the lymphocytes of <coref ref="C25" min="group" type="IDENT" id="C34">the chemically-exposed group</coref> was capable of inhibiting <coref ref="C28" min="death" type="IDENT" id="C35">programmed cell death</coref> by 40%.</sentence>
+<sentence id="S12">This reversal of apoptosis almost to the control level by <coref ref="C33" min="inhibitor" type="IDENT" id="C36">inhibitor of NF-kappa B activation</coref> may indicate involvement of this signaling molecule in MTBE and benzene induction of <coref ref="C35" min="death" type="IDENT" id="C37">programmed cell death</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

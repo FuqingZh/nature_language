@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10210321">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10210321</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Unexpected and coordinated expression of <coref id="C1">Spi-1, Fli-1, and <coref min="genes" id="C2">megakaryocytic genes</coref></coref> in four Epo-dependent cell lines established from <coref min="mice" id="C3">transgenic mice displaying erythroid-specific expression of a thermosensitive SV40 T antigen</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Most erythroleukemic cell lines established in vitro coexpress <coref min="markers" id="C4">erythrocytic and megakaryocytic markers</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> often are associated with expression of Spi-1 and/or Fli-1 transcription factors known as transactivators of megakaryocyte-specific promoters.</sentence>
+<sentence id="S3">In the present study, we examined the possibility of establishing new cell lines keeping strictly erythroid-specific properties in vitro through the targeted and conditional immortalization of erythrocytic progenitors.</sentence>
+<sentence id="S4">For that purpose, we established several lines of <coref ref="C3" min="mice" type="IDENT" id="C6">transgenic mice displaying erythroid-specific expression of a thermosensitive SV40 T antigen</coref>.</sentence>
+<sentence id="S5">As expected, <coref ref="C6" min="mice" type="IDENT" id="C7">these transgenic mice</coref> developed splenomegaly due to the massive amplification of Ter 119 positive erythroid nucleated cells expressing T antigen.</sentence>
+<sentence id="S6">Despite this drastic effect in vivo, the in vitro immortalization of erythropoietin-dependent erythroid progenitors unexpectedly occurred at low frequency, and all four cell lines established expressed both erythrocytic (globins) and megakaryocytic markers (glycoprotein IIb, platelet factor 4) as well as Spi-1 and Fli-1 transcripts at permissive temperature.</sentence>
+<sentence id="S7">Switching the cells to the nonpermissive temperature led to a marked increase in globin gene expression and concomitant decrease in expression of <coref ref="C1" type="IDENT" id="C8">Spi-1, Fli-1, and <coref ref="C2" min="genes" type="IDENT" id="C9">megakaryocytic genes</coref></coref> in an erythropoietin-dependent manner.</sentence>
+<sentence id="S8">Interestingly, enhanced expression of Spi-1 and Fli-1 genes already was detected in the Ter 119 positive cell population of transgenic mice spleen in vivo.</sentence>
+<sentence id="S9">However, like normal Ter 119 erythroid cells, these Ter 119 positive cells from transgenic mice still expressed high levels of beta-globin and very low or undetectable glycoprotein IIb and platelet factor 4 megakaryocytic transcripts.</sentence>
+<sentence id="S10">Taken together, these data indicate that the unexpected expression of <coref ref="C9" min="genes" type="IDENT" id="C10">megakaryocytic genes</coref> is <coref min="property" id="C11">a specific property of immortalized cells</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> cannot be explained only by enhanced expression of Spi-1 and/or Fli-1 genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

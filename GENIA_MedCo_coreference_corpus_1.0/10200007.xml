@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10200007">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10200007</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo modulation of <coref min="mrna" id="C1">glucocorticoid receptor mRNA</coref> by inhaled fluticasone propionate in bronchial mucosa and blood lymphocytes in <coref min="subjects" id="C2">subjects with mild asthma</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: In vivo regulation of <coref min="receptor" id="C3">the glucocorticoid receptor (GR)</coref> by glucocorticoids provides a means of modulating sensitivity of targeted cells.</sentence>
+<sentence id="S3">OBJECTIVE: We sought to determine the in vivo modulation of <coref min="expression" id="C4">GR mRNA expression</coref> by <coref id="C5">fluticasone propionate (FP)</coref> in <coref ref="C2" min="subjects" type="IDENT" id="C6">subjects with mild asthma</coref>.</sentence>
+<sentence id="S4">METHODS: <coref min="subjects" id="C7">Ten atopic asthmatic subjects</coref> were treated with FP 250 microg twice daily for 4 weeks.</sentence>
+<sentence id="S5">Before and after treatment, <coref ref="C7" type="IDENT" id="C8">the patients</coref> underwent fiberoptic bronchoscopy with endobronchial biopsy and sampling of venous blood for measurements of <coref min="levels" id="C9">GR mRNA levels</coref>.</sentence>
+<sentence id="S6">A solution hybridization assay was used for quantitative analysis of <coref ref="C1" min="mrna" type="IDENT" id="C10">GR mRNA</coref>.</sentence>
+<sentence id="S7">In addition, a 24-hour urinary cortisol excretion and an adrenocorticotropic hormone test before and after <coref min="treatment" id="C11">treatment with <coref ref="C5" type="IDENT" id="C12">FP</coref></coref> were performed.</sentence>
+<sentence id="S8">RESULTS: A high interindividual variation in <coref ref="C4" min="expression" type="IDENT" id="C13">GR mRNA expression</coref> was seen.</sentence>
+<sentence id="S9">However, we detected a significant reduction of <coref ref="C9" min="levels" type="IDENT" id="C14">the GR mRNA levels</coref> in the endobronchial biopsy specimens after <coref ref="C11" min="treatment" type="IDENT" id="C15">FP treatment</coref> (36.6 +/- 23.1 and 25.0 +/- 10.9 amol GR mRNA/microg RNA, respectively; P &lt;.01).</sentence>
+<sentence id="S10">In the peripheral blood lymphocytes an even more striking downregulation of <coref ref="C3" type="IDENT" id="C16">the GR</coref> by <coref ref="C16" type="PRON" id="C17">its</coref> cognate ligand was documented (30.3 +/- 26.5 and 8.8 +/- 5 amol GR mRNA/microg RNA, respectively; P &lt;.001), possibly reflecting differences in glucocorticoid sensitivity between tissues.</sentence>
+<sentence id="S11">A small but significant reduction of the 24-hour urinary cortisol excretion was observed (233 +/- 109 and 157 +/- 66 nmol/L, respectively; P &lt;.01), whereas the feedback regulation of glucocorticoid synthesis by means of the hypothalamic-pituitary-adrenal axis as assessed by the adrenocorticotropic hormone test remained normal after <coref ref="C15" min="treatment" type="IDENT" id="C18">treatment with <coref ref="C12" type="IDENT" id="C19">FP</coref></coref>.</sentence>
+<sentence id="S12">CONCLUSION: The results in this study confirm the potency of the inhaled corticosteroid FP and provide evidence for a considerable tissue-specific interindividual variation in the expression of <coref ref="C16" type="IDENT" id="C20">the GR</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

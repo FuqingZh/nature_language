@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9837745">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9837745</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interleukin-12 expression in <coref id="C1">B cells</coref> by transformation with <coref min="virus" id="C2">Epstein-Barr virus</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although interleukin (IL)-12 was originally purified from an Epstein-Barr (EBV)-transformed B cell line and the high correlation of <coref min="infection" id="C3">EBV infection</coref> and <coref min="expression" id="C4">IL-12 expression</coref> has been suggested, no study has reported whether <coref ref="C3" min="infection" type="IDENT" id="C5">EBV infection</coref> is directly linked to <coref ref="C4" min="expression" type="IDENT" id="C6">IL-12 expression</coref>.</sentence>
+<sentence id="S3">To address this issue, we have investigated IL-12 expression in <coref ref="C1" type="IDENT" id="C7">B cells</coref> during <coref min="transformation" id="C8">in vitro transformation with <coref ref="C2" type="IDENT" id="C9">EBV</coref></coref>.</sentence>
+<sentence id="S4"><coref min="b cells" id="C10">Human peripheral B cells</coref> became capable of constitutively producing p40 by <coref ref="C8" min="transformation" type="IDENT" id="C11">in vitro transformation with <coref ref="C9" type="IDENT" id="C12">EBV</coref></coref>, coincident with the expression of latent membrane protein 1 (LMP1) of <coref ref="C12" type="IDENT" id="C13">EBV</coref>.</sentence>
+<sentence id="S5"><coref ref="C10" min="b cells" type="IDENT" id="C14">These B cells</coref> expressed p40 and p35 mRNA, and phorbol myristate acetate (PMA) stimulation strongly enhanced p40 and p70 production.</sentence>
+<sentence id="S6">Furthermore, transfection with LMP1 expression vector into <coref min="cell line" id="C15">a human B lymphoma cell line</coref>, <coref ref="C15" type="APPOS" id="C16">Daudi</coref>, led to p40 production with nuclear factor (NF)-kappaB activation.</sentence>
+<sentence id="S7">These results suggest that transformation of primary B cells with <coref ref="C13" type="IDENT" id="C17">EBV</coref> induces <coref ref="C6" min="expression" type="IDENT" id="C18">IL-12 expression</coref> potentially through LMP1 expression.</sentence>
+<sentence id="S8">Copyright 1998 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

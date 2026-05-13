@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10330189">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10330189</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nuclear localization and formation of <coref min="complexes" id="C1">beta-catenin-lymphoid enhancer factor 1 complexes</coref> are not sufficient for <coref min="activation" id="C2">activation of <coref min="expression" id="C3">gene expression</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In response to activation of the Wnt signaling pathway, <coref id="C4">beta-catenin</coref> accumulates in <coref id="C5">the nucleus</coref>, <coref ref="C5" type="RELAT" id="C6">where</coref> <coref ref="C4" type="PRON" id="C7">it</coref> cooperates with <coref min="transcription factors" id="C8">LEF/TCF (for lymphoid enhancer factor and T-cell factor) transcription factors</coref> to activate <coref ref="C3" min="expression" type="IDENT" id="C9">gene expression</coref>.</sentence>
+<sentence id="S3"><coref id="C10">The mechanisms</coref> by <coref ref="C10" type="RELAT" id="C11">which</coref> <coref ref="C4" type="IDENT" id="C12">beta-catenin</coref> undergoes this shift in location and participates in activation of gene transcription are unknown.</sentence>
+<sentence id="S4">We demonstrate here that <coref ref="C12" type="IDENT" id="C13">beta-catenin</coref> can be imported into <coref ref="C5" type="IDENT" id="C14">the nucleus</coref> independently of LEF/TCF binding, and <coref ref="C13" type="PRON" id="C15">it</coref> may also be exported from nuclei.</sentence>
+<sentence id="S5">We have introduced <coref min="deletion" id="C16">a small deletion within <coref ref="C13" type="IDENT" id="C17">beta-catenin</coref> (Delta19)</coref> <coref ref="C16" type="RELAT" id="C18">that</coref> disrupts binding to LEF-1, E-cadherin, and APC but not axin.</sentence>
+<sentence id="S6"><coref min="mutant" id="C19">This Delta19 beta-catenin mutant</coref> localizes to <coref ref="C14" type="IDENT" id="C20">the nucleus</coref> because <coref ref="C19" type="PRON" id="C21">it</coref> may not be efficiently sequestered in the cytoplasm.</sentence>
+<sentence id="S7">The nuclear localization of Delta19 definitively demonstrates that <coref id="C22">the mechanisms</coref> by <coref ref="C22" type="RELAT" id="C23">which</coref> <coref ref="C17" type="IDENT" id="C24">beta-catenin</coref> localizes in <coref ref="C20" type="IDENT" id="C25">the nucleus</coref> are completely independent of <coref ref="C8" min="factors" type="IDENT" id="C26">LEF/TCF factors</coref>.</sentence>
+<sentence id="S8"><coref ref="C1" min="complexes" type="IDENT" id="C27">beta-Catenin and LEF-1 complexes</coref> can activate reporter gene expression in a transformed T-lymphocyte cell line (Jurkat) but not in normal T lymphocytes, even though <coref ref="C27" min="factors" type="IDENT" id="C28">both factors</coref> are nuclear.</sentence>
+<sentence id="S9">Thus, localization of <coref ref="C28" min="factors" type="IDENT" id="C29">both factors</coref> to <coref ref="C25" type="IDENT" id="C30">the nucleus</coref> is not sufficient for <coref ref="C2" min="activation" type="IDENT" id="C31">activation of <coref ref="C9" min="expression" type="IDENT" id="C32">gene expression</coref></coref>.</sentence>
+<sentence id="S10">Excess beta-catenin can squelch reporter gene activation by <coref ref="C29" min="complexes" type="IDENT" id="C33">LEF-1-beta-catenin complexes</coref> but not activation by the transcription factor VP16.</sentence>
+<sentence id="S11">Taken together, these data suggest that <coref min="component" id="C34">a third component</coref> is necessary for gene activation and that <coref ref="C34" min="component" type="IDENT" id="C35">this third component</coref> may vary with cell type.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

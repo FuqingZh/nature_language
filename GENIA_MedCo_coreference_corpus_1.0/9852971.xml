@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9852971">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9852971</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Isolation and utilization of <coref min="cells" id="C1">human dendritic cells</coref> from peripheral blood to assay an in vitro primary immune response to varicella-zoster virus peptides.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="assay" id="C2">A human dendritic cell-based assay used to monitor a T cell proliferation response to viral peptides in vitro</coref> is described.</sentence>
+<sentence id="S3"><coref ref="C1" min="cells" type="IDENT" id="C3">Dendritic cells</coref> and autologous CD4+ T cells were isolated from peripheral blood by a series of density-gradient centrifugations or magnetic bead separations (or both).</sentence>
+<sentence id="S4">Peptides corresponding to residues of <coref min="protein" id="C4">the immediate early protein</coref>, <coref ref="C4" type="APPOS" id="C5">IE62</coref>, of <coref min="virus" id="C6">varicella-zoster virus (VZV)</coref> were used as stimulating antigens, and persons with no history of varicella and no humoral or cellular immunity to <coref ref="C6" type="IDENT" id="C7">VZV</coref> served as naive donors for the assays.</sentence>
+<sentence id="S5"><coref min="donors" id="C8">Three VZV-susceptible donors</coref> were tested, and <coref ref="C8" type="PRON" id="C9">all</coref> demonstrated an in vitro response to multiple VZV peptides.</sentence>
+<sentence id="S6"><coref ref="C2" min="assay" type="IDENT" id="C10">This assay</coref> has potential as a screen to establish the immunogenicity of viral antigens in vitro using T cells from naive donors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

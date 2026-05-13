@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9171236">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9171236</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Defective survival and activation of thymocytes in <coref min="mice" id="C1">transgenic mice expressing <coref min="form" id="C2">a catalytically inactive form of Ca2+/calmodulin-dependent protein kinase IV</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have generated <coref ref="C1" min="mice" type="IDENT" id="C3"><coref min="mice" id="C4">transgenic mice</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> express <coref ref="C2" min="form" type="IDENT" id="C6">a catalytically inactive form of Ca2+/calmodulin-dependent protein kinase IV (CaMKIV)</coref> specifically in thymic T cells</coref>.</sentence>
+<sentence id="S3">The presence of <coref ref="C6" min="protein" type="IDENT" id="C7">this protein</coref> results in a markedly reduced thymic cellularity, although the distribution of the remaining cells is normal based on evaluation of <coref min="antigens" id="C8">the CD4 and CD8 cell surface antigens</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> are used to gauge T cell development.</sentence>
+<sentence id="S4"><coref min="cells" id="C10">Isolated thymic T cells from <coref ref="C3" min="mice" type="IDENT" id="C11">the transgenic mice</coref></coref> also show a dramatically decreased survival rate when evaluated in culture under <coref id="C12">conditions</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> do not favor activation.</sentence>
+<sentence id="S5">When challenged with <coref min="stimulus" id="C14">an activating stimulus such as alpha-CD3 or a combination of phorbol ester plus ionophore</coref>, <coref ref="C10" min="cells" type="IDENT" id="C15">the cells</coref> are severely compromised in <coref ref="C15" type="PRON" id="C16">their</coref> ability to produce the cytokine interleukin-2 (IL-2).</sentence>
+<sentence id="S6">Reduction of IL-2 production is secondary to the inability to phosphorylate <coref min="protein" id="C17">the cAMP response element binding protein</coref>, <coref ref="C17" type="APPOS" id="C18">CREB</coref>, and induce expression of <coref min="genes" id="C19">the immediate early genes</coref> such as Fos B <coref ref="C19" type="RELAT" id="C20">that</coref> are required to transactivate the IL-2 promoter.</sentence>
+<sentence id="S7">Because transgene expression was regulated by <coref min="promoter" id="C21">the proximal promoter of the murine lck gene</coref> and <coref ref="C21" min="promoter" type="IDENT" id="C22">this promoter</coref> is inactivated in <coref min="cells" id="C23">T cells</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> exit <coref id="C25">the thymus</coref>, the mutant hCaMKIV is not present in peripheral T cells.</sentence>
+<sentence id="S8">Consequently, T lymphocytes present in the spleen can be activated normally in response to either <coref ref="C14" min="stimulus" type="IDENT" id="C26">stimulus mentioned above</coref>, demonstrating that the effects of <coref ref="C6" min="camkiv" type="IDENT" id="C27">the inactive CaMKIV</coref> on activation are reversible.</sentence>
+<sentence id="S9">Our results suggest that <coref ref="C27" type="IDENT" id="C28">CaMKIV</coref> may represent <coref min="kinase" id="C29">a physiologically relevant CREB kinase</coref> in <coref min="cells" id="C30">T cells</coref> and that <coref ref="C29" type="IDENT" id="C31">the enzyme</coref> is also required to ensure normal expansion of <coref ref="C30" min="cells" type="IDENT" id="C32">T cells</coref> in <coref ref="C25" type="IDENT" id="C33">the thymus</coref>.</sentence>
+<sentence id="S10">Whereas <coref min="pathway" id="C34">the pathway responsible for this latter role</coref> is yet to be elucidated, <coref ref="C34" type="PRON" id="C35">it</coref> is unlikely to include CREB phosphorylation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

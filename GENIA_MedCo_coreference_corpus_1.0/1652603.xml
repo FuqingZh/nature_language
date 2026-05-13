@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1652603">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1652603</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="binding" id="C1">Lymphocyte glucocorticoid receptor binding</coref> during <coref id="C2">depression</coref> and after <coref min="recovery" id="C3">clinical recovery</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Lymphocyte glucocorticoid receptor binding parameters were studied in <coref id="C4"><coref min="patients" id="C5">15 severely depressed patients</coref> during <coref ref="C2" type="IDENT" id="C6">depression</coref> and after <coref ref="C3" min="recovery" type="IDENT" id="C7">clinical recovery</coref>, and in <coref min="controls" id="C8">15 healthy controls</coref></coref>.</sentence>
+<sentence id="S3">There was no difference in <coref min="number" id="C9">glucocorticoid receptor number</coref> or affinity between <coref ref="C5" min="patients" type="IDENT" id="C10">depressed patients</coref> and recovered or <coref ref="C8" min="subjects" type="IDENT" id="C11">control subjects</coref>.</sentence>
+<sentence id="S4">Afternoon ACTH and cortisol concentrations did not differ significantly between <coref ref="C4" min="groups" type="IDENT" id="C12">the three groups</coref>.</sentence>
+<sentence id="S5">No relationship could be established between <coref ref="C1" min="binding" type="IDENT" id="C13">glucocorticoid receptor binding</coref> and antidepressant medication.</sentence>
+<sentence id="S6">These data support the view of an impaired ligand-induced plasticity of glucocorticoid receptor regulation rather than the hypothesis of decreased <coref ref="C9" min="numbers" type="IDENT" id="C14">glucocorticoid receptor numbers</coref> during <coref ref="C6" type="IDENT" id="C15">depression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

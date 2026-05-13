@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10221643">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10221643</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tcf-1-mediated transcription in <coref min="lymphocytes" id="C1">T lymphocytes</coref>: differential role for <coref id="C2">glycogen synthase kinase-3</coref> in <coref id="C3"><coref id="C4">fibroblasts</coref> and <coref ref="C1" min="cells" type="IDENT" id="C5">T cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">Beta-catenin</coref> is the vertebrate homolog of the Drosophila segment polarity gene Armadillo and plays roles in both cell-cell adhesion and transduction of the Wnt signaling cascade.</sentence>
+<sentence id="S3">Recently, members of the Lef/Tcf transcription factor family have been identified as protein partners of <coref ref="C6" type="IDENT" id="C7">beta-catenin</coref>, explaining how <coref ref="C7" type="IDENT" id="C8">beta-catenin</coref> alters gene expression.</sentence>
+<sentence id="S4">Here we report that in <coref ref="C5" min="cells" type="IDENT" id="C9">T cells</coref>, Tcf-1 also becomes transcriptionally active through interaction with <coref ref="C8" type="IDENT" id="C10">beta-catenin</coref>, suggesting that the Wnt signal transduction pathway is operational in <coref ref="C9" min="lymphocytes" type="IDENT" id="C11">T lymphocytes</coref> as well.</sentence>
+<sentence id="S5">However, although Wnt signals are known to inhibit the activity of <coref ref="C2" type="IDENT" id="C12">the negative regulatory protein kinase glycogen synthase kinase-3beta (GSK-3beta)</coref>, resulting in increased levels of <coref ref="C10" type="IDENT" id="C13">beta-catenin</coref>, we find no evidence for involvement of <coref ref="C12" type="IDENT" id="C14">GSK-3beta</coref> in Tcf-mediated transcription in <coref ref="C11" min="cells" type="IDENT" id="C15">T cells</coref>.</sentence>
+<sentence id="S6">That is, a dominant negative GSK-3beta does not specifically activate <coref id="C16">Tcf transcription and stimuli (lithium or phytohemagglutinin)</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> inhibit GSK-3beta activity also do not activate Tcf reporter genes.</sentence>
+<sentence id="S7">Thus, inhibition of <coref ref="C14" type="IDENT" id="C18">GSK-3beta</coref> is insufficient to activate Tcf-dependent transcription in <coref ref="C15" min="lymphocytes" type="IDENT" id="C19">T lymphocytes</coref>.</sentence>
+<sentence id="S8">In contrast, in C57MG fibroblast cells, <coref id="C20">lithium</coref> inactivates <coref ref="C18" type="IDENT" id="C21">GSK-3beta</coref> and induces Tcf-controlled transcription.</sentence>
+<sentence id="S9">This is <coref min="demonstration" id="C22">the first demonstration</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> <coref ref="C20" type="IDENT" id="C24">lithium</coref> can alter gene expression of Tcf-responsive genes, and points to a difference in regulation of Wnt signaling between <coref ref="C3" type="IDENT" id="C25"><coref ref="C4" type="IDENT" id="C26">fibroblasts</coref> and <coref ref="C19" type="IDENT" id="C27">lymphocytes</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8314792">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8314792</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Comparative analysis of <coref id="C1">NFAT (nuclear factor of activated T cells)</coref> complex in <coref id="C2">human T and <coref id="C3">B lymphocytes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Nuclear factor of activated T cells (NFAT)</coref> is a transcriptional activator that binds to sequences in the interleukin-2 (IL-2) promoter and is thought to be largely responsible for the T cell-specific inducibility of IL-2 expression.</sentence>
+<sentence id="S3">Electrophoretic mobility shift assays (EMSA) showed that specific NFAT binding activity could also be induced in <coref ref="C3" min="b cells" type="IDENT" id="C5">human B cells</coref>.</sentence>
+<sentence id="S4"><coref id="C6">The B cell NFAT complex</coref>, however, was not functional, since <coref ref="C6" type="PRON" id="C7">it</coref> failed to activate transcription from an <coref ref="C4" type="IDENT" id="C8">NFAT-</coref>driven chloramphenicol acetyltransferase (CAT) construct.</sentence>
+<sentence id="S5">Competition with an AP-1 motif or with anti-Jun and anti-Fos antibodies abolished binding to <coref min="nfat motif" id="C9">the NFAT motif in <coref ref="C2" type="IDENT" id="C10">both T and <coref ref="C5" type="IDENT" id="C11">B cells</coref></coref></coref>, indicating that <coref id="C12">Jun</coref> and <coref id="C13">Fos</coref> are critical for NFAT complex formation in <coref ref="C10" type="IDENT" id="C14">both cell types</coref>.</sentence>
+<sentence id="S6">Purified recombinant Jun and Fos proteins failed to bind directly to <coref ref="C9" type="IDENT" id="C15">the NFAT motif</coref>.</sentence>
+<sentence id="S7">However, when combined with unstimulated B or T cell extracts, full-length, but not truncated, Jun/Fos heterodimers were able to form <coref id="C16">an NFAT complex</coref>, indicating the presence of a constitutively expressed nuclear factor(s) in <coref ref="C10" type="IDENT" id="C17">B and T cells</coref> necessary for the formation of <coref ref="C16" type="IDENT" id="C18">the NFAT complex in <coref ref="C17" type="IDENT" id="C19">both cell types</coref></coref>.</sentence>
+<sentence id="S8">An NFAT oligonucleotide carrying mutations in the 5' purine-rich part of the NFAT sequence failed to form a complex and to compete with the wild type motif for NFAT complex formation in <coref ref="C19" type="IDENT" id="C20">both T and <coref ref="C11" type="IDENT" id="C21">B cells</coref></coref>.</sentence>
+<sentence id="S9">We therefore propose a model whereby a core NFAT complex consisting of <coref ref="C12" type="IDENT" id="C22">Jun</coref>, <coref ref="C13" type="IDENT" id="C23">Fos</coref>, and a constitutive nuclear factor is formed in <coref ref="C20" type="IDENT" id="C24">both T and <coref ref="C21" type="IDENT" id="C25">B cells</coref></coref>, but an additional factor and/or post-translational modification of a factor, missing in <coref ref="C25" type="IDENT" id="C26">B cells</coref>, might be required for transactivation by <coref ref="C4" type="IDENT" id="C27">NFAT</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

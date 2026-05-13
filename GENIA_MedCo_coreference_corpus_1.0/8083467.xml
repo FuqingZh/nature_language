@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8083467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8083467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factors" id="C1">Signals and nuclear factors</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> regulate the expression of <coref min="genes" id="C3">interleukin-4 and interleukin-5 genes</coref> in helper T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C4">Mouse thymoma line EL-4 cells</coref> produce cytokines such as interleukin (IL)-2, IL-3, IL-4, IL-10, and granulocyte-macrophage colony-stimulating factor in response to <coref id="C5">phorbol 12-myristate 13-acetate (PMA)</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="cells" type="IDENT" id="C6">EL-4 cells</coref> also produce low levels of <coref id="C7">IL-5</coref> when stimulated by <coref ref="C5" type="IDENT" id="C8">PMA</coref> alone; however, <coref id="C9">cAMP</coref> greatly augments PMA-dependent IL-5 production.</sentence>
+<sentence id="S4">A transient transfection assay revealed that <coref min="signals" id="C10">two signals</coref>, <coref ref="C10" type="APPOS" id="C11">PMA and cAMP</coref>, are required for optimal activation of <coref min="promoter" id="C12">the IL-5 promoter</coref>.</sentence>
+<sentence id="S5">In contrast, cAMP almost completely inhibited the PMA-dependent activation of <coref min="gene" id="C13">the endogenous IL-2 gene</coref>, as well as the transfected IL-2 promoter.</sentence>
+<sentence id="S6">These results indicate that <coref ref="C7" min="gene" type="IDENT" id="C14">the IL-5 gene</coref> is positively regulated by <coref ref="C9" type="IDENT" id="C15">cAMP</coref> in <coref id="C16">a manner</coref> opposite to <coref ref="C16" type="PRON" id="C17">that</coref> for <coref ref="C13" min="gene" type="IDENT" id="C18">the IL-2 gene</coref>.</sentence>
+<sentence id="S7"><coref min="factors" id="C19">One of the nuclear factors (NFs)</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> regulates the response of <coref ref="C12" min="promoter" type="IDENT" id="C21">the IL-5 promoter</coref> to <coref ref="C11" type="IDENT" id="C22">cAMP and PMA</coref> has properties similar to <coref id="C23">NF for activated t cell</coref>.</sentence>
+<sentence id="S8">The P sequence of the IL-4 gene, defined as a responsive element for <coref ref="C8" type="IDENT" id="C24">PMA</coref> and calcium ionophore (A23187), shares sequence similarity with the NF kappa B and the NF-activated T cell binding sites.</sentence>
+<sentence id="S9">We attempted to determine whether <coref id="C25">NF(P)</coref>, <coref ref="C25" min="factor" type="APPOS" id="C26">a nuclear factor specific for <coref min="sequence" id="C27">the P sequence</coref></coref>, is related to <coref id="C28">NF-kappa B</coref> and <coref ref="C23" min="factor" type="IDENT" id="C29">nuclear factor for activated T cell (NF-AT)</coref>.</sentence>
+<sentence id="S10">In electromobility shift assays both NF-kappa B (P65 or P65/P50 heterodimer) and <coref ref="C29" type="IDENT" id="C30">NF-AT</coref> bound to <coref ref="C27" min="sequence" type="IDENT" id="C31">the P sequence</coref>.</sentence>
+<sentence id="S11">However, <coref min="specificity" id="C32">sequence specificity</coref> of <coref ref="C30" type="IDENT" id="C33">NF-AT</coref> was more similar to <coref ref="C32" type="PRON" id="C34">that</coref> of <coref ref="C25" type="IDENT" id="C35">NF(P)</coref>, and only a small amount of P65 was detected in <coref ref="C35" type="IDENT" id="C36">NF(P)</coref>.</sentence>
+<sentence id="S12">These results indicate that a component or components of <coref ref="C33" type="IDENT" id="C37">NF-AT</coref> have the potential to reconstitute <coref ref="C36" type="IDENT" id="C38">NF(P)</coref>, whereas <coref ref="C28" type="IDENT" id="C39">NF-kappa B</coref> alone does not account for <coref ref="C38" type="IDENT" id="C40">NF(P)</coref> in Jurkat crude extract.</sentence>
+<sentence id="S13">Taken together, these results suggest that NF-AT-like factors are involved in the regulation of <coref ref="C3" min="genes" type="IDENT" id="C41">IL-4 and IL-5 genes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7802642">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7802642</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Platelet-activating factor (PAF)</coref> positively auto-regulates <coref id="C2">the expression of human PAF receptor transcript 1 (leukocyte-type) through <coref id="C3">NF-kappa B</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The human platelet-activating factor receptor (PAFR) gene is transcribed by two distinct promoters (promoter 1 and promoter 2) to generate <coref id="C4">two transcripts (designated as PAFR transcript 1 and PAFR transcript 2)</coref>, though <coref ref="C4" type="PRON" id="C5">their</coref> open reading frames are identical.</sentence>
+<sentence id="S3">By primer extension analysis to discriminate <coref ref="C4" min="transcripts" type="IDENT" id="C6">two transcripts</coref>, we found that the levels of PAFR transcript 1 (leukocyte-type), but not <coref id="C7">PAFR transcript 2 (tissue-type)</coref>, are upregulated by <coref ref="C1" type="IDENT" id="C8">PAF</coref> as well as by <coref id="C9">12-O-tetradecanoylphorbol-13-acetate (TPA) in the human stomach cancer cell line (JR-St cells)</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> expresses both functional PAFR transcript 1 and PAFR transcript 2 endogenously.</sentence>
+<sentence id="S4">Functional analysis of <coref min="promoter" id="C11">the promoter 1</coref> with a transient expression assay using chloramphenicol acetyltransferase (CAT) gene as a reporter showed that both PAF and TPA activated <coref ref="C11" type="IDENT" id="C12">the promoter 1</coref> but not the deleted promoter lacking the three consensus binding sites for <coref ref="C3" type="IDENT" id="C13">NF-kappa B</coref> located from -571 bp to -459 bp.</sentence>
+<sentence id="S5">These findings suggest a molecular mechanism of positive regulation of <coref ref="C2" min="expression" type="IDENT" id="C14">PAFR gene expression by <coref ref="C8" type="IDENT" id="C15">PAF</coref> through <coref ref="C13" type="IDENT" id="C16">NF-kappa B</coref></coref>, possibly by a phosphorylation reaction involving protein kinase C by <coref ref="C15" type="IDENT" id="C17">PAF</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

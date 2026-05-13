@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8790367">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8790367</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cross talk between cell death and cell cycle progression: <coref id="C1">BCL-2</coref> regulates <coref min="activation" id="C13"><coref id="C4">NFAT-</coref>mediated activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">BCL-2-</coref>deficient T cells demonstrate accelerated cell cycle progression and increased apoptosis following activation.</sentence>
+<sentence id="S3">Increasing the levels of <coref ref="C3" type="IDENT" id="C2">BCL-2</coref> retarded the G0--&gt;S transition, sustained the levels of cyclin-dependent kinase inhibitor p27Kip1, and repressed postactivation death.</sentence>
+<sentence id="S4">Proximal signal transduction events and immediate early gene transcription were unaffected.</sentence>
+<sentence id="S5">However, the transcription and synthesis of interleukin 2 and other delayed early cytokines were markedly attenuated by <coref ref="C2" type="IDENT" id="C5">BCL-2</coref>.</sentence>
+<sentence id="S6">In contrast, <coref min="inhibitor" id="C6">a cysteine protease inhibitor</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> also blocks apoptosis had no substantial affect upon cytokine production.</sentence>
+<sentence id="S7">InterleUkin 2 expression requires <coref min="transcription factors" id="C10">several transcription factors</coref> of <coref ref="C10" type="RELAT" id="C11">which</coref> nuclear translocation of <coref ref="C4" type="IDENT" id="C8">NFAT (nuclear factor of activated T cells)</coref> and <coref ref="C8" type="IDENT" id="C12"><coref ref="C13" min="transactivation" type="IDENT" id="C14">NFAT-</coref>mediated transactivation</coref> were impaired by <coref ref="C5" type="IDENT" id="C9">BCL-2</coref>.</sentence>
+<sentence id="S8">Thus, select genetic aberrations in the apoptotic pathway reveal a cell autonomous coregulation of activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

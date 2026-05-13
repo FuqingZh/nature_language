@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10492038">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10492038</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immunocytochemical analysis of <coref id="C17">MNDA</coref> in tissue sections and sorted normal bone marrow cells documents expression only in maturing normal and neoplastic myelomonocytic cells and a subset of normal and <coref min="b lymphocytes" id="C21">neoplastic B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C17" type="IDENT" id="C1">The human myeloid cell nuclear differentiation antigen (MNDA)</coref> is a nuclear antigen known to be expressed in mature myelomonocytic cell lines.</sentence>
+<sentence id="S3">An extensive immunocytochemical evaluation of fixed tissues confirmed <coref min="expression" id="C20">MNDA expression</coref> in normal maturing granulocytes and monocytes and in acute nonlymphocytic leukemias and chronic myelogenous leukemia.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C3">MNDA</coref> was not detected in normal tissue histiocytes but was found in activated macrophages and foreign body giant cells associated with inflammation.</sentence>
+<sentence id="S5">Flow cytometric cell sorting of <coref min="marrow" id="C18">normal bone marrow</coref> established that <coref ref="C3" type="IDENT" id="C4">MNDA</coref> is initially expressed in myeloid blast cells.</sentence>
+<sentence id="S6">Examination of lymphoid tissues showed a low level of expression in a population of normal mande B lymphocytes but not in germinal center cells or plasma cells.</sentence>
+<sentence id="S7">A subset of B cell neoplasms expressing <coref ref="C4" min="mnda" type="IDENT" id="C5">MNDA</coref> included hairy cell leukemia, parafollicular (monocytoid) B cell lymphoma, mantle cell lymphoma, and small lymphocytic lymphoma.</sentence>
+<sentence id="S8">Cell sorting of <coref ref="C18" min="marrow" type="IDENT" id="C19">normal bone marrow</coref> showed <coref ref="C20" min="expression" type="IDENT" id="C6">MNDA expression</coref> in CD20+/CD10-/CD5- B cells.</sentence>
+<sentence id="S9"><coref ref="C5" min="mnds" type="IDENT" id="C7">MNDA</coref> was not detected in other normal bone marrow or all other nonhematopoietic cells.</sentence>
+<sentence id="S10">The hematopoietic cell-specific pattern of <coref ref="C6" min="expression" type="IDENT" id="C8">MNDA expression</coref> was elucidated through a comprehensive analysis of normal and neoplastic tissues, and the results provide further evidence of the coexpression of B- and myeloid cell markers in <coref ref="C21" min="b cells" type="IDENT" id="C13">neoplastic B cells</coref> and identify <coref min="population" id="C22">a normal B cell population</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> might be related to the cell of origin of a subset of B cell neoplasms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

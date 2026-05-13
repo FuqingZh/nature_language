@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9858563">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9858563</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="gene" id="C1">The B29 (immunoglobulin beta-chain) gene</coref> is <coref min="target" id="C2">a genetic target for <coref id="C3">early B-cell factor</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">Early B-cell factor (EBF)</coref> is a transcription factor suggested as essential for early B-lymphocyte development by <coref id="C5">findings in mice</coref> <coref ref="C5" type="RELAT" id="C6">where</coref> the coding gene has been inactivated by homologous disruption.</sentence>
+<sentence id="S3">This makes the identification of genetic targets for <coref ref="C4" min="transcription factor" type="IDENT" id="C7">this transcription factor</coref> pertinent for the understanding of <coref min="development" id="C8">early B-cell development</coref>.</sentence>
+<sentence id="S4">The lack of B29 transcripts, coding for the beta subunit of the B-cell receptor complex, in pro-B cells from EBF-deficient mice suggested that <coref ref="C1" type="IDENT" id="C9">B29</coref> might be <coref ref="C2" min="target" type="IDENT" id="C10">a genetic target for <coref ref="C7" type="IDENT" id="C11">EBF</coref></coref>.</sentence>
+<sentence id="S5">We here present data suggesting that <coref ref="C11" type="IDENT" id="C12">EBF</coref> interacts with three independent sites within the mouse B29 promoter.</sentence>
+<sentence id="S6">Furthermore, ectopic expression of <coref ref="C12" type="IDENT" id="C13">EBF</coref> in HeLa cells activated a B29 promoter-controlled reporter construct 13-fold and induced a low level of expression from the endogenous B29 gene.</sentence>
+<sentence id="S7">Finally, <coref min="mutations" id="C14">mutations in the EBF binding sites</coref> diminished B29 promoter activity in pre-B cells while <coref ref="C14" min="mutations" type="IDENT" id="C15">the same mutations</coref> did not have as striking an effect on the promoter function in B-cell lines of later differentiation stages.</sentence>
+<sentence id="S8">These data suggest that <coref ref="C9" min="gene" type="IDENT" id="C16">the B29 gene</coref> is <coref ref="C10" min="target" type="IDENT" id="C17">a genetic target for <coref ref="C13" type="IDENT" id="C18">EBF</coref></coref> in <coref ref="C8" min="development" type="IDENT" id="C19">early B-cell development</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

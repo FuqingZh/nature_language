@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8212965">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8212965</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The impaired transcription factor AP-1 DNA binding activity in lymphocytes derived from subjects with <coref min="syndromes" id="C1">some symptoms of premature aging</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The study of human disorders known as <coref ref="C1" min="syndromes" type="OTHER" id="C2">premature aging syndromes</coref> may provide insight into the mechanisms of <coref id="C3">cellular senescence</coref>.</sentence>
+<sentence id="S3">The main feature of <coref ref="C3" type="IDENT" id="C4">cellular senescence in vitro</coref> is cessation of cell proliferation.</sentence>
+<sentence id="S4">Down syndrome (DS) and <coref id="C5">neuronal ceroid-lypofuscinosis (NCL)</coref> are clinically characterized by the premature onset of numerous features normally associated with human aging.</sentence>
+<sentence id="S5">Phytohemagglutinin stimulated lymphocytes derived from DS subjects showed a statistically significant diminished proliferation capacity in comparison with lymphocytes derived from <coref ref="C5" type="IDENT" id="C6">NCL</coref> and healthy individuals.</sentence>
+<sentence id="S6">We demonstrated, by applying the electrophoretic mobility shift assay, slightly impaired AP-1 DNA binding activity in NCL <coref id="C7">lymphocytes</coref> and strong in DS <coref ref="C7" type="PRON" id="C8">ones</coref>.</sentence>
+<sentence id="S7">Our results showed that the same molecular mechanisms of proliferation cessation could exist in fibroblasts characterized by replicative senescence and in lymphocytes derived from individuals with <coref ref="C2" type="IDENT" id="C9">premature aging syndromes</coref> (Down).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

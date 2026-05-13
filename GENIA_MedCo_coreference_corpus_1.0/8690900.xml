@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8690900">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8690900</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">IL-10</coref> inhibits <coref id="C3">nuclear factor-kappa B/Rel nuclear activity</coref> in <coref id="C15"><coref min="lymphocytes" id="C17">CD3-</coref>stimulated human peripheral T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">IL-10</coref> markedly reduces <coref ref="C3" type="IDENT" id="C4">nuclear factor (NF)-kappa B/Rel nuclear activity</coref> induced in PBMC by stimulation with the anti-CD3 mAb OKT3.</sentence>
+<sentence id="S3">The inhibition is exerted specifically on the NF-kappa B/Rel activation induced by mAb OKT3, and not that produced by PMA.</sentence>
+<sentence id="S4">As judged by supershifting the DNA-protein complexes with Abs recognizing specific components of the NF-kappa B/Rel protein family, the p50/p65 (Rel A) heterodimeric form of NF-kappa B is primarily affected.</sentence>
+<sentence id="S5">The maximal effect is observed at the IL-10 concentration of 20 U/ml.</sentence>
+<sentence id="S6">IL-10 inhibitory activity is exerted on T lymphocytes and is mediated by monocytes.</sentence>
+<sentence id="S7">Indeed, monocytes pretreated with <coref ref="C2" type="IDENT" id="C5">IL-10</coref> are able so inhibit NF-kappa B nuclear activity in purified T lymphocytes stimulated with <coref id="C7">OKT3</coref>.</sentence>
+<sentence id="S8">Soluble factors do not appear to be involved in the mechanism of inhibition.</sentence>
+<sentence id="S9">On the other hand, the up-regulation of CD80 Ag, found on monocytes obtained from PBMC incubated with <coref ref="C7" type="IDENT" id="C8">OKT3</coref>, is not detected after addition of <coref ref="C5" type="IDENT" id="C9">IL-10</coref>, and the anti-CD28 mAb CLB-CD28/1 restores <coref ref="C4" type="IDENT" id="C10">the NF-kappa B/Rel nuclear activity</coref> in <coref ref="C9" type="IDENT" id="C11">IL-10-</coref>inhibited lymphocytes.</sentence>
+<sentence id="S10">Therefore, the NF-kappa B/Rel inhibition might be ascribed to a lack of cooperation between accessory cells and T lymphocytes, resulting from down-regulation of a costimulatory molecule, such as CD80, produced by <coref ref="C11" type="IDENT" id="C12">IL-10</coref> on activated monocytes.</sentence>
+<sentence id="S11">Our results demonstrate that <coref ref="C12" type="IDENT" id="C13">IL-10</coref> can inhibit the induction of <coref ref="C10" type="IDENT" id="C14">NF-kappa B/Rel nuclear activity</coref> in <coref ref="C15" type="IDENT" id="C16"><coref ref="C17" min="lymphocytes" type="IDENT" id="C18">CD3-</coref>stimulated T lymphocytes</coref>.</sentence>
+<sentence id="S12">Since inappropriate activation of kappa B-driven genes has a physiopathologic role in a number of diseases, such as HIV infection, our findings support the possibility of using <coref ref="C13" type="IDENT" id="C20">this cytokine</coref> to suppress an undesirable activation of these transcription factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9643569">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9643569</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="disease" id="C1">Minimal residual disease in <coref min="leukemia" id="C2">acute myelogenous leukemia</coref></coref> with PML/RAR alpha or AML1/ETO mRNA and phenotypic analysis of <coref min="cells" id="C3">possible T and natural killer cells</coref> in <coref min="marrow" id="C4">bone marrow</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Here we studied <coref ref="C1" min="disease" type="IDENT" id="C5">minimal residual disease (MRD) of <coref min="patients" id="C6">patients with <coref ref="C2" min="leukemia" type="IDENT" id="C7">acute myeloid leukemia (AML)</coref></coref></coref> <coref ref="C6" type="RELAT" id="C8">who</coref> have PML/RAR alpha or AML1/ETO as well as the phenotypic analysis of <coref min="subsets" id="C9">lymphocyte subsets</coref> involved in antitumor immunity.</sentence>
+<sentence id="S3">Eight patients in long-term (LT; 3 to 15 years) and 15 patients in short-term (ST; up to 3 years) remission were studied.</sentence>
+<sentence id="S4">Using the reverse transcription-polymerase chain reaction (RT) assay, the limit of detection was 10(-5) to 10(-6) for PML/RAR alpha transcript and 10(-4) to 10(-5) for the AML1/ETO transcript.</sentence>
+<sentence id="S5">Simultaneously, <coref ref="C9" min="subsets" type="IDENT" id="C10">T lymphocyte subsets</coref> and NK cells from <coref min="blood" id="C11">the peripheral blood (PB)</coref> and <coref ref="C4" min="marrow" type="IDENT" id="C12">bone marrow (BM)</coref> were investigated by flow cytometric analysis.</sentence>
+<sentence id="S6">Four of the eight patients in LT and 7 of the 15 patients in ST remission were MRD-positive.</sentence>
+<sentence id="S7">Although all MRD-positive patients in LT remission are still until now event-free, 3 of the 7 MRD-positive (MRD+) patients in ST remission soon relapsed.</sentence>
+<sentence id="S8">The total populations of CD4+, CD8+ and CD56+ [possible T-cell and natural killer (T/NK) populations] in the BM of ST patients and <coref min="patients" type="IDENT" id="C13">MRD+/LT patients</coref> were significantly (p &lt; .01) low.</sentence>
+<sentence id="S9">The CD8+ CD28+ population showed the same tendency (p &lt; .01-.02).</sentence>
+<sentence id="S10">The T/NK subsets in the BM of MRD-negative (MRD-) LT (MRD-/LT) patients showed similar numbers of cells as normal volunteers.</sentence>
+<sentence id="S11">Basically, the total percentage of the CD4+, CD8+ and CD56+ cell populations in <coref ref="C12" type="IDENT" id="C14">the BM</coref> was increased and in the following order: <coref id="C15">MRD-/LT patients, normal volunteers, <coref ref="C13" type="IDENT" id="C16">MRD+/LT patients</coref> and MRD+ or -/ST patients</coref>.</sentence>
+<sentence id="S12">The percentages of the T/NK-cell subsets in <coref ref="C11" type="IDENT" id="C17">the PB</coref> were not significantly different among <coref ref="C15" min="groups" type="IDENT" id="C18">these groups</coref>.</sentence>
+<sentence id="S13">Thus, the difference of the possible T/NK-cell phenotype in <coref ref="C14" type="IDENT" id="C19">the BM</coref> may strongly influence clinical and molecular remission.</sentence>
+<sentence id="S14">These results still remain to be confirmed by further studies of the functional anti-tumor immunity of <coref ref="C3" min="cells" type="IDENT" id="C20">T/NK cells of <coref ref="C7" type="IDENT" id="C21">AML</coref></coref> in remission.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

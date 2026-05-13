@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10415075">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10415075</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Abnormal <coref min="activity" id="C16">NF-kappa B activity</coref> in T lymphocytes from <coref min="patients" id="C3">patients with <coref id="C1">systemic lupus erythematosus</coref></coref> is associated with decreased p65-RelA protein expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Numerous cellular and biochemical abnormalities in immune regulation have been described in <coref ref="C3" min="patients" type="IDENT" id="C4">patients with <coref ref="C1" type="IDENT" id="C2">systemic lupus erythematosus (SLE)</coref></coref>, including surface Ag receptor-initiated signaling events and lymphokine production.</sentence>
+<sentence id="S3">Because NF-kappa B contributes to the transcription of numerous inflammatory genes and has been shown to be a molecular target of antiinflammatory drugs, we sought to characterize the functional role of the NF-kappa B protein complex in lupus T cells.</sentence>
+<sentence id="S4">Freshly isolated T cells from lupus patients, <coref min="patients" id="C7">rheumatoid arthritis (RA) patients</coref>, and normal individuals were activated physiologically via the TCR with anti-CD3 and anti-CD28 Abs to assess proximal membrane signaling, and with PMA and a calcium ionophore (A23187) to bypass membrane-mediated signaling events.</sentence>
+<sentence id="S5">We measured <coref ref="C16" min="activity" type="IDENT" id="C9">the NF-kappa B binding activity</coref> in nuclear extracts by gel shift analysis.</sentence>
+<sentence id="S6">When compared with normal cells, the activation of <coref ref="C9" min="activity" type="IDENT" id="C11">NF-kappa B activity</coref> in <coref ref="C4" min="patients" type="IDENT" id="C5">SLE patients</coref> was significantly decreased in <coref ref="C2" type="IDENT" id="C6">SLE</coref>, but not in <coref ref="C7" min="patients" type="IDENT" id="C8">RA, patients</coref>.</sentence>
+<sentence id="S7"><coref ref="C9" min="activity" type="IDENT" id="C10">NF-kappa B binding activity</coref> was absent in <coref ref="C5" min="patients" type="PART-WHOLE" id="C12">several SLE patients</coref> <coref ref="C12" type="RELAT" id="C13">who</coref> were not receiving any medication, including corticosteroids.</sentence>
+<sentence id="S8">Also, <coref ref="C10" min="activity" type="IDENT" id="C14">NF-kappa B activity</coref> remained absent in follow-up studies.</sentence>
+<sentence id="S9">In supershift experiments using specific Abs, we showed that, in <coref ref="C4" min="group" type="IDENT" id="C15">the group of SLE patients</coref> who displayed undetectable NF-kappa B activity, <coref min="complexes" id="C17">p65 complexes</coref> were not formed.</sentence>
+<sentence id="S10">Finally, immunoblot analysis of nuclear extracts showed decreased or absent p65 protein levels.</sentence>
+<sentence id="S11">As <coref ref="C17" min="complexes" type="IDENT" id="C18">p65 complexes</coref> are transcriptionally active in comparison to the p50 homodimer, this novel finding may provide insight on the origin of abnormal cytokine or other gene transcription in <coref ref="C15" min="patients" type="IDENT" id="C19">SLE patients</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

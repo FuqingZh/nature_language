@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10194184">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10194184</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref id="C1">NF-kappaB</coref> in Mycobacterium tuberculosis- induced interleukin-2 receptor expression in mononuclear phagocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Soluble interleukin-2 receptor-alpha (IL-2Ralpha)</coref> has been reported to be increased in the sera of patients with advanced tuberculosis, and levels decline after therapy in accordance with improvement of radiologic findings.</sentence>
+<sentence id="S3">We investigated expression of <coref ref="C2" type="IDENT" id="C3">the IL-2Ralpha</coref> in bronchoalveolar lavage (BAL) cells in <coref min="tuberculosis" id="C4">active pulmonary tuberculosis</coref>, and evaluated the mechanism <coref min="tuberculosis" id="C5">Mycobacterium tuberculosis</coref> induces in <coref ref="C3" type="IDENT" id="C6">the IL-2Ralpha</coref> using the THP-1 mononuclear phagocyte cell line.</sentence>
+<sentence id="S4">We found IL-2Ralpha expression to be increased in BAL cells from involved sites of <coref ref="C4" min="tuberculosis" type="IDENT" id="C7">active pulmonary tuberculosis</coref>.</sentence>
+<sentence id="S5">Expression of the alpha-chain of <coref ref="C6" type="IDENT" id="C8">IL-2Ralpha</coref> on peripheral blood monocytes (PBM) was induced by <coref ref="C5" type="IDENT" id="C9">M. tuberculosis</coref> by flow cytometry evaluation.</sentence>
+<sentence id="S6">Northern analysis demonstrated increased IL-2Ralpha gene expression after stimulation with <coref min="tuberculosis" id="C10">M. tuberculosis</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> was further induced by interferon-gamma (IFN-gamma).</sentence>
+<sentence id="S7">The IL-2Ralpha promoter containing <coref min="site" id="C12">the nuclear factor kappa B (NF-kappaB) site</coref> was transcriptionally induced by <coref ref="C9" min="tuberculosis" type="IDENT" id="C13">M. tuberculosis</coref> and <coref ref="C12" min="site" type="IDENT" id="C14">this NF-kappaB site</coref> could confer inducibility to a heterologous herpes thymidine kinase (TK) promoter by <coref ref="C13" min="tuberculosis" type="IDENT" id="C15">M. tuberculosis</coref>.</sentence>
+<sentence id="S8"><coref min="assays" id="C16">Electrophoretic mobility shift assays (EMSAs)</coref> revealed specific binding of nuclear protein to <coref ref="C14" min="site" type="IDENT" id="C17">the NF-kappaB site</coref> upon induction with <coref ref="C15" min="tuberculosis" type="IDENT" id="C18">M. tuberculosis</coref>.</sentence>
+<sentence id="S9">Using antibodies against the p50 and p65 subunits of <coref ref="C1" type="IDENT" id="C19">NF-kappaB</coref> in <coref ref="C16" type="IDENT" id="C20">EMSAs</coref>, the involvement of both p50 and p65 proteins was further demonstrated.</sentence>
+<sentence id="S10">Functional expression of <coref ref="C8" type="IDENT" id="C21">the IL-2Ralpha</coref> on mononuclear phagocytes in M. tuberculosis infection may play an important immunomodulatory role in the host response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

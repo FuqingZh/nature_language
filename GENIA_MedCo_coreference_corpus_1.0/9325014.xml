@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9325014">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9325014</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Phospholipase C gamma 1 overexpression and activation induced by interferon beta in <coref min="lymphocytes" id="C1">human T lymphocytes</coref>: an ISGF3-independent response.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Interferons</coref> exert <coref ref="C2" type="PRON" id="C3">their</coref> antiviral, antiproliferative and immunoregulatory activities by stimulating the expression of <coref min="genes" id="C4">several genes</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="genes" type="IDENT" id="C5">Such genes</coref> disclose <coref min="element" id="C6">a common element within <coref ref="C5" type="PRON" id="C7">their</coref> promoters</coref>, defined <coref ref="C6" min="element" type="IDENT" id="C8">Interferon Stimulated Response Element (ISRE)</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> binds <coref min="nuclear factor" id="C10">a nuclear factor(s) translocated from the cytoplasm to the nucleus (ISGF3)</coref> after the binding of <coref ref="C2" type="IDENT" id="C11">interferon (IFN)</coref> to the specific receptor.</sentence>
+<sentence id="S4">Here we report the induction of the synthesis and of the hydrolytic activity of <coref id="C12">phospholipase C gamma 1 (PLC gamma 1)</coref> in <coref ref="C1" min="lymphocytes" type="IDENT" id="C13">human T lymphocytes</coref> by <coref type="IDENT" id="C14">IFN-beta</coref>.</sentence>
+<sentence id="S5">The increased level of <coref ref="C12" type="IDENT" id="C15">PLC gamma 1</coref> becomes evident after 90 min of IFN-beta treatment and is still detectable after 24 h.</sentence>
+<sentence id="S6">Neither the PLC gamma 1 overexpression induced by <coref ref="C11" type="IDENT" id="C16">IFN</coref> nor the increased hydrolytic activity of <coref ref="C15" type="IDENT" id="C17">the enzyme</coref> appear to be affected by pretreatment of <coref ref="C13" type="IDENT" id="C18">the cells</coref> with <coref id="C19">the protein tyrosine kinase inhibitor genistein</coref>, <coref ref="C19" type="RELAT" id="C20">which</coref> is known to prevent the association of ISGF3 components.</sentence>
+<sentence id="S7">These results suggest that in <coref ref="C18" min="lymphocytes" type="IDENT" id="C21">human T lymphocytes</coref> <coref ref="C14" type="IDENT" id="C22">IFN-beta</coref> can activate other transcription factor(s) distinct from <coref ref="C10" type="IDENT" id="C23">ISGF3</coref> to regulate PLC gamma 1 expression.</sentence>
+<sentence id="S8">In addition, the ability of <coref ref="C17" min="enzyme" type="IDENT" id="C24">this enzyme</coref> to hydrolyse PIP2, also in the presence of <coref ref="C19" type="IDENT" id="C25">genistein</coref>, implies <coref id="C26">the possibility</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> <coref ref="C24" min="enzyme" type="IDENT" id="C28">this enzyme</coref> can exert <coref ref="C28" type="PRON" id="C29">its</coref> hydrolytic activity independently of protein tyrosine kinase activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

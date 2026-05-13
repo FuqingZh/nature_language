@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9144479">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9144479</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">CD40</coref> is a functional activation antigen and B7-independent T cell costimulatory molecule on <coref min="fibroblasts" id="C2">normal human lung fibroblasts</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">CD40</coref> is an important signaling and activation Ag found on certain bone marrow-derived cells.</sentence>
+<sentence id="S3">Recently, <coref ref="C3" type="IDENT" id="C4">CD40</coref> also has been shown to be expressed by mesenchymal cells, including <coref min="fibroblasts" id="C5">human fibroblasts</coref>.</sentence>
+<sentence id="S4">Little is known about the role of <coref ref="C4" type="IDENT" id="C6">CD40</coref> in <coref ref="C5" type="IDENT" id="C7">fibroblasts</coref>.</sentence>
+<sentence id="S5">The current study investigates <coref id="C8">the hypothesis</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> CD40 expressed on <coref ref="C2" min="fibroblasts" type="IDENT" id="C10">lung fibroblasts</coref> is an activation structure and mechanism for interaction with hemopoietic cells.</sentence>
+<sentence id="S6">Communication between <coref min="fibroblasts" id="C11">resident tissue fibroblasts</coref> and T cells is necessary for normal wound healing, and can be pathologic, resulting in tissue fibrosis.</sentence>
+<sentence id="S7">Signaling through <coref ref="C6" type="IDENT" id="C12">CD40</coref> with soluble CD40 ligand stimulated fibroblast activation, as evidenced by mobilization of nuclear factor-kappaB and by induction of the proinflammatory and chemoattractant cytokines IL-6 and IL-8.</sentence>
+<sentence id="S8">IFN-gamma-primed lung fibroblasts costimulate T lymphocyte proliferation utilizing <coref ref="C12" type="IDENT" id="C13">CD40</coref>, but not the well-studied costimulatory molecules B7-1 and B7-2.</sentence>
+<sentence id="S9">Data reported herein support <coref id="C14">the hypothesis</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> cognate interactions between <coref ref="C11" min="fibroblasts" type="IDENT" id="C16">tissue fibroblasts</coref> and infiltrating T lymphocytes, via the CD40/CD40L pathway, augment inflammation and may promote fibrogenesis by activating both cell types.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

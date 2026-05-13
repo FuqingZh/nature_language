@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7894340">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7894340</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Changes in triiodothyronine (T3) mononuclear leukocyte receptor kinetics after T3 administration and <coref min="exposures" id="C1">multiple cold-air exposures</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="exposures" type="IDENT" id="C2">Repeated cold-air exposures</coref> increase human triiodothyronine (T3) plasma clearance rates.</sentence>
+<sentence id="S3">To study the response of <coref id="C3">the nuclear T3 receptor (NT3R)</coref> in <coref ref="C2" type="IDENT" id="C4">this condition</coref>, binding characteristics were analyzed in human mononuclear leukocytes (MNL).</sentence>
+<sentence id="S4">In addition, we supplemented <coref min="group" id="C5">one group of individuals</coref> with a daily oral replacement dose of T3 to isolate the influence of serum thyroxine (T4) and thyrotropin (TSH) levels on receptor kinetics.</sentence>
+<sentence id="S5"><coref ref="C5" type="IDENT" id="C6">The subjects</coref> were exposed to cold air (4 degrees C) twice/d, 30 min/exposure, for a total of 80 exposures.</sentence>
+<sentence id="S6"><coref min="subjects" id="C7">The T3-subjects</coref> received placebo [n = 8] and <coref min="subjects" id="C8">the T3+ subjects</coref> received T3 (30 micrograms/d) [n = 8] in a double-blind fashion.</sentence>
+<sentence id="S7">Mononuclear leukocytes were isolated from peripheral blood before the cold exposure and drug regimen began, and then after every 20 exposures.</sentence>
+<sentence id="S8">The dissociation constant (Kd) and <coref id="C9">maximum binding capacity (MBC)</coref> of the NT3R values were log transformed to minimize between-subject variability.</sentence>
+<sentence id="S9">In <coref ref="C8" min="group" type="IDENT" id="C10">the T3+ group</coref>, serum total thyroxine (TT4), free T4 (FT4), and <coref id="C11">TSH</coref> were approx 50% lower than both basal and T3-values.</sentence>
+<sentence id="S10">The log10Kd increased 0.304 +/- 0.139 (p &lt; 0.04) and the log10MBC increased 0.49 +/- 0.10 (p &lt; 0.001) in <coref ref="C10" min="subjects" type="IDENT" id="C12">the T3+ subjects</coref> compared to baseline.</sentence>
+<sentence id="S11">This change in <coref ref="C9" type="IDENT" id="C13">MBC</coref> represents a 311% increase in <coref ref="C13" type="IDENT" id="C14">the MBC</coref> over baseline and a fivefold increase over placebo-treated subjects.</sentence>
+<sentence id="S12"><coref ref="C7" min="group" type="IDENT" id="C15">The T3- group</coref> showed no change in MBC over the study.</sentence>
+<sentence id="S13">These results describe for the first time the rapid modulation of <coref ref="C3" type="IDENT" id="C16">the NT3R</coref> in response to the combined influence of cold exposure and reduced circulating T4 and <coref ref="C11" type="IDENT" id="C17">TSH</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

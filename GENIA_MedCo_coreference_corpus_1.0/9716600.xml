@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9716600">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9716600</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Retinoic acid</coref> inhibits CD40 + interleukin-4-mediated IgE production in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To elucidate the role of retinoic acid (RA) in anti-CD40 + interleukin-4 (IL-4)-mediated B-cell activation, the effect of 10(-12) to 10(-6) mol/L RA was studied in anti-CD40 (1 microgram/mL) + IL-4 (5 ng/mL)-mediated proliferation and Ig synthesis by human peripheral blood mononuclear cells (PBMC) and B cells in healthy donors.</sentence>
+<sentence id="S3">Anti-CD40 + IL-4-mediated proliferation of <coref id="C2">PBMC</coref> and <coref id="C3">B cells</coref> was inhibited by <coref ref="C1" type="IDENT" id="C4">RA</coref> in a dose-dependent manner, with maximal inhibition of 62% +/- 5% in <coref ref="C2" type="IDENT" id="C5">PBMC</coref> and 55% +/- 4.4% in <coref ref="C3" type="IDENT" id="C6">B cells</coref> by <coref id="C7">all-trans RA</coref>, and 58% +/- 6.7% and 51% +/- 4.7%, respectively by <coref id="C8">13-cis RA</coref>.</sentence>
+<sentence id="S4"><coref min="synthesis" id="C9">IgE synthesis</coref> was even more markedly inhibited by <coref ref="C4" type="IDENT" id="C10">RA</coref> starting at concentrations of &gt;10(-14) mol/L for <coref ref="C6" type="IDENT" id="C11">B cells</coref> and &gt;10(-10) mol/L for <coref ref="C5" type="IDENT" id="C12">PBMC</coref>.</sentence>
+<sentence id="S5"><coref min="inhibition" id="C13">Maximal inhibition of IgE production for <coref ref="C11" type="IDENT" id="C14">B cells</coref></coref> was at 10(-8) mol/L for <coref ref="C7" type="IDENT" id="C15">all-trans RA</coref> (94% +/- 1.8%) and 96% +/- 3.2% for <coref ref="C8" type="IDENT" id="C16">13-cis RA</coref>.</sentence>
+<sentence id="S6">Low concentrations of RA inhibiting <coref ref="C9" min="synthesis" type="IDENT" id="C17">IgE synthesis</coref> (10(-10) mol/L) affected neither B-cell proliferation nor the production of IgA, IgG, and IgM.</sentence>
+<sentence id="S7">Elucidation of the mechanism involved in <coref ref="C13" min="inhibition" type="IDENT" id="C18">this inhibition of IgE production</coref> shows that epsilon germline transcription is decreased by <coref ref="C10" type="IDENT" id="C19">RA</coref>, whereas production of interferon-gamma (IFN-gamma) was not enhanced in the presence of <coref ref="C19" type="IDENT" id="C20">RA</coref>.</sentence>
+<sentence id="S8">To differentiate whether the RA effect was mediated by <coref id="C21">RA receptors alpha, beta, and gamma</coref>, the expression of the retinoic acid receptors (RAR) was examined by reverse transcriptase-polymerase chain reaction (RT-PCR).</sentence>
+<sentence id="S9">The data show that unstimulated human peripheral B cells express mRNA of <coref ref="C21" type="IDENT" id="C22">the RA receptor alpha, beta, and gamma</coref>.</sentence>
+<sentence id="S10">Using <coref min="retinoids" id="C23">retinoids with different receptor binding specificity (CD336, CD437, CD2019, CD367)</coref>, dose-dependent inhibition of <coref ref="C17" min="synthesis" type="IDENT" id="C24">IgE synthesis</coref> was shown by <coref ref="C23" min="derivates" type="IDENT" id="C25">all four derivates</coref>, but was most marked by an RA binding the alpha receptor with high specificity.</sentence>
+<sentence id="S11">Taken together, this study shows that <coref ref="C20" type="IDENT" id="C26">RA</coref> inhibits IgE production of anti-CD40 + IL-4-stimulated B cells in vitro.</sentence>
+<sentence id="S12">Copyright 1998 by The American Society of Hematology.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

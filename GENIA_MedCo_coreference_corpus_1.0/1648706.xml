@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1648706">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1648706</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Differential diagnostic value of receptors of <coref id="C1">1,25-dihydroxyvitamin D3 (calcitriol) determination in lymphocytes of children with rickets and rickets-like diseases</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The authors provide the results of studying <coref ref="C1" type="IDENT" id="C2">1,25-dihydroxyvitamin D3 (calcitriol) in <coref id="C3">lymphocytes of children with rickets and rickets-like diseases</coref></coref>.</sentence>
+<sentence id="S3">It is proposed that the character of <coref ref="C3" type="PRON" id="C4">their</coref> expression under the influence of vitamin D may be used with differential diagnostic purposes in view.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8645086">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8645086</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Heat shock induces HIV-1 replication in <coref min="cell line" id="C1">chronically infected promyelocyte cell line OM10.1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A long period of clinical latency before development of symptoms is characteristic of human immunodeficiency virus type 1 (HIV-1) infection.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C2">OM10.1</coref>, <coref ref="C2" min="cell line" type="APPOS" id="C3">a promyelocyte cell line latently infected with HIV-1</coref>, has been developed as a model for studying the mechanism of viral latency and the activation of virus expression.</sentence>
+<sentence id="S4">We found that <coref ref="C3" min="cell line" type="IDENT" id="C4">this latently infected cell line</coref> with heat shock at 42 degrees C for 2 h resulted in a high level of HIV-1 production without addition of any cytokines.</sentence>
+<sentence id="S5">The mechanism of activation was analyzed by using <coref id="C5">anti-TNF-alpha antibody</coref> and various inhibitors.</sentence>
+<sentence id="S6">Although the TNF-alpha level in culture supernatants was below the sensitivity of an ELISA assay system, addition of <coref ref="C5" type="IDENT" id="C6">anti-TNF-alpha antibody</coref> in culture medium could partially suppress <coref min="activation" id="C7">the heat shock induced HIV-1 production</coref>.</sentence>
+<sentence id="S7"><coref id="C8">Staurosporine (PKC inhibitor)</coref>, pentoxifylline (NF-kappa B inhibitor), and Ro5-3335 (HIV-1 Tat inhibitor) also inhibited significantly the heat shock induced virus activation.</sentence>
+<sentence id="S8">In particular, <coref ref="C8" type="IDENT" id="C9">staurosporine</coref> achieved approximately 90% inhibition of the HIV-1 antigen expression in heat shock-treated OM10.1 at a non-toxic concentration.</sentence>
+<sentence id="S9">Although the mechanism of <coref ref="C7" min="activation" id="C10">HIV-1 activation</coref> with heat shock has not been fully elucidated yet, it is presumed PKC plays an important role in <coref ref="C10" min="activation" type="IDENT" id="C11">HIV-1 activation</coref>.</sentence>
+<sentence id="S10">Thus, the present observations will provide a further insight into the pathogenesis of HIV-1 infections.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

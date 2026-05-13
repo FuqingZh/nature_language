@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8759721">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8759721</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="activity" id="C7">transcription factor Stat1 activity</coref> in mononuclear cell cultures and <coref id="C1">T cells</coref> by the cyclic AMP signaling pathway.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of <coref ref="C1" type="IDENT" id="C2">T cells</coref> results in a cascade of gene activation and subsequent proliferation and differentiation into effector phenotypes.</sentence>
+<sentence id="S3">The regulation of transcription factors belonging to the signal transducer and activator of transcription (STAT) family was analyzed in PHA-activated mononuclear cells and in purified T cells activated by cross-linking cell surface CD3.</sentence>
+<sentence id="S4">Cell activation resulted in a delayed induction of <coref min="activity" id="C3">STAT DNA-binding activity</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref> was sustained for several days, was composed predominantly of <coref id="C9">Stat1</coref> and Stat3, and was blocked by cycloheximide and actinomycin D.</sentence>
+<sentence id="S5">Increased Stat1 and Stat3 mRNA and protein levels were detected, respectively 4 and 24 h after activation.</sentence>
+<sentence id="S6">Stimulation of <coref min="pathway" id="C5">the cAMP signal transduction pathway</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> skews cytokine production toward a Th2 pattern, resulted in the preferential suppression of <coref ref="C7" min="activity" type="IDENT" id="C8">Stat1 activity</coref>.</sentence>
+<sentence id="S7">cAMP inhibited the induction of expression of IL-2 receptor components, but did not inhibit IL-4 receptor alpha-chain and CD69 expression or the induction of activator protein 1 transcription factors.</sentence>
+<sentence id="S8">cAMP signaling inhibited <coref ref="C9" type="IDENT" id="C10">Stat1</coref> at several different levels, including suppression of DNA binding and down-regulation of <coref ref="C10" type="IDENT" id="C11">Stat1 protein</coref> and mRNA levels.</sentence>
+<sentence id="S9">Our results demonstrate the regulation of STAT activity by <coref min="pathway" id="C12">a signaling pathway</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> regulates the T cell functional phenotype and is distinct from the cytokine-activated Janus kinase-STAT signaling pathway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

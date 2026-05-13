@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8634418">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8634418</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="pathway" id="C1">The RAR-RXR as well as <coref min="pathway" id="C2">the RXR-RXR pathway</coref></coref> is involved in signaling growth inhibition of human CD34+ erythroid progenitor cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previous studies have shown that <coref id="C3">retinoic acid (RA)</coref>, similar to tumor necrosis factor-alpha (TNF-alpha), can act as a bifunctional regulator of the growth of bone marrow progenitors, in that <coref ref="C3" type="PRON" id="C4">it</coref> can stimulate granulocyte-macrophage colony-stimulating factor (GM-CSF)- or <coref id="C5">interleukin-3 (IL-3)-</coref>induced GM colony formation, but potently inhibit <coref id="C6">G-CSF-</coref>induced growth.</sentence>
+<sentence id="S3">The present study, using highly enriched human CD34+ as well as Lin- murine bone marrow progenitor cells, demonstrates a potent inhibitory effect of <coref id="C7">9-cis-RA</coref> on burst-forming unit-erythroid (BFU-E) colony formation regardless of the cytokine stimulating growth.</sentence>
+<sentence id="S4">Specifically, <coref ref="C7" type="IDENT" id="C8">9-cis-RA</coref> potently inhibited the growth of BFU-E response to <coref id="C9">erythropoietin (Epo)</coref> (100%), <coref id="C10"><coref id="C11">stem cell factor (SCF)</coref> + <coref ref="C9" type="IDENT" id="C12">Epo</coref></coref> (92%), <coref ref="C5" type="IDENT" id="C13">IL-3</coref> + <coref ref="C9" type="IDENT" id="C14">Epo</coref> (97%), IL-4 + <coref ref="C9" type="IDENT" id="C15">Epo</coref> (88%), and IL-9 + <coref ref="C9" type="IDENT" id="C16">Epo</coref> (100%).</sentence>
+<sentence id="S5">Erythroid colony growth was also inhibited when CD34+ progenitors were seeded at one cell per well, suggesting a direct action of RA.</sentence>
+<sentence id="S6">Using synthetic ligands to <coref id="C17">retinoic acid receptors (RARs) and retinoid X receptors (RXRs)</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> selectively bind and activate RAR-RXR or RXR-RXR dimers, respectively, we dissected the involvement of <coref ref="C1" min="pathways" type="IDENT" id="C19">the two retinoid response pathways</coref> in the regulation of normal myeloid and erythroid progenitor cell growth.</sentence>
+<sentence id="S7">Transactivation studies showed that both <coref id="C20">the RAR (Ro 13-7410)</coref> and <coref min="ligands" id="C21">RXR (Ro 25-6603 and Ro 25-7386) ligands</coref> were highly selective at 100 nmol/L.</sentence>
+<sentence id="S8">At this concentration, <coref ref="C20" type="IDENT" id="C22">Ro 13-7410</coref> potently inhibited <coref ref="C6" type="IDENT" id="C23">G-CSF-</coref>stimulated myeloid as well as <coref ref="C10" type="IDENT" id="C24"><coref ref="C11" type="IDENT" id="C25">SCF</coref> + <coref ref="C9" type="IDENT" id="C26">Epo-</coref></coref>induced erythroid colony growth.</sentence>
+<sentence id="S9">At the same concentration, <coref ref="C21" type="OTHER" id="C27">Ro 25-6603 and Ro 25-7386</coref> had little or no effect on <coref ref="C23" type="IDENT" id="C28">G-CSF-</coref>induced colony formation, whereas <coref ref="C27" type="PRON" id="C29">they</coref> inhibited 75% and 53%, respectively, of <coref type="IDENT" id="C30"><coref ref="C25" type="IDENT" id="C31">SCF</coref> + <coref ref="C9" type="IDENT" id="C32">Epo-</coref></coref>stimulated BFU-E colony growth.</sentence>
+<sentence id="S10">Thus, <coref ref="C2" min="pathway" type="IDENT" id="C33">the RAR-RXR response pathway</coref> can signal growth inhibition of normal bone marrow myeloid and erythroid progenitor cells.</sentence>
+<sentence id="S11">In addition, we demonstrate a unique involvement of <coref ref="C33" min="pathway" type="IDENT" id="C34">the RXR-RXR pathway</coref> in mediating growth inhibition of erythroid but not myeloid progenitor cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

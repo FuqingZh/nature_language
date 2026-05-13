@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032271">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032271</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="cell line" id="C1"><coref min="cell line" id="C2">a mutant cell line</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> does not activate <coref id="C4">NF-kappaB</coref> in response to multiple stimuli</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Numerous genes required during the immune or inflammation response as well as the adhesion process are regulated by <coref ref="C4" type="IDENT" id="C5">nuclear factor kappaB (NF-kappaB)</coref>.</sentence>
+<sentence id="S3">Associated with <coref min="inhibitor" id="C6"><coref ref="C5" type="PRON" id="C7">its</coref> inhibitor</coref>, <coref ref="C6" type="APPOS" id="C8">I kappaB</coref>, <coref ref="C5" type="IDENT" id="C9">NF-kappaB</coref> resides as an inactive form in the cytoplasm.</sentence>
+<sentence id="S4">Upon stimulation by various agents, <coref ref="C6" type="IDENT" id="C10">I kappaB</coref> is proteolyzed and <coref ref="C9" type="IDENT" id="C11">NF-kappaB</coref> translocates to the nucleus, where <coref ref="C11" type="PRON" id="C12">it</coref> activates <coref ref="C11" type="PRON" id="C13">its</coref> target genes.</sentence>
+<sentence id="S5"><coref min="pathways" id="C14">The transduction pathways</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> lead to I kappaB inactivation remain poorly understood.</sentence>
+<sentence id="S6">In this study, we have characterized <coref ref="C1" min="mutant" type="IDENT" id="C16"><coref min="mutant" id="C17">a cellular mutant</coref>, <coref ref="C17" type="APPOS" id="C18">the 70/Z3-derived 1.3E2 murine pre-B cell line</coref>, <coref ref="C17" type="RELAT" id="C19">that</coref> does not activate <coref ref="C11" type="IDENT" id="C20">NF-kappaB</coref> in response to several stimuli</coref>.</sentence>
+<sentence id="S7">We demonstrate that upon stimulation by lipopolysaccharide, Taxol, phorbol myristate acetate, interleukin-1, or double-stranded RNA, <coref id="C21">I kappaB alpha</coref> is not degraded, as a result of an absence of induced phosphorylation on <coref min="serines" id="C22">serines 32 and 36</coref>.</sentence>
+<sentence id="S8">Neither a mutation in <coref ref="C21" type="IDENT" id="C23">I kappaB alpha</coref> nor a mutation in <coref id="C24">p50 or relA</coref>, <coref ref="C24" min="subunits" type="APPOS" id="C25">the two major subunits of <coref ref="C20" type="IDENT" id="C26">NF-kappaB</coref></coref> in <coref ref="C16" min="cell line" type="IDENT" id="C27">this cell line</coref>, accounts for this phosphorylation defect.</sentence>
+<sentence id="S9">As well as culminating in the inducible phosphorylation of <coref ref="C23" type="IDENT" id="C28">I kappaB alpha</coref> on <coref ref="C22" min="serines" type="IDENT" id="C29">serines 32 and 36</coref>, <coref id="C30">all the stimuli</coref> <coref ref="C30" min="serines" type="RELAT" id="C31">that</coref> are inactive on <coref min="cells" id="C32">1.3E2 cells</coref> exhibit a sensitivity to the antioxidant pyrrolidine dithiocarbamate (PDTC).</sentence>
+<sentence id="S10">In contrast, <coref min="stimuli" id="C33">stimuli such as hyperosmotic shock or phosphatase inhibitors</coref>, <coref ref="C33" type="RELAT" id="C34">which</coref> use PDTC-insensitive pathways, induce I kappaB alpha degradation in <coref ref="C32" type="IDENT" id="C35">1.3E2</coref>.</sentence>
+<sentence id="S11">Analysis of the redox status of <coref ref="C35" type="IDENT" id="C36">1.3E2</coref> does not reveal any difference from wild-type 70Z/3.</sentence>
+<sentence id="S12">We also report that <coref min="trans-activator" id="C37">the human T-cell leukemia virus type 1 (HTLV-1)-derived Tax trans-activator</coref> induces NF-kappaB activity in <coref ref="C36" type="IDENT" id="C38">1.3E2</coref>, suggesting that <coref ref="C37" min="protein" type="IDENT" id="C39">this viral protein</coref> does not operate via the defective pathway.</sentence>
+<sentence id="S13">Finally, we show that <coref min="molecules" id="C40">two other I kappaB molecules</coref>, <coref ref="C40" type="APPOS" id="C41">I kappaB beta and the recently identified I kappaB epsilon</coref>, are not degraded in <coref ref="C38" min="line" type="IDENT" id="C42">the 1.3E2 cell line</coref> following stimulation.</sentence>
+<sentence id="S14">Our results demonstrate that <coref ref="C42" type="IDENT" id="C43">1.3E2</coref> is a cellular transduction mutant exhibiting a defect in <coref id="C44">a step</coref> <coref ref="C44" type="RELAT" id="C45">that</coref> is required by several different stimuli to activate <coref ref="C26" type="IDENT" id="C46">NF-kappaB</coref>.</sentence>
+<sentence id="S15">In addition, this analysis suggests a common step in <coref min="pathways" id="C47">the signaling pathways</coref> <coref ref="C47" type="RELAT" id="C48">that</coref> trigger <coref ref="C28" type="IDENT" id="C49">I kappaB alpha</coref>, I kappaB beta, and I kappaB epsilon degradation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1470918">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1470918</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Targeted degradation of <coref id="C1">c-Fos</coref>, but not <coref id="C2">v-Fos</coref>, by a phosphorylation-dependent signal on <coref id="C3">c-Jun</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">The proto-oncogene products <coref ref="C1" type="IDENT" id="C5">c-Fos</coref> and <coref ref="C3" type="IDENT" id="C6">c-Jun</coref></coref> heterodimerize through <coref ref="C4" type="PRON" id="C7">their</coref> leucine zippers to form the AP-1 transcription factor.</sentence>
+<sentence id="S3">The transcriptional activity of the heterodimer is regulated by signal-dependent phosphorylation and dephosphorylation events.</sentence>
+<sentence id="S4"><coref min="stability" id="C8">The stability of <coref ref="C5" type="IDENT" id="C9">c-Fos</coref></coref> was found to also be controlled by intracellular signal transduction.</sentence>
+<sentence id="S5">In transient expression and in vitro degradation experiments, <coref ref="C8" min="stability" type="IDENT" id="C10">the stability of <coref ref="C9" type="IDENT" id="C11">c-Fos</coref></coref> was decreased when <coref ref="C11" type="IDENT" id="C12">the protein</coref> was dimerized with <coref ref="C6" min="c-Jun" type="OTHER" id="C13">phosphorylated c-Jun</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" min="c-Jun protein" type="OTHER" id="C14">c-Jun protein isolated from phorbol ester-induced cells</coref> did not target <coref ref="C11" type="IDENT" id="C15">c-Fos</coref> for degradation, which suggests that <coref ref="C15" type="IDENT" id="C16">c-Fos</coref> is transiently stabilized after stimulation of cell growth.</sentence>
+<sentence id="S7"><coref ref="C2" type="IDENT" id="C17">v-Fos protein</coref>, <coref ref="C17" type="APPOS" id="C18">the retroviral counterpart of <coref ref="C16" type="IDENT" id="C19">c-Fos</coref></coref>, was not susceptible to degradation targeted by <coref ref="C14" type="IDENT" id="C20">c-Jun</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

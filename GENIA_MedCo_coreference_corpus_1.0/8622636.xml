@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8622636">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8622636</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibitory effect of <coref id="C1">E3330</coref>, <coref ref="C1" min="derivative" type="APPOS" id="C2">a novel quinone derivative able to suppress tumor necrosis factor-alpha generation</coref>, on <coref min="activation" id="C3">activation of <coref id="C4">nuclear factor-kappa B</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5">(2E)-3-[5-(2,3-Dimethoxy-6-methyl-1,4-benzoquinoyl)]-2-nonyl-2- propenoic acid (E3330)</coref>, is a novel agent with hepatoprotective activity.</sentence>
+<sentence id="S3">We report the effect of <coref ref="C1" type="IDENT" id="C6">E3330</coref> on <coref min="activation" id="C7">transcriptional activation of <coref id="C8">tumor necrosis factor (TNF)-alpha gene</coref></coref> and on <coref ref="C3" min="activation" type="IDENT" id="C9">nuclear factor (NF)-kappa B activation</coref>.</sentence>
+<sentence id="S4">Nuclear run-on experiments showed that <coref ref="C6" type="IDENT" id="C10">E3330</coref> decreases <coref ref="C7" min="activation" type="IDENT" id="C11">transcriptional activation of <coref ref="C8" type="IDENT" id="C12">TNF-alpha gene</coref> induced by <coref min="stimulation" id="C13">lipopolysaccharide (LPS) stimulation in human peripheral monocytes</coref></coref>.</sentence>
+<sentence id="S5">To investigate the inhibitory mechanisms, we constructed <coref min="gene" id="C14">a secreted-type placental alkaline phosphatase (PLAP) reporter gene</coref> <coref ref="C14" type="RELAT" id="C15">whose</coref> transcription is controlled by <coref min="promoter" id="C16">a 1.4-kb human TNF-alpha promoter</coref>.</sentence>
+<sentence id="S6">A stable transformant of <coref ref="C14" min="gene" type="IDENT" id="C17">the PLAP reporter gene</coref> derived from human monocytic cell line showed very little activity on <coref ref="C16" type="IDENT" id="C18">the promoter</coref> before stimulation, whereas <coref ref="C13" min="stimulation" type="IDENT" id="C19">LPS stimulation</coref> led to a dramatic increase in PLAP activity.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C20">E3330</coref> inhibited this induced promoter activity in a dose-dependent manner.</sentence>
+<sentence id="S8">There are <coref min="sites" id="C21">four putative NF-kappa B binding sites (kappa B-1, kappa B-2, kappa B-3, kappa B-4) in human TNF-alpha promoter</coref>.</sentence>
+<sentence id="S9">By using mutated promoter-PLAP plasmids, we established that <coref ref="C21" min="sites" type="IDENT" id="C22">these NF-kappa B sites</coref> were necessary for induction of TNF-alpha transcription on stimulation with <coref id="C23">LPS</coref>.</sentence>
+<sentence id="S10">A gel retardation experiment with synthetic double-stranded oligonucleotides showed that activated NF-kappa B consisting of p50/p65 heterodimer bound to all four putative NF-kappa B DNA probes, suggesting that <coref ref="C21" min="sites" type="IDENT" id="C24">all four putative NF-kappa B recognition sites</coref> play an important role in inducible TNF-alpha expression.</sentence>
+<sentence id="S11"><coref ref="C20" type="IDENT" id="C25">E3330</coref> decreased activated NF-kappa B in <coref id="C26">nuclei</coref>, suggesting that <coref ref="C25" type="IDENT" id="C27">E3330</coref> inhibits <coref ref="C9" min="activation" type="IDENT" id="C28">NF-kappa B activation</coref> and/or translocation of <coref ref="C26" type="IDENT" id="C29">the nuclei</coref>.</sentence>
+<sentence id="S12">Western blotting analysis with anti-I kappa B-alpha antibody indicated that <coref ref="C27" type="IDENT" id="C30">E3330</coref> inhibited degradation of <coref id="C31">I kappa B-alpha</coref>, <coref ref="C31" type="RELAT" id="C32">which</coref> is an inhibitory protein of <coref ref="C4" id="C33">NF-kappa B</coref>, in <coref ref="C23" type="IDENT" id="C34">LPS-</coref>stimulated monocytes.</sentence>
+<sentence id="S13"><coref ref="C30" type="IDENT" id="C35">E3330</coref> may suppress the production of active oxygen species serving as common messengers to activate <coref ref="C33" type="IDENT" id="C36">NF-kappa B</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

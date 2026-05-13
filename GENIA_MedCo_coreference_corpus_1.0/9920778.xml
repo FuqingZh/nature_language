@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9920778">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9920778</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Imbalanced expression of <coref min="isoforms" id="C1">the glucocorticoid receptor isoforms</coref> in cultured lymphocytes from a patient with systemic glucocorticoid resistance and chronic lymphocytic leukemia.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The human glucocorticoid receptor (GR) is expressed as <coref ref="C1" min="isoforms" type="IDENT" id="C2">two alternatively spliced isoforms</coref>, <coref ref="C2" type="APPOS" id="C3"><coref id="C4">GRalpha</coref> and <coref id="C5">GRbeta</coref></coref>.</sentence>
+<sentence id="S3">Whereas <coref ref="C4" type="IDENT" id="C6">GRalpha</coref> is a hormone-activated transcription factor, <coref ref="C5" type="IDENT" id="C7">GRbeta</coref> does not bind <coref id="C8">glucocorticoids (GCs)</coref>, is transcriptionally inactive, and is a potential inhibitor of activated GRalpha.</sentence>
+<sentence id="S4">Differential expression of <coref ref="C2" min="isoforms" type="IDENT" id="C9">GR isoforms</coref> may play a role in generalized or tissue-specific GC resistance.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C10">GCs</coref> induce apoptosis in neoplastic lymphoid cells; and, defective apoptosis is implicated in the genesis of <coref min="leukemia" id="C11">chronic lymphocytic leukemia (CLL)</coref>.</sentence>
+<sentence id="S6">We studied a patient with generalized GC resistance and <coref ref="C11" type="IDENT" id="C12">CLL</coref>.</sentence>
+<sentence id="S7"><coref min="number" id="C13">GR number</coref> in the patient's transformed lymphocytes was approximately one half <coref ref="C13" type="RELAT" id="C14">that</coref> of control cells with a approximately 10-fold reduction in binding affinity for dexamethasone.</sentence>
+<sentence id="S8">In vitro apoptosis induction in CLL cells was delayed in response to <coref ref="C10" type="IDENT" id="C15">GCs</coref>, but not to other apoptosis inducers.</sentence>
+<sentence id="S9">Sequencing of the GR cDNA and gene including the 2.3-kb coding region, the intron/exon junctions, the known 5'-regulatory region, and approximately 300 bp of the 3'-region revealed no alterations.</sentence>
+<sentence id="S10">Western blot with an N-terminal antibody showed normal levels of immunoreactive GR, but quantitative analysis with isoform-specific C-terminal antibodies revealed a markedly reduced GRalpha expression, and high GRbeta expression.</sentence>
+<sentence id="S11">These findings indicate that imbalanced expression of <coref ref="C9" min="isoforms" type="IDENT" id="C16">the GR isoforms</coref> may be a mechanism of GC resistance, and may have implications for tumorigenesis by enhancing cell survival.</sentence>
+<sentence id="S12">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

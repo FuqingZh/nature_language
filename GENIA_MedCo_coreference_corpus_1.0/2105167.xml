@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2105167">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2105167</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reactivity of lymphocytes to a progesterone receptor-specific monoclonal antibody.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this study we present evidence for reactivity of <coref min="lymphocytes" id="C1">pregnancy lymphocytes</coref>, but not <coref min="lymphocytes" id="C2">nonpregnancy lymphocytes</coref>, with <coref min="mpri" id="C3">the progesterone receptor-specific monoclonal antibody mPRI</coref>.</sentence>
+<sentence id="S3">Using an avidin-biotin peroxidase detection system, we found a nuclear staining in 14.6 +/- 3.7% (mean +/- SEM, N = 27) of <coref ref="C1" min="lymphocytes" type="IDENT" id="C4">pregnancy lymphocytes</coref>, while only 0.47 +/- 0.33% (mean +/- SEM, N = 15) of <coref ref="C2" min="lymphocytes" type="IDENT" id="C5">nonpregnancy lymphocytes</coref> reacted with <coref ref="C3" type="IDENT" id="C6">the antibody</coref>.</sentence>
+<sentence id="S4">To characterize the receptor-bearing subset, CD8+ and CD4+ cells were depleted by complement-dependent lysis.</sentence>
+<sentence id="S5">Depletion of CD8+ cells was accompanied by 62 +/- 18% loss of progesterone receptor-bearing cells, while depletion of CD4+ cells resulted in a twofold increase in the number of positively staining lymphocytes.</sentence>
+<sentence id="S6">In <coref ref="C5" min="lymphocytes" type="IDENT" id="C7">nonpregnancy lymphocytes</coref> a 3-day PHA treatment, as well as allogeneic stimulation, resulted in a significant increase in the number of receptor-containing cells.</sentence>
+<sentence id="S7">These results suggest that <coref ref="C4" min="lymphocytes" type="IDENT" id="C8">pregnancy, but not nonpregnancy, lymphocytes</coref> contain <coref min="structures" id="C9">progesterone binding structures</coref>, and that <coref ref="C9" type="PRON" id="C10">these</coref> are inducible by mitogenic or alloantigenic stimuli.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

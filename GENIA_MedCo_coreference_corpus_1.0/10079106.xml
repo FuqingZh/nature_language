@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10079106">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10079106</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Selective activation and functional significance of <coref min="kinase" id="C1">p38alpha mitogen-activated protein kinase</coref> in lipopolysaccharide-stimulated neutrophils.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of leukocytes by proinflammatory stimuli selectively initiates intracellular signal transduction via sequential phosphorylation of kinases.</sentence>
+<sentence id="S3"><coref min="stimulation" id="C2">Lipopolysaccharide (LPS) stimulation of <coref min="neutrophils" id="C3">human neutrophils</coref></coref> is known to result in <coref min="activation" id="C4">activation of <coref min="kinase" id="C5">p38 mitogen-activated protein kinase (MAPk);</coref></coref> however, the upstream activator(s) of <coref ref="C5" type="IDENT" id="C6">p38 MAPk</coref> is unknown, and consequences of <coref ref="C4" min="activation" type="IDENT" id="C7">p38 MAPk activation</coref> remain largely undefined.</sentence>
+<sentence id="S4">We investigated <coref id="C8">the MAPk kinase (MKK)</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> activates <coref ref="C6" type="IDENT" id="C10">p38 MAPk</coref> in response to LPS, <coref min="isoforms" id="C11"><coref min="isoforms" id="C12">the p38 MAPk isoforms</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> are activated as part of this pathway</coref>, and the functional responses affected by <coref ref="C7" min="activation" type="IDENT" id="C14">p38 MAPk activation</coref>.</sentence>
+<sentence id="S5">Although MKK3, MKK4, and MKK6 all activated <coref ref="C10" type="IDENT" id="C15">p38 MAPk</coref> in experimental models, only MKK3 was found to activate recombinant p38 MAPk in LPS-treated neutrophils.</sentence>
+<sentence id="S6">Of <coref ref="C11" min="isoforms" type="IDENT" id="C16">p38 MAPk isoforms studied</coref>, only p38alpha and p38delta were detected in <coref ref="C3" type="IDENT" id="C17">neutrophils</coref>.</sentence>
+<sentence id="S7">LPS stimulation selectively activated p38alpha.</sentence>
+<sentence id="S8">Specific inhibitors of <coref ref="C1" type="IDENT" id="C18">p38alpha MAPk</coref> blocked LPS-induced adhesion, <coref min="activation" id="C19">nuclear factor-kappa B (NF-kappaB) activation</coref>, and <coref min="synthesis" id="C20">synthesis of <coref id="C21">tumor necrosis factor-alpha (TNF-alpha)</coref></coref>.</sentence>
+<sentence id="S9">Inhibition of <coref ref="C18" type="IDENT" id="C22">p38alpha MAPk</coref> resulted in a transient decrease in TNF-alpha mRNA accumulation but persistent loss of <coref ref="C20" min="synthesis" type="IDENT" id="C23">TNF-alpha synthesis</coref>.</sentence>
+<sentence id="S10">These findings support <coref id="C24">a pathway</coref> by <coref ref="C24" type="RELAT" id="C25">which</coref> <coref ref="C2" min="stimulation" type="IDENT" id="C26">LPS stimulation of <coref ref="C17" type="IDENT" id="C27">neutrophils</coref></coref> results in activation of <coref type="IDENT" id="C28">MKK3</coref>, <coref ref="C28" type="RELAT" id="C29">which</coref> in turn activates <coref ref="C22" type="IDENT" id="C30">p38alpha MAPk</coref>, ultimately regulating adhesion, <coref ref="C19" min="activation" type="IDENT" id="C31">NF-kappaB activation</coref>, enhanced gene expression of <coref ref="C21" type="IDENT" id="C32">TNF-alpha</coref>, and regulation of <coref ref="C23" min="synthesis" type="IDENT" id="C33">TNF-alpha synthesis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

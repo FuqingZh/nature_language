@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9052735">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9052735</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="region" id="C1">A negative regulatory region containing <coref id="C2">a glucocorticosteroid response element (nGRE)</coref></coref> in <coref min="gene" id="C3">the human interleukin-1beta gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Interleukin-1 beta (IL-1beta) is one of the most important inflammatory mediators in human inflammatory and immunological diseases.</sentence>
+<sentence id="S3">The regulation of human IL-1beta gene expression has been studied for several years, and a few regulatory elements have been discovered in the promoter region.</sentence>
+<sentence id="S4">However, little is known about <coref min="regulation" id="C4">negative regulation of IL-1beta expression at the transcriptional level</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> may play an important role in anti-inflammatory and immunosuppressive effects.</sentence>
+<sentence id="S5">We have identified a negative regulatory element located in <coref min="region" id="C6">the region between -685 and -395</coref>.</sentence>
+<sentence id="S6">Within <coref ref="C6" min="region" type="IDENT" id="C7">this region</coref>, <coref min="site" id="C8">a 19-bp nuclear factor binding site (-570 to -552)</coref> was characterized by DNase I footprinting and electromobility shift assay.</sentence>
+<sentence id="S7"><coref min="sequence" id="C9">A consensus sequence for <coref ref="C2" type="IDENT" id="C10">a negative glucocorticoid response element (nGRE)</coref></coref> and a transcription activator protein-2 binding site were noted within this footprint.</sentence>
+<sentence id="S8">Functional studies showed a 2.5-fold increase in promoter activity when <coref ref="C8" min="site" type="IDENT" id="C11">this 19-bp binding site</coref> was deleted in the reporter constructs IL-1beta/CAT and IL-1beta/SV40 promoter/CAT.</sentence>
+<sentence id="S9">Dexamethasone (10(-8) M) repressed chloramphenicol acetyltransferase (CAT) production by 75% in the wild-type fragment but not in a deletion mutant lacking <coref ref="C11" min="site" type="IDENT" id="C12">the 19-bp site</coref>.</sentence>
+<sentence id="S10"><coref min="protein" id="C13">A protein of about 150 kD</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> bound to <coref ref="C9" min="sequence" type="IDENT" id="C15">this negative regulatory sequence</coref> was identified by UV cross-linking.</sentence>
+<sentence id="S11">This is the first description of <coref ref="C1" min="region" type="IDENT" id="C16">a negative regulatory region responsive to glucocorticoids</coref> in <coref ref="C3" min="gene" type="IDENT" id="C17">a cytokine gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

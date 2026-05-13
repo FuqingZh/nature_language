@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8593831">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8593831</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of vitamin D receptor-retinoid X receptor-vitamin D response element complex formation by <coref min="extracts" id="C1">nuclear extracts of <coref id="C2">vitamin D-</coref>resistant New World primate cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Most New World primate (NWP) genera evolved to require high circulating levels of steroid hormones and <coref ref="C2" type="IDENT" id="C3">vitamin D</coref>.</sentence>
+<sentence id="S3">We hypothesized that <coref id="C4">an intracellular vitamin D binding protein (IDBP)</coref>, present in both nuclear and cytoplasmic fractions of NWP cells, or another protein(s) may cause or contribute to the steroid hormone-resistant state in NWP by disruption of the receptor dimerization process and/or by interference of receptor complex binding to the consensus response elements present in the enhancer regions of steroid-responsive genes.</sentence>
+<sentence id="S4">We employed electromobility shift assay (EMSA) to screen for the presence of proteins capable of binding to <coref id="C5">the vitamin D response element (VDRE)</coref>.</sentence>
+<sentence id="S5"><coref min="extracts" id="C6">Nuclear and post-nuclear extracts</coref> were prepared from two B-lymphoblastoid cell lines known to be representative of the vitamin D-resistant and wild type phenotypes, respectively.</sentence>
+<sentence id="S6"><coref ref="C6" type="IDENT" id="C7">The extracts</coref> were compared for <coref ref="C7" type="IDENT" id="C8">their</coref> ability to retard the migration of radiolabeled double stranded oligomers representative of the VDREs of the human osteocalcin and the mouse osteopontin gene promoters.</sentence>
+<sentence id="S7">A specific, retarded band containing VDR-RXR was identified when wild type cell but not when <coref ref="C3" type="IDENT" id="C9"><coref ref="C1" min="extracts" type="IDENT" id="C10">vitamin D-</coref>resistant cell nuclear extract</coref> was used in the binding reaction with either probe.</sentence>
+<sentence id="S8">In addition, <coref ref="C9" type="IDENT" id="C11"><coref ref="C10" min="extracts" type="IDENT" id="C12">vitamin D-</coref>resistant cell nuclear extract</coref> contained <coref id="C13">a protein(s)</coref> <coref ref="C13" type="IDENT" id="C14">which</coref> was bound specifically to <coref ref="C5" type="IDENT" id="C15">the VDRE</coref> and was capable of completely inhibiting VDR-RXR-VDRE complex formation; these effects were not demonstrated with nuclear extract from the wild type cell line or with the post-nuclear extract of <coref ref="C11" type="IDENT" id="C16">the vitamin D-</coref>resistant cell line.</sentence>
+<sentence id="S9">We conclude that a VDRE-binding protein(s), distinct from <coref ref="C4" type="IDENT" id="C17">IDBP</coref> and present in nuclear extract of cells from a prototypical vitamin D-resistant NWP, is capable of inhibiting normal VDR-RXR heterodimer binding to <coref ref="C15" type="IDENT" id="C18">the VDRE</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

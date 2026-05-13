@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1658795">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1658795</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Clone pAT 133</coref> identifies <coref id="C2">a gene</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> encodes another human member of a class of growth factor-induced genes with almost identical zinc-finger domains.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We report the structure and regulation of a gene represented by <coref ref="C1" type="IDENT" id="C4">clone pAT 133</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> is induced upon transition from <coref id="C6">a resting state (G0)</coref> through the early phase of <coref min="cell cycle" id="C7">the cell cycle (G1)</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="gene" type="IDENT" id="C8">The pAT 133 gene</coref> is immediately induced, with FOS-like kinetics, in <coref id="C9">human T cells</coref> and in <coref id="C10">fibroblasts</coref>.</sentence>
+<sentence id="S4">Primary structure analysis showed that <coref ref="C8" min="protein" type="IDENT" id="C11">the encoded protein</coref> contains three tandem zinc-finger sequences of the type Cys2-Xaa12-His2.</sentence>
+<sentence id="S5"><coref min="region" id="C12">This zinc-finger region</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> is thought to bind DNA in a sequence-specific manner, is similar (greater than 80% on the amino acid level) to two previously described transcription factors <coref id="C14">pAT 225/EGR1</coref> and <coref id="C15">pAT 591/EGR2</coref>.</sentence>
+<sentence id="S6">Except for the conserved zinc-finger domains, the amino acid sequences of <coref min="proteins" id="C16">the three proteins</coref> are distinct.</sentence>
+<sentence id="S7">This structural similarity suggests that <coref ref="C8" min="gene" type="IDENT" id="C17">the pAT 133 gene</coref> encodes a transcription factor with a specific biological function.</sentence>
+<sentence id="S8">Comparing the regulation of <coref ref="C16" type="IDENT" id="C18">these related zinc-finger-encoding genes</coref> showed coordinate induction upon mitogenic stimulation of <coref ref="C9" min="T lymphocytes" type="OTHER" id="C19">resting T lymphocytes</coref> and of <coref ref="C10" min="fibroblasts" type="OTHER" id="C20">resting fibroblasts</coref>.</sentence>
+<sentence id="S9">However, upon transition from <coref ref="C7" type="OTHER" id="C21">a proliferating (G1)</coref> to <coref ref="C6" type="IDENT" id="C22">a resting state</coref> of the cell cycle <coref ref="C18" min="genes" type="IDENT" id="C23">the three genes</coref> were differently regulated.</sentence>
+<sentence id="S10">In <coref min="U937 cells" id="C24">human histiocytic U937 cells</coref> mRNA of <coref ref="C17" type="IDENT" id="C25">clone pAT 133</coref> was constitutively expressed, whereas mRNA of <coref ref="C14" type="IDENT" id="C26">pAT 225/EGR1</coref> was induced upon induction of terminal differentiation.</sentence>
+<sentence id="S11">In contrast mRNA representing <coref ref="C15" type="IDENT" id="C27">pAT 591/EGR2</coref> was not expressed in <coref ref="C24" type="IDENT" id="C28">these cells</coref>.</sentence>
+<sentence id="S12">This difference in gene regulation suggests distinct biological roles in the control of cell proliferation for the respective proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

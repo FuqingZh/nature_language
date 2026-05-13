@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8077660">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8077660</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">phospholipase D</coref> in <coref id="C2">the activation of <coref id="C3">transcription factor AP-1</coref> in <coref id="C4">human T lymphoid Jurkat cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The induction of <coref ref="C3" min="factor" type="IDENT" id="C5">the AP-1 transcription factor</coref> has been ascribed to the early events leading to <coref id="C6">T lymphocyte activation</coref>.</sentence>
+<sentence id="S3">We have examined <coref id="C7">the possibility</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> stimulation of <coref ref="C1" type="IDENT" id="C9">phospholipase D (PLD)</coref> may regulate <coref ref="C2" min="activation" type="IDENT" id="C10">activation of <coref ref="C5" min="factor" type="IDENT" id="C11">transcription factor AP-1</coref> in <coref ref="C4" min="cells" type="IDENT" id="C12">human T cells</coref></coref> by transfecting <coref ref="C12" min="cells" type="IDENT" id="C13">human T lymphocyte Jurkat cells</coref> with a plasmid containing an AP-1 enhancer element and a chloramphenicol acetyltransferase reporter gene.</sentence>
+<sentence id="S4">We have detected activatable PLD in <coref ref="C13" min="cells" type="IDENT" id="C14">Jurkat cells</coref>, and we have found that addition of <coref id="C15">phosphatidic acid (PA)</coref>, <coref ref="C15" type="APPOS" id="C16">the physiologic product of PLD action on phospholipids</coref>, is rapidly incorporated into <coref ref="C14" min="cells" type="IDENT" id="C17">Jurkat cells</coref> and leads to <coref ref="C10" min="activation" type="IDENT" id="C18">activation of <coref ref="C11" min="factor" type="IDENT" id="C19">transcription factor AP-1</coref></coref>.</sentence>
+<sentence id="S5">Treatment of <coref ref="C17" min="cells" type="IDENT" id="C20">Jurkat cells</coref> with <coref id="C21">anti-CD3 mAb</coref> activated both <coref ref="C9" type="IDENT" id="C22">PLD</coref> and <coref ref="C19" min="factor" type="IDENT" id="C23">transcription factor AP-1</coref>.</sentence>
+<sentence id="S6"><coref id="C24">Wortmannin</coref>, <coref ref="C24" type="APPOS" id="C25">an inhibitor of receptor-coupled PLD activation</coref>, blocked the anti-CD3-induced increases in both <coref id="C26">PLD activity</coref> and <coref id="C27">AP-1 enhancer activity</coref>.</sentence>
+<sentence id="S7">We found a good correlation in the transfected cells between PLD activation and <coref min="induction" id="C28">induction of <coref ref="C27" min="activity" type="IDENT" id="C29">AP-1 enhancer activity</coref></coref> under different experimental conditions.</sentence>
+<sentence id="S8">Furthermore, <coref id="C30">ethanol</coref>, <coref ref="C30" type="APPOS" id="C31">an inhibitor of the PLD pathway</coref>, blocked the anti-CD3-stimulated AP-1 enhancer activity.</sentence>
+<sentence id="S9">However, this anti-CD3-mediated response was not inhibited by <coref id="C32">neomycin</coref>, <coref ref="C32" type="APPOS" id="C33">an inhibitor of phosphoinositide hydrolysis</coref>.</sentence>
+<sentence id="S10">The increases in <coref ref="C29" min="activity" type="IDENT" id="C34">AP-1 enhancer activity</coref> induced by <coref ref="C15" type="IDENT" id="C35">PA</coref> or <coref ref="C21" type="IDENT" id="C36">anti-CD3 mAb</coref> were efficiently abrogated by the presence of <coref id="C37">propranolol</coref>, <coref ref="C37" type="APPOS" id="C38">an inhibitor of PA phosphohydrolase and protein kinase C (PKC)</coref>.</sentence>
+<sentence id="S11">Furthermore, <coref ref="C35" type="IDENT" id="C39">the PA</coref>- and <coref ref="C36" type="IDENT" id="C40">the anti-CD3-</coref>induced increases in <coref ref="C34" min="activity" type="IDENT" id="C41">AP-1 enhancer activity</coref> were blocked by the presence of PKC inhibitors or by PKC down-regulation.</sentence>
+<sentence id="S12">These data indicate that PLD stimulation can activate <coref ref="C19" min="factor" type="IDENT" id="C42">the transcription factor AP-1</coref> in <coref ref="C17" type="IDENT" id="C43">T lymphocytes</coref>, and suggest that the <coref ref="C28" min="induction" type="IDENT" id="C44">induction of <coref ref="C41" min="activity" type="IDENT" id="C45">AP-1 enhancer factor activity</coref></coref> by <coref ref="C35" type="IDENT" id="C46">PA</coref> is mediated via PKC stimulation, either through a direct activating effect of <coref ref="C46" type="IDENT" id="C47">PA</coref> or through PA-derived diacylglycerol formation.</sentence>
+<sentence id="S13">These data also provide evidence for a role of PLD-derived lipids in <coref ref="C44" min="induction" type="IDENT" id="C48">the induction of <coref ref="C45" min="activity" type="IDENT" id="C49">AP-1 enhancer activity</coref></coref> resulting from stimulation of the TCR/CD3 complex, suggesting that increased <coref ref="C26" min="activity" type="IDENT" id="C50">PLD activity</coref> can play an important role in <coref ref="C6" min="activation" type="IDENT" id="C51">T lymphocyte activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

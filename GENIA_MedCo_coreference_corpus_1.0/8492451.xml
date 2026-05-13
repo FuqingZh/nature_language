@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8492451">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8492451</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[The trend of molecular biology study on eosinophils]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recently, many investigators have been interested in the study on eosinophil biology since genes association with eosinophils such as interleukin-5 or <coref min="GRANULE PROTEINS" id="C1">eosinophil <coref id="C2">granule proteins</coref> (EPO, ECP, EDN, MBP, and CLC)</coref>, were isolated.</sentence>
+<sentence id="S3">However, the molecular basis for the commitment of progenitors to the eosinophil lineage has not been determined.</sentence>
+<sentence id="S4"><coref id="C3">The mechanism</coref> by <coref ref="C3" type="RELAT" id="C4">which</coref> eosinophil-specific genes encoding <coref ref="C1" min="GRANULE PROTEINS" type="OTHER" id="C5">primary and secondary <coref ref="C2" type="IDENT" id="C6">granule proteins</coref> (e.g. ECP, EDN, EPO, MBP, and CLC)</coref> are expressed and regulated during eosinophilopoiesis is also unknown.</sentence>
+<sentence id="S5">In this paper, I described the characterization of genes encoding <coref ref="C1" min="GRANULE PROTEINS" type="IDENT" id="C7">eosinophil <coref ref="C6" type="IDENT" id="C8">granule proteins</coref></coref> and the mRNA expression of GATA-1 binding transcription factor during eosinophil differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

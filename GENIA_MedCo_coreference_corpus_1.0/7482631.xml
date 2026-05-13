@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7482631">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7482631</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="binding" id="C1">dexamethasone binding to human glucocorticoid receptor</coref> by New World primate cell extracts.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To determine if New World primates express <coref id="C2">an inhibitor</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> influences glucocorticoid receptor (GR) binding characteristics, we examined <coref min="binding" id="C4">[3H]dexamethasone binding</coref> in <coref min="cytosol" id="C5">cytosol prepared from <coref min="cells" id="C6">B95-8 lymphoid cells</coref></coref>, derived from the cotton top tamarin (Saguinus oedipus), in combination with cytosol prepared from human or rat tissues.</sentence>
+<sentence id="S3"><coref ref="C5" min="cytosol" type="IDENT" id="C7">B95-8 cytosol</coref> inhibited specific binding of <coref id="C8">[3H]dexamethasone</coref> (P &lt; 0.01) when mixed with <coref min="cytosol" id="C9">cytosol prepared from either a human lymphoid cell line (HL) or rat thymus</coref>.</sentence>
+<sentence id="S4">The inhibitory activity was heat labile and trypsin sensitive.</sentence>
+<sentence id="S5">Peak inhibitory activity was found in the 150-200 kd fractions after Sephacryl G-200 ultrafiltration.</sentence>
+<sentence id="S6">Scatchard analysis of <coref ref="C4" min="binding" type="IDENT" id="C10">[3H]dexamethasone binding</coref> using <coref min="cytosol" id="C11">mixed cytosol</coref> showed a diminished GR apparent binding affinity when compared to <coref ref="C9" min="cytosol" type="IDENT" id="C12">HL cytosol</coref>.</sentence>
+<sentence id="S7">Kinetic studies using <coref ref="C11" min="cytosol" type="IDENT" id="C13">mixed cytosol</coref> indicated that <coref ref="C7" min="cytosol" type="IDENT" id="C14">B95-8 cytosol</coref> did not affect the apparent dissociation rate of <coref ref="C8" type="IDENT" id="C15">[3H]dexamethasone</coref>.</sentence>
+<sentence id="S8">These data demonstrate that <coref ref="C6" min="vrlld" type="IDENT" id="C16">B95-8 cells</coref> contain <coref min="inhibitor" id="C17">a competitive inhibitor</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> prevents <coref ref="C1" min="binding" type="IDENT" id="C19">binding of <coref ref="C15" type="IDENT" id="C20">dexamethasone</coref> to <coref ref="C20" type="PRON" id="C21">its</coref> cognate receptor</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

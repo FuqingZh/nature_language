@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9933632">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9933632</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">NF-kappaB activation is a critical regulator of human granulocyte apoptosis in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">During beneficial inflammation, potentially tissue-damaging granulocytes undergo <coref id="C1">apoptosis</coref> before being cleared by phagocytes in a non-phlogistic manner.</sentence>
+<sentence id="S3">Here we show that the rate of constitutive apoptosis in human neutrophils and eosinophils is greatly accelerated in both a rapid and concentration-dependent manner by <coref min="gliotoxin" id="C2">the fungal metabolite gliotoxin</coref>, but not by <coref ref="C2" type="PRON" id="C3">its</coref> inactive analog methylthiogliotoxin.</sentence>
+<sentence id="S4">This induction of <coref ref="C1" type="IDENT" id="C4">apoptosis</coref> was abolished by the caspase inhibitor zVAD-fmk, correlated with the inhibition of <coref id="C5">nuclear factor-kappa B (NF-kappaB)</coref>, and was mimicked by <coref min="peptide" id="C6">a cell permeable inhibitory peptide of <coref ref="C5" type="IDENT" id="C7">NF-kappaB</coref></coref>, <coref ref="C6" type="APPOS" id="C8">SN-50;</coref> <coref min="imhibitors" id="C9">other NF-kappaB inhibitors</coref>, <coref ref="C9" type="APPOS" id="C10">curcumin and pyrrolidine dithiocarbamate;</coref> and <coref min="inhibitor" id="C11">the proteasome inhibitor</coref>, <coref ref="C11" type="APPOS" id="C12">MG-132</coref>.</sentence>
+<sentence id="S5">Gliotoxin also augmented dramatically the early (2-6 h) pro-apoptotic effects of <coref id="C13">tumor necrosis factor-alpha (TNF-alpha)</coref> in <coref id="C14">neutrophils</coref> and unmasked the ability of <coref ref="C13" type="IDENT" id="C15">TNF-alpha</coref> to induce eosinophil apoptosis.</sentence>
+<sentence id="S6">In <coref ref="C14" type="IDENT" id="C16">neutrophils</coref>, <coref ref="C15" type="IDENT" id="C17">TNF-alpha</coref> caused a gliotoxin-inhibitable activation of an inducible form of <coref ref="C7" type="IDENT" id="C18">NF-kappaB</coref>, <coref id="C19">a response</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> may underlie the ability of <coref ref="C17" type="IDENT" id="C21">TNF-alpha</coref> to delay <coref ref="C4" type="IDENT" id="C22">apoptosis</coref> at later times (12-24 h) and limit <coref ref="C22" type="PRON" id="C23">its</coref> early killing effect.</sentence>
+<sentence id="S7">Furthermore, <coref id="C24">cycloheximide</coref> displayed a similar capacity to enhance TNF-alpha induced neutrophil apoptosis even at time points when <coref ref="C24" min="cycloheximide" type="IDENT" id="C25">cycloheximide alone</coref> had no pro-apoptotic effect, suggesting that <coref ref="C18" type="IDENT" id="C26">NF-kappaB</coref> may regulate the production of <coref id="C27">protein(s)</coref> <coref ref="C27" type="RELAT" id="C28">which</coref> protect <coref ref="C16" type="IDENT" id="C29">neutrophils</coref> from the cytotoxic effects of <coref ref="C21" type="IDENT" id="C30">TNF-alpha</coref>.</sentence>
+<sentence id="S8">These data shed light on the biochemical and molecular mechanisms regulating human granulocyte apoptosis and, in particular, indicate that <coref ref="C26" min="transcription factor" type="IDENT" id="C31">the transcription factor NF-kappaB</coref> plays a crucial role in regulating the physiological cell death pathway in granulocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

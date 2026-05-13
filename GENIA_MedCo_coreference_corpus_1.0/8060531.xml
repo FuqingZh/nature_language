@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8060531">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8060531</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Tat-binding protein 7</coref> is <coref id="C2">a subunit of <coref id="C3">the 26S protease</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Subunit 6 (S6)</coref>, <coref ref="C4" type="APPOS" id="C5">an integral component of <coref ref="C3" min="protease" type="IDENT" id="C6">the 26S protease</coref> from human erythrocytes</coref>, has been studied by <coref id="C7">SDS-PAGE</coref>, peptide mapping and sequence analysis.</sentence>
+<sentence id="S3"><coref ref="C4" type="IDENT" id="C8">S6</coref> was cleaved with CNBr and <coref id="C9">three internal peptides</coref> were sequenced.</sentence>
+<sentence id="S4">A comparison with known proteins in Genbank revealed that <coref ref="C9" min="peptides" type="IDENT" id="C10">all three S6 peptides</coref> match <coref id="C11">the predicted sequence of <coref ref="C1" type="IDENT" id="C12">TBP7</coref></coref>, <coref ref="C12" type="APPOS" id="C13">Tat-binding protein 7</coref>.</sentence>
+<sentence id="S5">Based on peptide matches covering more than 10% of <coref ref="C11" min="sequence" type="IDENT" id="C14">the TBP7 sequence</coref>, and <coref id="C15">the fact</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> the migration of <coref ref="C8" type="IDENT" id="C17">S6</coref> on <coref ref="C7" type="IDENT" id="C18">SDS-PAGE</coref> is consistent with the estimated molecular mass for <coref ref="C12" type="IDENT" id="C19">TBP7</coref>, we conclude that <coref ref="C2" min="subunit" type="IDENT" id="C20">subunit 6 of <coref ref="C6" min="protease" type="IDENT" id="C21">the 26S protease</coref></coref> is <coref ref="C19" type="IDENT" id="C22">TBP7</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

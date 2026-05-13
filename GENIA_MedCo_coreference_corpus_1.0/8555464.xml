@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8555464">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8555464</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Thrombopoietin</coref> induces <coref min="phosphorylation" id="C2">tyrosine phosphorylation of <coref id="C3">Stat3</coref> and <coref id="C4">Stat5</coref></coref> in <coref min="platelets" id="C5">human blood platelets</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C6">Thrombopoietin</coref> is known to be essential for megakaryocytopoiesis and thrombopoiesis.</sentence>
+<sentence id="S3">Recently, we and others have shown that <coref ref="C6" type="IDENT" id="C7">thrombopoietin</coref> induces rapid tyrosine phosphorylation of Jak2 and other proteins in <coref ref="C5" min="platelets" type="IDENT" id="C8">human platelets</coref> and BaF3 cells, genetically engineered to express <coref id="C9">c-Mpl</coref>, <coref ref="C9" min="receptor" type="APPOS" id="C10">a receptor for <coref ref="C7" type="IDENT" id="C11">thrombopoietin</coref></coref>.</sentence>
+<sentence id="S4">The Jak family of tyrosine kinases are known to mediate some of the effects of cytokines or hematopoietic growth factors by recruitment and tyrosine phosphorylation of a variety of Stat (signal transducers and activators of transcription) proteins.</sentence>
+<sentence id="S5">Hence, we have investigated whether <coref min="proteins" id="C12">Stat proteins</coref> are present in <coref ref="C8" type="IDENT" id="C13">platelets</coref> and, if so, whether <coref ref="C12" type="PRON" id="C14">they</coref> become tyrosine phosphorylated in response to <coref ref="C11" type="IDENT" id="C15">thrombopoietin</coref>.</sentence>
+<sentence id="S6">We immunologically identified Stat1, Stat2, <coref ref="C3" type="IDENT" id="C16">Stat3</coref>, and <coref ref="C4" type="IDENT" id="C17">Stat5</coref> in human platelet lysates.</sentence>
+<sentence id="S7"><coref ref="C15" type="IDENT" id="C18">Thrombopoietin</coref> induced <coref ref="C2" min="phosphorylation" type="IDENT" id="C19">tyrosine phosphorylation of <coref ref="C16" type="IDENT" id="C20">Stat3</coref> and <coref ref="C17" type="IDENT" id="C21">Stat5</coref></coref> in <coref ref="C13" min="cells" type="IDENT" id="C22">these cells</coref>.</sentence>
+<sentence id="S8"><coref ref="C18" type="IDENT" id="C23">Thrombopoietin</coref> also induced <coref ref="C19" min="phosphorylation" type="IDENT" id="C24">tyrosine phosphorylation of <coref ref="C20" type="IDENT" id="C25">Stat3</coref> and <coref ref="C21" type="IDENT" id="C26">Stat5</coref></coref> in FDCP-2 cells genetically engineered to constitutively express human c-Mpl.</sentence>
+<sentence id="S9">Thus, our data indicate that <coref ref="C25" type="IDENT" id="C27">Stat3</coref> and <coref ref="C26" type="IDENT" id="C28">Stat5</coref> may be involved in <coref min="transduction" id="C29">signal transduction</coref> after ligand binding to <coref ref="C9" type="IDENT" id="C30">c-Mpl</coref> and that <coref ref="C29" min="event" type="IDENT" id="C31">this event</coref> may have a role in megakaryopoiesis/thrombopoiesis or possibly a mature platelet function such as aggregation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

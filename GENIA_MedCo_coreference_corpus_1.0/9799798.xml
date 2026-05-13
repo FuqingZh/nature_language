@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9799798">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9799798</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional regulation of <coref min="lipase" id="C1">lysosomal acid lipase</coref> in differentiating monocytes is mediated by <coref id="C2">transcription factors Sp1 and AP-2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="lipase" type="IDENT" id="C3">Human lysosomal acid lipase (LAL)</coref> is a hydrolase required for the cleavage of cholesteryl esters and triglycerides derived from plasma lipoproteins.</sentence>
+<sentence id="S3">It is shown here that during monocyte to macrophage differentiation, the expression of LAL-mRNA is induced.</sentence>
+<sentence id="S4">This induction is dependent on protein kinase C activity and protein synthesis.</sentence>
+<sentence id="S5">The cell type-specific increase in <coref min="expression" id="C4">LAL expression</coref> is further investigated in <coref min="cell line" id="C5">the THP-1 cell line</coref> with respect to transcriptional regulation.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C6">The human monocytic leukemia cell line THP-1</coref> differentiates into macrophage-like cells when treated with phorbol esters.</sentence>
+<sentence id="S7">In order to determine the cis-acting elements necessary for both basal and phorbol 12-myristate-13 acetate (PMA)-enhanced promoter activity, we performed deletion analysis and reporter gene assays.</sentence>
+<sentence id="S8">A PMA responsive element has been identified between -182 bp and -107 bp upstream of the major transcription start site.</sentence>
+<sentence id="S9">Gel mobility shift assays demonstrated that binding of <coref ref="C2" type="IDENT" id="C7">Sp1 and AP-2</coref> to the LAL promoter is increased by PMA in <coref ref="C6" min="cells" type="IDENT" id="C8">THP-1 cells</coref>.</sentence>
+<sentence id="S10">Co-transfections with expression plasmids for <coref ref="C7" type="IDENT" id="C9">Sp1 and AP-2</coref> further emphasized the important role of <coref ref="C9" min="transcription factors" type="IDENT" id="C10">these transcription factors</coref> in both basal and PMA-enhanced LAL expression.</sentence>
+<sentence id="S11">Our data suggest that differentiation dependent increase of <coref ref="C4" min="expression" type="IDENT" id="C11">lysosomal acid lipase (LAL) expression</coref> in <coref ref="C8" min="cells" type="IDENT" id="C12">THP-1 cells</coref> is mediated by a concerted action of <coref ref="C10" type="IDENT" id="C13">Sp1 and AP-2</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

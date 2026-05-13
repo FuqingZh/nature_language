@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9312023">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9312023</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="cooperation" id="C1">Cooperation of <coref id="C2">Spi-1/PU.1</coref> with <coref min="receptor" id="C3">an activated erythropoietin receptor</coref></coref> inhibits <coref id="C4">apoptosis</coref> and Epo-dependent differentiation in <coref min="erythroblasts" id="C5">primary erythroblasts</coref> and induces <coref ref="C5" type="PRON" id="C6">their</coref> Kit ligand-dependent proliferation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C7">Spi-1/PU.1</coref> is <coref min="transcription factor" id="C8">a myeloid- and B-cell specific transcription factor</coref> <coref ref="C8" type="RELAT" id="C9">which</coref> is also involved in <coref min="erythroleukemia" id="C10">Friend virus-induced murine erythroleukemia</coref>.</sentence>
+<sentence id="S3"><coref min="phase" id="C11">The pre-leukemic phase of <coref ref="C10" min="erythroleukemia" type="IDENT" id="C12">Friend erythroleukemia</coref></coref> results from activation of the erythropoietin receptor (EpoR) by the spleen focus forming virus (SFFV) envelope glycoprotein, followed by the emergence of leukemic clones characterized by overexpression of <coref id="C13">Spi-1</coref> and mutation of the p53 tumor suppressor gene.</sentence>
+<sentence id="S4">We developed a heterologous system to analyze the contribution of these alterations to the induction of primary erythroblast transformation.</sentence>
+<sentence id="S5"><coref min="erythroblasts" id="C14">Avian erythroblasts expressing <coref ref="C3" min="epor" type="IDENT" id="C15">the activated mouse EpoR(R129C)</coref></coref> differentiated into erythrocytes in response to hEpo.</sentence>
+<sentence id="S6">Expression of <coref ref="C13" type="IDENT" id="C16">Spi-1</coref> in <coref ref="C14" min="cells" type="IDENT" id="C17">these cells</coref> inhibited this ability to differentiate and rescued <coref ref="C17" type="IDENT" id="C18">the cells</coref> from the apoptotic cell death program normally induced upon hEpo withdrawal.</sentence>
+<sentence id="S7">Although devoid of any effect by <coref ref="C20" type="PRON" id="C19">itself</coref>, <coref min="p53" id="C20">a mutant p53</coref> cooperated with <coref id="C21"><coref ref="C16" type="IDENT" id="C22">Spi-1</coref> and <coref ref="C15" type="IDENT" id="C23">EpoR(R129C)</coref></coref> to reinforce both phenotypes.</sentence>
+<sentence id="S8">Analysis of erythroblasts co-expressing <coref ref="C22" type="IDENT" id="C24">Spi-1</coref> and the wild-type mouse EpoR showed that differentiation arrest and inhibition of <coref ref="C4" type="IDENT" id="C25">apoptosis</coref> depended on <coref ref="C1" min="cooperation" type="IDENT" id="C26">specific cooperation between <coref ref="C21" type="IDENT" id="C27"><coref ref="C24" type="IDENT" id="C28">Spi-1</coref> and <coref ref="C23" type="IDENT" id="C29">EpoR(R129C)</coref></coref></coref>.</sentence>
+<sentence id="S9"><coref ref="C26" min="cooperation" type="IDENT" id="C30">This cooperation</coref> was also required to induce the sustained proliferation of differentiation-blocked erythroblasts in response to ligand activation of the endogenous tyrosine kinase receptor c-Kit.</sentence>
+<sentence id="S10">These results show that <coref ref="C7" type="IDENT" id="C31">Spi-1/PU.1</coref> requires signals emanating from specific cytokine and growth factor receptors to affect the survival, proliferation and differentiation control of <coref ref="C5" min="erythroblasts" type="IDENT" id="C32">primary erythroblasts</coref>.</sentence>
+<sentence id="S11">They also suggest that the function of <coref ref="C31" type="IDENT" id="C33">Spi-1/PU.1</coref> in the late phase of <coref ref="C12" min="leukemia" type="IDENT" id="C34">Friend leukemia</coref> requires specific signaling from the gp55-modified EpoR generated during <coref ref="C11" min="phase" type="IDENT" id="C35">the early phase of <coref ref="C34" type="IDENT" id="C36">the disease</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

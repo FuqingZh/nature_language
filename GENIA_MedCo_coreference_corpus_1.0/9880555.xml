@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9880555">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9880555</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="promoter" id="C1">the human elk-1 promoter</coref>.</sentence>
+<sentence id="S2">Potential role of a downstream intronic sequence for <coref min="expression" id="C2">elk-1 gene expression</coref> in <coref id="C3">monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">To characterize <coref ref="C1" min="promoter" type="IDENT" id="C4">the human elk-1 promoter</coref>, we mapped <coref min="site" id="C5">the transcriptional start site</coref> and isolated <coref min="clones" id="C6">elk-1-specific genomic phage clones</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> contained extensive upstream and downstream sequences.</sentence>
+<sentence id="S4"><coref min="motif" id="C8">A TATA-like motif</coref> was identified immediately upstream of <coref ref="C5" min="site" type="IDENT" id="C9">the transcriptional start site</coref>.</sentence>
+<sentence id="S5">Functional analyses of DNA fragments containing the TATA element and the identification of a DNase I-hypersensitive chromatin site (HS 1) in close proximity to <coref min="box" id="C10">the TATA box</coref> suggest that <coref ref="C8" min="motif" type="IDENT" id="C11">the identified TATA motif</coref> is important for <coref min="transcription" id="C12">elk-1 transcription</coref> in vivo.</sentence>
+<sentence id="S6">Sequences upstream and downstream from <coref ref="C10" min="box" type="IDENT" id="C13">the TATA box</coref> were found to contribute to elk-1 promoter activity.</sentence>
+<sentence id="S7"><coref min="site" id="C14">A second hypersensitive site (HS 2)</coref> was identified within the first intron in <coref min="cells" id="C15">pre-monocytic cells</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> express Elk-1 only when differentiating to <coref ref="C3" type="IDENT" id="C17">monocytes</coref>.</sentence>
+<sentence id="S8">In a variety of <coref min="types" id="C18">other cell types</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> display a constitutive Elk-1 expression, <coref ref="C14" type="IDENT" id="C20">HS 2</coref> did not exist, suggesting that inducibility of <coref ref="C2" min="expression" type="IDENT" id="C21">elk-1 expression</coref> is associated with the presence of <coref ref="C20" type="IDENT" id="C22">HS 2</coref>.</sentence>
+<sentence id="S9"><coref id="C23">Egr-1</coref> and the serum response factor were found to interact specifically with the intronic sequence at +265 and +448, respectively.</sentence>
+<sentence id="S10">Because Egr-1 mRNA and protein levels were observed to increase significantly before induction of <coref ref="C21" min="expression" type="IDENT" id="C24">elk-1 expression</coref>, we propose that <coref ref="C23" type="IDENT" id="C25">Egr-1</coref> is important for the regulation of <coref ref="C12" min="transcription" type="IDENT" id="C26">elk-1 transcription</coref> in differentiating <coref ref="C17" type="IDENT" id="C27">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9548485">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9548485</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of cyclic AMP response element-binding protein in <coref min="inhibition" id="C1">cyclic AMP inhibition of <coref min="transcription" id="C2">NF-kappaB-mediated transcription</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The NF-kappaB family of transcription factors regulates the inducible expression of a variety of genes.</sentence>
+<sentence id="S3">Recently, we showed that elevation of intracellular cyclic AMP inhibits <coref ref="C2" min="transcription" type="IDENT" id="C3">NF-kappaB-mediated transcription</coref> in human monocytes and endothelial cells without preventing nuclear translocation of NF-kappaB complexes.</sentence>
+<sentence id="S4">The present study examined the molecular mechanism of <coref ref="C1" min="inhibition" type="IDENT" id="C4">this inhibition</coref>.</sentence>
+<sentence id="S5">We hypothesized that <coref min="activation" id="C5">activation of <coref min="pathway" id="C6">the protein kinase A signaling pathway</coref></coref> may inhibit <coref min="transcription" id="C7">NF-kappaB-mediated transcription</coref> by phosphorylating proteins, such as <coref min="protein" id="C8">cAMP response element-binding protein (CREB)</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> compete for limiting amounts of <coref id="C10">the coactivator CBP</coref>.</sentence>
+<sentence id="S6">Here, we show that the amino-terminal region (amino acids 1-450) of <coref ref="C10" type="IDENT" id="C11">CBP</coref> specifically interacts with <coref min="region" id="C12">the carboxyl-terminal region (amino acids 286-551) of NF-kappaB p65 (RelA)</coref> both in vitro and in vivo.</sentence>
+<sentence id="S7">Functional studies using human endothelial cells demonstrated that overexpression of <coref ref="C11" type="IDENT" id="C13">CBP</coref> rescued cAMP inhibition of <coref ref="C7" min="transcription" type="IDENT" id="C14">NF-kappaB-mediated transcription</coref> and transcription mediated by <coref min="protein" id="C15">a chimeric protein</coref>, <coref ref="C15" type="APPOS" id="C16">GAL4-p65(286-551)</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> contained the GAL4 DNA binding domain fused to <coref ref="C12" min="region" type="IDENT" id="C18">the carboxyl-terminal region of <coref type="IDENT" id="C19">p65</coref> (amino acids 286-551)</coref>.</sentence>
+<sentence id="S8">In contrast, overexpression of <coref ref="C8" type="IDENT" id="C20">CREB</coref> inhibited GAL4-p65(286-551)-mediated transcription.</sentence>
+<sentence id="S9">These results suggest that <coref ref="C5" min="activation" type="IDENT" id="C21">activation of <coref ref="C6" min="pathway" type="IDENT" id="C22">the protein kinase A pathway</coref></coref> inhibits <coref ref="C14" min="transcription" type="IDENT" id="C23">NF-kappaB transcription</coref> by phosphorylating <coref ref="C20" type="IDENT" id="C24">CREB</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> competes with <coref ref="C19" type="IDENT" id="C26">p65</coref> for limiting amounts of <coref ref="C13" type="IDENT" id="C27">CBP</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

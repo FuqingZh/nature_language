@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10195379">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10195379</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transient pseudo-hypoaldosteronism following resection of <coref id="C1">the ileum</coref>: normal level of lymphocytic aldosterone receptors outside the acute phase.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Pseudo-hypoaldosteronism (PHA)</coref> is due to mineralocorticoid resistance and manifests as hyponatremia and hyperkalemia with increased plasma aldosterone levels.</sentence>
+<sentence id="S3"><coref ref="C2" type="PRON" id="C3">It</coref> may be familial or secondary to abnormal renal sodium handling.</sentence>
+<sentence id="S4">We report the case of <coref min="woman" id="C4"><coref min="woman" id="C5">a 54-year-old woman with multifocal cancer of <coref id="C6">the colon</coref></coref>, <coref ref="C5" type="RELAT" id="C7">who</coref> developed <coref ref="C2" type="IDENT" id="C8">PHA</coref> after subtotal colectomy, ileal resection and jejunostomy</coref>.</sentence>
+<sentence id="S5"><coref ref="C4" type="PRON" id="C9">She</coref> was treated with 6 g of salt daily to prevent <coref id="C10">dehydration</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> <coref ref="C4" type="PRON" id="C12">she</coref> stopped <coref ref="C4" type="PRON" id="C13">herself</coref> because of reduced fecal losses.</sentence>
+<sentence id="S6">One month later <coref ref="C4" type="PRON" id="C14">she</coref> was admitted with signs of acute adrenal failure, i.e. fatigue, severe nausea, blood pressure of 80/60 mmHg, extracellular dehydration, hyponatremia (118 mmol/l); hyperkalemia (7.6 mmol/l), increased blood urea nitrogen (BUN) (200 mg/dl) and creatininemia (2.5 mg/dl), and decreased plasma bicarbonates level (HCO3-: 16 mmol/l; N: 27-30).</sentence>
+<sentence id="S7">However, the plasma cortisol was high (66 microg/100 ml at 10:00 h; N: 8-15) and the ACTH was normal (13 pg/ml, N: 10-60); there was a marked increase in plasma renin activity (&gt;37 ng/ml/h; N supine &lt;3), active renin (869 pg/ml; N supine: 1.120), aldosterone (&gt;2000 pg/ml; N supine &lt;150) and plasma AVP (20 pmol/l; N: 0.5-2.5).</sentence>
+<sentence id="S8">The plasma ANH level was 38 pmol/l (N supine: 5-25).</sentence>
+<sentence id="S9">A urinary steroidogram resulted in highly elevated tetrahydrocortisol (THF: 13.3 mg/24h; N: 1.4+/-0.8) with no increase in tetrahydrocortisone (THE: 3.16 mg/24h; N: 2.7+/-2.0) excretion, and with <coref min="ratios" id="C15">low THE/THF (0.24; N: 1.87+/-0.36) and alpha THF/THF (0.35; N: 0.92+/-0.42) ratios</coref>.</sentence>
+<sentence id="S10">The number of mineralocorticoid receptors in mononuclear leukocytes was in the lower normal range for age, while the number of glucocorticoid receptors was reduced.</sentence>
+<sentence id="S11">Small-bowel resection in ileostomized patients causes excessive fecal sodium losses and results in chronic sodium depletion with contraction of the plasma volume and <coref min="hyperaldosteronism" id="C16">severe secondary hyperaldosteronism</coref>.</sentence>
+<sentence id="S12">Nevertheless, <coref ref="C16" min="hyperaldosteronism" type="IDENT" id="C17">this hyperaldosteronism</coref> may be associated with hyponatremia and hyperkalemia suggesting <coref ref="C8" type="IDENT" id="C18">PHA</coref> related to the major importance of <coref ref="C6" type="IDENT" id="C19">the colon</coref> for the absorption of sodium.</sentence>
+<sentence id="S13">In conclusion, this case report emphasizes 1) the possibility of a syndrome of acquired <coref ref="C18" type="IDENT" id="C20">PHA</coref> with severe hyperkalemia after resection of <coref ref="C1" type="IDENT" id="C21">the ileum</coref> and <coref ref="C19" type="IDENT" id="C22">colon</coref> responding to oral salt supplementation; 2) the major increase in AVP and the small increase in ANH; 3) the strong increase in urinary THF with <coref ref="C15" min="ratios" type="IDENT" id="C23">low THE/THF and alpha THF/THF ratios;</coref> 4) the normal number of lymphocytic mineralocorticoid receptors outside the acute episode.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

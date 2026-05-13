@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9428992">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9428992</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive expression c-fos, c-jun, and NF kappa B mRNA is in <coref min="cells" id="C1">nucleated fetal blood cells</coref> and up-regulation of <coref id="C2">c-fos</coref> and <coref id="C3">c-jun</coref> with <coref min="stimulation" id="C4">anti-CD3 stimulation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="lymphocytes" id="C5">Fetal and neonatal lymphocytes</coref> are relatively resistant to activation and cytokine production when stimulated either via <coref ref="C5" type="PRON" id="C6">their</coref> T-cell antigen receptors or lectins.</sentence>
+<sentence id="S3">The molecular mechanism(s) responsible for this phenomenon have not been clearly elucidated.</sentence>
+<sentence id="S4">We have hypothesized that such defects in fetal/neonatal T-cell activation may be due to lack of expression of the transcriptional regulatory elements required for <coref min="activation" id="C7">T-cell activation</coref>.</sentence>
+<sentence id="S5">We used reverse transcriptase-polymerase chain reaction to examine both fetal and term neonatal cord bloods for mRNA expression of <coref min="transcription factors" id="C8">three transcription factors implicated in <coref ref="C7" min="activation" type="IDENT" id="C9">T-cell activation</coref></coref>: <coref ref="C8" type="APPOS" id="C10"><coref ref="C3" type="IDENT" id="C11">c-jun</coref>, <coref ref="C2" type="IDENT" id="C12">c-fos</coref>, and NF kappa B (p50 subunit)</coref>.</sentence>
+<sentence id="S6">We demonstrate that <coref min="mrnas" id="C13">mRNAs for <coref ref="C8" min="factors" type="IDENT" id="C14">all three of these regulatory factors</coref></coref> are expressed in <coref ref="C1" min="cells" type="IDENT" id="C15">fetal blood cells</coref> by the 27th week of gestation and in term cord bloods.</sentence>
+<sentence id="S7">Activation of <coref min="cells" id="C16">term infant cord blood mononuclear cells with anti-CD3 monoclonal antibodies</coref> resulted in up-regulation of both c-jun and c-fos mRNAs within 15 min of <coref ref="C4" type="IDENT" id="C17">stimulation</coref>.</sentence>
+<sentence id="S8">However, secretion of IL-2 by <coref ref="C16" min="cells" type="IDENT" id="C18">anti-CD3-stimulated cord blood mononuclear cells</coref> was still blunted compared with control cells from adults.</sentence>
+<sentence id="S9">We conclude that <coref ref="C15" min="cells" type="IDENT" id="C19">fetal nucleated blood cells</coref> constitutively express important genes for cytokine regulation and are able to increase intracellular accumulation of <coref ref="C13" min="mrnas" type="IDENT" id="C20">the mRNAs for <coref ref="C8" min="factors" type="IDENT" id="C21">these factors</coref></coref> in response to <coref ref="C4" min="stimulation" type="IDENT" id="C22">anti-CD3 stimulation</coref>.</sentence>
+<sentence id="S10">Thus, qualitative differences in the capacity to regulate <coref ref="C8" min="factors" type="IDENT" id="C23">these factors</coref> could not be shown in <coref ref="C19" min="cells" type="IDENT" id="C24">fetal blood cells</coref>.</sentence>
+<sentence id="S11">Quantitative experiments comparing binding of <coref ref="C8" min="transcription factors" type="IDENT" id="C25">these transcription factors</coref> to the IL-2 promoter are currently under investigation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

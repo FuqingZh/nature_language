@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7706727">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7706727</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">cDNA cloning of a NGFI-B/nur77-related transcription factor from <coref id="C1">an apoptotic human T cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="cell line" type="IDENT" id="C2">A human T lymphoid cell line</coref>, <coref ref="C2" type="APPOS" id="C3">PEER</coref>, dies by apoptosis in the presence of PMA and calcium ionophore.</sentence>
+<sentence id="S3"><coref id="C4">A new gene</coref>, <coref ref="C4" type="APPOS" id="C5">TINUR</coref>, was cloned from apoptotic PEER cells.</sentence>
+<sentence id="S4">The expression of <coref ref="C5" type="IDENT" id="C6">the TINUR gene</coref> is induced within 1 h after the cross-linking of the T cell Ag receptor complex.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C7">TINUR</coref> belongs to <coref id="C8">the NGFI-B/nur77 family of the steroid receptor superfamily</coref> and is an orphan receptor.</sentence>
+<sentence id="S6"><coref ref="C7" type="IDENT" id="C9">TINUR</coref> binds to the same DNA sequence as NGFI-B/nur77.</sentence>
+<sentence id="S7">We also propose that <coref ref="C8" min="family" type="IDENT" id="C10">the NGFI-B/nur77 family</coref> can be classified into two subtypes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

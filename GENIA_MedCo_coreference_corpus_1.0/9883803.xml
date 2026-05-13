@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9883803">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9883803</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="binding" id="C1">Binding of <coref id="C2">HMG-I(Y)</coref></coref> elicits structural changes in a silencer of <coref min="gene" id="C3">the human beta-globin gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Proteins involved in <coref min="repression" id="C4">repression of <coref ref="C3" min="gene" type="IDENT" id="C5">the human beta-globin gene</coref></coref> may be useful in the treatment of sickle cell anemia, in conjunction with therapy to reactivate fetal globin genes.</sentence>
+<sentence id="S3">If there is a reciprocal elevation of gamma-globin expression upon <coref ref="C4" type="IDENT" id="C6">repression</coref>, this approach could be useful in additional hemoglobinopathies.</sentence>
+<sentence id="S4">We previously showed that <coref ref="C6" min="repression" type="IDENT" id="C7">repression of <coref ref="C5" min="gene" type="IDENT" id="C8">the beta-globin gene</coref></coref> appears to be mediated through <coref min="sequences" id="C9">two DNA sequences</coref>, <coref ref="C9" type="APPOS" id="C10">silencers I and II</coref>, and identified <coref id="C11">a protein</coref> termed <coref ref="C11" type="IDENT" id="C12">BP1</coref> <coref ref="C12" type="RELAT" id="C13">which</coref> binds to <coref ref="C9" min="sequences" type="PRON" id="C14">both silencer sequences</coref>.</sentence>
+<sentence id="S5">In this study, we cloned <coref min="proteins" id="C15"><coref min="proteins" id="C16">two cDNAs encoding proteins</coref> <coref ref="C16" type="RELAT" id="C17">which</coref> bind to <coref min="oligonucleotide" id="C18">an oligonucleotide</coref> in silencer I containing <coref min="site" id="C19">a BP1 binding site</coref></coref>.</sentence>
+<sentence id="S6"><coref ref="C15" min="cdnas" type="IDENT" id="C20">These cDNAs</coref> correspond to <coref ref="C2" type="IDENT" id="C21">HMG-I and HMG-Y</coref>, <coref ref="C21" min="isoforms" type="APPOS" id="C22">isoforms regarded as architectural proteins</coref>.</sentence>
+<sentence id="S7">We demonstrate that <coref ref="C1" min="binding" type="IDENT" id="C23">binding of <coref ref="C21" type="IDENT" id="C24">HMG-I(Y)</coref></coref> to <coref ref="C18" min="oligonucleotide" type="IDENT" id="C25">this oligonucleotide</coref> causes bending/flexure of the DNA.</sentence>
+<sentence id="S8"><coref ref="C24" type="IDENT" id="C26">HMG-I(Y)</coref> also binds to a second oligonucleotide containing <coref ref="C19" min="site" type="IDENT" id="C27">a BP1 binding site</coref> located in a negative control region upstream of the delta-globin gene, suggesting a role for <coref ref="C26" type="IDENT" id="C28">HMG-I(Y)</coref> in repression of adult globin genes.</sentence>
+<sentence id="S9">Expression studies revealed that <coref ref="C28" type="IDENT" id="C29">HMG-I(Y)</coref> is ubiquitously expressed in <coref min="tissues" id="C30">human tissues</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> do not express beta-globin, being present in 48 of 50 tissues and six hematopoietic cell lines examined.</sentence>
+<sentence id="S10">Furthermore, HMG-I(Y) expression is down-regulated during differentiation of primary erythroid cells.</sentence>
+<sentence id="S11">We present <coref id="C32">a model</coref> in <coref ref="C32" type="RELAT" id="C33">which</coref> <coref ref="C29" type="IDENT" id="C34">HMG-I(Y)</coref> alters DNA conformation to allow binding of repressor proteins, and in <coref ref="C32" type="RELAT" id="C35">which</coref> the relative amount of <coref ref="C34" type="IDENT" id="C36">HMG-I(Y)</coref> helps to determine the repressive state of <coref ref="C8" min="gene" type="IDENT" id="C37">the beta-globin gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

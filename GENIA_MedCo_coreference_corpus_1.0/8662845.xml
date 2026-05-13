@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8662845">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8662845</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cooperation between core binding factor and adjacent promoter elements contributes to <coref min="expression" id="C3">the tissue-specific expression of <coref id="C1">interleukin-3</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="expression" type="IDENT" id="C4">Tissue-specific expression of <coref ref="C1" type="IDENT" id="C2">interleukin-3 (IL-3)</coref></coref> is mediated via cis-acting elements located within 315 base pairs of the transcription start.</sentence>
+<sentence id="S3">This is achieved in part through the positive activities of the AP-1 and Elf-1 sites in <coref id="C18">the IL-3 promoter</coref>.</sentence>
+<sentence id="S4">The contribution to T cell-specific expression by other promoter sites was assessed in a transient expression assay with IL-3 promoter constructs linked to a luciferase gene, focusing initially on <coref min="site" id="C5">the core binding factor (CBF) site</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> is footprinted in vivo upon T cell activation.</sentence>
+<sentence id="S5">Activity of <coref ref="C5" min="site" type="IDENT" id="C7">the CBF site</coref> is shown to be critically dependent on <coref id="C8">the adjacent activator site Act-1</coref>.</sentence>
+<sentence id="S6">Together <coref ref="C8" type="IDENT" id="C9">the Act-1</coref> and <coref ref="C7" type="IDENT" id="C10">CBF sites</coref> form <coref min="unit" id="C11">a functional unit (AC unit) with dual activity</coref>.</sentence>
+<sentence id="S7"><coref ref="C11" type="IDENT" id="C12">The AC unit</coref> is demonstrated to enhance basal activity of promoters both in <coref id="C13">fibroblasts</coref> and <coref id="C20">T cells</coref>.</sentence>
+<sentence id="S8">This activity is further inducible in activated T cells, but not in <coref ref="C13" type="IDENT" id="C14">fibroblasts</coref>.</sentence>
+<sentence id="S9">In addition to the already identified NIP repressor site, evidence is presented for <coref min="region" id="C15">a second repressor region</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> restricts promoter activity in <coref ref="C14" type="IDENT" id="C17">fibroblasts</coref>.</sentence>
+<sentence id="S10">Finally, a novel positive regulatory element has been mapped in <coref ref="C18" type="IDENT" id="C19">the IL-3 promoter</coref> between nucleotide -180 and -210 that leads to increased expression in <coref ref="C20" type="IDENT" id="C21">T cells</coref>.</sentence>
+<sentence id="S11">Together these results demonstrate that T cell expression of <coref ref="C2" type="IDENT" id="C22">IL-3</coref> is not specified by the activity of a single tissue-specific element, but instead involves <coref min="elements" id="C23">multiple interacting elements</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> provide both specific positive regulation in <coref ref="C21" type="IDENT" id="C25">T cells</coref> and specific negative regulation in <coref ref="C17" type="IDENT" id="C26">fibroblasts</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

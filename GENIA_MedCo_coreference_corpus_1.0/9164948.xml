@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9164948">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9164948</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Sequential development of structural and functional alterations in T cells from <coref min="mice" id="C1">tumor-bearing mice</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The TCR alpha beta or -gamma delta chains bind the peptide ligand, whereas the associated CD3 delta epsilon gamma and TCR zeta subunits couple the TCR to intracellular signal transduction components.</sentence>
+<sentence id="S3">Recently, several groups have described <coref min="alterations" id="C2">marked alterations in signal transduction elements</coref> in T cells from cancer patients or in <coref ref="C1" min="mice" type="IDENT" id="C3">mice bearing tumor</coref> for a few weeks (&gt;26 days).</sentence>
+<sentence id="S4"><coref id="C4">The sequence</coref> in <coref ref="C4" type="RELAT" id="C5">which</coref> <coref ref="C2" min="alterations" type="IDENT" id="C6">these alterations</coref> develop is unknown.</sentence>
+<sentence id="S5">The aim of this study was to explore the kinetics of the development of <coref ref="C6" min="alterations" type="IDENT" id="C7">alterations in signal transduction molecules (TCR zeta chain, NF kappaB family proteins, and tyrosine kinase p56(lck))</coref> in <coref ref="C3" min="mice" type="IDENT" id="C8">mice bearing MC38 colon adenocarcinoma</coref>.</sentence>
+<sentence id="S6">The results demonstrate that <coref min="alterations" id="C9">alterations in NF kappaB family proteins</coref>, specifically the failure of p65 translocation to the nucleus, occur earlier and more frequently than the decrease in <coref min="chain" id="C10">zeta-chain</coref>.</sentence>
+<sentence id="S7"><coref ref="C9" min="defects" type="IDENT" id="C11">These defects</coref> are paralleled by an impaired ability to produce Th1 cytokines (IL-2 and IFN-gamma).</sentence>
+<sentence id="S8">These initial changes are followed by the eventual loss of <coref ref="C10" min="chain" type="IDENT" id="C12">TCR zeta chain</coref> and p56(lck) and a marked decrease in cytotoxic function.</sentence>
+<sentence id="S9">An increased rate of lysosomal degradation is one of the mechanisms responsible for the loss of <coref ref="C12" min="chain" type="IDENT" id="C13">zeta-chain</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

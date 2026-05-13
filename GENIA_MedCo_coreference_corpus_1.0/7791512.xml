@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7791512">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7791512</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="concentration" id="C1">Physiological concentration of <coref id="C2">estradiol</coref></coref> inhibits <coref min="chemotaxis" id="C3">polymorphonuclear leukocyte chemotaxis</coref> via a receptor mediated system.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Estrogen</coref> exhibits a variety of actions, including immuno-modulatory effects, in vivo and in vitro.</sentence>
+<sentence id="S3"><coref id="C5">The mechanism</coref> by <coref ref="C5" type="RELAT" id="C6">which</coref> <coref ref="C4" type="IDENT" id="C7">estrogen</coref> exerts <coref ref="C7" type="PRON" id="C8">its</coref> anti-inflammatory effect is not yet understood.</sentence>
+<sentence id="S4">We investigated <coref min="mechanisms" id="C9">the possible mechanisms of <coref ref="C2" type="IDENT" id="C10">estradiol</coref> acting via <coref id="C11">the polymorphonuclear leukocytes (PMNs)</coref></coref>, <coref ref="C9" type="RELAT" id="C12">which</coref> are important in the immune response.</sentence>
+<sentence id="S5"><coref id="C13">The agent</coref>, <coref ref="C13" type="APPOS" id="C14">17 beta-estradiol</coref>, but not 17 alpha-estradiol, significantly reduced <coref ref="C3" min="chemotaxis" type="IDENT" id="C15">PMNs chemotaxis to FMLP</coref> in a dose-dependent manner (control vs estrogen 10(-10)-(-6) M, P &lt; 0.05).</sentence>
+<sentence id="S6"><coref ref="C1" min="concentrations" type="IDENT" id="C16">Physiological concentrations of <coref ref="C10" type="IDENT" id="C17">estradiol</coref></coref> significantly reduced <coref ref="C15" min="chemotaxis" type="IDENT" id="C18">the chemotaxis of <coref ref="C11" type="IDENT" id="C19">PMNs</coref></coref> (10(-10) mol).</sentence>
+<sentence id="S7">Pre-incubation with <coref id="C20">clomiphene or tamoxifen</coref> <coref ref="C20" type="RELAT" id="C21">which</coref> are estrogen receptor antagonists, eliminated the inhibitory effect of <coref ref="C13" type="IDENT" id="C22">17 beta-estradiol</coref> on <coref ref="C18" min="chemotaxis" type="IDENT" id="C23">the chemotaxis of <coref ref="C19" type="IDENT" id="C24">PMNs</coref></coref>, restoring <coref ref="C23" type="PRON" id="C25">it</coref> to the control level.</sentence>
+<sentence id="S8">These observations suggest that <coref ref="C22" type="IDENT" id="C26">17 beta-estradiol</coref> suppressed <coref ref="C23" min="chemotaxis" type="IDENT" id="C27">the chemotaxis of <coref ref="C24" type="IDENT" id="C28">PMNs</coref></coref> by a receptor-dependent mechanism.</sentence>
+<sentence id="S9">In addition, the level of <coref ref="C17" type="IDENT" id="C29">estradiol</coref> in <coref min="plasma" id="C30">human plasma</coref>, <coref ref="C30" type="RELAT" id="C31">which</coref> <coref ref="C28" type="IDENT" id="C32">PMNs</coref> were drawn, showed a close, inverse correlation with <coref ref="C27" min="chemotaxis" type="IDENT" id="C33">the PMNs chemotaxis to FMLP</coref> (r = -0.821 p &lt; 0.001).</sentence>
+<sentence id="S10"><coref ref="C7" type="IDENT" id="C34">Estrogen</coref> may modify the activity of neutrophils during the normal menstrual cycle, not only during pregnancy, and influence inflammation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

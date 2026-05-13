@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1700011">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1700011</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">NF-X2</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> binds to <coref id="C3">the DRA X2-box</coref> is activator protein 1.</sentence>
+<sentence id="S2">Expression cloning of c-Jun.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref id="C4">Human class II MHC Ag</coref> are a family of cell surface glycoproteins.</sentence>
+<sentence id="S4"><coref id="C5"><coref ref="C4" type="PRON" id="C6">Their</coref> constitutive expression</coref> is limited to B lymphocytes and thymic epithelial cells.</sentence>
+<sentence id="S5">In many other cells <coref ref="C5" min="expression" type="IDENT" id="C7"><coref ref="C4" type="PRON" id="C8">their</coref> expression</coref> can be induced by IFN-gamma.</sentence>
+<sentence id="S6">Conserved upstream promoter sequences regulate this tissue-specific expression of class II genes.</sentence>
+<sentence id="S7">In the DRA promoter, one of these cis-acting regulatory motifs is <coref ref="C3" min="box" type="IDENT" id="C9">the X2-box</coref> to <coref ref="C9" type="RELAT" id="C10">which</coref> <coref ref="C1" type="IDENT" id="C11">nuclear factor X2 (NF-X2)</coref> binds.</sentence>
+<sentence id="S8">Here, we present the isolation and characterization of <coref id="C12">the full-length cDNA clone</coref> encoding <coref ref="C11" type="IDENT" id="C13">NF-X2</coref>.</sentence>
+<sentence id="S9"><coref ref="C12" min="clone" type="IDENT" id="C14">This cDNA clone</coref> was isolated by expression cDNA cloning, and encodes <coref id="C15">the human c-Jun protein</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> together with c-Fos forms the heterodimeric activator protein-1 transcription complex.</sentence>
+<sentence id="S10">Whereas <coref id="C17">c-Fos/c-Jun heterodimers</coref> do not exist in B cells, <coref ref="C17" type="PRON" id="C18">they</coref> form and bind to <coref ref="C9" min="box" type="IDENT" id="C19">the X2-box</coref> in class II nonexpressing cells.</sentence>
+<sentence id="S11">Thus, <coref ref="C17" min="heterodimers" type="IDENT" id="C20">c-Fos/c-Jun heterodimers</coref> might contribute to the repression of DRA gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

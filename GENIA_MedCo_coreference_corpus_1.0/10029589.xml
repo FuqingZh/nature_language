@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10029589">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10029589</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The Megakaryocyte/Platelet-specific enhancer of <coref min="gene" id="C1">the alpha2beta1 integrin gene</coref>: two tandem AP1 sites and the mitogen-activated protein kinase signaling cascade.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="integrin" id="C2">The alpha2beta1 integrin</coref>, <coref ref="C2" min="receptor" type="APPOS" id="C3">a collagen receptor on platelets and megakaryocytes</coref>, is required for normal platelet function.</sentence>
+<sentence id="S3">Transcriptional regulation of <coref ref="C1" min="gene" type="IDENT" id="C4">the alpha2 integrin gene</coref> in cells undergoing <coref min="differentiation" id="C5">megakaryocytic differentiation</coref> requires a core promoter between bp -30 and -92, a silencer between bp -92 and -351, and megakaryocytic enhancers in the distal 5' flank.</sentence>
+<sentence id="S4">We have now identified a 229-bp region of the distal 5' flank of <coref ref="C4" min="gene" type="IDENT" id="C6">the alpha2 integrin gene</coref> required for high-level enhancer activity in cells with megakaryocytic features.</sentence>
+<sentence id="S5">Two tandem AP1 binding sites with dyad symmetry are required for enhancer activity and for DNA-protein complex formation with members of the c-fos/c-jun family.</sentence>
+<sentence id="S6">The requirement for AP1 activation suggested a role for the mitogen-activated protein kinase (MAPK) signaling pathway in regulating <coref min="expression" id="C7">alpha2 integrin gene expression</coref>.</sentence>
+<sentence id="S7">Inhibition of the MAP kinase cascade with <coref id="C8">PD98059</coref>, <coref ref="C8" min="inhibitor" type="APPOS" id="C9">a specific inhibitor of MAPK kinase 1</coref>, prevented the expression of the alpha2 integrin subunit in cells induced to become megakaryocytic.</sentence>
+<sentence id="S8">We provide <coref min="model" id="C10">a model of <coref ref="C5" min="differentiation" type="IDENT" id="C11">megakaryocytic differentiation</coref></coref> in <coref ref="C10" type="RELAT" id="C12">which</coref> <coref ref="C7" min="expression" type="IDENT" id="C13">expression of <coref ref="C6" min="gene" type="IDENT" id="C14">the alpha2 integrin gene</coref></coref> requires signaling via the MAP kinase pathway to activate two tandem AP1 binding sites in the alpha2 integrin enhancer.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

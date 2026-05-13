@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7781927">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7781927</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of transcription factor NF kappa B activity by intracellular glutathione levels and by variations of the extracellular cysteine supply.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">HIV-infected individuals and SIV-infected rhesus macaques have, on the average, decreased plasma cysteine and cystine concentrations and decreased intracellular glutathione levels.</sentence>
+<sentence id="S3">We now show that a depletion of intracellular glutathione in a human T cell line (Molt-4) inhibits the activation and nuclear translocation of <coref id="C1">the transcription factor NF kappa B</coref>, whereas incubation with increasing extracellular concentrations of cysteine inhibits the DNA-binding and transactivating activity of <coref ref="C1" type="IDENT" id="C2">NF kappa B</coref>.</sentence>
+<sentence id="S4">Because inhibition of <coref min="activity" id="C3">DNA-binding activity</coref> is associated with increasing intracellular glutathione disulfide levels and <coref id="C4">GSSG</coref> can be shown to inhibit <coref ref="C3" min="activity" type="IDENT" id="C5">the DNA-binding activity</coref> directly in cell-free systems, our studies suggest that <coref ref="C4" type="IDENT" id="C6">GSSG</coref> is a physiologically relevant inhibitor in intact cells also.</sentence>
+<sentence id="S5"><coref ref="C2" type="IDENT" id="C7">NF kappa B</coref> controls many immunologically important genes, so our studies suggest that the immune system may be sensitive not only against a cysteine and glutathione deficiency but also against an excess of cysteine.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9070319">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9070319</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Possible role of nuclear factor-kappa B activity in <coref min="transcription" id="C1">germline C epsilon transcription</coref> in <coref min="Burkitt lymphoma B cell line" id="C2">a human Burkitt lymphoma B cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Nuclear factor-kappa B (NF-kappa B)</coref> plays a broad role in gene regulation, but it is not evident whether <coref ref="C3" type="IDENT" id="C4">NF-kappa B</coref> acts as a messenger system for <coref ref="C1" min="transcription" type="IDENT" id="C5">germline C epsilon transcription</coref>.</sentence>
+<sentence id="S3">We report here that the signaling cascade triggered by <coref id="C6">interleukin-4 (IL-4)</coref> or <coref id="C7">anti-CD40 monoclonal antibody (mAb)</coref> participates in <coref min="activation" id="C8">NF-kappa B activation</coref> responsible for <coref ref="C5" min="transcription" type="IDENT" id="C9">germline C epsilon transcription</coref> in <coref ref="C2" min="Burkitt lymphoma B cell line" type="IDENT" id="C10">a human Burkitt lymphoma B cell line</coref>, <coref ref="C10" type="APPOS" id="C11">DND39</coref>.</sentence>
+<sentence id="S4">Both <coref ref="C6" type="IDENT" id="C12">IL-4</coref> and <coref ref="C7" type="IDENT" id="C13">anti-CD40 mAb</coref> induced <coref id="C14">activation of <coref id="C15">phosphatidylinositol 3-kinase (PI3-kinase)</coref>, translocation of a zeta isoform of protein kinase C, and nuclear expression of <coref ref="C4" type="IDENT" id="C16">NF-kappa B</coref></coref>.</sentence>
+<sentence id="S5"><coref ref="C14" min="events" type="IDENT" id="C17">All such events</coref> were abrogated by treatment with <coref id="C18">LY294002</coref>, <coref ref="C18" min="inhibitor" type="APPOS" id="C19">a specific inhibitor of <coref ref="C15" type="IDENT" id="C20">PI3-kinase</coref></coref>.</sentence>
+<sentence id="S6">In addition, <coref id="C21">N-acetyl-L-cysteine (NAC)</coref>, <coref ref="C21" min="antioxidant" type="APPOS" id="C22">a potent antioxidant</coref>, decreased <coref ref="C8" min="activation" type="IDENT" id="C23">NF-kappa B activation</coref> caused by <coref ref="C12" type="IDENT" id="C24">IL-4</coref>, <coref ref="C13" type="IDENT" id="C25">anti-CD40 mAb</coref>, or <coref ref="C24 C25" type="PRON" id="C26">their</coref> combination.</sentence>
+<sentence id="S7"><coref ref="C21" type="IDENT" id="C27">NAC</coref> was also effective in diminishing <coref ref="C9" min="transcription" type="IDENT" id="C28">germline C epsilon transcription</coref>, and <coref ref="C27" type="PRON" id="C29">its</coref> potency was higher in <coref id="C30">cultures</coref> costimulated with <coref ref="C24" type="IDENT" id="C31">IL-4</coref> and <coref ref="C25" type="IDENT" id="C32">anti-CD40 mAb</coref> than in <coref ref="C30" type="PRON" id="C33">those</coref> stimulated with <coref ref="C31" type="IDENT" id="C34">IL-4</coref> alone.</sentence>
+<sentence id="S8">These results indicate that <coref ref="C34" type="IDENT" id="C35">IL-4</coref> and ligation of CD40 induce NF-kappa B expression via at least a mechanism dependent on the PI3-kinase pathway and suggest that <coref ref="C16" type="IDENT" id="C36">NF-kappa B</coref> sensitive to <coref ref="C27" type="IDENT" id="C37">NAC</coref> may play a role in regulating <coref ref="C28" min="transcription" type="IDENT" id="C38">germline C epsilon transcription</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

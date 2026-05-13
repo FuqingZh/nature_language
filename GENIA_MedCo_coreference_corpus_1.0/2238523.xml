@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2238523">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2238523</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[The effect of <coref id="C1">24,25-dihydroxyvitamin D3 (dioxyvit)</coref> on Ca metabolism and immune status during chronic kidney failure]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Active metabolite of <coref ref="C1" type="IDENT" id="C2">vitamin D3, 24R,25 (OH)2D3 (dioxyvit)</coref> was used at a daily dose of 100 micrograms in treatment of children affected with tubulointerstitial disease of kidney and with chronic glomerulonephritis under conditions of kidney insufficiency.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C3">The drug</coref> exhibited distinct normalizing effect on patterns of calcium metabolism: increase of total and ionized Ca2+ and of 25-OHD, decrease in concentration of parath hormone and osteocalcine in blood serum as well as on immunological parameters: restoration of decreased content of T- and 0-lymphocytes.</sentence>
+<sentence id="S4">Concentration of receptors of <coref min="form" id="C4">hormonal form of 1,25(OH)2D3</coref> was found to be minimal in lymphocytes under conditions of <coref min="insufficiency" id="C5">chronic kidney insufficiency</coref>, while <coref ref="C4" type="PRON" id="C6">their</coref> expression, after the dioxyvit action, was detected only in patients with glomerulonephritis.</sentence>
+<sentence id="S5">Specific calcitropic effect of <coref ref="C3" type="IDENT" id="C7">dioxyvit</coref> with simultaneous correction of vitamin D deficiency were apparently responsible for high efficacy of <coref ref="C7" type="IDENT" id="C8">the drug</coref> in treatment of calcium metabolism and immunity impairments in children with renal deteriorations at the step of <coref ref="C5" min="insufficiency" type="IDENT" id="C9">chronic kidney insufficiency</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

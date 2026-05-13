@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8702466">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8702466</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Protein-tyrosine kinase activation is required for lipopolysaccharide induction of <coref id="C1">interleukin 1beta</coref> and NFkappaB activation, but not <coref min="translocation" id="C6">NFkappaB nuclear translocation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In human monocytes, interleukin 1beta protein production and steady state mRNA levels are increased in response to lipopolysaccharide, predominantly as a result of increased transcription of the interleukin 1beta gene.</sentence>
+<sentence id="S3">Expression of <coref ref="C1" type="IDENT" id="C3">interleukin 1beta</coref> and other cytokines, such as interleukin 6 and tumor necrosis factor alpha, has been shown to be dependent on the activation of <coref id="C4">the transcription factor</coref>, <coref ref="C4" type="APPOS" id="C5">NFkappaB</coref>.</sentence>
+<sentence id="S4">Since recent studies have shown that lipopolysaccharide-induced tyrosine kinase activation is not required for <coref ref="C6" min="translocation" type="IDENT" id="C7">NFkappaB nuclear translocation</coref>, we sought to determine whether NFkappaB translocated in <coref min="absence" id="C21">the absence of <coref min="activity" id="C20">tyrosine kinase activity</coref></coref> was active in stimulating transcription.</sentence>
+<sentence id="S5">We have found that, in <coref min="cell line" id="C8">the human pro-monocytic cell line</coref>, <coref ref="C8" type="APPOS" id="C9">THP-1</coref>, the lipopolysaccharide-induced expression of <coref ref="C3" type="IDENT" id="C10">interleukin 1beta</coref> is dependent on tyrosine kinase activation.</sentence>
+<sentence id="S6">Tyrosine kinases are not required for lipopolysaccharide-mediated nuclear translocation of <coref ref="C5" type="IDENT" id="C11">NFkappaB</coref>.</sentence>
+<sentence id="S7">However, in <coref ref="C21" min="absence" type="IDENT" id="C15">the absence of <coref ref="C20" min="activity" type="IDENT" id="C14">tyrosine kinase activity</coref></coref>, the ability of <coref ref="C11" type="IDENT" id="C12">NFkappaB</coref> to stimulate transcription is impaired.</sentence>
+<sentence id="S8">This inhibition of transcription is specific for <coref ref="C12" type="IDENT" id="C13">NFkappaB;</coref> in <coref ref="C15" min="absence" type="IDENT" id="C16">the absence of <coref ref="C14" min="activity" type="IDENT" id="C17">tyrosine kinase activity</coref></coref>, AP-1-dependent transcription is enhanced.</sentence>
+<sentence id="S9">These results suggest that, while lipopolysaccharide-induced expression of inflammatory mediators requires <coref ref="C17" min="activity" type="IDENT" id="C18">tyrosine kinase activity</coref>, <coref ref="C18" min="activity" type="IDENT" id="C19">tyrosine kinase activity</coref> is not obligatory for lipopolysaccharide signal transduction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

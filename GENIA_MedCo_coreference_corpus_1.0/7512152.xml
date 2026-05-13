@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7512152">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7512152</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="specificities" id="C1">Antigenic specificities of human CD4+ T-cell clones recovered from <coref min="lesions" id="C2">recurrent genital herpes simplex virus type 2 lesions</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="lesions" type="IDENT" id="C3">Lesions resulting from recurrent genital herpes simplex virus (HSV) infection</coref> are characterized by infiltration of CD4+ lymphocytes.</sentence>
+<sentence id="S3">We have investigated the antigenic specificity of 47 HSV-specific CD4+ T-cell clones recovered from the HSV-2 buttock and thigh lesions of five patients.</sentence>
+<sentence id="S4">Clones with proliferative responses to recombinant truncated glycoprotein B (gB) or gD of <coref id="C4">HSV-2</coref> or purified natural gC of <coref ref="C4" type="IDENT" id="C5">HSV-2</coref> comprised a minority of the total number of HSV-specific clones isolated from lesions.</sentence>
+<sentence id="S5">The gC2- and gD2-specific CD4+ clones had cytotoxic activity.</sentence>
+<sentence id="S6">The approximate locations of the HSV-2 genes encoding HSV-2 type-specific CD4+ antigens have been determined by using HSV-1 x HSV-2 intertypic recombinant virus and include the approximate map regions 0.30 to 0.46, 0.59 to 0.67, 0.67 to 0.73, and 0.82 to 1.0 units.</sentence>
+<sentence id="S7">The antigenic specificity of an HLA DQ2-restricted, HSV-2 type-specific T-cell clone was mapped to amino acids 425 to 444 of VP16 of <coref ref="C5" type="IDENT" id="C6">HSV-2</coref> by sequential use of an intertypic recombinant virus containing VP16 of <coref ref="C6" type="IDENT" id="C7">HSV-2</coref> in an HSV-1 background, recombinant VP16 fusion proteins, and synthetic peptides.</sentence>
+<sentence id="S8">Each of the remaining four patients also yielded at least one type-specific T-cell clone reactive with an HSV-2 epitope mapping to approximately 0.67 to 0.73 map units.</sentence>
+<sentence id="S9"><coref ref="C1" min="specificities" type="IDENT" id="C8">The antigenic specificities of lesion-derived CD4+ T-cell clones</coref> are quite diverse and include at least 10 epitopes.</sentence>
+<sentence id="S10">Human T-cell clones reactive with gC and VP16 are reported here for the first time.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

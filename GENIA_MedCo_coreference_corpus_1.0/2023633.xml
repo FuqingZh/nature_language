@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2023633">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2023633</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="enhancer" id="C1"><coref id="C2">HIV</coref> enhancer</coref> activity perpetuated by <coref id="C3">NF-kappa B</coref> induction on infection of <coref id="C4">monocytes</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Permissiveness to replication of <coref ref="C2" type="IDENT" id="C5">human immunodeficiency virus (HIV)</coref> differs in <coref min="lymphocytes" id="C6">T lymphocytes</coref> and <coref id="C7">macrophages</coref>.</sentence>
+<sentence id="S3">In <coref ref="C6" min="cells" type="IDENT" id="C8">T cells</coref>, <coref ref="C5" type="IDENT" id="C9">HIV</coref> transcription is poorly detected in vivo.</sentence>
+<sentence id="S4">Cloned, normal <coref ref="C8" min="lymphocytes" type="IDENT" id="C10">T lymphocytes</coref> show very little, if any, basal activity of <coref ref="C1" min="enhancer" type="IDENT" id="C11">the <coref ref="C9" type="IDENT" id="C12">HIV</coref> enhancer</coref> and low nuclear expression of <coref ref="C3" type="IDENT" id="C13">NF-kappa B</coref>, <coref ref="C13" min="activator" type="APPOS" id="C14">a potent transcriptional activator of <coref ref="C11" min="enhancer" type="IDENT" id="C15">the <coref ref="C12" type="IDENT" id="C16">HIV</coref> enhancer</coref></coref>.</sentence>
+<sentence id="S5">In contrast, fixed tissue <coref ref="C7" type="IDENT" id="C17">macrophages</coref> express detectable <coref ref="C16" type="OTHER" id="C18">HIV</coref> proteins, indicating permanent virus transcription.</sentence>
+<sentence id="S6">One explanation for the perpetuation of virus infection in <coref ref="C17" type="IDENT" id="C19">macrophages</coref> could be sustained <coref ref="C13" type="OTHER" id="C20">nuclear NF-kappa B</coref> expression.</sentence>
+<sentence id="S7">However, <coref min="cell line" id="C21">the U937 monocytic cell line</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> is fully permissive to <coref min="replication" id="C23"><coref ref="C18" type="IDENT" id="C24">HIV</coref> replication</coref>, is known to express only low levels of <coref ref="C20" type="IDENT" id="C25">nuclear NF-kappa B</coref>.</sentence>
+<sentence id="S8">We show here that chronic <coref ref="C2" min="infection" type="OTHER" id="C26"><coref ref="C24" type="IDENT" id="C27">HIV</coref> infection</coref> results in both induction of a nuclear factor with antigenic properties indistinguishable from those of <coref ref="C13" type="IDENT" id="C28">NF-kappa B</coref> and permanently increased <coref ref="C15" min="enhancer" type="IDENT" id="C29"><coref ref="C27" type="IDENT" id="C30">HIV</coref> enhancer</coref> activity.</sentence>
+<sentence id="S9"><coref id="C31">This phenomenon</coref>, <coref ref="C31" type="RELAT" id="C32">which</coref> is independent of tumour necrosis factor, is associated with <coref ref="C23" min="replication" type="IDENT" id="C33"><coref ref="C30" type="IDENT" id="C34">HIV</coref> replication</coref>, and is thus likely to explain at least in part the perpetuation of <coref ref="C26" min="infection" type="IDENT" id="C35"><coref ref="C34" type="IDENT" id="C36">HIV</coref> infection</coref> in <coref ref="C4" type="IDENT" id="C37">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

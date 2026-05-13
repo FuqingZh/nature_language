@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8112299">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8112299</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Calcineurin</coref> acts in synergy with PMA to inactivate <coref id="C2">I kappa B/MAD3</coref>, <coref ref="C2" min="inhibitor" type="APPOS" id="C3">an inhibitor of NF-kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">The interleukin-2 (IL-2) promoter</coref> consists of <coref min="elements" id="C5">several independent T cell receptor (TcR) responsive elements</coref>.</sentence>
+<sentence id="S3">The induction of promoters dependent on <coref ref="C5" type="IDENT" id="C6">these elements</coref> is inhibitable by the immunosuppressants <coref id="C7">cyclosporin A (CsA)</coref> and <coref id="C8">tacrolimus (FK-506)</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C9">Calcineurin</coref>, <coref ref="C9" min="phosphatase" type="APPOS" id="C10">a Ca2+/calmodulin-dependent protein phosphatase</coref>, is <coref ref="C8" type="IDENT" id="C11">the FK-506-</coref> and <coref ref="C7" type="IDENT" id="C12">CsA-</coref>sensitive enzyme required for TcR mediated activation of <coref ref="C4" type="IDENT" id="C13">the IL-2 promoter</coref>.</sentence>
+<sentence id="S5">We report that a constitutively active form of <coref ref="C9" type="IDENT" id="C14">calcineurin</coref> partially substitutes for the Ca2+ co-stimulus required to activate the IL-2 promoter elements IL-2A (which binds the factors OAP and Oct-1) and IL-2E (which binds NF-AT), and completely substitutes for the Ca2+ co-stimulus required to stimulate an NF-kappa B-dependent element.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C15">Calcineurin</coref> stimulates the NF-kappa B element by enhancing inactivation of <coref ref="C2" type="IDENT" id="C16">I kappa B/MAD3</coref>, <coref ref="C16" min="inhibitor" type="APPOS" id="C17">an inhibitor of NF-kappa B</coref>, thereby increasing the amount of nuclear NF-kappa B DNA binding activity.</sentence>
+<sentence id="S7">These data provide <coref id="C18">the first demonstration in vivo</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> activation of a protein phosphatase can inactivate <coref ref="C16" type="OTHER" id="C20">I kappa B</coref>, and suggest one possible explanation for <coref min="toxicities" id="C21">mechanism-based toxicities associated with <coref ref="C8" type="IDENT" id="C22">FK-506</coref> and <coref ref="C7" type="IDENT" id="C23">CsA</coref></coref> by demonstrating that <coref ref="C21" type="IDENT" id="C24">these drugs</coref> can inhibit the <coref ref="C15" type="IDENT" id="C25">calcineurin-</coref>dependent activation of a virtually ubiquitous transcription factor.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

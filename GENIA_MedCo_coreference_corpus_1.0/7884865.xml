@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7884865">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7884865</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">LMP-1</coref> activates <coref id="C2">NF-kappa B</coref> by targeting <coref id="C3">the inhibitory molecule I kappa B alpha</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">LMP-1</coref>, <coref ref="C4" type="APPOS" id="C5">an Epstein-Barr virus membrane protein expressed during latent infection</coref>, has oncogenic properties, as judged from <coref ref="C4" type="PRON" id="C6">its</coref> ability to transform <coref id="C7">B lymphocytes</coref> and rodent fibroblasts.</sentence>
+<sentence id="S3"><coref ref="C4" type="IDENT" id="C8">LMP-1</coref> induces the expression of <coref id="C9">bcl2</coref>, <coref ref="C9" type="APPOS" id="C10"><coref id="C11">an oncogene</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> protects cells from apoptosis</coref>, as well as of genes encoding <coref id="C13">other proteins involved in cell regulation and growth control</coref>.</sentence>
+<sentence id="S4"><coref id="C14">The mechanisms</coref> by <coref ref="C14" type="RELAT" id="C15">which</coref> <coref ref="C8" type="IDENT" id="C16">LMP-1</coref> upregulates <coref ref="C13" min="proteins" type="IDENT" id="C17">these proteins</coref> is unknown, but it is plausible that <coref ref="C16" type="IDENT" id="C18">LMP-1</coref> modifies <coref id="C19">signal transduction pathways</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> result in the activation of <coref id="C21">one or more transcription factors</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> ultimately regulate transcription of oncogenic genes.</sentence>
+<sentence id="S5"><coref id="C23">NF-kappa B</coref>, <coref ref="C23" type="APPOS" id="C24">a transcription factor controlling the expression of genes involved in cell activation and growth control</coref>, has been shown to be activated by <coref ref="C18" type="IDENT" id="C25">LMP-1</coref>.</sentence>
+<sentence id="S6">The mechanism(s) regulating this activation remains unknown.</sentence>
+<sentence id="S7">Our data indicate that increased NF-kappa B DNA binding and functional activity are present in <coref ref="C7" type="IDENT" id="C26">B-lymphoid cells</coref> stably or transiently expressing <coref ref="C25" type="IDENT" id="C27">LMP-1</coref>.</sentence>
+<sentence id="S8"><coref ref="C3" type="IDENT" id="C28">I kappa B alpha</coref> is selectively modified in <coref ref="C27" type="IDENT" id="C29">LMP-1-</coref>expressing <coref ref="C26" type="IDENT" id="C30">B cells</coref>.</sentence>
+<sentence id="S9">A phosphorylated form of <coref ref="C27" type="IDENT" id="C31">I kappa B alpha</coref> and increased protein turnover-degradation correlate with increased NF-kappa B nuclear translocation.</sentence>
+<sentence id="S10">This results in increased transcription of <coref id="C32">NF-kappa B-dependent-genes</coref>, including <coref ref="C32" type="PRON" id="C33">those</coref> encoding p105 and <coref ref="C31" type="IDENT" id="C34">I kappa B alpha (MAD3)</coref>.</sentence>
+<sentence id="S11">These results indicate that <coref ref="C29" type="IDENT" id="C35">LMP-1</coref> activates <coref ref="C2" type="IDENT" id="C36">NF-kappa B</coref> in <coref ref="C30" type="IDENT" id="C37">B-cell lines</coref> by targeting <coref ref="C31" type="IDENT" id="C38">I kappa B alpha</coref>.</sentence>
+<sentence id="S12">Identification of the pathways activated by <coref ref="C35" type="IDENT" id="C39">LMP-1</coref> to result in posttranslational modifications of <coref ref="C31" type="IDENT" id="C40">I kappa B alpha</coref> will aid in determining the role of this virus-host cell protein interaction in Epstein-Barr virus-mediated oncogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

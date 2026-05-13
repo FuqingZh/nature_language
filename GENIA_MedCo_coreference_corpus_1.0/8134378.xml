@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8134378">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8134378</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="gene" id="C1">the interleukin 6 gene</coref> by <coref id="C2">Mycobacterium tuberculosis</coref> or <coref id="C3">lipopolysaccharide</coref> is mediated by <coref id="C4">nuclear factors NF-IL6 and NF-kappa B</coref> [published erratum appears in Proc Natl Acad Sci U S A 1995 Apr 11;92(8):3632]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The host response to <coref ref="C2" type="IDENT" id="C5">Mycobacterium tuberculosis</coref> includes granuloma formation at sites of infection and systemic symptoms.</sentence>
+<sentence id="S3">Cytokines have been identified by immunohistochemistry in granulomas in animal models of bacillus Calmette-Guerin (BCG) infection and are released by mononuclear phagocytes upon stimulation by mycobacterial proteins.</sentence>
+<sentence id="S4">In this regard, <coref ref="C1" type="IDENT" id="C6">the cytokine interleukin 6 (IL-6)</coref> may play a role in the clinical manifestations and pathological events of tuberculosis infection.</sentence>
+<sentence id="S5">We have demonstrated that <coref id="C7">lipoarabinomannan (LAM) from the mycobacterial cell wall</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> was virtually devoid of <coref ref="C3" type="IDENT" id="C9">lipopolysaccharide (LPS)</coref>, stimulated mononuclear phagocytes to release <coref ref="C6" type="IDENT" id="C10">IL-6</coref> in a dose-response manner.</sentence>
+<sentence id="S6"><coref id="C11">LAM and LPS</coref> were potent inducers of IL-6 gene expression in peripheral blood monocytes.</sentence>
+<sentence id="S7">Both LAM- and LPS-inducible IL-6 promoter activity was localized to <coref id="C12">a DNA fragment</coref>, <coref ref="C12" type="APPOS" id="C13">positions -158 to -49</coref>, by deletion analysis and chloramphenicol acetyltransferase assay.</sentence>
+<sentence id="S8"><coref ref="C4" type="IDENT" id="C14">Two nuclear factor NF-IL6 (positions -153 to -145 and -83 to -75) and one nuclear factor NF-kappa B (positions -72 to -63) motifs</coref> are present within <coref ref="C12" min="fragment" type="IDENT" id="C15">this fragment</coref>.</sentence>
+<sentence id="S9">Site-directed mutagenesis of <coref min="motifs" id="C16">one or more of these motifs within the IL-6 promoter</coref> demonstrated that <coref ref="C16" type="PRON" id="C17">each</coref> has positive regulatory activity and that <coref ref="C16" type="PRON" id="C18">they</coref> could act in a function- and orientation-independent manner.</sentence>
+<sentence id="S10">Deletion of <coref ref="C14" min="elements" type="IDENT" id="C19">all three elements</coref> abolished inducibility of IL-6 promoter activity by <coref ref="C11" type="IDENT" id="C20">both LAM and LPS</coref>.</sentence>
+<sentence id="S11">We conclude that the NF-IL6 and NF-kappa B sites mediate IL-6 induction in response to <coref ref="C20" type="IDENT" id="C21">both LPS and LAM</coref>, acting as bacterial or mycobacterial response elements.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

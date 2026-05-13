@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7738013">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7738013</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mouse interleukin-2 receptor alpha gene expression.</sentence>
+<sentence id="S2"><coref id="C1">Interleukin-1</coref> and <coref id="C2">interleukin-2</coref> control transcription via distinct cis-acting elements.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">We have shown that <coref ref="C1" type="IDENT" id="C3">interleukin-1 (IL-1)</coref> and <coref ref="C2" type="IDENT" id="C4">IL-2</coref> control IL-2 receptor alpha (IL-2R alpha) gene transcription in CD4-CD8- murine T lymphocyte precursors.</sentence>
+<sentence id="S4">Here we map <coref min="elements" id="C5">the cis-acting elements</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> mediate interleukin responsiveness of <coref min="gene" id="C7">the mouse IL-2R alpha gene</coref> using a thymic lymphoma-derived hybridoma (PC60).</sentence>
+<sentence id="S5">The transcriptional response of <coref ref="C7" min="gene" type="IDENT" id="C8">the IL-2R alpha gene</coref> to stimulation by <coref ref="C3" type="IDENT" id="C9">IL-1</coref> + <coref ref="C4" type="IDENT" id="C10">IL-2</coref> is biphasic.</sentence>
+<sentence id="S6"><coref ref="C9" type="IDENT" id="C11">IL-1</coref> induces a rapid, protein synthesis-independent appearance of <coref id="C12">IL-2R alpha mRNA</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> is blocked by inhibitors of NF-kappa B activation.</sentence>
+<sentence id="S7"><coref ref="C11" type="PRON" id="C14">It</coref> also primes cells to become <coref ref="C10" type="IDENT" id="C15">IL-2</coref> responsive and thereby prepares <coref min="phase" id="C16">the second phase</coref>, in <coref ref="C16" type="RELAT" id="C17">which</coref> <coref ref="C15" type="IDENT" id="C18">IL-2</coref> induces a 100-fold further increase in IL-2R alpha transcripts.</sentence>
+<sentence id="S8">Transient transfection experiments show that several elements in the promoter-proximal region of <coref ref="C8" min="gene" type="IDENT" id="C19">the IL-2R alpha gene</coref> contribute to IL-1 responsiveness, most importantly an NF-kappa B site conserved in the human and mouse gene.</sentence>
+<sentence id="S9"><coref min="responsiveness" id="C25">IL-2 responsiveness</coref>, on the other hand, depends on a 78-nucleotide segment 1.3 kilobases upstream of the major transcription start site.</sentence>
+<sentence id="S10">This segment functions as <coref min="enhancer" id="C27">an <coref ref="C18" type="IDENT" id="C20">IL-2-</coref>inducible enhancer</coref> and lies within <coref id="C21">a region</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> becomes DNase I hypersensitive in <coref min="t cells" id="C23">normal T cells</coref> in <coref ref="C23" type="RELAT" id="C24">which</coref> IL-2R alpha expression has been induced.</sentence>
+<sentence id="S11"><coref ref="C25" min="responsiveness" type="IDENT" id="C26">IL-2 responsiveness</coref> requires <coref min="elements" id="C29">three distinct elements within <coref ref="C27" type="IDENT" id="C28">the enhancer</coref></coref>.</sentence>
+<sentence id="S12"><coref ref="C29" min="two" type="PART-WHOLE" id="C31">Two of <coref ref="C29" type="PRON" id="C30">these</coref></coref> are potential binding sites for STAT proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

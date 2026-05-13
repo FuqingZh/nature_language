@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10417333">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10417333</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref min="pathways" id="C38">Extracellular signal-regulated protein kinase (ERK)-</coref>dependent and <coref ref="C1" type="IDENT" id="C2">ERK-</coref>independent pathways</coref> target <coref id="C13">STAT3</coref> on <coref min="serine-727" id="C14">serine-727 in <coref min="neutrophils" id="C11">human neutrophils</coref> stimulated by <coref min="factors" id="C16">chemotactic factors</coref> and <coref id="C6">cytokines</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C13" type="IDENT" id="C3">STAT3 (signal transducer and activator of transcription 3)</coref> is <coref min="transcription factor" id="C4">a latent transcription factor</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> is activated by tyrosine phosphorylation (Tyr-705) in cells stimulated with <coref ref="C6" type="IDENT" id="C7">cytokines</coref> or growth factors.</sentence>
+<sentence id="S3">Recent studies suggest that one or more cytoplasmic serine kinases also phosphorylate <coref ref="C3" type="IDENT" id="C8">STAT3</coref> and are necessary for maximal gene activation.</sentence>
+<sentence id="S4">Here we demonstrate, with a site-specific antibody, that <coref ref="C8" type="IDENT" id="C9">STAT3</coref> is phosphorylated on <coref ref="C14" min="ser-727" type="IDENT" id="C15">Ser-727 in <coref ref="C11" min="neutrophils" type="IDENT" id="C12">human neutrophils</coref> stimulated with <coref ref="C16" min="factors" type="IDENT" id="C17">chemotactic factors</coref> (N-formyl-methionyl-leucyl-phenylalanine and complement C5a), <coref ref="C7" type="IDENT" id="C10">cytokines</coref> [granulocyte/macrophage colony-stimulating factor (GM-CSF) and granulocyte colony-stimulating factor (G-CSF)], or <coref id="C22">a protein kinase C activator (PMA)</coref></coref>.</sentence>
+<sentence id="S5"><coref id="C18">(2-Amino-3'-methoxyphenyl)oxanaphthalen-4-one (PD 98059)</coref>, <coref ref="C18" min="inhibitor" type="APPOS" id="C19">an inhibitor of extracellular signal-regulated protein kinase (ERK) activation</coref>, blocked the serine phosphorylation of <coref ref="C9" type="IDENT" id="C20">STAT3</coref> induced by <coref ref="C17" min="factors" type="IDENT" id="C21">chemotactic factors</coref> or <coref ref="C22" type="IDENT" id="C23">PMA</coref>.</sentence>
+<sentence id="S6"><coref ref="C18" type="IDENT" id="C24">The drug</coref> was less effective on <coref ref="C10" type="IDENT" id="C25">cytokines</coref>: it virtually abolished the response to <coref id="C26">GM-CSF</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> occurred 5 min after stimulation but only partly decreased <coref ref="C26" type="PRON" id="C28">those</coref> at 15-30 min and did not appreciably alter responses to <coref ref="C26" type="IDENT" id="C29">G-CSF</coref> regardless of incubation time.</sentence>
+<sentence id="S7"><coref id="C30">1-(5-Isoquinolinylsulphonyl)-2-methylpiperazine dihydrochloride (H7)</coref>, <coref ref="C30" min="inhibitor" type="APPOS" id="C31">an inhibitor of a putative STAT3 serine kinase</coref>, and <coref id="C32">4-(4-fluorophenyl)-2-(4-methylsulphinylphenyl)-5-(4-pyridyl) 1H-imidazole (SB 203580)</coref>, <coref ref="C32" min="inhibitor" type="APPOS" id="C33">an inhibitor of p38 mitogen-activated protein (MAP) kinase</coref>, did not dampen any of these serine phosphorylation responses.</sentence>
+<sentence id="S8">We propose that neutrophils use <coref ref="C38" min="pathways" type="IDENT" id="C39">both <coref ref="C2" type="IDENT" id="C34">ERK-</coref>dependent and <coref ref="C34" type="IDENT" id="C35">ERK-</coref>independent pathways</coref> to phosphorylate <coref ref="C15" type="IDENT" id="C37">Ser-727</coref> on <coref ref="C20" type="IDENT" id="C36">STAT3</coref>.</sentence>
+<sentence id="S9"><coref ref="C39" type="PART-WHOLE" id="C40">The former pathway</coref> is recruited by all <coref ref="C35" type="IDENT" id="C42">ERK-</coref>activating stimuli, whereas <coref ref="C39" type="PART-WHOLE" id="C43">the latter pathway</coref> uses an undefined serine kinase and is recruited selectively by <coref ref="C7" type="IDENT" id="C45">cytokines</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

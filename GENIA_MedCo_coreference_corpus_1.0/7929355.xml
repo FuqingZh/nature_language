@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7929355">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7929355</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Protease inhibitors</coref> block <coref id="C2">lipopolysaccharide induction of tissue factor gene expression</coref> in <coref id="C3">human monocytic cells</coref> by preventing <coref id="C4">activation of <coref id="C5">c-Rel/p65 heterodimers</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Tissue factor (TF) is expressed rapidly by <coref ref="C3" type="IDENT" id="C6">human monocytes</coref> exposed to bacterial endotoxin (lipopolysaccharide, or LPS).</sentence>
+<sentence id="S3">Transcriptional regulation is mediated by binding of <coref ref="C5" min="heterodimers" type="IDENT" id="C7">c-Rel/p65 heterodimers</coref> to a kappa B-like site in the TF promoter.</sentence>
+<sentence id="S4"><coref id="C8">Nuclear translocation of <coref ref="C7" min="heterodimers" type="IDENT" id="C9">cytosolic c-Rel/p65 heterodimers</coref></coref> and other members of the NF-kappa B/Rel family requires dissociation and proteolytic degradation of <coref id="C10">the inhibitor protein</coref>, <coref ref="C10" type="APPOS" id="C11">I kappa B alpha</coref>.</sentence>
+<sentence id="S5"><coref ref="C1" min="inhibitors" type="IDENT" id="C12">The protease inhibitors N alpha-tosylphenylalanyl chloromethyl ketone (TPCK) and N alpha-tosyl-L-lysine chloromethyl ketone (TLCK)</coref> block <coref ref="C4" min="activation" type="IDENT" id="C13">activation of NF-kappa B/Rel proteins</coref> by preventing <coref id="C14">degradation of <coref ref="C11" type="IDENT" id="C15">I kappa B alpha</coref></coref>.</sentence>
+<sentence id="S6">To determine if <coref ref="C12" type="IDENT" id="C16">TPCK and TLCK</coref> inhibited <coref ref="C2" min="induction" type="IDENT" id="C17">LPS induction of TF expression</coref>, freshly isolated human monocytes and monocytic THP-1 cells were pretreated with <coref ref="C16" type="IDENT" id="C18">these inhibitors</coref> for 30 min before LPS stimulation.</sentence>
+<sentence id="S7"><coref ref="C16" type="IDENT" id="C19">Both TPCK and TLCK</coref> inhibited <coref ref="C17" min="induction" type="IDENT" id="C20">LPS induction of TF protein</coref>, TF mRNA and TF promoter activity in a dose-dependent manner.</sentence>
+<sentence id="S8"><coref ref="C19" type="IDENT" id="C21">These inhibitors</coref> specifically prevented <coref ref="C14" min="degradation" type="IDENT" id="C22">degradation of <coref ref="C15" type="IDENT" id="C23">I kappa B alpha</coref></coref> and <coref ref="C8" min="translocation" type="IDENT" id="C24">nuclear translocation of <coref ref="C9" min="heterodimers" type="IDENT" id="C25">c-Rel/p65 heterodimers</coref></coref>.</sentence>
+<sentence id="S9">In contrast, <coref ref="C19" type="IDENT" id="C26">TPCK and TLCK</coref> did not block induction of <coref id="C27">an immediate-early gene encoding the transcription factor</coref>, <coref ref="C27" type="APPOS" id="C28">Egr-1</coref>.</sentence>
+<sentence id="S10">Taken together, these data indicated that inhibiting <coref ref="C24" min="translocation" type="IDENT" id="C29">nuclear translocation of <coref ref="C25" min="heterodimers" type="IDENT" id="C30">c-Rel/p65 heterodimers</coref></coref> prevented <coref ref="C20" min="induction" type="IDENT" id="C31">LPS induction of TF gene transcription</coref> in <coref ref="C6" type="IDENT" id="C32">monocytic cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

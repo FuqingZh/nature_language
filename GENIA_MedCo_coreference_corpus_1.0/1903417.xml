@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1903417">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1903417</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Transforming growth factor-beta</coref> suppresses <coref min="production" id="C2"><coref id="C3">human B lymphocyte</coref> Ig production</coref> by inhibiting synthesis and the switch from the membrane form to the secreted form of Ig mRNA.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">Transforming growth factor-beta (TGF-beta)</coref> inhibits <coref min="secretion" id="C5"><coref ref="C3" type="IDENT" id="C6">B cell</coref> Ig secretion</coref> and reduces B cell membrane Ig expression.</sentence>
+<sentence id="S3">The addition of <coref ref="C4" type="IDENT" id="C7">TGF-beta</coref> to <coref ref="C6" type="IDENT" id="C8">human B lymphocyte</coref> cultures stimulated with Staphylococcus aureus Cowan strain I and IL-2 completely inhibited <coref ref="C5" min="secretion" type="IDENT" id="C9">B cell Ig secretion</coref> (greater than 90%) and decreased <coref ref="C8" type="OTHER" id="C10">B cell</coref> surface IgM, IgD, <coref id="C11">kappa L chain</coref>, and <coref id="C12">lambda L chain</coref> expression.</sentence>
+<sentence id="S4">In contrast, <coref ref="C7" type="IDENT" id="C13">TGF-beta</coref> had only minimal effects on two other <coref ref="C15" min="proteins" type="APPOS" id="C14">B cell membrane proteins</coref>, <coref id="C15">HLA-DR and CD20</coref>.</sentence>
+<sentence id="S5">Internal labeling with [35S]methionine and immunoprecipitation with anti-IgM, anti-kappa, and anti-lambda antibodies revealed a striking reduction in <coref ref="C11" type="IDENT" id="C16">kappa L chain</coref> in the presence of <coref ref="C13" type="IDENT" id="C17">TGF-beta</coref>.</sentence>
+<sentence id="S6">A less pronounced reduction in <coref ref="C12" type="IDENT" id="C18">lambda L chain</coref> and microH chain was also noted.</sentence>
+<sentence id="S7">Northern blot analysis of RNA purified from <coref ref="C10" type="IDENT" id="C19">B cells</coref> treated with <coref ref="C17" type="IDENT" id="C20">TGF-beta</coref> for varying time intervals revealed a significant decrease in steady state kappa and <coref ref="C18" type="IDENT" id="C21">lambda L chain</coref> mRNA levels.</sentence>
+<sentence id="S8">Furthermore, a significant decrease in the switch from the membrane forms of mu and gamma to their respective secreted forms was noted in the presence of <coref ref="C20" type="IDENT" id="C22">TGF-beta</coref>.</sentence>
+<sentence id="S9">Nuclear run-on experiments demonstrated decreased transcription of <coref ref="C16" type="IDENT" id="C23">kappa L chain</coref>.</sentence>
+<sentence id="S10">The effects of <coref ref="C22" type="IDENT" id="C24">TGF-beta</coref> on <coref ref="C26" min="factors" type="APPOS" id="C25">two transcriptional regulatory factors</coref>, <coref id="C26"><coref id="C27">Oct-2</coref> and <coref id="C28">nuclear factor (NF) kappa B</coref></coref>, known to be important in Ig gene transcription were examined.</sentence>
+<sentence id="S11">Oct-2 mRNA levels and both <coref ref="C27" type="IDENT" id="C29">Oct-2</coref> and <coref ref="C28" type="IDENT" id="C30">NF-kappa B</coref> proteins in nuclear extracts were not altered by treatment with <coref ref="C24" type="IDENT" id="C31">TGF-beta</coref>.</sentence>
+<sentence id="S12">In contrast, <coref min="levels" id="C32">levels of the transcriptional factor AP-1</coref>, <coref ref="C32" type="RELAT" id="C33">which</coref> is not known to be important in <coref ref="C2" min="production" type="IDENT" id="C34"><coref ref="C19" type="IDENT" id="C35">B cell</coref> Ig production</coref>, were reduced by <coref ref="C31" type="IDENT" id="C36">TGF-beta</coref>.</sentence>
+<sentence id="S13">These findings demonstrate that <coref ref="C36" type="IDENT" id="C37">TGF-beta</coref> decreases <coref ref="C5" min="secretion" type="IDENT" id="C38"><coref ref="C35" type="IDENT" id="C39">B lymphocyte</coref> Ig secretion</coref> by inhibiting the synthesis of Ig mRNA and inhibiting the switch from the membrane form to the secreted forms of mu and gamma mRNA.</sentence>
+<sentence id="S14">The mechanism by which <coref ref="C37" type="IDENT" id="C40">TGF-beta</coref> inhibits Ig chain synthesis is unclear although it does not involve inhibition of the binding of <coref ref="C30" type="IDENT" id="C41">NF-kappa B</coref> or <coref ref="C29" type="IDENT" id="C42">Oct-2</coref> to their respective target sequences.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

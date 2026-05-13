@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8920867">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8920867</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">T cell response to <coref min="transactivators" id="C19">Epstein-Barr virus transactivators in <coref min="arthritis" id="C8">chronic rheumatoid arthritis</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="arthritis" id="C6">Rheumatoid arthritis</coref> is a multistep disorder associated with autoimmune features of yet unknown etiology.</sentence>
+<sentence id="S3">Implication of viruses such as <coref id="C4">Epstein-Barr virus (EBV)</coref> in <coref min="pathogenesis" id="C14">rheumatoid arthritis pathogenesis</coref> has been suspected on the basis of several indirect observations, but thus far, a direct link between <coref ref="C4" type="IDENT" id="C5">EBV</coref> and <coref ref="C6" min="arthritis" type="IDENT" id="C7">rheumatoid arthritis</coref> has not been provided.</sentence>
+<sentence id="S4">Here we show that a large fraction of T cells infiltrating affected joints from a patient with <coref ref="C8" min="arthritis" type="IDENT" id="C9">chronic rheumatoid arthritis</coref> recognizes <coref min="transactivators" id="C10">two EBV transactivators (BZLF1 and BMLF1)</coref> in a major histocompatibility complex-restricted fashion.</sentence>
+<sentence id="S5">Responses to <coref ref="C10" min="atigens" type="IDENT" id="C12">these EBV antigens</coref> by synovial lymphocytes from several other chronic rheumatoid arthritis patients were readily detectable.</sentence>
+<sentence id="S6">Thus <coref id="C16">these results</coref> suggest a direct contribution of <coref ref="C5" type="IDENT" id="C13">EBV</coref> to <coref ref="C14" min="pathogenesis" type="PART-WHOLE" id="C15">chronic rheumatoid arthritis pathogenesis</coref>.</sentence>
+<sentence id="S7"><coref ref="C16" type="PRON" id="C17">They</coref> also demonstrate for the first time the occurrence of T cell responses against <coref ref="C19" min="factors" type="IDENT" id="C18">EBV transactivating factors</coref>, <coref ref="C18" type="RELAT" id="C20">which</coref> might be central in the control of virus reactivation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

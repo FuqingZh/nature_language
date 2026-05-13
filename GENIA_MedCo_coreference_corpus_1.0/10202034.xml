@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10202034">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10202034</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Extracellular-regulated kinase 1/2, <coref min="kinase" id="C1">Jun N-terminal kinase</coref>, and <coref id="C2">c-Jun</coref> are involved in NF-kappa B-dependent IL-6 expression in <coref min="monocytes" id="C3">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In the present study we investigated the possible involvement of <coref min="members" id="C4">the mitogen-activated protein kinase family members extracellular-regulated kinase 1/2 (ERK1/2) and c-Jun N-terminal kinase (JNK)</coref> in mediating IL-6 gene expression in <coref ref="C3" min="monocytes" type="IDENT" id="C5">human monocytes</coref>, in particular <coref ref="C4" type="PRON" id="C6">their</coref> role in enhancing NF-kappa B activity.</sentence>
+<sentence id="S3">Freshly isolated monocytes treated with the protein phosphatase inhibitor okadaic acid secreted <coref min="levels" id="C7">high levels of IL-6 protein</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> coincided with enhanced binding activity of <coref id="C9">NF-kappa B</coref> as well as with phosphorylation and activation of <coref ref="C4" min="proteins" type="IDENT" id="C10">the ERK1/2 and JNK proteins</coref>.</sentence>
+<sentence id="S4">The <coref id="C11">ERK pathway-specific inhibitor PD98059</coref> inhibited IL-6 secretion from <coref ref="C5" type="IDENT" id="C12">monocytes</coref>.</sentence>
+<sentence id="S5">Transient overexpression of inactive mutants of either Raf-1 or JNK1 showed that both pathways were involved in kappa B-dependent IL-6 promoter activity.</sentence>
+<sentence id="S6">By using <coref ref="C11" type="IDENT" id="C13">PD98059</coref>, we demonstrated that the Raf1/MEK1/ERK1/2 pathway did not affect the DNA binding of <coref ref="C9" type="IDENT" id="C14">NF-kappa B</coref> but, rather, acted at the level of transcriptional activity of <coref ref="C14" type="IDENT" id="C15">NF-kappa B</coref>.</sentence>
+<sentence id="S7">Interestingly, it was shown that <coref min="transcription" id="C16">NF-kappa B-mediated gene transcription</coref>, both in the context of the IL-6 promoter as well as on <coref ref="C16" type="PRON" id="C17">its</coref> own, was dependent on both serine kinase activity and interaction with <coref ref="C2" min="protein" type="IDENT" id="C18">c-Jun protein</coref>.</sentence>
+<sentence id="S8">We conclude that okadaic acid-induced IL-6 gene expression is at least partly mediated through the ERK1/2 and JNK pathway-dependent activation of NF-kappa B transcriptional capacity.</sentence>
+<sentence id="S9">Our results suggest that the JNK pathway may regulate <coref ref="C16" min="transcription" type="IDENT" id="C19">NF-kappa B-mediated gene transcription</coref> through <coref ref="C1" type="PRON" id="C20">its</coref> phosphorylation and activation of <coref ref="C18" type="IDENT" id="C21">c-Jun</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

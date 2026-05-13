@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7811231">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7811231</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The transcription factor Sp1</coref> is required for induction of <coref id="C2">the murine GM-CSF promoter</coref> in <coref id="C3">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">The cis-acting region</coref>, <coref ref="C4" type="APPOS" id="C5">GM-kappa B/GC-box (positions -95 and -73)</coref>, within <coref ref="C2" min="promoter" type="IDENT" id="C6">the murine GM-CSF gene promoter</coref> is required for maximal induction by stimulation with phorbol-12-myristate acetate (PMA) and calcium ionophore (A23187) in <coref ref="C3" min="cells" type="IDENT" id="C7">T cells</coref>.</sentence>
+<sentence id="S3">GM-kappa B defines a binding site for NF-kappa B, and <coref min="box" id="C8">GC-box</coref> defines a binding site for three (A1, A2, B) constitutive proteins.</sentence>
+<sentence id="S4">We report here that three copies of the GC-box can functionally compensate for <coref ref="C5" type="IDENT" id="C9">the GM-kappa B/GC-box region</coref>, suggesting that the GC-motif can function independently of the GM-kappa B motif.</sentence>
+<sentence id="S5">The major GC-box binding activity A1 was purified and identified as <coref ref="C1" min="factor" type="IDENT" id="C10">the transcription factor Sp1</coref>.</sentence>
+<sentence id="S6">We show that depletion of <coref ref="C10" type="IDENT" id="C11">Sp1 (A1)</coref> from nuclear extracts specifically decreases in vitro transcription activity on GM-CSF templates.</sentence>
+<sentence id="S7">Since <coref id="C12">the human GM-CSF promoter</coref> has a base difference within <coref ref="C8" min="box" type="IDENT" id="C13">the GC-box</coref>, we speculate that this may explain why <coref ref="C12" min="promoter" type="IDENT" id="C14">the human promoter</coref> is weak and that an upstream enhancer is required for the induction of the human GM-CSF gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1653056">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1653056</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C1"><coref id="C2">NF-kappa B</coref> activation</coref> by <coref id="C3">tumor necrosis factor alpha</coref> in <coref min="cell line" id="C4"><coref id="C5">the Jurkat T cell</coref> line</coref> is independent of <coref id="C6">protein kinase A, <coref id="C7">protein kinase C</coref>, and Ca(2+)-regulated kinases</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C8">NF-kappa B</coref> is a DNA-binding regulatory factor able to control transcription of a number of genes, including human immunodeficiency virus (HIV) genes.</sentence>
+<sentence id="S3">In <coref ref="C5" type="IDENT" id="C9">T cells</coref>, <coref ref="C8" type="IDENT" id="C10">NF-kappa B</coref> is activated upon cellular treatment by phorbol esters and <coref ref="C3" type="IDENT" id="C11">the cytokine tumor necrosis factor alpha (TNF alpha)</coref>.</sentence>
+<sentence id="S4">In the present work, we investigated the molecular events leading to <coref ref="C1" min="activation" type="IDENT" id="C12"><coref ref="C10" type="IDENT" id="C13">NF-kappa B</coref> activation</coref> by <coref ref="C11" type="IDENT" id="C14">TNF alpha</coref> in <coref id="C15"><coref ref="C4" type="IDENT" id="C16"><coref ref="C9" type="IDENT" id="C17">a human T cell</coref> line (Jurkat)</coref> and <coref id="C18"><coref ref="C17" type="PRON" id="C19">its</coref> subclone JCT6</coref></coref>, <coref ref="C18" type="RELAT" id="C20">which</coref> presents a deficiency in the PKA transduction pathway.</sentence>
+<sentence id="S5">We found that in <coref ref="C15" min="cell lines" type="IDENT" id="C21">both cell lines</coref>, both phorbol ester and <coref ref="C14" type="IDENT" id="C22">TNF alpha</coref> were able to activate <coref ref="C13" type="IDENT" id="C23">NF-kappa B</coref>.</sentence>
+<sentence id="S6">Phorbol activation was positively modulated by Ca2+ influx while TNF alpha activation was not.</sentence>
+<sentence id="S7">Furthermore, while PMA activation was inhibited by the PKC inhibitor staurosporin, the TNF alpha effect was unchanged.</sentence>
+<sentence id="S8"><coref ref="C22" type="IDENT" id="C24">TNF alpha</coref> did not activate cAMP production and <coref ref="C24" type="PRON" id="C25">its</coref> signal was not modulated by <coref min="activators" id="C26">cAMP activators</coref>.</sentence>
+<sentence id="S9">Moreover, <coref ref="C26" min="activators" type="IDENT" id="C27">cAMP activators</coref> did not activate <coref ref="C23" type="IDENT" id="C28">NF-kappa B</coref> in <coref ref="C17" type="IDENT" id="C29">Jurkat cells</coref>.</sentence>
+<sentence id="S10">Thus, TNF alpha-induced <coref ref="C12" min="activation" type="IDENT" id="C30"><coref ref="C28" type="IDENT" id="C31">NF-kappa B</coref> activation</coref> was found to be mediated by none of the major signal-mediating kinases such as <coref ref="C6" type="IDENT" id="C32"><coref ref="C7" type="IDENT" id="C33">protein kinase C (PKC)</coref>, protein kinase A, or Ca(2+)-regulated kinases</coref>.</sentence>
+<sentence id="S11">Furthermore, we found that cytoplasmic acidification facilitated <coref ref="C30" min="activation" type="IDENT" id="C34"><coref ref="C31" type="IDENT" id="C35">NF-kappa B</coref> activation</coref> by both <coref ref="C24" type="IDENT" id="C36">TNF alpha</coref> and <coref ref="C33" type="IDENT" id="C37">PKC</coref>, by <coref id="C38">a mechanism</coref> <coref ref="C38" type="RELAT" id="C39">that</coref> increases <coref ref="C35" type="IDENT" id="C40">NF-kappa B</coref>/I kappa B dissociation without affecting the NF-kappa B translocation step.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

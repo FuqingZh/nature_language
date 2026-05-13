@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2249899">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2249899</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Type-II estrogen binding sites</coref> in a lymphoblastoid cell line and <coref id="C2">growth-inhibitory effect of estrogen, anti-estrogen and bioflavonoids</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="sites" type="IDENT" id="C3">Type-II estrogen-binding sites (type-II EBS)</coref> have been demonstrated in the human lymphoblastoid cell line IM-9 using a whole-cell assay with (6,7-3H) estradiol (3H-E2) as tracer.</sentence>
+<sentence id="S3">Competition analysis showed that the anti-estrogen tamoxifen and the flavonoids quercetin and rutin competed for (3H)-E2 binding to <coref ref="C3" type="IDENT" id="C4">type-II EBS</coref>.</sentence>
+<sentence id="S4">Growth experiments demonstrated that <coref id="C5">diethylstilbestrol (DES) tamoxifen (TAM), quercetin and rutin</coref> exerted a reversible dose-dependent inhibition of cell proliferation in the range of concentrations between 10 nM and 10 microM.</sentence>
+<sentence id="S5">The relative binding affinity of <coref ref="C5" type="IDENT" id="C6">quercetin, rutin, DES and TAM</coref> for <coref ref="C4" type="IDENT" id="C7">type-II EBS</coref> correlated well with <coref ref="C6" type="PRON" id="C8">their</coref> potency as cell growth inhibitors.</sentence>
+<sentence id="S6">Moreover, <coref id="C9">hesperidin</coref>, <coref ref="C9" type="APPOS" id="C10"><coref id="C11">a flavonoid</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> does not bind to <coref ref="C7" type="IDENT" id="C13">type-II EBS</coref></coref>, was ineffective in inhibiting cell growth.</sentence>
+<sentence id="S7">Cell-cycle analysis showed that <coref ref="C2" min="effect" type="IDENT" id="C14">the growth-inhibitory effect of DES, TAM or quercetin</coref> was due to a blocking effect in the G0-G1 phases.</sentence>
+<sentence id="S8">Our results suggest that high estrogen and anti-estrogen concentrations and flavonoids may regulate IM-9 cell growth through a common mechanism involving a binding interaction with <coref ref="C13" type="IDENT" id="C15">type-II EBS</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

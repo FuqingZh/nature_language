@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9801155">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9801155</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">GATA-3</coref> represses gp91phox gene expression in <coref min="cells" id="C2">eosinophil-committed HL-60-C15 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To study the regulatory mechanism of gp91phox gene expression in eosinophils, we transiently transfected <coref ref="C2" min="cells" type="IDENT" id="C3">eosinophil-committed HL-60-C15 cells</coref> with gp91phox promoter constructs, and identified <coref min="element" id="C4">a negative element from bp -267 to -246 of <coref min="gene" id="C5">the gp91phox gene</coref></coref>, the deletion of <coref ref="C4" type="PRON" id="C6">which</coref> caused an 83% increase in <coref min="activity" id="C7">promoter activity</coref>.</sentence>
+<sentence id="S3">Electrophoresis mobility shift assays demonstrated <coref ref="C1" type="IDENT" id="C8">GATA-3</coref> binds to the GATA consensus site from bp -256 to -250.</sentence>
+<sentence id="S4">An 81% increment in <coref ref="C7" min="activity" type="IDENT" id="C9">promoter activity</coref> was obtained when a mutation was introduced in <coref min="site" id="C10">the GATA-3 binding site</coref> of the bp -267 to +12 construct, which is comparable to <coref ref="C10" type="PRON" id="C11">that</coref> of the bp -245 to +12 construct.</sentence>
+<sentence id="S5">We therefore conclude that GATA-3 specifically binding to the GATA site negatively regulates the expression of <coref ref="C5" type="IDENT" id="C12">the gene</coref> in HL-60-C15 cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

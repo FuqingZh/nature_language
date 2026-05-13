@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8449904">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8449904</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional regulation of the pyruvate kinase erythroid-specific promoter.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Mammal pyruvate kinases are encoded by two genes.</sentence>
+<sentence id="S3">The L gene produces the erythroid (R-PK) or the hepatic (L-PK) isozymes by the alternative use of two promoters.</sentence>
+<sentence id="S4">We report the characterization of the cis- and trans-acting elements involved in the tissue-specific activity of the L gene erythroid promoter.</sentence>
+<sentence id="S5">A R-PK DNA fragment extending from -870 to +54 relative to the cap site confers erythroid specificity to a reporter gene.</sentence>
+<sentence id="S6">Within this region, we define <coref min="promoter" id="C1">a minimal promoter (-62 to +54)</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> displays erythroid-specific activity and contains two DNA binding sites.</sentence>
+<sentence id="S7">One, located at -50, binds members of <coref min="family" id="C3">the CCACC/Sp1 family</coref> and the other, located at -20, binds the erythroid factor GATA-1.</sentence>
+<sentence id="S8">Although <coref min="site" id="C4">the -20 GATA binding site (AGATAA)</coref> is also a potential TFIID binding site, <coref ref="C4" type="PRON" id="C5">it</coref> does not bind TFIID.</sentence>
+<sentence id="S9">Furthermore, the substitution of <coref ref="C4" min="site" type="IDENT" id="C6">this GATA binding site</coref> by a canonical TFIID binding site suppresses the promoter activity.</sentence>
+<sentence id="S10">Mutations and deletions of both sites indicate that only the association of <coref ref="C3" type="IDENT" id="C7">CCACC/Sp1</coref> and GATA binding sites can drive efficient and tissue-specific expression of <coref ref="C1" min="promoter" type="IDENT" id="C8">this R-PK minimal promoter</coref>.</sentence>
+<sentence id="S11">Finally, by co-transfection experiments, we study the elements involved in the hGATA-1 transactivation of <coref ref="C8" min="promoter" type="IDENT" id="C9">the R-PK promoter</coref> in HeLa cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

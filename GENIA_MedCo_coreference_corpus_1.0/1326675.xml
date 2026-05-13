@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1326675">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1326675</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Effect of <coref min="therapy" id="C1">antihypertensive therapy with captopril</coref> on <coref min="receptors" id="C2">gluco- and mineralocorticoid receptors of peripheral blood lymphocytes</coref> in <coref min="patients" id="C3">hypertensive patients of various age</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Binding of 3H-dexamethasone and 3H-aldosterone by <coref ref="C2" min="receptors" type="OTHER" id="C4">peripheral lymphocyte receptors</coref> was investigated in healthy persons and <coref ref="C3" min="patients" type="OTHER" id="C5">hypertensive patients</coref> before and after <coref ref="C1" min="treatment" type="OTHER" id="C6">2-week captopril treatment</coref>.</sentence>
+<sentence id="S3"><coref min="number" id="C7">The number of glucocorticoid and mineralocorticoid binding sites</coref> was increased in <coref ref="C5" type="OTHER" id="C8">hypertensives</coref> vs normotensives.</sentence>
+<sentence id="S4"><coref ref="C6" min="treatment" type="IDENT" id="C9">The treatment with the ACE inhibitor captopril</coref> led to activation of hormone-receptor interactions.</sentence>
+<sentence id="S5">There was a more marked rise of <coref ref="C7" min="number" type="IDENT" id="C10">the number of receptors</coref> in <coref ref="C8" min="hypertensives" type="OTHER" id="C11">middle-aged (44-55 years) hypertensives</coref> vs <coref ref="C8" min="subjects" type="OTHER" id="C12">elderly (61-80 years) subjects</coref> after <coref ref="C9" min="treatment" type="IDENT" id="C13">captopril treatment</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

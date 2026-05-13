@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2222774">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2222774</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Progesterone suppression of <coref id="C1">pregnancy lymphocytes</coref> is not mediated by glucocorticoid effect.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">This study investigated whether the suppressive effect of <coref id="C2">progesterone</coref> on <coref ref="C1" min="lymphocytes" type="IDENT" id="C3">pregnancy lymphocytes</coref> is mediated by <coref id="C4">specific progesterone receptors</coref>.</sentence>
+<sentence id="S3">The effects of <coref id="C5">a competitive progesterone antagonist (RU486)</coref> and <coref id="C6">a specific glucocorticoid receptor blocker (RU43044)</coref> were tested on the release of <coref id="C7">a blocking factor</coref> by progesterone-treated pregnancy lymphocytes.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C8">RU 486</coref> tested at an equal concentration as <coref ref="C2" type="IDENT" id="C9">progesterone</coref> significantly inhibited the production of <coref ref="C7" min="factor" type="IDENT" id="C10">the blocking factor</coref>, while <coref ref="C6" type="IDENT" id="C11">RU 43044</coref> was without effect.</sentence>
+<sentence id="S5">These data suggest that in pregnancy, <coref ref="C9" type="IDENT" id="C12">lymphocyte progesterone</coref> acts on <coref ref="C4" min="receptors" type="IDENT" id="C13">specific progesterone receptors</coref> and glucocorticoid binding sites are not involved.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

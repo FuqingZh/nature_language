@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2088505">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2088505</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="trans-activator" id="C1">A novel T-cell trans-activator</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> recognizes a phorbol ester-inducible element of <coref min="promoter" id="C3">the interleukin-2 promoter</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="promoter" type="RELAT" id="C4">The interleukin 2 (IL-2) gene promoter</coref> is recognized by <coref min="regulators" id="C5">several cell-type-specific and ubiquitous transcriptional regulators</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> integrate information transmitted by various signaling systems leading to IL-2 production and T-cell activation.</sentence>
+<sentence id="S3">Using a combination of transfection, protein-DNA binding, and in vitro transcription methods, we have discovered <coref min="activator" id="C7">the novel T-cell-specific transcriptional activator TCF-1 (for T-Cell Factor-1)</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> recognizes <coref id="C9">a T-cell-specific response element (TCE)</coref> located within <coref ref="C3" min="promoter" type="IDENT" id="C10">the IL-2 promoter</coref>.</sentence>
+<sentence id="S4">Although <coref ref="C9" type="IDENT" id="C11">the TCE</coref> is similar in sequence to a consensus NF kappa B site, several criteria indicate that <coref ref="C7" type="IDENT" id="C12">TCF-1</coref> is distinct from <coref id="C13">NF kappa B</coref>.</sentence>
+<sentence id="S5">However, like <coref ref="C13" type="IDENT" id="C14">NF kappa B</coref>, TCF-1 activity is induced by phorbol esters and other T-cell activators.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

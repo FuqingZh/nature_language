@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9032363">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9032363</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Generation of <coref min="lymphocytes" id="C1">cytotoxic T lymphocytes</coref> against <coref min="epitopes" id="C2">immunorecessive epitopes</coref> after multiple immunizations with <coref min="vectors" id="C3">adenovirus vectors</coref> is dependent on <coref id="C4">haplotype</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Currently, <coref ref="C3" type="IDENT" id="C5">adenovirus (Ad)</coref> is being considered as a vector for the treatment of cystic fibrosis as well as other diseases.</sentence>
+<sentence id="S3">However, the cytotoxic T lymphocyte (CTL) response to <coref ref="C5" type="IDENT" id="C6">Ad</coref> could limit the effectiveness of such approaches.</sentence>
+<sentence id="S4">Since <coref min="response" id="C7">the CTL response to virus infection</coref> is often focused on <coref min="epitopes" id="C8">one or a few immunodominant epitopes</coref>, <coref min="approach" id="C9">one approach</coref> to circumvent <coref ref="C7" min="response" type="IDENT" id="C10">this response</coref> is to create <coref id="C11">vectors</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> lack <coref ref="C8" min="epitopes" type="IDENT" id="C13">these immunodominant epitopes</coref>.</sentence>
+<sentence id="S5">The effectiveness of <coref ref="C9" min="approach" type="IDENT" id="C14">this approach</coref> was tested by immunizing mice with human group C adenoviruses.</sentence>
+<sentence id="S6">Three mouse strains (C57BL/10SnJ [H-2b], C3HeB/FeJ [H-2k], and BALB/cByJ [H-2d]) were immunized with <coref min="ad" id="C15">wild-type Ad</coref> or <coref min="vectors" id="C16">Ad vectors lacking the immunodominant antigen(s)</coref>, and <coref ref="C10" min="responses" type="IDENT" id="C17">the CTL responses</coref> were measured.</sentence>
+<sentence id="S7">In <coref min="mice" id="C18">C57BL/10 (B10) mice</coref>, a single inoculation intraperitoneally (i.p.) led to the recognition of an immunodominant antigen in <coref id="C19">E1A</coref>.</sentence>
+<sentence id="S8">When <coref ref="C18" min="mice" type="IDENT" id="C20">B10 mice</coref> were inoculated multiple times either i.p. or intranasally with <coref ref="C15" min="ad" type="IDENT" id="C21">wild-type Ad</coref> or an Ad vector lacking most of <coref min="region" id="C22">the E1 region</coref>, subdominant epitopes outside <coref ref="C22" min="region" type="IDENT" id="C23">this region</coref> were recognized.</sentence>
+<sentence id="S9">In contrast, C3H mice inoculated with <coref ref="C21" min="ad" type="IDENT" id="C24">wild-type Ad</coref> recognized an epitope mapping within <coref id="C25">E1B</coref>.</sentence>
+<sentence id="S10">When inoculated twice with Ad vectors lacking both <coref ref="C19" type="IDENT" id="C26">E1A</coref> and <coref ref="C25" type="IDENT" id="C27">E1B</coref>, no immunorecessive epitopes were recognized.</sentence>
+<sentence id="S11">The immune response to <coref ref="C6" type="IDENT" id="C28">Ad</coref> in <coref min="mice" id="C29">BALB/c mice</coref> was more complex.</sentence>
+<sentence id="S12">CTLs from BALB/c mice inoculated i.p. with <coref ref="C24" min="ad" type="IDENT" id="C30">wild-type Ad</coref> recognized <coref ref="C27" type="IDENT" id="C31">E1B</coref> in the context of the major histocompatibility complex (MHC) class I Dd allele and a region outside <coref ref="C22" type="IDENT" id="C32">E1</coref> associated with the Kd allele.</sentence>
+<sentence id="S13">When <coref ref="C29" min="mice" type="IDENT" id="C33">BALB/c mice</coref> were inoculated with E1-deleted Ad vectors, only the immunodominant Kd-restricted epitope was recognized, and Dd-restricted CTLs did not develop.</sentence>
+<sentence id="S14">This report indicates that the emergence of <coref ref="C1" type="IDENT" id="C34">CTLs</coref> against <coref ref="C2" min="epitopes" type="IDENT" id="C35">immunorecessive epitopes</coref> following multiple administrations of <coref ref="C16" min="vectors" type="IDENT" id="C36">Ad vectors lacking immunodominant antigens</coref> is dependent on <coref ref="C4" type="IDENT" id="C37">haplotype</coref> and could present an obstacle to gene therapy in an MHC-diverse human population.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8462662"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>8462662</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induced myeloid differentiation of <coref min="cells" id="C1">K562 cells</coref> with <coref min="downregulation" id="C2">downregulation of <coref min="transcription factors" id="C3">erythroid and megakaryocytic transcription factors:</coref></coref> a novel experimental model for hemopoietic lineage restriction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" id="C4" type="IDENT">The human erythroleukemia cell line K562</coref> can be induced to differentiate along <coref ref="C3" id="C5" type="OTHER">the erythroid and megakaryocytic lineages</coref>.</sentence>
+<sentence id="S3">Here we demonstrate that <coref id="C6">hexamethylene bisacetamide (HMBA)</coref> induced <coref ref="C4" id="C7" type="IDENT">K562 cells</coref> to differentiate along a third pathway.</sentence>
+<sentence id="S4">This was accompanied by <coref min="downregulation" ref="C2" id="C8" type="IDENT">downregulation of <coref min="transcription factors" ref="C3" id="C9" type="IDENT">two transcription factors normally expressed in erythroid, mast and megakaryocyte lineages</coref></coref>.</sentence>
+<sentence id="S5">Northern analysis demonstrated coordinate downregulation of alpha globin and gamma globin in addition to the two lineage-restricted transcription factors, SCL and GATA-1.</sentence>
+<sentence id="S6">Proliferation of <coref ref="C7" id="C10" type="IDENT">the K562 cells</coref> was also suppressed.</sentence>
+<sentence id="S7">Clonal assay showed that the suppression was irreversible and appeared analogous to the commitment of <coref min="cells" id="C11">murine erythroleukemia (MEL) cells</coref> to terminal differentiation.</sentence>
+<sentence id="S8">In contrast to <coref min="cells" ref="C11" id="C12" type="IDENT">MEL cells</coref>, however, <coref ref="C10" id="C13" type="IDENT">K562 cells</coref> acquired a macrophage-like morphology and exhibited a complete failure to generate benzidine-positive cells.</sentence>
+<sentence id="S9"><coref id="C14">Electron microscopy</coref> revealed a marked increase in granules resembling <coref ref="C14" id="C15" type="IDENT">those</coref> specific for eosinophils.</sentence>
+<sentence id="S10">Surface marker analysis showed that <coref id="C16">HMBA-induced cells</coref> expressed reduced levels of glycophorin A, CD5, CD7 and CD11b.</sentence>
+<sentence id="S11">No upregulation of megakaryocyte or lymphoid markers occurred.</sentence>
+<sentence id="S12">Thus the response of <coref ref="C13" id="C17" type="IDENT">K562 cells</coref> to <coref ref="C6" id="C18" type="IDENT">HMBA</coref> may provide a useful experimental system for studying the molecular mechanisms responsible for downmodulation of lineage-restricted transcription factors during hemopoietic lineage commitment.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

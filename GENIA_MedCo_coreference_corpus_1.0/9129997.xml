@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9129997">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9129997</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="resistance" id="C1">Glucocorticoid-resistance</coref> in peripheral-blood lymphocytes does not correlate with number of affinity of glucocorticoid-receptors in <coref min="patients" id="C2">chronic renal failure patients</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="resistance" type="IDENT" id="C3">Glucocorticoid (GC) resistance</coref> in <coref ref="C2" min="patients" type="IDENT" id="C4">patients with <coref id="C5">chronic renal failure (CRF)</coref></coref> seriously impairs successive GC therapy after renal transplantation.</sentence>
+<sentence id="S3">We examined the relationship between GC-receptor (GC-R) parameters in peripheral-blood mononuclear cells (PBMC) and PBMC resistance to GC in <coref min="patients" id="C6">21 CRF patients</coref> and <coref min="subjects" id="C7">18 healthy subjects</coref>.</sentence>
+<sentence id="S4">Each subject group was divided into two subgroups according to PBMC sensitivity to prednisolone in a mitogen assay procedure; i.e., sensitive (IC50 &lt; 381 ng/mL) and resistant (IC50 &gt; 381 ng/mL) groups.</sentence>
+<sentence id="S5">In <coref ref="C7" min="subjects" type="IDENT" id="C8">healthy subjects</coref>, the mean GC-R Bmax and Kd in quiescent PBMC of <coref min="group" id="C9">the GC-sensitive group</coref> were 2.89 +/- 1.23 fmol/10(6) cells and 4.00 +/- 2.24 nM, respectively.</sentence>
+<sentence id="S6">The Bmax in <coref ref="C9" min="subjects" type="IDENT" id="C10">these subjects</coref> significantly increased to 6.61 +/- 2.02 (257.7 +/- 107.8%) after 24 h stimulation with concanavalin A (p &lt; 0.01), while the Kd change was not significant.</sentence>
+<sentence id="S7"><coref id="C11">The GC-R Bmax and Kd</coref> in quiescent PBMC of the GC-resistant group were 5.33 +/- 1.37 fmol/10(6) cells and 3.20 +/- 1.39 nM, respectively.</sentence>
+<sentence id="S8">Both of <coref ref="C11" min="parameters" type="IDENT" id="C12">these parameters</coref>, however, did not change significantly after mitogen stimulation.</sentence>
+<sentence id="S9">There was a significant negative correlation between IC50S of prednisolone and increase-ratios (post/pre ratio) of Bmax after mitogen stimulation (p &lt; 0.05).</sentence>
+<sentence id="S10">In <coref ref="C6" min="patients" type="IDENT" id="C13">CRF patients</coref>, <coref ref="C12" type="IDENT" id="C14">Bmax and Kd</coref> in quiescent PBMC of the GC-sensitive group were 6.04 +/- 2.35 fmol/10(6) cells and 3.49 +/- 1.72 nM, respectively, while <coref ref="C14" type="PRON" id="C15">those</coref> in PBMC of <coref min="group" id="C16">the GC-resistant group</coref> were 5.13 +/- 2.31 fmol/10(6) cells and 4.04 +/- 1.62 nM, respectively.</sentence>
+<sentence id="S11"><coref ref="C14" type="IDENT" id="C17">The Bmax and Kd</coref> were not significantly changed after mitogen stimulation in both subgroups of <coref ref="C5" type="IDENT" id="C18">CRF</coref>.</sentence>
+<sentence id="S12">Moreover, in contrast to <coref ref="C8" min="subjects" type="IDENT" id="C19">healthy subjects</coref>, there was no correlation between IC50 and <coref ref="C17" min="parameters" type="IDENT" id="C20">GC-R parameters</coref> in <coref ref="C18" type="IDENT" id="C21">CRF</coref>.</sentence>
+<sentence id="S13">We concluded that, in <coref ref="C19" min="subjects" type="IDENT" id="C22">healthy subjects</coref>, decreased PBMC capacity to amplify GC-R numbers in response to mitogen is correlated with <coref ref="C3" min="resistance" type="IDENT" id="C23">GC resistance</coref>, whereas in <coref ref="C13" min="patients" type="IDENT" id="C24">CRF patients</coref> the resistant mechanism is not correlated with <coref ref="C20" min="parameters" type="IDENT" id="C25">GC-R parameters</coref>.</sentence>
+<sentence id="S14">An unknown event might be involved in <coref ref="C23" min="resistance" type="IDENT" id="C26">GC-resistance of <coref ref="C21" type="IDENT" id="C27">CRF</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

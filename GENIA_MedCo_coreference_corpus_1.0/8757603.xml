@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8757603">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8757603</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">CTL recognition of an altered peptide associated with asparagine bond rearrangement.</sentence>
+<sentence id="S2">Implications for immunity and vaccine design.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref id="C1">The extent</coref> to <coref ref="C1" type="RELAT" id="C2">which</coref> peptides containing chemically and post-translationally modified amino acid side chains are recognized by primed CTL has not been clearly defined.</sentence>
+<sentence id="S4">We report on the CTL recognition of a MHC class I-restricted peptide containing a cyclized asparagine (succinimide) residue.</sentence>
+<sentence id="S5">This modification of the asparagine side chain is a common intermediate structure during deamidation, isomerization, and bond rearrangements of amide-containing amino acids and also occurs as a side reaction in peptide synthesis.</sentence>
+<sentence id="S6">The CTL specifically recognized the succinimide-containing peptide showing only weak cross-reactivity at high concentrations of <coref min="peptide" id="C5">the parent peptide containing unmodified asparagine</coref>.</sentence>
+<sentence id="S7">Similarly, CTL raised against <coref ref="C5" min="peptide" type="IDENT" id="C6">the parent peptide</coref> did not recognize the succinimide derivative of <coref ref="C6" type="IDENT" id="C7">this peptide</coref>.</sentence>
+<sentence id="S8">Naturally processed forms of these structures are likely to occur given the importance and frequency of deamidation both in vitro and in vivo.</sentence>
+<sentence id="S9">Moreover, since succinimide intermediates of <coref min="peptides" id="C8">deamidated peptides</coref> can occasionally be very stable, <coref ref="C8" type="IDENT" id="C9">these peptides</coref> have the potential to act as altered self-Ags with significant implications for autoimmunity.</sentence>
+<sentence id="S10">In addition, unwanted and potentially hazardous specificities may be elicited when using synthetic peptides in <coref min="vaccines" id="C10">subunit vaccines</coref> in <coref ref="C10" type="RELAT" id="C11">which</coref> succinimide residues may form spontaneously during storage or chemical synthesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

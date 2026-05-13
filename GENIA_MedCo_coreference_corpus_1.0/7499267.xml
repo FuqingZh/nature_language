@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7499267">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7499267</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Triggering of <coref min="gene" id="C1">the human interleukin-6 gene</coref> by <coref id="C2">interferon-gamma</coref> and <coref id="C3">tumor necrosis factor-alpha</coref> in <coref min="cells" id="C4">monocytic cells</coref> involves cooperation between interferon regulatory factor-1, NF kappa B, and Sp1 transcription factors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We investigated <coref min="basis" id="C5">the molecular basis of <coref min="induction" id="C6"><coref min="induction" id="C7">the synergistic induction</coref> by interferon-gamma (IFN-gamma)/tumor necrosis factor-alpha (TNF-alpha) of <coref ref="C1" min="gene" type="IDENT" id="C8">human interleukin-6 (IL-6) gene</coref></coref></coref> in THP-1 monocytic cells, and compared <coref ref="C5" type="PRON" id="C9">it</coref> with the basis of <coref ref="C7" min="induction" type="IDENT" id="C10">this induction</coref> by <coref id="C11">lipopolysaccharide (LPS)</coref>.</sentence>
+<sentence id="S3">Functional studies with <coref min="promoter" id="C12">IL-6 promoter</coref> demonstrated that <coref min="regions" id="C13">three regions</coref> are the targets of the IFN-gamma and/or TNF-alpha action, whereas only one of <coref ref="C13" min="regions" type="IDENT" id="C14">these regions</coref> seemed to be implicated in LPS activation.</sentence>
+<sentence id="S4"><coref ref="C14" min="regions" type="IDENT" id="C15">The three regions concerned</coref> are: 1) <coref min="region" id="C16">a region between -73 and -36</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> is the minimal element inducible by <coref ref="C11" type="IDENT" id="C18">LPS</coref> or <coref ref="C3" type="IDENT" id="C19">TNF-alpha</coref>; 2) <coref min="element" id="C20">an element located between -181 and -73</coref>, <coref ref="C20" type="RELAT" id="C21">which</coref> appeared to regulate the response to <coref ref="C2" type="IDENT" id="C22">IFN-gamma</coref> and <coref ref="C19" type="IDENT" id="C23">TNF-alpha</coref> negatively; and 3) <coref min="element" id="C24">a distal element upstream of -224</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> was inducible by <coref ref="C22" type="IDENT" id="C26">IFN-gamma</coref> alone.</sentence>
+<sentence id="S5">LPS signaling was found to involve NF kappa B activation by the p50/p65 heterodimers.</sentence>
+<sentence id="S6"><coref ref="C6" min="induction" type="IDENT" id="C27">Synergistic induction of <coref ref="C8" min="gene" type="IDENT" id="C28">the IL-6 gene</coref> by <coref ref="C26" type="IDENT" id="C29">IFN-gamma</coref> and <coref ref="C23" type="IDENT" id="C30">TNF-alpha</coref></coref>, in <coref ref="C4" min="cells" type="IDENT" id="C31">monocytic cells</coref>, involved cooperation between the IRF-1 and NF kappa B p65 homodimers with <coref min="removal" id="C32">concomitant removal of the negative effect of the retinoblastoma control element present in <coref ref="C12" min="promoter" type="IDENT" id="C33">the IL-6 promoter</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C32" min="removal" type="IDENT" id="C34">This removal</coref> occurred by activation of <coref min="factor" id="C35">the constitutive Sp1 factor</coref>, <coref ref="C35" type="RELAT" id="C36">whose</coref> increased binding activity and phosphorylation were mediated by <coref ref="C29" type="IDENT" id="C37">IFN-gamma</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

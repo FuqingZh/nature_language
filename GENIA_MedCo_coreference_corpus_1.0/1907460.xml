@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1907460">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1907460</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="replication" id="C1">HIV-1 replication</coref> and <coref min="activity" id="C2"><coref id="C3">NF-kappa B</coref> activity</coref> by <coref id="C4">cysteine</coref> and cysteine derivatives.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">HIV-1 proviral DNA contains two binding sites for <coref ref="C3" min="transcription factor" type="IDENT" id="C5">the transcription factor NF-kappa B</coref>.</sentence>
+<sentence id="S3"><coref min="individuals" id="C6">HIV-1-infected individuals</coref> have, on average, abnormally high levels of tumour necrosis factor alpha (TNF alpha) and abnormally low plasma cysteine levels.</sentence>
+<sentence id="S4">We therefore investigated the effects of <coref ref="C4" type="IDENT" id="C7">cysteine</coref> and related thiols on <coref ref="C1" min="replication" type="IDENT" id="C8">HIV-1 replication</coref> and NF-kappa B expression.</sentence>
+<sentence id="S5">The experiments in this report show that <coref ref="C7" type="IDENT" id="C9">cysteine</coref> or <coref id="C10">N-acetylcysteine (NAC)</coref> raise <coref min="level" id="C11">the intracellular glutathione (GSH) level</coref> and inhibit <coref ref="C8" min="replication" type="IDENT" id="C12">HIV-1 replication</coref> in persistently infected Molt-4 and U937 cells.</sentence>
+<sentence id="S6">However, inhibition of <coref ref="C12" min="replication" type="IDENT" id="C13">HIV-1 replication</coref> appears not to be directly correlated with <coref ref="C11" min="levels" type="IDENT" id="C14">GSH levels</coref>.</sentence>
+<sentence id="S7"><coref ref="C9" type="IDENT" id="C15">Cysteine</coref> and <coref ref="C10" type="IDENT" id="C16">NAC</coref> also inhibit <coref ref="C2" min="activity" type="IDENT" id="C17"><coref ref="C5" type="IDENT" id="C18">NF-kappa B</coref> activity</coref> as determined by electrophoretic mobility shift assays and chloramphenicol acetyl-transferase (CAT) gene expression under control of NF-kappa B binding sites in uninfected cells.</sentence>
+<sentence id="S8">This suggests that the cysteine deficiency in <coref ref="C6" min="individuals" type="IDENT" id="C19">HIV-1-infected individuals</coref> may cause an over-expression of NF-kappa B-dependent genes and enhance <coref ref="C13" min="replication" type="IDENT" id="C20">HIV-1 replication</coref>.</sentence>
+<sentence id="S9"><coref ref="C16" type="IDENT" id="C21">NAC</coref> may be considered for the treatment of <coref ref="C19" min="individuals" type="IDENT" id="C22">HIV-1-infected individuals</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

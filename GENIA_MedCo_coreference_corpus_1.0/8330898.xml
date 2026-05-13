@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8330898">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8330898</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Nuclear factor kappa B</coref>, <coref ref="C1" min="mediator" type="APPOS" id="C2">a mediator of lipopolysaccharide effects</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Exposure of certain cell types to <coref id="C3">bacterial lipopolysaccharide (LPS)</coref> leads to activation of <coref ref="C1" type="IDENT" id="C4">nuclear factor kappa B (NF-kappa B)</coref>, <coref ref="C4" min="transcription factor" type="APPOS" id="C5">an inducible transcription factor</coref>.</sentence>
+<sentence id="S3">One of <coref ref="C4" type="IDENT" id="C6">NF-kappa B's</coref> unique properties is <coref ref="C6" type="PRON" id="C7">its</coref> posttranslational activation via release of an inhibitory subunit, called inhibitor of NF-kappa B (I kappa B), from a sequestered cytoplasmic form.</sentence>
+<sentence id="S4">This event is also triggered under various other conditions of biomedical importance.</sentence>
+<sentence id="S5">Other bacterial toxins, tumor necrosis factor-alpha (TNF), interleukin-1 (IL-1), T cell mitogens, UV light, gamma rays and oxidative stress were reported to induce <coref ref="C6" type="IDENT" id="C8">NF-kappa B</coref>.</sentence>
+<sentence id="S6"><coref min="form" id="C9">The activated form of <coref ref="C8" type="IDENT" id="C10">NF-kappa B</coref></coref>, <coref ref="C9" type="RELAT" id="C11">which</coref> is rapidly taken up into nuclei, initiates transcription from immediate early genes in a wide variety of cell types.</sentence>
+<sentence id="S7"><coref min="genes" id="C12">Most of the target genes for <coref ref="C10" type="IDENT" id="C13">NF-kappa B</coref></coref> are of relevance for the immune response and can be grouped into <coref ref="C12" type="PART-WHOLE" id="C14">those encoding cytokines, cell surface receptors, acute phase proteins and <coref id="C15">viral genomes</coref></coref>, such as <coref ref="C15" type="PRON" id="C16">that</coref> of human immunodeficiency virus type 1 (HIV-1).</sentence>
+<sentence id="S8">We will discuss recent experimental evidences suggesting that <coref ref="C3" type="OTHER" id="C17">LPS</coref> might share <coref min="pathway" id="C18">a pathway of NF-kappa B activation</coref> with other inducers of <coref ref="C13" type="IDENT" id="C19">the factor</coref>.</sentence>
+<sentence id="S9"><coref ref="C18" min="pathway" type="IDENT" id="C20">This common pathway</coref> may involve reactive oxygen intermediates (ROI) as messenger molecules.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

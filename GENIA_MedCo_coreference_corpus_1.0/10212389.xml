@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10212389">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10212389</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Dicarba-closo-dodecaboranes</coref> as a pharmacophore.</sentence>
+<sentence id="S2">Retinoidal antagonists and potential agonists.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Synthesis and biological evaluation of <coref min="derivatives" id="C2">the first dicarba-closo-dodecaborane (carborane) derivatives of retinoids</coref> are described.</sentence>
+<sentence id="S4"><coref ref="C2" type="PRON" id="C3">Their</coref> retinoidal activity were examined in terms of the differentiation-inducing ability toward human promyelocytic leukemia HL-60 cells.</sentence>
+<sentence id="S5">High retinoidal activity (agonist or antagonist for retinoic acid receptor (RAR) requires a carboxylic acid moiety and an appropriate hydrophobic group located at a suitable position on the molecule.</sentence>
+<sentence id="S6">The 4-carboranyl-substituted compounds (7, 11) showed antagonistic activity but no agonistic activity even in the presence of the potent synergist HX630.</sentence>
+<sentence id="S7">On the other hand, the 3-carboranyl-substituted compounds (8, 12) showed potential agonistic activity, but no antagonistic activity.</sentence>
+<sentence id="S8">The results indicates that <coref ref="C1" type="IDENT" id="C4">carboranes</coref> are applicable as the hydrophobic moiety of biologically active molecules.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

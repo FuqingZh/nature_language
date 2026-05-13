@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9107087">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9107087</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C1">c-Jun and GST-pi expression</coref> in <coref min="cells" id="C2">human plasma cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Bone marrow samples from <coref min="patients" id="C3">33 patients affected by MM and MGUS</coref>, and <coref min="patients" id="C4">8 patients not affected by lymphoproliferative diseases</coref> were studied for <coref ref="C1" min="expression" type="IDENT" id="C5">expression of c-Jun (a component of the transcription factor AP-1) and glutathione-S-transferase pi (GST-pi)</coref> using immunocytochemical methods.</sentence>
+<sentence id="S3">A high and frequent expression of <coref id="C6">these two proteins</coref> was found both in <coref ref="C3" min="patients" type="IDENT" id="C7">MM and MGUS patients</coref> (31/33 patients positive for c-Jun and 29/33 patients positive for GST-pi) and in <coref ref="C4" min="controls" type="IDENT" id="C8">controls not affected by monoclonal gammopathy</coref> (7/8 patients positive for both c-Jun and GST-pi).</sentence>
+<sentence id="S4">No statistically significant correlation was found between c-Jun- and GST-pi-positive plasma cells.</sentence>
+<sentence id="S5">The expression of <coref ref="C6" min="proteins" type="IDENT" id="C9">these two proteins</coref> was not related to clinical or laboratory data.</sentence>
+<sentence id="S6">Our results seem to confirm a possible role of the transcriptional complex AP-1 in activating GST-pi promoter in <coref ref="C2" min="cells" type="IDENT" id="C10">human plasma cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

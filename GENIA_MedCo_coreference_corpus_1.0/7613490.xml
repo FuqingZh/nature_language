@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7613490">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7613490</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="commitment" id="C3">Hematopoietic lineage commitment</coref>: role of <coref id="C1">transcription factors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">This review focuses on <coref min="roles" id="C7">the roles of <coref ref="C1" type="IDENT" id="C2">transcription factors</coref></coref> in <coref ref="C3" min="commitment" type="IDENT" id="C4">hematopoietic lineage commitment</coref>.</sentence>
+<sentence id="S3">A brief introduction to lineage commitment and asymmetric cell division is followed by a discussion of several methods used to identify transcription factors important in specifying hematopoietic cell types.</sentence>
+<sentence id="S4">Next is presented a discussion of the use of embryonic stem cells in the analysis of hematopoietic gene expression and the use of targeted gene disruption to analyze the role of <coref ref="C2" type="IDENT" id="C5">transcription factors</coref> in hematopoiesis.</sentence>
+<sentence id="S5">Finally, the status of our current knowledge concerning <coref ref="C7" min="roles" type="IDENT" id="C8">the roles of <coref ref="C5" type="IDENT" id="C6">transcription factors</coref></coref> in the commitment to erythroid, myeloid and lymphoid cell types is summarized.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

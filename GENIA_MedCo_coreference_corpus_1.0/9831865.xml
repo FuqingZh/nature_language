@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9831865">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9831865</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential activation of <coref min="proteins" id="C1">functionally distinct STAT5 proteins</coref> by <coref id="C2">IL-5 and GM-CSF</coref> during eosinophil and neutrophil differentiation from <coref min="cells" id="C3">human CD34+ hematopoietic stem cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">Interleukin-5 (IL-5) and granulocyte macrophage-colony stimulating factor (GM-CSF)</coref> are important cytokines for the proliferation, differentiation, and activation of myeloid lineages.</sentence>
+<sentence id="S3">The JAK/STAT pathway is one of the signaling pathways implicated in mediating biological responses induced by <coref ref="C4" min="cytokines" type="IDENT" id="C5">these cytokines</coref>.</sentence>
+<sentence id="S4">Previous studies have demonstrated that <coref ref="C5" min="cytokines" type="IDENT" id="C6">these cytokines</coref> predominantly activate <coref min="isoform" id="C7">an 80 kDa STAT5 isoform</coref> in mature granulocytes.</sentence>
+<sentence id="S5">To better understand the role of STAT proteins during growth and differentiation of <coref id="C8">granulocytes</coref>, we evaluated differentiation of <coref ref="C3" min="cells" type="IDENT" id="C9">human CD34+ hematopoietic stem cells ex vivo</coref> toward eosinophils and neutrophils.</sentence>
+<sentence id="S6">Bandshift experiments showed that in an early stage of both differentiation pathways (14 days), the 94 kDa STAT5B protein was activated by both IL-5 (eosinophil lineage) and GM-CSF (neutrophil lineage).</sentence>
+<sentence id="S7">However, during maturation of both lineages (days 21 and 28), increased expression of <coref ref="C7" min="isoform" type="IDENT" id="C10">a functionally distinct 80 kDa STAT5 isoform</coref> was observed, resulting in heterodimer DNA-binding complexes containing both the 94 and 80 kDa STAT5 proteins.</sentence>
+<sentence id="S8"><coref id="C11">The finding</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> <coref ref="C1" min="isoforms" type="IDENT" id="C13">functionally distinct isoforms of STAT5</coref> are activated during the early and late differentiation stages of <coref ref="C8" type="IDENT" id="C14">granulocytes</coref> suggests that <coref ref="C13" type="PRON" id="C15">they</coref> might be involved in regulating different biological functions in <coref ref="C9" min="cells" type="IDENT" id="C16">these cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

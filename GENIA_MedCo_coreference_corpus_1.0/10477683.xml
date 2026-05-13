@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10477683">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10477683</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">c-Maf</coref> induces <coref min="differentiation" id="C2">monocytic differentiation</coref> and apoptosis in <coref min="progenitors" id="C3">bipotent myeloid progenitors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="mechanisms" id="C4">The transcriptional mechanisms</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> drive <coref ref="C3" min="progenitors" type="OTHER" id="C6">colony-forming unit granulocyte-macrophage (CFU-GM) myeloid progenitors</coref> to differentiate into cells of either the granulocytic or monocytic lineage are not fully understood.</sentence>
+<sentence id="S3">We have shown that the <coref ref="C1" min="transcription factors" type="OTHER" id="C7">c-Maf and c-Myb transcription factors</coref> physically interact in <coref min="cells" id="C8">myeloid cells</coref> to form <coref min="complexes" id="C9">inhibitory complexes</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> hinder transactivation of c-Myb target genes through direct binding to Myb consensus sites.</sentence>
+<sentence id="S4"><coref ref="C9" min="complexes" type="IDENT" id="C11">These complexes</coref> arise in a developmentally regulated pattern, peaking at the promyelocyte stage, or in cell model systems, appearing soon after the induction of <coref ref="C2" min="differentiation" type="IDENT" id="C12">monocytic differentiation</coref>.</sentence>
+<sentence id="S5">We wished to determine if this developmentally related interaction is a consequence of myeloid differentiation or an intrinsic differentiating stimulus.</sentence>
+<sentence id="S6">Because the elevated Myb:Maf status seen in differentiating cells can be recapitulated by overexpression of <coref ref="C1" type="IDENT" id="C13">c-Maf</coref> in <coref ref="C8" min="cell lines" type="OTHER" id="C14">myeloid cell lines</coref>, we inducibly expressed the <coref ref="C13" type="IDENT" id="C15">c-Maf</coref> cDNA in <coref ref="C3" min="cells" type="OTHER" id="C16">2 bipotent human myeloid progenitor cells</coref>.</sentence>
+<sentence id="S7">Elevated levels of <coref ref="C15" type="IDENT" id="C17">c-Maf</coref> protein led to marked increases in Myb:Maf complexes and the accumulation of monocyte/macrophage cells, followed by eventual programmed cell death.</sentence>
+<sentence id="S8">Analysis of <coref id="C18">targets</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> could mediate these phenotypic changes indicated that <coref ref="C17" type="IDENT" id="C20">c-Maf</coref> likely plays a key role in <coref ref="C8" min="cell" type="OTHER" id="C21">myeloid cell</coref> development through dual mechanisms; inhibition of a select set of <coref min="targets" id="C22">c-Myb regulated targets</coref>, such as <coref ref="C22" type="OTHER" id="C23">Bcl-2 and CD13/APN</coref>, coupled with the activation of as yet undefined differentiation-promoting genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

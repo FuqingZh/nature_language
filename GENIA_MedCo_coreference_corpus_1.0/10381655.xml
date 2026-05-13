@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10381655">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10381655</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">NF-kappaB</coref> functions as both a proapoptotic and antiapoptotic regulatory factor within a single cell type.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recently <coref ref="C1" type="IDENT" id="C2">NF-kappaB</coref> has been shown to have both proapoptotic and antiapoptotic functions.</sentence>
+<sentence id="S3">In T cell hybridomas, <coref id="C3">both T cell activators and glucocorticoids</coref> induce <coref id="C4">apoptosis</coref>.</sentence>
+<sentence id="S4">Here we show that blockade of <coref min="activity" id="C5">NF-kappaB activity</coref>, using a dominant negative IkappaBalpha, has opposite effects on <coref ref="C3" min="signals" type="IDENT" id="C6">these two apoptotic signals</coref>.</sentence>
+<sentence id="S5">Treatment with PMA plus ionomycin (P/I) results in the upregulation of Fas Ligand (FasL) and induction of <coref ref="C4" type="IDENT" id="C7">apoptosis</coref>.</sentence>
+<sentence id="S6">Inhibition of <coref ref="C5" min="activity" type="IDENT" id="C8">NF-kappaB activity</coref> inhibits the P/I mediated induction of FasL mRNA and decreases the level of <coref ref="C7" type="IDENT" id="C9">apoptosis</coref> in these cultures, thus establishing <coref ref="C2" type="IDENT" id="C10">NF-kappaB</coref> as <coref min="factor" id="C11">a proapoptotic factor</coref> in this context.</sentence>
+<sentence id="S7">Conversely, inhibition of <coref ref="C10" type="IDENT" id="C12">NF-kappaB</coref> confers a tenfold increase in glucocorticoid mediated apoptosis, establishing that <coref ref="C12" type="IDENT" id="C13">NF-kappaB</coref> also functions as <coref min="factor" id="C14">an antiapoptotic factor</coref>.</sentence>
+<sentence id="S8">We conclude that <coref ref="C13" type="IDENT" id="C15">NF-kappaB</coref> is a context-dependent apoptosis regulator.</sentence>
+<sentence id="S9">Our data suggests that <coref ref="C15" type="IDENT" id="C16">NF-kappaB</coref> may function as <coref ref="C14" min="factor" type="IDENT" id="C17">an antiapoptotic factor</coref> in thymocytes while functioning as <coref ref="C11" min="factor" type="IDENT" id="C18">a proapoptotic factor</coref> in mature peripheral T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

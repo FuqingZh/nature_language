@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8877725">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8877725</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref id="C1">interferon-gamma gene</coref> expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Interferon-gamma ( IFN-gamma )</coref>, also known as <coref ref="C2" type="IDENT" id="C3">type II interferon</coref>, is <coref min="GENE" id="C4">an important immunoregulatory gene</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> has multiple effects on the development, maturation, and function of the immune system.</sentence>
+<sentence id="S3"><coref id="C7"><coref ref="C2" type="IDENT" id="C6">IFN-gamma</coref> mRNA</coref> and protein are expressed predominantly by <coref id="C10">T cells and large granular lymphocytes</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C8">The <coref ref="C6" type="IDENT" id="C9">IFN-gamma</coref> mRNA</coref> is induced/inhibited in <coref ref="C10" min="CELL TYPES" type="IDENT" id="C11">these cell types</coref> by a wide variety of extracellular signals, thus implicating a number of diverse, yet convergent signal transduction pathways in <coref ref="C8" type="PRON" id="C12">its</coref> transcriptional control.</sentence>
+<sentence id="S5">In this review, I describe how <coref id="C14">DNA</coref> methylation and specific <coref ref="C14" type="IDENT" id="C15">DNA</coref> binding proteins may regulate transcription of <coref ref="C1" type="IDENT" id="C13">the IFN-gamma gene</coref> in response to extracellular signals.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

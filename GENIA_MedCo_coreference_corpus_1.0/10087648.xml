@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10087648">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10087648</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">T helper differentiation proceeds through Stat1-dependent, Stat4-dependent and Stat4-independent phases.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Much of our focus in understanding Th1/Th2 development has been on the signals delivered by IL-12 and <coref id="C1">IL-4</coref> as final determinants of terminal T cell differentiation.</sentence>
+<sentence id="S3">Because extinction of IL-12 signaling in early Th2 development could potentially be important in imprinting a more permanent Th2 phenotype on a population of T cells, we have also examined various parameters regulating the IL-12 signaling pathway.</sentence>
+<sentence id="S4">Whereas <coref ref="C1" type="IDENT" id="C2">IL-4</coref> appears to repress functional IL-12 signaling through inhibition of <coref min="expression" id="C3">IL-12R beta 2 expression</coref>, IFN-gamma in the mouse, and IFN-alpha in the <coref id="C4">human</coref> appear to induce <coref ref="C3" min="expression" type="IDENT" id="C5">IL-12R beta 2 expression</coref> and promote IL-12 responsiveness.</sentence>
+<sentence id="S5">We propose that <coref min="development" id="C6">Th1 development</coref> can be considered in <coref min="stages" id="C7">two stages</coref>, <coref ref="C7" type="APPOS" id="C8"><coref id="C9">capacitance</coref> and development</coref>.</sentence>
+<sentence id="S6"><coref ref="C9" type="IDENT" id="C10">Capacitance</coref> would simply involve expression of IL-12R beta 1 and beta 2 subunits, regulated by TCR, <coref ref="C2" type="IDENT" id="C11">IL-4</coref> and IFNs.</sentence>
+<sentence id="S7"><coref min="stage" id="C12">The second stage</coref>, <coref ref="C12" type="APPOS" id="C13">development</coref>, we propose is the true IL-12 induced developmental stage, involving <coref min="expression" id="C14">expression of Stat4 inducible proteins</coref>.</sentence>
+<sentence id="S8">In the <coref ref="C4" type="IDENT" id="C15">human</coref>, <coref ref="C14" type="PRON" id="C16">this</coref> may also occur via <coref id="C17">IFN-alpha</coref>, <coref ref="C17" type="RELAT" id="C18">which</coref> is able to activate <coref id="C19">Stat4</coref>.</sentence>
+<sentence id="S9">It is perhaps possible that all of Stat4 actions on <coref ref="C6" min="development" type="IDENT" id="C20">Th1 development</coref> may be exert directly by <coref ref="C19" type="IDENT" id="C21">Stat4</coref> at the IFN-gamma gene, however we suggest that, more likely, <coref ref="C21" type="IDENT" id="C22">Stat4</coref> may act to induce <coref ref="C20" min="development" type="IDENT" id="C23">Th1 development</coref> through the induction of <coref min="genes" id="C24">other non-cytokine genes</coref>, <coref ref="C24" type="PRON" id="C25">whose</coref> stable expression maintains the transcriptional state of a Th1 cell.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

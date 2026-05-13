@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9915850">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9915850</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">CD80 and CD86</coref> are not equivalent in <coref ref="C1" type="PRON" id="C2">their</coref> ability to induce <coref min="phosphorylation" id="C3">the tyrosine phosphorylation of <coref id="C4">CD28</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Ligation of either <coref id="C5">CD80 (B7-1) or CD86 (B7-2)</coref>, <coref ref="C5" min="ligands" type="APPOS" id="C6">two principal ligands for <coref ref="C4" type="IDENT" id="C7">CD28</coref></coref>, is thought to skew the immune response toward Th1 or Th2 differentiation.</sentence>
+<sentence id="S3">We have examined early signal transduction pathways recruited following T cell stimulation with either <coref ref="C5" type="IDENT" id="C8">CD80 or CD86</coref>.</sentence>
+<sentence id="S4"><coref min="cells" id="C9">Purified human peripheral T cells</coref> or <coref min="cells" id="C10">Jurkat T cells</coref> were stimulated with Chinese hamster ovary (CHO) cells expressing either <coref min="cd80" id="C11">human CD80 (CHO-CD80)</coref> or <coref min="cd86" id="C12">human CD86 (CHO-CD86)</coref> or with <coref min="antibody" id="C13">anti-CD28 monoclonal antibody (mAb)</coref>.</sentence>
+<sentence id="S5">In the presence of phorbol 12-myristate 13-acetate, <coref id="C14">both <coref ref="C11" type="IDENT" id="C15">CHO-CD80</coref> and <coref ref="C12" type="IDENT" id="C16">CHO-CD86</coref></coref>, like <coref ref="C13" min="mab" type="IDENT" id="C17">anti-CD28 mAb</coref>, were capable of stimulating cytokine production from both <coref ref="C9" min="cells" type="IDENT" id="C18">human peripheral T cells</coref> and <coref ref="C10" min="cells" type="IDENT" id="C19">Jurkat T cells</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C20">Both <coref ref="C15" type="IDENT" id="C21">CHO-CD80</coref> and <coref ref="C16" type="IDENT" id="C22">CHO-CD86</coref></coref>, in the presence of anti-CD3 mAb, costimulated NFAT-dependent transcriptional activation.</sentence>
+<sentence id="S7">Several intracellular signaling proteins, such as CBL and VAV, were phosphorylated on tyrosine in response to CD80, CD86, and <coref ref="C17" min="mab" type="IDENT" id="C23">anti-CD28 mAb</coref>.</sentence>
+<sentence id="S8">Surprisingly, although stimulation of <coref ref="C19" min="cells" type="IDENT" id="C24">Jurkat T cells</coref> with either <coref ref="C21" type="IDENT" id="C25">CHO-CD80</coref> or <coref ref="C23" min="mab" type="IDENT" id="C26">anti-CD28 mAb</coref> resulted in robust tyrosine phosphorylation of <coref ref="C7" type="IDENT" id="C27">CD28</coref> <coref ref="C27" type="PRON" id="C28">itself</coref>, ligation with <coref ref="C22" type="IDENT" id="C29">CHO-CD86</coref> was unable to induce detectable CD28 tyrosyl phosphorylation over a range of stimulation conditions.</sentence>
+<sentence id="S9">In addition, the association of phosphoinositide 3-kinase with <coref ref="C27" type="IDENT" id="C30">CD28</coref> and enhanced tyrosine phosphorylation of phospholipase Cgamma were seen after anti-CD28 mAb and CHO-CD80 stimulation but to a much lesser extent after CHO-CD86 stimulation.</sentence>
+<sentence id="S10">Thus, ligation of <coref ref="C30" type="IDENT" id="C31">CD28</coref> with either <coref ref="C8" type="IDENT" id="C32">CD80 or CD86</coref> leads to shared early signal transduction events such as the tyrosine phosphorylation of CBL and VAV, to NFAT-mediated transcriptional activation, and to the costimulation of interleukin-2 and granulocyte-macrophage colony-stimulating factor production.</sentence>
+<sentence id="S11">However, <coref ref="C1" type="IDENT" id="C33">CD80 and CD86</coref> also induce distinct signal transduction pathways including <coref ref="C3" min="phosphorylation" type="IDENT" id="C34">the tyrosine phosphorylation of <coref ref="C31" type="IDENT" id="C35">CD28</coref></coref> and phospholipase Cgamma1 and the SH2-dependent association of phosphoinositide 3-kinase with <coref ref="C35" type="IDENT" id="C36">CD28</coref>.</sentence>
+<sentence id="S12">These quantitative, if not qualitative, differences between signaling initiated by <coref ref="C33" min="ligands" type="IDENT" id="C37">these two ligands</coref> for <coref ref="C36" type="IDENT" id="C38">CD28</coref> may contribute to functional differences (e.g. Th1 or Th2 differentiation) in T cell responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

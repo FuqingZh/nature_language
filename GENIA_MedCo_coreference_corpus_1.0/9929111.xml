@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9929111">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9929111</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Heterogeneity of <coref min="development" id="C1">clonal development</coref> in chronic myeloproliferative disorders.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent reports have suggested a previously unexpected variability in the expression of the dominant neoplastic clone in <coref min="disorder" id="C2">myeloproliferative disorders (MPD)</coref>.</sentence>
+<sentence id="S3">We evaluated 49 female patients with <coref ref="C2" type="IDENT" id="C3">MPD</coref> and informative at the X-linked androgen receptor (AR) locus to establish the X chromosome inactivation pattern of hemopoietic cells.</sentence>
+<sentence id="S4">Whereas in chronic myelogenous leukemia (CML) the granulocytes (PMN) were uniformly of monoclonal origin, a striking heterogeneity of <coref ref="C1" min="development" type="IDENT" id="C4">clonal development</coref> was found in PMN from <coref min="patients" id="C5">patients with other MPD</coref>, with up to 50% of <coref ref="C5" type="PRON" id="C6">them</coref> expressing a polyclonal pattern of X inactivation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8683110">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8683110</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="levels" id="C3">Sublethal levels of <coref id="C1">oxidative stress</coref></coref> stimulate transcriptional activation of <coref id="C10">c-jun</coref> and suppress IL-2 promoter activation in Jurkat T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="levels" type="IDENT" id="C4">Sublethal levels of <coref ref="C1" type="IDENT" id="C2">oxidative stress</coref></coref> are well known to alter T cell functional responses, but the underlying mechanisms are unknown.</sentence>
+<sentence id="S3">The current study examined the effects of <coref ref="C2" type="IDENT" id="C5">oxidative stress</coref> on transcriptional activities mediated by c-Fos/c-Jun AP-1 and <coref id="C6">the nuclear factor of activated T cells (NF-AT)</coref>.</sentence>
+<sentence id="S4">The present results show that Jurkat T cells acutely exposed to micromolar concentrations of <coref id="C7">H2O2</coref> exhibit substantial increases in AP-1 binding activity and the expression of <coref ref="C10" type="IDENT" id="C9">c-jun</coref> but not c-fos mRNA.</sentence>
+<sentence id="S5">The preferential induction of <coref ref="C9" type="IDENT" id="C11">c-jun</coref> by <coref ref="C7" type="IDENT" id="C8">H2O2</coref> did not represent redox stabilization of mRNA transcripts, and <coref id="C12">oxidative signals</coref> closely resembled PHA/PMA stimulation by effectively transactivating the full length c-jun promoter via the proximal jun1 tumor promoter-responsive element (TRE)-like promoter element.</sentence>
+<sentence id="S6">Similarly, the complexes binding the consensus <coref id="C18">AP-1 TRE</coref> and jun TRE-like motifs in cells exposed to <coref ref="C12" type="IDENT" id="C13">oxidative signals</coref> or <coref id="C15">PHA/PMA</coref> were indistinguishable, being composed of c-Fos, <coref ref="C11" type="IDENT" id="C14">c-Jun</coref>, and JunD.</sentence>
+<sentence id="S7">However, <coref ref="C15" type="IDENT" id="C16">PHA/PMA</coref> but not <coref ref="C13" type="IDENT" id="C17">oxidative signals</coref> induced the coordinate activation of reporter constructs containing <coref ref="C18" type="IDENT" id="C19">the AP-1-TRE</coref>, <coref ref="C6" type="IDENT" id="C20">NF-AT</coref>, and IL-2 promoter regions along with IL-2 mRNA expression.</sentence>
+<sentence id="S8">Furthermore, sublethal levels of <coref ref="C8" type="IDENT" id="C21">H2O2</coref> actively suppressed the transcriptional activation of <coref ref="C20" type="IDENT" id="C22">NF-AT</coref> and IL-2 reporters as well as the expression of IL-2 mRNA in cells stimulated with <coref ref="C16" type="IDENT" id="C23">PHA/PMA</coref>.</sentence>
+<sentence id="S9">Gel shift analysis revealed that oxidative suppression of <coref ref="C22" type="IDENT" id="C24">NF-AT</coref> represented inhibition in the early generation of NFAT complexes rather than the binding of preformed NF-AT complexes.</sentence>
+<sentence id="S10">These results suggest that <coref ref="C17" type="IDENT" id="C27">oxidative signals</coref> can positively and negatively regulate T cell transcriptional events and that changes in cellular redox can uncouple AP-1 regulation of <coref ref="C14" type="IDENT" id="C28">c-jun</coref> from transcriptional up-regulation of IL-2 via <coref ref="C24" type="IDENT" id="C30">NF-AT</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

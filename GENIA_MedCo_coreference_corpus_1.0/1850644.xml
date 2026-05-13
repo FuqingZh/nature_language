@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1850644">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1850644</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[<coref id="C1">Estrogen receptor content of peripheral blood lymphocytes</coref> in patients with systemic lupus erythematosus]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="content" type="IDENT" id="C2">ER content in lymphocytes of peripheral blood</coref> from <coref min="patients" id="C3">27 SLE patients</coref> and <coref id="C4">20 healthy controls</coref> were determined by dextran-coated charcoal assay.</sentence>
+<sentence id="S3">ER content in lymphocytes of each sample was expressed by both fmol/mg of lymphocyte cytosolic protein and fmol/micrograms of lymphocyte DNA.</sentence>
+<sentence id="S4">The results showed that there was no significant difference between <coref id="C5">the ER content of lymphocytes</coref> from <coref ref="C4" min="controls" type="IDENT" id="C6">the controls</coref> and <coref ref="C5" type="PRON" id="C7">that</coref> from <coref ref="C3" min="patients" type="IDENT" id="C8">patients with SLE</coref>.</sentence>
+<sentence id="S5">But the logarithmic mean of <coref ref="C5" min="content" type="IDENT" id="C9">ER content in lymphocytes</coref>, expressed by fmol/mg of cytosolic protein, in <coref min="patients" id="C10">14 patients with active SLE</coref> (0.9356 +/- 0.31) was significantly higher than <coref ref="C9" type="PRON" id="C11">that</coref> in <coref min="patients" id="C12">13 patients with inactive SLE</coref> (0.2979 +/- 0.23, P less than 0.001) and in <coref ref="C6" type="IDENT" id="C13">the controls</coref> (0.6204 +/- 0.52, P less than 0.001).</sentence>
+<sentence id="S6">The normal upper limit of <coref ref="C9" min="content" type="IDENT" id="C14">ER content in lymphocytes</coref>, expressed by fmol/micrograms of DNA, was 0.136.</sentence>
+<sentence id="S7">The elevated rate of <coref ref="C14" min="content" type="IDENT" id="C15">ER content in lymphocytes</coref> in <coref ref="C10" type="IDENT" id="C16">14 active SLE</coref> (92.9%) was also higher than <coref ref="C15" type="PRON" id="C17">that</coref> in <coref ref="C12" type="IDENT" id="C18">quieiescent patients</coref> (23.1%, P less than 0.001) and <coref ref="C13" type="IDENT" id="C19">in the controls</coref> (10%, P less than 0.001).</sentence>
+<sentence id="S8">Moreover, the elevated level of ER content was found to be related to the positive antidsDNA antibody and hypocomplementemia.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

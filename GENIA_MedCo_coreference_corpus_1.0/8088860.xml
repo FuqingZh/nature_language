@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8088860">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8088860</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref id="C2">Mechanisms</coref> involved in <coref id="C3">the inhibition of growth of <coref id="C4">a human B lymphoma cell line</coref></coref>, <coref ref="C4" type="APPOS" id="C5">B104</coref></coref>, by <coref id="C6">anti-MHC class II antibodies</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="mechanisms" type="IDENT" id="C7"><coref ref="C2" min="mechanisms" type="IDENT" id="C8">The mechanisms</coref> involved in <coref ref="C3" min="inhibition" type="IDENT" id="C9">the inhibition of growth of <coref id="C10">a human B lymphoma cell line</coref></coref>, <coref ref="C10" type="APPOS" id="C11">B104</coref></coref>, by <coref ref="C6" min="antibodies" type="IDENT" id="C12">anti-MHC class II antibodies (Ab)</coref> were compared with <coref ref="C7" type="PRON" id="C13">those</coref> in anti-IgM Ab-induced B104 growth inhibition.</sentence>
+<sentence id="S3"><coref id="C14">Two anti-MHC class II Ab</coref>, <coref ref="C14" type="APPOS" id="C15">L227 and 2.06</coref>, inhibited the growth of <coref ref="C11" type="IDENT" id="C16">B104 cells</coref>, although 2.06, but not <coref id="C17">L227</coref>, needed to be further cross-linked with a goat anti-mouse IgG Ab (GAM) to show the effect.</sentence>
+<sentence id="S4"><coref ref="C17" type="IDENT" id="C18">L227</coref> induced an increase in <coref id="C19">intracellular free Ca2+ concentration ([Ca2+]i)</coref> from the intracellular pool and little or no protein tyrosine phosphorylation, phosphatidyl inositol turnover, or expression of Egr-1 mRNA, whereas 2.06 plus GAM induced an increase in <coref ref="C19" type="IDENT" id="C20">[Ca2+]i</coref> from both the intracellular and, in particular, the extracellular pools.</sentence>
+<sentence id="S5"><coref ref="C9" min="inhibition" type="IDENT" id="C21">The inhibition of B104 cell growth</coref> induced by anti-MHC class II Ab was Ca(2+)-independent and not inhibited by actinomycin D or cyclosporin A, and cell cycle arrest at the G2/M interphase was not observed.</sentence>
+<sentence id="S6">These <coref id="C22">features</coref> are very different from <coref ref="C22" type="PRON" id="C23">those</coref> observed in B104 cell death induced by anti-IgM Ab.</sentence>
+<sentence id="S7">Neither DNA fragmentation nor the morphology of apoptosis was observed.</sentence>
+<sentence id="S8">These findings demonstrate that cross-linking of MHC class II molecules transduced the negative signals through <coref id="C24">intracellular mechanisms</coref> different from <coref ref="C24" type="PRON" id="C25">those</coref> present in the cross-linking of surface IgM.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

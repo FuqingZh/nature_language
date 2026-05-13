@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10448144">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10448144</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Immune responses to <coref id="C3">adenoviruses</coref>: <coref min="MECHANISMS" id="C1">viral evasion mechanisms</coref> and <coref ref="C1" type="PRON" id="C2">their</coref> implications for the clinic.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">Adenoviruses</coref> encode <coref id="C5">proteins</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> block responses to interferons, intrinsic cellular apoptosis, killing by CD8(+) cytotoxic T lymphocytes and killing by the death ligands TNF, Fas ligand and TRAIL.</sentence>
+<sentence id="S3"><coref ref="C5" min="PROTEINS" type="IDENT" id="C7">The viral proteins</coref> are believed to prolong acute and persistent adenovirus infections.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C8">The proteins</coref> may prove useful in protecting adenovirus gene therapy vectors and transplanted cells from the immune system.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8043509">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8043509</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref min="receptors" id="C2">Corticosteroid receptors</coref> in lymphocytes</coref>: a possible marker of <coref min="involution" id="C3">brain involution</coref>?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A similarity has recently been found between the regulation of <coref ref="C2" min="receptors" type="IDENT" id="C4">corticosteroid receptors</coref> in brain and in lymphoid tissue.</sentence>
+<sentence id="S3">We have studied the regulation of <coref ref="C1" min="receptors" type="IDENT" id="C5"><coref ref="C4" min="receptors" type="IDENT" id="C6">corticosteroid receptors</coref> in human mononuclear leukocytes</coref> as a possible marker of <coref ref="C3" min="involution" type="IDENT" id="C7">brain involution</coref>.</sentence>
+<sentence id="S4"><coref min="receptors" id="C8">Type I corticosteroid receptors</coref> are down regulated by excess of mineralocorticoids (primary and secondary hyperaldosteronism, pseudohyperaldosteronism) and of glucocorticoids (<coref min="syndrome" id="C9">Cushing's syndrome</coref>).</sentence>
+<sentence id="S5"><coref min="receptors" id="C10">Type II corticosteroid receptors</coref> are not reduced by excess of endogenous corticosteroids (<coref ref="C9" min="syndrome" type="IDENT" id="C11">Cushing's syndrome</coref>).</sentence>
+<sentence id="S6">In normal adults there is a direct significant correlation between <coref id="C12">plasma cortisol</coref> and <coref ref="C8" type="IDENT" id="C13">Type I</coref> and between <coref ref="C12" min="cortisol" type="IDENT" id="C14">plasma cortisol</coref> and <coref ref="C10" type="IDENT" id="C15">Type II receptors in mononuclear leukocytes</coref>, while in <coref ref="C11" min="syndrome" type="IDENT" id="C16">Cushing's syndrome</coref> the correlation is inverse between <coref ref="C14" min="cortisol" type="IDENT" id="C17">plasma cortisol</coref> at 8 a.m. and <coref ref="C15" min="receptors" type="IDENT" id="C18">Type II receptors</coref>.</sentence>
+<sentence id="S7">In an aged population the mean numbers of <coref min="receptors" id="C19">Type I and of Type II receptors</coref> are lower and <coref ref="C17" min="cortisol" type="IDENT" id="C20">plasma cortisol</coref> is higher than in <coref id="C21">adult controls</coref>, but the increase of <coref ref="C20" min="cortisol" type="IDENT" id="C22">plasma cortisol</coref> is not followed by a clinical picture of hypercorticism.</sentence>
+<sentence id="S8"><coref ref="C19" min="receptors" type="IDENT" id="C23">Corticosteroid Type I and Type II receptors</coref> are inversely correlated with age.</sentence>
+<sentence id="S9">After dexamethasone suppression (1 mg at 11 p.m.) <coref ref="C13" min="receptors" type="IDENT" id="C24">Type I receptors</coref> always decrease in <coref ref="C21" type="IDENT" id="C25">controls</coref> while the response of <coref ref="C18" type="IDENT" id="C26">Type II</coref> is not homogeneous.</sentence>
+<sentence id="S10">In an aged group of patients, <coref ref="C23" min="receptors" type="IDENT" id="C27">both receptors</coref> are reduced by dexamethasone.</sentence>
+<sentence id="S11">We conclude that <coref id="C28">the decrease with age of <coref ref="C6" min="receptors" type="IDENT" id="C29">corticosteroid receptors</coref></coref> is possibly related to a physiological involution of <coref ref="C29" min="receptors" type="IDENT" id="C30">corticosteroid receptors</coref> and that <coref ref="C28" min="reduction" type="IDENT" id="C31">this reduction</coref> does increase plasma cortisol concentration, without affecting the glucocorticoid effector mechanism.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

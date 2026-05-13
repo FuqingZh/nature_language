@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9973469">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9973469</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Fas ligand induction in <coref min="cells" id="C1">human NK cells</coref> is regulated by <coref id="C2">redox</coref> through a calcineurin-nuclear factors of activated T cell-dependent pathway.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Fas ligand (FasL) on cytotoxic lymphocytes is important for mediating apoptosis of activated lymphocytes and other target cells.</sentence>
+<sentence id="S3">We have reported that NK cell functions, such as proliferation, cell death, and killing activity, are subject to regulation by cellular redox status.</sentence>
+<sentence id="S4">Here, we report that expression of FasL protein and mRNA in <coref min="cells" id="C3">activated NK cells</coref> is also regulated by <coref ref="C2" type="IDENT" id="C4">redox</coref>.</sentence>
+<sentence id="S5">Ligation of CD16 on IL-2-preactivated NK cells resulted in reduction of intracellular peroxide level as well as induction of <coref min="expression" id="C5">FasL expression</coref>.</sentence>
+<sentence id="S6">This CD16-induced FasL expression was suppressed by <coref min="stress" id="C6">oxidative stress</coref>, including thiol deprivation or <coref min="treatment" id="C7">treatment with hydrogen peroxide (H2O2)</coref>.</sentence>
+<sentence id="S7"><coref min="addition" id="C8">Addition of <coref min="compounds" id="C9">thiol-reducing compounds</coref></coref>, such as L-cystine, 2-ME, or N-acetyl cysteine, restored <coref ref="C5" min="expression" type="IDENT" id="C10">FasL expression</coref>.</sentence>
+<sentence id="S8">These data suggest that CD16 stimulation requires cellular reducing status for FasL induction in <coref ref="C1" min="cells" type="IDENT" id="C11">NK cells</coref>.</sentence>
+<sentence id="S9">Because FasL gene activation following CD16 cross-linking is regulated by <coref min="cells" id="C12">the NF of activated T cells (NFAT)</coref>, we examined the effect of <coref min="stresses" id="C13">oxidative stresses</coref> on <coref min="activation" id="C14">NFAT activation</coref>.</sentence>
+<sentence id="S10">Electrophoretic mobility shift assays revealed that both thiol insufficiency and <coref ref="C7" min="treatment" type="IDENT" id="C15">H2O2 treatment</coref> suppressed <coref min="activity" id="C16">DNA-binding activity of <coref ref="C12" type="IDENT" id="C17">NFAT</coref></coref> and that <coref ref="C8" min="addition" type="IDENT" id="C18">addition of <coref ref="C9" min="compounds" type="IDENT" id="C19">thiol-reducing compounds</coref></coref> reversed or even enhanced <coref ref="C16" type="PRON" id="C20">it</coref>.</sentence>
+<sentence id="S11">Furthermore, <coref ref="C13" min="stresses" type="IDENT" id="C21">these oxidative stresses</coref> inhibited activity of <coref id="C22">calcineurin</coref>, <coref ref="C22" min="phosphatase" type="APPOS" id="C23"><coref id="C24">a serine/threonine phosphatase</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> regulates <coref ref="C14" min="activation" type="IDENT" id="C26">NFAT activation</coref></coref>.</sentence>
+<sentence id="S12">These results suggest that suppression of <coref ref="C22" type="IDENT" id="C27">calcineurin</coref> and <coref ref="C26" min="activation" type="IDENT" id="C28">NFAT activation</coref> is <coref id="C29">a mechanism</coref> by <coref ref="C29" type="RELAT" id="C30">which</coref> <coref ref="C6" min="stress" type="IDENT" id="C31">oxidative stress</coref> inhibits FasL induction in <coref ref="C3" min="cells" type="IDENT" id="C32">activated NK cells</coref> and further support <coref id="C33">the hypothesis</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> <coref ref="C19" min="compounds" type="IDENT" id="C35">thiol-reducing compounds</coref> might be required for maintenance of optimal NK functions under physiologic oxidative conditions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

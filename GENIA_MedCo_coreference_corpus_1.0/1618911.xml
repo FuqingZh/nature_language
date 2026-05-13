@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1618911">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1618911</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Heterodimerization and transcriptional activation in vitro by <coref min="proteins" id="C1">NF-kappa B proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="family" type="OTHER" id="C2">The NF-kappa B family of transcription proteins</coref> represents <coref min="polypeptides" id="C3">multiple DNA binding, rel related polypeptides</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> contribute to regulation of genes involved in immune responsiveness and inflammation, as well as activation of the HIV long terminal repeat.</sentence>
+<sentence id="S3">In this study <coref ref="C3" min="polypeptides" type="OTHER" id="C5">multiple NF-kappa B related polypeptides ranging from 85 to 45 kDa</coref> were examined for <coref ref="C5" min="PRON" type="OTHER" id="C6">their</coref> capacity to interact with <coref min="element" id="C7">the PRDII regulatory element of interferon beta</coref> and were shown to possess distinct intrinsic DNA binding affinities for <coref ref="C7" min="site" type="OTHER" id="C8">this NF-kappa B site</coref> and form multiple DNA binding homo- and heterodimer complexes in co-renaturation experiments.</sentence>
+<sentence id="S4">Furthermore, using DNA templates containing two copies of the PRDII domain linked to the rabbit beta globin gene, <coref ref="C5" min="polypiptides" type="OTHER" id="C9">the purified polypeptides</coref> specifically stimulated NF-kappa B dependent transcription in an in vitro reconstitution assay as heterodimers but not as p50 homodimers.</sentence>
+<sentence id="S5">These experiments emphasize the role of NF-kappa B dimerization as <coref min="level" id="C10">a distinct level of transcriptional control</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> may permit functional diversification of a limited number of regulatory proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

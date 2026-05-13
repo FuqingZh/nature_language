@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9155640">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9155640</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">Stat3</coref> in interleukin-6-induced IgM production in <coref min="B-cell line" id="C2">a human B-cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Interleukin-6 (IL-6)</coref> is an important B-cell growth and differentiation factor.</sentence>
+<sentence id="S3">IL-6 treatment of <coref ref="C2" min="cell line" type="IDENT" id="C4">the human lymphoblastoid cell line</coref>, <coref ref="C4" type="APPOS" id="C5">SKW6.4</coref>, leads to increased IgM production.</sentence>
+<sentence id="S4">We have previously shown that <coref ref="C3" type="IDENT" id="C6">IL-6</coref> induces activation of JAK1 and JAK2 in human B cell lines.</sentence>
+<sentence id="S5"><coref min="receptor" id="C7">A chimeric IL-6 receptor</coref>, comprised of the intracellular tail of the IL-6 receptor subunit gp130 fused to the extracellular domain of the epidermal growth factor (EGF) receptor, was stably transfected into <coref ref="C4" min="cells" type="IDENT" id="C8">SKW6.4 cells</coref>.</sentence>
+<sentence id="S6"><coref min="treatment" id="C9">EGF treatment</coref> induced IgM production in <coref min="cells" id="C10">cells transfected with an intact gp130 cytoplasmic tail</coref>, but not in untransfected cells or cells transfected with a cytoplasmic tail lacking all four signal transducers and activators of transcription (Stat) binding sites.</sentence>
+<sentence id="S7">Moreover, <coref ref="C9" min="treatment" type="IDENT" id="C11">EGF treatment</coref> induced Stat3 phosphorylation in <coref ref="C10" min="cells" type="IDENT" id="C12">cells transfected with <coref ref="C7" min="receptor" type="IDENT" id="C13">the intact chimeric EGF-gp130 receptor</coref></coref> along with induction of DNA-mobility shift of a classical interferon-gamma-activated site.</sentence>
+<sentence id="S8">To define further the relation between Stat3 activation and enhanced IgM production, we determined the effect of <coref ref="C13" min="gp130" type="IDENT" id="C14">chimeric gp130</coref> on the transcriptional activation of <coref min="element" id="C15">a genetic element linked to immunoglobulin production</coref>, namely <coref ref="C15" type="IDENT" id="C16">the immunoglobulin heavy chain enhancer (IgH-enhancer)</coref>.</sentence>
+<sentence id="S9">Parental as well as transfected SKW6.4 cells were transiently transfected with <coref min="construct" id="C17">an IgH-enhancer-luciferase construct</coref>.</sentence>
+<sentence id="S10">The transcriptional activity of <coref ref="C17" type="IDENT" id="C18">the IgH-luciferase construct</coref> was induced upon ligation of the full-length chimeric receptor but not by truncated gp130 receptors.</sentence>
+<sentence id="S11">Moreover, the gp130-induced activity of this reporter gene was abrogated by <coref id="C19">Stat3EE</coref>, <coref ref="C19" min="stat3" type="APPOS" id="C20">a mutant Stat3 incapable of binding DNA</coref>.</sentence>
+<sentence id="S12">These results indicate that IL-6-induced B-cell differentiation, as measured by IgM production, may be controlled by <coref ref="C1" min="proteins" type="IDENT" id="C21">Stat3 proteins</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

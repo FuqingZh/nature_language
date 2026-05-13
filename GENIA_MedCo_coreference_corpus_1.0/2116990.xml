@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2116990">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2116990</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Tandem AP-1-binding sites</coref> within the human beta-globin dominant control region function as <coref id="C2">an inducible enhancer</coref> in erythroid cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="enhancer" type="IDENT" id="C3">A powerful enhancer</coref> has been mapped to an 18-bp DNA segment located 11 kb 5' to the human epsilon-globin gene within the dominant control or locus-activating region.</sentence>
+<sentence id="S3"><coref ref="C3" min="enhancer" type="IDENT" id="C4">This enhancer</coref> is inducible in K562 human erythroleukemia cells, increasing linked gamma-globin promoter/luciferase gene expression to 170-fold over an enhancerless construct.</sentence>
+<sentence id="S4"><coref ref="C4" min="enhancer" type="IDENT" id="C5">The enhancer</coref> consists of <coref ref="C1" min="sites" type="IDENT" id="C6">tandem AP-1-binding sites</coref>, phased 10 bp apart, <coref ref="C6" type="RELAT" id="C7">which</coref> are both required for full activity.</sentence>
+<sentence id="S5">DNA-protein binding assays with nuclear extracts from induced cells demonstrate a high molecular weight complex on <coref ref="C5" min="enhancer" type="IDENT" id="C8">the enhancer</coref>.</sentence>
+<sentence id="S6">The formation of this complex also requires <coref ref="C6" min="sites" type="IDENT" id="C9">both AP-1 sites</coref> and correlates with maximal enhancer activity.</sentence>
+<sentence id="S7">Induction of <coref ref="C8" min="enhancer" type="IDENT" id="C10">the enhancer</coref> may have a role in <coref id="C11">the increase in globin gene transcription</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> characterizes erythroid maturation.</sentence>
+<sentence id="S8">Enhancer activity appears to be mediated by the binding of a complex of proteins from the jun and fos families to tandem AP-1 consensus sequences.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

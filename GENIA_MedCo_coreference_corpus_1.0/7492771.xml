@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7492771">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7492771</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Salicylates</coref> inhibit <coref min="activation" id="C2">lipopolysaccharide-induced transcriptional activation of the tissue factor gene</coref> in human monocytic cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Binding of plasma Factor VII/VIIa to the tissue factor (TF) receptor initiates the coagulation protease cascades.</sentence>
+<sentence id="S3">TF expression by circulating monocytes is associated with thrombotic and inflammatory complications in a variety of diseases.</sentence>
+<sentence id="S4"><coref ref="C2" min="activation" type="IDENT" id="C3">Transcriptional activation of the human TF gene</coref> in monocytic cells exposed to bacterial lipopolysaccharide (LPS) is mediated by binding of <coref min="heterodimers" id="C4">c-Rel/p65 heterodimers</coref> to a kappa B site in the TF promoter.</sentence>
+<sentence id="S5">Here, we report that <coref ref="C1" min="family" type="IDENT" id="C5">a family of anti-inflammatory agents</coref>, known as <coref ref="C5" type="IDENT" id="C6">the salicylates</coref>, inhibited LPS induction of TF activity and TF gene transcription in human monocytes and monocytic THP-1 cells at clinically relevant doses.</sentence>
+<sentence id="S6">Furthermore, sodium salicylate blocked the LPS-induced proteolytic degradation of <coref id="C7">I kappa B alpha</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> prevented the <coref min="translocation" id="C9">nuclear translocation of <coref ref="C4" min="heterodimers" type="IDENT" id="C10">c-Rel/p65 heterodimers</coref></coref>.</sentence>
+<sentence id="S7">In contrast, <coref min="drugs" id="C11">two other nonsteroidal anti-inflammatory drugs</coref>, <coref ref="C11" type="APPOS" id="C12">ibuprofen and indomethacin</coref>, did not inhibit LPS induction of the TF gene.</sentence>
+<sentence id="S8">These results indicated that <coref ref="C6" type="IDENT" id="C13">salicylates</coref> inhibited LPS induction of TF gene transcription in monocytic cells by preventing <coref ref="C9" min="translocation" type="IDENT" id="C14">nuclear translocation of <coref ref="C10" min="heterodimers" type="IDENT" id="C15">c-Rel/p65 heterodimers</coref></coref>.</sentence>
+<sentence id="S9">The clinical benefits of <coref ref="C13" type="IDENT" id="C16">salicylates</coref> in the treatment of several diseases, including atherosclerosis and rheumatoid arthritis, may be related to <coref ref="C16" type="PRON" id="C17">their</coref> ability to reduce monocyte gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

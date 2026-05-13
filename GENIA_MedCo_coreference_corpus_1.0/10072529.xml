@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10072529">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10072529</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">NF-ATc isoforms are differentially expressed and regulated in murine T and mast cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C1">NF of activated T cells (NF-AT)</coref> denotes a family of <coref id="C2">transcription factors</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> regulate the activation-dependent expression of many immunologically important proteins.</sentence>
+<sentence id="S3">At least four distinct genes encode the various family members, and several isoforms of <coref ref="C1" type="PRON" id="C4">these</coref> have been identified as well.</sentence>
+<sentence id="S4">The overlapping expression patterns and similar in vitro binding and trans-activation activities on various promoter elements of NF-AT-regulated genes suggest some redundancy in the function of these proteins.</sentence>
+<sentence id="S5">However, the phenotypic analysis of NF-AT-deficient mice supports <coref id="C5">the idea</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> there are tissue- and gene- specific functions as well.</sentence>
+<sentence id="S6">In this study we have characterized the expression of NF-AT cDNAs in murine mast cells.</sentence>
+<sentence id="S7">The majority of clones identified correspond to <coref min="isoforms" id="C7">two NF-ATc isoforms</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> differ only in <coref ref="C7" type="PRON" id="C9">their</coref> amino-terminal sequence.</sentence>
+<sentence id="S8">Despite minimal discrepancies in the coding region, there are striking tissue- and cell type-specific differences in isoform expression patterns.</sentence>
+<sentence id="S9">Detection of NF-ATc.alpha mRNA is strictly dependent on cell activation signals in both T and mast cell lines.</sentence>
+<sentence id="S10">In contrast, the beta isoform is expressed at very low constitutive levels in both cell types but is only up-regulated in response to mast cell activation signals delivered through the FcepsilonRI or via calcium ionophores.</sentence>
+<sentence id="S11">These results demonstrate another level of regulation within <coref min="family" id="C10">the NF-AT family</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> can contribute to cell type-specific gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

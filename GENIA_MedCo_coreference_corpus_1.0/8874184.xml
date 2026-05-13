@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8874184">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8874184</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Dual action of retinoic acid on human embryonic/fetal hematopoiesis: blockade of primitive progenitor proliferation and <coref min="shift" id="C22">shift from multipotent/erythroid/monocytic to granulocytic differentiation program</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In preliminary studies, we have analyzed the hematopoietic growth factor (HGF) requirement of <coref id="C7">hematopoietic progenitor cells (HPCs) purified from embryonic-fetal liver (FL)</coref> and grown in <coref id="C3">fetal calf serum-supplemented (FCS+) clonogenic culture</coref>.</sentence>
+<sentence id="S3">The key role of erythropoietin (Epo) for colony formation by early erythroid progenitors (burst-forming units-erythroid [BFU-E]) has been confirmed.</sentence>
+<sentence id="S4">Furthermore, in the absence of exogenous HGFs, FL monocytic progenitors (colony-forming unit monocyte [CFU-M]) generate <coref min="colonies" id="C1">large colonies exclusively composed of monocytes-macrophages;</coref> <coref ref="C1" type="IDENT" id="C2">these colonies</coref> are absent in <coref ref="C3" type="IDENT" id="C4">FCS- clonogenic culture</coref>.</sentence>
+<sentence id="S5">On this basis, we have investigated the role of <coref id="C5">all-trans retinoic acid (ATRA)</coref> and <coref min="9-cis ra" id="C13"><coref ref="C5" type="PRON" id="C6">its</coref> isomer 9-cis RA in FL hematopoiesis</coref>.</sentence>
+<sentence id="S6">Both compounds modulate the growth of <coref ref="C7" type="IDENT" id="C8">purified FL HPCs</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> show <coref min="shift" id="C10">a dose-dependent shift from mixed/erythroid/monocytic to granulocytic colony formation</coref>.</sentence>
+<sentence id="S7">Studies on unicellular and paired daughter cell culture unequivocally indicate that <coref ref="C10" type="IDENT" id="C11">the shift</coref> is mediated by modulation of the HPC differentiation program to the granulopoietic pathway (rather than RA-induced down-modulation of multipotent /erythroid/monocytic HPC growth coupled with recruitment of granulocytic HPCs).</sentence>
+<sentence id="S8"><coref id="C12"><coref ref="C5" type="IDENT" id="C16">ATRA</coref> and <coref ref="C13" type="IDENT" id="C14">9-cis RA</coref></coref> also exert <coref ref="C12" type="PRON" id="C15">their</coref> effect on the proliferation of primitive HPCs (high-proliferative potential colony-forming cells [HPP-CFCs]) and putative hematopoietic stem cells (HSCs; assayed in Dexter-type long-term culture).</sentence>
+<sentence id="S9">High concentrations of <coref ref="C12" type="PART-WHOLE" id="C17">either compound</coref> (1) drastically reduced the number of <coref min="colonies" id="C18">primary HPP-CFC colonies</coref> and totally abolished <coref ref="C18" type="PRON" id="C19">their</coref> recloning capacity and (2) inhibited HSC proliferation.</sentence>
+<sentence id="S10">It is crucial that these results mirror recent observations indicating that murine adult HPCs transduced with dominant negative ATRA receptor (RAR) gene are immortalized and show a selective blockade of granulocytic differentiation.</sentence>
+<sentence id="S11">Altogether, these results suggest that ATRA/9-cis RA may play a key role in FL hematopoiesis via a dual effect hypothetically mediated by interaction with the RAR/RXR heterodimer, ie, inhibition of HSC/ primitive HPC proliferation and induction of <coref ref="C22" min="shift" type="OTHER" id="C23">CFU-GEMM/ BFU-E/CFU-M shift from the multipotent/erythroid/monocytic to the granulocytic-neutrophilic differentiation program</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10087181">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10087181</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interferon-alpha induction of STATs1, -3 DNA binding and growth arrest is independent of Lck and active mitogen-activated kinase in T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Type I interferons (IFNs)</coref> are a family of <coref id="C2">cytokines</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> have antiviral and antiproliferative effects.</sentence>
+<sentence id="S3">Data regarding <coref id="C4">the processes</coref> by <coref ref="C4" type="RELAT" id="C5">which</coref> <coref ref="C1" min="cytokines" type="IDENT" id="C6">these cytokines</coref> transduce signals from the cell membrane to the nucleus are becoming increasingly complex.</sentence>
+<sentence id="S4">The most characterized pathway is via <coref min="signaling" id="C7">JAK-STAT signaling</coref>.</sentence>
+<sentence id="S5">Previous studies established a potential role for <coref min="kinase" type="IDENT" id="C8">the Src-family kinase Lck</coref> in <coref ref="C7" min="signaling" type="IDENT" id="C9">JAK-STAT signaling</coref>.</sentence>
+<sentence id="S6">Therefore, this study was designed to analyze the role of <coref ref="C8" type="IDENT" id="C10">Lck</coref> in IFN-alpha signaling by using <coref id="C11">the Jurkat, JCam (an Lck-defective cell line derived from Jurkat), and JCam/Lck (JCam cells with Lck restored)</coref>.</sentence>
+<sentence id="S7">The results show that <coref id="C12">IFN-alpha</coref> can induce MAPK activity, but only in cells containing <coref ref="C10" type="IDENT" id="C13">Lck</coref>.</sentence>
+<sentence id="S8">Furthermore, STATs1 and -3 are effectively phosphorylated and activated to bind DNA in the absence of Lck expression in IFN-alpha-treated cells.</sentence>
+<sentence id="S9">Finally, the results demonstrate that <coref ref="C12" type="IDENT" id="C14">IFN-alpha</coref> exerts an antiproliferative effect in <coref ref="C11" min="cell lines" type="IDENT" id="C15">all three cell lines</coref>.</sentence>
+<sentence id="S10">These data indicate that <coref ref="C13" type="IDENT" id="C16">Lck</coref> and active MAPK do not affect IFN-alpha-induced growth arrest or induction of STAT1s1 and -3 DNA binding ability.</sentence>
+<sentence id="S11">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

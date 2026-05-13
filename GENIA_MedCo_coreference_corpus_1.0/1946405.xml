@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1946405">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1946405</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Isolation of <coref ref="C2" type="APPOS" id="C1">a candidate repressor/activator</coref>, <coref id="C2">NF-E1 (YY-1, delta)</coref>, <coref ref="C2" type="RELAT" id="C3">that</coref> binds to <coref min="enhancer" id="C4">the immunoglobulin kappa 3' enhancer</coref> and <coref min="site" id="C5">the immunoglobulin heavy-chain mu E1 site</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have determined that the developmental control of <coref ref="C4" min="enhancer" type="IDENT" id="C6">immunoglobulin kappa 3' enhancer (kappa E3')</coref> activity is the result of the combined influence of positive- and <coref min="elements" id="C7">negative-acting elements</coref>.</sentence>
+<sentence id="S3">We show that a central core in <coref ref="C6" min="enhancer" type="IDENT" id="C8">the kappa E3' enhancer</coref> is active at <coref min="stage" id="C9">the pre-B-cell stage</coref> but is repressed by flanking <coref ref="C7" min="elements" type="IDENT" id="C10">negative-acting elements</coref>.</sentence>
+<sentence id="S4"><coref ref="C10" min="sequences" type="IDENT" id="C11">The negative-acting sequences</coref> repress enhancer activity in a position- and orientation-independent manner at <coref ref="C9" min="stage" type="IDENT" id="C12">the pre-B-cell stage</coref>.</sentence>
+<sentence id="S5">We have isolated <coref min="clone" id="C13">a human cDNA clone</coref> encoding <coref ref="C2" min="protein" type="IDENT" id="C14">a zinc finger protein (NF-E1)</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> binds to <coref ref="C11" min="segment" type="IDENT" id="C16">the negative-acting segment</coref> of <coref ref="C8" min="enhancer" type="IDENT" id="C17">the kappa E3' enhancer</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C18">This protein</coref> also binds to <coref ref="C5" min="site" type="IDENT" id="C19">the immunoglobulin heavy-chain enhancer mu E1 site</coref>.</sentence>
+<sentence id="S7"><coref ref="C14" type="IDENT" id="C20">NF-E1</coref> is encoded by the same gene as <coref min="protein" id="C21">the YY-1 protein</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> binds to the adeno-associated virus P5 promoter.</sentence>
+<sentence id="S8"><coref ref="C20" type="IDENT" id="C23">NF-E1</coref> is also the human homologue of <coref min="protein" id="C24">the mouse delta protein</coref>, <coref ref="C24" type="RELAT" id="C25">which</coref> binds to ribosomal protein gene promoters.</sentence>
+<sentence id="S9">The predicted amino acid sequence of <coref ref="C24" type="IDENT" id="C26">this protein</coref> contains features characteristic of transcriptional activators as well as transcriptional repressors.</sentence>
+<sentence id="S10">Cotransfection studies with <coref ref="C13" type="IDENT" id="C27">this cDNA</coref> indicate <coref ref="C27" type="RELAT" id="C28">that</coref> <coref ref="C27" type="PRON" id="C29">it</coref> can repress basal promoter activity.</sentence>
+<sentence id="S11">The apparent dual function of <coref ref="C26" type="IDENT" id="C30">this protein</coref> is discussed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9299590">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9299590</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of Rel/NF-kappa B proteins in viral oncogenesis and the regulation of viral transcription.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Rel/NF-kappa B</coref> is <coref min="transcription factor" id="C2">a ubiquitous transcription factor</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> consists of multiple polypeptide subunits, and is subject to <coref min="mechanisms" id="C4">complex regulatory mechanisms</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> involve protein-protein interactions, phosphorylation, ubiquitination, proteolytic degradation, and nucleocytoplasmic translocation.</sentence>
+<sentence id="S3">The sophisticated control of <coref min="activity" id="C6">Rel/NF-kappa B activity</coref> is not surprising since <coref ref="C1" min="transcription factor" type="IDENT" id="C7">this transcription factor</coref> is involved in a wide array of cellular responses to extracellular cues, associated with growth, development, apoptosis, and pathogen invasion.</sentence>
+<sentence id="S4">Thus, it is not unexpected that <coref ref="C7" min="switch" type="IDENT" id="C8">this versatile cellular homeostatic switch</coref> would be affected by a variety of <coref min="pathogens" id="C9">viral pathogens</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> have evolved mechanisms to utilize various aspects of <coref ref="C6" min="activity" type="IDENT" id="C11">Rel/NF-kappa B activity</coref> to facilitate <coref ref="C9" type="PRON" id="C12">their</coref> replication, cell survival and possibly evasion of immune responses.</sentence>
+<sentence id="S5">This review will cover <coref min="mechanisms" id="C13">the molecular mechanisms</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> are utilized by mammalian oncogenic viruses to affect <coref ref="C11" min="activity" type="IDENT" id="C15">the activity of Rel/NF-kappa B transcription factors</coref> and the role of <coref ref="C8" type="IDENT" id="C16">Rel/NF-kappa B</coref> in the regulation of viral gene expression and replication.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

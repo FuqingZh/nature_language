@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8573121">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8573121</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref min="activation" id="C1">NF-kappa B activation in human T-cell lines</coref> by anetholdithiolthione.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Nuclear factor (NF)-kappa B</coref> is a redox sensitive cytosolic transcription factor.</sentence>
+<sentence id="S3">Redox regulation of <coref ref="C2" type="IDENT" id="C3">NF-kappa B</coref> has been implicated in the activation of the human immuno-deficiency virus (HIV).</sentence>
+<sentence id="S4">Therefore, inhibition of <coref ref="C1" min="activation" type="IDENT" id="C4">NF-kappa B activation</coref> may be an effective strategy for acquired immunodeficiency syndrome therapy.</sentence>
+<sentence id="S5"><coref id="C5">Anetholdithiolthione (ADT, 5-[p-methoxyphenyl]-3H-1,2-dithiol-3-thione)</coref> is <coref type="IDENT" id="C6">an antioxidant</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> has been used to protect against acetaminophen- and CCl4-induced hepatotoxicity, lipid peroxidation, radiation injury, and also has been used clinically as an anti-choleretic agent.</sentence>
+<sentence id="S6">The present study examined the effect of <coref min="pretreatment" id="C8">ADT pretreatment on <coref ref="C4" min="activation" type="IDENT" id="C9">NF-kappa B activation</coref></coref> in response to a variety of stimuli such as H2O2, phorbol myristate acetate (PMA) or tumor necrosis factor alpha (TNF alpha).</sentence>
+<sentence id="S7">PMA and TNF alpha induced activation of (NF)-kappa B in human Jurkat T-cells was partially inhibited by <coref ref="C8" min="pretreatment" type="OTHER" id="C10">ADT (0.1 mM) pretreatment</coref>.</sentence>
+<sentence id="S8"><coref ref="C5" type="IDENT" id="C11">ADT</coref> (0.1 mM) also inhibited H2O2 induced activation of the transcription factor in the peroxide sensitive human Wurzburg T-cells.</sentence>
+<sentence id="S9">Furthermore, <coref ref="C11" type="IDENT" id="C12">ADT</coref> treated Wurzburg cells had significantly higher glutathione levels as compared with untreated cells.</sentence>
+<sentence id="S10">H2O2 induced lipid peroxidation in Wurzburg cells was remarkably inhibited by <coref ref="C10" min="pretreatment" type="IDENT" id="C13">ADT pretreatment</coref>.</sentence>
+<sentence id="S11"><coref ref="C5" type="IDENT" id="C14">ADT</coref>, <coref ref="C14" type="APPOS" id="C15">a pro-glutathione antioxidant</coref>, was observed to be capable of modulating <coref ref="C9" min="activation" type="IDENT" id="C16">NF-kappa B activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

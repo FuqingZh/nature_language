@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2407588">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2407588</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Octamer transcription factors and the cell type-specificity of <coref min="expression" id="C1">immunoglobulin gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Antibodies are produced exclusively in <coref min="lymphocytes" id="C2">B lymphocytes</coref>.</sentence>
+<sentence id="S3"><coref id="C3"><coref ref="C1" min="expression" type="IDENT" id="C4">The expression of <coref min="genes" id="C5">the antibody-encoding genes</coref>, <coref ref="C5" min="genes" type="APPOS" id="C6">the immunoglobulin (Ig) genes</coref></coref>, is also restricted to B cells</coref>.</sentence>
+<sentence id="S4"><coref min="sequence" id="C7">The octamer sequence ATGCAAAT</coref> is present in the promoter and the enhancer of <coref ref="C6" min="genes" type="IDENT" id="C8">Ig genes</coref>, and plays an important role in <coref ref="C8" type="PRON" id="C9">its</coref> tissue-specific expression.</sentence>
+<sentence id="S5"><coref ref="C7" min="motif" type="IDENT" id="C10">This sequence motif</coref> is a binding site for <coref min="proteins" id="C11">nuclear proteins</coref>, <coref ref="C11" min="transcription factors" type="APPOS" id="C12">the so-called octamer transcription factors (Oct or OTF factors)</coref>.</sentence>
+<sentence id="S6"><coref min="protein" id="C13">The Oct-1 protein</coref> is present in all cell types analyzed so far, whereas <coref id="C14">Oct-2A and Oct-2B</coref> are found mainly in <coref ref="C2" min="lymphocytes" type="IDENT" id="C15">B lymphocytes</coref>.</sentence>
+<sentence id="S7">All three proteins show the same sequence specificity and binding affinity.</sentence>
+<sentence id="S8">It appears that the <coref ref="C4" min="expression" type="IDENT" id="C16">B cell-specific expression of <coref ref="C8" min="genes" type="IDENT" id="C17">Ig genes</coref></coref> is mediated at least in part by <coref ref="C12" type="IDENT" id="C18">cell type-specific Oct factors</coref>, and that there are both quantitative and qualitative differences between <coref ref="C13" type="IDENT" id="C19">Oct-1</coref> and <coref ref="C14" min="factors" type="IDENT" id="C20">Oct-2 factors</coref>.</sentence>
+<sentence id="S9">Recently, <coref min="variants" id="C21">a number of other octamer factor variants</coref> were identified.</sentence>
+<sentence id="S10">Many of <coref ref="C21" type="IDENT" id="C22">these</coref> may be created by alternative splicing of a primary transcript of one Oct factor gene and may serve a specific function in the fine tuning of gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

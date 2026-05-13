@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9261181">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9261181</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factor" id="C1">Transcription factor GATA-3</coref> is differentially expressed in murine Th1 and Th2 cells and controls Th2-specific expression of the interleukin-5 gene.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Interleukin-5 (IL-5)</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> is produced by CD4(+) T helper 2 (Th2) cells, but not by <coref id="C4">Th1 cells</coref>, plays a key role in the development of eosinophilia in <coref id="C5">asthma</coref>.</sentence>
+<sentence id="S3">Despite increasing <coref id="C6">evidence</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> the outcome of many diseases is determined by the ratio of <coref min="subsets" id="C8">the two subsets of CD4(+) T helper cells</coref>, <coref ref="C8" type="APPOS" id="C9">Th1 and Th2</coref>, the molecular basis for Th1- and Th2- specific gene expression remains to be elucidated.</sentence>
+<sentence id="S4">We previously established a critical role for the transcription factor GATA-3 in IL-5 promoter activation in <coref min="cells" id="C10">EL-4 cells</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> express both Th1- and Th2-type cytokines.</sentence>
+<sentence id="S5">Our studies reported here demonstrate that <coref ref="C1" type="IDENT" id="C12">GATA-3</coref> is critical for expression of the IL-5 gene in bona fide Th2 cells.</sentence>
+<sentence id="S6">Whereas mutations in the GATA-3 site abolished antigen- or cAMP- stimulated IL-5 promoter activation in Th2 cells, ectopic expression of GATA-3 in Th1 cells or in a non-lymphoid, non-IL-5-producing cell line activated the IL-5 promoter.</sentence>
+<sentence id="S7">During the differentiation of naive CD4(+) T cells isolated from T cell receptor transgenic mice, GATA-3 gene expression was up-regulated in developing Th2 cells, but was down-regulated in <coref ref="C4" type="IDENT" id="C13">Th1 cells</coref>, and antigen- or cAMP-activated Th2 cells (but not Th1 cells) expressed the GATA-3 protein.</sentence>
+<sentence id="S8">Thus, <coref ref="C12" type="IDENT" id="C14">GATA-3</coref> may play an important role in the balance between Th1 and Th2 subsets in immune responses.</sentence>
+<sentence id="S9">Inhibition of GATA-3 activity has therapeutic potential in the treatment of <coref ref="C5" type="IDENT" id="C15">asthma</coref> and other hypereosinophilic diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

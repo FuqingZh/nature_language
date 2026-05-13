@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7966569">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7966569</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Enhanced responsiveness to nuclear factor kappa B contributes to <coref id="C1">the unique phenotype of <coref id="C2">simian immunodeficiency virus variant SIVsmmPBj14</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Infection with <coref ref="C2" type="IDENT" id="C3">a variant of simian immunodeficiency virus</coref>, <coref ref="C3" type="APPOS" id="C4">SIVsmmPBj14</coref>, leads to severe acute disease in macaques.</sentence>
+<sentence id="S3">This study was designed to investigate the functional significance of previously described mutations in <coref id="C5">the viral long terminal repeat (LTR)</coref> and to elucidate <coref ref="C5" type="PRON" id="C6">their</coref> contribution to <coref ref="C1" min="phenotype" type="IDENT" id="C7">the unique phenotype of <coref ref="C4" type="IDENT" id="C8">SIVsmmPBj14</coref></coref>.</sentence>
+<sentence id="S4">LTR-directed transcription was measured by using <coref id="C9">luciferase reporter constructs</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> were transiently transfected into cultured cells.</sentence>
+<sentence id="S5">In a wide range of cell types, <coref id="C11">the basal transcriptional activity</coref> of <coref ref="C5" type="IDENT" id="C12">the LTR from <coref ref="C8" type="IDENT" id="C13">SIVsmmPBj14</coref></coref> was found to be 2- to 4.5-fold higher than <coref ref="C11" type="PRON" id="C14">that</coref> of an LTR from a non-acutely pathogenic strain.</sentence>
+<sentence id="S6"><coref id="C15">These LTRs</coref> differ by five point mutations and <coref id="C16">a 22-bp duplication in <coref ref="C13" type="IDENT" id="C17">SIVsmmPBj14</coref></coref>, <coref ref="C16" type="IDENT" id="C18">which</coref> includes <coref id="C19">a nuclear factor kappa B (NF kappa B) site</coref>.</sentence>
+<sentence id="S7">Transcriptional differences between <coref ref="C15" type="IDENT" id="C20">these LTRs</coref> were further enhanced by two- to threefold upon treatment of cells with phorbol ester or tumor necrosis factor alpha or by cotransfection with plasmids expressing NF kappa B subunits.</sentence>
+<sentence id="S8">Mutagenesis studies, and the use of a reporter construct containing an enhancerless promoter, indicate that these transcriptional effects are due principally to the 22-bp sequence duplication and <coref ref="C19" min="site" type="IDENT" id="C21">the NF kappa B site</coref> contained within it.</sentence>
+<sentence id="S9">Finally, <coref id="C22">infectious virus stocks</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> were isogenic except for <coref ref="C20" type="IDENT" id="C24">the LTR</coref> were generated.</sentence>
+<sentence id="S10"><coref ref="C12" type="IDENT" id="C25">The LTR from <coref ref="C17" type="IDENT" id="C26">SIVsmmPBj14</coref></coref> was found to confer an increase in the kinetics of virus replication in cultured cells.</sentence>
+<sentence id="S11">Inclusion of <coref ref="C25" type="IDENT" id="C27">this LTR</coref> in recombinant SIVs also resulted in a two- to threefold rise in <coref id="C28">the extent of cellular proliferation</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> was induced in quiescent simian peripheral blood mononuclear cells.</sentence>
+<sentence id="S12">These studies are consistent with <coref id="C30">the hypothesis</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> LTR mutations assist <coref ref="C26" type="IDENT" id="C32">SIVsmmPBj14</coref> in responding efficiently to cellular stimulation and allow <coref ref="C32" type="PRON" id="C33">it</coref> to replicate to high titers during the acute phase of viral infection.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

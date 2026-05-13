@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2128940">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2128940</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A case of hypersensitivity to <coref id="C1">thyroid hormones</coref> with normally functioning thyroid gland and increased nuclear triiodothyronine receptors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">A 52-year-old male</coref> presented <coref ref="C2" type="PRON" id="C3">himself</coref> with <coref id="C4">tachycardia crises</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> appeared first during childhood, increased in frequency without goiter or exophthalmos.</sentence>
+<sentence id="S3">Cardiac and adrenergic diseases were excluded.</sentence>
+<sentence id="S4">The thyroid function was normal regarding T4, free T4 and T3, TBG, radioiodine uptake, TSH and T3 suppressibility; however the TSH response to TRH was decreased.</sentence>
+<sentence id="S5"><coref id="C6">The lymphocyte nuclear T3 receptor</coref> was found with <coref id="C7">an affinity</coref> close to <coref ref="C7" type="PRON" id="C8">that</coref> of normal volunteers (Ka: 1.42 x 10(10) M-1 vs 1.95 +/- 0.35 x 10(10) M-1) and a binding capacity markedly increased (9.9 vs 3.7 +/- 0.4 fmol T3/100 micrograms DNA).</sentence>
+<sentence id="S6">Pindolol was inefficient on <coref id="C9">the dysrhythmia</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> disappeared with <coref id="C11">carbimazole</coref> and relapsed after withdrawal of <coref ref="C11" type="IDENT" id="C12">the antithyroid drug</coref>.</sentence>
+<sentence id="S7">Under <coref ref="C11" type="IDENT" id="C13">carbimazole</coref>, the plasma T4 markedly decreased (27.7 +/- 3.6 nmol/l) but <coref ref="C2" type="IDENT" id="C14">the patient</coref> remained euthyroid.</sentence>
+<sentence id="S8">The clinical course and the laboratory data suggest that <coref ref="C4" min="crises" type="IDENT" id="C15">the tachycardia crises</coref> are the consequence of a hypersensitivity of the heart to <coref ref="C1" min="hormones" type="IDENT" id="C16">thyroid hormones</coref>, associated with an increased number of <coref ref="C6" min="receptor" type="IDENT" id="C17">T3 nuclear receptor sites in lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9081693">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9081693</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of the tissue factor gene in <coref min="cells" id="C1">human monocytic cells</coref>.</sentence>
+<sentence id="S2">Role of AP-1, NF-kappa B/Rel, and Sp1 proteins in uninduced and lipopolysaccharide-induced expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref min="expression" id="C2">Tissue factor (TF) expression</coref> by peripheral blood monocytes during sepsis initiates intravascular thrombosis.</sentence>
+<sentence id="S4">Bacterial lipopolysaccharide (LPS) rapidly induces TF gene transcription in monocytes.</sentence>
+<sentence id="S5"><coref min="promoter" id="C3">The human TF promoter</coref> contains binding sites for <coref id="C4">the transcription factors AP-1, c-Rel/p65, Egr-1, and Sp1</coref>.</sentence>
+<sentence id="S6">NF-kappa B/Rel proteins have been shown to physically interact with both AP-1 and Sp1 proteins.</sentence>
+<sentence id="S7">In this study, we investigated the role of <coref ref="C4" min="transcription factors" type="IDENT" id="C5">these transcription factors</coref> in uninduced and LPS-induced TF gene expression in human monocytic THP-1 cells.</sentence>
+<sentence id="S8">Deletional analysis indicated that five Sp1 sites mediated basal expression in uninduced cells.</sentence>
+<sentence id="S9"><coref min="sites" id="C6">The two AP-1 sites</coref> bound c-Fos/c-Jun heterodimers in both unstimulated and LPS-stimulated cells.</sentence>
+<sentence id="S10">Maximal LPS induction of <coref ref="C3" min="promoter" type="IDENT" id="C7">the TF promoter</coref> required <coref ref="C6" min="sites" type="IDENT" id="C8">the two AP-1 sites</coref> and <coref min="site" id="C9">the kappa B site</coref> within <coref min="element" id="C10">the LPS response element</coref>.</sentence>
+<sentence id="S11">Disruption of the conserved spacing between the proximal AP-1 site and <coref ref="C9" min="site" type="IDENT" id="C11">the kappa B site</coref> abolished <coref min="induction" id="C12">LPS induction</coref>.</sentence>
+<sentence id="S12">Replacement of <coref ref="C8" min="sites" type="IDENT" id="C13">the two AP-1 sites</coref> with intrinsically bent DNA partially restored <coref ref="C12" min="induction" type="IDENT" id="C14">LPS induction</coref>, suggesting an additional structural role for <coref ref="C13" min="sites" type="IDENT" id="C15">the AP-1 sites</coref>.</sentence>
+<sentence id="S13">Synergistic transactivation of <coref ref="C10" min="element" type="IDENT" id="C16">the LPS response element</coref> in Drosophila Schneider cells by coexpression of c-Fos, <coref id="C17">c-Jun</coref>, c-Rel, and <coref id="C18">p65</coref> or <coref ref="C17" type="IDENT" id="C19">c-Jun</coref> and <coref ref="C18" type="IDENT" id="C20">p65</coref> required the transactivation domains of <coref ref="C19" type="IDENT" id="C21">c-Jun</coref> and <coref ref="C20" type="IDENT" id="C22">p65</coref>.</sentence>
+<sentence id="S14">These data indicated that c-Fos/c-Jun, c-Rel/p65, and Sp1 regulate <coref ref="C2" min="expression" type="IDENT" id="C23">TF gene expression</coref> in <coref ref="C1" min="cells" type="IDENT" id="C24">human monocytic cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

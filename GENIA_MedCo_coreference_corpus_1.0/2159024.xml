@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2159024">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2159024</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">1,25(OH)2D2 production</coref> by <coref id="C2">T lymphocytes</coref> and alveolar macrophages recovered by <coref id="C3">lavage from normocalcemic patients with tuberculosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To compare extra-renal 1,25(OH)2D3 production in different types of granulomatous disease, and to identify the cell types responsible, we have evaluated the conversion of 25(OH)D3 in <coref id="C4">1,25(OH)2D3</coref> by uncultured cells recovered by <coref min="cells" id="C5">bronchoalveolar lavage and blood mononuclear cells from normocalcemic patients with sarcoidosis and tuberculosis</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" type="IDENT" id="C6">1,25(OH)2D3</coref> was produced both by <coref ref="C5" min="cells" type="IDENT" id="C7">lavage cells (12/12 tuberculosis patients, 2/6 sarcoidosis patients) and blood mononuclear cells (3/5 tuberculosis patients, 0/3 sarcoidosis patients) from patients</coref> but not controls, but significantly greater amounts were produced by <coref ref="C3" type="IDENT" id="C8"><coref id="C9">lavage cells</coref> from tuberculosis patients</coref> than <coref ref="C9" type="PRON" id="C10">those</coref> of sarcoidosis patients (P less than 0.001).</sentence>
+<sentence id="S4"><coref ref="C1" min="production" type="IDENT" id="C11">1,25(OH)2D3 production</coref> by <coref ref="C8" min="cells" type="IDENT" id="C12">lavage cells from tuberculosis patients</coref> correlated with the number of CD8+ T lymphocytes present but not other cell types.</sentence>
+<sentence id="S5"><coref ref="C2" type="IDENT" id="C13">T lymphocytes</coref> appeared to be an important source of <coref ref="C11" min="production" type="IDENT" id="C14">1,25(OH)2D3 production</coref>, since <coref id="C15">purified T lymphocytes</coref> from all patients with tuberculosis produced <coref ref="C6" type="IDENT" id="C16">1,25(OH)2D3</coref>, and <coref ref="C14" min="production" type="IDENT" id="C17">1,25(OH)2D3 production</coref> by <coref ref="C15" type="IDENT" id="C18">these cells</coref> correlated closely with <coref ref="C16" type="PRON" id="C19">that</coref> produced by unseparated lavage cells.</sentence>
+<sentence id="S6">Because <coref ref="C16" type="IDENT" id="C20">1,25(OH)2D3</coref> can improve the capacity of macrophages to kill mycobacteria, our results support <coref id="C21">the conclusion</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> macrophage-lymphocyte interactions, mediated at least in part by <coref ref="C20" type="IDENT" id="C23">1,25(OH)2D3</coref>, may be an important component of a successful antituberculous immune response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

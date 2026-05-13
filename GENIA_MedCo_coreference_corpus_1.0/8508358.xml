@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8508358">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8508358</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Proliferation index as a prognostic marker in breast cancer.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND.</sentence>
+<sentence id="S3"><coref min="activity" id="C1">The proliferative activity of tumors</coref> has been extensively investigated with <coref min="approaches" id="C2">different approaches</coref>, among <coref ref="C2" type="RELAT" id="C3">which</coref> the use of the monoclonal antibody Ki-67 represents an easy and reliable means of assessing cell proliferation.</sentence>
+<sentence id="S4">In this study, the proliferative activity of 129 primary breast cancers was investigated, and the results were related to prognosis.</sentence>
+<sentence id="S5">METHODS.</sentence>
+<sentence id="S6">Tumor samples, obtained from 129 patients who underwent surgery between January 1987 and December 1988, were processed for staining by an immunohistochemical procedure (avidin-biotin complex).</sentence>
+<sentence id="S7"><coref min="time" id="C4">The median time of observation</coref> was <coref ref="C4" min="months" type="IDENT" id="C5">42 months (range, 31-55 months)</coref>.</sentence>
+<sentence id="S8">Life-table analysis (Mantel-Cox) was used to assess the probability of <coref id="C6">disease-free survival (DFS)</coref> and <coref id="C7">overall survival (OS)</coref>.</sentence>
+<sentence id="S9">RESULTS.</sentence>
+<sentence id="S10">Tumors with high Ki-67 proliferation indices (&gt; 20%) were associated with a higher 4-year probability of relapse of disease (55.3% versus 79.1%; P = 0.003) and death (71% versus 95.6%; P = 0.00005) when compared with tumors with low Ki-67 values.</sentence>
+<sentence id="S11">In addition, <coref min="parameter" id="C8">this proliferative parameter</coref> maintained <coref ref="C8" type="PRON" id="C9">its</coref> prognostic significance when the patients were stratified according to lymph node involvement, menopausal status, and nuclear estrogen receptor content.</sentence>
+<sentence id="S12">CONCLUSIONS.</sentence>
+<sentence id="S13"><coref ref="C1" min="activity" type="IDENT" id="C10">Tumor proliferative activity</coref> as evaluated by the monoclonal antibody Ki-67 seems to be an effective indicator of prognosis in breast cancer for <coref ref="C6" type="IDENT" id="C11">DFS</coref> and <coref ref="C7" type="IDENT" id="C12">OS</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

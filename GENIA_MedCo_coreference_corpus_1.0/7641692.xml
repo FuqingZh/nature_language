@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7641692">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7641692</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C13">IL-2 gene expression</coref> and <coref min="activation" id="C11">NF-kappa B activation</coref> through <coref id="C3">CD28</coref> requires reactive oxygen production by <coref id="C5">5-lipoxygenase</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of the CD28 surface receptor provides a major costimulatory signal for T cell activation resulting in enhanced production of interleukin-2 (IL-2) and cell proliferation.</sentence>
+<sentence id="S3">In primary T lymphocytes we show that CD28 ligation leads to the rapid intracellular formation of <coref id="C1">reactive oxygen intermediates (ROIs)</coref> <coref ref="C1" type="RELAT" id="C2">which</coref> are required for <coref ref="C3" type="IDENT" id="C4">CD28-</coref>mediated activation of the NF-kappa B/CD28-responsive complex and <coref min="expression" type="IDENT" id="C9">IL-2 expression</coref>.</sentence>
+<sentence id="S4">Delineation of the CD28 signaling cascade was found to involve protein tyrosine kinase activity, followed by the activation of phospholipase A2 and <coref ref="C5" type="IDENT" id="C6">5-lipoxygenase</coref>.</sentence>
+<sentence id="S5">Our data suggest that lipoxygenase metabolites activate <coref min="formation" id="C7">ROI formation</coref> <coref ref="C7" type="RELAT" id="C8">which</coref> then induce <coref ref="C9" min="expression" type="IDENT" id="C10">IL-2 expression</coref> via <coref ref="C11" min="activation" type="IDENT" id="C12">NF-kappa B activation</coref>.</sentence>
+<sentence id="S6">These findings should be useful for therapeutic strategies and the development of immunosuppressants targeting the CD28 costimulatory pathway.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7657825">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7657825</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Constitutive activation of <coref min="kinases" id="C1">different Jak tyrosine kinases</coref> in <coref min="protein" id="C2">human T cell leukemia virus type 1 (HTLV-1) tax protein</coref> or virus-transformed cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">HTLV-1 infection causes an adult T cell leukemia in humans.</sentence>
+<sentence id="S3"><coref ref="C2" min="tax" type="IDENT" id="C3">The viral encoded protein tax</coref>, is thought to play an important role in oncogenesis.</sentence>
+<sentence id="S4">Our previous data obtained from <coref min="model" id="C4">a tax transgenic mouse model</coref> revealed that <coref ref="C3" type="IDENT" id="C5">tax</coref> transforms mouse fibroblasts but not thymocytes, despite comparable levels of tax expression in both tissues.</sentence>
+<sentence id="S5">Constitutive tyrosine phosphorylation of a 130-kD protein(s) was observed in <coref min="B line" id="C6">the tax transformed fibroblast B line</coref> and in <coref min="lines" id="C7">HTLV-1 transformed human lymphoid lines</coref>, but not in thymocytes from Thy-tax transgenic mice.</sentence>
+<sentence id="S6">Phosphotyrosine immunoprecipitation followed by Western blot analysis with a set of Jak kinase specific antibodies, identified p130 as <coref id="C8">Jak2</coref> in <coref ref="C6" min="cell line" type="IDENT" id="C9">the tax transformed mouse fibroblastic cell line</coref> and Jak3 in <coref ref="C7" min="T cell lines" type="IDENT" id="C10">HTLV-1 transformed human T cell lines</coref>.</sentence>
+<sentence id="S7">Phosphorylation of <coref ref="C8" type="IDENT" id="C11">Jak2</coref> in <coref ref="C9" min="cells" type="IDENT" id="C12">tax transformed cells</coref> resulted from high expression of <coref id="C13">IL-6</coref>.</sentence>
+<sentence id="S8">Tyrosine phosphorylation of <coref ref="C13" type="IDENT" id="C14">this protein</coref> could also be induced in Balb/c3T3 cells using <coref min="supernatant" id="C15">a supernatant from the B line</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> was associated with induction of cell proliferation.</sentence>
+<sentence id="S9">Both phosphorylation and proliferation were inhibited by IL-6 neutralizing antibodies.</sentence>
+<sentence id="S10">Constitutive phosphorylation of <coref ref="C1" min="kinases" type="IDENT" id="C17">Jak kinases</coref> may facilitate tumor growth in both <coref ref="C10" min="cells" type="IDENT" id="C18">HTLV-1 infected human T cells</coref> and <coref ref="C4" min="model" type="IDENT" id="C19">the transgenic mouse model</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

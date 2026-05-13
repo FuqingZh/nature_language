@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10082134">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10082134</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cobalt chloride-induced signaling in endothelium leading to the augmented adherence of <coref min="cells" id="C1">sickle red blood cells</coref> and <coref min="migration" id="C2">transendothelial migration of monocyte-like HL-60 cells</coref> is blocked by <coref min="antagonist" id="C3">PAF-receptor antagonist</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In response to <coref id="C4">hypoxia</coref>, <coref ref="C1" min="cells" type="IDENT" id="C5">sickle red blood cells (SS RBC)</coref> and <coref id="C6">leukocytes</coref> exhibit increased adherence to the vascular endothelium, while diapedesis of <coref ref="C6" type="IDENT" id="C7">leukocytes</coref> through the blood vessel increases.</sentence>
+<sentence id="S3">However, <coref min="pathway(s)" id="C8">the cellular signaling pathway(s) caused by <coref ref="C4" type="IDENT" id="C9">hypoxia</coref></coref> is poorly understood.</sentence>
+<sentence id="S4">We utilized <coref min="cocl2" id="C10">CoCl2 as a mimetic molecule for <coref ref="C9" type="IDENT" id="C11">hypoxia</coref></coref> to study <coref ref="C8" min="pathways" type="IDENT" id="C12">cellular signaling pathways</coref>.</sentence>
+<sentence id="S5">We found that in <coref min="cells" id="C13">human umbilical vein endothelial cells (HUVEC)</coref>, CoCl2 at 2 mM concentration induced the surface expression of <coref min="subset" id="C14">a subset of CAMs (VCAM-1)</coref> and activation of <coref min="transcription factor" id="C15">transcription factor NF-kappaB</coref> in the nuclear extracts of <coref ref="C13" type="IDENT" id="C16">HUVEC</coref>.</sentence>
+<sentence id="S6">Furthermore, <coref ref="C10" type="IDENT" id="C17">CoCl2</coref> also caused time-dependent tyrosine phosphorylation of <coref min="isoform" id="C18">mitogen-activated protein (MAP) kinase isoform ERK2</coref> without significantly affecting ERK1, indicating <coref ref="C18" type="IDENT" id="C19">ERK2</coref> is the preferred substrate for upstream kinase of the MAPK pathway.</sentence>
+<sentence id="S7">Inhibitors of <coref min="kinase" id="C20">MAP kinase</coref> (PD98059) or platelet-activating factor (PAF)- receptor antagonist (CV3988) inhibited the CoCl2-induced NF-kappaB activation and VCAM-1 expression.</sentence>
+<sentence id="S8">Augmented expression of <coref ref="C14" type="IDENT" id="C21">VCAM-1</coref> led to increased SS RBC adhesion, inhibitable by a VCAM-1 antibody.</sentence>
+<sentence id="S9">Additionally, <coref ref="C17" type="IDENT" id="C22">CoCl2</coref> caused a two- to threefold increase in the rate of <coref ref="C2" min="migration" type="IDENT" id="C23">transendothelial migration of monocyte-like HL-60 cells</coref> and a twentyfold increase in <coref min="phosphorylation" id="C24">phosphorylation of <coref min="molecules" id="C25">platelet endothelial cell adhesion molecules (PECAM-1)</coref></coref>.</sentence>
+<sentence id="S10">The transendothelial migration of <coref id="C26">monocytes</coref> was inhibited by an antibody to <coref ref="C25" type="IDENT" id="C27">PECAM-1</coref>.</sentence>
+<sentence id="S11">Both phosphorylation of <coref ref="C27" type="IDENT" id="C28">PECAM-1</coref> and transendothelial migration of <coref ref="C26" type="IDENT" id="C29">monocytes</coref> in response to <coref ref="C22" type="IDENT" id="C30">CoCl2</coref> were inhibited by protein kinase inhibitor (GF109203X) and augmented by protein phosphatase inhibitor (Calyculin A).</sentence>
+<sentence id="S12">Our data suggests that CoCl2-induced cellular signals directing increased expression of <coref ref="C21" type="IDENT" id="C31">VCAM-1</coref> in <coref ref="C16" type="IDENT" id="C32">HUVEC</coref> involve downstream activation of <coref ref="C20" min="kinase" type="IDENT" id="C33">MAP kinase</coref> and <coref ref="C15" type="IDENT" id="C34">NF-kappaB</coref>, while <coref ref="C24" min="phosphorylation" type="IDENT" id="C35">the phosphorylation of <coref ref="C28" type="IDENT" id="C36">PECAM-1</coref></coref> occurs as a result of activation of PKC.</sentence>
+<sentence id="S13">We conclude that <coref ref="C3" min="antagonist" type="IDENT" id="C37">PAF-receptor antagonist</coref> inhibits the CoCl2- or hypoxia-induced increase in the adhesion of <coref ref="C5" type="IDENT" id="C38">SS RBC</coref>, <coref ref="C35" min="phosphorylation" type="IDENT" id="C39">PECAM-1 phosphorylation</coref>, and the concomitant transendothelial migration of <coref ref="C29" type="IDENT" id="C40">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

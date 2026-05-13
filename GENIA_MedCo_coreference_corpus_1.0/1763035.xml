@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1763035">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1763035</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="proteins" id="C1">The 29-kDa proteins</coref> phosphorylated in <coref min="human platelets" id="C2">thrombin-activated human platelets</coref> are forms of <coref min="heat shock protein" id="C3">the <coref id="C4">estrogen</coref> receptor-related 27-kDa heat shock protein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">Thrombin</coref> plays a critical role in <coref min="activation" id="C6">platelet activation</coref>, hemostasis, and thrombosis.</sentence>
+<sentence id="S3"><coref min="activation" id="C7">Cellular activation</coref> by <coref ref="C5" type="IDENT" id="C8">thrombin</coref> leads to <coref min="phosphorylation" id="C9">the phosphorylation of multiple proteins</coref>, <coref ref="C9" type="RELAT" id="C10">most of which</coref> are unidentified.</sentence>
+<sentence id="S4">We have characterized <coref ref="C1" min="proteins" type="IDENT" id="C11">several 29-kDa proteins</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> are rapidly phosphorylated following exposure of <coref ref="C2" min="platelets" type="OTHER" id="C13">intact human platelets</coref> to <coref ref="C8" type="IDENT" id="C14">thrombin</coref>.</sentence>
+<sentence id="S5"><coref min="antibody" id="C15">A murine monoclonal antibody</coref> raised to <coref ref="C11" min="protein" type="OTHER" id="C16">an unidentified <coref ref="C4" type="IDENT" id="C17">estrogen</coref> receptor-related 29-kDa protein</coref> selectively recognized <coref ref="C11" type="IDENT" id="C18">these proteins</coref> as well as a more basic, <coref min="protein" id="C19">unphosphorylated 27-kDa protein</coref>.</sentence>
+<sentence id="S6"><coref ref="C7" min="activation" type="IDENT" id="C20">Cellular activation</coref> by <coref ref="C14" type="IDENT" id="C21">thrombin</coref> led to a marked shift in the proportion of protein from <coref ref="C19" min="unphosphorylated form" type="IDENT" id="C22">the 27-kDa unphosphorylated form</coref> to the 29-kDa phosphoprotein species.</sentence>
+<sentence id="S7">Using <coref ref="C15" type="IDENT" id="C23">this antibody</coref>, we isolated and sequenced a human cDNA clone encoding <coref id="C24">a protein</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> was identical to <coref ref="C3" min="heat shock protein" type="IDENT" id="C26">the mammalian 27-kDa heat shock protein (HSP27)</coref>, <coref ref="C26" min="protein" type="APPOS" id="C27">a protein of uncertain function</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> is known to be phosphorylated to several forms and to be transcriptionally induced by <coref ref="C17" type="IDENT" id="C29">estrogen</coref>.</sentence>
+<sentence id="S8"><coref ref="C11" min="proteins" type="IDENT" id="C30">The 29-kDa proteins</coref> were confirmed to be phosphorylated forms of <coref ref="C26" type="IDENT" id="C31">HSP27</coref> by immunoprecipitation studies.</sentence>
+<sentence id="S9">Thus, the "<coref ref="C29" type="IDENT" id="C32">estrogen</coref> receptor-related protein" is <coref ref="C31" type="IDENT" id="C33">HSP27</coref>, and <coref ref="C30" min="proteins" type="IDENT" id="C34">the three major 29-kDa proteins</coref> phosphorylated in <coref ref="C2" min="platelets" type="IDENT" id="C35">thrombin-activated platelets</coref> are forms of <coref ref="C33" type="IDENT" id="C36">HSP27</coref>.</sentence>
+<sentence id="S10">These data suggest a role for <coref ref="C36" type="IDENT" id="C37">HSP27</coref> in the signal transduction events of <coref ref="C6" min="activation" type="IDENT" id="C38">platelet activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

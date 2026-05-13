@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9201242">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9201242</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effect of <coref id="C1">adenovirus 2</coref> on cellular gene activation in <coref id="C2"><coref min="monocytes" id="C3">blood-derived monocytes</coref> and <coref id="C4">macrophages</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have investigated the effect of <coref min="infection" id="C5">adenovirus 2 (Ad2) infection</coref> on <coref ref="C3" min="monocytes" type="IDENT" id="C6">human monocytes</coref> and <coref ref="C4" min="macrophages" type="IDENT" id="C7">monocyte-derived macrophages</coref> with regard to expression of <coref id="C8"><coref id="C9">TNF-alpha</coref> and <coref id="C10">IL-1 beta</coref></coref>.</sentence>
+<sentence id="S3">In <coref ref="C6" type="IDENT" id="C11">monocytes</coref>, <coref ref="C1" type="IDENT" id="C12">the virus</coref> was bound to the surface without being internalized.</sentence>
+<sentence id="S4">On the other hand, <coref ref="C12" type="IDENT" id="C13">Ad2</coref> was internalized by <coref ref="C7" type="IDENT" id="C14">macrophages</coref>.</sentence>
+<sentence id="S5">No virus replication and no transcription of the Ad2 early genes was observed in either of <coref ref="C2" type="IDENT" id="C15">the cells</coref>.</sentence>
+<sentence id="S6"><coref ref="C5" min="infection" type="IDENT" id="C16">Ad2 infection</coref> induced transient increase in the mRNA levels for <coref ref="C8" type="IDENT" id="C17"><coref ref="C9" type="IDENT" id="C18">TNF-alpha</coref> and <coref ref="C10" type="IDENT" id="C19">IL-1 beta</coref></coref> in both <coref ref="C11" type="IDENT" id="C20">monocytes</coref> and in <coref ref="C14" type="IDENT" id="C21">macrophages</coref>, although the kinetics of the transcription was slightly different.</sentence>
+<sentence id="S7">The production of <coref ref="C17" min="cytokines" type="PRON" id="C22">both cytokines</coref>, measured by ELISA tests, was enhanced in <coref ref="C20" type="IDENT" id="C23">monocytes</coref>.</sentence>
+<sentence id="S8">In <coref ref="C21" type="IDENT" id="C24">macrophages</coref>, a slight enhancement of TNF-alpha production was seen, whereas <coref ref="C19" type="IDENT" id="C25">IL-1 beta</coref> was not detected.</sentence>
+<sentence id="S9">The data indicate that cellular genes might be activated by <coref ref="C16" min="infection" type="IDENT" id="C26">Ad2 virus infection</coref> in <coref min="cells" id="C27">nonpermissive cells</coref> <coref ref="C27" type="RELAT" id="C28">where</coref> no viral gene products could be detected.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

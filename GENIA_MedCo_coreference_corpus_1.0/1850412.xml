@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1850412">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1850412</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1">Vitamin D receptor</coref> expression in <coref min="lymphocytes" id="C2">human lymphocytes</coref>.</sentence>
+<sentence id="S2">Signal requirements and characterization by western blots and DNA sequencing.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">The signals controlling the expression of <coref min="protein" id="C3">the receptor protein</coref> for 1 alpha,25-dihydroxyvitamin D3 in <coref ref="C2" min="lymphocytes" type="OTHER" id="C4">normal human lymphocytes</coref> and the relationship of <coref ref="C3" type="IDENT" id="C5">this protein</coref> to <coref min="receptor" id="C6">the classical <coref ref="C1" type="IDENT" id="C7">vitamin D receptor</coref></coref> were examined.</sentence>
+<sentence id="S4"><coref id="C8">Lymphocytes</coref> activated with <coref min="antibody" id="C9">the OKT3 antibody</coref> to the T-cell antigen receptor expressed fewer binding sites as compared to <coref ref="C8" type="IDENT" id="C10">lymphocytes</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> were activated by <coref id="C12">the polyclonal activator phytohemagglutinin (PHA)</coref>.</sentence>
+<sentence id="S5">However, combination of <coref ref="C9" type="OTHER" id="C13">OKT3</coref> and phorbol myristate acetate produced a concentration of binding sites similar to <coref min="cells" id="C14">the PHA-activated cells</coref>.</sentence>
+<sentence id="S6">The receptor from <coref ref="C13" type="IDENT" id="C15">OKT3</coref> and <coref ref="C15" type="IDENT" id="C16">OKT3</coref> + phorbol myristate acetate-activated <coref ref="C10" type="IDENT" id="C17">lymphocytes</coref> exhibited decreased binding to DNA-cellulose compared to <coref ref="C14" min="lymphocytes" type="IDENT" id="C18">PHA-activated lymphocytes</coref>.</sentence>
+<sentence id="S7">In <coref ref="C17" type="IDENT" id="C19">lymphocytes</coref> activated either by <coref ref="C12" type="IDENT" id="C20">PHA</coref> or <coref ref="C16" type="IDENT" id="C21">OKT3</coref> (but not in resting cells), a 50-kDa species cross-reacting with a monoclonal antibody against <coref min="receptor" id="C22">the intestinal <coref ref="C7" type="IDENT" id="C23">vitamin D receptor</coref></coref> was detected.</sentence>
+<sentence id="S8">Finally, <coref min="RNA" id="C24">RNA from activated lymphocytes</coref> was amplified by polymerase chain reaction using oligonucleotide primers flanking the 196 base pair long region encoding the DNA-binding domain of <coref ref="C22" min="receptor" type="OTHER" id="C25">the human intestinal receptor</coref>.</sentence>
+<sentence id="S9"><coref ref="C24" min="product" type="OTHER" id="C26">The amplified product</coref> showed an identical nucleotide sequence to the DNA-binding domain of <coref ref="C25" min="receptor" type="IDENT" id="C27">the human intestinal receptor</coref>.</sentence>
+<sentence id="S10">These findings suggest that expression of the 1,25-(OH)2D3 receptor in <coref ref="C19" type="IDENT" id="C28">lymphocytes</coref> is triggered by distinct and contingent signals, and that the protein and the mRNA encoding it are identical to <coref ref="C6" min="receptor" type="IDENT" id="C29">the classical <coref ref="C23" type="IDENT" id="C30">vitamin D receptor</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

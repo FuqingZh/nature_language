@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7880723">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7880723</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">A germline TaqI restriction fragment length polymorphism</coref> in the progesterone receptor gene in <coref id="C2">ovarian carcinoma</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Clinical outcome in <coref ref="C2" min="carcinoma" type="IDENT" id="C3">ovarian carcinoma</coref> is predicted by progesterone receptor status, indicating an endocrine aspect to <coref ref="C3" type="IDENT" id="C4">this disease</coref>.</sentence>
+<sentence id="S3">Peripheral leucocyte genomic DNAs were obtained from 41 patients with primary ovarian carcinoma and 83 controls from Ireland, as well as from <coref min="patients" id="C5">26 primary ovarian carcinoma patients</coref> and 101 controls in Germany.</sentence>
+<sentence id="S4">Southern analysis using <coref id="C6">a human progesterone receptor (hPR) cDNA probe</coref> identified <coref ref="C1" type="IDENT" id="C7">a germline TaqI restriction fragment length polymorphism (RFLP)</coref> defined by <coref id="C8">two alleles</coref>: <coref ref="C8" type="APPOS" id="C9"><coref id="C10">T1</coref>, represented by a 2.7 kb fragment; and <coref id="C11">T2</coref>, represented by a 1.9 kb fragment and characterised by <coref id="C12">an additional TaqI restriction site</coref> with respect to <coref ref="C10" type="IDENT" id="C13">T1</coref></coref>.</sentence>
+<sentence id="S5">An over-representation of <coref ref="C11" type="IDENT" id="C14">T2</coref> in ovarian cancer patients compared with <coref min="controls" id="C15">controls in the pooled Irish/German population</coref> (P &lt; 0.025) was observed.</sentence>
+<sentence id="S6">A difference (P &lt; 0.02) in the distribution of the RFLP genotypes between <coref ref="C15" type="IDENT" id="C16">Irish and German control populations</coref> was also observed.</sentence>
+<sentence id="S7">The allele distributions could not be shown to differ significantly from Hardy-Weinberg distribution in any subgroup.</sentence>
+<sentence id="S8">Using <coref ref="C6" min="probe" type="IDENT" id="C17">hPR cDNA region-specific probes</coref>, <coref ref="C12" min="site" type="IDENT" id="C18">the extra TaqI restriction site</coref> was mapped to intron G of the hPR gene.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

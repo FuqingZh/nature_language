@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7862168">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7862168</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref min="expression" id="C1">cell-type-specific interleukin-2 receptor alpha-chain gene expression</coref>: potential role of physical interactions between <coref id="C2">Elf-1</coref>, <coref id="C3">HMG-I(Y)</coref>, and <coref min="proteins" id="C4">NF-kappa B family proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The interleukin 2 receptor alpha-chain (IL-2R alpha) gene is rapidly and potently induced in T cells in response to mitogenic stimuli.</sentence>
+<sentence id="S3">Previously, <coref min="enhancer" id="C5">an inducible enhancer between nucleotides -299 and -228</coref> <coref ref="C5" min="enhancer" type="RELAT" id="C6">that</coref> contains NF-kappa B and CArG motifs was identified.</sentence>
+<sentence id="S4">We now report the characterization of <coref min="element" id="C7">a second essential positive regulatory element located between nucleotides -137 and -64</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> binds <coref ref="C2" type="IDENT" id="C9">Elf-1</coref> and <coref ref="C3" type="IDENT" id="C10">HMG-I(Y)</coref>.</sentence>
+<sentence id="S5"><coref ref="C7" min="element" type="IDENT" id="C11">This element</coref> had maximal activity in lymphoid cells, paralleling the cell type specificity of Elf-1 expression.</sentence>
+<sentence id="S6">Transcription from the IL-2R alpha promoter was inhibited when either the Elf-1 or the HMG-I(Y) binding site was mutated.</sentence>
+<sentence id="S7">Coexpression of both proteins activated transcription of the -137 to -64 element in COS-7 cells.</sentence>
+<sentence id="S8"><coref ref="C9" type="IDENT" id="C12">Elf-1</coref> physically associated with <coref ref="C10" type="IDENT" id="C13">HMG-I</coref> and with NF-kappa B p50 and c-Rel in vitro, suggesting that protein-protein interactions might functionally coordinate the actions of the upstream and downstream positive regulatory elements.</sentence>
+<sentence id="S9">This is the first report of a physical interaction between <coref ref="C9" min="member" type="IDENT" id="C14">an Ets family member</coref> and <coref ref="C4" min="proteins" type="IDENT" id="C15">NF-kappa B family proteins</coref>.</sentence>
+<sentence id="S10">These findings provide significant new insights into <coref min="interactions" id="C16">the protein-protein and protein-DNA interactions</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> regulate <coref ref="C1" min="expression" type="IDENT" id="C18">cell-type-specific and inducible IL-2R alpha gene expression</coref> and also have implications for other genes regulated by <coref ref="C12" type="IDENT" id="C19">Elf-1</coref> and <coref ref="C15" min="proteins" type="IDENT" id="C20">NF-kappa B family proteins</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

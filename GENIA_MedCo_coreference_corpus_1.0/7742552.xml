@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7742552">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7742552</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Neutrophils</coref> and <coref id="C2">monocytes</coref> express high levels of <coref id="C3">PU.1 (Spi-1)</coref> but not <coref id="C4">Spi-B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">PU.1 (the Spi-1 oncogene) and Spi-B</coref> are closely related members of the ets transcription factor family, sharing similar DNA binding specificities mediated by similar DNA binding domains.</sentence>
+<sentence id="S3"><coref ref="C5" type="IDENT" id="C6">PU.1 and Spi-B</coref> have been previously described as being predominantly expressed coordinately in <coref id="C7">macrophages</coref> and B cells, but <coref ref="C6" type="PRON" id="C8">their</coref> expression in early hematopoietic stages and during the course of myeloid differentiation to <coref ref="C2" type="IDENT" id="C9">monocytes</coref> and <coref ref="C7" type="IDENT" id="C10">macrophages</coref> or to <coref ref="C1" type="IDENT" id="C11">neutrophils</coref> has not been extensively investigated.</sentence>
+<sentence id="S4">Here, we report that PU.1 mRNA is upregulated during myeloid differentiation of human purified CD34+ cells and murine multipotential FDCP-mix A4 cells, suggesting that <coref ref="C3" type="IDENT" id="C12">PU.1</coref> is upregulated as an early event during differentiation of multipotential progenitor cells.</sentence>
+<sentence id="S5">PU.1 expression is maintained at stable levels during differentiation of myeloid cell lines U937 and HL-60 to monocytic and neutrophilic cells.</sentence>
+<sentence id="S6"><coref ref="C12" type="IDENT" id="C13">PU.1</coref> is expressed at highest levels in mature human monocytes and human peripheral blood neutrophils.</sentence>
+<sentence id="S7">In contrast to <coref ref="C13" type="IDENT" id="C14">PU.1</coref>, significant levels of Spi-B mRNA and protein are found only in some B-cell lines and spleen but are not found in <coref min="cell lines" id="C15">myeloid cell lines</coref>, <coref ref="C11" type="IDENT" id="C16">neutrophils</coref>, or <coref ref="C10" type="IDENT" id="C17">macrophages</coref>.</sentence>
+<sentence id="S8">In vitro translated Spi-B protein can bind to PU.1 binding sites in <coref min="promoters" id="C18">myeloid promoters</coref> and transactivate <coref ref="C18" min="promoters" type="IDENT" id="C19">these promoters</coref> in nonmyeloid cells.</sentence>
+<sentence id="S9">Therefore, although <coref ref="C14" type="IDENT" id="C20">PU.1</coref> and <coref ref="C4" type="IDENT" id="C21">Spi-B</coref> may bind to similar DNA control elements and have redundancy of transactivation function in vitro, the lack of significant levels of <coref ref="C21" type="IDENT" id="C22">Spi-B</coref> in <coref ref="C15" min="cells" type="IDENT" id="C23">myeloid cells</coref> makes it unlikely that <coref ref="C22" type="IDENT" id="C24">Spi-B</coref> plays a significant role in myeloid lineage development and gene expression.</sentence>
+<sentence id="S10">In contrast, <coref ref="C20" type="IDENT" id="C25">PU.1</coref> is expressed at high levels not only in <coref ref="C9" type="IDENT" id="C26">monocytes</coref> and <coref ref="C10" type="IDENT" id="C27">macrophages</coref> but also in <coref ref="C16" type="IDENT" id="C28">neutrophils</coref>, indicating that <coref ref="C25" type="IDENT" id="C29">PU.1</coref> can activate gene expression in both major myeloid lineages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

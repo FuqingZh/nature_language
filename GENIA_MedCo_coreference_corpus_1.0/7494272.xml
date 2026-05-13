@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7494272">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7494272</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Oncogenicity of human papillomavirus- or adenovirus-transformed cells correlates with resistance to <coref min="lysis" id="C1">lysis by natural killer cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The reasons for the dissimilar oncogenicities of human adenoviruses and human papillomaviruses (HPV) in humans are unknown but may relate to differences in the capacities of the E1A and E7 proteins to target cells for rejection by <coref min="response" id="C2">the host natural killer (NK) cell response</coref>.</sentence>
+<sentence id="S3">As one test of this hypothesis, we compared the abilities of E1A- and E7-expressing human fibroblastic or keratinocyte-derived human cells to be selectively killed by either unstimulated or <coref min="cells" id="C3">interferon (IFN)-activated NK cells</coref>.</sentence>
+<sentence id="S4"><coref min="cells" id="C4">Cells expressing <coref min="oncoprotein" id="C5">the E1A oncoprotein</coref></coref> were selectively killed by <coref min="cells" id="C6">unstimulated NK cells</coref>, while <coref ref="C6" min="cells" type="IDENT" id="C7">the same parental cells</coref> but expressing <coref min="oncoprotein" id="C8">the HPV type 16 (HPV-16) or HPV-18 E7 oncoprotein</coref> were resistant to <coref ref="C1" min="lysis" type="IDENT" id="C9">NK cell lysis</coref>.</sentence>
+<sentence id="S5">The ability of <coref ref="C3" min="cells" type="IDENT" id="C10">IFN-activated NK cells</coref> to selectively kill virally transformed cells depends on IFN's ability to induce resistance to <coref ref="C9" min="lysis" type="IDENT" id="C11">NK cell lysis</coref> in normal (i.e., non-viral oncogene-expressing) but not virally transformed cells.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C12">E1A</coref> blocked IFN's induction of cytolytic resistance, resulting in the selective lysis of adenovirus-transformed cells by <coref ref="C10" min="cells" type="IDENT" id="C13">IFN-activated NK cells</coref>.</sentence>
+<sentence id="S7">The extent of IFN-induced NK cell killing of <coref ref="C4" min="cells" type="IDENT" id="C14">E1A-expressing cells</coref> was proportional to the level of E1A expression and correlated with the ability of <coref ref="C12" type="IDENT" id="C15">E1A</coref> to block IFN-stimulated gene expression in target cells.</sentence>
+<sentence id="S8">In contrast, <coref ref="C8" type="IDENT" id="C16">E7</coref> blocked neither IFN-stimulated gene expression nor IFN's induction of cytolytic resistance, thereby precluding the selective lysis of HPV-transformed cells by <coref ref="C13" min="cells" type="IDENT" id="C17">IFN-activated NK cells</coref>.</sentence>
+<sentence id="S9">In conclusion, E1A expression marks cells for destruction by <coref ref="C2" min="response" type="IDENT" id="C18">the host NK cell response</coref>, whereas <coref ref="C16" min="oncoprotein" type="IDENT" id="C19">the E7 oncoprotein</coref> lacks this activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

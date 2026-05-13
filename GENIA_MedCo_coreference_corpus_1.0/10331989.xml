@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10331989">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10331989</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Different sequence requirements for expression in <coref min="cells" id="C1">erythroid and megakaryocytic cells</coref> within a regulatory element upstream of the GATA-1 gene.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The lineage-restricted transcription factor GATA-1</coref> is required for differentiation of <coref ref="C1" min="cells" type="IDENT" id="C3">erythroid and megakaryocytic cells</coref>.</sentence>
+<sentence id="S3">We have localized <coref min="element" id="C4">a 317 base pair cis-acting regulatory element</coref>, <coref ref="C4" type="APPOS" id="C5">HS I</coref>, associated with <coref min="site" id="C6">a hematopoietic-specific DNase I hypersensitive site</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> lies <coref id="C8">approx</coref>. 3.7 kilobases upstream of the murine hematopoietic-specific GATA-1 IE promoter.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C9">HS I</coref> directs high-level expression of reporter GATA-1/lacZ genes to primitive and definitive erythroid cells and megakaryocytes in transgenic mice.</sentence>
+<sentence id="S5">Comparative sequence analysis of <coref ref="C9" type="IDENT" id="C10">HS I</coref> between human and mouse shows <coref ref="C8" type="IDENT" id="C11">approx</coref>. 63% nucleotide identity with <coref min="core" id="C12">a more conserved core of 169 base pairs (86% identity)</coref>.</sentence>
+<sentence id="S6"><coref ref="C12" min="core" type="IDENT" id="C13">This core</coref> contains <coref min="site" id="C14">a GATA site separated by 10 base pairs from <coref min="motif" id="C15">an E-box motif</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C15" min="motif" type="IDENT" id="C16">The composite motif</coref> binds <coref min="complex" id="C17">a multi-protein hematopoietic-specific transcription factor complex</coref> <coref ref="C17" type="RELAT" id="C18">which</coref> includes <coref ref="C2" type="IDENT" id="C19">GATA-1</coref>, SCL/tal-1, E2A, Lmo2 and Ldb-1.</sentence>
+<sentence id="S8">Point mutations of <coref ref="C14" min="site" type="IDENT" id="C20">the GATA site</coref> abolishes HS I function, whereas mutation of <coref ref="C16" min="motif" type="IDENT" id="C21">the E-box motif</coref> still allows reporter gene expression in both lineages.</sentence>
+<sentence id="S9">Strict dependence of HS I activity on a GATA site implies that assembly of a protein complex containing <coref id="C22">a GATA-factor</coref>, presumably <coref ref="C19" type="IDENT" id="C23">GATA-1</coref> or GATA-2, is critical to activating or maintaining <coref ref="C22" type="PRON" id="C24">its</coref> function.</sentence>
+<sentence id="S10">Further dissection of the 317 base pair region demonstrates that, whereas all 317 base pairs are required for expression in megakaryocytes, only the 5' 62 base pairs are needed for erythroid-specific reporter expression.</sentence>
+<sentence id="S11">These findings demonstrate differential lineage requirements for expression within <coref ref="C10" min="element" type="IDENT" id="C25">the HS I element</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

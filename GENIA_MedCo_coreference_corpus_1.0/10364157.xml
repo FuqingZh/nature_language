@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10364157">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10364157</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Direct interaction of <coref id="C1">hematopoietic transcription factors PU.1 and GATA-1</coref>: functional antagonism in erythroid cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="transformation" id="C2">Malignant transformation</coref> usually inhibits terminal cell differentiation but the precise mechanisms involved are not understood.</sentence>
+<sentence id="S3"><coref id="C3">PU.1</coref> is <coref min="transcription factor" id="C4">a hematopoietic-specific Ets family transcription factor</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> is required for development of some lymphoid and myeloid lineages.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C6">PU.1</coref> can also act as an oncoprotein as activation of <coref ref="C6" type="PRON" id="C7">its</coref> expression in erythroid precursors by proviral insertion or transgenesis causes erythroleukemias in mice.</sentence>
+<sentence id="S5">Restoration of <coref min="differentiation" id="C8">terminal differentiation in the mouse erythroleukemia (MEL) cells</coref> requires a decline in the level of <coref ref="C6" type="IDENT" id="C9">PU.1</coref>, indicating that <coref ref="C9" type="IDENT" id="C10">PU.1</coref> can block <coref min="differentiation" id="C11">erythroid differentiation</coref>.</sentence>
+<sentence id="S6">Here we investigate <coref id="C12">the mechanism</coref> by <coref ref="C12" type="RELAT" id="C13">which</coref> <coref ref="C10" type="IDENT" id="C14">PU.1</coref> interferes with <coref ref="C11" min="differentiation" type="IDENT" id="C15">erythroid differentiation</coref>.</sentence>
+<sentence id="S7">We find that <coref ref="C14" type="IDENT" id="C16">PU.1</coref> interacts directly with <coref id="C17">GATA-1</coref>, <coref ref="C17" min="transcription factor" type="APPOS" id="C18">a zinc finger transcription factor required for <coref ref="C15" min="differentiation" type="IDENT" id="C19">erythroid differentiation</coref></coref>.</sentence>
+<sentence id="S8">Interaction between <coref ref="C1" type="IDENT" id="C20"><coref ref="C16" type="IDENT" id="C21">PU.1</coref> and <coref ref="C17" type="IDENT" id="C22">GATA-1</coref></coref> requires intact DNA-binding domains in <coref ref="C20" min="proteins" type="IDENT" id="C23">both proteins</coref>.</sentence>
+<sentence id="S9"><coref ref="C21" type="IDENT" id="C24">PU.1</coref> represses GATA-1-mediated transcriptional activation.</sentence>
+<sentence id="S10"><coref min="domains" id="C25">Both the DNA binding and transactivation domains of <coref ref="C24" type="IDENT" id="C26">PU.1</coref></coref> are required for repression and <coref ref="C25" min="domains" type="IDENT" id="C27">both domains</coref> are also needed to block <coref ref="C8" min="differentiation" type="IDENT" id="C28">terminal differentiation in MEL cells</coref>.</sentence>
+<sentence id="S11">We also show that ectopic expression of <coref ref="C26" type="IDENT" id="C29">PU.1</coref> in Xenopus embryos is sufficient to block erythropoiesis during normal development.</sentence>
+<sentence id="S12">Furthermore, introduction of exogenous GATA-1 in both MEL cells and Xenopus embryos and explants relieves the block to erythroid differentiation imposed by <coref ref="C29" type="IDENT" id="C30">PU.1</coref>.</sentence>
+<sentence id="S13">Our results indicate that the stoichiometry of directly interacting but opposing transcription factors may be a crucial determinant governing processes of normal differentiation and <coref ref="C2" min="transformation" type="IDENT" id="C31">malignant transformation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

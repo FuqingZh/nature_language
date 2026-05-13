@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10229815">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10229815</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">CTLA-4-Mediated inhibition of early events of T cell proliferation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">CTLA-4 engagement by mAbs inhibits, while CD28 enhances, IL-2 production and proliferation upon <coref min="activation" id="C1">T cell activation</coref>.</sentence>
+<sentence id="S3">Here, we have analyzed the mechanisms involved in CTLA-4-mediated inhibition of T cell activation of naive CD4+ T cells using Ab cross-linking.</sentence>
+<sentence id="S4"><coref min="ligation" id="C2">CTLA-4 ligation</coref> inhibited CD3/CD28-induced IL-2 mRNA accumulation by inhibiting IL-2 transcription, which appears to be mediated in part through decreasing NF-AT accumulation in the nuclei.</sentence>
+<sentence id="S5">However, <coref ref="C2" min="ligation" type="IDENT" id="C3">CTLA-4 ligation</coref> did not appear to affect the CD28-mediated stabilization of IL-2 mRNA.</sentence>
+<sentence id="S6">Further, CTLA-4 engagement inhibited progression through <coref id="C4">the cell cycle</coref> by inhibiting the production of cyclin D3, cyclin-dependent kinase (cdk)4, and cdk6 when the T cells were stimulated with anti-CD3/CD28 and with anti-CD3 alone.</sentence>
+<sentence id="S7">These results indicate that CTLA-4 signaling inhibits events early in <coref ref="C1" min="activation" type="IDENT" id="C5">T cell activation</coref> both at IL-2 transcription and at the level of IL-2-independent events of <coref ref="C4" type="IDENT" id="C6">the cell cycle</coref>, and does not simply oppose CD28-mediated costimulation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

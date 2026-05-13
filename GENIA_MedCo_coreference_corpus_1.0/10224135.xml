@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10224135">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10224135</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential inhibition of <coref id="C1"><coref id="C2">Smad6</coref> and <coref id="C3">Smad7</coref></coref> on bone morphogenetic protein- and activin-mediated growth arrest and <coref id="C4">apoptosis</coref> in B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5"><coref ref="C2" type="IDENT" id="C6">Smad6</coref> and <coref ref="C3" type="IDENT" id="C7">Smad7</coref></coref> prevent ligand-induced activation of signal-transducing Smad proteins in the transforming growth factor-beta family.</sentence>
+<sentence id="S3">Here we demonstrate that <coref ref="C5" type="IDENT" id="C8">both Smad6 and Smad7</coref> are human bone morphogenetic protein-2 (hBMP-2)-inducible antagonists of hBMP-2-induced growth arrest and <coref ref="C4" type="IDENT" id="C9">apoptosis</coref> in <coref id="C10">mouse B cell hybridoma HS-72 cells</coref>.</sentence>
+<sentence id="S4">Moreover, we confirmed that the ectopic expressions of <coref ref="C8" type="IDENT" id="C11"><coref ref="C6" type="IDENT" id="C12">Smad6</coref> and <coref ref="C7" type="IDENT" id="C13">Smad7</coref></coref> inhibited the hBMP-2-induced Smad1/Smad5 phosphorylation.</sentence>
+<sentence id="S5">We previously reported that <coref ref="C13" type="IDENT" id="C14">Smad7</coref> is an activin A-inducible antagonist of <coref id="C15">activin A-induced growth arrest and <coref ref="C9" type="IDENT" id="C16">apoptosis</coref></coref> in <coref ref="C10" min="cells" type="IDENT" id="C17">HS-72 cells</coref>.</sentence>
+<sentence id="S6">Interestingly, although mRNA expression of <coref ref="C12" type="IDENT" id="C18">Smad6</coref> was induced by activin A in <coref ref="C17" min="cells" type="IDENT" id="C19">HS-72 cells</coref>, <coref ref="C18" type="IDENT" id="C20">Smad6</coref> showed no antagonistic effect on <coref ref="C15" type="IDENT" id="C21">activin A-induced growth arrest and <coref ref="C16" type="IDENT" id="C22">apoptosis</coref></coref>.</sentence>
+<sentence id="S7">Moreover, we found that the ectopic expression of <coref ref="C14" type="IDENT" id="C23">Smad7</coref>, but not Smad6, inhibited the activin A-induced Smad2 phosphorylation in <coref ref="C19" min="cells" type="IDENT" id="C24">HS-72 cells</coref>.</sentence>
+<sentence id="S8">Thus, <coref ref="C11" type="IDENT" id="C25"><coref ref="C20" type="IDENT" id="C26">Smad6</coref> and <coref ref="C23" type="IDENT" id="C27">Smad7</coref></coref> exhibit differential inhibitory effects in bone morphogenetic protein-2- and activin A-mediated signaling in B lineage cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

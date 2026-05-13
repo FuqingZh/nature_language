@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8496329">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8496329</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression levels of the thyrotropin receptor gene in autoimmune thyroid disease: coregulation with parameters of thyroid function and inverse relation to <coref min="complex classes" id="C1">major histocompatibility complex classes I and II</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Using a human TSH receptor (TSH-R) cDNA probe, we investigated <coref min="levels" id="C2">TSH-R transcript levels in <coref min="fragments" id="C3">13 human thyroid fragments</coref></coref> by Northern blot analysis; 7 Graves' disease, 2 Hashimoto's disease, 3 endemic goiter, and 1 healthy thyroid gland were studied.</sentence>
+<sentence id="S3">TSH-R expression levels were variable, but displayed a close correlation to the expression of thyroid peroxidase (r = 0.703; P &lt; 0.05), thyroglobulin (r = 0.817; P &lt; 0.01), and the nuclear oncogene c-fos (r = 0.935; P &lt; 0.001), but not c-myc.</sentence>
+<sentence id="S4">Overall, <coref ref="C2" min="levels" type="IDENT" id="C4">TSH-R transcript levels</coref> were low or absent in <coref ref="C2" type="IDENT" id="C5">those thyroids</coref> in <coref ref="C5" type="RELAT" id="C6">which</coref> expression of <coref ref="C1" min="complex class" type="IDENT" id="C7">the major histocompatibility complex class I or II (MHC I or II)</coref> was high, thus establishing an inverse relation (MHC I, r = -0.791; P &lt; 0.01; MHC II, r = -0.784; P &lt; 0.01).</sentence>
+<sentence id="S5">In situ hybridization showed that apart from lymphocytes, <coref min="cells" id="C8">thyroid cells</coref> <coref ref="C8" type="PRON" id="C9">themselves</coref> were the source of MHC II transcripts.</sentence>
+<sentence id="S6">gamma-Interferon expression was only detectable in 1 Hashimoto's goiter.</sentence>
+<sentence id="S7">Our findings suggest that next to lymphocyte infiltration, active regulatory events in the thyrocyte are responsible for the inverse relation between functional parameters (TSH-R, thyroid peroxidase, thyroglobulin, and c-fos) and <coref ref="C1" min="markers" type="IDENT" id="C10">immunological markers (MHC I and II)</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

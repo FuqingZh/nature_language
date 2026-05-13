@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8291228">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8291228</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of <coref id="C1">the BZLF1 promoter</coref> of <coref id="C2">Epstein-Barr virus</coref> by second messengers in anti-immunoglobulin-treated B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Initiation of the Epstein-Barr virus (EBV) lytic cycle is dependent on the transcription of the BZLF1 gene.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C3">The BZLF1 gene promoter (Zp)</coref> was activated by crosslinking of cell surface immunoglobulin (Ig) with anti-Ig antibody in B cells, even in the absence of other viral genes.</sentence>
+<sentence id="S4">We identified <coref min="elements" id="C4">several anti-Ig response elements within <coref ref="C3" type="IDENT" id="C5">Zp</coref></coref>, <coref ref="C4" type="RELAT" id="C6">which</coref> were originally defined as <coref ref="C4" type="IDENT" id="C7">12-O-tetradecanoylphorbol-13-acetate (TPA) response elements (ZI repeats and ZII, an AP-1-like domain)</coref>.</sentence>
+<sentence id="S5">Since anti-Ig crosslinking leads to activation of <coref id="C8">protein kinase C (PKC)</coref> and an increase in intracellular calcium level, <coref ref="C5" type="IDENT" id="C9">Zp</coref> was tested for the response to these cellular factors.</sentence>
+<sentence id="S6">Treatment with calcium ionophore A23187 increased Zp activity.</sentence>
+<sentence id="S7">When the calcium ionophore was used in conjunction with <coref id="C10">TPA</coref>, <coref ref="C10" type="APPOS" id="C11">a PKC activator</coref>, the Zp induction was synergistically enhanced.</sentence>
+<sentence id="S8"><coref id="C12">1-(5-Isoquinolinyl sulfonyl)-2-methylpiperazine</coref>, <coref ref="C12" min="inhibitor" type="APPOS" id="C13">an inhibitor of <coref ref="C8" type="IDENT" id="C14">PKC</coref></coref>, inhibited the anti-Ig inducibility of <coref ref="C9" type="IDENT" id="C15">Zp</coref>.</sentence>
+<sentence id="S9">Calmodulin antagonists, compound R24571 and trifluoperazine, blocked the Zp activation with <coref id="C16">anti-Ig</coref>.</sentence>
+<sentence id="S10">These findings suggest that <coref ref="C15" type="IDENT" id="C17">Zp</coref> responds directly to changes in the activity of both <coref ref="C14" type="IDENT" id="C18">PKC</coref> and calcium/calmodulin-dependent protein kinase.</sentence>
+<sentence id="S11">Requirement of tyrosine kinase activation for <coref ref="C16" type="IDENT" id="C19">the anti-Ig-</coref>mediated Zp activation was also demonstrated through the use of the tyrosine kinase inhibitor herbimycin.</sentence>
+<sentence id="S12">These cellular gene regulatory molecules induced with <coref ref="C19" type="IDENT" id="C20">anti-Ig</coref> may cooperatively play an important part in achieving efficient EBV activation as seen with anti-Ig treatment in B cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

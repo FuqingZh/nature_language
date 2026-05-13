@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9875537">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9875537</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcription factor binding to the core promoter of <coref min="gene" id="C1">the human monoamine oxidase B gene</coref> in the cerebral cortex and in <coref min="cells" id="C2">blood cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Many studies show that <coref id="C3">monoamine oxidase B in <coref ref="C2" min="cells" type="IDENT" id="C4">blood cells</coref></coref> is a biological marker for personality characteristics such as sensation seeking.</sentence>
+<sentence id="S3">The mechanism underlying this association is so far not explored.</sentence>
+<sentence id="S4">In the present study we have performed electrophoretic mobility-shift assays to investigate the pattern of protein binding to a 150 bp fragment of the proximal 5'-flanking region of <coref ref="C1" min="gene" type="IDENT" id="C5">the human monoamine oxidase B gene</coref>.</sentence>
+<sentence id="S5">We compared the pattern using nuclear extracts from human brain and lymphocytes.</sentence>
+<sentence id="S6">Interestingly, a correlation was observed between monoamine oxidase B enzyme activity in <coref ref="C4" min="cells" type="IDENT" id="C6">blood cells (platelets)</coref> and the binding pattern of two uncharacterized transcription factors.</sentence>
+<sentence id="S7">These data are well in line with <coref min="notion" id="C7">the long-standing notion</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> interindividual differences in <coref ref="C3" min="oxidase" type="IDENT" id="C9">platelet monoamine oxidase</coref> may represent differences in expression of the enzyme rather than genotypic variation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

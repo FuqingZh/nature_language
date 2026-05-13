@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10367698">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10367698</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Binding characteristics of <coref min="receptor" id="C1">the glucocorticoid receptor</coref> in peripheral blood lymphocytes in <coref id="C2">multiple sclerosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although the exact etiology of <coref ref="C2" type="IDENT" id="C3">multiple sclerosis (MS)</coref> remains unresolved, immune reactions are believed to be the central pathogenic mechanisms.</sentence>
+<sentence id="S3">Endogenous and therapeutic steroid hormones affect the immune system, and inflammatory diseases are associated with activation of the hypothalamic-pituitary-adrenal axis, providing evidence of an immune-endocrine interplay.</sentence>
+<sentence id="S4">Function tests in <coref ref="C3" type="IDENT" id="C4">MS</coref> have revealed dysregulation of the hypothalamic-pituitary-adrenal system in a substantial proportion of patients.</sentence>
+<sentence id="S5">We characterized glucocorticoid receptor (GR) binding in peripheral blood lymphocytes from <coref min="patients" type="IDENT" id="C5">39 MS patients</coref> and <coref min="controls" id="C6">14 age- and sex-matched controls</coref> with respect to dissociation constant and binding capacity, using a whole-cell binding assay with [3H]dexamethasone as the ligand.</sentence>
+<sentence id="S6"><coref min="parameters" id="C7">GR binding parameters</coref> did not differ significantly between <coref ref="C5" type="IDENT" id="C8">patients</coref> (Kd 8.98 +/- 1.07 nM, Bmax 183 +/- 29.8 fmol/mg) and <coref ref="C6" type="IDENT" id="C9">controls</coref> (Kd 9.36 +/- 1.17 nM, Bmax 158 +/- 16 fmol/mg).</sentence>
+<sentence id="S7">No effect of age, sex, course, duration or severity of disease, or prior steroid treatments was detected.</sentence>
+<sentence id="S8"><coref ref="C7" min="parameters" type="IDENT" id="C10">GR binding parameters</coref> were analyzed in relation to the results of the combined dexamethasone-CRH test, which reflects corticosteroid receptor function at the hypothalamus, in 30 patients and 9 controls.</sentence>
+<sentence id="S9">While <coref ref="C9" type="IDENT" id="C11">controls</coref> showed a moderate correlation between binding affinity of <coref ref="C1" type="IDENT" id="C12">the GR</coref> in lymphocytes and regulatory function at the hypothalamic level, <coref ref="C8" type="IDENT" id="C13">the patients</coref> did not.</sentence>
+<sentence id="S10">These data suggest that the physiological relationship between binding and function of <coref ref="C12" min="receptor" type="IDENT" id="C14">the glucocorticoid receptor</coref> is disturbed in <coref ref="C4" type="IDENT" id="C15">MS</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

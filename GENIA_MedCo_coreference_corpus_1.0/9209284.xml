@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9209284">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9209284</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">AP-1 derived from mature monocytes and astrocytes preferentially interacts with <coref min="repeat" id="C1">the HTLV-I promoter central 21 bp repeat</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Characterization of the cellular transcription factors interacting with the human T cell lymphotropic virus type I (HTLV-I) long terminal repeat (LTR) is essential to dissecting the mechanisms involved in <coref min="transcription" id="C2">viral transcription</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> may be pertinent to the oncogenic and neuropathogenic processes associated with HTLV-I infection in both the immune and nervous systems.</sentence>
+<sentence id="S3">Electrophoretic mobility shift (EMS) analyses utilizing oligonucleotides homologous to <coref ref="C1" min="elements" type="IDENT" id="C4">each of the 21 bp repeat elements</coref> reacted with nuclear extracts derived from cell lines of lymphocytic, monocytic, neuronal, and glial cell origin have demonstrated differential binding of cellular factors to <coref ref="C4" min="repeats" type="IDENT" id="C5">the three 21 bp repeats (1-4)</coref>.</sentence>
+<sentence id="S4">ATF/CREB and Sp family members interacted with <coref ref="C5" min="repeats" type="IDENT" id="C6">the 21 bp repeats</coref> to form DNA-protein complexes common to all cell types examined.</sentence>
+<sentence id="S5">However, <coref min="complex" id="C7">a unique DNA-protein complex</coref> was detected when <coref ref="C6" min="repeat" type="IDENT" id="C8">the promoter central 21 bp repeat</coref> was reacted with nuclear extracts derived from either the U-373 MG glioblastoma cell line or the THP-1 mature monocytic cell line.</sentence>
+<sentence id="S6">Based on nucleotide sequence requirements and immunoreactivity, we demonstrate that <coref ref="C7" min="complex" type="IDENT" id="C9">this DNA-protein complex</coref> is comprised of <coref min="components" type="IDENT" id="C10">the AP-1 components</coref>, <coref ref="C10" type="APPOS" id="C11">Fos and Jun</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

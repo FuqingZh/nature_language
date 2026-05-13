@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8088776">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8088776</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Structure and expression of <coref min="gene" id="C1">the human GATA3 gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">GATA3</coref>, <coref ref="C2" min="member" type="APPOS" id="C3"><coref min="member" id="C4">a member of the GATA family</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> is abundantly expressed in the T-lymphocyte lineage</coref>, is thought to participate in T-cell receptor gene activation through binding to enhancers.</sentence>
+<sentence id="S3">To understand GATA3 gene regulation, we cloned <coref min="gene" id="C6"><coref min="gene" id="C7">the human gene</coref> and the 5' end of the mouse GATA3 gene</coref>.</sentence>
+<sentence id="S4">We show that <coref ref="C7" min="gene" type="IDENT" id="C8">the human GATA3 gene</coref> contains six exons distributed over 17 kb of DNA.</sentence>
+<sentence id="S5">The two human GATA3 zinc fingers are encoded by <coref min="exons" id="C9">two separate exons</coref> highly conserved with <coref ref="C9" type="PRON" id="C10">those</coref> of GATA1, but no other structural homologies between <coref ref="C6" min="genes" type="IDENT" id="C11">these two genes</coref> can be found.</sentence>
+<sentence id="S6">The human and mouse GATA3 transcription units start at a major initiation site.</sentence>
+<sentence id="S7">The promoter sequence analysis of <coref ref="C11" min="genes" type="IDENT" id="C12">these two genes</coref> revealed that <coref ref="C12" type="PRON" id="C13">they</coref> are embedded within a CpG island and share structural features often found in the promoters of housekeeping genes.</sentence>
+<sentence id="S8">Finally, we show that a DNA fragment containing the human GATA3 transcription unit, 3 kb upstream from the initiation site and 4 kb downstream from the polyadenylation site, displays T-cell specificity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

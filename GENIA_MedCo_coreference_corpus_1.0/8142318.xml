@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8142318">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8142318</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Androgen binding sites</coref> in <coref id="C2">peripheral human mononuclear leukocytes of <coref id="C3">healthy males and females</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="site" type="IDENT" id="C4">Androgen binding sites</coref> have been identified in circulating <coref ref="C2" min="leukocytes" type="IDENT" id="C5">human mononuclear leukocytes of <coref ref="C3" type="IDENT" id="C6">healthy donors of both sexes</coref></coref>.</sentence>
+<sentence id="S3">Cells were separated from blood samples on a Ficoll gradient and incubated with different concentrations of <coref id="C7">[3H]testosterone</coref> in the presence or absence of a 400-fold excess of unlabelled testosterone.</sentence>
+<sentence id="S4">Binding data were derived from Scatchard analysis.</sentence>
+<sentence id="S5"><coref ref="C4" min="sites" type="IDENT" id="C8">The binding sites</coref> fulfil the required criteria for specific steroid binding sites however differ somewhat from the classic androgen receptors from genital skin fibroblast: in fertile adult males (n = 20) <coref ref="C8" min="sites" type="IDENT" id="C9">the binding sites</coref> showed (1) a high affinity for testosterone (1.32 +/- 0.49 nM; mean +/- SD), (2) a saturable capacity (184 +/- 52 binding sites per cell; mean +/- SD), and (3) a characteristic competitive binding profile for other steroid hormones (relative binding affinities: testosterone = dihydrotestosterone &gt; 17 beta-estradiol &gt; progesterone, whereas aldosterone, 17-hydroxy-progesterone and cortisol did not compete appreciably).</sentence>
+<sentence id="S6">Furthermore the number of binding sites determined using [3H]dihydrotestosterone, [3H]RU-1881, or <coref ref="C7" type="IDENT" id="C10">[3H]testosterone</coref> were comparable.</sentence>
+<sentence id="S7">This raises <coref id="C11">the possibility</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> <coref id="C13"><coref id="C14">androgen receptors</coref> in peripheral mononuclear leukocytes</coref> differ from <coref ref="C14" type="PRON" id="C15">those</coref> in genital skin fibroblasts.</sentence>
+<sentence id="S8">There was no apparent correlation between serum testosterone concentrations and <coref ref="C9" min="sites" type="IDENT" id="C16">androgen binding sites</coref>.</sentence>
+<sentence id="S9">In fertile women remarkable changes in <coref ref="C16" min="sites" type="IDENT" id="C17">androgen binding sites</coref> were seen in the course of the menstrual cycle, with a significant increase in the immediate preovulatory period.</sentence>
+<sentence id="S10">The presence of <coref ref="C13" min="receptors" type="IDENT" id="C18">androgen receptors in peripheral mononuclear leukocytes</coref> provides for the first time the experimental basis for an hypothesis of direct, receptor-mediated effects of androgens on mature immunocompetent cells.</sentence>
+<sentence id="S11">The immunological implications of these results are discussed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

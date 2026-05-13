@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10477599">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10477599</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An activation-responsive element in single C motif-1/lymphotactin promoter is a site of constitutive and inducible DNA-protein interactions involving nuclear factor of activated T cell.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Single C motif-1 (SCM-1)/lymphotactin is <coref min="chemokine" id="C22">a C-type chemokine</coref> <coref ref="C22" type="RELAT" id="C23">whose</coref> expression is activation dependent, cyclosporin A sensitive and restricted to CD8+ T cells, double-negative thymocytes, gammadelta-type T cells, and NK cells.</sentence>
+<sentence id="S3">In humans, there are <coref min="genes" id="C24">two highly homologous genes encoding SCM-1alpha and SCM-1beta</coref>.</sentence>
+<sentence id="S4">Here we examined the regulatory mechanism of <coref ref="C24" min="genes" id="C1">the SCM-1 genes</coref>.</sentence>
+<sentence id="S5">The luciferase reporter gene under the control of the 5' flanking region of 0.7 kb was strongly induced upon activation with anti-CD3 or PHA plus PMA only in <coref min="cell lines" id="C8">SCM-1-producer T cell lines</coref> through a cyclosporin A-sensitive mechanism.</sentence>
+<sentence id="S6">An element termed E1 located at -108 to -95 nt relative to the major transcription start site was found to be critical for the promoter activity.</sentence>
+<sentence id="S7">In electrophoretic mobility shift assays using the E1 oligonucleotide as probe, nuclear extracts from unstimulated T and B cell lines formed <coref min="complex" id="C25">a constitutive complex termed complex I</coref>, while nuclear extracts from stimulated SCM-1-producer T cell lines formed <coref min="complex" id="C27">a higher mobility complex termed complex II</coref> with a concomitant decrease in <coref ref="C25" type="IDENT" id="C26">complex I</coref>.</sentence>
+<sentence id="S8">The shift from <coref ref="C26" type="IDENT" id="C28">complex I</coref> to <coref ref="C27" type="IDENT" id="C29">complex II</coref> seen only in <coref ref="C8" min="lines" type="IDENT" id="C19">SCM-1-producer T cell lines</coref> upon activation was completely suppressed by cyclosporin A.</sentence>
+<sentence id="S9"><coref ref="C28 C29" type="WHOLE-PART" id="C30">Both complexes</coref> were critically dependent on the NF-AT core sequence TTTCC in the E1 element and were partially supershifted by anti-NF-ATp.</sentence>
+<sentence id="S10">One-hybrid assays in yeast isolated <coref id="C12">NF-ATp</coref> as an E1 binding protein, and transfection of <coref ref="C12" type="IDENT" id="C13">NF-ATp</coref> into T and B cell lines strongly enhanced the activation-dependent SCM-1 promoter activity.</sentence>
+<sentence id="S11">Collectively, a unique mechanism involving <coref ref="C13" type="IDENT" id="C20">NF-ATp</coref> appears to regulate the cell type-specific and activation-dependent expression of <coref ref="C1" min="genes" type="IDENT" id="C21">the SCM-1 genes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

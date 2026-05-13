@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9350434">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9350434</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of different transduction pathways in NF-kappa B activation by several inducers.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Double-stimulation was used to demonstrate that, in a T lymphocytic cell line (CEM), <coref id="C1">phorbol myristate acetate (PMA)</coref> rapidly induced NF-kappa B through <coref min="pathway" id="C2">a signaling pathway</coref> <coref ref="C2" type="RELAT" id="C3">which</coref> did not involve reactive oxygen species (ROS) and was different from <coref min="activation" id="C4">the activation triggered by <coref id="C5">either H2O2 or tumor necrosis factor-alpha (TNF-alpha)</coref></coref>.</sentence>
+<sentence id="S3">Since <coref ref="C5" min="compounds" type="IDENT" id="C6">these latter compounds</coref> were known to activate NF-kappa B translocation in a redox-sensitive way, we have demonstrated that NF-kappa B activation by <coref ref="C1" type="IDENT" id="C7">PMA</coref> was resistant to antioxidant N-acetyl-L-cysteine (NAC) and sensitive to kinase inhibitors staurosporine and H7 while <coref ref="C4" min="activation" type="IDENT" id="C8">activation by <coref ref="C6" type="IDENT" id="C9">H2O2 or TNF-alpha</coref></coref> were not.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

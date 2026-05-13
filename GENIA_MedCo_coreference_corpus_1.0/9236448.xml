@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9236448">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9236448</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1">Glucocorticoid receptor</coref> regulates expression of L-selectin and CD11/CD18 on <coref min="neutrophils" id="C2">human neutrophils</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: Recent studies have raised <coref id="C3">the hypothesis</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref id="C5">glucocorticoids</coref> could diminish the ability of endothelial cells to direct leukocyte traffic into inflamed tissues by inhibiting expression of the adhesion molecules endothelial-leukocyte adhesion molecule-1 and intercellular adhesion molecule-1.</sentence>
+<sentence id="S3">The aim of the present study was to investigate whether <coref ref="C5" type="IDENT" id="C6">glucocorticoids</coref> also regulate the expression of L-selectin and CD11/CD18 integrins on human neutrophil granulocytes.</sentence>
+<sentence id="S4">METHODS AND RESULTS: Incubation of human whole blood with platelet-activating factor (PAF, 1 mumol/L) evoked downregulation of L-selectin and upregulation of CD11/CD18 adhesion receptors on <coref ref="C2" type="IDENT" id="C7">neutrophils</coref> as measured by flow cytometry.</sentence>
+<sentence id="S5">While <coref id="C8">dexamethasone (0.1 nmol/L to 100 mumol/L)</coref> did not affect expression of adhesion molecules on resting neutrophils, <coref ref="C8" type="PRON" id="C9">it</coref> attenuated the PAF-induced changes in L-selectin and CD18 expression in a time- and concentration-dependent fashion with IC50 values of 31 and 13 nmol/L, respectively.</sentence>
+<sentence id="S6">These effects of <coref ref="C8" type="IDENT" id="C10">dexamethasone</coref> were completely aborted by <coref id="C11">RU-486 (10 mumol/L)</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> blocks transcriptional activation of <coref ref="C1" min="receptor" type="IDENT" id="C13">the glucocorticoid receptor</coref>, and by the protein synthesis inhibitor cycloheximide (35.5 mumol/L).</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C14">Dexamethasone</coref>, up to a concentration of 1 mumol/L, neither affected significantly the release of granule enzymes nor interfered with PAF binding to <coref ref="C14" type="PRON" id="C15">its</coref> membrane receptors.</sentence>
+<sentence id="S8">CONCLUSIONS: Our results show that glucocorticoids at clinically relevant concentrations exert specific actions on expression of adhesion molecules on <coref min="neutrophils" id="C16">activated neutrophils</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> are mediated through ligation of <coref ref="C13" min="receptors" type="IDENT" id="C18">glucocorticoid receptors</coref> and induction of protein synthesis, and suggest <coref min="mechanism" id="C19">a novel mechanism</coref> by <coref ref="C19" type="RELAT" id="C20">which</coref> anti-inflammatory corticosteroids may inhibit leukocyte accumulation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10437913">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10437913</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Retinoblastoma protein expression leads to reduced Oct-1 DNA binding activity and enhances <coref min="expression" id="C14">interleukin-8 expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Tumor cell lines with a defective retinoblastoma gene are unable to transcribe <coref min="genes" id="C1">the HLA class II genes</coref> in response to IFN-gamma treatment, and reconstitution of functional Rb rescues IFN-gamma-induced class II gene expression.</sentence>
+<sentence id="S3">However, the molecular mechanism of Rb rescue of <coref ref="C1" min="genes" type="IDENT" id="C2">the class II genes</coref> is unknown.</sentence>
+<sentence id="S4">We have examined the effect of <coref min="expression" id="C7">Rb expression</coref> on the activation of the promoter for <coref id="C3">HLA-DRA</coref>, <coref ref="C3" min="gene" type="APPOS" id="C4">the prototype class II gene</coref>.</sentence>
+<sentence id="S5"><coref id="C5">Oct-1</coref>, <coref ref="C5" min="factor" type="APPOS" id="C6">a POU domain transcription factor</coref>, was identified as a repressor of HLA-DRA promoter activity in the <coref id="C12">Rb-</coref>defective cells.</sentence>
+<sentence id="S6"><coref ref="C7" min="expression" type="IDENT" id="C8">Rb expression</coref> led to phosphorylation of <coref ref="C5" type="IDENT" id="C9">Oct-1</coref>, thus relieving <coref ref="C8" type="PRON" id="C10">its</coref> repressive effect.</sentence>
+<sentence id="S7"><coref ref="C9" type="IDENT" id="C11">Oct-1</coref> has also been shown to repress interleukin 8 promoter activity.</sentence>
+<sentence id="S8">Consistent with reduced levels of Oct-1 DNA binding activity in the <coref ref="C12" type="IDENT" id="C13">Rb-</coref>transformed cell lines, <coref ref="C14" min="expression" type="IDENT" id="C15">interleukin 8 expression</coref> is higher in these cell lines.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

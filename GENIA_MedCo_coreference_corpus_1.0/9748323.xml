@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9748323">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9748323</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of distinct transcription factors in <coref id="C1">neutrophils</coref> by <coref min="lps" id="C2">bacterial LPS</coref>, <coref id="C3">interferon-gamma</coref>, and <coref id="C4">GM-CSF</coref> and the necessity to overcome the action of <coref min="proteases" id="C5">endogenous proteases</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="neutrophils" type="IDENT" id="C6">Human neutrophils</coref> can be induced to actively transcribe <coref min="number" id="C7">a number of early-response genes</coref>, in particular <coref ref="C7" type="PRON" id="C8">those</coref> encoding cytokines, chemokines, and <coref min="receptor" id="C9">the high-affinity surface receptor for IgG</coref>, <coref ref="C9" type="APPOS" id="C10">FcgammaRI</coref>.</sentence>
+<sentence id="S3">Although little is known to date about the regulation of <coref min="transcription" id="C11">gene transcription in <coref ref="C6" type="IDENT" id="C12">neutrophils</coref></coref>, several indications point to a role for <coref min="transcription factors" id="C13">distinct transcription factors</coref>, such as <coref ref="C13" min="members" type="IDENT" id="C14">members of the NF-kappaB and STAT families</coref>.</sentence>
+<sentence id="S4">In this study, we investigated whether <coref ref="C14" min="transcription factors" type="IDENT" id="C15">these transcription factors</coref> become activated under <coref min="conditions" id="C16">stimulatory conditions</coref> <coref ref="C16" type="RELAT" id="C17">which</coref> are known to induce <coref ref="C11" min="transcription" type="IDENT" id="C18">gene transcription in <coref ref="C12" type="IDENT" id="C19">neutrophils</coref></coref>.</sentence>
+<sentence id="S5">Unexpectedly, we found that conventional procedures employed to prepare cellular extracts cause the release of <coref min="activities" id="C20">proteolytic activities</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> are normally stored in intracellular granules, resulting in the degradation of various NF-kappaB/Rel and STAT proteins.</sentence>
+<sentence id="S6">To circumvent this problem, we developed <coref min="procedure" id="C22">an alternative procedure</coref> <coref ref="C22" type="RELAT" id="C23">which</coref> allowed us to show that in <coref ref="C19" type="IDENT" id="C24">neutrophils</coref>, <coref ref="C2" type="IDENT" id="C25">LPS</coref> and TNFalpha induce <coref min="activity" id="C26">a NF-kappaB DNA-binding activity</coref> <coref ref="C26" type="RELAT" id="C27">which</coref> essentially consists of p50/RelA dimers, and that <coref ref="C3" type="IDENT" id="C28">IFNgamma</coref> promotes the binding of STAT1 homodimers to the IFNgamma response region of the FcgammaRI promoter.</sentence>
+<sentence id="S7">Moreover, we report that neutrophil stimulation with <coref ref="C4" type="IDENT" id="C29">GM-CSF</coref> results in the formation of a STAT5-containing DNA-binding activity.</sentence>
+<sentence id="S8">Collectively, the current findings open new perspectives about <coref id="C30">mechanisms</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> are likely to regulate <coref ref="C18" min="transcription" type="IDENT" id="C32">gene transcription in <coref ref="C24" type="IDENT" id="C33">neutrophils</coref></coref>.</sentence>
+<sentence id="S9">In addition, the procedure described herein could prove useful in <coref min="types" id="C34">other cell types</coref> <coref ref="C34" type="RELAT" id="C35">that</coref> express high levels of <coref ref="C5" min="proteases" type="IDENT" id="C36">endogenous proteases</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

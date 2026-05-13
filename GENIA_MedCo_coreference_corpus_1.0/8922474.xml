@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8922474">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8922474</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning and expression of <coref id="C1"><coref min="dutpase" id="C6">the Epstein-Barr virus-</coref>encoded dUTPase</coref>: patients with acute, reactivated or chronic virus infection develop antibodies against <coref id="C13">the enzyme</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The gene encoding <coref ref="C1" type="IDENT" id="C2"><coref ref="C6" min="dutpase" type="IDENT" id="C7">the Epstein-Barr virus (EBV)-</coref>specific dUTPase</coref> was amplified from virus DNA by PCR.</sentence>
+<sentence id="S3"><coref ref="C13" min="enzyme" type="OTHER" id="C14">The active enzyme</coref> was expressed in Escherichia coli and in insect cells as a non-fusion protein.</sentence>
+<sentence id="S4">The protein from E. coli specifically converted <coref id="C3">dUTP</coref> to dUMP and did not react with other dNTPs or NTPs.</sentence>
+<sentence id="S5">Preliminary experiments yielded a Km value of about 0.8 microM for <coref ref="C3" type="IDENT" id="C5">dUTP</coref>.</sentence>
+<sentence id="S6">MAbs against <coref ref="C7" type="IDENT" id="C8">the dUTPase</coref> reacted with <coref min="protein" id="C9">a protein of approximately 31 kDa in 12-O-tetradecanoyl-phorbol-13-acetate (TPA)-stimulated B cells harbouring either type 1 or type 2 EBV</coref>.</sentence>
+<sentence id="S7"><coref ref="C9" type="IDENT" id="C10">The protein</coref> was found in untreated cells at low levels, whereas induction of the lytic replication cycle by TPA treatment or by providing the immediate early transactivator BZLF1 in trans resulted in increased expression.</sentence>
+<sentence id="S8">We demonstrated that the virus dUTPase isolated from <coref ref="C2" type="IDENT" id="C18">EBV-</coref>infected cells is a phosphoprotein.</sentence>
+<sentence id="S9">The protein expressed in insect cells was used to test for the presence of specific antibodies in <coref min="sera" id="C11">sera from normal, healthy carriers</coref> and from patients with various diseases.</sentence>
+<sentence id="S10">While <coref ref="C11" min="sera" type="IDENT" id="C12">the sera of <coref ref="C18" type="IDENT" id="C19">EBV-</coref>negative individuals (0/3) or healthy carriers (0/33)</coref> did not contain detectable levels of antibodies, patients with mononucleosis (5/18), chronic EBV infection (2/7), EBV reactivation (7/20) and human immunodeficiency virus infection (5/24) showed elevated antibody titres against <coref ref="C13" type="IDENT" id="C16">the enzyme</coref>.</sentence>
+<sentence id="S11">This indicated that <coref ref="C8" type="IDENT" id="C17">the dUTPase</coref> is expressed during EBV replication and reactivation.</sentence>
+<sentence id="S12"><coref ref="C16" type="IDENT" id="C15">The enzyme</coref> might therefore be a potential target for drug therapy under conditions of active DNA replication.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

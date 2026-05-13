@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8565317">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8565317</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Glucocorticoids</coref> induced <coref min="down-regulation" id="C2">down-regulation of <coref min="expression" id="C3">glucocorticoid receptor mRNA expression in <coref id="C4">asthma</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although <coref ref="C6" type="PRON" id="C5">their</coref> precise mechanism of action remains to be elucidated, <coref ref="C1" type="IDENT" id="C6">glucocorticoids</coref> represent <coref ref="C6" min="therapy" type="IDENT" id="C7">the most effective therapy in the treatment of <coref ref="C4" type="IDENT" id="C8">asthma</coref></coref>.</sentence>
+<sentence id="S3">Interactions between <coref ref="C3" min="receptor" type="IDENT" id="C9">the glucocorticoid receptor</coref> and the AP-1 complex have been shown to regulate the transcription of some genes, including <coref ref="C9" min="receptor" type="IDENT" id="C10">glucocorticoid receptor</coref> <coref ref="C10" type="PRON" id="C11">itself</coref>.</sentence>
+<sentence id="S4">The aim of the present study was to compare <coref ref="C3" min="expresion" type="IDENT" id="C12">the expression of mRNA for glucocorticoid receptor in human blood monocytes obtained from <coref min="patients" id="C13">seven unstable untreated asthmatic patients</coref> <coref ref="C13" type="RELAT" id="C14">who</coref> were subsequently treated with high doses of parenteral corticosteroid (methyl prednisolone 120 mg/day) for 10 days</coref>.</sentence>
+<sentence id="S5"><coref ref="C3" min="expression" type="IDENT" id="C15">mRNA expression</coref> was identified after RNA extraction using RNAzol and analysed after reverse transcriptase, by polymerase chain reaction using a semiquantitative competitive hybridization assay.</sentence>
+<sentence id="S6"><coref ref="C13" min="patients" type="IDENT" id="C16">All asthmatic patients</coref> showed an improvement in <coref ref="C16" type="PRON" id="C17">their</coref> FEV1 values after <coref min="treatment" id="C18">corticosteroid treatment</coref> (per cent of predicted value 68.28 +/- 4.93 versus 95.57 +/- 6.41, P &lt; 0.02), and a significant decrease for <coref ref="C3" min="expression" type="IDENT" id="C19">glucocorticoid receptor mRNA expression</coref> (P &lt; 0.02) was observed in <coref ref="C16" type="PRON" id="C20">their</coref> monocytes.</sentence>
+<sentence id="S7"><coref type="PRON" id="C21">This</coref> is <coref ref="C21" min="report" type="IDENT" id="C22">the first report of <coref ref="C2" min="down-regulation" type="IDENT" id="C23">an ex vivo down-regulation for <coref ref="C19" min="expression" type="IDENT" id="C24">the glucocorticoid receptor mRNA expression</coref>, following <coref ref="C18" min="treatment" type="IDENT" id="C25">corticosteroid treatment</coref></coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10329845">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10329845</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional control of <coref min="gene" id="C1">the IL-5 gene</coref> by <coref min="cells" id="C2">human helper T cells</coref>: <coref min="synthesis" id="C3">IL-5 synthesis</coref> is regulated independently from IL-2 or IL-4 synthesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: IL-5 is fundamentally involved in <coref min="inflammation" id="C4">eosinophilic inflammation</coref>.</sentence>
+<sentence id="S3">Control of IL-5 production may be effective for the management of allergic diseases.</sentence>
+<sentence id="S4">OBJECTIVE: We aimed to find <coref min="mechanisms" id="C5">the transcriptional mechanisms</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> regulate <coref ref="C1" min="gene" type="IDENT" id="C7">the IL-5 gene</coref> to selectively control <coref ref="C3" min="synthesis" type="IDENT" id="C8">IL-5 synthesis</coref>.</sentence>
+<sentence id="S5">METHODS: Allergen-specific T-cell clones and T-cell hybridomas were established from the peripheral blood lymphocytes of patients with asthma, and the transcriptional regulation of <coref ref="C7" min="gene" type="IDENT" id="C9">the IL-5 gene</coref> was investigated with transient transfection and electrophoretic mobility shift analysis.</sentence>
+<sentence id="S6">RESULTS: <coref min="construct" id="C10">A human IL-5 promoter/enhancer-luciferase gene construct</coref>, <coref ref="C10" type="APPOS" id="C11">pIL-5(-511)Luc</coref>, was transcribed on activation of <coref min="clones" id="C12">IL-5-producing T-cell clones</coref>, but not IL-5-nonproducing clones.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C13">pIL-5(-511)Luc</coref> was transcribed by T-cell hybridomas derived from fusion between <coref ref="C12" min="clones" type="IDENT" id="C14">IL-5-producing T-cell clones</coref> and an IL-5 gene-nonexpressing T-cell line, but not by hybridomas derived from IL-5-nonproducing T-cell clones.</sentence>
+<sentence id="S8"><coref ref="C8" min="synthesis" type="IDENT" id="C15">IL-5 synthesis</coref> was not only induced by <coref min="stimulation" id="C16">T-cell receptor stimulation</coref> but also by IL-2 receptor stimulation.</sentence>
+<sentence id="S9">Binding of NF-AT, NF-kappaB, and AP-1 was induced by <coref ref="C16" min="stimulation" type="IDENT" id="C17">T-cell receptor (TcR) stimulation</coref>, although there was no significant upregulation of binding by IL-2 stimulation.</sentence>
+<sentence id="S10">CONCLUSION: IL-5 synthesis by <coref ref="C2" min="cells" type="IDENT" id="C18">human helper T cells</coref> is regulated at the transcriptional level.</sentence>
+<sentence id="S11">A unique transcriptional mechanism distinct from those regulating the IL-2 or IL-4 genes seems to control <coref ref="C9" min="gene" type="IDENT" id="C19">the IL-5 gene</coref>.</sentence>
+<sentence id="S12">Selective regulation of IL-5 gene transcription may be useful for treating <coref ref="C4" min="inflammation" type="IDENT" id="C20">eosinophlic inflammation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

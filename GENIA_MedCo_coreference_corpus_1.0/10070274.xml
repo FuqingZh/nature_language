@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10070274">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10070274</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nuclear factor-kappa B activity in T cells from patients with rheumatic diseases: a preliminary report.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: The NF-kappa B/Rel family of transcription factors regulates the expression of many genes involved in the immune or inflammatory response at the transcriptional level.</sentence>
+<sentence id="S3">The aim of this study was to determine whether distinctive patterns of <coref min="activation" id="C1">NF-kappa B activation</coref> are seen in different forms of joint disease.</sentence>
+<sentence id="S4">METHODS: The DNA binding activity of these nucleoproteins was examined in purified synovial and peripheral T cells from patients with various chronic rheumatic diseases (12: four with rheumatoid arthritis; five with spondyloarthropathies; and three with osteoarthritis).</sentence>
+<sentence id="S5">RESULTS: Electrophoretic mobility shift assays disclosed two specific complexes bound to a NF-kappa B specific 32P-labelled oligonucleotide in nucleoproteins extracted from purified T cells isolated from synovial fluid and peripheral blood of patients with rheumatoid arthritis.</sentence>
+<sentence id="S6">The complexes consisted of <coref min="homodimers" id="C2">p50/p50 homodimers</coref> and p50/p65 heterodimers.</sentence>
+<sentence id="S7">Increased NF-kappa B binding to DNA in <coref min="cells" id="C3">synovial T cells</coref> was observed relative to peripheral T cells.</sentence>
+<sentence id="S8">In <coref min="arthritis" id="C4">non-rheumatoid arthritis</coref>, binding of <coref id="C5">NF-kappa B</coref> in <coref ref="C3" min="cells" type="IDENT" id="C6">synovial T cells</coref> was exclusively mediated by <coref ref="C2" min="homodimers" type="IDENT" id="C7">p50/p50 homodimers</coref>.</sentence>
+<sentence id="S9">CONCLUSION: Overall, the results suggest that <coref ref="C5" type="IDENT" id="C8">NF-kappa B</coref> may play a central part in the activation of infiltrating T cells in chronic rheumatoid arthritis.</sentence>
+<sentence id="S10"><coref ref="C1" min="activation" type="IDENT" id="C9">The activation of <coref ref="C8" min="nuclear factor" type="IDENT" id="C10">this nuclear factor</coref></coref> is qualitatively different in rheumatoid synovial T cells to <coref ref="C9" type="PRON" id="C11">that</coref> in other forms of <coref ref="C4" min="arthritis" type="IDENT" id="C12">non-rheumatoid arthritis</coref> (for example, osteoarthritis, spondyloarthropathies).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10499538">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10499538</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Vitamin D analogs, 20-Epi-22-oxa-24a,26a,27a,-trihomo-1alpha,25(OH)2-vitamin D3, 1,24(OH)2-22-ene-24-cyclopropyl-vitamin D3 and 1alpha,25(OH)2-lumisterol3 prime NB4 leukemia cells for monocytic differentiation via nongenomic signaling pathways, involving calcium and calpain.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="analogs" id="C25">Side-chain modified vitamin D analogs including <coref id="C3">20-Epi-22-oxa-24a,26a,27a-trihomo-1alpha,2 5-dihydroxyvitamin D3 (KH1060)</coref>, and <coref id="C4">1,24-dihydroxy-22-ene-24-cyclopropyl-vitamin D3 (MC903)</coref></coref> were originally designed to aid in the treatment of hyperproliferative disorders including psoriasis and cancer.</sentence>
+<sentence id="S3">Here we demonstrate that <coref ref="C25" type="IDENT" id="C24">these analogs</coref>, as well as <coref min="conformer" id="C26">the 6-cis-locked conformer</coref>, 1alpha,25-dihydroxy-lumisterol3 (JN) prime NB4 cells for monocytic differentiation.</sentence>
+<sentence id="S4">Previously, the action of <coref ref="C4" type="IDENT" id="C5">MC903</coref> and <coref ref="C3" type="IDENT" id="C6">KH1060</coref> was presumed to be mediated by <coref min="vdrnuc" id="C7">the nuclear vitamin D receptor (VDRnuc)</coref>.</sentence>
+<sentence id="S5">Differentiation in response to <coref ref="C25" min="analogs" type="IDENT" id="C28">all analogs</coref> was shown to be inhibited by 1beta,25-dihydroxyvitamin D3 (HL), the antagonist to the nongenomic activities of <coref id="C20">1,25D3</coref>.</sentence>
+<sentence id="S6">These data suggest that although <coref ref="C5" type="IDENT" id="C8">MC903</coref> and <coref ref="C6" type="IDENT" id="C9">KH1060</coref> may bind <coref ref="C7" type="IDENT" id="C10">the VDRnuc</coref>, that the differentiative activities of <coref ref="C28" type="IDENT" id="C29">these agents</coref> requires nongenomic signaling pathways.</sentence>
+<sentence id="S7">Here we show that 1alpha,25(OH)2-d5-previtamin D3 (HF), JN, <coref ref="C9" type="IDENT" id="C11">KH1060</coref>, and <coref ref="C8" type="IDENT" id="C12">MC903</coref> induce expression of <coref id="C13">PKC alpha</coref> and PKC delta and translocation of both isoforms to the particulate fraction, and <coref ref="C13" type="IDENT" id="C14">PKC alpha</coref> to the nuclear fraction.</sentence>
+<sentence id="S8">The full differentiation response with combinations of analogs and TPA was inhibited 50% by the membrane permeable Ca2+ chelator, 1,2-bis(o-aminophenoxy)-ethane-N,N,N',N'-tetraacetic acid (BAPTA-AM) or calpain inhibitor I.</sentence>
+<sentence id="S9">These data demonstrate that intracellular free calcium and the calcium-dependent protease, calpain play critical roles in monocytic differentiation.</sentence>
+<sentence id="S10">Intracellular calcium appears to be most critical in the <coref ref="C20" type="IDENT" id="C21">1,25D3-</coref>priming stage of differentiation, while calpain is essential in the TPA maturation response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

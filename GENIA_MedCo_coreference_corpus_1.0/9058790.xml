@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9058790">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9058790</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nuclear Rel-A and c-Rel protein complexes are differentially distributed within human thymocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C1">Nuclear factor-kappa B (NF-kappa B)/Rel proteins</coref> are inducible transcriptional regulators of numerous cellular genes.</sentence>
+<sentence id="S3"><coref ref="C1" type="PRON" id="C2">They</coref> are particularly abundant in lymphoid tissues and are thought to be critical for the transcription of genes involved in immune and inflammatory responses.</sentence>
+<sentence id="S4">We have reported previously that a nuclear NF-kappa B activity was present in <coref min="thymocytes" id="C3">freshly extracted human thymocytes</coref> in the absence of in vitro treatment of <coref ref="C3" min="cells" type="IDENT" id="C4">these cells</coref>.</sentence>
+<sentence id="S5">In the present report, we identified <coref min="proteins" id="C5">NF-kappa B proteins extracted from human thymocyte nuclei</coref> as being <coref ref="C5" min="complexes" type="IDENT" id="C6">p50/p65 and p50/c-Rel complexes</coref>.</sentence>
+<sentence id="S6">Immunochemical and immunofluorescent staining of thymus sections using specific Abs allowed visualization of <coref ref="C6" min="proteins" type="IDENT" id="C7">nuclear NF-kappa B proteins</coref> in both thymocytes and nonthymocyte cells.</sentence>
+<sentence id="S7">This detection suggested a preferential activation of p50/c-Rel in medullary thymocytes, whereas p50/p65 was present in both cortical and medullary regions of human thymus lobules.</sentence>
+<sentence id="S8">However, the intensity of p65 labeling was much higher in several thymocytes from the medulla.</sentence>
+<sentence id="S9">p65, p50, and c-Rel activities were found in both CD4- and CD8-positive thymocytes.</sentence>
+<sentence id="S10">These observations suggest that <coref ref="C7" min="complexes" type="IDENT" id="C8">p65 and c-Rel complexes</coref> play distinct roles in gene expression and that <coref ref="C8" min="forms" type="IDENT" id="C9">both forms of NF-kappa B</coref> play critical roles during late stages of the intrathymic maturation of T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

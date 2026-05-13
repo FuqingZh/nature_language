@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9729045">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9729045</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">CD30</coref> is <coref min="molecule" id="C2">a CD40-inducible molecule</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> negatively regulates CD40-mediated immunoglobulin class switching in <coref min="cells" id="C4">non-antigen-selected human B cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We used <coref min="model" id="C5">our monoclonal model of germinal center maturation</coref>, <coref ref="C5" min="cells" type="APPOS" id="C6">CL-01 B cells</coref>, to investigate the role of CD30 in human B cell differentiation.</sentence>
+<sentence id="S3">CL-01 cells are IgM+ IgD+ CD30+ and switch to IgG, IgA, and IgE when exposed to <coref id="C7">CD40L</coref> and IL-4.</sentence>
+<sentence id="S4">Switching is hampered by CD30 coengagement, possibly through interference with the CD40-mediated NF-kappaB-dependent transcriptional activation of downstream C(H) genes.</sentence>
+<sentence id="S5">The physiological relevance of this phenomenon is emphasized by similar CD30-mediated effects in naive B cells.</sentence>
+<sentence id="S6">Expression of <coref ref="C1" type="IDENT" id="C8">CD30</coref> by <coref ref="C5" min="cells" type="IDENT" id="C9">these cells</coref> is induced by <coref ref="C7" type="IDENT" id="C10">CD40L</coref> but is inhibited by B cell receptor coengagement and/or exposure to IL-6 and IL-12.</sentence>
+<sentence id="S7">Our data suggest that <coref ref="C8" type="IDENT" id="C11">CD30</coref> critically regulates the CD40-mediated differentiation of <coref ref="C4" min="cells" type="IDENT" id="C12">non-antigen-selected human B cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

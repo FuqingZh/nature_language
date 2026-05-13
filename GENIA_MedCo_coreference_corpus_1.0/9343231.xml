@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9343231">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9343231</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Late gene expression from <coref min="promoters" id="C1">the Epstein-Barr virus BcLF1 and BFRF3 promoters</coref> does not require DNA replication in cis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="expression" id="C2">Late gene expression</coref> follows and is dependent upon <coref min="replication" id="C3">lytic replication of <coref min="genome" id="C4">the viral genome</coref></coref>.</sentence>
+<sentence id="S3">Although experimental evidence is lacking, <coref ref="C3" min="replication" type="IDENT" id="C5">lytic viral DNA replication</coref> is believed to remove <coref id="C6">modifications or binding factors</coref> from <coref ref="C4" type="IDENT" id="C7">the genome</coref> <coref ref="C6" type="RELAT" id="C8">which</coref> serve to repress <coref ref="C2" min="expression" type="IDENT" id="C9">late gene expression</coref> during latency or the early lytic cycle.</sentence>
+<sentence id="S4">We have developed <coref min="assay" id="C10">a reporter assay</coref> to begin characterizing <coref id="C11">the mechanisms</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> regulate <coref min="expression" id="C13">late gene expression</coref> in <coref min="virus" id="C14">Epstein-Barr virus (EBV)</coref>.</sentence>
+<sentence id="S5">In <coref ref="C10" min="system" type="IDENT" id="C15">this model system</coref>, the activities of late promoter-reporter fusions are measured following transient transfection into tissue culture cells expressing <coref ref="C14" type="IDENT" id="C16">EBV</coref> during different stages of the lytic cycle.</sentence>
+<sentence id="S6"><coref ref="C15" min="system" type="IDENT" id="C17">This system</coref> faithfully recapitulates late expression patterns from <coref ref="C16" min="virus" type="IDENT" id="C18">the endogenous virus</coref>, implicating specific cis-active sequences in the control of <coref ref="C13" min="expression" type="IDENT" id="C19">late gene expression</coref>.</sentence>
+<sentence id="S7">In addition, <coref ref="C1" min="promoters" type="IDENT" id="C20">these promoters</coref> respond only indirectly to <coref min="transactivator" id="C21">the viral immediate-early transactivator</coref>, <coref ref="C21" type="APPOS" id="C22">ZEBRA</coref>.</sentence>
+<sentence id="S8">This indirect response is mediated by other viral or virally induced activities downstream of <coref ref="C21" type="IDENT" id="C23">ZEBRA</coref> in the lytic cascade.</sentence>
+<sentence id="S9">In <coref ref="C17" min="system" type="IDENT" id="C24">this system</coref>, <coref ref="C19" min="expression" type="IDENT" id="C25">late gene expression</coref> is sensitive to inhibitors of the viral DNA polymerase such as phosphonoacetic acid, although the reporters lack a eukaryotic origin of replication and are not replicated under the assay conditions.</sentence>
+<sentence id="S10">Thus, replication of the transcriptional template is not a prerequisite for expression with late kinetics, a finding inconsistent with <coref min="models" id="C26">the current models</coref> <coref ref="C26" type="RELAT" id="C27">which</coref> posit a cis-active relationship between lytic EBV DNA replication and <coref ref="C25" min="expression" type="IDENT" id="C28">late gene expression</coref>.</sentence>
+<sentence id="S11">Rather, analysis of <coref ref="C24" min="system" type="IDENT" id="C29">this system</coref> has revealed a trans relationship between <coref id="C30"><coref ref="C28" min="expression" type="IDENT" id="C31">late gene expression</coref> and viral DNA replication</coref> and highlights the indirect and complex link between <coref ref="C30" min="events" type="IDENT" id="C32">these two events</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

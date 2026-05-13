@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7862157">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7862157</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">the Runt domain-</coref>encoding <coref min="genes" id="C2">PEBP2 alpha genes</coref> in <coref id="C3">T cells</coref> during thymic development.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="genes" type="IDENT" id="C4">The PEBP2 alpha A and PEBP2 alpha B genes</coref> encode the DNA-binding subunit of <coref min="factor" id="C5">a murine transcription factor</coref>, <coref ref="C5" min="factor" type="APPOS" id="C6">PEBP2</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is implicated as a T-cell-specific transcriptional regulator.</sentence>
+<sentence id="S3"><coref ref="C2" min="genes" type="IDENT" id="C8">These two related genes</coref> share the evolutionarily conserved region encoding <coref ref="C1" min="domain" type="IDENT" id="C9">the Runt domain</coref>.</sentence>
+<sentence id="S4">PEBP2 alpha B is the murine counterpart of <coref id="C10">human AML1</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> is located at the breakpoints of the 8;21 and 3;21 chromosome translocations associated with acute myeloid leukemia.</sentence>
+<sentence id="S5">Northern (RNA) blots of various adult mouse tissues revealed that the levels of <coref min="expression" id="C12">expression of <coref ref="C8" min="genes" type="IDENT" id="C13">both genes</coref></coref> were most prominent in the thymus.</sentence>
+<sentence id="S6">Furthermore, transcripts of <coref ref="C4" type="IDENT" id="C14">PEBP2 alpha A and mouse AML1/PEBP2 alpha B</coref> were detected in <coref ref="C3" min="lymphocytes" type="IDENT" id="C15">T lymphocytes</coref> in the thymuses from day 16 embryos and <coref id="C16">newborns</coref>, as well as <coref min="mice" id="C17">4-week-old adult mice</coref>, by in situ hybridization.</sentence>
+<sentence id="S7"><coref ref="C12" min="expression" type="IDENT" id="C18">The expression of <coref ref="C14" type="IDENT" id="C19">the genes</coref></coref> persisted in peripheral lymph nodes of <coref ref="C17" min="mice" type="IDENT" id="C20">adult mice</coref>.</sentence>
+<sentence id="S8">The transcripts were detected in all the CD4- CD8-, CD4+ CD8+, CD4+ CD8-, and CD4- CD8+ cell populations.</sentence>
+<sentence id="S9">The results indicated that <coref ref="C14" min="genes" type="IDENT" id="C21">both genes</coref> are expressed in <coref ref="C15" min="cells" type="IDENT" id="C22">T cells</coref> throughout <coref ref="C21" type="PRON" id="C23">their</coref> development, supporting <coref id="C24">the notion</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> PEBP2 is a T-cell-specific transcription factor.</sentence>
+<sentence id="S10">Transcripts of mouse AML1/PEBP2 alpha B were also detected in day 12 fetal hematopoietic liver and in the bone marrow cells of <coref ref="C16" type="IDENT" id="C26">newborn mice</coref>.</sentence>
+<sentence id="S11">The implication of <coref min="expression" id="C27">mouse AML1/PEBP2 alpha B expression</coref> in hematopoietic cells other than <coref ref="C27" type="PRON" id="C28">those</coref> of T-cell lineage is discussed in relation to myeloid leukemogenesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

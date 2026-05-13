@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8200998">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8200998</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Prenatal immune challenge alters <coref min="axis" id="C1">the hypothalamic-pituitary-adrenocortical axis</coref> in adult rats.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We investigated whether non-abortive maternal infections would compromise fetal brain development and alter hypothalamic-pituitary-adrenocortical (HPA) axis functioning when adult.</sentence>
+<sentence id="S3">To study putative teratogenic effects of a T cell-mediated immune response versus an endotoxic challenge, 10-d-pregnant rats received a single intraperitoneal injection of 5 x 10(8) human red blood cells (HRBC) or gram-negative bacterial endotoxin (Escherichia coli LPS: 30 micrograms/kg).</sentence>
+<sentence id="S4">The adult male progeny (3 mo old) of both experimental groups showed increased basal plasma corticosterone levels.</sentence>
+<sentence id="S5">In addition, after novelty stress the HRBC group, but not the LPS group, showed increased ACTH and corticosterone levels.</sentence>
+<sentence id="S6"><coref min="groups" id="C2">Both groups</coref> showed substantial decreases in mineralocorticoid (MR) and glucocorticoid receptor (GR) levels in <coref id="C3">the hippocampus</coref>, <coref ref="C3" min="structure" type="APPOS" id="C4">a limbic brain structure critical for HPA axis regulation</coref>, whereas GR concentrations in the hypothalamus were unchanged and in anterior pituitary were slightly increased.</sentence>
+<sentence id="S7"><coref ref="C2" type="IDENT" id="C5">HRBC and LPS</coref> indeed stimulated the maternal immune system as revealed by specific anti-HRBC antibody production and enhanced IL-1 beta mRNA expression in splenocytes, respectively.</sentence>
+<sentence id="S8">This study demonstrates that a T cell-mediated immune response as well as an endotoxic challenge during pregnancy can induce anomalies in <coref ref="C1" min="function" type="IDENT" id="C6">HPA axis function</coref> in adulthood.</sentence>
+<sentence id="S9">Clinically, it may be postulated that disturbed fetal brain development due to prenatal immune challenge increases the vulnerability to develop mental illness involving inadequate responses to stress.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

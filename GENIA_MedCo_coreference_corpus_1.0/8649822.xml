@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8649822">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8649822</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="gene" id="C1">a human LIM-Hox gene</coref>, <coref ref="C1" type="APPOS" id="C2">hLH-2</coref>, aberrantly expressed in <coref id="C3">chronic myelogenous leukaemia</coref> and located on <coref id="C4">9q33-34.1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We describe the isolation of <coref ref="C2" type="IDENT" id="C5">human LH-2</coref>, <coref ref="C5" min="factor" type="APPOS" id="C6">a putative transcription factor containing two cysteine-rich regions (LIM domains) and a homeobox (Hox) DNA-binding domain</coref>.</sentence>
+<sentence id="S3">High levels of <coref id="C7">hLH-2 expression</coref> were observed in all cases of chronic myelogenous leukaemia (CML) tested, regardless of disease status.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C8">hLH-2</coref> was mapped to <coref ref="C4" type="IDENT" id="C9">chromosome 9Q33-34.1</coref>, in <coref ref="C9" min="region" type="IDENT" id="C10">the same region</coref> as <coref min="translocation" id="C11">the reciprocal translocation</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> creates the BCR-ABL chimera of the Philadelphia chromosome (Ph'), the hallmark of <coref ref="C3" id="C13">CML;</coref> <coref ref="C8" type="IDENT" id="C14">hLH-2</coref> was retained on the derivative 9 chromosome and is therefore centromeric of c-ABL.</sentence>
+<sentence id="S5">The proximity of <coref ref="C14" type="IDENT" id="C15">hLH-2</coref> to the breakpoint on chromosome 9 raises the possibility of cis-activation by the t(9;22)(q34;q11) translocation.</sentence>
+<sentence id="S6">In addition to finding <coref ref="C7" type="IDENT" id="C16">hLH-2 expression</coref> in all cases of <coref ref="C13" type="IDENT" id="C17">CML</coref>, expression was observed in lymphoid malignancies and myeloid cell lines, but not in primary cases of acute myelogenous leukaemia.</sentence>
+<sentence id="S7">The role of <coref ref="C15" type="IDENT" id="C18">hLH-2</coref> in the development or progression of leukaemia is not known.</sentence>
+<sentence id="S8">However, <coref ref="C18" type="IDENT" id="C19">hLH-2</coref> may prove useful as a marker of <coref ref="C17" type="IDENT" id="C20">CML</coref> for monitoring residual disease.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

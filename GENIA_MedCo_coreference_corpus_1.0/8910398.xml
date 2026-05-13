@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8910398">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8910398</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stat3 recruitment by two distinct ligand-induced, tyrosine-phosphorylated docking sites in <coref min="domain" id="C15">the interleukin-10 receptor intracellular domain</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent work has shown that <coref id="C1">IL-10</coref> induces activation of the JAK-STAT signaling pathway.</sentence>
+<sentence id="S3">To define the mechanism underlying signal transducer and activator of transcription (STAT) protein recruitment to <coref id="C12">the interleukin 10 (IL-10) receptor</coref>, the STAT proteins activated by <coref ref="C1" type="IDENT" id="C2">IL-10</coref> in different cell populations were first defined using electrophoretic mobility shift assays.</sentence>
+<sentence id="S4">In all cells tested, <coref ref="C2" type="IDENT" id="C3">IL-10</coref> activated <coref id="C22"><coref id="C6">Stat1</coref> and <coref id="C20">Stat3</coref></coref> and induced the formation of <coref min="coplexes" id="C4">three distinct DNA binding complexes</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> contained different combinations of <coref ref="C6" min="transcription factors" type="IDENT" id="C7">these two transcription factors</coref>.</sentence>
+<sentence id="S5"><coref ref="C3" type="IDENT" id="C8">IL-10</coref> also activated <coref id="C33">Stat5</coref> in <coref type="IDENT" id="C10">Ba/F3 cells</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> stably expressed <coref ref="C12" type="PART-WHOLE" id="C13">the murine IL-10 receptor</coref>.</sentence>
+<sentence id="S6">Using a structure-function mutagenesis approach, <coref min="residues" id="C17">two tyrosine residues (Tyr427 and Tyr477) in <coref ref="C15" min="domain" type="IDENT" id="C16">the intracellular domain of <coref ref="C13" type="IDENT" id="C14">the murine IL-10 receptor</coref></coref></coref> were found to be redundantly required for receptor function and for <coref min="activation" id="C26">activation of <coref ref="C20" type="IDENT" id="C19">Stat3</coref></coref> but not for <coref ref="C22" type="IDENT" id="C31">Stat1</coref> or <coref ref="C33" type="IDENT" id="C32">Stat5</coref>.</sentence>
+<sentence id="S7">Twelve amino acid peptides encompassing either of <coref ref="C17" min="residues" type="IDENT" id="C18">these two tyrosine residues in phosphorylated form</coref> coprecipitated <coref ref="C19" type="IDENT" id="C21">Stat3</coref> but not <coref ref="C31" type="IDENT" id="C23">Stat1</coref> and blocked <coref ref="C8" type="IDENT" id="C24">IL-10-</coref>induced Stat3 phosphorylation in a cell-free system.</sentence>
+<sentence id="S8">In contrast, tyrosine-phosphorylated peptides containing Tyr374 or Tyr396 did not interact with <coref ref="C21" type="IDENT" id="C25">Stat3</coref> or block <coref ref="C26" min="activation" type="IDENT" id="C27">Stat3 activation</coref>.</sentence>
+<sentence id="S9">These data demonstrate that <coref ref="C25" type="IDENT" id="C28">Stat3</coref> but not <coref ref="C23" type="IDENT" id="C29">Stat1</coref> or <coref ref="C32" type="IDENT" id="C30">Stat5</coref> is directly recruited to the ligand-activated IL-10 receptor by binding to specific but redundant receptor intracellular domain sequences containing phosphotyrosine.</sentence>
+<sentence id="S10">This study thus supports <coref id="C34">the concept</coref> <coref ref="C34" type="RELAT" id="C35">that</coref> utilization of distinct STAT proteins by different cytokine receptors is dependent on the expression of particular ligand-activatable, tyrosine-containing STAT docking sites in receptor intracellular domains.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

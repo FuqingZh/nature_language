@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2144777">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2144777</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Retroviral mediated transfer and expression of exogenous genes in primary lymphoid cells: assaying for a viral transactivator activity in normal and malignant cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this report we describe the use of <coref id="C1">recombinant retroviruses</coref> to characterize the activity of an exogenous promoter in primary cells obtained from patients with lymphoproliferative disorders.</sentence>
+<sentence id="S3">The infection of a variety of cultured and primary lymphoid cells with <coref ref="C1" min="retrovirus" type="IDENT" id="C2">a recombinant retrovirus</coref> containing <coref id="C3">a histone promoter-driven beta-galactosidase gene</coref> is shown to result in the expression of <coref ref="C3" type="IDENT" id="C4">beta-galactosidase</coref> in 50% to 100% of the cells.</sentence>
+<sentence id="S4">A similar infection with <coref ref="C2" min="retrovirus" type="IDENT" id="C5">a recombinant retrovirus</coref> containing <coref ref="C3" min="gene" type="IDENT" id="C6">the beta-galactosidase gene</coref> with <coref id="C7">an adenovirus E2 promoter</coref>, results in beta-galactosidase activity in a limited number of cultured and primary cells.</sentence>
+<sentence id="S5">Since <coref ref="C7" min="promoter" type="IDENT" id="C8">the adenovirus E2 promoter</coref> has been well characterized and is known to be regulated by transactivators encoded by many viruses, the activity of <coref ref="C8" min="promoter" type="IDENT" id="C9">this promoter</coref> in specific cell types is discussed in reference to both the biology of the cell and the possible presence of as yet undetected viral gene products.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

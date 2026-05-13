@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1620122">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1620122</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="induction" id="C1">Induction of <coref id="C2">the POU domain transcription factor Oct-2</coref></coref> during <coref min="T-cell activation" id="C3">T-cell activation by cognate antigen</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">Oct-2</coref> is <coref id="C5">a transcription factor</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> binds specifically to octamer DNA motifs in the promoters of immunoglobulin and interleukin-2 genes.</sentence>
+<sentence id="S3">All tumor cell lines from the B-cell lineage and a few from <coref id="C7">the T-cell lineage</coref> express <coref ref="C4" type="IDENT" id="C8">Oct-2</coref>.</sentence>
+<sentence id="S4">To address the role of <coref ref="C8" type="IDENT" id="C9">Oct-2</coref> in <coref ref="C7" type="IDENT" id="C10">the T-cell lineage</coref>, we studied the expression of <coref id="C11"><coref ref="C9" type="IDENT" id="C12">Oct-2</coref> mRNA</coref> and <coref id="C13">protein</coref> in nontransformed human and mouse T cells.</sentence>
+<sentence id="S5"><coref ref="C12" type="IDENT" id="C14">Oct-2</coref> was found in CD4+ and CD8+ T cells prepared from human peripheral blood and in mouse lymph node T cells.</sentence>
+<sentence id="S6">In a T-cell clone specific for pigeon cytochrome c in the context of I-Ek, <coref ref="C14" type="IDENT" id="C15">Oct-2</coref> was induced by antigen stimulation, with the increase in <coref ref="C13" type="OTHER" id="C16"><coref ref="C15" type="IDENT" id="C17">Oct-2</coref> protein</coref> seen first at 3 h after activation and continuing for at least 24 h.</sentence>
+<sentence id="S7"><coref ref="C1" min="induction" type="OTHER" id="C18"><coref ref="C11" type="IDENT" id="C19"><coref ref="C17" type="IDENT" id="C20">Oct-2</coref> mRNA</coref> induction</coref> during <coref ref="C3" min="T-cell activation" type="IDENT" id="C21">antigen-driven T-cell activation</coref> was blocked by cyclosporin A, as well as by protein synthesis inhibitors.</sentence>
+<sentence id="S8">These results suggest that <coref ref="C20" type="IDENT" id="C22">Oct-2</coref> participates in transcriptional regulation during <coref ref="C21" type="OTHER" id="C23">T-cell activation</coref>.</sentence>
+<sentence id="S9">The relatively delayed kinetics of <coref ref="C18" min="induction" type="OTHER" id="C24"><coref ref="C22" type="IDENT" id="C25">Oct-2</coref> induction</coref> suggests that <coref ref="C25" type="IDENT" id="C26">Oct-2</coref> mediates <coref min="changes" id="C27">the changes in gene expression</coref> <coref ref="C27" type="RELAT" id="C28">which</coref> occur many hours or days following antigen stimulation of T lymphocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

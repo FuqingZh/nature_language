@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9195127">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9195127</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Biphasic control of <coref min="activation" id="C1">NF-kappa B activation</coref> induced by the triggering of <coref min="antigens" id="C2">HLA-DR antigens expressed on B cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The regulation of <coref ref="C1" min="activation" type="IDENT" id="C3">NF-kappa B activation</coref> following the triggering of <coref ref="C2" min="antigens" type="IDENT" id="C4">HLA-DR antigens</coref> by <coref id="C5">mAb L243</coref> has been studied at various times in Raji cells.</sentence>
+<sentence id="S3">Electrophoretic mobility shift assays demonstrated a strong increase of NF-kappa B DNA binding after triggering of <coref ref="C4" min="antigens" type="IDENT" id="C6">HLA-DR antigens</coref>.</sentence>
+<sentence id="S4">Using TNF-alpha-activity neutralizing antibodies, the authors demonstrated that <coref min="upregulation" id="C7">the upregulation of NF-kappa B</coref> was found to depend, at later time point, on an autocrine effect of TNF-alpha secreted following triggering of <coref ref="C6" min="antigens" type="IDENT" id="C8">HLA-DR antigens</coref>.</sentence>
+<sentence id="S5">In contrast, <coref ref="C7" type="PRON" id="C9">it</coref> was found to be TNF-alpha independent in the early time point.</sentence>
+<sentence id="S6">Moreover, the upregulation of <coref min="activity" type="IDENT" id="C10">NF-kappa B binding activity</coref> is regulated by the triggering of selected epitopes of <coref ref="C8" min="antigens" type="IDENT" id="C11">HLA-DR antigens</coref>.</sentence>
+<sentence id="S7">In fact, <coref ref="C5" type="IDENT" id="C12">mAb L243</coref> but not the staphylococcal superantigens, staphylococcal exotoxin toxic shock syndrome toxin-I or staphylococcal enterotoxin B, regulate <coref ref="C10" min="activity" type="IDENT" id="C13">the NF-kappa B binding activity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

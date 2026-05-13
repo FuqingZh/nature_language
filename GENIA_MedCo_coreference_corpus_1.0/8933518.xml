@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8933518">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8933518</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tissue and cell-type specific expression of <coref min="gene" id="C1">the tuberous sclerosis gene</coref>, <coref ref="C1" type="APPOS" id="C2">TSC2</coref>, in human tissues.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C3">TSC2</coref> is a gene on chromosome 16p13.3 associated with <coref min="disorder" id="C4">the autosomal dominant neurocutaneous disorder</coref>, <coref ref="C4" type="APPOS" id="C5">tuberous sclerosis complex (TSC)</coref>.</sentence>
+<sentence id="S3">By using a partial nucleotide sequence from the cloned TSC2 and polymerase chain reaction methodology, we constructed a digoxigenin-labeled complementary DNA probe to examine TSC2 gene expression in autopsy- or biopsy-derived human tissues by in situ hybridization.</sentence>
+<sentence id="S4">TSC2 messenger RNA was widely expressed in various cell types throughout the body, including <coref id="C7">epithelia</coref>, <coref id="C8">lymphocytes</coref>, and cells with endocrine functions, e.g., adrenal cortex and anterior pituitary.</sentence>
+<sentence id="S5">It was prominently and selectively (within the central nervous system) expressed in pyramidal cells of the cerebral cortex and other motor neurons, e.g., in spinal cord and brainstem nuclei.</sentence>
+<sentence id="S6">Visceral TSC2 expression was comparable in autopsy tissues from patients with and without <coref ref="C5" type="IDENT" id="C6">TSC;</coref> TSC2 messenger RNA expression was most prominent in cells with a rapid mitotic rate and turnover, e.g., <coref ref="C7" type="IDENT" id="C9">epithelia</coref> and <coref ref="C8" type="IDENT" id="C10">lymphocytes</coref>, with central nervous system pyramidal cells and other neurons being an obvious exception, and/or in cells with important secretory/transport functions.</sentence>
+<sentence id="S7">This widespread expression of <coref ref="C3" type="IDENT" id="C11">the TSC2 gene</coref> supports <coref id="C12">the view</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> <coref ref="C11" type="PRON" id="C18">it</coref> encodes <coref id="C14">a protein</coref> vital to cell growth and metabolism or <coref type="IDENT" id="C15"><coref ref="C14" min="one" type="IDENT" id="C17">one</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> functions as a tumor/growth suppressor</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

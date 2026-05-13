@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1309833">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1309833</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor resistance" id="C1"><coref id="C2">Cortisol</coref> receptor resistance</coref>: the variability of <coref ref="C1" type="PRON" id="C3">its</coref> clinical presentation and response to treatment.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="receptor resistance" type="OTHER" id="C4">Primary (partial) <coref ref="C2" type="IDENT" id="C5">cortisol</coref> receptor resistance</coref> was previously reported in a total of 7 patients and 14 asymptomatic family members.</sentence>
+<sentence id="S3"><coref ref="C4" type="PRON" id="C6">Its</coref> occurrence is considered to be extremely rare.</sentence>
+<sentence id="S4">In the present study we report on <coref min="patients" id="C7">6 patients (2 males and 4 females)</coref> with <coref ref="C4" type="IDENT" id="C8">the syndrome</coref>.</sentence>
+<sentence id="S5"><coref ref="C7" min="patient" type="OTHER" id="C9">The first male patient</coref> presented with <coref min="hypertension" id="C10">mild hypertension</coref>.</sentence>
+<sentence id="S6">Hydrochlorothiazide therapy resulted in <coref min="hypokalemia" id="C11">life-threatening hypokalemia</coref>.</sentence>
+<sentence id="S7"><coref min="patient" id="C12">The second male patient</coref> had <coref ref="C10" min="hypertension" type="IDENT" id="C13">slight hypertension</coref> without <coref ref="C11" type="IDENT" id="C14">hypokalemia</coref>.</sentence>
+<sentence id="S8"><coref ref="C7" min="patients" type="OTHER" id="C15">All four female patients</coref> presented between the age of 20-30 yr with <coref id="C16">acne, hirsutism</coref>, and irregular menstruations.</sentence>
+<sentence id="S9"><coref min="therapy" id="C17">Low dose <coref id="C18">dexamethasone</coref> therapy (1-1.5 mg/day)</coref> was of clinical benefit in <coref ref="C15" type="IDENT" id="C19">these patients</coref>.</sentence>
+<sentence id="S10"><coref ref="C19" type="IDENT" id="C20">All patients</coref> showed insufficient suppression of serum cortisol concentrations in the overnight 1-mg dexamethasone test.</sentence>
+<sentence id="S11">The diurnal rhythm of <coref id="C21">ACTH</coref> and <coref ref="C5" type="IDENT" id="C22">cortisol</coref> was intact, albeit at an elevated level.</sentence>
+<sentence id="S12">There was a normal increase in <coref ref="C21" type="IDENT" id="C23">ACTH</coref>, <coref ref="C22" type="IDENT" id="C24">cortisol</coref>, and GH (except in <coref ref="C20" min="patient" type="OTHER" id="C25">one obese patient</coref>) in response to insulin-induced hypoglycemia, while cortisol production was elevated in <coref ref="C20" min="patients" type="OTHER" id="C26">three patients</coref>.</sentence>
+<sentence id="S13">Circulating adrenal androgen levels were increased in <coref ref="C20" type="IDENT" id="C27">all patients</coref>.</sentence>
+<sentence id="S14"><coref min="receptors" id="C28">Glucocorticoid receptors</coref> were investigated in a whole cell dexamethasone binding assay in <coref min="leukocytes" id="C29">mononuclear leukocytes</coref>.</sentence>
+<sentence id="S15">In <coref ref="C9" min="patient" type="IDENT" id="C30">the first male patient</coref>, <coref min="number" id="C31">the number of <coref ref="C28" type="IDENT" id="C32">receptors</coref></coref> was very low, while the affinity was lower than <coref ref="C31" type="PRON" id="C33">that</coref> in <coref id="C34">controls</coref>.</sentence>
+<sentence id="S16">A lowered affinity to <coref ref="C18" type="IDENT" id="C35">dexamethasone</coref> was found in <coref ref="C27" min="patient" type="OTHER" id="C36">one female patient</coref>, while <coref ref="C31" min="number" type="OTHER" id="C37">a lowered number of <coref ref="C32" type="IDENT" id="C38">receptors</coref></coref> was found in <coref ref="C27" min="patients" type="OTHER" id="C39">three patients</coref>.</sentence>
+<sentence id="S17">In <coref ref="C12" min="patient" type="IDENT" id="C40">the second male patient</coref>, no abnormalities were found.</sentence>
+<sentence id="S18">As a bioassay for glucocorticoid action we also measured <coref min="suppressibility" id="C41"><coref ref="C35" type="IDENT" id="C42">dexamethasone</coref> suppressibility</coref> of <coref min="incorporation" id="C43">mitogen-stimulated incorporation of [3H]thymidine</coref> in <coref ref="C29" min="leukocytes" type="IDENT" id="C44">mononuclear leukocytes</coref>.</sentence>
+<sentence id="S19">In <coref ref="C40" min="patient" type="IDENT" id="C45">the male patient with normal receptor status</coref>, <coref min="suppressibility" id="C46"><coref ref="C41" min="suppressibility" type="IDENT" id="C47"><coref ref="C42" type="IDENT" id="C48">dexamethasone</coref> suppressibility</coref> of <coref ref="C43" min="incorporation" type="OTHER" id="C49">[3H]thymidine incorporation</coref></coref> was significantly lower than <coref ref="C46" type="PRON" id="C50">that</coref> in <coref ref="C34" min="controls" type="IDENT" id="C51">healthy controls</coref> with respect to both maximal suppression and IC50.</sentence>
+<sentence id="S20"><coref ref="C4" min="receptor resistance" type="IDENT" id="C52">Partial <coref ref="C24" type="IDENT" id="C53">cortisol</coref> receptor resistance</coref> might be less rare than previously thought.</sentence>
+<sentence id="S21">In the six patients presented, at least three different forms can be recognized.</sentence>
+<sentence id="S22"><coref ref="C17" min="Therapy" type="IDENT" id="C54">Therapy with <coref ref="C48" type="IDENT" id="C55">dexamethasone</coref></coref> was successful in <coref ref="C15" min="patients" type="IDENT" id="C56">female patients</coref> with <coref ref="C16" type="IDENT" id="C57">acne and hirsutism</coref>, as the secondary increase in the production of adrenal androgens was effectively controlled.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

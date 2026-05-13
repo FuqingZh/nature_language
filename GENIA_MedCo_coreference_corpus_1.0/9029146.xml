@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9029146">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9029146</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Rapid Ca2+-mediated activation of <coref id="C1">Rap1</coref> in human platelets.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Rap1</coref> is <coref min="gtpase" id="C3">a small, Ras-like GTPase</coref> <coref ref="C3" type="RELAT" id="C4">whose</coref> function and regulation are still largely unknown.</sentence>
+<sentence id="S3">We have developed a novel assay to monitor the active, GTP-bound form of <coref ref="C2" type="IDENT" id="C5">Rap1</coref> based on the differential affinity of Rap1GTP and Rap1GDP for <coref id="C6">the Rap binding domain of RalGDS (RBD)</coref>.</sentence>
+<sentence id="S4">Stimulation of <coref min="platelets" id="C7">blood platelets</coref> with alpha-thrombin or other platelet activators caused <coref min="induction" id="C8">a rapid and strong induction of <coref ref="C5" type="IDENT" id="C9">Rap1</coref></coref> <coref ref="C8" type="RELAT" id="C10">that</coref> associated with <coref ref="C6" type="IDENT" id="C11">RBD</coref> in vitro.</sentence>
+<sentence id="S5">Binding to <coref ref="C11" type="IDENT" id="C12">RBD</coref> increased from undetectable levels in resting platelets to &gt;50% of total <coref ref="C9" type="IDENT" id="C13">Rap1</coref> within 30 s after stimulation.</sentence>
+<sentence id="S6">An increase in the intracellular Ca2+ concentration is both necessary and sufficient for <coref min="activation" id="C14">Rap1 activation</coref> since <coref ref="C14" type="PRON" id="C15">it</coref> was induced by <coref id="C16">agents</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> increase intracellular Ca2+ and inhibited by a Ca2+-chelating agent.</sentence>
+<sentence id="S7">Neither inhibition of translocation of <coref ref="C13" type="IDENT" id="C18">Rap1</coref> to the cytoskeleton nor inhibition of platelet aggregation affected thrombin-induced activation of <coref ref="C18" type="IDENT" id="C19">Rap1</coref>.</sentence>
+<sentence id="S8">In contrast, <coref id="C20">prostaglandin I2 (PGI2)</coref>, <coref ref="C20" min="function" type="APPOS" id="C21">a strong negative regulator of platelet function</coref>, inhibited agonist-induced as well as Ca2+-induced activation of <coref ref="C19" type="IDENT" id="C22">Rap1</coref>.</sentence>
+<sentence id="S9">From our results, we conclude that <coref ref="C14" min="activation" type="IDENT" id="C23">Rap1 activation</coref> in <coref ref="C7" type="IDENT" id="C24">platelets</coref> is an important common event in early agonist-induced signalling, and that <coref ref="C23" min="activation" type="IDENT" id="C25">this activation</coref> is mediated by an increased intracellular Ca2+ concentration.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

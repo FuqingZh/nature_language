@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7612661">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7612661</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibitory action of <coref min="proteins" id="C1">nm23 proteins</coref> on induction of erythroid differentiation of <coref min="cells" id="C2">human leukemia cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We recently identified a differentiation inhibitory factor (I-factor) in mouse myeloid leukemia M1 cells as a murine homolog of the human nm23-H2 gene product.</sentence>
+<sentence id="S3">nm23 genes encode <coref ref="C1" min="proteins" type="IDENT" id="C3"><coref id="C4">proteins</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> participate in tumor metastasis regulation and in various fundamental cellular processes</coref>, although <coref ref="C3" type="PRON" id="C6">their</coref> mechanisms of action are still unknown.</sentence>
+<sentence id="S4">Although all nm23 proteins contain <coref min="activity" id="C7">nucleoside diphosphate (NDP) kinase activity</coref>, it has not been established that <coref ref="C7" min="activity" type="IDENT" id="C8">the enzyme activity</coref> mediated the various functions of <coref min="proteins" id="C9">nm23 proteins</coref>.</sentence>
+<sentence id="S5">In the present experiment, we examined the effect of <coref ref="C9" min="proteins" type="IDENT" id="C10">nm23 proteins</coref> on various differentiation induction systems of <coref ref="C2" min="cells" type="IDENT" id="C11">human leukemic cells</coref> including HL-60, U937, HEL/S, KU812F, K562, and HEL cells.</sentence>
+<sentence id="S6">Native human erythrocyte NDP kinase protein inhibited the induction of erythroid differentiation of HEL, KU812 and K562 cells, but not the induction of monocytic or granulocytic differentiation of HL-60, U937 and HEL/S cells.</sentence>
+<sentence id="S7">The erythroid differentiation of <coref min="cells" id="C12">HEL cells</coref> was inhibited by recombinant human nm23-H1, -H2, mouse nm23-M1, and -M2 proteins.</sentence>
+<sentence id="S8">Moreover, <coref id="C13">both the mutant nm23-H2His protein and truncated nm23-H2 protein containing <coref id="C14">N-terminal (1-60) peptide</coref></coref>, <coref ref="C13" type="RELAT" id="C15">which</coref> do not have <coref ref="C8" min="activity" type="IDENT" id="C16">NDP kinase activity</coref>, also inhibited erythroid differentiation of <coref ref="C12" min="cells" type="IDENT" id="C17">HEL cells</coref>.</sentence>
+<sentence id="S9">These results suggest that (1) the differentiation inhibitory activity of I-factor/nm23 protein is not restricted to monocytic differentiation of M1 cells, (2) the inhibitory activity is exhibited without species specificity, and (3) the differentiation inhibitory activity of <coref min="protein" id="C18">the nm23/NDP kinase protein</coref> is independent of <coref ref="C18" type="PRON" id="C19">its</coref> enzyme activity and requires the presence of <coref ref="C14" type="IDENT" id="C20">N-terminal peptides</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

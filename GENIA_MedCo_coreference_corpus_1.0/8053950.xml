@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8053950">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8053950</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Effects of <coref id="C2">glucocorticoids</coref></coref> in <coref id="C3">rheumatoid arthritis</coref>.</sentence>
+<sentence id="S2">Diminished glucocorticoid receptors do not result in <coref id="C4">glucocorticoid resistance</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">OBJECTIVE.</sentence>
+<sentence id="S4">Lymphocytes of <coref id="C5">patients with <coref ref="C3" min="arthritis" type="IDENT" id="C6">rheumatoid arthritis (RA)</coref></coref> have <coref id="C7">diminished receptor density</coref>; thus, <coref ref="C5" min="patients" type="IDENT" id="C8">patients with RA</coref> should show partial resistance to <coref ref="C2" type="IDENT" id="C9">glucocorticoids</coref>.</sentence>
+<sentence id="S5">We investigated the glucocorticoid sensitivity of lymphocytes in <coref ref="C8" min="patients" type="IDENT" id="C10">RA patients</coref> compared with <coref id="C11">healthy subjects</coref>.</sentence>
+<sentence id="S6">METHODS.</sentence>
+<sentence id="S7">We determined <coref ref="C1" min="effects" type="IDENT" id="C12">the effects of <coref ref="C9" type="IDENT" id="C13">glucocorticoids</coref></coref> on <coref id="C14">lymphocyte proliferation and cytokine release</coref>.</sentence>
+<sentence id="S8">RESULTS.</sentence>
+<sentence id="S9"><coref ref="C14" type="IDENT" id="C15">Proliferation and cytokine release</coref> were inhibited in <coref ref="C10" min="patients" type="IDENT" id="C16">RA patients</coref> to the same extent as in <coref ref="C11" type="IDENT" id="C17">healthy controls</coref>.</sentence>
+<sentence id="S10">CONCLUSION.</sentence>
+<sentence id="S11"><coref ref="C7" min="density" type="IDENT" id="C18">Diminished receptor density</coref> in <coref ref="C16" min="patients" type="IDENT" id="C19">RA patients</coref> does not result in <coref ref="C4" min="resistance" type="IDENT" id="C20">glucocorticoid resistance</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

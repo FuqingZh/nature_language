@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10359457">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10359457</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">UV-induced CYP1A1 gene expression in human cells is mediated by <coref id="C1">tryptophan</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Induction of cytochrome P-4501A1 (CYP1A1) activity by <coref id="C2">UV</coref> has been observed earlier in animal studies via <coref id="C3">a mechanism</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> has not yet been resolved.</sentence>
+<sentence id="S3">Our previous data have indicated that <coref id="C5">formylated indolocarbazoles</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> are formed by UV irradiation of tryptophan solutions are very potent Ah-receptor agonists.</sentence>
+<sentence id="S4">To evaluate the effect of <coref min="light" id="C7">UV light</coref> on cytochrome P4501A1 gene expression, we studied the induction of CYP1A1 mRNA by UV irradiation of <coref id="C8">cultured human keratinocytes (HaCaT cell line), primary human blood lymphocytes and mouse Hepa-1 cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C9">The cells</coref> were exposed to UV light delivered by a bank of 6 Philips TL20/12RS sun lamps emitting primarily in the UVB range in the absence and presence of <coref ref="C1" type="IDENT" id="C10">tryptophan</coref>.</sentence>
+<sentence id="S6">A semiquantitative reverse transcriptase-linked polymerase chain reaction (RT-PCR) was used for analysis of <coref min="gene expression" id="C11">gene expression</coref> in the treated cells.</sentence>
+<sentence id="S7">The results show that <coref min="level" id="C12">the CYP1A1 mRNA level</coref> induced by <coref ref="C2" type="IDENT" id="C13">UV</coref> in the presence of <coref ref="C10" type="IDENT" id="C14">tryptophan</coref> was higher than <coref ref="C12" type="PRON" id="C15">that</coref> induced by <coref ref="C13" min="uv" type="IDENT" id="C16">UV alone</coref> in both HaCaT cells and lymphocytes after 3 h of incubation post-UV irradiation.</sentence>
+<sentence id="S8">To find out if the induction by <coref ref="C7" min="light" type="IDENT" id="C17">UV light</coref> is caused by the formation of an Ah receptor ligand, Hepa-1 wild-type and <coref min="cell lines" id="C18">Ah receptor deficient c12 cell lines</coref> were applied.</sentence>
+<sentence id="S9">Wild-type (wt) cells were inducible either by <coref id="C19">the tryptophan photoproduct 6-formylindolo[3,2-b]carbazole (FICZ)</coref> or by UV-irradiation but very low or undetectable levels were observed in <coref ref="C18" min="cells" type="IDENT" id="C20">the c12 cells</coref>.</sentence>
+<sentence id="S10">This shows that the induction of <coref ref="C11" min="expression" type="IDENT" id="C21">gene expression</coref> by <coref ref="C19" type="IDENT" id="C22">FICZ</coref> and <coref ref="C16" type="IDENT" id="C23">UV</coref> is Ah receptor dependent.</sentence>
+<sentence id="S11">Together, these results indicate that UV-induced CYP1A1 gene expression in mammalian cells is mediated by an Ah receptor ligand formed from <coref ref="C14" type="IDENT" id="C24">tryptophan</coref>.</sentence>
+<sentence id="S12">Thus, the photoproducts of <coref ref="C24" type="IDENT" id="C25">tryptophan</coref> are suggested to be mediators of light via binding to the Ah receptor and as such also could have a role in light-regulated biological rhythms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

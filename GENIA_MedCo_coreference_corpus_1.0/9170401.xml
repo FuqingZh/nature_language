@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9170401">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9170401</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of cytokine expression in leukocytes by binding of thrombin-stimulated platelets.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref min="platelets" id="C1">Activated platelets</coref> tether and activate myeloid leukocytes.</sentence>
+<sentence id="S3">To investigate the potential relevance of this mechanism in <coref id="C2">acute myocardial infarction (AMI)</coref>, we examined cytokine induction by <coref min="adhesion" id="C3">leukocyte-platelet adhesion</coref> and the occurrence of leukocyte-platelet conjugates in patients with <coref ref="C2" type="IDENT" id="C4">AMI</coref>.</sentence>
+<sentence id="S4">METHODS AND RESULTS: We obtained peripheral venous blood samples in <coref min="patients" id="C5">20 patients with <coref ref="C4" type="IDENT" id="C6">AMI</coref></coref> before and daily for 5 days after direct percutaneous transluminal coronary angioplasty (PTCA) and in <coref min="patients" id="C7">20 patients undergoing elective PTCA</coref>.</sentence>
+<sentence id="S5">Throughout the study period, CD41 immunofluorescence of <coref id="C8">leukocytes</coref> (flow cytometry) revealed increased leukocyte-platelet adhesion in <coref ref="C5" min="patients" type="IDENT" id="C9">patients with <coref ref="C6" type="IDENT" id="C10">AMI</coref></coref> compared with <coref ref="C7" min="patients" type="IDENT" id="C11">control patients</coref> (mean +/- SE of fluorescence [channels] before PTCA: 77 +/- 16 versus 35 +/- 9; P = .003).</sentence>
+<sentence id="S6">In vitro, thrombin-stimulated fixed platelets bound to neutrophils and monocytes.</sentence>
+<sentence id="S7">Within 2 hours, this resulted in increased mRNA for <coref id="C12">interleukin (IL),1 beta</coref>, <coref id="C13">IL-8</coref>, and <coref id="C14">monocyte chemoattractant protein (MCP)-1</coref> in unfractionated leukocytes.</sentence>
+<sentence id="S8">After 4 hours, IL-1 beta and IL-8 concentration of the cell-free supernatant had increased by 268 +/- 36% and 210 +/- 7%, respectively, and cellular MCP-1 content had increased by 170 +/- 8%.</sentence>
+<sentence id="S9">Addition of <coref ref="C1" min="platelets" type="IDENT" id="C15">activated platelets</coref> to adherent monocytes had a similar effect and was associated with nuclear factor-kappa B activation.</sentence>
+<sentence id="S10">Inhibition of binding by anti-P selectin antibodies reduced the effect of <coref ref="C15" min="platelets" type="IDENT" id="C16">activated platelets</coref> on cytokine production.</sentence>
+<sentence id="S11">CONCLUSIONS: In <coref ref="C9" min="patients" type="IDENT" id="C17">patients with <coref ref="C10" type="IDENT" id="C18">AMI</coref></coref>, <coref ref="C3" min="adhesion" type="IDENT" id="C19">leukocyte-platelet adhesion</coref> is increased.</sentence>
+<sentence id="S12">Binding of <coref ref="C16" min="platelets" type="IDENT" id="C20">activated platelets</coref> induces <coref ref="C12" type="IDENT" id="C21">IL-1 beta</coref>, <coref ref="C13" type="IDENT" id="C22">IL-8</coref>, and <coref ref="C14" type="IDENT" id="C23">MCP-1</coref> in <coref ref="C8" type="IDENT" id="C24">leukocytes</coref>.</sentence>
+<sentence id="S13">Our findings suggest that <coref ref="C19" min="adhesion" type="IDENT" id="C25">leukocyte-platelet adhesion</coref> contributes to the regulation of inflammatory responses in <coref ref="C18" type="IDENT" id="C26">AMI</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

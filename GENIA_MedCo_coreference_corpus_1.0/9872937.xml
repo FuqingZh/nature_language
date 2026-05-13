@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9872937">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9872937</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Functional testosterone receptors in <coref min="membranes" id="C1">plasma membranes of <coref min="cells" id="C2">T cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="cells" type="IDENT" id="C3">T cells</coref> are considered to be unresponsive to <coref id="C4">testosterone</coref> due to the absence of <coref min="receptors" id="C5">androgen receptors (AR)</coref>.</sentence>
+<sentence id="S3">Here, we demonstrate the testosterone responsiveness of <coref min="cells" id="C6">murine splenic T cells</coref> in vitro as well as the presence of unconventional cell surface receptors for <coref ref="C4" type="IDENT" id="C7">testosterone</coref> and <coref min="ar" id="C8">classical intracellular AR</coref>.</sentence>
+<sentence id="S4">Binding sites for <coref ref="C7" type="IDENT" id="C9">testosterone</coref> on the surface of both CD4(+) and CD8(+) subsets of <coref ref="C3" min="cells" type="IDENT" id="C10">T cells</coref> are directly revealed with the impeded ligand testosterone-BSA-FITC by <coref id="C11">confocal laser scanning microscopy (CLSM)</coref> and flow cytometry, respectively.</sentence>
+<sentence id="S5">Binding of the plasma membrane impermeable testosterone-BSA conjugate induces a rapid rise (&lt;5 s) in [Ca2+]i of Fura-2-loaded T cells.</sentence>
+<sentence id="S6">This rise reflects influx of extracellular Ca2+ through non-voltage-gated and Ni2+-blockable Ca2+ channels of <coref ref="C1" min="membrane" type="IDENT" id="C12">the plasma membrane</coref>.</sentence>
+<sentence id="S7">The testosterone-BSA-induced Ca2+ import is not affected by <coref id="C13">cyproterone</coref>, <coref ref="C13" min="blocker" type="APPOS" id="C14">a blocker of <coref ref="C5" type="IDENT" id="C15">the AR</coref></coref>.</sentence>
+<sentence id="S8">In addition, <coref ref="C15" type="IDENT" id="C16">AR</coref> are not detectable on the surface of intact T cells when using <coref min="antibodies" id="C17">anti-AR antibodies</coref> directed against the amino and carboxy terminus of <coref ref="C16" type="IDENT" id="C18">the AR</coref>, although <coref ref="C10" min="cells" type="IDENT" id="C19">T cells</coref> contain <coref ref="C18" type="IDENT" id="C20">AR</coref>, as revealed by reverse transcription-polymerase chain reactions and Western blotting.</sentence>
+<sentence id="S9"><coref ref="C20" type="IDENT" id="C21">AR</coref> can be visualized with <coref ref="C17" min="antibodies" type="IDENT" id="C22">the anti-AR antibodies</coref> in the cytoplasm of permeabilized T cells by using <coref ref="C11" type="IDENT" id="C23">CLSM</coref>, though <coref ref="C21" type="IDENT" id="C24">AR</coref> are not detectable in cytosol fractions when using the charcoal binding assay with 3H-R1881 as ligand.</sentence>
+<sentence id="S10"><coref min="ar" id="C25">Cytoplasmic AR</coref> do not translocate to the nucleus of <coref ref="C19" min="cells" type="IDENT" id="C26">T cells</coref> in the presence of <coref ref="C9" type="IDENT" id="C27">testosterone</coref>, in contrast to <coref ref="C25" min="ar" type="IDENT" id="C28">cytoplasmic AR</coref> in human cancer LNCaP cells.</sentence>
+<sentence id="S11">These findings suggest that <coref ref="C8" min="ar" type="IDENT" id="C29">the classical AR</coref> present in <coref ref="C6" min="cells" type="IDENT" id="C30">splenic T cells</coref> are not active in the genomic pathway.</sentence>
+<sentence id="S12">By contrast, the cell surface receptors for <coref ref="C27" type="IDENT" id="C31">testosterone</coref> are in a functionally active state, enabling <coref ref="C26" min="cells" type="IDENT" id="C32">T cells</coref> a nongenomic response to <coref ref="C31" type="IDENT" id="C33">testosterone</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

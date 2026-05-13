@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7528668">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7528668</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-2</coref> induces <coref id="C2">tyrosine phosphorylation</coref> and <coref min="translocation" id="C3">nuclear translocation of stat3</coref> in human T lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">An early biochemical event associated with T cell activation through <coref min="receptor" id="C4">the interleukin-2 receptor (IL-2R)</coref> is tyrosine phosphorylation of several intracellular substrates.</sentence>
+<sentence id="S3"><coref min="mechanism" id="C5">The exact mechanism</coref> by <coref ref="C5" type="RELAT" id="C6">which</coref> <coref ref="C1" type="IDENT" id="C7">IL-2</coref> regulates transcription of different genes is presently unknown.</sentence>
+<sentence id="S4">Here, we report that stimulation through <coref ref="C4" type="IDENT" id="C8">the IL-2R</coref> induced <coref ref="C2" min="phosphorylation" type="IDENT" id="C9">tyrosine phosphorylation</coref> and subsequent <coref ref="C3" min="translocation" type="IDENT" id="C10">nuclear translocation of <coref id="C11">stat3</coref></coref>, <coref ref="C11" min="member" type="APPOS" id="C12">a newly identified member of the signal transducers and activators of <coref min="family" id="C13">transcription (STAT) family of proteins</coref></coref>.</sentence>
+<sentence id="S5">In contrast, stat1 proteins were not tyrosine phosphorylated after IL-2 ligation, whereas tyrosine-phosphorylated stat1 proteins (91 and 84 kDa proteins) were translocated to <coref min="nucleus" id="C14">the nucleus following interferon-gamma treatment of HeLa cells</coref>.</sentence>
+<sentence id="S6">Apart from <coref ref="C11" type="IDENT" id="C15">stat3</coref>, <coref min="protein" id="C16">another cytoplasmic protein</coref> was tyrosine phosphorylated and subsequently translocated to <coref ref="C14" min="nucleus" type="IDENT" id="C17">the nucleus</coref> in response to <coref ref="C7" type="IDENT" id="C18">IL-2</coref>.</sentence>
+<sentence id="S7"><coref ref="C16" min="protein" type="IDENT" id="C19">This protein</coref> had an apparent molecular mass of 84 kDa and was not recognized by <coref ref="C15" type="IDENT" id="C20">stat3</coref> or stat1 mAb or antisera.</sentence>
+<sentence id="S8">Since <coref ref="C18" type="IDENT" id="C21">IL-2</coref> induced nuclear translocation of <coref ref="C19" min="protein" type="IDENT" id="C22">the 84 kDa protein</coref> and <coref ref="C20" type="IDENT" id="C23">stat3</coref> followed identical kinetics, p84 is a candidate for a new, yet undefined, member of <coref ref="C13" min="family" type="IDENT" id="C24">the STAT family</coref>.</sentence>
+<sentence id="S9">Taken together, we report that <coref ref="C21" type="IDENT" id="C25">IL-2</coref> induces <coref ref="C9" min="phosphorylation" type="IDENT" id="C26">tyrosine phosphorylation</coref> and subsequent <coref ref="C10" min="translocation" type="IDENT" id="C27">nuclear translocation of <coref ref="C23" type="IDENT" id="C28">stat3</coref></coref> and <coref ref="C22" min="protein" type="IDENT" id="C29">an as yet undefined 84-kDa protein</coref> in antigen-specific human T cell lines.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8794888">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8794888</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Calcineurin mutants render T lymphocytes resistant to <coref id="C1">cyclosporin A</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The immunosuppressants <coref ref="C1" type="IDENT" id="C2">cyclosporin A (CsA)</coref> and <coref id="C3">FK506</coref> have been widely used to prevent and treat graft rejection after human organ and tissue transplantations.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C4">CsA</coref> and <coref ref="C3" type="IDENT" id="C5">FK506</coref> associate with intracellular binding proteins (i.e., CsA with cyclophilin A and FK506 with FKBP12) to form <coref min="complexes" id="C6">protein/drug complexes</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> suppress the immune system by preventing activation of T cells in response to antigen presentation.</sentence>
+<sentence id="S4">The common target of <coref ref="C4" type="IDENT" id="C8">CsA</coref> and <coref ref="C5" type="IDENT" id="C9">FK506</coref> is <coref id="C10">calcineurin</coref>, <coref min="phosphatase" id="C11"><coref ref="C10" min="phosphatase" type="APPOS" id="C15">a Ca2+/calmodulin-regulated, serine/threonine-specific protein phosphatase</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> regulates the nuclear import of <coref id="C13">a transcription factor</coref>, <coref ref="C13" type="APPOS" id="C14">NF-AT</coref>, required for expression of T cell activation genes</coref>.</sentence>
+<sentence id="S5">In previous studies, we identified <coref min="mutations" id="C16">calcineurin mutations</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> block binding by <coref ref="C2" type="IDENT" id="C18">the cyclophilin A/CsA</coref> or FKBP12/FK506 complexes and thereby render yeast cells resistant to <coref min="effects" id="C27">the antifungal effects of <coref ref="C8" type="IDENT" id="C19">CsA</coref> or <coref ref="C9" type="IDENT" id="C20">FK506</coref></coref>.</sentence>
+<sentence id="S6">In this report, we demonstrate that the corresponding mutations in murine calcineurin render the T cell receptor signal transduction cascade CsA resistant in human Jurkat T cells.</sentence>
+<sentence id="S7">Our findings support the recently determined calcineurin X-ray crystal structure, provide <coref id="C21">evidence</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> <coref ref="C10" type="IDENT" id="C23">calcineurin</coref> is the only <coref ref="C19" type="IDENT" id="C24">CsA-</coref>sensitive component limiting signaling from the T cell receptor to the nucleus, and suggest a means to render cells and tissues resistant to <coref ref="C27" min="effects" type="IDENT" id="C28">the toxic side effects of <coref ref="C24" type="IDENT" id="C25">CsA</coref> and <coref ref="C20" type="IDENT" id="C26">FK506</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

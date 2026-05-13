@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8929459">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8929459</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Prostaglandin E2 induction of binding activity to <coref id="C1">CRE</coref> and <coref id="C12">AP-2 elements</coref> in <coref min="t lymphocytes" id="C8">human T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Prostaglandins of the E series are <coref min="agents" id="C2">immunomodulatory agents</coref> <coref ref="C2" type="RELAT" id="C3">which</coref> exert inhibitory as well as stimulatory effects on a variety of immune responses.</sentence>
+<sentence id="S3">Since it is known that <coref id="C4">PGE2</coref> is able to increase <coref min="levels" id="C18">cAMP levels</coref>, we investigated whether <coref ref="C4" type="PRON" id="C5">it</coref> can affect gene expression through the activation of <coref id="C6">the transcription factors</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> bind enhancer elements in the promoter regions of cAMP-regulated genes.</sentence>
+<sentence id="S4">Using electrophoretic mobility shift assay, we demonstrated that a short treatment of <coref ref="C8" min="t lymphocytes" type="IDENT" id="C9">human T lymphocytes</coref> with <coref ref="C4" type="IDENT" id="C10">PGE2</coref> induces specific binding activity to <coref ref="C1" type="IDENT" id="C11">CRE</coref> and <coref ref="C12" type="IDENT" id="C13">AP-2</coref>, but not AP-1, DNA elements.</sentence>
+<sentence id="S5">Since <coref id="C14">the okadaic acid</coref>, <coref ref="C14" min="inhibitor" type="APPOS" id="C15">a potent protein phosphatase inhibitor</coref>, prolongs the induction of <coref min="activity" id="C16">the binding activity</coref>, phosphorylation events are likely to occur.</sentence>
+<sentence id="S6"><coref ref="C16" type="IDENT" id="C17">This activity</coref> seems to be due to increased <coref ref="C18" min="levels" type="IDENT" id="C19">cAMP levels</coref> because forskolin and IBMX mimic the effects of <coref ref="C10" type="IDENT" id="C20">PGE2</coref>.</sentence>
+<sentence id="S7">More interestingly, transfection experiments with <coref ref="C11" type="IDENT" id="C21">CRE-</coref>CAT plasmide show that <coref ref="C20" type="IDENT" id="C22">PGE2</coref> activates the transcription of a <coref ref="C21" type="IDENT" id="C23">CRE-</coref>containing promoter.</sentence>
+<sentence id="S8">These data support the positive role for <coref ref="C22" type="IDENT" id="C24">PGE2</coref> on some immune functions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

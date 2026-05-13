@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8761381">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8761381</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional analysis of Epstein-Barr virus gene expression in <coref id="C1">EBV-</coref>positive gastric carcinoma: unique viral latency in the tumour cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although case-oriented evidence for an association of <coref ref="C1" type="IDENT" id="C2">Epstein-Barr virus (EBV)</coref> with gastric carcinoma has been accumulating recently, the interaction(s) between <coref ref="C2" type="IDENT" id="C3">EBV</coref> and gastric epithelial cells is/are largely unknown.</sentence>
+<sentence id="S3">In this study, we examined <coref min="tissues" id="C12">seven <coref ref="C3" type="IDENT" id="C4">EBV-</coref>positive gastric carcinoma tissues for viral gene expression at the mRNA level</coref>, from which studies on the EBV oncogenicity in human epithelial cells will benefit.</sentence>
+<sentence id="S4">Reverse transcription-PCR analysis showed that all seven <coref ref="C4" type="IDENT" id="C5">EBV-</coref>positive tumour tissues constitutively expressed EBV nuclear antigen (EBNA) 1 mRNA, but not <coref id="C10">EBNA2 mRNA</coref>.</sentence>
+<sentence id="S5">The EBNA transcription was initiated from <coref min="one" id="C6">one of <coref min="promoters" id="C8">three EBNA promoters</coref></coref>, <coref ref="C6" type="APPOS" id="C7">Qp</coref>: by contrast, <coref ref="C8" type="PART-WHOLE" id="C9">both Cp and Wp</coref> were silent, thus resulting in the lack of <coref ref="C10" type="IDENT" id="C11">EBNA2 mRNA</coref>.</sentence>
+<sentence id="S6">Latent membrane protein (LMP) 2A mRNA was detected in three of <coref ref="C12" min="cases" type="IDENT" id="C13">seven cases;</coref> however, neither LMP1 nor LMP2B mRNA was detected in any of the tumours tested.</sentence>
+<sentence id="S7">Transcripts from the BamHI-A region of the viral genome were detectable in <coref ref="C13" min="cases" type="IDENT" id="C14">all cases</coref>.</sentence>
+<sentence id="S8">BZLF1 mRNA and <coref id="C15">the product</coref>, <coref ref="C15" type="APPOS" id="C16">an immediate-early gene for EBV replication</coref>, was not expressed in any of <coref ref="C14" type="PRON" id="C17">them</coref>, thereby suggesting that the tumour cells carried EBV genomes in a tightly latent form.</sentence>
+<sentence id="S9">These findings further extended our previous data regarding EBV latency in gastric carcinoma cells at the protein level, and have affirmed that the programme of viral gene expression in the tumour more closely resembles 'latency I' represented by Burkitt's lymphoma than 'latency II' represented by the majority of nasopharyngeal carcinomas.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

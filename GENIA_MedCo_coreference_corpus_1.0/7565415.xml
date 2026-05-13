@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7565415">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7565415</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of human immunodeficiency virus type 1 and cytokine gene expression in <coref min="cells" id="C1">myeloid cells</coref> by NF-kappa B/Rel transcription factors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">CD4+ macrophages in tissues such as lung, skin, and lymph nodes, promyelocytic cells in bone marrow, and peripheral blood monocytes serve as important targets and reservoirs for <coref min="replication" id="C2">human immunodeficiency virus type 1 (HIV-1) replication</coref>.</sentence>
+<sentence id="S3"><coref min="cells" id="C3">HIV-1-infected myeloid cells</coref> are often diminished in <coref ref="C3" type="PRON" id="C4">their</coref> ability to participate in chemotaxis, phagocytosis, and intracellular killing.</sentence>
+<sentence id="S4">HIV-1 infection of <coref ref="C1" min="cells" type="IDENT" id="C5">myeloid cells</coref> can lead to the expression of <coref min="receptors" id="C6">surface receptors associated with cellular activation and/or differentiation</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> increase the responsiveness of <coref ref="C5" min="cells" type="IDENT" id="C8">these cells</coref> to cytokines secreted by neighboring cells as well as to bacteria or other pathogens.</sentence>
+<sentence id="S5">Enhancement of <coref ref="C2" min="replication" type="IDENT" id="C9">HIV-1 replication</coref> is related in part to increased DNA-binding activity of cellular transcription factors such as <coref id="C10">NF-kappa B</coref>.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C11">NF-kappa B</coref> binds to the HIV-1 enhancer region of the long terminal repeat and contributes to the inducibility of HIV-1 gene expression in response to multiple activating agents.</sentence>
+<sentence id="S7">Phosphorylation and degradation of <coref id="C12">the cytoplasmic inhibitor I kappa B alpha</coref> are crucial regulatory events in the activation of NF-kappa B DNA-binding activity.</sentence>
+<sentence id="S8">Both N- and C-terminal residues of <coref ref="C12" type="IDENT" id="C13">I kappa B alpha</coref> are required for inducer-mediated degradation.</sentence>
+<sentence id="S9">Chronic HIV-1 infection of <coref ref="C5" min="cells" type="IDENT" id="C14">myeloid cells</coref> leads to constitutive NF-kappa B DNA-binding activity and provides an intranuclear environment capable of perpetuating <coref ref="C9" min="replication" type="IDENT" id="C15">HIV-1 replication</coref>.</sentence>
+<sentence id="S10">Increased intracellular stores of latent NF-kappa B may also result in rapid inducibility of <coref min="expression" id="C16">NF-kappa B-dependent cytokine gene expression</coref>.</sentence>
+<sentence id="S11">In response to secondary pathogenic infections or antigenic challenge, <coref ref="C16" min="expression" type="IDENT" id="C17">cytokine gene expression</coref> is rapidly induced, enhanced, and sustained over prolonged periods in <coref ref="C3" min="cells" type="IDENT" id="C18">HIV-1-infected myeloid cells</coref> compared with uninfected cells.</sentence>
+<sentence id="S12">Elevated levels of several inflammatory cytokines have been detected in the sera of HIV-1-infected individuals.</sentence>
+<sentence id="S13">Secretion of myeloid cell-derived cytokines may both increase virus production and contribute to AIDS-associated disorders.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7888666">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7888666</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin-5 signaling</coref> in <coref id="C2">human eosinophils</coref> involves JAK2 tyrosine kinase and Stat1 alpha.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Signaling by a wide variety of cytokines, including interferons, interleukins, and growth factors, involves activation of <coref id="C3">JAK kinases and Stat (Signal transducers and activators of transcription) proteins</coref>.</sentence>
+<sentence id="S3">At present, not much is known about <coref id="C4">the molecular mechanisms</coref> by <coref ref="C4" type="RELAT" id="C5">which</coref> <coref id="C6">interleukin-5 (IL-5)</coref> exerts <coref ref="C6" type="PRON" id="C7">its</coref> diverse biologic effects.</sentence>
+<sentence id="S4"><coref ref="C2" min="eosinophils" type="IDENT" id="C8">Human eosinophils</coref> are one of the most important target cells for <coref ref="C6" type="IDENT" id="C9">IL-5</coref> and were used here to study <coref ref="C1" min="signaling" type="IDENT" id="C10">IL-5 signaling</coref> in a primary human cell.</sentence>
+<sentence id="S5"><coref ref="C9" type="IDENT" id="C11">IL-5</coref> induced rapid and transient tyrosine phosphorylation of JAK2.</sentence>
+<sentence id="S6">Moreover, <coref ref="C11" type="IDENT" id="C12">IL-5</coref> induced <coref id="C13">at least two DNA-binding complexes</coref>, using nuclear extracts from normal human eosinophils and the IL-6/interferon-gamma response element of the ICAM-1 promoter (ICAM-1 pIRE) in an electromobility shift assay.</sentence>
+<sentence id="S7">From supershift experiments it was concluded that one DNA-binding complex contained <coref id="C14">Stat1 alpha</coref>, probably as a homodimer.</sentence>
+<sentence id="S8"><coref ref="C13" min="complexes" type="IDENT" id="C15">Both DNA-binding complexes</coref> were inhibited by a phosphotyrosine antibody (4G10), suggesting that tyrosine phosphorylation is required for complex formation.</sentence>
+<sentence id="S9">IL-3 and granulocyte-macrophage colony-stimulating factor induced, similar to <coref ref="C12" type="IDENT" id="C16">IL-5</coref>, <coref ref="C15" min="complexes" type="IDENT" id="C17">two DNA-binding complexes in <coref ref="C8" min="eosinophils" type="IDENT" id="C18">human eosinophils</coref></coref>, including <coref ref="C14" type="IDENT" id="C19">Stat1 alpha</coref>.</sentence>
+<sentence id="S10">These data show for the first time that molecular mechanisms of <coref ref="C10" min="signaling" type="IDENT" id="C20">IL-5 signaling</coref> in <coref ref="C18" min="eosinophils" type="IDENT" id="C21">human eosinophils</coref> involve <coref ref="C3" type="IDENT" id="C22">members of the JAK kinase family as well as members of the Stat family</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

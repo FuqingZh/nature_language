@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2146676">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2146676</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stimulation of a human T-cell clone with <coref id="C1">anti-CD3 or tumor necrosis factor</coref> induces <coref id="C2">NF-kappa B translocation</coref> but not <coref id="C3">human immunodeficiency virus 1 enhancer-dependent transcription</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of transiently transfected expression vectors under the control of <coref id="C4">the long terminal repeat (LTR) of <coref id="C5">the human immunodeficiency virus (HIV)</coref> or <coref ref="C5" type="PRON" id="C6">its</coref> enhancer sequence</coref> and <coref ref="C2" min="translocation" type="IDENT" id="C7">the translocation of the HIV enhancer-binding protein NF-kappa B</coref> were analyzed in <coref id="C8">two human T-cell clones</coref> stimulated through <coref ref="C8" type="PRON" id="C9">their</coref> T-cell receptor complex or by <coref id="C10">tumor necrosis factor</coref> or phorbol 12-myristate 13-acetate.</sentence>
+<sentence id="S3">We found a dissociation of <coref ref="C7" min="translocation" type="IDENT" id="C11">NF-kappa B translocation</coref> from transactivation of either <coref ref="C4" type="IDENT" id="C12">the HIV LTR or <coref id="C13">the HIV enhancer</coref></coref>.</sentence>
+<sentence id="S4">Interleukin 2 induced proliferation but not <coref ref="C11" min="translocation" type="IDENT" id="C14">NF-kappa B translocation</coref> or <coref min="transactivation" id="C15">LTR transactivation</coref>.</sentence>
+<sentence id="S5">Phorbol ester or specific antigen recognition induced <coref ref="C15" min="transactivation" type="IDENT" id="C16">HIV LTR transactivation</coref>, whereas stimulation with <coref ref="C1" type="IDENT" id="C17"><coref ref="C10" type="IDENT" id="C18">tumor necrosis factor</coref> or antibody to CD3</coref> did not.</sentence>
+<sentence id="S6"><coref ref="C17" type="IDENT" id="C19">The two latter signals</coref> were nevertheless able to induce <coref ref="C14" min="translocation" type="IDENT" id="C20">NF-kappa B translocation</coref> with <coref id="C21">a pattern in the band-shift assay</coref> indistinguishable from <coref ref="C21" type="PRON" id="C22">that</coref> observed using phorbol ester.</sentence>
+<sentence id="S7">Our finding that induction of NF-kappa B by <coref ref="C17" type="IDENT" id="C23"><coref ref="C18" type="IDENT" id="C24">tumor necrosis factor</coref> or antibody to CD3</coref> is not sufficient to induce <coref ref="C3" min="transcription" type="IDENT" id="C25">HIV enhancer-dependent transcription</coref> in cloned T cells contrasts with results obtained in most lymphoblastoid T-cell lines and indicates that normal T lymphocytes differ from tumoral T cells in terms of requirements for <coref ref="C16" type="IDENT" id="C26">HIV LTR activation</coref>.</sentence>
+<sentence id="S8">Furthermore, our results suggest that events linked to T-cell activation, in addition to <coref ref="C20" min="translocation" type="IDENT" id="C27">NF-kappa B translocation</coref> per se, induce functional interactions of the NF-kappa B complex with <coref ref="C13" min="enhancer" type="IDENT" id="C28">the HIV enhancer</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

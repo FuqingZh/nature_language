@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8506326">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8506326</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular basis of <coref min="deficiency" id="C1">a multiple lymphokine deficiency in <coref min="patient" id="C2">a patient with severe combined immunodeficiency</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously reported that <coref min="t lymphocytes" id="C3">the T lymphocytes of <coref ref="C2" min="child" type="IDENT" id="C4">a child with severe combined immunodeficiency</coref></coref> are defective in <coref min="transcription" id="C5">the transcription of <coref min="genes" id="C6">several lymphokine genes</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> include <coref id="C8"><coref id="C9">IL2</coref>, IL3, IL4, and IL5</coref></coref>, <coref ref="C5" type="RELAT" id="C10">which</coref> encode <coref ref="C8" type="IDENT" id="C11"><coref ref="C9" type="IDENT" id="C12">interleukins 2</coref>, 3, 4, and 5 (IL-2, -3, -4, and -5)</coref>.</sentence>
+<sentence id="S3">To determine whether the defect in <coref ref="C4" type="IDENT" id="C13"><coref ref="C3" min="t lymphocytes" type="IDENT" id="C14">the patient's</coref> T lymphocytes</coref> involved a trans-acting factor common to <coref ref="C6" min="genes" type="IDENT" id="C15">the affected lymphokine genes</coref>, we examined the ability of nuclear factors from <coref ref="C14" min="t lymphocytes" type="IDENT" id="C16"><coref ref="C13" type="IDENT" id="C17">the patient's</coref> T lymphocytes</coref> to bind response elements present in the regulatory region of <coref ref="C11" type="IDENT" id="C18">IL2</coref>.</sentence>
+<sentence id="S4">Nuclear factor NF-kB, activation protein 1 (AP-1), OCT-1, and NF-IL-2B binding activity were normal.</sentence>
+<sentence id="S5">In contrast, the binding of <coref id="C19">the nuclear factor of activated T cells (NF-AT)</coref> to <coref ref="C19" type="PRON" id="C20">its</coref> response element in the IL2 enhancer and to an NF-AT-like response element present in the IL4 enhancer was abnormal.</sentence>
+<sentence id="S6">To ascertain whether the abnormal NF-AT binding activity was related to an impaired function, we transfected <coref ref="C17" type="IDENT" id="C21">patient</coref> and control T lymphocytes with constructs containing the reporter gene encoding chloramphenicol acetyl transferase (CAT) under the control of <coref min="region" id="C22">the entire IL2 regulatory region</coref> or of multimers of individual enhancer sequences.</sentence>
+<sentence id="S7">CAT expression directed by <coref ref="C22" min="region" type="IDENT" id="C23">the IL2 regulatory region</coref> or by a multimer of the NF-AT-binding site was markedly lower in <coref ref="C17" type="IDENT" id="C24">the patient</coref> relative to controls.</sentence>
+<sentence id="S8">In contrast, CAT gene expression directed by a multimer of the OCT-1 proximal (OCT-1p)-binding site was equivalent in <coref ref="C24" type="IDENT" id="C25">patient</coref> and controls.</sentence>
+<sentence id="S9">These results indicate that an abnormality of/or influencing NF-AT may underlie <coref ref="C1" min="deficiency" type="IDENT" id="C26">the multiple lymphokine deficiency in <coref ref="C25" type="IDENT" id="C27">this patient</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7510689">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7510689</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Thrombin</coref> and <coref id="C2">thrombin receptor agonist peptide</coref> induce early events of <coref id="C3">T cell activation</coref> and synergize with TCR cross-linking for <coref id="C4">CD69 expression and interleukin 2 production</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Thrombin stimulation of <coref id="C5">the T leukemic cell line Jurkat</coref> induced a transient increase in <coref id="C6">[Ca2+]i</coref>.</sentence>
+<sentence id="S3">Proteolytic activity of the enzyme was required for this effect since diisopropyl fluorophosphate-thrombin failed to increase <coref ref="C6" type="IDENT" id="C7">[Ca2+]i</coref>.</sentence>
+<sentence id="S4">Furthermore, hirudin and anti-thrombin III inhibited the thrombin-induced [Ca2+]i rise in <coref ref="C5" type="IDENT" id="C8">Jurkat T cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C2" type="IDENT" id="C9">A synthetic thrombin receptor agonist peptide (TRP) of 7 residues (SFLLRNP)</coref> was found to be as effective as <coref ref="C1" type="IDENT" id="C10">thrombin</coref> for <coref id="C11">[Ca2+]i mobilization</coref>, and both agonists induced Ca2+ release exclusively from internal stores.</sentence>
+<sentence id="S6"><coref ref="C10" type="IDENT" id="C12">Thrombin</coref> stimulated tyrosine phosphorylation of several proteins of molecular mass 40, 42, 70, 120, and 130 kDa.</sentence>
+<sentence id="S7">There was a good correlation between thrombin-induced tyrosine phosphorylation of the latter three proteins and <coref ref="C11" min="mobilization" type="IDENT" id="C13">Ca2+ mobilization</coref>.</sentence>
+<sentence id="S8"><coref ref="C12" type="IDENT" id="C14">Thrombin</coref> and <coref ref="C9" type="IDENT" id="C15">TRP</coref> also caused translocation of protein kinase C from the cytosol to the plasma membrane.</sentence>
+<sentence id="S9">As a likely consequence of these events, <coref ref="C14" type="IDENT" id="C16">thrombin</coref> activated the nuclear factor NF-kB.</sentence>
+<sentence id="S10"><coref id="C17">Several cell lines of hematopoietic origin</coref> including the leukemic T cell line HPB.ALL and the erythroleukemic cell line K562 were responsive to <coref ref="C16" type="IDENT" id="C18">thrombin</coref>, whereas <coref ref="C17" type="PRON" id="C19">others</coref> such as <coref id="C20">THP1</coref>, <coref ref="C20" type="APPOS" id="C21">a myelomonocytic cell line</coref>, and <coref id="C22">BL2</coref>, <coref ref="C22" type="APPOS" id="C23">a Burkitt lymphoma</coref> were refractory to <coref ref="C18" type="IDENT" id="C24">thrombin</coref> or TRP stimulation.</sentence>
+<sentence id="S11">The magnitude of <coref id="C25">the thrombin response</coref> in the different cell types paralleled <coref id="C26">the expression of the thrombin receptor mRNA</coref>.</sentence>
+<sentence id="S12">We found that <coref ref="C3" min="activation" type="IDENT" id="C27">activation of <coref ref="C8" min="cells" type="IDENT" id="C28">Jurkat T cells</coref></coref> by a combination of phytohemagglutinin and phorbol 12-myristate 13-acetate led to a dramatic inhibition of <coref ref="C26" min="expression" type="IDENT" id="C29">thrombin receptor mRNA expression</coref> and to a concomitant loss of <coref ref="C25" min="response" type="IDENT" id="C30">the thrombin response</coref>.</sentence>
+<sentence id="S13">Finally, we demonstrate that <coref ref="C24" type="IDENT" id="C31">thrombin</coref> and <coref ref="C15" type="IDENT" id="C32">TRP</coref> enhanced <coref ref="C4" type="IDENT" id="C33">CD69 expression and interleukin 2 production</coref> induced by T cell receptor cross-linking in both Jurkat T cells and peripheral blood lymphocytes.</sentence>
+<sentence id="S14">These findings highlight the role of <coref ref="C31" type="IDENT" id="C34">thrombin</coref> as a potential regulator of <coref ref="C27" min="activation" type="IDENT" id="C35">T lymphocyte activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

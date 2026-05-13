@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9139081">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9139081</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Detection of <coref min="dna" id="C1">adenovirus DNA</coref> in <coref min="cells" id="C2">peripheral blood mononuclear cells</coref> by polymerase chain reaction assay.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">Adenovirus</coref> can establish <coref min="infections" id="C4">persistent infections</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> may reactivate and cause disease in immunocompromised hosts.</sentence>
+<sentence id="S3">Lymphocytes have been postulated to serve as a site of adenoviral persistence based upon the ability to isolate <coref ref="C3" type="IDENT" id="C6">adenovirus</coref> from tonsils and to detect <coref ref="C1" min="dna" type="IDENT" id="C7">adenovirus DNA</coref> by Southern blot hybridization in <coref ref="C2" type="IDENT" id="C8">peripheral blood mononuclear cells (PBMC)</coref>.</sentence>
+<sentence id="S4">To test this hypothesis, a more sensitive and specific polymerase chain reaction (PCR) assay was developed to detect <coref ref="C7" min="dna" type="IDENT" id="C9">adenovirus DNA</coref>.</sentence>
+<sentence id="S5">Two sets of nested primers were designed to conserved sequences in the adenovirus E1A and hexon genes.</sentence>
+<sentence id="S6"><coref min="primers" id="C10">The E1A and hexon primers</coref> amplified DNA from representative adenoviral serotypes in all six adenoviral groups (A-F).</sentence>
+<sentence id="S7"><coref ref="C10" min="primers" type="IDENT" id="C11">Both primers</coref> detected a single copy of the adenovirus type 2 genome but were less sensitive for the group B type 35.</sentence>
+<sentence id="S8">None of 33 PBMC specimens from healthy adults and only one of 40 pediatric samples was positive (at a low level) for <coref ref="C9" min="dna" type="IDENT" id="C12">adenovirus DNA</coref> by nested PCR assay.</sentence>
+<sentence id="S9">In comparison, PBMC from two children with fatal adenoviral infection were both strongly positive for <coref ref="C12" min="dna" type="IDENT" id="C13">adenovirus DNA</coref>.</sentence>
+<sentence id="S10">It is concluded that, in contrast to a previous study, <coref ref="C8" type="IDENT" id="C14">PBMC</coref> are not a common site of persistent group C adenoviral infection.</sentence>
+<sentence id="S11">In addition, assay of <coref ref="C14" type="IDENT" id="C15">PBMC</coref> by the adenovirus-specific PCR may help detect early invasive disease and warrants further evaluation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

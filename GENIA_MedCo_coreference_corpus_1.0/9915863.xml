@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9915863">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9915863</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Role of <coref id="C1">Egr-2</coref> in up-regulation of Fas ligand in normal T cells and aberrant double-negative lpr and gld T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We previously identified <coref min="element" id="C2">a Fas ligand regulatory element (FLRE) in the Fas ligand (fasL) promoter</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> binds <coref min="proteins" id="C4">Egr family proteins</coref> and demonstrated that <coref id="C5">Egr-3</coref> (PILOT) but not <coref id="C6">Egr-1</coref> (NGFI-A, Krox-24, Tis-8, and Zif-268) induces transcription of <coref id="C7">fasL</coref>.</sentence>
+<sentence id="S3"><coref min="cells" id="C8">The aberrant CD4(-)CD8(-) T cells from lpr/lpr and gld/gld mice</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> have mutations in the genes encoding Fas and <coref ref="C7" type="IDENT" id="C10">FasL</coref>, respectively, have an activated phenotype and constitutively express high levels of fasL mRNA, prompting us to ask what role if any <coref type="IDENT" id="C11">the FLRE</coref> and <coref ref="C4" min="proteins" type="IDENT" id="C12">Egr family proteins</coref> have in this aberrant expression of <coref ref="C10" type="IDENT" id="C13">fasL</coref>.</sentence>
+<sentence id="S4">Unstimulated MRL-lpr/lpr and C3H-gld/gld CD4(-)CD8(-) T cells constitutively contained high levels of <coref min="proteins" id="C14"><coref min="proteins" id="C15">two proteins</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> bound to <coref ref="C11" type="IDENT" id="C17">the FLRE</coref></coref>.</sentence>
+<sentence id="S5">Supershift analysis revealed <coref ref="C14" min="proteins" type="IDENT" id="C18">these proteins</coref> to be <coref ref="C18" type="IDENT" id="C19"><coref ref="C6" type="IDENT" id="C20">Egr-1</coref> and <coref ref="C1" type="IDENT" id="C21">Egr-2</coref></coref> (Krox-20); <coref ref="C5" type="IDENT" id="C22">Egr-3</coref> was not detected.</sentence>
+<sentence id="S6">Activation of normal lymph node cells resulted in increased expression of Egr-1, -2, and -3.</sentence>
+<sentence id="S7">As with <coref ref="C22" type="IDENT" id="C23">egr-3</coref>, expression of <coref ref="C21" type="IDENT" id="C24">egr-2</coref> was blocked by cyclosporin A.</sentence>
+<sentence id="S8">Although overexpressed Egr-1 was ineffective, overexpressed Egr-2 was as potent as <coref ref="C23" type="IDENT" id="C25">Egr-3</coref> in inducing fasL promoter-dependent reporter constructs in T cell hybridomas and <coref min="cells" id="C26">HeLa cells</coref>, and both up-regulated endogenous fasL mRNA in <coref ref="C26" min="cells" type="IDENT" id="C27">HeLa cells</coref>.</sentence>
+<sentence id="S9">FasL-dependent reporter constructs in MRL-lpr/lpr and C3H-gld/gld CD4(-)CD8(-) T cells were constitutively active, and this activity was largely prevented by mutation of the critical Egr family binding element.</sentence>
+<sentence id="S10">Thus, <coref ref="C24" type="IDENT" id="C28">Egr-2</coref>, in addition to <coref ref="C25" type="IDENT" id="C29">Egr-3</coref>, regulates FasL expression in activated normal T cells, and <coref ref="C28" type="IDENT" id="C30">Egr-2</coref> is likely to play a direct role in aberrant fasL up-regulation in lpr/lpr and gld/gld CD4(-)CD8(-) T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

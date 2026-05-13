@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2006697">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2006697</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="number" id="C1"><coref min="glucocorticoid receptor" id="C2">Lymphocyte glucocorticoid receptor</coref> number</coref> in <coref id="C3">posttraumatic stress disorder</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: <coref id="C4">The authors'</coref> objective was to investigate the possibility that <coref min="changes" id="C5"><coref ref="C2" min="glucocorticoid receptor" type="OTHER" id="C6">glucocorticoid receptor</coref> changes</coref> may be involved in <coref min="dysregulation" id="C7">the dysregulation of <coref min="axis" id="C8"><coref id="C9">the hypothalamic-pituitary-adrenal (HPA)</coref> axis</coref> in <coref ref="C3" type="IDENT" id="C10">posttraumatic stress disorder (PTSD)</coref></coref>.</sentence>
+<sentence id="S3">METHOD: <coref ref="C4" type="PRON" id="C11">They</coref> measured <coref ref="C1" min="number" type="OTHER" id="C12">the number of lymphocyte cytosolic glucocorticoid receptors</coref> and plasma cortisol concentrations in <coref min="veterans" id="C13">15 consecutively admitted male combat Vietnam veterans with <coref ref="C10" type="IDENT" id="C14">PTSD</coref></coref> and in <coref min="comparison group" id="C15">a normal comparison group of 11 subjects</coref>.</sentence>
+<sentence id="S4">RESULTS: Both <coref ref="C13" type="IDENT" id="C16">the patients</coref> and <coref ref="C15" min="subjects" type="IDENT" id="C17">the normal comparison subjects</coref> showed a morning-to-afternoon decline in <coref ref="C6" min="glucocorticoid receptor" type="OTHER" id="C18">glucocorticoid receptor</coref> concentrations, paralleling the normal diurnal decline in <coref min="levels" id="C19">cortisol levels</coref>.</sentence>
+<sentence id="S5"><coref ref="C12" min="number" type="OTHER" id="C20">The number of <coref ref="C18" min="glucocorticoid receptors" type="OTHER" id="C21">glucocorticoid receptors</coref></coref> was 63% greater in the morning and 26% greater in the afternoon in <coref ref="C16" type="IDENT" id="C22">the patients with <coref ref="C14" type="IDENT" id="C23">PTSD</coref></coref> than in <coref ref="C17" min="subjects" type="IDENT" id="C24">the normal subjects</coref>.</sentence>
+<sentence id="S6">No group differences in <coref ref="C19" min="levels" type="IDENT" id="C25">cortisol levels</coref> were observed, nor were <coref ref="C20" min="number" type="OTHER" id="C26"><coref ref="C21" min="glucocorticoid receptor" type="OTHER" id="C27">glucocorticoid receptor</coref> number</coref> and <coref ref="C25" min="levels" type="IDENT" id="C28">cortisol levels</coref> correlated.</sentence>
+<sentence id="S7">The number of morning glucocorticoid receptors was positively correlated with symptoms of <coref ref="C23" type="IDENT" id="C29">PTSD</coref> and anxiety.</sentence>
+<sentence id="S8">CONCLUSIONS: These results provide further evidence for <coref ref="C7" min="dysregulation" type="IDENT" id="C30">a dysregulation of <coref ref="C8" min="axis" type="IDENT" id="C31">the HPA axis</coref> in <coref ref="C29" type="IDENT" id="C32">PTSD</coref></coref>.</sentence>
+<sentence id="S9"><coref id="C33">The finding</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> <coref ref="C22" type="OTHER" id="C35">patients with <coref ref="C32" type="IDENT" id="C36">PTSD</coref></coref> had a substantially greater number of <coref ref="C27" min="glucocorticoid receptors" type="OTHER" id="C37">lymphocyte glucocorticoid receptors</coref> than <coref ref="C24" min="subjects" type="OTHER" id="C38">normal comparison subjects</coref> is consistent with <coref ref="C4" type="IDENT" id="C39">the authors'</coref> previous observations of low 24-hour urinary cortisol excretion in <coref ref="C35" min="subjects" type="IDENT" id="C40">subjects with <coref ref="C36" type="IDENT" id="C41">PTSD</coref></coref>.</sentence>
+<sentence id="S10">Furthermore, <coref ref="C5" min="changes" type="OTHER" id="C42"><coref min="Changes" id="C43"><coref ref="C37" min="receptor" type="OTHER" id="C44">the receptor</coref> changes</coref> observed</coref> are opposite of <coref ref="C44" type="PRON" id="C45">those</coref> reported in major depressive disorder.</sentence>
+<sentence id="S11">The present data, along with other findings of <coref ref="C9" type="IDENT" id="C46">HPA</coref> abnormalities in <coref ref="C41" type="IDENT" id="C47">PTSD</coref>, support the possibility of a greater negative feedback sensitivity at one or more levels of <coref ref="C31" min="HPA axis" type="IDENT" id="C48">the <coref ref="C46" type="IDENT" id="C49">HPA</coref> axis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

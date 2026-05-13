@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10086725">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10086725</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">MDS1/EVI1</coref> enhances <coref min="signaling" id="C2">TGF-beta1 signaling</coref> and strengthens <coref ref="C1" type="PRON" id="C3">its</coref> growth-inhibitory effect but <coref min="protein" id="C4">the leukemia-associated fusion protein AML1/MDS1/EVI1</coref>, <coref ref="C4" min="product" type="APPOS" id="C5">product of the t(3;21)</coref>, abrogates growth-inhibition in response to <coref id="C6">TGF-beta1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C7">MDS1/EVI1</coref>, located on chromosome 3 band q26, encodes a zinc-finger DNA-binding transcription activator not detected in normal hematopoietic cells but expressed in several normal tissues.</sentence>
+<sentence id="S3"><coref ref="C7" type="IDENT" id="C8">MDS1/EVI1</coref> is inappropriately activated in myeloid leukemias following <coref min="rerrangements" id="C9">chromosomal rearrangements involving band 3q26</coref>.</sentence>
+<sentence id="S4"><coref ref="C9" type="IDENT" id="C10">The rearrangements</coref> lead either to gene truncation, and to expression of <coref min="repressor" id="C11">the transcription repressor EVI1</coref>, as seen in the t(3;3)(q21;q26) and inv(3)(q21q26), or to <coref min="fusion" id="C12">gene fusion, as seen in the t(3;21)(q26;q22)</coref> <coref ref="C12" type="RELAT" id="C13">which</coref> results in <coref ref="C4" min="protein" type="IDENT" id="C14">the fusion protein AML1/MDS1/EVI1</coref>.</sentence>
+<sentence id="S5"><coref ref="C14" min="protein" type="IDENT" id="C15">This fusion protein</coref> contains the DNA-binding domain of <coref min="transcription factor" id="C16">the transcription factor AML1</coref> fused in-frame to <coref ref="C8" min="mds1/evl1" type="IDENT" id="C17">the entire MDS1/EVI1</coref> with the exclusion of <coref ref="C17" type="PRON" id="C18">its</coref> first 12 amino acids.</sentence>
+<sentence id="S6">In this report, we have analyzed the response of the hematopoietic precursor cell line 32Dcl3, expressing either <coref ref="C17" min="protein" type="IDENT" id="C19">the normal protein MDS1/EVI1</coref> or <coref ref="C15" min="protein" type="IDENT" id="C20">the fusion protein AML1/MDS1/EVI1</coref>, to <coref id="C21">factors</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> control cell differentiation or cell replication.</sentence>
+<sentence id="S7"><coref min="cells" id="C23">The 32Dcl3 cells</coref> are IL-3-dependent for growth and <coref ref="C23" type="PRON" id="C24">they</coref> differentiate into granulocytes when exposed to <coref id="C25">G-CSF</coref>.</sentence>
+<sentence id="S8"><coref ref="C23" type="PRON" id="C26">They</coref> are growth-inhibited by <coref ref="C6" type="IDENT" id="C27">TGF-beta1</coref>.</sentence>
+<sentence id="S9">We show that whereas <coref min="expression" id="C28">the expression of <coref ref="C19" type="IDENT" id="C29">MDS1/EVI1</coref></coref> has no effect on granulocytic differentiation induced by <coref ref="C25" type="IDENT" id="C30">G-CSF</coref>, <coref min="expression" id="C31">expression of <coref ref="C20" type="IDENT" id="C32">AML1/MDS1/EVI1</coref></coref> blocks differentiation resulting in cell death.</sentence>
+<sentence id="S10">This effect is similar to that previously described by others for <coref min="cells" id="C33">32Dcl3 cells</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> express transgenic Evil.</sentence>
+<sentence id="S11">Furthermore, we show that whereas <coref ref="C31" min="expression" type="IDENT" id="C35">the expression of <coref ref="C32" min="protein" type="IDENT" id="C36">the fusion protein AML1/MDS1/EVI1</coref></coref> completely abrogates <coref min="effect" id="C37">the growth-inhibitory effect of <coref ref="C27" type="IDENT" id="C38">TGF-beta1</coref></coref> and allows <coref ref="C23" min="cells" type="IDENT" id="C39">32Dcl3 cells</coref> to proliferate, <coref ref="C28" min="expression" type="IDENT" id="C40">expression of <coref ref="C29" min="protein" type="IDENT" id="C41">the normal protein MDS1/EVI1</coref></coref> has the opposite effect, and <coref ref="C40" type="PRON" id="C42">it</coref> strengthens the response of cells to <coref ref="C37" min="effect" type="IDENT" id="C43">the growth-inhibitory effect of <coref ref="C38" type="IDENT" id="C44">TGF-beta1</coref></coref>.</sentence>
+<sentence id="S12">By using the yeast two-hybrid system, we also show that <coref ref="C11" min="evl1" type="IDENT" id="C45">EVI1 (contained in its entirety in MDS1/EVI1 and AML1/MDS1/EVI1)</coref> physically interacts with <coref id="C46">SMAD3</coref>, <coref ref="C46" type="RELAT" id="C47">which</coref> is an intracellular mediator of <coref ref="C2" min="signaling" type="IDENT" id="C48">TGF-beta1 signaling</coref>.</sentence>
+<sentence id="S13">Finally, we have correlated the response of the cells to <coref ref="C30" type="IDENT" id="C49">G-CSF</coref> or <coref ref="C44" type="IDENT" id="C50">TGF-beta1</coref> with the ability of <coref min="proteins" id="C51">the normal and fusion proteins</coref> to activate or repress <coref id="C52">promoters</coref> <coref ref="C52" type="RELAT" id="C53">which</coref> <coref ref="C51" type="PRON" id="C54">they</coref> can directly regulate by binding to the promoter site.</sentence>
+<sentence id="S14">We propose that mutations of <coref ref="C41" type="IDENT" id="C55">MDS1/EVI1</coref> either by gene truncation resulting in <coref ref="C45" min="repressor" type="IDENT" id="C56">the transcription repressor EVI1</coref> or by gene fusion to <coref ref="C16" type="IDENT" id="C57">AML1</coref> lead to an altered cellular response to <coref min="factors" id="C58">growth and differentiation factors</coref> <coref ref="C58" type="RELAT" id="C59">that</coref> could result in leukemic transformation.</sentence>
+<sentence id="S15">The different response of myeloid cells ectopically expressing the normal or the fusion protein to <coref id="C60"><coref ref="C49" type="IDENT" id="C61">G-CSF</coref> and <coref ref="C50" type="IDENT" id="C62">TGF-beta1</coref></coref> could depend on the different transactivation properties of <coref ref="C60" min="proteins" type="IDENT" id="C63">these proteins</coref> resulting in divergent expression of downstream genes regulated by <coref ref="C51" min="proteins" type="IDENT" id="C64">the two proteins</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2148290">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2148290</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Lymphoid specific gene expression of <coref id="C1">the adenovirus early region 3 promoter</coref> is mediated by NF-kappa B binding motifs.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A primary site of infection by human adenoviruses is <coref id="C2">lymphoid cells</coref>.</sentence>
+<sentence id="S3">However, analysis of <coref id="C3">the viral control elements and the cellular factors</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> regulate adenoviral gene expression in <coref ref="C2" type="IDENT" id="C5">lymphocytes</coref> has not been reported.</sentence>
+<sentence id="S4"><coref id="C6">The adenovirus early region 3 (ES) gene products</coref> are involved in the maintenance of viral persistence by complexing with the class I MHC antigens, thus preventing <coref ref="C6" type="PRON" id="C7">their</coref> cell surface expression with a resultant decrease in host immunologic destruction.</sentence>
+<sentence id="S5">To determine whether different cellular factors were involved in E3 regulation in <coref ref="C5" type="IDENT" id="C8">lymphocytes</coref> as compared with <coref id="C9">HeLa cells</coref>, both DNA binding and transfection analysis with <coref ref="C1" min="promoter" type="IDENT" id="C10">the E3 promoter</coref> in both cell types were performed.</sentence>
+<sentence id="S6">These studies detected <coref id="C11">two novel domains referred to as L1 and L2</coref> with a variety of lymphoid but not HeLa extracts.</sentence>
+<sentence id="S7">Each of these domains possessed strong homology to motifs previously found to bind the cellular factor NF-kappa B.</sentence>
+<sentence id="S8">Transfections of E3 constructs linked to the chloramphenicol acetyltransferase gene revealed that <coref id="C12">mutagenesis of the distal NF-kappa B motif (L2)</coref> had minimal effects on promoter expression in <coref ref="C9" type="IDENT" id="C13">HeLa cells</coref>, but resulted in dramatic decreases in expression by <coref ref="C8" type="IDENT" id="C14">lymphoid cells</coref>.</sentence>
+<sentence id="S9">In contrast, mutagenesis of proximal NF-kappa B motif (L1) had minimal effects on gene expression in both HeLa cells and lymphoid cells but resulted in a small, but reproducible, increase in gene expression in <coref ref="C14" min="cells" type="IDENT" id="C15">lymphoid cells</coref> when coupled to <coref ref="C12" type="IDENT" id="C16">the L2 mutation</coref>.</sentence>
+<sentence id="S10">Reversing the position and subsequent <coref ref="C11" min="domains" type="IDENT" id="C17">mutagenesis of the L1 and L2 domains</coref> indicated that the primary sequence of <coref ref="C17" type="IDENT" id="C18">these motifs</coref> rather than <coref ref="C18" type="PRON" id="C19">their</coref> position in <coref ref="C1" min="promoter" type="IDENT" id="C20">the E3 promoter</coref> was critical for regulating gene expression.</sentence>
+<sentence id="S11">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

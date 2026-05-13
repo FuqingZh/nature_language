@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8186461">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8186461</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Calcineurin potentiates activation of the granulocyte-macrophage colony-stimulating factor gene in T cells: involvement of the conserved lymphokine element 0.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref> and <coref id="C2">interleukin-2 (IL-2)</coref> are produced by stimulation with <coref id="C3">phorbol-12-myristate acetate (PMA)</coref> and calcium ionophore (A23187) in human T cell leukemia Jurkat cells.</sentence>
+<sentence id="S3">The expression of <coref ref="C1" type="IDENT" id="C4">GM-CSF</coref> and <coref ref="C2" type="IDENT" id="C5">IL-2</coref> is inhibited by immunosuppressive drugs such as <coref id="C6">cyclosporin A (CsA)</coref> and FK506.</sentence>
+<sentence id="S4">Earlier studies on the IL-2 gene expression showed that overexpression of <coref id="C7">calcineurin (CN)</coref>, <coref ref="C7" min="phosphatase" type="APPOS" id="C8">a Ca2+/calmodulin-dependent protein phosphatase</coref>, can stimulate transcription from <coref id="C9">the IL-2 promoter</coref> through <coref id="C10">the NF-AT-binding site</coref>.</sentence>
+<sentence id="S5">In this study, we obtained <coref id="C11">evidence</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> transfection of the cDNAs for CN A (catalytic) and CN B (regulatory) subunits also augments transcription from <coref id="C13">the GM-CSF promoter</coref> and recovers the transcription inhibited by <coref ref="C6" type="IDENT" id="C14">CsA</coref>.</sentence>
+<sentence id="S6">The constitutively active type of <coref id="C15">the CN A subunit</coref>, <coref ref="C15" type="RELAT" id="C16">which</coref> lacks the auto-inhibitory and calmodulin-binding domains, acts in <coref min="synergy" id="C17">synergy with <coref ref="C3" type="IDENT" id="C18">PMA</coref></coref> to activate transcription from <coref ref="C13" type="IDENT" id="C19">the GM-CSF promoter</coref>.</sentence>
+<sentence id="S7">We also found that the active CN partially replaces calcium ionophore in <coref ref="C17" min="synergy" type="IDENT" id="C20">synergy with <coref ref="C18" type="IDENT" id="C21">PMA</coref></coref> to induce expression of endogenous GM-CSF and IL-2.</sentence>
+<sentence id="S8">By multimerizing the regulatory elements of <coref ref="C19" type="IDENT" id="C22">the GM-CSF promoter</coref>, we found that one of the target sites for the CN action is <coref id="C23">the conserved lymphokine element 0 (CLE0)</coref>, located at positions between -54 and -40.</sentence>
+<sentence id="S9">Mobility shift assays showed that <coref ref="C23" min="sequence" type="OTHER" id="C24">the CLE0 sequence</coref> has an AP1-binding site and is associated with an NF-AT-like factor, termed NF-CLE0 gamma.</sentence>
+<sentence id="S10">NF-CLE0 gamma binding is induced by PMA/A23187 and is inhibited by treatment with <coref ref="C14" type="IDENT" id="C25">CsA</coref>.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C7" type="IDENT" id="C26">CN</coref> is involved in the coordinated induction of <coref ref="C1" type="IDENT" id="C27">the GM-CSF</coref> and IL-2 genes and that <coref ref="C24" min="sequence" type="OTHER" id="C28">the CLE0 sequence of the GM-CSF gene</coref> is a functional analogue of <coref ref="C10" type="IDENT" id="C29">the NF-AT-binding site in the IL-2 promoter</coref>, <coref ref="C29" type="RELAT" id="C30">which</coref> mediates signals downstream of T cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

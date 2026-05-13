@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1827138">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1827138</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning of <coref id="C1">murine <coref id="C2">TCF-1</coref></coref>, <coref ref="C1" type="APPOS" id="C3">a T cell-specific transcription factor interacting with functional motifs in <coref id="C4">the CD3-epsilon</coref> and <coref min="enhancers" id="C5">T cell receptor alpha enhancers</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" type="IDENT" id="C6">CD3-epsilon</coref> gene expression is confined to <coref min="lineage" id="C7">the T cell lineage</coref>.</sentence>
+<sentence id="S3">We have recently identified and cloned <coref ref="C9" min="factor" type="APPOS" id="C8">a human transcription factor</coref>, <coref ref="C2" type="IDENT" id="C9">TCF-1</coref>, <coref ref="C9" type="RELAT" id="C10">that</coref> binds to a functional element in the T lymphocyte-specific enhancer of <coref ref="C6" type="IDENT" id="C11">CD3-epsilon</coref>.</sentence>
+<sentence id="S4">In a panel of human cell lines, <coref min="expression" id="C12"><coref ref="C9" type="IDENT" id="C13">TCF-1</coref> expression</coref> was restricted to <coref ref="C7" min="cells" type="IDENT" id="C14">T lineage cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C13" type="IDENT" id="C15">TCF-1</coref> belonged to <coref min="family" id="C16">a novel family of genes</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> contain the so-called <coref min="box" id="C18">high mobility group 1 (HMG) box</coref>.</sentence>
+<sentence id="S6">Here we report the cloning of <coref ref="C1" type="IDENT" id="C19">murine <coref ref="C15" type="IDENT" id="C20">TCF-1</coref></coref>.</sentence>
+<sentence id="S7">Two splice alternatives were identified that were not previously observed in <coref ref="C8" type="IDENT" id="C21">human <coref ref="C20" type="IDENT" id="C22">TCF-1</coref></coref>.</sentence>
+<sentence id="S8">Murine and <coref ref="C21" type="IDENT" id="C23">human <coref ref="C22" type="IDENT" id="C24">TCF-1</coref></coref> displayed a 95.5% overall amino acid homology.</sentence>
+<sentence id="S9">Recombinant murine and <coref ref="C23" type="IDENT" id="C25">human <coref ref="C24" type="IDENT" id="C26">TCF-1</coref></coref> recognized the same sequence motif in <coref ref="C11" min="enhancer" type="OTHER" id="C27">the CD3-epsilon enhancer</coref> as judged by gel retardation and methylation interference assays.</sentence>
+<sentence id="S10">With the murine cDNA clones several aspects of <coref ref="C26" type="IDENT" id="C28">TCF-1</coref> were analyzed.</sentence>
+<sentence id="S11">First, <coref min="analysis" id="C29">deletion analysis</coref> revealed <coref ref="C29" type="RELAT" id="C30">that</coref> a region of <coref ref="C28" type="IDENT" id="C31">TCF-1</coref> containing <coref ref="C18" min="box" type="IDENT" id="C32">the HMG box</coref> was sufficient for sequence-specific binding.</sentence>
+<sentence id="S12">Second, by high stringency Northern blotting and in situ hybridization, <coref ref="C12" min="expression" type="IDENT" id="C33"><coref ref="C31" type="IDENT" id="C34">TCF-1</coref> expression</coref> was shown to be confined to the thymus and to the T cell areas of the spleen.</sentence>
+<sentence id="S13">Third, <coref ref="C34" type="IDENT" id="C35">TCF-1</coref> bound specifically to a functional T cell-specific element in <coref ref="C5" min="enhancer" type="IDENT" id="C36">the T cell receptor alpha <coref ref="C36" type="OTHER" id="C37">(TCR-alpha)</coref> enhancer</coref>.</sentence>
+<sentence id="S14">The T lineage-specific expression and the affinity for functional motifs in <coref ref="C37" type="IDENT" id="C38">the TCR-alpha</coref> and <coref ref="C27" min="enhancers" type="IDENT" id="C39">CD3-epsilon enhancers</coref> imply an important role for <coref ref="C35" type="IDENT" id="C40">TCF-1</coref> in the establishment of the mature T cell phenotype.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

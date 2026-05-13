@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8662666">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8662666</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">DNA triplex formation selectively inhibits granulocyte-macrophage colony-stimulating factor gene expression in <coref id="C7">human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">Granulocyte-macrophage colony-stimulating factor (GM-CSF)</coref> is <coref min="factor" id="C2">a hemopoietic growth factor</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> is expressed in activated T cells, fibroblasts, macrophages, and endothelial cells.</sentence>
+<sentence id="S3">Although <coref ref="C1" type="IDENT" id="C4">GM-CSF</coref> does not appear to be essential for normal hemopoiesis, overexpression of <coref ref="C4" type="IDENT" id="C5">GM-CSF</coref> has been implicated in the pathogenesis of some diseases such as myeloid leukemia and chronic inflammation.</sentence>
+<sentence id="S4">An NF-kappaB/Rel binding site within <coref min="promoter" id="C6">the GM-CSF promoter</coref>, termed <coref ref="C6" min="element" type="IDENT" id="C13">the kappaB element</coref> appears to be important for controlling expression in reporter gene assays in response to a number of stimuli in <coref ref="C7" type="IDENT" id="C8">T cells</coref>.</sentence>
+<sentence id="S5">We investigated oligonucleotide-directed triple helix formation across this regulatory sequence as a potential tool to inhibit GM-CSF gene transcription.</sentence>
+<sentence id="S6"><coref id="C9">A 15-base oligonucleotide</coref>, <coref ref="C9" type="APPOS" id="C10">GM3</coref>, was targeted to a purine-rich region in <coref ref="C6" min="promoter" type="OTHER" id="C11">the GM-CSF proximal promoter</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> overlaps <coref ref="C13" type="IDENT" id="C14">the kappaB element</coref>.</sentence>
+<sentence id="S7">Gel mobility shift assays and DNase I footprinting demonstrated that <coref ref="C10" type="IDENT" id="C15">GM3</coref> formed a sequence-specific collinear triplex with <coref ref="C15" type="PRON" id="C16">its</coref> double-stranded DNA target.</sentence>
+<sentence id="S8">Triplex formation by <coref ref="C15" type="IDENT" id="C17">GM3</coref> blocked recombinant and nuclear NF-kappaB proteins binding to <coref ref="C11" min="element" type="IDENT" id="C18">the GM-CSF element</coref>.</sentence>
+<sentence id="S9"><coref ref="C17" type="IDENT" id="C19">GM3</coref> also caused selective inhibition of the human T-cell lymphotrophic virus-1 Tax transactivator-induced luciferase activity from a reporter construct driven by <coref ref="C6" min="promoter" type="IDENT" id="C20">the GM-CSF promoter</coref> in <coref id="C22">Jurkat T cells</coref>.</sentence>
+<sentence id="S10">Finally, <coref ref="C19" type="IDENT" id="C21">GM3</coref> greatly reduced the concentration of endogenous GM-CSF mRNA induced by different stimuli in <coref ref="C22" type="IDENT" id="C23">Jurkat T cells</coref> but did not affect interleukin 3 mRNA levels in <coref ref="C23" type="IDENT" id="C24">the same cells</coref>.</sentence>
+<sentence id="S11">We conclude that <coref ref="C13" min="element" type="IDENT" id="C26">the kappaB element in <coref ref="C20" min="promoter" type="IDENT" id="C25">the GM-CSF promoter</coref></coref> plays a central role in the transcriptional activation of the endogenous GM-CSF gene.</sentence>
+<sentence id="S12">Colinear triplex formation acts as a selective transcriptional repressor of the GM-CSF gene and may have potential therapeutic application in cases of undesirable overexpression of <coref ref="C5" type="IDENT" id="C27">this protein</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

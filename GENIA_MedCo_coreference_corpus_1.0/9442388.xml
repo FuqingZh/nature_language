@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9442388">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9442388</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inefficient termination of antigen responses in <coref min="mice" id="C1">NF-ATp-deficient mice</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In order to elucidate the role of <coref id="C2">NF-ATp</coref>, <coref ref="C2" min="members" type="APPOS" id="C3">one of the most prominent members of family of NF-AT transcription factors in peripheral T lymphocytes</coref>, in T cell activation and differentiation we created <coref ref="C1" min="mice" type="IDENT" id="C4">NF-ATp-deficient mice</coref> by gene targeting.</sentence>
+<sentence id="S3"><coref ref="C4" min="mice" type="IDENT" id="C5">Such NF-ATp-/- mice</coref> are born and appear to develop a normal immune system.</sentence>
+<sentence id="S4">Apart from clear-cut defects in the synthesis of mRNAs for Th2-type lymphokines, such as IL-4, IL-5, IL-10 and IL-13, in primary and secondary stimulations of spleen cells in vitro, of a distinct impaired deletion of V beta 11+/CD4+ T lymphocytes from <coref ref="C5" min="mice" type="IDENT" id="C6">these mice</coref> was detected after superantigen injection.</sentence>
+<sentence id="S5">Moreover, NF-ATp-/- mice older than 6 weeks show an 2-5 fold increase in number of lymphocytes.</sentence>
+<sentence id="S6">This is correlated with an increased expression of activation markers CD44 and CD69 and decreased expression of CD62.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

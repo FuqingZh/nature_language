@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1510878">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1510878</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="stimulation" id="C1">Mitogen stimulation of <coref id="C2">T-cells</coref></coref> increases <coref min="protein levels" id="C3">c-Fos and c-Jun protein levels</coref>, <coref id="C4">AP-1 binding and AP-1 transcriptional activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have analysed the effect of <coref id="C5">mitogenic lectins</coref> on <coref ref="C3" min="protein levels" type="IDENT" id="C6">c-Fos and c-Jun protein levels</coref> as well as on <coref ref="C4" type="OTHER" id="C7">activator protein-1 (AP-1) binding and enhancer activity</coref> in <coref ref="C2" type="OTHER" id="C8">Jurkat T-cells</coref>.</sentence>
+<sentence id="S3">Both <coref ref="C6" min="protein levels" type="IDENT" id="C9">c-Fos and c-Jun protein levels</coref> were increased after <coref min="stimulation" id="C10">Con A and PHA stimulation</coref>.</sentence>
+<sentence id="S4">Since T-cell stimulation increases <coref min="levels" id="C11">both intracellular Ca2+ and cAMP levels</coref> and activates <coref id="C12">protein kinase C (PKC)</coref>, the possible involvement of <coref ref="C11" min="intracellular messengers" type="IDENT" id="C13">these intracellular messengers in c-Fos and c-Jun induction</coref> was tested.</sentence>
+<sentence id="S5"><coref id="C14">PMA</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> directly activates <coref ref="C12" type="IDENT" id="C16">PKC</coref>, mimicked the effect of <coref ref="C5" type="OTHER" id="C17">the lectins</coref> on <coref ref="C9" type="OTHER" id="C18">c-Fos and c-Jun</coref>, but <coref min="elevation" id="C19">elevation of <coref ref="C11" min="levels" type="OTHER" id="C20">either intracellular Ca2+ or cAMP levels</coref></coref> had little or no effect.</sentence>
+<sentence id="S6">The mitogen-induced increase of c-Fos and c-Jun immunoreactivity was inhibited by <coref id="C21">H-7</coref>, <coref ref="C21" min="inhibitor" type="APPOS" id="C22">a kinase inhibitor with relatively high specificity for <coref ref="C16" type="IDENT" id="C23">PKC</coref></coref>, and less efficiently by <coref id="C24">H-8</coref>, <coref ref="C24" min="inhibitor" type="APPOS" id="C25">a structurally related kinase inhibitor less active on <coref ref="C23" type="IDENT" id="C26">PKC</coref>, but more active on cyclic nucleotide-dependent kinases</coref>.</sentence>
+<sentence id="S7"><coref ref="C10" min="stimulation" type="OTHER" id="C27">Con A stimulation</coref> was found to increase both <coref ref="C7" type="IDENT" id="C28">binding of AP-1 to <coref min="sequence" id="C29">the AP-1 consensus sequence</coref>, <coref ref="C29" type="APPOS" id="C30">TRE</coref>, and <coref min="activity" id="C31">AP-1 enhancer activity</coref></coref>, in <coref ref="C8" type="OTHER" id="C32">Jurkat cells</coref>.</sentence>
+<sentence id="S8"><coref ref="C14" type="IDENT" id="C33">PMA</coref> was also found to increase <coref ref="C31" min="activity" type="IDENT" id="C34">the AP-1 enhancer activity</coref>, whereas <coref ref="C19" min="elevation" type="OTHER" id="C35">elevation of Ca2+ or cAMP</coref> had only minor effects.</sentence>
+<sentence id="S9">We conclude that <coref ref="C1" min="stimulation" type="IDENT" id="C36">stimulation with <coref ref="C17" type="OTHER" id="C37">mitogenic lectins</coref></coref> is sufficient to increase both <coref ref="C9" min="protein levels" type="IDENT" id="C38">c-Fos and c-Jun protein levels</coref>, <coref ref="C28" type="IDENT" id="C39">AP-1 binding and <coref ref="C34" min="activity" type="IDENT" id="C40">AP-1 enhancer activity</coref></coref> in <coref ref="C32" type="IDENT" id="C41">Jurkat cells</coref> and that <coref ref="C37" type="PRON" id="C42">they</coref> act via <coref id="C43">mechanisms</coref> <coref ref="C43" type="RELAT" id="C44">that</coref> could involve the activation of <coref ref="C26" type="IDENT" id="C45">PKC</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

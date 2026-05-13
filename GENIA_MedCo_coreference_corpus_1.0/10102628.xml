@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10102628">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10102628</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">IkappaBalpha</coref> in <coref min="nucleus" id="C2">the nucleus of human peripheral blood T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">According to current models the inhibitory capacity of <coref ref="C1" type="IDENT" id="C3">I(kappa)B(alpha)</coref> would be mediated through the retention of Rel/NF-kappaB proteins in the cytosol.</sentence>
+<sentence id="S3">However, <coref ref="C3" type="IDENT" id="C4">I(kappa)B(alpha)</coref> has also been detected in the nucleus of cell lines and when overexpressed by transient transfection.</sentence>
+<sentence id="S4">To gain better insight into the potential role of <coref id="C5">nuclear I(kappa)B(alpha)</coref> in a physiological context we have analysed <coref ref="C5" type="PRON" id="C6">its</coref> presence in <coref ref="C2" min="nucleus" type="IDENT" id="C7">the nucleus of human peripheral blood T lymphocytes (PBL)</coref>.</sentence>
+<sentence id="S5">We demonstrate the nuclear localization of <coref ref="C4" type="IDENT" id="C8">I(kappa)B(alpha)</coref> in <coref ref="C7" type="IDENT" id="C9">PBL</coref> by different techniques: Western blot, indirect immunofluorescence and electron microscopy.</sentence>
+<sentence id="S6">Low levels of <coref ref="C5" type="IDENT" id="C10">nuclear I(kappa)B(alpha)</coref> were detected in resting cells whereas a superinduction was obtained after PMA activation.</sentence>
+<sentence id="S7">The nuclear pool of <coref ref="C8" type="IDENT" id="C11">I(kappa)B(alpha)</coref> showed a higher stability than cytosolic I(kappa)B(alpha) and was partially independent of the resynthesis of <coref ref="C11" type="IDENT" id="C12">the protein</coref>.</sentence>
+<sentence id="S8">Unexpectedly, the presence of <coref ref="C10" type="IDENT" id="C13">nuclear I(kappa)B(alpha)</coref> did not inhibit NF-kappaB binding to <coref id="C14">DNA</coref> and this phenomenon was not due to the presence of IkappaBbeta at the nuclear level.</sentence>
+<sentence id="S9">Immunoprecipitation experiments failed to demonstrate an association between nuclear I(kappa)B(alpha) and NF-kappaB proteins.</sentence>
+<sentence id="S10">Our results demonstrate that in resting and PMA-activated human PBL, <coref ref="C12" type="IDENT" id="C15">I(kappa)B(alpha)</coref> is present in the nucleus in an apparently inactive form unable to disrupt NF-kappaB binding from <coref ref="C14" type="IDENT" id="C16">DNA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

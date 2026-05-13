@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8620546">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8620546</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="decreases" id="C1">Age-related decreases in <coref id="C2">IL-2 production</coref> by human T cells</coref> are associated with impaired activation of <coref id="C3">nuclear transcriptional factors AP-1</coref> and <coref id="C4">NF-AT</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although <coref ref="C3" type="IDENT" id="C5">transcriptional factors AP-1</coref> and <coref ref="C4" type="IDENT" id="C6">nuclear factor of activated T cells (NF-AT)</coref> are important for the normal induction of IL-2, it is unknown if <coref ref="C1" min="decline" type="IDENT" id="C7">the age-related decline in <coref ref="C2" type="IDENT" id="C8">IL-2 production</coref> by activated human T cells</coref> may be associated with aberrancies in transcriptional regulatory proteins.</sentence>
+<sentence id="S3">In the current studies, <coref ref="C8" type="IDENT" id="C9">IL-2 production by T cells</coref> from elderly (mean 78 years) and young (mean 37 years) humans was measured in cultures stimulated with <coref id="C10">PHA</coref>, <coref ref="C10" type="IDENT" id="C11">PHA</coref> plus <coref id="C12">PMA</coref>, crosslinked anti-CD3 mAB OKT3 plus <coref ref="C12" type="IDENT" id="C13">PMA</coref>, or <coref ref="C13" type="IDENT" id="C14">PMA</coref> plus ionomycin.</sentence>
+<sentence id="S4">Substantial decreases of <coref ref="C9" type="IDENT" id="C15">IL-2 production</coref> were observed for cell cultures from 7 of 12 elderly individuals in response to the different stimuli, whereas <coref min="levels" id="C16">the levels of IL-2 produced</coref> by stimulated T cells from other elderly individuals were equivalent to <coref ref="C16" type="PRON" id="C17">those</coref> observed for stimulated T cells of young subjects.</sentence>
+<sentence id="S5">Analyses of nuclear extracts by electrophoretic DNA mobility shift assays showed that decreased IL-2 production by stimulated T cells of elderly individuals was closely associated with <coref min="impairments" id="C18">impairments in <coref min="activation" id="C19">the activation of both <coref ref="C5" type="IDENT" id="C20">AP-1</coref> and <coref ref="C6" type="IDENT" id="C21">NF-AT</coref></coref></coref>.</sentence>
+<sentence id="S6">By contrast, T cells from elderly subjects with normal levels of IL-2 production exhibited <coref ref="C19" min="activation" type="IDENT" id="C22">normal activation of <coref ref="C20" type="IDENT" id="C23">AP-1</coref> and <coref ref="C21" type="IDENT" id="C24">NF-AT</coref></coref>.</sentence>
+<sentence id="S7">In addition, the results of competition experiments analyzing the normal components of <coref ref="C24" type="IDENT" id="C25">NF-AT</coref> showed that the age-related reductions in stimulus-dependent NF-AT complexes corresponded to <coref min="complexes" id="C26">the slow migrating complexes</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> were composed of c-Fos/c-Jun AP-1.</sentence>
+<sentence id="S8">The resting and stimulated levels of <coref id="C28">NF kappa B</coref> were reduced in T cells from certain elderly individuals; however, alterations of <coref ref="C28" type="IDENT" id="C29">NF kappa B</coref> did not correlate with changes in IL-2 expression.</sentence>
+<sentence id="S9">Thus, these results show that <coref ref="C18" min="impairments" type="IDENT" id="C30">age-related impairments in <coref ref="C22" min="activation" type="IDENT" id="C31">the activation of <coref ref="C23" type="IDENT" id="C32">AP-1</coref> and <coref ref="C25" type="IDENT" id="C33">NF-AT</coref></coref></coref> are closely associated with decreased expression of IL-2 and further suggest that aberrancies in the signaling pathways important for the induction of transcriptionally active c-Fos/c-Jun AP-1 may contribute to the impaired activation of <coref ref="C33" type="IDENT" id="C34">NF-AT</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

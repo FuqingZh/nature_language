@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1773463">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1773463</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Changes in <coref min="levels" id="C1"><coref min="estrogen receptor" id="C2">leucocytic <coref id="C3">estrogen receptor</coref></coref> levels</coref> in <coref min="patients" id="C4">patients with <coref id="C5">climacteric syndrome</coref></coref> and <coref min="effect" id="C6">therapeutic effect</coref> of <coref min="pills" id="C7">liuwei dihuang pills</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The numbers of <coref ref="C3" type="IDENT" id="C8">estrogen receptor (ER)</coref> in human peripheral leucocytes in <coref ref="C4" min="women" type="IDENT" id="C9">22 women with <coref ref="C5" type="IDENT" id="C10">climacteric syndrome</coref></coref> were measured by radioligand method.</sentence>
+<sentence id="S3"><coref id="C11">The results</coref> were compared with <coref ref="C11" type="PRON" id="C12">those</coref> of <coref min="women" id="C13">12 normal child-bearing-age women</coref>.</sentence>
+<sentence id="S4">It wat found that the contents of <coref ref="C2" type="IDENT" id="C14">leucocytic <coref ref="C8" type="IDENT" id="C15">ER</coref></coref> in <coref ref="C9" min="patients" type="IDENT" id="C16"><coref ref="C10" type="IDENT" id="C17">climacteric syndrome</coref> patients</coref> were significantly lower than <coref ref="C13" min="women" type="IDENT" id="C18">normal child-bearing-age women</coref>.</sentence>
+<sentence id="S5">The authors used <coref ref="C20" min="prescription" type="APPOS" id="C19">a Chinese prescription</coref>--<coref ref="C7" min="Pills" type="IDENT" id="C20">Liuwei Dihuang Pills (LDP)</coref> to treat <coref ref="C9" type="IDENT" id="C21">the patients</coref> for 2 months.</sentence>
+<sentence id="S6">The numbers of <coref ref="C14" type="IDENT" id="C22">leucocytic <coref ref="C15" type="IDENT" id="C23">ER</coref></coref> were significantly increased after treatment.</sentence>
+<sentence id="S7">The data indicate that decrease of <coref ref="C1" min="levels" type="IDENT" id="C24"><coref ref="C23" type="IDENT" id="C25">ER</coref> levels</coref> in cell may involve in the pathogenesis of <coref ref="C17" type="IDENT" id="C26">climacteric syndrome</coref>.</sentence>
+<sentence id="S8"><coref ref="C20" type="IDENT" id="C27">LDP</coref> not only increases plasma estradiol levels, but also increases <coref ref="C24" min="levels" type="IDENT" id="C28">the <coref ref="C22" type="IDENT" id="C29">leucocytic <coref ref="C25" type="IDENT" id="C30">ER</coref></coref> levels</coref>.</sentence>
+<sentence id="S9">This may be the basis of <coref ref="C6" min="effect" type="IDENT" id="C31">the therapeutic effect</coref> on <coref ref="C26" type="IDENT" id="C32">the disease</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

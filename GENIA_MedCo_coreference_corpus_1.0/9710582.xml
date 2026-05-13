@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9710582">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9710582</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="protein" id="C1">The small GTP-binding protein Rho</coref> potentiates AP-1 transcription in <coref id="C2">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The Rho family of small GTP-binding proteins is involved in the regulation of cytoskeletal structure, gene transcription, specific cell fate development, and transformation.</sentence>
+<sentence id="S3">We demonstrate in this report that overexpression of <coref min="form" id="C3">an activated form of <coref ref="C1" type="IDENT" id="C4">Rho</coref></coref> enhances AP-1 activity in <coref ref="C2" type="IDENT" id="C5">Jurkat T cells</coref> in the presence of <coref id="C6">phorbol myristate acetate (PMA)</coref>, but <coref ref="C3" min="rho" type="IDENT" id="C7">activated Rho (V14Rho)</coref> has little or no effect on NFAT, Oct-1, and NF-kappaB enhancer element activities under similar conditions.</sentence>
+<sentence id="S4">Overexpression of a V14Rho construct incapable of membrane localization (CAAX deleted) abolishes PMA-induced AP-1 transcriptional activation.</sentence>
+<sentence id="S5">The effect of <coref ref="C4" type="IDENT" id="C8">Rho</coref> on AP-1 is independent of the mitogen-activated protein kinase pathway, as a dominant-negative MEK and a MEK inhibitor (PD98059) did not affect Rho-induced AP-1 activity.</sentence>
+<sentence id="S6"><coref ref="C7" type="IDENT" id="C9">V14Rho</coref> binds strongly to protein kinase Calpha (PKCalpha) in vivo; however, deletion of the CAAX site on <coref ref="C9" type="IDENT" id="C10">V14Rho</coref> severely diminished this association.</sentence>
+<sentence id="S7">Evidence for a role for <coref min="effector" id="C11">PKCalpha as an effector of <coref ref="C8" type="IDENT" id="C12">Rho</coref></coref> was obtained by <coref id="C13">the observation</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> coexpression of the N-terminal domain of <coref ref="C11" type="IDENT" id="C15">PKCalpha</coref> blocked the effects of <coref ref="C10" min="rho" type="IDENT" id="C16">activated Rho</coref> plus <coref ref="C6" type="IDENT" id="C17">PMA</coref> on AP-1 transcriptional activity.</sentence>
+<sentence id="S8">These data suggest that <coref ref="C12" type="IDENT" id="C18">Rho</coref> potentiates AP-1 transcription during T-cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

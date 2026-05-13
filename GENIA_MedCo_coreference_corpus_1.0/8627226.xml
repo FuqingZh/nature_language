@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8627226">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8627226</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref min="proteins" id="C2">Epstein-Barr virus nuclear antigen 2 (EBNA2)-</coref>oestrogen receptor fusion proteins</coref> complement the <coref ref="C1" type="IDENT" id="C3">EBNA2-</coref>deficient Epstein-Barr virus strain P3HR1 in transformation of primary B cells but suppress growth of <coref min="lines" id="C4">human B cell lymphoma lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To develop a transformation system with a conditional Epstein-Barr virus nuclear antigen 2 (EBNA2) gene, we fused the hormone binding domain of the oestrogen receptor to the N or C terminus of <coref ref="C3" type="IDENT" id="C5">EBNA2</coref>.</sentence>
+<sentence id="S3">In promoter transactivation as well as primary B cell transformation assays <coref ref="C2" min="proteins" type="IDENT" id="C6">these chimeric EBNA2 proteins</coref> are able to substitute for wild-type EBNA2 in the presence of <coref id="C7">oestrogen</coref>.</sentence>
+<sentence id="S4">Here we provide <coref id="C8">evidence</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> this transformation is the result of double infection of a cell with <coref min="virions" id="C10">two virions</coref>, <coref ref="C10" type="APPOS" id="C11">the P3HR1 virus genome and a mini-EBV plasmid carrying the chimeric EBNA2 gene</coref>.</sentence>
+<sentence id="S5">Unexpectedly, expression of <coref ref="C2" min="protein" type="IDENT" id="C12">the same <coref ref="C5" type="IDENT" id="C13">EBNA2-</coref>oestrogen receptor fusion protein</coref> in <coref min="lines" id="C14">established human B cell lymphoma lines</coref> resulted in growth retardation or growth arrest upon the addition of <coref ref="C7" type="IDENT" id="C15">oestrogen</coref>.</sentence>
+<sentence id="S6">By titrating the oestrogen concentration in <coref ref="C14" min="cells" type="IDENT" id="C16">these stably transfected cells</coref>, the growth retarding and the transactivating function of <coref ref="C6" min="proteins" type="IDENT" id="C17">the chimeric proteins</coref> could not be dissociated.</sentence>
+<sentence id="S7">We propose that growth inhibition of <coref ref="C14" min="lines" type="IDENT" id="C18">established B cell lymphoma lines</coref> is a novel function of <coref ref="C5" type="IDENT" id="C19">EBNA2</coref> <coref ref="C19" type="RELAT" id="C20">which</coref> has not been detected in the absence of an inducible system.</sentence>
+<sentence id="S8">It remains open whether the growth retarding property of <coref ref="C12" min="protein" type="IDENT" id="C21">the <coref ref="C19" type="IDENT" id="C22">EBNA2-</coref>oestrogen receptor fusion protein in <coref ref="C4" type="IDENT" id="C23">B cell lymphoma lines</coref></coref> is due to unphysiologically high expression of the chimeric protein or to interference with a cellular programme driving proliferation in <coref ref="C23" type="IDENT" id="C24">these cell lines</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

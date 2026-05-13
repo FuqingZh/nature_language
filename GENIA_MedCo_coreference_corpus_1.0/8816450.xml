@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8816450">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8816450</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Analysis of the ligand-binding domain of <coref id="C21">human retinoic acid receptor alpha</coref> by site-directed mutagenesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="subtypes" id="C1">Three subtypes of <coref id="C4">retinoic acid receptors (RAR)</coref></coref>, termed <coref ref="C1" type="IDENT" id="C2"><coref ref="C21" type="IDENT" id="C20">RAR alpha</coref>, RAR beta, and RAR gamma</coref>, have been described.</sentence>
+<sentence id="S3"><coref ref="C1" type="PRON" id="C3">They</coref> are composed of different structural domains, including distinct domains for DNA and ligand binding.</sentence>
+<sentence id="S4"><coref ref="C4" type="IDENT" id="C5">RARs</coref> specifically bind <coref id="C8">all-trans-retinoic acid (RA)</coref>, <coref id="C9">9-cis-RA</coref>, and retinoid analogs.</sentence>
+<sentence id="S5">In this study, we examined the functional role of cysteine and arginine residues in <coref min="domain" id="C6">the ligand-binding domain of hRAR alpha (hRAR alpha-LBD, amino acids 154 to 462)</coref>.</sentence>
+<sentence id="S6">All conserved cysteine and arginine residues in <coref ref="C6" type="IDENT" id="C7">this domain</coref> were mutated by site-directed mutagenesis, and the mutant proteins were characterized by blocking reactions, ligand-binding experiments, transactivation assays, and protease mapping.</sentence>
+<sentence id="S7">Changes of any cysteine residue of <coref ref="C6" type="IDENT" id="C14">the hRAR alpha-LBD</coref> had no significant influence on the binding of <coref ref="C8" type="IDENT" id="C10">all-trans RA</coref> or <coref ref="C9" type="IDENT" id="C11">9-cis RA</coref>.</sentence>
+<sentence id="S8">Interestingly, residue C-235 is specifically important in antagonist binding.</sentence>
+<sentence id="S9">With respect to arginine residues, only the two single mutations of R-276 and R-394 to alanine showed a dramatic decrease of agonist and antagonist binding whereas the R272A mutation showed only a slight effect.</sentence>
+<sentence id="S10">For all other arginine mutations, no differences in affinity were detectable.</sentence>
+<sentence id="S11">The two mutations R217A and R294A caused an increased binding efficiency for antagonists but no change in agonist binding.</sentence>
+<sentence id="S12">From these results, we can conclude that electrostatic interactions of retinoids with <coref ref="C14" type="IDENT" id="C15">the RAR alpha-LBD</coref> play a significant role in ligand binding.</sentence>
+<sentence id="S13">In addition, antagonists show <coref min="requirements" id="C16">distinctly different requirements for efficient binding</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> may contribute to <coref ref="C16" type="PRON" id="C18">their</coref> interference in the ligand-inducible transactivation function of <coref ref="C20" type="IDENT" id="C19">RAR alpha</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

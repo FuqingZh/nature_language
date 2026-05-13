@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8809409">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8809409</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of GM-CSF gene transcription by <coref id="C25">core-binding factor</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">GM-CSF gene activation in T cells is known to involve the transcription factors nuclear factor-kappa B, <coref id="C5">AP-1</coref>, NFAT, and Sp1.</sentence>
+<sentence id="S3">Here we demonstrate that the human GM-CSF promoter and enhancer also encompass binding sites for <coref ref="C25" type="IDENT" id="C2">core-binding factor (CBF)</coref>.</sentence>
+<sentence id="S4">Significantly, the CBF sites are in each case contained within the minimum essential core regions required for inducible activation of transcription.</sentence>
+<sentence id="S5">Furthermore, these core regions of the enhancer and promoter each encompass closely linked binding sites for <coref ref="C2" type="IDENT" id="C3">CBF</coref>, <coref ref="C5" type="IDENT" id="C8">AP-1</coref>, and NFATp.</sentence>
+<sentence id="S6"><coref min="site" id="C9">The GM-CSF promoter CBF site TGTGGTCA</coref> is located 51 bp upstream of the transcription start site and also overlaps <coref min="site" id="C12">a YY-1 binding site</coref>.</sentence>
+<sentence id="S7">A 2-bp mutation within <coref ref="C9" min="site" type="IDENT" id="C10">the CBF site</coref> resulted in a 2-3-fold decrease in the activities of both a 69-bp proximal promoter fragment and a 627-bp full-length promoter fragment.</sentence>
+<sentence id="S8">Stepwise deletions into the proximal promoter also revealed that <coref ref="C10" min="site" type="IDENT" id="C11">the CBF site</coref>, but not <coref ref="C12" min="site" type="IDENT" id="C13">the YY-1 site</coref>, was required for efficient induction of transcriptional activation.</sentence>
+<sentence id="S9"><coref min="genes" id="C14">The AML1 and CBF beta genes</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> encode <coref ref="C3" type="IDENT" id="C16">CBF</coref> each have the ability to influence cell growth and differentiation and have been implicated as proto-oncogenes in <coref min="leukemia" id="C23">acute myeloid leukemia</coref>.</sentence>
+<sentence id="S10">This study adds GM-CSF to <coref min="list" id="C17">a growing list of cytokines and receptors</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> are regulated by <coref ref="C16" type="IDENT" id="C19">CBF</coref> and <coref ref="C17" type="RELAT" id="C20">which</coref> control the growth, differentiation, and activation of hemopoietic cells.</sentence>
+<sentence id="S11">The GM-CSF locus may represent one of <coref min="genes" id="C21">several target genes</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> are dysregulated in <coref ref="C23" min="leukemia" type="IDENT" id="C24">acute myeloid leukemia</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

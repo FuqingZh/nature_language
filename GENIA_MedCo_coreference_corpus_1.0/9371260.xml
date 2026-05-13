@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9371260">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9371260</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="proteins" id="C1">Ras-related GTP-binding proteins</coref> and leukocyte signal transduction.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Many aspects of leukocyte function are regulated by <coref min="proteins" id="C2">both heterotrimeric and <coref ref="C1" min="proteins" type="IDENT" id="C3">Ras-related GTP-binding proteins</coref></coref>, but there is little definite information about <coref ref="C2" type="PRON" id="C4">their</coref> roles in the specialized processes utilized by <coref id="C5">leukocytes</coref> for cell killing.</sentence>
+<sentence id="S3">Recent progress in understanding the regulation of <coref min="oxidase" id="C6">the phagocyte NADPH oxidase</coref> by the Rac GTP-binding proteins provides a basis for defining the operational characteristics of one such phagocyte system.</sentence>
+<sentence id="S4">It is clear from various studies that the activity of <coref ref="C6" min="oxidase" type="IDENT" id="C7">the NADPH oxidase</coref> can be modulated through the regulation of the GTP-GDP state of Rac.</sentence>
+<sentence id="S5"><coref min="proteins" id="C8">Proteins exist in <coref ref="C5" type="IDENT" id="C9">leukocytes</coref></coref> able to modify GTP-binding protein function in this manner, and <coref ref="C8" type="PRON" id="C10">their</coref> activity may be regulated by signals generated on phagocyte stimulation.</sentence>
+<sentence id="S6"><coref min="proteins" id="C11">Proteins of the Ras superfamily</coref> are likely to be involved in a variety of normal phagocyte functions through <coref ref="C11" type="PRON" id="C12">their</coref> ability to modulate the assembly of actin filaments, direct vesicle trafficking and fusion, and so forth.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8843413">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8843413</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional control of <coref min="apoptosis" id="C3">steroid-regulated apoptosis</coref> in murine thymoma cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Early studies in murine T cell lines indicated that <coref min="transactivation" id="C26">transcriptional transactivation</coref> functions encoded in <coref min="domain" id="C1">the glucocorticoid receptor (GR) N-terminal domain</coref> are required for glucocorticoid-mediated apoptosis.</sentence>
+<sentence id="S3">However, more recent studies in human T cell lines have suggested that <coref ref="C1" min="domain" type="IDENT" id="C2">the N-terminal domain</coref> is not necessary for <coref ref="C3" min="apoptosis" type="IDENT" id="C4">steroid-regulated apoptosis</coref> and that <coref min="transrepression" id="C29"><coref id="C7">GR-</coref>mediated transrepression</coref> may be the more critical mechanism.</sentence>
+<sentence id="S4">To better understand the contribution of <coref ref="C1" min="domain" type="IDENT" id="C5">the GR N-terminal transactivation domain</coref> in mediating murine thymocyte apoptosis, we stably transfected <coref ref="C7" type="IDENT" id="C6">GR</coref>, GR variants, and <coref id="C15">the androgen receptor (AR)</coref> into receptor-negative S49 murine thymoma cells.</sentence>
+<sentence id="S5">GR expression levels were shown to be rate-limiting for initiating the apoptotic pathway, and a positive correlation between steroid sensitivity and <coref ref="C6" type="IDENT" id="C8">GR-</coref>mediated induction of an integrated mouse mammary tumor virus (MMTV) LTR reporter gene was observed.</sentence>
+<sentence id="S6">Analysis of <coref min="receptors" id="C9">GR chimeric receptors containing the potent VP16 and E1A viral transactivation domains in place of the GR N terminus</coref> revealed that even low level expression of <coref ref="C9" type="IDENT" id="C10">these receptors</coref> resulted in both enhanced steroid sensitivity and MMTV induction, thus supporting a role for transactivation in <coref id="C11">apoptosis</coref>.</sentence>
+<sentence id="S7">In contrast, we found that <coref ref="C15" type="IDENT" id="C14">AR</coref> can initiate <coref ref="C11" type="IDENT" id="C12">apoptosis</coref> in <coref id="C21">S49 cells</coref> after treatment with 5 alpha-dihydrotestosterone, despite <coref ref="C14" type="PRON" id="C13">its</coref> relative inability to induce high level expression of MMTV.</sentence>
+<sentence id="S8">To investigate this further, we examined the steroid-regulated expression of <coref min="gene" id="C16">an endogenous thymocyte-specific gene called GIG18</coref>.</sentence>
+<sentence id="S9">We found that <coref ref="C16" type="IDENT" id="C17">GIG18</coref> was rapidly induced to comparable levels by both <coref ref="C14" type="IDENT" id="C18">AR</coref> and <coref ref="C8" type="IDENT" id="C19">GR</coref>, demonstrating that <coref ref="C18" type="IDENT" id="C20">AR</coref> can indeed function as a transcriptional activator in <coref ref="C21" type="IDENT" id="C22">S49 cells</coref> and, moreover, that <coref ref="C17" type="IDENT" id="C23">GIG18</coref> induction may be a marker of early apoptotic events in steroid-treated cells.</sentence>
+<sentence id="S10">Taken together, these results support <coref min="conclusion" id="C24">our conclusion</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> <coref ref="C26" min="transactivation" type="IDENT" id="C27">transcriptional transactivation</coref> is a necessary signaling component of S49 cell apoptosis, although an additional role for <coref ref="C19" type="IDENT" id="C28"><coref ref="C29" min="transrepression" type="IDENT" id="C30">GR-</coref>mediated transrepression</coref> cannot be excluded.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

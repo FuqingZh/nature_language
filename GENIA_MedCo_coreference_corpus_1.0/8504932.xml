@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8504932">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8504932</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Ectopic expression of a conditional GATA-2/estrogen receptor chimera arrests erythroid differentiation in a hormone-dependent manner.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The GATA factors are a family of <coref id="C1">transcriptional regulatory proteins in eukaryotes</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> share extensive homology in <coref ref="C1" type="PRON" id="C3">their</coref> DNA-binding domains.</sentence>
+<sentence id="S3">One enigmatic aspect of GATA factor expression is that <coref id="C4">several GATA proteins</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> ostensibly share the same DNA-binding site specificity, are coexpressed in erythroid cells.</sentence>
+<sentence id="S4">To elucidate the roles of individual GATA factors in erythropoiesis, conditional alleles of GATA-1, GATA-2, and GATA-3 were prepared by fusing each of the factors to the hormone-binding domain of the human estrogen receptor (ER).</sentence>
+<sentence id="S5">These GATA/ER chimeric factors were shown to be hormone-inducible trans-activating proteins in transient transfection assays.</sentence>
+<sentence id="S6">When stably introduced into primary erythroblasts or conditionally transformed erythroid progenitors cells, <coref id="C6">exogenous GATA-2/ER</coref> promoted proliferation and inhibited terminal differentiation in an estrogen-dependent manner.</sentence>
+<sentence id="S7">These phenotypic effects are specifically attributable to the action of <coref ref="C6" type="IDENT" id="C7">ectopically expressed GATA-2/ER</coref> because erythroblasts expressing exogenous GATA-2 are constitutively arrested in differentiation and because erythroid progenitors expressing either Gal/ER or GATA-3/ER do not display a hormone-responsive block in differentiation.</sentence>
+<sentence id="S8">Thus, the GATA-2 transcription factor appears to play a role in regulating the self-renewal capacity of early erythroid progenitor cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

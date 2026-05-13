@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2156607">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2156607</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factors" id="C1">Risk factors for <coref min="recurrence" id="C2">breast recurrence</coref> in <coref min="patients" id="C3">premenopausal and postmenopausal patients with ductal cancers treated by conservation therapy</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="factors" type="IDENT" id="C4">Risk factors for <coref ref="C2" min="failure" type="IDENT" id="C5">local failure</coref></coref> were evaluated for <coref ref="C3" min="patients" type="IDENT" id="C6">496 clinical Stage I-II patients with infiltrating ductal carcinomas (median follow-up, 71 months) treated by conservative surgery and radiotherapy</coref>.</sentence>
+<sentence id="S3">Monofactorial analysis identified <coref ref="C4" min="factors" type="IDENT" id="C7">the following factors</coref> to be correlated with increased risk: <coref ref="C7" type="IDENT" id="C8"><coref id="C9">moderate/marked mononuclear cell reaction (MCR)</coref>, <coref id="C10">high histologic grade (G)</coref>, <coref id="C11">extensive intraductal component (EIC)</coref>, tumor necrosis, macroscopic multiplicity, estrogen receptor negativity, anatomic tumor size, age younger than 40 years, and vascular invasion</coref>.</sentence>
+<sentence id="S4">Only <coref id="C12"><coref ref="C9" type="IDENT" id="C13">MCR</coref>, <coref ref="C10" type="IDENT" id="C14">G</coref>, and <coref ref="C11" type="IDENT" id="C15">EIC</coref></coref> proved significant in Cox multivariate analysis.</sentence>
+<sentence id="S5"><coref ref="C12" min="factors" type="IDENT" id="C16">These risk factors</coref> were highly age dependent, with <coref ref="C15" type="IDENT" id="C17">EIC</coref> markedly more prevalent in women younger than 50, <coref ref="C13" type="IDENT" id="C18">MCR</coref> and <coref ref="C14" type="IDENT" id="C19">G</coref> in women younger than 40.</sentence>
+<sentence id="S6">Separate Cox analysis for premenopausal patients showed that MCR/EIC determined risk independent of <coref min="margins" id="C20">resection margins</coref>: tumors with <coref ref="C18" type="IDENT" id="C21">MCR</coref> had a 28%, and with <coref ref="C17" type="IDENT" id="C22">EIC</coref> a 22% probability of recurring locally by 5 years.</sentence>
+<sentence id="S7">Premenopausal patients with neither risk factor had a very low failure rate (2.6% at 5 years), regardless of age.</sentence>
+<sentence id="S8">For postmenopausal patients <coref min="risk" id="C23">risk of <coref ref="C5" min="recurrence" type="IDENT" id="C24">breast recurrence</coref></coref> was determined both by adequacy of <coref ref="C20" min="margins" type="IDENT" id="C25">resection margins</coref> and grade, with a high local failure rate for patients having G3 tumors with positive or indeterminate margins (31% at 5 years).</sentence>
+<sentence id="S9">The authors conclude that the microscopic examination is the only useful tool for assessing <coref ref="C23" min="risk" type="IDENT" id="C26">the risk of <coref ref="C24" min="failure" type="IDENT" id="C27">local failure</coref></coref>, <coref ref="C26" type="RELAT" id="C28">which</coref> is quite low for the majority of patients treated with breast conservation.</sentence>
+<sentence id="S10">High-risk patients can be recognized morphologically.</sentence>
+<sentence id="S11">The age dependence of <coref ref="C16" min="factors" type="IDENT" id="C29">morphologic risk factors</coref> appears to explain the high local failure rate seen in patients younger than 40.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

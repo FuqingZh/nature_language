@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1851743">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1851743</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of <coref id="C1">protein phosphatases</coref> by <coref id="C2">okadaic acid</coref> induces <coref id="C3">AP1</coref> in <coref min="T cells" id="C4">human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To examine the role of <coref ref="C1" type="IDENT" id="C5">protein phosphatases</coref> in <coref min="activation" id="C6"><coref ref="C4" type="IDENT" id="C7">T cell</coref> activation</coref>, <coref ref="C7" type="OTHER" id="C8">Jurkat cells</coref> were treated with <coref ref="C2" type="IDENT" id="C9">okadaic acid</coref>, <coref ref="C9" min="inhibitor" type="APPOS" id="C10">an inhibitor of type 1 and 2A phosphatases</coref>, and nuclear extracts were examined for the presence of <coref ref="C3" type="IDENT" id="C11">AP1</coref> as a measure of early <coref ref="C6" min="activation" type="IDENT" id="C12"><coref ref="C8" type="IDENT" id="C13">T cell</coref> activation</coref>.</sentence>
+<sentence id="S3"><coref ref="C9" type="IDENT" id="C14">Okadaic acid</coref> was found to be a potent inducer of <coref ref="C11" type="IDENT" id="C15">AP1</coref>.</sentence>
+<sentence id="S4">In contrast to phorbol esters such as <coref id="C16">phorbol myristate acetate (PMA)</coref>, the induction of <coref ref="C15" type="IDENT" id="C17">AP1</coref> by <coref ref="C14" type="IDENT" id="C18">okadaic acid</coref> occurs predominantly by transcriptional activation of <coref min="family" id="C19">the jun and fos family of proto-oncogenes</coref>.</sentence>
+<sentence id="S5">Surprisingly, while the addition of phytohemagglutinin further enhanced the induction of <coref ref="C17" type="IDENT" id="C20">AP1</coref>, the addition of <coref ref="C16" type="IDENT" id="C21">PMA</coref> inhibited it.</sentence>
+<sentence id="S6"><coref ref="C18" min="treatment" type="OTHER" id="C22">Okadaic acid treatment</coref> was found to dramatically increase mRNA transcripts of <coref ref="C19" min="family" type="OTHER" id="C23">the jun family of proto-oncogenes</coref> including c-jun, junD, and junB and to a lesser extent <coref ref="C19" min="family" type="OTHER" id="C24">the fos family</coref> including c-fos and fra-1.</sentence>
+<sentence id="S7">By comparison, <coref ref="C21" type="IDENT" id="C25">PMA</coref> is a very inefficient inducer of <coref ref="C23" min="family" type="IDENT" id="C26">the jun gene family</coref> in <coref ref="C13" type="IDENT" id="C27">Jurkat cells</coref>.</sentence>
+<sentence id="S8">Similar to <coref ref="C25" type="PRON" id="C28">its</coref> effect on the induction of <coref ref="C20" type="IDENT" id="C29">AP1</coref> by <coref ref="C18" type="IDENT" id="C30">okadaic acid</coref>, <coref ref="C25" type="IDENT" id="C31">PMA</coref> inhibits the induction of c-jun mRNA by <coref ref="C30" type="IDENT" id="C32">okadaic acid</coref>.</sentence>
+<sentence id="S9">Transfection of c-jun promoter constructs confirmed the marked difference between <coref ref="C31" type="IDENT" id="C33">PMA</coref> and <coref ref="C32" type="IDENT" id="C34">okadaic acid</coref> in inducing c-jun transcription.</sentence>
+<sentence id="S10">The induction of <coref ref="C29" type="IDENT" id="C35">AP1</coref> by <coref ref="C34" type="IDENT" id="C36">okadaic acid</coref> suggests that <coref ref="C5" type="OTHER" id="C37">protein phosphatases 1 and 2A (PP1 and PP2A)</coref> may be involved in <coref ref="C12" min="activation" type="IDENT" id="C38"><coref ref="C27" type="IDENT" id="C39">T cell</coref> activation</coref> as important negative regulators of the transcription factor <coref ref="C35" type="IDENT" id="C40">AP1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

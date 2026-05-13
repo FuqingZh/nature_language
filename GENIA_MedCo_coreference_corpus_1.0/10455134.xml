@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10455134">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10455134</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">AML1 (CBFalpha2)</coref> cooperates with B cell-specific activating protein (BSAP/PAX5) in activation of the B cell-specific BLK gene promoter.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">AML1</coref> plays a critical role during hematopoiesis and chromosomal translocations involving <coref ref="C2" type="IDENT" id="C3">AML1</coref> are commonly associated with different forms of leukemia, including pre-B acute lymphoblastic leukemia.</sentence>
+<sentence id="S3">To understand the function of <coref ref="C3" type="IDENT" id="C4">AML1</coref> during B cell differentiation, we analyzed regulatory regions of B cell-specific genes for potential AML1-binding sites and have identified <coref min="site" id="C7">a putative AML1-binding site in <coref min="promoter" id="C34">the promoter of <coref min="gene" id="C30">the B cell-specific tyrosine kinase gene</coref>, <coref ref="C30" type="APPOS" id="C33">blk</coref></coref></coref>.</sentence>
+<sentence id="S4">Gel mobility shift assays and transient transfection assays demonstrate that <coref ref="C4" type="IDENT" id="C10">AML1</coref> binds specifically to <coref ref="C7" min="site" type="IDENT" id="C11">this site in <coref ref="C34" min="promoter" type="IDENT" id="C13">the blk promoter</coref></coref> and <coref ref="C11" min="site" type="IDENT" id="C12">this binding site</coref> is important for blk promoter activity.</sentence>
+<sentence id="S5">Furthermore, in vitro binding analysis revealed that <coref ref="C10" type="IDENT" id="C16">the AML1</coref> runt DNA-binding domain physically interacts with the paired DNA-binding domain of <coref id="C17">BSAP</coref>, <coref ref="C17" min="transcription factor" type="APPOS" id="C15">a B cell-specific transcription factor</coref>.</sentence>
+<sentence id="S6"><coref ref="C17" type="IDENT" id="C18">BSAP</coref> has been shown previously to be important for B cell-specific regulation of <coref ref="C30" min="gene" type="IDENT" id="C31">the blk gene</coref>.</sentence>
+<sentence id="S7">Physical interaction of <coref ref="C16" type="IDENT" id="C20">AML1</coref> with <coref ref="C18" type="IDENT" id="C21">BSAP</coref> correlates with functional cooperativity in transfection studies where <coref ref="C20" type="IDENT" id="C22">AML1</coref> and <coref ref="C21" type="IDENT" id="C23">BSAP</coref> synergistically activate blk promoter transcription by more than 50-fold.</sentence>
+<sentence id="S8">These results demonstrate physical and functional interactions between <coref ref="C22" type="IDENT" id="C25">AML1</coref> and <coref ref="C23" type="IDENT" id="C26">BSAP</coref> and suggest that <coref ref="C25" type="IDENT" id="C27">AML1</coref> is an important factor for regulating <coref min="gene" id="C29">a critical B cell-specific gene</coref>, <coref ref="C29" type="APPOS" id="C32">blk</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

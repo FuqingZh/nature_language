@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2255914">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2255914</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Disruption of the human SCL locus by <coref id="C1">"illegitimate" V-(D)-J recombinase activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A fusion complementary DNA in the T cell line HSB-2 elucidates a provocative mechanism for the disruption of <coref id="C2">the putative hematopoietic transcription factor SCL</coref>.</sentence>
+<sentence id="S3">The fusion cDNA results from <coref id="C3">an interstitial deletion between <coref id="C4">a previously unknown locus</coref>, <coref ref="C4" type="APPOS" id="C5">SIL (SCL interrupting locus)</coref>, and the 5' untranslated region of <coref ref="C2" type="IDENT" id="C6">SCL</coref></coref>.</sentence>
+<sentence id="S4">Similar to 1;14 translocations, <coref ref="C3" min="deletion" type="IDENT" id="C7">this deletion</coref> disrupts the SCL 5' regulatory region.</sentence>
+<sentence id="S5">This event is probably mediated by <coref ref="C1" min="activity" type="IDENT" id="C8">V-(D)-J recombinase activity</coref>, although neither locus is an immunoglobulin or a T cell receptor.</sentence>
+<sentence id="S6"><coref id="C9">Two other T cell lines</coref>, <coref ref="C9" type="APPOS" id="C10">CEM and RPMI 8402</coref>, have essentially identical deletions.</sentence>
+<sentence id="S7">Thus, in lymphocytes, growth-affecting genes other than immune receptors risk rearrangements.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

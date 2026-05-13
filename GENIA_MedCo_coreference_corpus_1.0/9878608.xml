@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9878608">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9878608</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reactivation of Kaposi's sarcoma-associated herpesvirus infection from <coref id="C1">latency</coref> by expression of <coref min="transactivator" id="C2">the ORF 50 transactivator</coref>, <coref ref="C2" min="homolog" type="APPOS" id="C3">a homolog of the EBV R protein</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Kaposi's sarcoma (KS)-associated herpesvirus (KSHV)</coref>, or <coref ref="C4" min="herpesvirus 8" type="IDENT" id="C5">human herpesvirus 8</coref>, is a lymphotropic virus strongly linked to several AIDS-related neoplasms.</sentence>
+<sentence id="S3"><coref min="reservoir" id="C6">The primary reservoir of infection</coref> consists of <coref min="lymphocytes" id="C7">latently infected B lymphocytes</coref> and possibly other mononuclear cells.</sentence>
+<sentence id="S4">Viral reactivation from <coref ref="C1" type="IDENT" id="C8">latency</coref> and spread from <coref ref="C6" min="reservoir" type="IDENT" id="C9">this lymphoid reservoir</coref> is presumably required for development of nonlymphoid tumors like KS.</sentence>
+<sentence id="S5">Here we show that deregulated expression of <coref min="gene" id="C10">a single viral gene</coref>, <coref ref="C10" type="APPOS" id="C11">ORF 50</coref>, <coref ref="C10" type="RELAT" id="C12">which</coref> encodes a transactivator able to selectively upregulate delayed-early viral genes, suffices to disrupt <coref ref="C8" type="IDENT" id="C13">latency</coref> and induce the lytic gene cascade in <coref ref="C7" min="cells" type="IDENT" id="C14">latently infected B cells</coref>.</sentence>
+<sentence id="S6">The identification of <coref ref="C10" min="gene" type="IDENT" id="C15">this gene</coref> opens the way to studies of the physiologic mechanisms controlling reactvation of <coref ref="C5" type="IDENT" id="C16">KSHV</coref> from <coref ref="C13" type="IDENT" id="C17">latency</coref>.</sentence>
+<sentence id="S7">Copyright 1998 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

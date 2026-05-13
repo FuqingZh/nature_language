@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9808178">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9808178</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of overexpression of <coref min="kinase" id="C1">IL-1 receptor-associated kinase</coref> on NFkappaB activation, IL-2 production and stress-activated protein kinases in the murine T cell line EL4.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The association and activation of <coref ref="C1" min="kinase" type="IDENT" id="C2">the IL-1 receptor-associated protein kinase (IRAK)</coref> to the IL-1 receptor complex is one of the earliest events detectable in IL-1 signal transduction.</sentence>
+<sentence id="S3">We generated permanent clones of the murine T cell line EL4 6.1 overexpressing <coref id="C3">human (h)IRAK</coref> to evaluate the role of <coref ref="C3" min="kinase" type="IDENT" id="C4">this kinase</coref> in IL-1 signaling.</sentence>
+<sentence id="S4">Overexpression of <coref ref="C4" type="IDENT" id="C5">hIRAK</coref> enhanced IL-1-stimulated activation of <coref min="transcription factor" id="C6">the transcription factor NFkappaB</coref>, whereas a truncated form (N-IRAK) specifically inhibited IL-1-dependent NFkappaB activity.</sentence>
+<sentence id="S5">In clones stably overexpressing <coref ref="C5" type="IDENT" id="C7">hIRAK</coref> a weak constitutive activation of <coref ref="C6" type="IDENT" id="C8">NFkappaB</coref> correlated with <coref min="production" id="C9">a low basal IL-2 production</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> was enhanced in an IL-1-dependent manner.</sentence>
+<sentence id="S6">Compared to the parental cell line the dose-response curve of IL-1-induced IL-2 production was shifted in both potency and efficacy.</sentence>
+<sentence id="S7">These results demonstrate that <coref ref="C2" type="IDENT" id="C11">IRAK</coref> directly triggers NFkappaB-mediated gene expression in EL4 cells.</sentence>
+<sentence id="S8">Qualitatively different effects were observed for <coref min="activation" id="C12">the IL-1-induced activation of stress-activated protein (SAP) kinases</coref>: permanent overexpression of <coref ref="C11" type="IDENT" id="C13">IRAK</coref> did not affect the dose dependence but prolonged the kinetics of <coref ref="C12" min="activation" type="IDENT" id="C14">IL-1-induced activation of SAP kinases</coref>, suggesting that this signaling branch may be regulated by distinct mechanisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

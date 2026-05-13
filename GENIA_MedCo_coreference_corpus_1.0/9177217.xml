@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9177217">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9177217</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Specific complex formation between <coref min="transactivators" id="C1">the type II bare lymphocyte syndrome-associated transactivators <coref id="C2">CIITA</coref> and <coref id="C3">RFX5</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Two of the genes defective in the five complementation groups identified in the class II-negative bare lymphocyte syndrome or corresponding laboratory mutants have been cloned.</sentence>
+<sentence id="S3">One gene encodes <coref ref="C3" type="IDENT" id="C4">a protein</coref>, <coref ref="C4" type="APPOS" id="C5">RFX5</coref>, <coref ref="C5" type="RELAT" id="C6">that</coref> is a member of the RFX family of DNA binding proteins.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C7"><coref id="C8">The other</coref>, <coref ref="C8" type="APPOS" id="C9">CIITA</coref></coref>, encodes <coref min="protein" id="C10">a large protein with a defined acidic transcriptional activation domain;</coref> <coref ref="C10" min="protein" type="APPOS" id="C11">this protein</coref> does not interact with DNA.</sentence>
+<sentence id="S5"><coref min="plasmids" id="C12">Expression plasmids encoding regions of <coref ref="C5" type="IDENT" id="C13">RFX5</coref> fused to the GAL4 DNA binding domain</coref> activated transcription from a reporter construct containing GAL4 sites in a cotransfection assay in the Raji human B cell line.</sentence>
+<sentence id="S6">However, <coref ref="C12" min="plasmids" type="IDENT" id="C14">these plasmids</coref> produced transcriptional activity in HeLa cells only in conjunction with <coref min="stimulation" id="C15">interferon gamma stimulation</coref>, <coref ref="C15" type="APPOS" id="C16"><coref id="C17">a condition</coref> in <coref ref="C17" type="RELAT" id="C18">which</coref> expression of both <coref ref="C9" type="IDENT" id="C19">CIITA</coref> and class II major histocompatibility complex surface proteins are induced</coref>.</sentence>
+<sentence id="S7">Furthermore, <coref ref="C14" min="plasmids" type="IDENT" id="C20">these plasmids</coref> were not active in <coref id="C21">RJ2.2.5</coref>, <coref ref="C21" min="derivative" type="APPOS" id="C22"><coref min="derivative" id="C23">an in vitro mutagenized derivative of Raji</coref> in <coref ref="C23" type="RELAT" id="C24">which</coref> both copies of <coref ref="C19" type="IDENT" id="C25">CIITA</coref> are defective</coref>.</sentence>
+<sentence id="S8">Transcriptional activation by <coref ref="C20" min="protein" type="IDENT" id="C26">the RFX5 fusion protein</coref> could be restored in <coref ref="C22" type="IDENT" id="C27">RJ2.2.5</coref> by cotransfection with a CIITA expression plasmid.</sentence>
+<sentence id="S9">Finally, a direct interaction between <coref ref="C13" type="IDENT" id="C28">RFX5</coref> and <coref ref="C25" type="IDENT" id="C29">CIITA</coref> was detected with the yeast two-hybrid and far-Western blot assays.</sentence>
+<sentence id="S10">Thus, <coref ref="C28" type="IDENT" id="C30">RFX5</coref> can activate transcription only in cooperation with <coref ref="C29" type="IDENT" id="C31">CIITA</coref>.</sentence>
+<sentence id="S11"><coref ref="C1" type="IDENT" id="C32"><coref ref="C30" type="IDENT" id="C33">RFX5</coref> and <coref ref="C31" type="IDENT" id="C34">CIITA</coref></coref> associate to form <coref id="C35">a complex capable of activating transcription from class II major histocompatibility complex promoters</coref>.</sentence>
+<sentence id="S12">In <coref ref="C35" min="complex" type="IDENT" id="C36">this complex</coref>, promoter specificity is determined by the DNA binding domain of <coref ref="C33" type="IDENT" id="C37">RFX5</coref> and the general transcription apparatus is recruited by the acidic activation domain of <coref ref="C34" type="IDENT" id="C38">CIITA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

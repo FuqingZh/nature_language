@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9637529">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9637529</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">IL-4-dependent regulation of <coref min="expression" id="C1">TGF-alpha and TGF-beta1 expression</coref> in <coref min="eosinophils" id="C2">human eosinophils</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">TGFs</coref> play important roles in <coref id="C4">wound healing and carcinogenesis</coref>.</sentence>
+<sentence id="S3">We have previously demonstrated that <coref ref="C2" type="IDENT" id="C5">eosinophils</coref> infiltrating into different pathologic processes elaborate <coref ref="C3" type="IDENT" id="C6">TGF-alpha and TGF-beta1</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C7">Eosinophils</coref> infiltrating hamster cutaneous wounds were found to express <coref ref="C6" type="IDENT" id="C8">TGFs</coref> sequentially.</sentence>
+<sentence id="S5">In this study, we examined <coref min="mediators" id="C9">the biologic mediators</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> may regulate <coref ref="C1" min="expression" type="IDENT" id="C11">the expression of <coref ref="C8" type="IDENT" id="C12">TGF-alpha and -beta1</coref></coref> by <coref ref="C7" type="IDENT" id="C13">eosinophils</coref>.</sentence>
+<sentence id="S6"><coref ref="C13" type="IDENT" id="C14">Eosinophils</coref> were isolated from the peripheral blood of healthy donors and cultured in the absence or presence of <coref id="C15"><coref id="C16">IL-3</coref>, <coref id="C17">IL-4</coref>, and <coref id="C18">IL-5</coref></coref>.</sentence>
+<sentence id="S7">Cells were analyzed by in situ hybridization and immunohistochemistry.</sentence>
+<sentence id="S8">Supernatants from these cultures were assayed for secreted TGF-alpha and TGF-beta1 using TGF-specific ELISAs.</sentence>
+<sentence id="S9"><coref ref="C15" type="IDENT" id="C19"><coref ref="C16" type="IDENT" id="C20">IL-3</coref>, <coref ref="C17" type="IDENT" id="C21">IL-4</coref>, and <coref ref="C18" type="IDENT" id="C22">IL-5</coref></coref> independently up-regulated TGF-beta1 mRNA and product expression by <coref ref="C14" type="IDENT" id="C23">eosinophils</coref> in all donors.</sentence>
+<sentence id="S10">Interestingly, TGF-alpha production by <coref ref="C23" type="IDENT" id="C24">eosinophils</coref> was up-regulated by <coref ref="C20" type="IDENT" id="C25">IL-3</coref> and <coref ref="C22" type="IDENT" id="C26">IL-5</coref> but was down-regulated by <coref ref="C21" type="IDENT" id="C27">IL-4</coref>.</sentence>
+<sentence id="S11">Consistent with the ability of <coref ref="C27" type="IDENT" id="C28">IL-4</coref> to regulate eosinophil responses, IL-4 signaling molecules are present in <coref ref="C24" min="eosinophils" type="IDENT" id="C29">human eosinophils</coref>.</sentence>
+<sentence id="S12"><coref id="C30">The observation</coref> <coref ref="C30" type="RELAT" id="C31">that</coref> <coref ref="C28" type="IDENT" id="C32">IL-4</coref> can differentially regulate <coref ref="C11" min="expression" type="IDENT" id="C33">the expression of <coref ref="C12" type="IDENT" id="C34">TGF-alpha and TGF-beta1</coref></coref> suggests that <coref ref="C32" type="IDENT" id="C35">IL-4</coref> may serve as a physiologic molecular switch of <coref ref="C33" min="expression" type="IDENT" id="C36">TGF expression</coref> by the infiltrating eosinophils in <coref ref="C4" type="IDENT" id="C37">wound healing and carcinogenesis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

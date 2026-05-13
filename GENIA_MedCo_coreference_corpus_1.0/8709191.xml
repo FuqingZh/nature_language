@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8709191">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8709191</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C14">oriP</coref> is essential for EBNA gene promoter activity in <coref id="C1">Epstein-Barr virus-</coref>immortalized lymphoblastoid cell lines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">During <coref ref="C1" type="IDENT" id="C2">Epstein-Barr virus</coref> latent infection of B lymphocytes in vitro, six viral nuclear antigens (EBNAs) are expressed from one of <coref min="promoters" id="C3">two promoters</coref>, <coref ref="C3" type="PART-WHOLE" id="C4"><coref ref="C3" type="APPOS" id="C8">Cp</coref> or <coref ref="C3" type="IDENT" id="C7">Wp</coref></coref>, <coref ref="C3" type="RELAT" id="C6">whose</coref> activities are mutually exclusive.</sentence>
+<sentence id="S3">Upon infection, <coref ref="C7" type="IDENT" id="C9">Wp</coref> is initially active, followed by a switch to <coref ref="C4" type="IDENT" id="C10">Cp</coref> for the duration of latency.</sentence>
+<sentence id="S4">In this study, the region upstream of <coref ref="C10" type="IDENT" id="C11">Cp</coref> was analyzed for the presence of <coref min="elements" id="C34">cis elements</coref> involved in regulating the activities of the EBNA gene promoters in established in vitro immortalized lymphoblastoid cell lines (LCLs).</sentence>
+<sentence id="S5">It was determined that <coref ref="C14" type="IDENT" id="C13">oriP</coref>, <coref ref="C13" min="origin" type="APPOS" id="C15">the origin for episomal maintenance during latency</coref>, is essential for efficient transcription initiation from either <coref ref="C11" type="IDENT" id="C16">Cp</coref> or <coref ref="C9" type="IDENT" id="C17">Wp</coref> in LCLs, as well as in some Burkitt's lymphoma cell lines.</sentence>
+<sentence id="S6">Deletion of <coref min="enhancer" id="C23">the <coref id="C22">EBNA2-</coref>dependent enhancer</coref> located <coref min="upstream" id="C20">upstream of <coref ref="C16" type="IDENT" id="C18">Cp</coref></coref> resulted in a ca. two- to fivefold reduction in <coref id="C26">Cp activity</coref> in the LCLs assayed.</sentence>
+<sentence id="S7">More extensive deletion of sequences <coref ref="C20" min="upstream" type="IDENT" id="C21">upstream of <coref ref="C18" type="IDENT" id="C19">Cp</coref></coref>, including <coref ref="C23" min="enhancer" type="IDENT" id="C25">the <coref ref="C22" type="IDENT" id="C24">EBNA2-</coref>dependent enhancer</coref>, resulted in <coref min="loss" id="C28">nearly complete loss of <coref ref="C26" type="IDENT" id="C27">Cp activity</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C28" min="loss" type="IDENT" id="C29">This loss of activity</coref> was shown to correlate with deletion of <coref id="C30">two CCAAT boxes</coref>, <coref ref="C30" min="box" type="PART-WHOLE" id="C38">a proximal CCAAT box located at bp -61 to -65 and</coref> <coref ref="C30" min="box" type="PART-WHOLE" id="C39">a distal CCAAT box located at bp -253 to -257</coref>, <coref ref="C21" min="upstream" type="IDENT" id="C33">upstream of <coref ref="C19" type="IDENT" id="C32">Cp</coref></coref>.</sentence>
+<sentence id="S9">Site-directed mutagenesis of <coref ref="C34" min="elements" type="IDENT" id="C35">these cis elements</coref> demonstrated that <coref ref="C27" type="IDENT" id="C36">Cp activity</coref> is highly dependent on the presence of a properly positioned CCAAT box, with the dependence on <coref ref="C39" min="box" type="IDENT" id="C40">the distal CCAAT box</coref> apparent only when <coref ref="C38" min="box" type="IDENT" id="C37">the proximal CCAAT box</coref> was deleted or mutated.</sentence>
+<sentence id="S10">Deletion of the glucocorticoid response elements located at ca. bp -850 upstream of <coref ref="C32" type="IDENT" id="C41">Cp</coref> did not result in a significant loss in activity.</sentence>
+<sentence id="S11">In general, <coref id="C42">deletions</coref> <coref ref="C42" type="RELAT" id="C43">which</coref> diminished <coref ref="C36" type="IDENT" id="C44">Cp activity</coref> resulted in induction of <coref id="C45">Wp activity</coref>, consistent with suppression of <coref ref="C45" type="IDENT" id="C46">Wp activity</coref> by transcriptional interference from <coref ref="C41" type="IDENT" id="C47">Cp</coref>.</sentence>
+<sentence id="S12">The identification of <coref ref="C13" type="IDENT" id="C48">oriP</coref> and <coref ref="C25" min="enhancer" type="IDENT" id="C50">the <coref ref="C24" type="IDENT" id="C49">EBNA2-</coref>dependent enhancer</coref> as the major positive cis elements involved in regulating <coref ref="C44" type="IDENT" id="C51">Cp activity</coref> in LCL suggests that EBNA gene transcription is largely autoregulated by EBNA 1 and <coref ref="C49" type="IDENT" id="C52">EBNA 2</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

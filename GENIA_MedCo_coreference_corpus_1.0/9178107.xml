@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9178107">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9178107</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reactive oxygen species and antioxidants in <coref min="diseases" id="C1">inflammatory diseases</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="paper" id="C2">This paper</coref> aims to review the role of free radical-induced tissue damage and antioxidant defence mechanisms in <coref ref="C1" min="diseases" type="IDENT" id="C3">inflammatory diseases</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> involve pathogenic processes similar to the periodontal diseases.</sentence>
+<sentence id="S3">There is <coref min="role" id="C5">a clearly defined and substantial role for free radicals or reactive oxygen species (ROS) in <coref id="C6">periodontitis</coref></coref>, but little research has been performed in <coref ref="C5" min="area" type="IDENT" id="C7">this area</coref>.</sentence>
+<sentence id="S4"><coref ref="C2" min="paper" type="IDENT" id="C8">This paper</coref> reviews the considerable data available relating <coref id="C9">ROS activity and antioxidant defence to <coref ref="C3" min="diseases" type="IDENT" id="C10">inflammatory diseases</coref></coref> and attempts to draw parallels with <coref ref="C6" type="IDENT" id="C11">periodontitis</coref>, in an effort to stimulate more periodontal research in <coref ref="C9" min="area" type="IDENT" id="C12">this important area</coref>.</sentence>
+<sentence id="S5">The recent discovery of the transcription factor nuclear factor kappa B (NF-kappa B) is reviewed and several potential pathways for cytokine-induced periodontal tissue damage, mediated by NF-kappa B1 are discussed.</sentence>
+<sentence id="S6">Emphasis is placed on <coref id="C13">cytokines</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> have been studied in <coref ref="C11" type="IDENT" id="C15">periodontitis</coref>, principally TNF-alpha, IL-1, IL-6, IL-8 and beta-interferon.</sentence>
+<sentence id="S7">The link between cellular production of such important mediators of inflammation and the antioxidant (AO) thiols, cysteine and reduced glutathione (GSH), is discussed and it is hypothesised that NF-kappa B antagonists may offer important therapeutic benefits.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

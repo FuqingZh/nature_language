@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2056282">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2056282</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human tumor necrosis factor alpha gene</coref> regulation in <coref id="C2">phorbol ester</coref> stimulated <coref id="C3">T and B cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The minimal region of <coref min="promoter" id="C4"><coref ref="C1" type="IDENT" id="C5">the human tumor necrosis factor alpha (TNF-alpha) gene</coref> promoter</coref> necessary for <coref ref="C4" type="PRON" id="C6">its</coref> transcriptional induction by <coref ref="C2" type="IDENT" id="C7">phorbol esters (PMA)</coref> in <coref ref="C3" min="cell lines" type="IDENT" id="C8">human T and B lymphocyte cell lines</coref> has been localized between -52 and +89 nucleotides (nt) relative to the gene's transcriptional start site.</sentence>
+<sentence id="S3">Comparison of these sequences to those required to mediate <coref id="C9">virus or lipopolysaccharide (LPS)</coref> induction of the gene reveal significant differences, and thus, <coref min="requirements" id="C10">the sequence requirements</coref> for <coref ref="C7" min="induction" type="OTHER" id="C11">PMA induction</coref> are distinct from <coref ref="C10" type="PRON" id="C12">those</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> mediate induction by <coref ref="C9" type="IDENT" id="C14">virus or LPS</coref>.</sentence>
+<sentence id="S4">Although <coref id="C15">three sites</coref> in <coref ref="C4" min="promoter" type="IDENT" id="C16"><coref ref="C5" type="IDENT" id="C17">the TNF-alpha</coref> promoter</coref> <coref ref="C15" type="IDENT" id="C18">(kappa 1, kappa 2, and kappa 3)</coref> specifically bind <coref min="factor" id="C19">the transcription factor NF-kappa B</coref> in lymphoid nuclear extracts, <coref min="induction" id="C20"><coref ref="C17" type="IDENT" id="C21">TNF-alpha</coref> mRNA induction</coref> by <coref ref="C7" type="IDENT" id="C22">PMA</coref> does not correlate with <coref ref="C19" min="activities" type="OTHER" id="C23">NF-kappa B binding activities</coref> displayed by different <coref ref="C8" type="IDENT" id="C24">T and B cell lines</coref>.</sentence>
+<sentence id="S5">Moreover, <coref ref="C18" type="IDENT" id="C25">kappa 1-kappa 3</coref> can each be deleted from <coref ref="C16" min="promoter" type="IDENT" id="C26">the <coref ref="C21" type="IDENT" id="C27">TNF-alpha</coref> promoter</coref> with little effect on the gene's inducibility by <coref ref="C22" type="IDENT" id="C28">PMA</coref>.</sentence>
+<sentence id="S6">Therefore, <coref ref="C20" min="induction" type="IDENT" id="C29"><coref ref="C27" type="IDENT" id="C30">TNF-alpha</coref> mRNA induction</coref> by <coref ref="C28" type="IDENT" id="C31">PMA</coref>, like <coref ref="C29" type="PRON" id="C32">its</coref> induction by <coref ref="C14" type="IDENT" id="C33">virus and LPS</coref>, is not primarily mediated by <coref ref="C19" type="IDENT" id="C34">NF-kappa B</coref>, but rather is mediated through other sequences and protein factors.</sentence>
+<sentence id="S7">Surprisingly, <coref ref="C25" min="multimers" type="IDENT" id="C35">multimers of kappa 1-kappa 3</coref> can confer PMA inducibility on a heterologous promoter in a B (Raji), but not a T (HUT78) cell line.</sentence>
+<sentence id="S8">However they are not functional on a truncated <coref ref="C26" min="promoter" type="IDENT" id="C36"><coref ref="C30" type="IDENT" id="C37">TNF-alpha</coref> promoter</coref>, indicating that promoter context and cell type specificity influence the PMA inducible function of <coref ref="C34" min="binding sites" type="OTHER" id="C38">these <coref ref="C34" type="IDENT" id="C39">NF-kappa B</coref> binding sites</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

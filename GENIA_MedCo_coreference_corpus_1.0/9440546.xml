@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9440546">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9440546</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cellular and molecular mechanisms of IL-5 synthesis in atopic diseases: a study with allergen-specific human helper T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: Cytokines produced by <coref min="cells" id="C1">helper T cells</coref> are intimately involved in chronic allergic diseases associated with <coref min="inflammation" id="C2">eosinophilic inflammation</coref>.</sentence>
+<sentence id="S3">OBJECTIVE: We investigated the production of <coref id="C3">IL-5</coref>, a potent growth factor and chemotactic factor for eosinophils, by <coref min="lymphocytes" id="C4">CD4+ T lymphocytes in <coref min="patients" id="C5">patients with <coref id="C6">asthma</coref></coref></coref>.</sentence>
+<sentence id="S4">METHODS: Allergen-specific T cell clones and T cell hybridomas were established from the peripheral blood lymphocytes of <coref ref="C5" min="patients" type="IDENT" id="C7">patients with <coref ref="C6" type="IDENT" id="C8">asthma</coref></coref>, and the responses to various stimuli were determined.</sentence>
+<sentence id="S5">RESULTS: After nonspecific stimulation, IL-5 production by <coref ref="C4" min="cells" type="IDENT" id="C9">CD4+ T cells from <coref ref="C7" min="subjects" type="IDENT" id="C10">both atopic and nonatopic subjects with <coref ref="C8" type="IDENT" id="C11">asthma</coref></coref></coref> was significantly enhanced compared with that by cells from healthy controls.</sentence>
+<sentence id="S6">Peripheral blood mononuclear cells from atopic asthma patients both proliferated and produced <coref ref="C3" type="IDENT" id="C12">IL-5</coref> after incubation with mite allergen, suggesting that mite-specific helper T cells were involved in the eosinophilic inflammation of atopic asthma.</sentence>
+<sentence id="S7">A human IL-5 promoter/enhancer luciferase gene construct transfected into IL-5-producing T cell clones was clearly transcribed after stimulation, indicating that <coref min="segment" id="C13">the 515 base pair IL-5 gene segment upstream of the coding region</coref> was sufficient to respond to activating signals in human helper T cells.</sentence>
+<sentence id="S8"><coref ref="C13" min="segment" type="IDENT" id="C14">The same gene segment</coref> was not transcribed in IL-5-nonproducing T cell clones, suggesting that human T cell IL-5 synthesis is regulated at the transcriptional level.</sentence>
+<sentence id="S9">Experiments with T cell hybridomas confirmed these findings and suggested that a unique transcription factor may be essential for human IL-5 gene transcription.</sentence>
+<sentence id="S10">CONCLUSION: Enhanced IL-5 production by <coref ref="C1" min="cells" type="IDENT" id="C15">helper T cells</coref> seems to cause the eosinophilic inflammation of <coref ref="C11" min="asthma" type="IDENT" id="C16">both atopic and nonatopic asthma</coref>.</sentence>
+<sentence id="S11">Elucidation of IL-5-specific regulatory mechanisms may facilitate the development of novel treatments for allergic diseases associated with <coref ref="C2" min="inflammation" type="IDENT" id="C17">eosinophilic inflammation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

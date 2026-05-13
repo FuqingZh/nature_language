@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9842963">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9842963</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Heterogeneous expression of <coref id="C1">the lipocalin NGAL</coref> in <coref min="cancers" id="C2">primary breast cancers</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously shown that neu oncogene-initiated rat mammary carcinomas uniquely over-express <coref id="C3">neu-related lipocalin (NRL)</coref>, <coref ref="C3" min="member" type="APPOS" id="C4">a member of the calycin protein superfamily</coref>.</sentence>
+<sentence id="S3">Here, we characterize <coref ref="C1" min="homolog" type="IDENT" id="C5">the putative human homolog of <coref ref="C3" type="IDENT" id="C6">NRL</coref></coref>, <coref ref="C5" type="APPOS" id="C7">neutrophil gelatinase-associated lipocalin (NGAL)</coref>.</sentence>
+<sentence id="S4"><coref min="expression" id="C8">ngal gene expression</coref> was found at moderate levels in only 2 of 17 human tissues examined, breast and lung.</sentence>
+<sentence id="S5">When <coref ref="C2" min="cancers" type="IDENT" id="C9">breast cancers</coref> were examined for NGAL mRNA and protein levels, <coref ref="C9" type="PRON" id="C10">they</coref> were found to exhibit heterogeneous expression.</sentence>
+<sentence id="S6"><coref min="levels" id="C11">NGAL levels</coref> varied in <coref min="tumors" type="IDENT" id="C12">these tumors</coref> from undetectable to exceeding <coref ref="C11" type="PRON" id="C13">those</coref> in normal breast parenchyma.</sentence>
+<sentence id="S7">Immuno-histochemical analysis confirmed the presence of <coref ref="C5" type="IDENT" id="C14">NGAL</coref> within breast carcinoma cells but detected only low levels of <coref ref="C14" min="protein" type="IDENT" id="C15">this protein</coref> in normal ductal epithelium.</sentence>
+<sentence id="S8">In contrast, large amounts of <coref ref="C15" type="IDENT" id="C16">the protein</coref> were localized to the lumen of normal breast ducts in the vicinity of NGAL-expressing tumors.</sentence>
+<sentence id="S9">Interestingly, unlike NRL in rat mammary carcinomas, no significant association between <coref ref="C8" min="expression" type="IDENT" id="C17">NGAL expression</coref> and HER-2/neu activation was found in <coref ref="C12" min="tumors" type="IDENT" id="C18">human breast tumors</coref>.</sentence>
+<sentence id="S10">In contrast, a significant correlation between NGAL expression in <coref ref="C18" min="cancer" type="IDENT" id="C19">breast cancer</coref> was found with several other markers of poor prognosis, including estrogen and progesterone receptor-negative status and high proliferation (S-phase fraction).</sentence>
+<sentence id="S11"><coref ref="C11" min="levels" type="IDENT" id="C20">NGAL levels</coref> were stratified as high or low in <coref ref="C19" min="cancers" type="IDENT" id="C21">breast cancers</coref> from a cohort of node-positive patients with known outcome.</sentence>
+<sentence id="S12">No significant association between <coref ref="C17" min="expression" type="IDENT" id="C22">NGAL expression</coref> and disease-free or overall survival was observed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

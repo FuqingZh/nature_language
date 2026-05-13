@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10331564">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10331564</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of Th1 and Th2 type cytokines responding to HBsAg and HBxAg in <coref min="patients" id="C1">chronic hepatitis B patients</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The cytokine pattern on viral antigen recognition is believed to exert a profound influence on the resolution of viral infections and viral clearance.</sentence>
+<sentence id="S3">This study was initiated to investigate whether a cytokine imbalance oriented toward Th2 type response plays a role in <coref min="hepatitis b" id="C2">chronic hepatitis B</coref>.</sentence>
+<sentence id="S4">Cytokine profiles of peripheral blood mononuclear cells associated with <coref ref="C2" min="hepatitis b" type="IDENT" id="C3">chronic hepatitis B</coref> were analysed by RT-PCR.</sentence>
+<sentence id="S5">Upon <coref min="stimulation" id="C4">HBsAg stimulation</coref>, expression of <coref id="C5"><coref id="C6">IFN-gamma</coref>, IL-2, IL-4, and IL-10</coref> was detected in 41%, 8%, 41%, and 50% of <coref ref="C1" min="patients" type="IDENT" id="C7">the patients</coref>, respectively.</sentence>
+<sentence id="S6">Among <coref ref="C5" min="cytokines" type="IDENT" id="C8">these cytokines</coref>, the expression of <coref ref="C6" type="IDENT" id="C9">IFN-gamma</coref> was associated with high levels of serum AST/ALT.</sentence>
+<sentence id="S7">However, we could not prove that <coref min="cytokines" id="C10">Th2 type cytokines</coref> had a protective effect on hepatocytes.</sentence>
+<sentence id="S8">Upon <coref ref="C4" min="stimulation" type="IDENT" id="C11">HBxAg stimulation</coref>, there was no recognizable association of cytokine patterns with AST/ALT levels.</sentence>
+<sentence id="S9">In conclusion, production of <coref ref="C9" min="cytokine" type="IDENT" id="C12">a Th1 cytokine</coref>, <coref ref="C12" type="APPOS" id="C13">IFN-gamma</coref>, by <coref min="cells" id="C14">HBsAg-reactive cells</coref> was associated with hepatocyte damage in <coref ref="C3" min="hepatitis b" type="IDENT" id="C15">chronic hepatitis B</coref>, while no counteracting effect of <coref ref="C10" min="cytokines" type="IDENT" id="C16">Th2 cytokines</coref> produced by <coref ref="C14" min="cells" type="IDENT" id="C17">those cells</coref> was observed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

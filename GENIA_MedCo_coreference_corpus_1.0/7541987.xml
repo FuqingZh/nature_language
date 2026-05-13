@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7541987">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7541987</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1">The Ah receptor</coref> recognizes DNA binding sites for <coref min="transcription factor" id="C2">the B cell transcription factor</coref>, <coref ref="C2" type="APPOS" id="C3">BSAP</coref>: a possible mechanism for dioxin-mediated alteration of <coref min="expression" id="C4">CD19 gene expression</coref> in human B lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD)</coref> inhibits murine and human B lymphocyte immunoglobulin production through an unknown mechanism.</sentence>
+<sentence id="S3">This study investigated the effect of <coref ref="C5" type="IDENT" id="C6">TCDD</coref> on <coref ref="C4" min="expression" type="IDENT" id="C7">expression of the CD19 gene</coref> in <coref min="cell line" id="C8">a human B lymphocyte cell line</coref>.</sentence>
+<sentence id="S4">Northern blot analysis showed that TCDD treatment decreased steady state levels of CD19 mRNA by 67% in <coref ref="C8" type="IDENT" id="C9">the IM-9 cell line</coref>.</sentence>
+<sentence id="S5">Using a gel mobility shift assay, we identified <coref ref="C1" min="complex" type="IDENT" id="C10"><coref min="complex" id="C11">a DNA-binding complex in IM-9 nuclear extracts</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> by several criteria appears to be the Ah receptor</coref>.</sentence>
+<sentence id="S6">In addition, <coref ref="C10" min="complex" type="IDENT" id="C13">the Ah receptor complex</coref> recognized <coref min="site" id="C14">a DNA binding site for <coref ref="C2" min="protein" type="IDENT" id="C15">B cell lineage-specific activator protein (BSAP)</coref></coref> in the promoter region of the human CD19 gene <coref ref="C14" type="RELAT" id="C16">which</coref> is similar to the consensus Ah receptor DNA binding site.</sentence>
+<sentence id="S7">These results suggest that <coref ref="C13" type="IDENT" id="C17">the AhR</coref> could interfere with BSAP-stimulated CD19 gene transcription by competition for a common DNA binding site.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

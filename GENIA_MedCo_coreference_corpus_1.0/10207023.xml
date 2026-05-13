@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10207023">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10207023</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Modulation of <coref min="complexes" id="C1">E2F complexes</coref> during G0 to S phase transition in <coref min="b-lymphocytes" id="C2">human primary B-lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="complexes" type="IDENT" id="C3">The pocket protein-E2F complexes</coref> are convergence points for cell cycle signaling.</sentence>
+<sentence id="S3">In the present report, we identified and monitored the pocket protein-E2F complexes in <coref ref="C2" min="b-lymphocytes" type="IDENT" id="C4">human primary B-lymphocytes</coref> after activation by phorbol 12-myristate 13-acetate.</sentence>
+<sentence id="S4">Consistent with previous data from human and mouse fibroblasts and T-lymphocytes, <coref id="C5">E2F4</coref> and <coref id="C6">DP1</coref> form the predominant E2F heterodimers both in G0 and G1 phases of the human B-lymphocyte cell cycle, whereas <coref id="C7">E2F1 and -3</coref> are first detected in late G1, and <coref ref="C7" type="PRON" id="C8">their</coref> expression levels increase towards S phase.</sentence>
+<sentence id="S5">Intriguingly, <coref min="complex" id="C9">the major E2F complex</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> we detected in quiescent human B-lymphocytes is consisted of pRB, <coref ref="C5" type="IDENT" id="C11">E2F4</coref>, and <coref ref="C6" type="IDENT" id="C12">DP1</coref>.</sentence>
+<sentence id="S6">Though the levels of DP1 and -2 increase when cells progress from G0 to S, the proportion of <coref ref="C12" type="IDENT" id="C13">DP1</coref> to DP2 remains relatively constant during the cell cycle.</sentence>
+<sentence id="S7">We also observed an increase in electrophoretic mobility of <coref min="components" id="C14">the predominant E2F components</coref>, <coref ref="C14" type="APPOS" id="C15"><coref ref="C13" type="IDENT" id="C16">DP1</coref> and <coref ref="C11" type="IDENT" id="C17">E2F4</coref></coref>, as B-lymphocytes progressed from G0 into early G1.</sentence>
+<sentence id="S8">This increase in mobility was attributable to dephosphorylation, as lambda phosphatase treatment could convert the slower migrating forms into the corresponding faster mobility forms.</sentence>
+<sentence id="S9">We further demonstrated that this change in phosphorylation status correlates with a decrease in <coref min="activity" id="C18">DNA binding activity</coref>.</sentence>
+<sentence id="S10">This modulation of <coref ref="C18" min="activity" type="IDENT" id="C19">DNA binding activity</coref> mediated through the dephosphorylation of <coref ref="C14" type="IDENT" id="C20"><coref ref="C16" type="IDENT" id="C21">DP1</coref> and <coref ref="C17" type="IDENT" id="C22">E2F4</coref></coref> could help to explain the lack of in vivo DNA footprinting in late G1 and S phases of gene promoters negatively regulated through E2F sites and suggests a novel mechanism for controlling E2F transcriptional activity during the transition from quiescence to proliferation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

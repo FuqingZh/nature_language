@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2118049">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2118049</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Nuclear 3,5,3'-triiodothyronine receptors (T3R) of circulating human lymphocytes in hyper- and hypothyroidism and <coref min="diseases" id="C1">nonthyroidal diseases</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The clinical implications of nuclear T3R alterations of circulating lymphocytes in <coref id="C2">hyperthyroidism</coref>, <coref id="C3">hypothyroidism</coref> and <coref ref="C1" min="diseases" type="IDENT" id="C4">nonthyroidal diseases</coref> were investigated.</sentence>
+<sentence id="S3"><coref id="C5">Nuclear T3R in lymphocytes</coref> was determined by radio-ligand binding analysis.</sentence>
+<sentence id="S4">The results showed that in hyper- and hypothyroid patients <coref id="C6">the nuclear affinity (Ka) for T3</coref> was similar to <coref ref="C6" type="PRON" id="C7">that</coref> of <coref min="subjects" id="C8">normal subjects</coref>.</sentence>
+<sentence id="S5">In <coref ref="C2" type="IDENT" id="C9">hyperthyroidism</coref> <coref id="C10">nuclear T3 maximal binding capacity (MBC)</coref> was unaltered, whereas in <coref ref="C3" type="IDENT" id="C11">hypothyroidism</coref> <coref ref="C10" type="IDENT" id="C12">the MBC</coref> was significantly increased.</sentence>
+<sentence id="S6">In the patients with diabetes mellitus, chronic renal failure and hepatic cirrhosis, the nuclear T3R MBC of lymphocytes was about 1.5-1.6 times of <coref ref="C8" min="controls" type="IDENT" id="C13">the normal controls</coref>.</sentence>
+<sentence id="S7">It was concluded that there existed hormonal regulation of <coref ref="C5" type="IDENT" id="C14">nuclear T3R</coref>, and up-regulation was seen in <coref ref="C11" type="IDENT" id="C15">hypothyroidism</coref> and low T3 syndrome.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

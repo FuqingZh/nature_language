@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8443122">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8443122</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">PILOT</coref>, <coref ref="C1" min="transcription factor" type="APPOS" id="C2">a putative transcription factor</coref>, requires <coref min="signals" id="C3">two signals</coref> and is <coref id="C4">cyclosporin A</coref> sensitive in <coref id="C5">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="genes" id="C6">Few known genes (IL-2, members of the IL-8 family, interferon-gamma)</coref> are induced in <coref ref="C5" type="IDENT" id="C7">T cells</coref> only through the combined effect of <coref ref="C3" type="IDENT" id="C8"><coref id="C9">phorbol myristic acetate (PMA)</coref> and a Ca(2+)-ionophore</coref>, and expression of only <coref ref="C6" min="genes" type="IDENT" id="C10">these genes</coref> can be fully suppressed by <coref ref="C4" type="IDENT" id="C11">Cyclosporin A (CyA)</coref>.</sentence>
+<sentence id="S3">We have identified <coref ref="C1" min="transcription factor" type="IDENT" id="C12">a putative transcription factor</coref>, designated <coref ref="C12" type="APPOS" id="C13">PILOT</coref>, with an identical dual signal requirement for expression.</sentence>
+<sentence id="S4">Induction of <coref min="gene" id="C14">the <coref ref="C13" type="IDENT" id="C15">PILOT</coref> gene</coref> is detectable in <coref ref="C7" min="T cells" type="OTHER" id="C16">human T cells</coref> 20 min following activation in the presence of cycloheximide and is fully suppressed by <coref ref="C11" type="IDENT" id="C17">CyA</coref>.</sentence>
+<sentence id="S5">The <coref ref="C15" type="IDENT" id="C18">PILOT</coref> protein has a calculated M(r) of 42.6 kDa and contains <coref min="zinc fingers" id="C19">three zinc fingers of the C2H2-type at the carboxyl-terminus</coref> <coref ref="C19" type="RELAT" id="C20">which</coref> are highly homologous to the zinc finger regions of the transcription factors EGR1, EGR2, and pAT 133.</sentence>
+<sentence id="S6">In contrast to <coref ref="C16" type="OTHER" id="C21">T cells</coref>, in <coref id="C22">fibroblasts</coref> <coref ref="C14" min="gene" type="IDENT" id="C23"><coref ref="C18" type="IDENT" id="C24">PILOT</coref> gene</coref> expression requires only one signal (<coref ref="C9" type="IDENT" id="C25">PMA</coref>) and is not affected by <coref ref="C17" type="IDENT" id="C26">CyA</coref>.</sentence>
+<sentence id="S7">This observation directly demonstrates the existence of a Ca2+ signal-dependent regulatory element obligatory for expression of some genes in <coref ref="C21" type="IDENT" id="C27">T cells</coref> but not in <coref ref="C22" type="IDENT" id="C28">fibroblasts</coref>.</sentence>
+<sentence id="S8">This differential expression model will be valuable in the dissection of the dual signal pathway in <coref ref="C27" type="IDENT" id="C29">T cells</coref> and the effects of <coref ref="C26" type="IDENT" id="C30">CyA</coref> upon it.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

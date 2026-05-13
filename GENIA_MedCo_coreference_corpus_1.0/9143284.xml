@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9143284">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9143284</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Spontaneous occurrence of <coref min="mutants" id="C1">early region 1A reiteration mutants of <coref id="C2">type 5 adenovirus</coref></coref> in persistently infected human T-lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="mutants" type="IDENT" id="C3">Mutants of <coref ref="C2" type="IDENT" id="C4">type 5 adenovirus (Ad5)</coref> with reiterated DNA sequences in <coref min="region" id="C5">the E1a region</coref></coref> appeared in <coref min="cell line" id="C6">a human T-lymphocyte cell line</coref>, <coref ref="C6" type="APPOS" id="C7">Molt-4</coref>, persistently infected with <coref id="C8">H5sub304</coref>, <coref ref="C8" type="APPOS" id="C9"><coref min="mutant" id="C10">a deletion/substitution mutant</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> has a wild-type phenotype in viral replication</coref>.</sentence>
+<sentence id="S3">Endonuclease analyses and DNA sequencing revealed DNA reiteration in each mutant.</sentence>
+<sentence id="S4">In <coref min="mutants" id="C12">the four representative mutants investigated</coref>, the DNA reiterations all started within <coref min="sequence" id="C13">a six-base-pair consensus sequence</coref>, <coref ref="C13" type="APPOS" id="C14">G(or C)CTGTG</coref>, located in <coref min="exon" id="C15">the second exon of <coref ref="C5" min="region" type="IDENT" id="C16">the E1a region</coref></coref> (at nt 1333, 1367, or 1419).</sentence>
+<sentence id="S5">There was not any DNA homology between the breakpoints in <coref ref="C15" min="exon" type="IDENT" id="C17">the second exon</coref> and the inserting sequences (starting at nt 532, 710, or 792).</sentence>
+<sentence id="S6">Northern analyses suggested that the reiterated splicing sites of <coref ref="C12" min="mutants" type="IDENT" id="C18">the representative mutants</coref> were all used in RNA splicing, and the closest donor and recipient joints were used most frequently.</sentence>
+<sentence id="S7">These observations imply that during persistent infection <coref ref="C4" type="IDENT" id="C19">Ad5</coref> underwent spontaneous mutations by sequence-specific breakage and nonhomologous end-end joining recombination events.</sentence>
+<sentence id="S8"><coref ref="C18" min="mutants" type="IDENT" id="C20">These E1a reiteration mutants</coref> could be propagated in HeLa, A549, and KB cells; <coref ref="C20" type="PRON" id="C21">they</coref> were genetically stable; and <coref ref="C20" type="PRON" id="C22">they</coref> killed <coref min="cells" id="C23">CREF cells</coref> at a strikingly high frequency.</sentence>
+<sentence id="S9">Preliminary observations tend to correlate this CREF cell killing with the accumulation of the early viral proteins and/or viral DNA in the infected cells.</sentence>
+<sentence id="S10">This degree of cell damage was not observed in Ad5wt or H5sub304 infection of <coref ref="C23" min="cells" type="IDENT" id="C24">CREF cells</coref>.</sentence>
+<sentence id="S11">The observed E1a reiterations provide a model to gain insight into understanding the evolutionary events of some, if not all, adenovirus types during many years of symbiotic, persistent relationship in human tonsils and adenoids and possibly other lymphoid organs.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

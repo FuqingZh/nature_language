@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8662960">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8662960</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Globin gene switching.</sentence>
+<sentence id="S2">In vivo <coref min="interactions" id="C1">protein-DNA interactions</coref> of <coref min="locus" type="IDENT" id="C3">the human beta-globin locus</coref> in <coref min="cells" id="C7">erythroid cells expressing <coref min="program" id="C5">the fetal or the adult globin gene program</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">To characterize <coref ref="C1" min="interactions" type="IDENT" id="C2">the protein-DNA interactions</coref> important for the developmental control of <coref ref="C3" min="locus" type="IDENT" id="C4">the human beta-globin locus</coref>, we analyzed by in vivo dimethyl sulfate footprinting <coref ref="C7" min="cells" type="IDENT" id="C8">erythroid cells expressing <coref ref="C5" min="program" type="IDENT" id="C6">either the fetal or the adult globin developmental program</coref></coref>.</sentence>
+<sentence id="S4">In the locus control region (LCR) of <coref ref="C4" min="locus" type="IDENT" id="C9">the beta-globin locus</coref>, in vivo footprints on NF-E2 (or AP-1) and GATA-1 motifs remained the same regardless of whether <coref min="genes" id="C18">the fetal or the adult globin genes</coref> are expressed.</sentence>
+<sentence id="S5">In contrast, in vivo footprints on GT (CACCC) motifs differed between <coref ref="C8" min="cells" type="IDENT" id="C11">the cells expressing <coref ref="C6" min="program" type="IDENT" id="C10">the fetal or the adult globin program</coref></coref>.</sentence>
+<sentence id="S6">In promoter regions, the actively transcribed genes demonstrated extensive and consistent footprints over the canonical elements, such as CACCC and CCAAT motifs.</sentence>
+<sentence id="S7">The adult globin expressing cells displayed more extensive footprints than the fetal globin expressing cells in the 3' regulatory sequences of both the Agamma- and the beta-globin genes, suggesting a role of these 3' elements in <coref min="expression" id="C16">beta-globin gene expression</coref>.</sentence>
+<sentence id="S8">Our results suggest that <coref min="bulk" id="C13">the bulk of <coref ref="C2" min="interactions" type="IDENT" id="C12">protein-DNA interactions</coref></coref> <coref ref="C13" type="RELAT" id="C14">that</coref> underlies the developmental control of globin genes takes place in the gamma- and beta-globin gene promoters, and that GT motifs of <coref ref="C9" min="locus" type="IDENT" id="C15">the beta-globin locus LCR</coref> may play a role in the developmental regulation of <coref ref="C16" min="expression" type="IDENT" id="C17">human beta-globin gene expression</coref>, perhaps by increasing the probability of interaction of the LCR holocomplex with <coref ref="C18" min="gene" type="IDENT" id="C19">the fetal or the adult globin gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

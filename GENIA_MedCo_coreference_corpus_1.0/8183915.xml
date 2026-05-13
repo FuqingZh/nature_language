@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8183915">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8183915</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="splicing" id="C1">Alternative splicing of RNA transcripts encoded by <coref min="gene" id="C2">the murine p105 NF-kappa B gene</coref></coref> generates <coref min="isoforms" id="C3">I kappa B gamma isoforms</coref> with different inhibitory activities.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The gene encoding the 105-kDa protein (p105) precursor of <coref min="subunit" id="C4">the p50 subunit of transcription factor NF-kappa B</coref> also encodes <coref min="protein" id="C5">a p70 I kappa B protein</coref>, <coref ref="C5" type="APPOS" id="C6">I kappa B gamma</coref>, <coref ref="C5" type="RELAT" id="C7">which</coref> is identical to the C-terminal 607 amino acids of <coref ref="C2" type="IDENT" id="C8">p105</coref>.</sentence>
+<sentence id="S3">Here we show that <coref ref="C1" min="splicing" type="IDENT" id="C9">alternative RNA splicing</coref> generates <coref ref="C3" min="isoforms" type="IDENT" id="C10">I kappa B gamma isoforms</coref> with properties different from those of <coref ref="C5" type="IDENT" id="C11">p70</coref>.</sentence>
+<sentence id="S4"><coref min="isoform" id="C12">One 63-kDa isoform</coref>, <coref ref="C12" type="APPOS" id="C13">termed I kappa B gamma-1</coref>, <coref ref="C12" type="RELAT" id="C14">which</coref> lacks 59 amino acids C-terminal to ankyrin repeat 7, has a novel 35-amino acid C terminus encoded by an alternative reading frame of <coref ref="C8" min="gene" type="IDENT" id="C15">the p105 gene</coref>.</sentence>
+<sentence id="S5"><coref min="isoform" id="C16">A 55-kDa isoform</coref>, <coref ref="C16" type="APPOS" id="C17">I kappa B gamma-2</coref>, lacks the 190 C-terminal amino acids of <coref ref="C5" type="IDENT" id="C18">p70I kappa B gamma</coref>.</sentence>
+<sentence id="S6">In contrast to <coref ref="C18" type="IDENT" id="C19">p70I kappa B gamma</coref>, <coref ref="C19" type="APPOS" id="C20">which</coref> is a cytoplasmic protein, <coref ref="C13" type="IDENT" id="C21">I kappa B gamma-1</coref> is found in both the cytoplasm and nucleus, whereas <coref ref="C17" type="IDENT" id="C22">I kappa B gamma-2</coref> is predominantly nuclear.</sentence>
+<sentence id="S7"><coref ref="C10" min="isoforms" type="IDENT" id="C23">The I kappa B gamma isoforms</coref> also display differences in specificity and affinity for Rel/NF-kappa B proteins.</sentence>
+<sentence id="S8">While <coref ref="C19" type="RELAT" id="C24">p70I kappa B gamma</coref> inhibits p50-, p65-, and c-Rel-mediated transactivation and/or DNA binding, <coref id="C25">both I kappa B gamma-1 and I kappa B gamma-2</coref> are specific for <coref ref="C4" type="IDENT" id="C26">p50</coref> and have different affinities for <coref ref="C26" min="subunit" type="IDENT" id="C27">this subunit</coref>.</sentence>
+<sentence id="S9">The absence in <coref ref="C25" type="IDENT" id="C28">I kappa B gamma-1 and I kappa B gamma-2</coref> of <coref min="site" id="C29">a protein kinase A site</coref> <coref ref="C29" type="RELAT" id="C30">whose</coref> phosphorylation modulates p70I kappa B gamma inhibitory activity suggests that <coref ref="C9" min="splicing" type="IDENT" id="C31">alternative RNA splicing</coref> may be used to generate <coref ref="C23" min="isoforms" type="IDENT" id="C32">I kappa B gamma isoforms</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> respond differently to intracellular signals.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

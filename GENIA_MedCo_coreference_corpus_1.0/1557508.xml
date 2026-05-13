@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1557508"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>1557508</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor binding" id="C1"><coref id="C2">Glucocorticoid</coref> receptor binding</coref> in <coref min="cell types" id="C3">three different cell types</coref> in <coref min="disorder" id="C4">major depressive disorder</coref>: lack of evidence of receptor binding defect.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">1. In order to further understand <coref min="glucocorticoid resistance" id="C5">the apparent <coref ref="C2" type="IDENT" id="C6">glucocorticoid</coref> resistance in <coref ref="C4" min="disorder" type="IDENT" id="C7">major depressive disorder</coref></coref>, circadian variation in cortisol concentration, dexamethasone suppression and <coref ref="C1" min="receptor binding" type="IDENT" id="C8"><coref ref="C6" type="IDENT" id="C9">glucocorticoid</coref> receptor binding in <coref ref="C3" type="OTHER" id="C10"><coref min="leukocytes" id="C11">mononuclear leukocytes</coref></coref>, <coref min="leukocytes" id="C12">polymorphonuclear leukocytes</coref> and cultured skin fibroblasts</coref> were measured in <coref id="C13">rigidly defined <coref ref="C7" min="disorder" type="IDENT" id="C14">major depressive disorder</coref> patients and non-depressed psychiatric controls</coref>.</sentence>
+<sentence id="S3">2. <coref ref="C11" min="leukocytes" type="IDENT" id="C15">Mononuclear leukocytes</coref> binding to <coref ref="C9" type="IDENT" id="C16">glucocorticoid</coref> correlated significantly with <coref ref="C12" min="leukocytes" type="IDENT" id="C17">polymorphonuclear leukocytes</coref> binding to <coref ref="C16" type="IDENT" id="C18">glucocorticoid</coref>, but both determinations failed to differentiate <coref ref="C13" min="subjects" type="IDENT" id="C19"><coref ref="C14" min="disorder" type="IDENT" id="C20">major depressive disorder</coref> and control subjects</coref>.</sentence>
+<sentence id="S4">3. Initial and post-dexamethasone in vitro fibroblast binding to <coref ref="C18" type="IDENT" id="C21">glucocorticoid</coref> was not different between <coref ref="C19" min="subjects" type="IDENT" id="C22"><coref ref="C20" min="disorder" type="IDENT" id="C23">major depressive disorder</coref> and non-depressed control subjects</coref>.</sentence>
+<sentence id="S5">4. The phenomenon of <coref ref="C5" min="glucocorticoid resistance" type="IDENT" id="C24"><coref ref="C21" type="IDENT" id="C25">glucocorticoid</coref> resistance in <coref ref="C23" min="disorder" type="IDENT" id="C26">major depressive disorder</coref></coref> remains unexplained.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

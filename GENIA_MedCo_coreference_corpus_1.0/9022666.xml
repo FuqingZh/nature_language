@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9022666">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9022666</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Pancreatic development and maturation of the islet B cell.</sentence>
+<sentence id="S2">Studies of pluripotent islet cultures.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Pancreas organogenesis is <coref min="process" id="C1">a highly regulated process</coref>, in <coref ref="C1" type="RELAT" id="C2">which</coref> <coref min="anlage" id="C4">two anlage</coref> evaginate from the primitive gut.</sentence>
+<sentence id="S4"><coref ref="C4" type="PRON" id="C3">They</coref> later fuse, and, under the influence of the surrounding mesenchyme, the mature organ develops, being mainly composed of ductal, exocrine and endocrine compartments.</sentence>
+<sentence id="S5">Early buds are characterized by a branching morphogenesis of <coref min="epithelium" id="C5">the ductal epithelium</coref> from <coref ref="C5" type="RELAT" id="C6">which</coref> endocrine and exocrine precursor cells bud to eventually form the two other compartments.</sentence>
+<sentence id="S6">The three compartments are thought to be of common endodermal origin; in contrast to <coref min="hypotheses" id="C7">earlier hypotheses</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> suggested that the endocrine compartment was of neuroectodermal origin.</sentence>
+<sentence id="S7">It is thus generally believed that the pancreatic endocrine-lineage possesses the ability to mature along <coref min="pathway" id="C9">a differentiation pathway</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> shares many characteristics with those of neuronal differentiation.</sentence>
+<sentence id="S8">During recent years, studies of insulin-gene regulation and, in particular, the tissue-specific transcriptional control of insulin-gene activity have provided information on pancreas development in general.</sentence>
+<sentence id="S9">The present review summarizes these findings, with a special focus on our own studies on pluripotent endocrine cultures of rat pancreas.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

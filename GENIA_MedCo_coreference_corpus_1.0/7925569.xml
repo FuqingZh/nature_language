@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7925569">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7925569</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo modification of <coref id="C1">major histocompatibility complex class II DRA promoter occupancy</coref> mediated by the AIR-1 trans-activator.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">RJ 2.2.5</coref> is a human B cell mutant derived from <coref id="C3">the Burkitt lymphoma Raji cell</coref> <coref ref="C3" type="RELAT" id="C4">which</coref> is defective in <coref id="C5">the AIR-1 locus function</coref>.</sentence>
+<sentence id="S3"><coref ref="C5" type="IDENT" id="C6">This locus</coref> encodes a transcriptional trans-activator required for the constitutive expression of major histocompatibility complex (MHC) class II genes.</sentence>
+<sentence id="S4">Here we show, by in vivo DNase I footprinting, that <coref id="C7">the AIR-1 locus defect</coref> correlates with changes in <coref ref="C1" min="occupancy" type="IDENT" id="C8">the DRA promoter occupancy</coref>.</sentence>
+<sentence id="S5">Interestingly, reexpression of human MHC class II genes in RJ 2.2.5 x mouse spleen cell hybrids is associated with partial reversion of <coref ref="C8" min="occupancy" type="IDENT" id="C9">DRA promoter occupancy</coref> to the Raji pattern.</sentence>
+<sentence id="S6"><coref ref="C9" min="occupancy" type="IDENT" id="C10">DRA promoter occupancy</coref> in <coref id="C11">other class II-negative B cell lines</coref>, derived from patients with bare lymphocyte syndrome, is drastically different from <coref ref="C10" type="IDENT" id="C12">the one</coref> observed in <coref ref="C2" type="IDENT" id="C13">RJ 2.2.5</coref> and <coref ref="C3" min="cell" type="IDENT" id="C14">Raji cells</coref>.</sentence>
+<sentence id="S7">Moreover, <coref id="C15">the use of the DNase I</coref> as an in vivo footprinting agent reveals that <coref ref="C11" min="cell lines" type="IDENT" id="C16">the patients' cell lines</coref> do not display a completely "bare promoter" as previously reported using dimethyl sulfate as the footprinting agent.</sentence>
+<sentence id="S8">Thus, <coref ref="C15" min="use" type="IDENT" id="C17">the use of DNase I</coref> allowed us, for the first time, to correlate <coref ref="C7" min="defect" type="IDENT" id="C18">the AIR-1 locus defect</coref> with <coref id="C19">class II promoter occupancy alterations</coref> and distinguish <coref ref="C19" min="alterations" type="IDENT" id="C20">these alterations</coref> from <coref ref="C19" type="IDENT" id="C21">the ones</coref> observed in phenotypically similar but genetically distinct MHC class II-negative cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

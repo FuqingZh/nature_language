@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8632999">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8632999</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">CNI-1493</coref> inhibits monocyte/macrophage tumor necrosis factor by suppression of translation efficiency.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Tumor necrosis factor (TNF)</coref> mediates a wide variety of disease states including septic shock, acute and chronic inflammation, and cachexia.</sentence>
+<sentence id="S3">Recently, <coref ref="C1" type="IDENT" id="C3">a multivalent guanylhydrazone (CNI-1493)</coref> developed as an inhibitor of macrophage activation was shown to suppress TNF production and protect against tissue inflammation and endotoxin lethality [Bianchi, M., Ulrich, P., Bloom, O., Meistrell, M., Zimmerman, G.A., Schmidtmayerova, H., Bukrinsky, M., Donnelley, T., Bucala, R., Sherry, B., Manogue, K.R., Tortolani, A.J., Cerami, A.&amp; Tracey, K.J.(1995) Mol.Med.1, 254-266, and Bianchi, M., Bloom, O., Raabe, T., Cohen, P. S., Chesney, J., Sherry, B., Schmidtmayerova, H., Zhang, X., Bukrinsky, M., Ulrich, P., Cerami, A.&amp; Tracey, J.(1996) J.Exp.Med., in press].</sentence>
+<sentence id="S4">We have now elucidated <coref id="C4"><coref min="mechanism" id="C5">the mechanism</coref> by <coref ref="C4" type="RELAT" id="C6">which</coref> <coref ref="C3" type="IDENT" id="C7">CNI-1493</coref> inhibits macrophage TNF synthesis</coref> and show here that <coref ref="C5" type="PRON" id="C8">it</coref> acts through suppression of TNF translation efficiency.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C9">CNI-1493</coref> blocked neither the lipopolysaccharide (LPS)-induced increases in the expression of TNF mRNA nor the translocation of nuclear factor NF-kappa B to the nucleus in macrophages activated by 15 min of LPS stimulation, indicating that <coref ref="C9" type="IDENT" id="C10">CNI-1493</coref> does not interfere with early NF-kappa B-mediated transcriptional regulation of <coref ref="C2" type="IDENT" id="C11">TNF</coref>.</sentence>
+<sentence id="S6">However, synthesis of the 26-kDa membrane form of <coref ref="C11" type="IDENT" id="C12">TNF</coref> was effectively blocked by <coref ref="C10" type="IDENT" id="C13">CNI-1493</coref>.</sentence>
+<sentence id="S7">Further evidence for the translational suppression of <coref ref="C12" type="IDENT" id="C14">TNF</coref> is given by experiments using chloram-phenicol acetyltransferase (CAT) constructs containing elements of <coref id="C15">the TNF gene</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> are involved in TNF translational regulation.</sentence>
+<sentence id="S8">Both the 5' and 3' untranslated regions of <coref ref="C15" type="IDENT" id="C17">the TNF gene</coref> were required to elicit maximal translational suppression by <coref ref="C13" type="IDENT" id="C18">CNI-1493</coref>.</sentence>
+<sentence id="S9">Identification of <coref min="target" id="C19">the molecular target</coref> through <coref ref="C19" type="IDENT" id="C20">which</coref> <coref ref="C18" type="IDENT" id="C21">CNI- 1493</coref> inhibits TNF translation should provide insight into the regulation of macrophage activation and mechanisms of inflammation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

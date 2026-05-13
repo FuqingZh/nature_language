@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10359895">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10359895</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Binding of YY1 and Oct1 to <coref min="element" id="C1">a novel element</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> downregulates expression of <coref id="C3">IL-5</coref> in <coref min="cells" id="C4">human T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref ref="C3" type="IDENT" id="C5">IL-5</coref> controls development of eosinophilia and has been shown to be involved in the pathogenesis of allergic diseases.</sentence>
+<sentence id="S3">In both atopic and nonatopic asthma, elevated IL-5 has been detected in peripheral blood and the airways.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C6">IL-5</coref> is produced mainly by <coref min="cells" id="C7">activated T cells</coref>, and <coref min="expression" id="C8"><coref ref="C6" type="PRON" id="C9">its</coref> expression</coref> is regulated at the transcriptional level.</sentence>
+<sentence id="S5">OBJECTIVE: <coref min="study" id="C10">This study</coref> focuses on the functional analysis of <coref min="promoter" id="C11">the human IL-5 (hIL-5) promoter</coref> and characterization of cis -regulatory elements and transcription factors involved in <coref min="supression" id="C12">the suppression of IL-5 transcription in <coref ref="C4" min="cells" type="IDENT" id="C13">T cells</coref></coref>.</sentence>
+<sentence id="S6">METHODS: Methods used in <coref ref="C10" min="study" type="IDENT" id="C14">this study</coref> include DNase I footprint assays, electrophoretic mobility shift assays, and functional analysis by mammalian cell transfection involving deletion analysis and site-directed mutagenesis.</sentence>
+<sentence id="S7">RESULTS: We identified <coref min="regions" id="C15">5 protein binding regions (BRs) located within <coref min="promoter" id="C16">the proximal hIL-5 promoter</coref></coref>.</sentence>
+<sentence id="S8">Functional analysis indicates that <coref ref="C15" type="IDENT" id="C17">the BRs</coref> are involved in control of hIL-5 promoter activity.</sentence>
+<sentence id="S9"><coref min="two" id="C18">Two of <coref ref="C17" min="regions" type="IDENT" id="C19">these regions</coref></coref>, <coref ref="C18" min="br3 and br4" type="APPOS" id="C20">BR3 and BR4 located at positions -102 to -73</coref>, have not previously been described as regulators of <coref ref="C8" min="expression" type="IDENT" id="C21">IL-5 expression</coref> in <coref ref="C13" min="cells" type="IDENT" id="C22">T cells</coref>.</sentence>
+<sentence id="S10">We show that <coref min="sequence" id="C23">the BR3 sequence</coref> contains <coref min="element" id="C24">a novel negative regulatory element located at positions -90 to -79 of <coref ref="C11" min="promoter" type="IDENT" id="C25">the hIL-5 promoter</coref></coref>, <coref ref="C24" type="RELAT" id="C26">which</coref> binds <coref min="nuclear factors" id="C27">Oct1, octamer-like, and YY1 nuclear factors</coref>.</sentence>
+<sentence id="S11"><coref min="mutations" id="C28">Substitution mutations</coref>, <coref ref="C28" type="RELAT" id="C29">which</coref> abolished binding of <coref ref="C27" min="proteins" type="IDENT" id="C30">these proteins</coref> to <coref ref="C23" min="sequence" type="IDENT" id="C31">the BR3 sequence</coref>, significantly increased hIL-5 promoter activity in <coref ref="C7" min="cells" type="IDENT" id="C32">activated T cells</coref>.</sentence>
+<sentence id="S12">CONCLUSION: We suggest that Oct1, YY1, and octamer-like factors binding to the -90/-79 sequence within <coref ref="C16" min="promoter" type="IDENT" id="C33">the proximal IL-5 promoter</coref> are involved in <coref ref="C12" min="suppression" type="IDENT" id="C34">suppression of IL-5 transcription in <coref ref="C22" min="cells" type="IDENT" id="C35">T cells</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

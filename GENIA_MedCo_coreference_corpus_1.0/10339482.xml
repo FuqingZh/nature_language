@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10339482">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10339482</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Protein kinase B (c-Akt)</coref>, phosphatidylinositol 3-kinase, and STAT5 are activated by erythropoietin (EPO) in <coref min="cells" id="C2">HCD57 erythroid cells</coref> but are constitutively active in <coref min="subclone" id="C3">an EPO-independent, apoptosis-resistant subclone (HCD57-SREI cells)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We found that <coref id="C4">erythropoietin (EPO)</coref> and <coref min="factor" id="C5">stem cell factor (SCF)</coref> activated protein kinase B (PKB/Akt) in EPO-dependent HCD57 erythroid cells.</sentence>
+<sentence id="S3">To better understand signals controlling <coref id="C6">proliferation</coref> and <coref id="C7">viability</coref>, <coref min="cells" id="C8">erythroid cells</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> resist <coref id="C10">apoptosis</coref> in the absence of <coref ref="C4" type="IDENT" id="C11">EPO</coref> were subcloned and characterized (HCD57-SREI cells).</sentence>
+<sentence id="S4">Constitutive activations of <coref ref="C1" type="IDENT" id="C12">PKB/Akt</coref>, STAT5a, and STAT5b were noted in <coref ref="C3" min="cells" type="IDENT" id="C13">these EPO-independent cells</coref>.</sentence>
+<sentence id="S5">PI3-kinase activity was an upstream activator of <coref ref="C12" type="IDENT" id="C14">PKB/Akt</coref> because the PI3-kinase inhibitor LY294002 blocked both constitutive PKB/Akt and factor-dependent PKB/Akt activity.</sentence>
+<sentence id="S6">The LY294002 study showed that proliferation and viability of <coref min="cells" id="C15">both HCD57-SREI and HCD57 cells</coref> correlated with <coref min="activity" id="C16">the activity of <coref ref="C14" type="IDENT" id="C17">PKB/Akt;</coref></coref> however, <coref ref="C16" min="activity" type="IDENT" id="C18">PKB/Akt activity alone</coref> did not protect <coref ref="C15" min="cells" type="IDENT" id="C19">these cells</coref> from <coref ref="C10" type="IDENT" id="C20">apoptosis</coref>.</sentence>
+<sentence id="S7">Treatment of <coref ref="C2" min="cells" type="IDENT" id="C21">HCD57 cells</coref> with <coref ref="C5" type="IDENT" id="C22">SCF</coref> also activated <coref ref="C17" type="IDENT" id="C23">PKB/Akt</coref>, but did not protect from <coref ref="C20" type="IDENT" id="C24">apoptosis</coref>.</sentence>
+<sentence id="S8">This result suggested that PKB/PI3-kinase activity is necessary but not sufficient to promote <coref ref="C7" type="IDENT" id="C25">viability</coref> and/or <coref ref="C6" type="IDENT" id="C26">proliferation</coref>.</sentence>
+<sentence id="S9">Constitutive STAT5 activity, activated through an unknown pathway not including JAK2 or EPOR, may act in concert with the constitutive PI3-kinase/PKB/Akt pathway to protect <coref ref="C13" min="cells" type="IDENT" id="C27">the EPO-independent HCD57-SREI cells</coref> from <coref ref="C24" type="IDENT" id="C28">apoptosis</coref> and promote limited proliferation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

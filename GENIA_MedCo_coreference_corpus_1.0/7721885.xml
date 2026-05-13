@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7721885">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7721885</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interleukin (IL)-10</coref> inhibits <coref id="C2">nuclear factor kappa B (NF kappa B) activation</coref> in <coref id="C3">human monocytes</coref>.</sentence>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">IL-10</coref> and <coref id="C5">IL-4</coref> suppress cytokine synthesis by different mechanisms.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Our previous studies in <coref ref="C3" min="monocytes" type="IDENT" id="C6">human monocytes</coref> have demonstrated that <coref ref="C4" type="IDENT" id="C7">interleukin (IL)-10</coref> inhibits lipopolysaccharide (LPS)-stimulated production of inflammatory cytokines, IL-1 beta, IL-6, IL-8, and <coref id="C8">tumor necrosis factor (TNF)-alpha</coref> by blocking gene transcription.</sentence>
+<sentence id="S4">Using electrophoretic mobility shift assays (EMSA), we now show that, in <coref id="C9">monocytes stimulated with LPS</coref> or <coref ref="C8" type="IDENT" id="C10">TNF alpha</coref>, <coref ref="C7" type="IDENT" id="C11">IL-10</coref> inhibits nuclear stimulation of <coref id="C12">nuclear factor kappa B (NF kappa B)</coref>, <coref ref="C12" type="APPOS" id="C13">a transcription factor involved in the expression of inflammatory cytokine genes</coref>.</sentence>
+<sentence id="S5">Several other transcription factors including NF-IL-6, AP-1, AP-2, GR, CREB, Oct-1, and Sp-1 are not affected by <coref ref="C11" type="IDENT" id="C14">IL-10</coref>.</sentence>
+<sentence id="S6">This selective inhibition by <coref ref="C14" type="IDENT" id="C15">IL-10</coref> of <coref ref="C2" min="activation" type="IDENT" id="C16">NF kappa B activation</coref> occurs rapidly and in a dose-dependent manner and correlates well with <coref ref="C14" type="IDENT" id="C17">IL-10</coref>'s cytokine synthesis inhibitory activity in terms of both kinetics and dose responsiveness.</sentence>
+<sentence id="S7">Furthermore, compounds such as <coref id="C18">tosylphenylalanyl chloromethyl ketone and pyrrolidinedithiocarbamate</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> are known to selectively inhibit <coref ref="C16" min="activation" type="IDENT" id="C20">NF kappa B activation</coref> block <coref id="C21">cytokine gene transcription</coref> in <coref ref="C9" min="monocytes" type="IDENT" id="C22">LPS-stimulated monocytes</coref>.</sentence>
+<sentence id="S8">Taken together, these results suggest that inhibition of <coref ref="C16" min="activation" type="IDENT" id="C23">NF kappa B activation</coref> may be an important mechanism for IL-10 suppression of <coref ref="C21" min="transcription" type="IDENT" id="C24">cytokine gene transcription</coref> in human monocytes.</sentence>
+<sentence id="S9"><coref ref="C5" type="IDENT" id="C25">IL-4</coref>, <coref ref="C25" type="APPOS" id="C26"><coref id="C27">another cytokine</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> inhibits cytokine mRNA accumulation in monocytes</coref>, shows little inhibitory effect on LPS-induced NF kappa B activation.</sentence>
+<sentence id="S10">Further examination reveals that, unlike <coref ref="C15" type="IDENT" id="C29">IL-10</coref>, <coref ref="C25" type="IDENT" id="C30">IL-4</coref> enhances mRNA degradation and does not suppress <coref ref="C24" min="transcription" type="IDENT" id="C31">cytokine gene transcription</coref>.</sentence>
+<sentence id="S11">These data indicate that <coref ref="C29" type="IDENT" id="C32">IL-10</coref> and <coref ref="C30" type="IDENT" id="C33">IL-4</coref> inhibit cytokine production by different mechanisms.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

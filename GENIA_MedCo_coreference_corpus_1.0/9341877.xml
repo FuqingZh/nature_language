@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9341877">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9341877</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The spatial distribution of <coref min="genes" id="C1">human immunoglobulin genes</coref> within <coref id="C2">the nucleus</coref>: evidence for gene topography independent of cell type and <coref min="activity" id="C3">transcriptional activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The three-dimensional positioning of <coref ref="C1" min="genes" type="IDENT" id="C4">immunoglobulin (Ig) genes</coref> within <coref ref="C2" min="nucleus" type="IDENT" id="C5">the nucleus of human cells</coref> was investigated using in situ hybridization and confocal microscopy.</sentence>
+<sentence id="S3">The visualization of heavy and light chain genes in B-lymphoid cells showed that <coref ref="C4" min="genes" type="IDENT" id="C6">the three Ig genes</coref> are differentially and nonrandomly distributed in different nuclear subvolumes: the kappa genes were found to be preferentially confined to an outer nuclear volume, whereas the gamma and lambda genes consistently occupied more central positions within <coref ref="C5" type="IDENT" id="C7">the nucleus</coref>, the lambda genes being more interior when compared with the gamma genes.</sentence>
+<sentence id="S4">The data further show that these overall topographical distributions are independent of <coref ref="C3" min="activity" type="IDENT" id="C8">gene transcriptional activity</coref> and are conserved in different cell types.</sentence>
+<sentence id="S5">Although subtle gene movements within those defined topographical regions cannot be excluded by this study, the results indicate that tissue specificity of gene expression is not accompanied by drastic changes in gene nuclear topography, rather suggesting that gene organization within <coref ref="C7" type="IDENT" id="C9">the nucleus</coref> may be primarily dependent on structural constraints imposed on the respective chromosomes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

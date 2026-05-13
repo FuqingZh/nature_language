@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10347175">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10347175</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref id="C2">SLP-76</coref> and <coref id="C3">Vav</coref></coref> function in separate, but overlapping pathways to augment <coref min="activity" id="C4">interleukin-2 promoter activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5"><coref ref="C2" type="IDENT" id="C6">SLP-76</coref> and <coref ref="C3" type="IDENT" id="C7">Vav</coref></coref>, <coref ref="C5" min="molecules" type="APPOS" id="C8">two hematopoietic cell specific molecules</coref>, are critical for T cell development and activation.</sentence>
+<sentence id="S3">Following T cell antigen receptor stimulation, <coref ref="C5" type="IDENT" id="C9">SLP-76 and Vav both</coref> undergo tyrosine phosphorylation and associate with each other via the SH2 domain of <coref ref="C7" type="IDENT" id="C10">Vav</coref> and phosphorylated tyrosines of <coref ref="C6" type="IDENT" id="C11">SLP-76</coref>.</sentence>
+<sentence id="S4">Furthermore, <coref ref="C9" type="IDENT" id="C12"><coref ref="C11" type="IDENT" id="C13">SLP-76</coref> and <coref ref="C10" type="IDENT" id="C14">Vav</coref></coref> have a synergistic effect on <coref ref="C4" min="activity" type="IDENT" id="C15">interleukin (IL)-2 promoter activity</coref> in <coref min="cells" id="C16">T cells</coref>.</sentence>
+<sentence id="S5">In this report, we show that <coref min="tyrosines" id="C17">two tyrosines</coref>, <coref ref="C17" type="APPOS" id="C18">Tyr-113 and Tyr-128</coref>, of <coref ref="C13" type="IDENT" id="C19">SLP-76</coref> are required for <coref ref="C19" type="PRON" id="C20">its</coref> binding to <coref ref="C14" type="IDENT" id="C21">Vav</coref>, both in vitro and in intact cells.</sentence>
+<sentence id="S6">Surprisingly, we find also that the interaction between <coref ref="C12" type="IDENT" id="C22"><coref ref="C19" type="IDENT" id="C23">SLP-76</coref> and <coref ref="C21" type="IDENT" id="C24">Vav</coref></coref> is not required for <coref ref="C22" type="PRON" id="C25">their</coref> cooperation in augmenting <coref ref="C15" min="activity" type="IDENT" id="C26">IL-2 promoter activity</coref>, as <coref ref="C22" min="molecules" type="IDENT" id="C27">the two molecules</coref> appear to function in different signaling pathways upstream of <coref min="expression" id="C28">IL-2 gene expression</coref>.</sentence>
+<sentence id="S7">Overexpression of <coref ref="C23" type="IDENT" id="C29">SLP-76</coref> in <coref ref="C16" min="cell line" type="IDENT" id="C30">the Jurkat T cell line</coref> potentiates the activities of both nuclear factor of activated T cells and AP-1 transcription factors.</sentence>
+<sentence id="S8">In contrast, overexpression of <coref ref="C24" type="IDENT" id="C31">Vav</coref> leads to enhanced nuclear factor of activated T cells activity without affecting AP-1.</sentence>
+<sentence id="S9">Additionally, overexpression of <coref ref="C31" type="IDENT" id="C32">Vav</coref>, but not SLP-76, augments CD28-induced IL-2 promoter activity.</sentence>
+<sentence id="S10">These findings suggest that the synergy between <coref ref="C27" type="IDENT" id="C33"><coref ref="C29" type="IDENT" id="C34">SLP-76</coref> and <coref ref="C32" type="IDENT" id="C35">Vav</coref></coref> in regulating <coref ref="C28" min="expression" type="IDENT" id="C36">IL-2 gene expression</coref> reflects the cooperation between different signaling pathways.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

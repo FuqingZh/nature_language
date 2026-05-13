@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10426278">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10426278</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">MHC-peptide ligand interactions establish a functional threshold for <coref min="recognition" id="C1">antigen-specific T cell recognition</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="recognition" type="IDENT" id="C2">Antigen-specific T cell recognition</coref> is dependent on the functional density of <coref id="C3">the TCR-ligand</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref> consists of specific MHC molecules and a specifically bound peptide.</sentence>
+<sentence id="S3">We have examined the influence of the affinity and concentration of exogenous peptide and the density of specific MHC molecules on the proliferation of a CD4+, DQA1*0501/DQB1*0201 (DQ2.1)-restricted, HSV-2-specific T cell clone.</sentence>
+<sentence id="S4">Using antigen peptide analogs with different mutations of known DQ2-anchor residues, T cell response was reduced in an peptide-affinity and - concentration specific manner.</sentence>
+<sentence id="S5">The decrease using weaker binding peptides was gradual as stimulation with a peptide with intermediate affinity yielded intermediate T cell proliferation and the poorest binding peptide induced an even weaker T cell response.</sentence>
+<sentence id="S6">MHC class II density on the APC was modified using DQ2 homo- and heterozygous B-LCLs as APCs, however this variation of MHC concentration had no effect on T cell proliferation.</sentence>
+<sentence id="S7">We interpret this as a reflection of a low threshold for activation of <coref min="clone" id="C5">the T cell clone</coref>, in <coref ref="C5" type="RELAT" id="C6">which</coref> peptide-MHC avidity is the over-riding determinant of the strength of ligand signal.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

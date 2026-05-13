@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7913275">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7913275</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">NF-kappa B-dependent and -independent pathways of <coref min="activation" id="C1">HIV activation in a chronically infected T cell line</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C2">J delta K cells</coref> were isolated as a chronically infected survivor cell line, following infection of <coref min="cells" id="C3">Jurkat CD4+ T cells with dl-NF</coref>, <coref ref="C3" min="strain" type="APPOS" id="C4">a mutated strain of human immunodeficiency virus type 1 (HIV-1)</coref> containing a deletion of the long terminal repeat (LTR) NF-kappa B sites.</sentence>
+<sentence id="S3"><coref ref="C2" min="cells" type="IDENT" id="C5">J delta K cells</coref> exhibited very low levels of constitutive HIV production.</sentence>
+<sentence id="S4"><coref min="expression" id="C6">HIV-1 expression</coref> was activated from <coref ref="C5" min="cells" type="IDENT" id="C7">J delta K cells</coref> by treatment with phorbol myristate acetate (PMA), <coref id="C8">sodium butyrate (NaB), or hexamethylene bisacetamide (HMBA)</coref>, but not tumor necrosis factor alpha (TNF-alpha), confirming the role of NF-kappa B in mediating TNF-alpha induction of HIV transcription.</sentence>
+<sentence id="S5">The strong induction of <coref ref="C6" min="expression" type="IDENT" id="C9">HIV expression</coref> by <coref ref="C8" type="IDENT" id="C10">NaB or HMBA</coref> in <coref ref="C7" min="cells" type="IDENT" id="C11">J delta K cells</coref> clearly demonstrates the existence of NF-kappa B-independent mechanisms of <coref ref="C1" min="activation" type="IDENT" id="C12">HIV activation in chronically infected cells</coref>.</sentence>
+<sentence id="S6">J <coref ref="C11" min="cells" type="IDENT" id="C13">delta K cells</coref> may provide a useful model for characterizing NF-kappa B-independent transcriptional activation of the HIV LTR.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

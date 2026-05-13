@@ -1,0 +1,27 @@
+33951779|t|Validation of the Korean Version of the Anosognosia Questionnaire for Dementia.
+33951779|a|OBJECTIVE: Anosognosia is a common phenomenon in individuals with dementia. Anosognosia Questionnaire for dementia (AQ-D) is a well-known scale for evaluating anosognosia. This study aimed to establish a Korean version of the AQ-D (AQ-D-K) and to evaluate the reliability and validity of the AQ-D-K in patients with Alzheimer's disease (AD) dementia. METHODS: We translated the original English version of AQ-D into Korean (AQ-D-K). Eighty-four subjects with very mild or mild AD dementia and their caregivers participated. Reliability of AQ-D-K was assessed by internal consistency and one-month test-retest reliability. Construct validity and concurrent validity were also evaluated. RESULTS: Internal consistencies of the AQ-D-K patient form and caregiver form were high (Cronbach alpha 0.95 and 0.93, respectively). The test-retest reliability of AQ-D-K measured by intra-class correlation coefficient was 0.84. Three factors were identified: 1) anosognosia of instrumental activity of daily living; 2) anosognosia basic activity of daily living; and 3) anosognosia of depression and disinhibition. AQ-D-K score was significantly correlated with the clinician-rated anosognosia rating scale (ARS), center for epidemiological studies-depression scale (CES-D) and state-trait anxiety inventory (STAI). CONCLUSION: The findings suggest that the AQ-D-K is a reliable and valid scale for evaluating anosognosia for AD dementia patients using Korean language.
+33951779	70	78	Dementia	Disease	MESH:D003704
+33951779	146	154	dementia	Disease	MESH:D003704
+33951779	186	194	dementia	Disease	MESH:D003704
+33951779	196	200	AQ-D	Chemical	-
+33951779	306	310	AQ-D	Chemical	-
+33951779	312	318	AQ-D-K	Chemical	-
+33951779	372	378	AQ-D-K	Chemical	-
+33951779	382	390	patients	Species	9606
+33951779	396	415	Alzheimer's disease	Disease	MESH:D000544
+33951779	417	419	AD	Disease	MESH:D000544
+33951779	421	429	dementia	Disease	MESH:D003704
+33951779	486	490	AQ-D	Chemical	-
+33951779	504	508	AQ-D	Chemical	-
+33951779	557	568	AD dementia	Disease	MESH:D000544
+33951779	619	625	AQ-D-K	Chemical	-
+33951779	805	811	AQ-D-K	Chemical	-
+33951779	812	819	patient	Species	9606
+33951779	931	937	AQ-D-K	Chemical	-
+33951779	1153	1163	depression	Disease	MESH:D000275
+33951779	1317	1327	depression	Disease	MESH:D000275
+33951779	1358	1365	anxiety	Disease	MESH:D001007
+33951779	1426	1432	AQ-D-K	Chemical	-
+33951779	1494	1505	AD dementia	Disease	MESH:D000544
+33951779	1506	1514	patients	Species	9606
+

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8632670">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8632670</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="Expression" id="C1">Expression of <coref id="C2">Id2 and Id3 mRNA</coref> in human lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Helix-loop-helix (HLH) transcription factors are involved in cellular growth and differentiation.</sentence>
+<sentence id="S3">The Id (inhibitor of DNA binding and differentiation) HLH proteins, in a dominantly negative fashion, regulate transcriptional activities of basic HLH proteins.</sentence>
+<sentence id="S4">We examined by northern hybridization <coref ref="C1" min="expression" type="IDENT" id="C3">the expression of <coref ref="C2" type="IDENT" id="C4">Id2 and Id3 mRNA</coref> in human leukemia/lymphoma lines</coref> and patient samples, as well as resting and activated normal human lymphocytes from peripheral blood (PBL).</sentence>
+<sentence id="S5"><coref min="mRNA" id="C5">The Id2 mRNA</coref> was abundantly expressed in 5/12 T-cell and 3/4 B-cell lines, and <coref min="mRNA" id="C6">Id3 mRNA</coref> was detected in 4/12 T-cell and 3/4 B-cell lines.</sentence>
+<sentence id="S6">Interestingly, Id2, but not Id3, mRNA was strongly expressed in 4/5 T-cell lines infected with <coref id="C7">human T-cell leukemia virus type I (HTLV-I) (ATL-1k, MT-2, S-LB1) and type II (Mo)</coref>.</sentence>
+<sentence id="S7">Another unexpected finding was that T-cell leukemias and T-cell lines often expressed <coref min="mrna" id="C8">either Id2 or Id3 mRNA</coref>.</sentence>
+<sentence id="S8">In addition, resting PBL constitutively expressed prominent levels of <coref ref="C5" min="mRNA" type="IDENT" id="C9">Id2 mRNA</coref>, but not <coref ref="C6" min="mRNA" type="IDENT" id="C10">Id3 mRNA</coref>.</sentence>
+<sentence id="S9">Upon PHA-stimulation, <coref min="expression" id="C11">Id2 expression</coref> decreased and <coref id="C12">Id3 levels</coref> increased with biphasic kinetics.</sentence>
+<sentence id="S10">Taken together, our studies revealed <coref min="findings" id="C13">three unexpected findings</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> require further analysis: (1) <coref ref="C11" min="expression" type="IDENT" id="C15">expression of <coref ref="C9" type="IDENT" id="C16">Id2 mRNA</coref></coref> is often associated with lymphocytic transformation by <coref ref="C7" type="IDENT" id="C17">HTLV-I or -II</coref>; (2) T-cells usually express <coref ref="C8" min="mRNA" type="IDENT" id="C18">either Id2 or Id3 mRNA</coref>, but B-cells often express both simultaneously; (3) non-dividing, normal PBL express high levels of Id2 and no Id3 mRNA; and with the onset of cellular proliferation, levels of <coref ref="C16" min="mRNA" type="IDENT" id="C19">Id2 mRNA</coref> decrease while <coref ref="C12" min="levels" type="IDENT" id="C20">levels of <coref ref="C10" min="mRNA" type="IDENT" id="C21">Id3 mRNA</coref></coref> increase, suggesting that regulation of expression of these closely related genes is disparate.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

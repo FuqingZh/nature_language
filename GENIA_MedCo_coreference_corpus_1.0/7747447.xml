@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7747447">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7747447</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of Sp1 phosphorylation and <coref id="C4">NF-kappa B-</coref>independent HIV promoter domain activity in <coref id="C20">T lymphocytes</coref> stimulated by <coref id="C1">okadaic acid</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In contrast to the purely enhancer-dependent effect of cytokines such as <coref id="C10">TNF</coref> on the activity of <coref min="region" id="C5">the HIV regulatory region (LTR)</coref>, we observed that <coref ref="C1" type="IDENT" id="C2">okadaic acid (OKA)</coref> activates HIV transcription through both the enhancer, responding to <coref ref="C4" id="C3">the factor NF-kappa B</coref>, and the promoter domain of <coref ref="C5" type="IDENT" id="C6">the LTR</coref>.</sentence>
+<sentence id="S3">The inducibility of <coref ref="C5" type="IDENT" id="C7">HIV LTR-</coref>driven luciferase expression constructs in lymphoblastoid cells stimulated by <coref ref="C2" type="IDENT" id="C8">OKA</coref> depended on both functional Sp1 binding elements and the ability of the TATA box to bind the protein TBP.</sentence>
+<sentence id="S4">In both transformed and normal lymphocytes, OKA stimulation induced intense phosphorylation of the constitutively expressed Sp1 protein in the nucleus, a property of <coref ref="C8" type="IDENT" id="C9">OKA</coref> not shared by <coref ref="C10" type="IDENT" id="C11">TNF</coref>, phorbol ester, or PHA and interleukin 2.</sentence>
+<sentence id="S5">Responsiveness of LTR constructs deleted of kappa B elements to HIV Tat expression was increased upon <coref ref="C9" type="IDENT" id="C12">OKA</coref> but not TNF stimulation.</sentence>
+<sentence id="S6">Our results suggest that SP1 phosphorylation induced by <coref ref="C12" type="IDENT" id="C13">OKA</coref>, <coref ref="C13" min="inhibitor" type="APPOS" id="C14">a selective inhibitor of the serine-threonine phosphatase PP2A</coref>, facilitates <coref min="formation" id="C17">the formation of <coref min="complex" id="C15">a transcription complex involving general transcription factors, HIV Tat, and Sp1 proteins</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C17" min="formation" type="IDENT" id="C18">The formation of <coref ref="C15" type="IDENT" id="C16">this complex</coref></coref> would increase, independently of an in synergy with <coref ref="C3" type="IDENT" id="C19">NF-kappa B</coref>, the low basal activity of <coref ref="C7" type="IDENT" id="C22">the HIV LTR</coref> observed in <coref ref="C20" min="t lymphocytes" type="IDENT" id="C21">normal T lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

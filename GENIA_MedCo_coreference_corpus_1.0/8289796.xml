@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8289796">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8289796</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="promoter" id="C1">the granulocyte-macrophage colony-stimulating factor promoter in T cells</coref> requires cooperative binding of <coref min="transcription factors" id="C2">Elf-1 and AP-1 transcription factors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="gene" type="OTHER" id="C3">The granulocyte-macrophage colony-stimulating factor (GM-CSF) gene</coref> has been studied extensively as a model system of transcriptional induction during T-lymphocyte activation.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">The GM-CSF gene</coref> is not expressed in resting peripheral blood T cells but is rapidly induced at the transcriptional level following activation through the cell surface T-cell receptor.</sentence>
+<sentence id="S4"><coref min="element" id="C5">A highly conserved 19-bp element located immediately 5' of the human GM-CSF TATA box (bp -34 to -52)</coref>, herein called <coref ref="C5" type="IDENT" id="C6">purine box 1 (PB1)</coref>, has been shown to bind a T-cell nuclear protein complex and to be required for transcriptional induction of <coref ref="C4" type="IDENT" id="C7">the GM-CSF gene</coref> following T-cell activation.</sentence>
+<sentence id="S5"><coref min="motif" id="C8">The PB1 sequence motif</coref> is highly conserved in both human and murine GM-CSF genes.</sentence>
+<sentence id="S6">In this report, we demonstrate that <coref ref="C8" min="element" type="OTHER" id="C9">the PB1 element</coref> alone confers inducibility on a heterologous promoter following transfection into human Jurkat T cells.</sentence>
+<sentence id="S7">In addition, we identify <coref min="complex" id="C10">a major PB1 nuclear protein-binding complex</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> is not present in resting peripheral blood T cells but is rapidly induced following T-cell activation.</sentence>
+<sentence id="S8">Sequence analysis revealed that <coref ref="C6" type="IDENT" id="C12">PB1</coref> is composed of <coref min="sites" id="C13">adjacent binding sites for <coref ref="C2" min="transcription factors" type="IDENT" id="C14">Ets and AP-1 transcription factors</coref></coref>.</sentence>
+<sentence id="S9">In vitro mutagenesis experiments demonstrated that <coref ref="C13" min="sites" type="IDENT" id="C15">both the Ets and AP-1 sites</coref> are required for binding of <coref min="complex" id="C16">the inducible PB1 nuclear protein complex</coref> and for the transcriptional activity of <coref ref="C16" type="IDENT" id="C17">this element</coref> and <coref ref="C1" min="promoter" type="OTHER" id="C18">the GM-CSF promoter in activated T cells</coref>.</sentence>
+<sentence id="S10">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

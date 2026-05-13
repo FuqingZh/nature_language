@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9427533">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9427533</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Competent transcription initiation by <coref id="C1">RNA polymerase II</coref> in cell-free extracts from <coref id="C2">xeroderma pigmentosum groups B and D</coref> in <coref min="assay" id="C3">an optimized RNA transcription assay</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="disease" id="C4">The human autosomal recessive disease</coref>, <coref ref="C4" type="APPOS" id="C5">xeroderma pigmentosum (XP)</coref>, can result from mutations in any one of <coref min="genes" id="C6">seven genes</coref>, designated XPA through XPG.</sentence>
+<sentence id="S3">Of <coref ref="C6" type="PRON" id="C7">these</coref>, <coref ref="C2" min="genes" type="IDENT" id="C8">the XPB and XPD genes</coref> encode <coref id="C9">proteins</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> are subunits of <coref min="transcription factor" id="C11">a general transcription factor</coref>, <coref ref="C11" type="APPOS" id="C12">TFIIH</coref>, involved in both <coref id="C13">nucleotide excision repair (NER)</coref> and initiation of mRNA transcription by <coref ref="C1" type="IDENT" id="C14">RNA polymerase II</coref>.</sentence>
+<sentence id="S4">In humans, mutation of the XPB or XPD gene impairs <coref ref="C13" type="IDENT" id="C15">NER</coref>, resulting in hyper-sensitivity to sunlight and greatly increased skin tumor formation.</sentence>
+<sentence id="S5">However, no transcription deficiency has been demonstrated in either <coref id="C16">XP-B</coref> or <coref id="C17">XP-D</coref>.</sentence>
+<sentence id="S6">We have employed <coref ref="C3" min="assay" type="IDENT" id="C18">an optimized cell-free RNA transcription assay</coref> to analyze transcription activity of <coref ref="C8" type="IDENT" id="C19"><coref ref="C16" type="IDENT" id="C20">XP-B</coref> and <coref ref="C17" type="IDENT" id="C21">XP-D</coref></coref>.</sentence>
+<sentence id="S7">Although the growth rate was normal, the XP-B and XP-D cells contained reduced amounts of <coref ref="C12" type="IDENT" id="C22">TFIIH</coref>.</sentence>
+<sentence id="S8">Extracts prepared from <coref min="cells" id="C23">XP-B and XP-D lymphoblastoid cells</coref> exhibited <coref min="activity" id="C24">similar transcription activity from the adenovirus major late promoter</coref> when compared to <coref ref="C24" type="PRON" id="C25">that</coref> in extracts from normal cells.</sentence>
+<sentence id="S9">Thus, we conclude that <coref ref="C23" min="cells" type="IDENT" id="C26">the XP-B and XP-D lymphoblastoid cells</coref> do not have impaired RNA transcription activity.</sentence>
+<sentence id="S10">We consider the possible consequences of the reduced cellular content of <coref ref="C22" type="IDENT" id="C27">TFIIH</coref> for the clinical symptoms in XP-B or XP-D patients, and discuss <coref min="phenotype" id="C28">a 'conditional phenotype'</coref> <coref ref="C28" type="RELAT" id="C29">that</coref> may involve an impairment of cellular function only under certain growth conditions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

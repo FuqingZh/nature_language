@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9233624">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9233624</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo footprinting and mutational analysis of <coref min="promoter" id="C1">the proximal CD19 promoter</coref> reveal important roles for an SP1/Egr-1 binding site and a novel site termed <coref min="box" id="C2">the PyG box</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="expression" id="C3">CD19 expression</coref> begins at the pro-B cell stage of B cell development.</sentence>
+<sentence id="S3">As such <coref ref="C3" type="PRON" id="C4">it</coref> serves as <coref min="prototype" id="C5">a good prototype for B cell-specific genes</coref> <coref ref="C5" type="RELAT" id="C6">whose</coref> expression begins shortly after lineage commitment.</sentence>
+<sentence id="S4">To understand the molecular mechanisms controlling <coref ref="C3" min="expression" type="IDENT" id="C7">CD19 gene expression</coref>, we isolated and functionally characterized <coref ref="C1" min="promoter" type="IDENT" id="C8">the CD19 promoter</coref> using <coref min="footprinting" id="C9">in vivo footprinting</coref>, <coref min="assays" id="C10">gel shift assays</coref>, and transfection studies.</sentence>
+<sentence id="S5">Reporter constructs spanning portions of <coref ref="C8" type="IDENT" id="C11">the promoter</coref> identified <coref min="region" id="C12">a region between -85 and -200</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> produced high levels of reporter gene activity in lymphoid cells.</sentence>
+<sentence id="S6"><coref ref="C9" min="footprinting" type="IDENT" id="C14">In vivo footprinting</coref> identified protected regions over <coref min="site" id="C15">the known high affinity B cell lineage-specific activator protein (BSAP) site, the low affinity BSAP site</coref>, a SP1/Egr-1 site termed <coref min="box" id="C16">the CD19 GC box</coref>, and two novel sites named <coref min="box" id="C17">the AT box</coref> and <coref ref="C2" min="box" type="IDENT" id="C18">PyG box</coref>.</sentence>
+<sentence id="S7">Phorbol ester treatment of a pre-B cell line up-regulated <coref ref="C7" min="expression" type="IDENT" id="C19">CD19 expression</coref>, induced Egr-1, and enhanced the footprint over <coref ref="C16" min="box" type="IDENT" id="C20">the GC box</coref>.</sentence>
+<sentence id="S8"><coref ref="C10" min="assays" type="IDENT" id="C21">Gel shift assays</coref> demonstrated SP1 and Egr-1 binding to <coref ref="C20" min="box" type="IDENT" id="C22">the CD19 GC box</coref>, while unknown nuclear proteins bound the PyG and AT boxes.</sentence>
+<sentence id="S9">Mutations in <coref ref="C17" min="box" type="IDENT" id="C23">the AT box</coref> or in <coref ref="C15" min="sites" type="IDENT" id="C24">the BSAP sites</coref> did not affect <coref min="activity" id="C25">CD19 reporter construct activity</coref>, while a mutation of <coref ref="C22" min="box" type="IDENT" id="C26">the GC box</coref> reduced <coref ref="C25" type="PRON" id="C27">it</coref> modestly, and a PyG box mutation reduced <coref ref="C25" type="PRON" id="C28">it</coref> dramatically.</sentence>
+<sentence id="S10">BSAP failed to trans-activate CD19 promoter constructs in B cells or non-B cells, suggesting that cis elements such as the PyG and GC boxes are also necessary for high level CD19 promoter expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

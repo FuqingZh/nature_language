@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8691127">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8691127</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="mechanisms" id="C3">Mechanisms of transactivation by <coref id="C1">nuclear factor of activated T cells-1</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C14">Nuclear factor of activated T cells-family proteins (NFAT1/NFATp, NFATc, NFAT3, and NFAT4/NFATx/NFATc3)</coref> play a key role in the transcription of cytokine genes and other genes during the immune response.</sentence>
+<sentence id="S3">We have defined <coref ref="C3" min="mechanisms" type="IDENT" id="C4">the mechanisms of transactivation by <coref ref="C1" type="IDENT" id="C2">NFAT1</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C2" type="IDENT" id="C5">NFAT1</coref> possesses <coref min="domains" id="C6">two transactivation domains</coref> <coref ref="C6" type="RELAT" id="C7">whose</coref> sequences are not conserved in the other NFAT-family proteins, and <coref min="domain" id="C8">a conserved DNA-binding domain</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> mediates the recruitment of cooperating nuclear transcription factors even when <coref ref="C8" type="PRON" id="C11">it</coref> is expressed in the absence of other regions of <coref ref="C5" type="IDENT" id="C10">the protein</coref>.</sentence>
+<sentence id="S5">The activity of the NH2-terminal transactivation domain is modulated by <coref min="region" id="C12">an adjacent regulatory region</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> contains several conserved sequence motifs represented only in <coref ref="C14" type="IDENT" id="C15">the NFAT family</coref>.</sentence>
+<sentence id="S6">Our results emphasize <coref min="levels" id="C16">the multiple levels</coref> at <coref ref="C16" type="RELAT" id="C17">which</coref> NFAT-dependent transactivation is regulated, and predict significant differences in the architecture of cooperative transcription complexes containing different NFAT-family proteins.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

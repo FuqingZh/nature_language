@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10491412">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10491412</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Renal cell carcinoma-derived gangliosides suppress nuclear factor-kappaB activation in <coref min="cells" id="C1">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activation of the transcription factor nuclear factor-kappaB (NFkappaB) is impaired in T cells from <coref min="patients" id="C2">patients with renal cell carcinomas (RCCs)</coref>.</sentence>
+<sentence id="S3">In circulating T cells from a subset of <coref ref="C2" min="patients" type="IDENT" id="C3">patients with RCCs</coref>, the suppression of NFkappaB binding activity is downstream from the stimulus-induced degradation of the cytoplasmic factor IkappaBalpha.</sentence>
+<sentence id="S4"><coref min="products" id="C4">Tumor-derived soluble products from cultured RCC explants</coref> inhibit NFkappaB activity in T cells from healthy volunteers, despite a normal level of stimulus-induced IkappaBalpha degradation in <coref ref="C1" min="cells" type="IDENT" id="C5">these cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C4" min="agent" type="IDENT" id="C6">The inhibitory agent</coref> has several features characteristic of a ganglioside, including sensitivity to neuraminidase but not protease treatment; hydrophobicity; and molecular weight less than 3 kDa.</sentence>
+<sentence id="S6">Indeed, we detected gangliosides in supernatants from RCC explants and not from adjacent normal kidney tissue.</sentence>
+<sentence id="S7">Gangliosides prepared from RCC supernatants, as well as the purified bovine gangliosides G(m1) and G(d1a), suppressed NFkappaB binding activity in <coref ref="C5" min="cells" type="IDENT" id="C7">T cells</coref> and reduced expression of the cytokines IL-2 and IFN-gamma.</sentence>
+<sentence id="S8">Taken together, our findings suggest that tumor-derived gangliosides may blunt antitumor immune responses in <coref ref="C3" min="patients" type="IDENT" id="C8">patients with RCCs</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

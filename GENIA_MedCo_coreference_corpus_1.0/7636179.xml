@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7636179">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7636179</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Latent membrane protein-1</coref> induces <coref min="expression" id="C2">cyclin D2 expression</coref>, <coref id="C3">pRb hyperphosphorylation</coref>, and <coref min="loss" id="C4">loss of TGF-beta 1-mediated growth inhibition</coref> in EBV-positive B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The normal cell cycle is regulated by <coref min="molecules" id="C5">several molecules</coref>, such as <coref id="C6">the tumor-suppressor protein pRb</coref>, the G1 cyclins, the cyclin-dependent kinases, and <coref ref="C5" type="PRON" id="C7">their</coref> inhibitors.</sentence>
+<sentence id="S3">These regulators are targeted by <coref min="signals" id="C8">negative growth regulatory signals</coref>, such as <coref ref="C8" type="PRON" id="C9">that</coref> provided by TGF-beta.</sentence>
+<sentence id="S4">Here, we show that the presence of either <coref id="C10">wild-type EBV</coref> or <coref ref="C1" type="IDENT" id="C11"><coref ref="C10" type="PRON" id="C12">its</coref> transforming latent membrane protein-1 (LMP-1)</coref> results in <coref ref="C4" min="loss" type="IDENT" id="C13">the loss of TGF-beta 1-mediated growth inhibition</coref> in human B cells.</sentence>
+<sentence id="S5">Chemical cross-linking with 125I-labeled TGF-beta 1 showed an essentially normal TGF-beta receptor profile in EBV-positive and EBV-negative Burkitt's lymphoma cell lines, and these receptors were shown to be functional in transducing signals, as evidenced by the TGF-beta 1-mediated modulation of junB gene expression.</sentence>
+<sentence id="S6">However, TGF-beta 1 did not induce dephosphorylation of <coref ref="C6" type="IDENT" id="C14">pRb</coref> in EBV (or LMP-1)-positive cells as opposed to EBV-negative cells, suggesting a dichotomy in the TGF-beta 1 signaling pathway leading to separable gene regulatory and growth inhibitory responses.</sentence>
+<sentence id="S7">Furthermore, <coref ref="C11" type="IDENT" id="C15">LMP-1</coref> was found to induce <coref ref="C2" min="expression" type="IDENT" id="C16">the expression of cyclin D2</coref>; normal B cells or EBV-negative Burkitt's lymphoma cells do not express D-type cyclins.</sentence>
+<sentence id="S8">Taken together, these data point to a potential mechanism underlying EBV-mediated B cell transformation whereby constitutive induction of key cell cycle regulators by <coref ref="C15" type="IDENT" id="C17">LMP-1</coref> can lead to <coref ref="C3" type="IDENT" id="C18">pRb hyperphosphorylation</coref> and uncontrolled cell proliferation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

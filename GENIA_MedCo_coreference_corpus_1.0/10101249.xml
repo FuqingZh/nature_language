@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10101249">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10101249</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Vitamin D receptor 3'-untranslated region polymorphisms: lack of effect on mRNA stability.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Allelic variation at the 3'-end of the vitamin D receptor (VDR) gene has been associated with a 3-5-fold increased risk of developing prostate cancer and with differences in bone mineralization.</sentence>
+<sentence id="S3">This genetic diversity does not alter the VDR protein structurally, but instead may be a marker(s) of <coref min="polymorphisms" id="C1">other, nearby polymorphisms</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> influence message stability or translation.</sentence>
+<sentence id="S4">The work reported here was instigated to identify <coref min="polymorphisms" id="C3"><coref min="polymorphisms" id="C4">additional VDR 3'-UTR polymorphisms</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> may have functional significance</coref> and to then test whether <coref ref="C3" min="variants" type="IDENT" id="C6">these genetic variants</coref> alter <coref min="stability" id="C7">message stability</coref>.</sentence>
+<sentence id="S5">Initially, <coref min="variants" id="C8">four novel, frequently occurring sequence variants</coref> were identified <coref ref="C8" type="PRON" id="C9">that</coref> associated with <coref min="haplotypes" id="C10"><coref min="haplotypes" id="C11">two common haplotypes</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> were described previously</coref>.</sentence>
+<sentence id="S6"><coref ref="C8" min="variants" type="IDENT" id="C13">These common sequence variants</coref> were not found within <coref min="elements" id="C14">three message-destabilizing elements</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> we mapped within the 3'-UTR of the vitamin D receptor mRNA.</sentence>
+<sentence id="S7">Furthermore, <coref ref="C10" min="haplotypes" type="IDENT" id="C16">the two VDR 3'-UTR haplotypes</coref> conferred an identical half-life on a heterologous beta-globin reporter gene, in an in vitro assay.</sentence>
+<sentence id="S8">We therefore conclude that common polymorphisms within the VDR 3'-UTR do not influence <coref ref="C7" min="stability" type="IDENT" id="C17">message stability</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

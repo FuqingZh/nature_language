@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9834081">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9834081</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signaling pathways mediated by the TNF- and cytokine-receptor families target <coref min="element" id="C1">a common cis-element of <coref min="promoter" id="C2">the IFN regulatory factor 1 promoter</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">CD40 activation of B cells is strongly influenced by the presence of <coref id="C3">cytokines</coref>.</sentence>
+<sentence id="S3">However, the molecular basis for the interplay between these distinct stimuli is not clearly delineated.</sentence>
+<sentence id="S4"><coref id="C4">IFN regulatory factor 1 (IRF-1)</coref> is a transcription factor activated by either <coref id="C5">CD40</coref> or <coref ref="C3" type="IDENT" id="C6">cytokines</coref>.</sentence>
+<sentence id="S5">We have found that these different sets of signals target <coref ref="C1" min="element" type="IDENT" id="C7">a common cis-acting element in <coref ref="C2" min="promoter" type="IDENT" id="C8">the promoter of <coref ref="C4" min="gene" type="IDENT" id="C9">this gene</coref></coref></coref>, <coref ref="C7" type="APPOS" id="C10">the IRF-1 gamma-activated site (GAS)</coref>.</sentence>
+<sentence id="S6">Targeting of <coref ref="C7" type="IDENT" id="C11">the IRF-1 GAS</coref> is not confined to activation via <coref ref="C5" type="IDENT" id="C12">CD40</coref> but extends to <coref min="stimuli" id="C13">other stimuli</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> mimic the CD40 signaling cascade, like <coref id="C15">TNF-alpha</coref> and <coref id="C16">EBV</coref>.</sentence>
+<sentence id="S7">In contrast to induction of STATs by <coref ref="C6" type="IDENT" id="C17">cytokines</coref>, the IRF-1 GAS-binding complex activated by <coref ref="C12" type="IDENT" id="C18">CD40</coref>, <coref ref="C15" type="IDENT" id="C19">TNF-alpha</coref>, or <coref ref="C16" type="IDENT" id="C20">EBV</coref> contains Rel proteins, specifically p50 and p65.</sentence>
+<sentence id="S8">In this system, simultaneous exposure to CD40L together with either IL-4 or IFN-gamma does not lead to the activation of novel Rel/STAT complexes.</sentence>
+<sentence id="S9">Given the importance of <coref ref="C9" type="IDENT" id="C21">IRF-1</coref> in a variety of biologic functions from proliferation to apoptosis, our findings support <coref id="C22">the notion</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> modulation of IRF-1 levels may be a critical control point in B cell activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

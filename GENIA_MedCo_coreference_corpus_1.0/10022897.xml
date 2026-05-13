@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10022897">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10022897</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation-dependent transcriptional regulation of <coref min="promoter" id="C1">the human Fas promoter</coref> requires NF-kappaB p50-p65 recruitment.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Fas (CD95)</coref> and Fas ligand (CD95L) are an interacting receptor-ligand pair required for immune homeostasis.</sentence>
+<sentence id="S3">Lymphocyte activation results in <coref min="upregulation" id="C3">the upregulation of Fas expression</coref> and the acquisition of sensitivity to FasL-mediated apoptosis.</sentence>
+<sentence id="S4">Although <coref ref="C3" min="upregulation" type="IDENT" id="C4">Fas upregulation</coref> is central to the preservation of immunologic tolerance, little is known about the molecular machinery underlying <coref ref="C4" min="process" type="IDENT" id="C5">this process</coref>.</sentence>
+<sentence id="S5">To investigate the events involved in <coref ref="C5" min="upregulation" type="IDENT" id="C6">activation-induced Fas upregulation</coref>, we have examined mRNA accumulation, fas promoter activity, and protein expression in the Jurkat T-cell line treated with <coref id="C7">phorbol myristate acetate and ionomycin (P/I)</coref>, <coref ref="C7" min="mimics" type="APPOS" id="C8">pharmacological mimics of T-cell receptor activation</coref>.</sentence>
+<sentence id="S6">Although resting Jurkat cells express <coref ref="C2" type="IDENT" id="C9">Fas</coref>, Fas mRNA was induced approximately 10-fold in 2 h upon P/I stimulation.</sentence>
+<sentence id="S7">Using sequential deletion mutants of <coref ref="C1" min="promoter" type="IDENT" id="C10">the human fas promoter</coref> in transient transfection assays, we identified a 47-bp sequence (positions -306 to -260 relative to the ATG) required for <coref ref="C6" min="upregulation" type="IDENT" id="C11">activation-driven fas upregulation</coref>.</sentence>
+<sentence id="S8">Sequence analysis revealed the presence of a previously unrecognized composite binding site for both the Sp1 and NF-kappaB transcription factors at <coref min="positions" id="C12">positions -295 to -286</coref>.</sentence>
+<sentence id="S9"><coref min="assay" id="C13">Electrophoretic mobility shift assay (EMSA)</coref> and supershift analyses of <coref ref="C12" min="region" type="IDENT" id="C14">this region</coref> documented constitutive binding of Sp1 in unactivated nuclear extracts and inducible binding of p50-p65 NF-kappaB heterodimers after P/I activation.</sentence>
+<sentence id="S10">Sp1 and NF-kappaB transcription factor binding was shown to be mutually exclusive by <coref ref="C13" type="IDENT" id="C15">EMSA</coref> displacement studies with purified recombinant Sp1 and recombinant p50.</sentence>
+<sentence id="S11">The functional contribution of <coref min="site" id="C16">the kappaB-Sp1 composite site</coref> in P/I-inducible fas promoter activation was verified by using kappaB-Sp1 concatamers (-295 to -286) in a thymidine kinase promoter-driven reporter construct and native promoter constructs in Jurkat cells overexpressing IkappaB-alpha.</sentence>
+<sentence id="S12">Site-directed mutagenesis of the critical guanine nucleotides in the kappaB-Sp1 element documented the essential role of <coref ref="C16" min="site" type="IDENT" id="C17">this site</coref> in activation-dependent fas promoter induction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

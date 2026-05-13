@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9446322">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9446322</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Molecular-biologic aspects of interaction between nervous and immune systems]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The problem of the neuro-immuno interactions on the level of the protein trans-factors, stimulating interleukin-2 (IL-2) gene expression was discussed.</sentence>
+<sentence id="S3">The physico-chemical and functional parameters of <coref min="proteins" id="C1">the low molecular nuclear proteins (SP and BP- 14, 18, 19 kDs) isolated from splenic and brain cells of immunized rats</coref> were studied.</sentence>
+<sentence id="S4">The binding of <coref ref="C1" min="proteins" type="IDENT" id="C2">these proteins</coref> to the regulatory region of IL-2 gene in vitro and stimulation of the IL-2mRNA synthesis in splenic T-lymphocytes culture in normal conditions were shown.</sentence>
+<sentence id="S5">The protective effect of <coref ref="C2" type="IDENT" id="C3">SP and BP</coref> on the IL-2mRNA synthesis in stressful conditions and by the T-cells treatment with the CsA was demonstrated.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9210372">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9210372</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cytokines: shared receptors, distinct functions.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">That the signal transduction pathways used by <coref min="cytokines" id="C1">the cytokines <coref id="C2">IL-2</coref> and <coref id="C3">IL-15</coref></coref> are identical would suggest that <coref ref="C1" min="cytokines" type="IDENT" id="C4">these cytokines</coref> have redundant roles in lymphoid development; instead, <coref ref="C2" type="IDENT" id="C5">IL-2</coref> is the guardian of thymus-derived T-cell homeostasis, while <coref ref="C3" type="IDENT" id="C6">interleukin-15</coref> promotes extrathymic development of T and NK cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

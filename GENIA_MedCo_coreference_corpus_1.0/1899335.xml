@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1899335">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1899335</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C1">Expression of <coref min="proto-oncogenes" id="C2">c-jun, jun B and jun D proto-oncogenes</coref> in <coref id="C3">human peripheral-blood granulocytes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have found that <coref ref="C3" type="OTHER" id="C4">purified human peripheral-blood granulocytes</coref> express constitutively significant levels of <coref ref="C2" type="OTHER" id="C5">proto-oncogenes c-jun, jun B and jun D mRNA</coref>.</sentence>
+<sentence id="S3">Upon functional activation of <coref ref="C4" type="OTHER" id="C6">granulocytes</coref> by <coref id="C7">4 beta-phorbol 12-myristate 13-acetate (PMA)</coref>, the levels of c-jun, jun B and jun D transcripts were increased.</sentence>
+<sentence id="S4"><coref ref="C2" min="jun genes" type="IDENT" id="C8">The three jun genes</coref> showed a similar time course in <coref min="induction" id="C9"><coref ref="C8" type="PRON" id="C10">their</coref> induction by <coref ref="C7" type="IDENT" id="C11">PMA</coref></coref>, maximal mRNA levels being reached after 60 min of <coref ref="C9" type="IDENT" id="C12">induction</coref>.</sentence>
+<sentence id="S5">These results suggest that <coref ref="C1" min="expression" type="OTHER" id="C13">expression of <coref ref="C8" min="genes" type="OTHER" id="C14">c-jun, jun B and jun D genes</coref></coref> might be involved in terminal granulocyte differentiation or in regulating granulocyte functionality.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

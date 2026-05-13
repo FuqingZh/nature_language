@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8683106">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8683106</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential utilization of Janus kinase-signal transducer activator of transcription signaling pathways in the stimulation of <coref min="cells" type="IDENT" id="C7">human natural killer cells</coref> by <coref id="C1"><coref id="C70">IL-2</coref>, <coref id="C2">IL-12</coref>, and <coref id="C3">IFN-alpha</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">IL-2-</coref>, <coref ref="C2" type="IDENT" id="C5">IL-12-</coref>, and <coref ref="C3" type="IDENT" id="C6">IFN-alpha-</coref>mediated signaling pathways were analyzed in <coref ref="C7" min="cells" type="OTHER" id="C8">primary NK cells</coref> and in <coref min="cell line" id="C26">the NK3.3 cell line</coref>.</sentence>
+<sentence id="S3">Gel mobility shift and immunoprecipitation analyses revealed that in addition to activating <coref id="C9">STAT3 (signal transducer and activator of transcription-3)</coref> and <coref id="C10">STAT5</coref>, <coref ref="C4" type="IDENT" id="C11">IL-2</coref> induced tyrosine and serine phosphorylation of <coref id="C12">STAT1 alpha</coref>, <coref ref="C12" type="RELAT" id="C14">which</coref> formed <coref id="C72">IFN-gamma-</coref>activated sequence-binding complexes by <coref ref="C12" type="PRON" id="C15">itself</coref> and with <coref id="C13">STAT3</coref>.</sentence>
+<sentence id="S4">Although <coref ref="C11" type="IDENT" id="C16">IL-2</coref> and <coref ref="C6" type="IDENT" id="C17">IFN-alpha</coref> activated <coref ref="C12" type="IDENT" id="C18">STAT1 alpha</coref> and <coref ref="C10" type="IDENT" id="C19">STAT5</coref>, <coref ref="C16" type="IDENT" id="C20">IL-2</coref> predominantly activated <coref ref="C19" type="IDENT" id="C21">STAT5</coref>, while <coref ref="C17" type="IDENT" id="C22">IFN-alpha</coref> predominantly activated <coref ref="C18" type="IDENT" id="C23">STAT1 alpha</coref>.</sentence>
+<sentence id="S5"><coref ref="C20" type="IDENT" id="C24">IL-2</coref> induced less STAT1 alpha activation and <coref ref="C22" type="IDENT" id="C25">IFN-alpha</coref> induced greater STAT5 activation in <coref ref="C26" type="IDENT" id="C27">NK3.3 cells</coref> compared with <coref min="cells" id="C33">preactivated primary NK cells</coref>.</sentence>
+<sentence id="S6">In <coref ref="C27" type="IDENT" id="C28">NK3.3 cells</coref>, <coref ref="C24" type="IDENT" id="C29">IL-2</coref> induced comparable formation of c-fos promoter sis-inducible element <coref ref="C72" type="IDENT" id="C73">IFN-gamma-</coref>activated sequence-binding complexes containing <coref ref="C13" type="IDENT" id="C30">STAT3</coref> alone with <coref min="complexes" id="C38">complexes containing <coref ref="C30" type="IDENT" id="C31">STAT3</coref> and <coref ref="C23" type="IDENT" id="C32">STAT1 alpha</coref></coref>, while in <coref ref="C33" min="cells" type="IDENT" id="C34">preactivated primary NK cells</coref>, <coref ref="C29" type="PRON" id="C35">it</coref> preferentially induced <coref ref="C38" min="complexes" type="IDENT" id="C39">complexes containing <coref ref="C30" type="IDENT" id="C36">STAT3</coref> and <coref ref="C32" type="IDENT" id="C37">STAT1 alpha</coref></coref>.</sentence>
+<sentence id="S7">Thus, <coref id="C41">signaling</coref> in <coref ref="C27" type="IDENT" id="C40">NK3.3 cells</coref> is not always identical with <coref ref="C41" type="IDENT" id="C42">that</coref> in <coref ref="C8" min="cells" type="IDENT" id="C43">primary NK cells</coref>.</sentence>
+<sentence id="S8">In contrast to <coref ref="C29" type="IDENT" id="C44">IL-2</coref> and <coref ref="C25" type="IDENT" id="C45">IFN-alpha</coref>, <coref ref="C44" type="IDENT" id="C46">IL-12</coref> induced strong tyrosine phosphorylation of <coref id="C47">STAT4</coref> and variable weak phosphorylation of <coref ref="C36" type="IDENT" id="C48">STAT3</coref>.</sentence>
+<sentence id="S9">However, supershift analyses using the c-fos promoter sis-inducible element probe showed that <coref ref="C46" type="IDENT" id="C49">IL-12</coref> activated <coref ref="C47" type="IDENT" id="C50">STAT4</coref>, <coref ref="C37" type="IDENT" id="C51">STAT1 alpha</coref>, and <coref ref="C48" type="IDENT" id="C52">STAT3</coref>, and induced complexes containing <coref ref="C47" type="IDENT" id="C53">STAT4</coref> only, <coref ref="C53" type="IDENT" id="C54">STAT4</coref> with <coref ref="C51" type="IDENT" id="C55">STAT1 alpha</coref>, <coref ref="C52" type="IDENT" id="C56">STAT3</coref> with <coref ref="C51" type="IDENT" id="C57">STAT1 alpha</coref>, or <coref ref="C57" type="IDENT" id="C58">STAT1 alpha</coref> only in <coref ref="C34" min="cells" type="IDENT" id="C59">preactivated primary NK cells</coref>.</sentence>
+<sentence id="S10">STAT1 alpha activation by <coref ref="C49" type="IDENT" id="C60">IL-12</coref> correlated with increased phosphorylation of serine, but not tyrosine.</sentence>
+<sentence id="S11">Finally, <coref ref="C44" type="IDENT" id="C61">IL-2</coref> induced tyrosine phosphorylation of JAK1 and JAK3, while <coref ref="C60" type="IDENT" id="C62">IL-12</coref> induced phosphorylation of JAK2 and TYK2 in both <coref ref="C59" type="IDENT" id="C63">preactivated primary NK</coref> and <coref ref="C40" type="IDENT" id="C64">NK3.3 cells</coref>.</sentence>
+<sentence id="S12">Differential phosphorylation and consequent differential activation of both separate and overlapping STAT proteins by <coref ref="C61" type="IDENT" id="C65"><coref ref="C70" type="IDENT" id="C69">IL-2</coref>, <coref ref="C62" type="IDENT" id="C66">IL-12</coref>, and <coref ref="C45" type="IDENT" id="C67">IFN-alpha</coref></coref> may provide a molecular basis for the similarities and differences in the actions of <coref ref="C69" type="IDENT" id="C71">these cytokines</coref> on <coref ref="C7" type="IDENT" id="C68">NK cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2105528">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2105528</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription factors" id="C1">Two distinct transcription factors</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> bind <coref min="motif" id="C3">the immunoglobulin enhancer microE5/kappa 2 motif</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Activity of the immunoglobulin heavy and kappa light chain gene enhancers depends on a complex interplay of ubiquitous and developmentally regulated proteins.</sentence>
+<sentence id="S3"><coref min="dnas" id="C4">Two complementary DNAs</coref> were isolated <coref ref="C4" type="RELAT" id="C5">that</coref> encode <coref min="proteins" id="C6">proteins, denoted ITF-1 and ITF-2</coref>, <coref ref="C6" type="RELAT" id="C7">that</coref> are expressed in a variety of cell types and bind <coref ref="C3" min="motif" type="IDENT" id="C8">the microE5/kappa 2 motif found in both heavy and kappa light chain enhancers</coref>.</sentence>
+<sentence id="S4"><coref ref="C4" min="dnas" type="IDENT" id="C9">The complementary DNAs</coref> are <coref ref="C9" min="products" type="IDENT" id="C10">the products of distinct genes</coref>, yet <coref ref="C6" type="IDENT" id="C11">both ITF-1 and ITF-2</coref> are structurally and functionally similar.</sentence>
+<sentence id="S5"><coref ref="C11" min="proteins" type="IDENT" id="C12">The two proteins</coref> interact with one another through <coref ref="C12" type="PRON" id="C13">their</coref> putative helix-loop-helix motifs and each possesses <coref min="domain" id="C14">a distinct domain</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> dictates transcription activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

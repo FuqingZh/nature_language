@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8430069">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8430069</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="product" id="C1">The c-rel protooncogene product</coref> represses NF-kappa B p65-mediated transcriptional activation of <coref min="long terminal repeat" id="C2">the long terminal repeat of type 1 human immunodeficiency virus</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3"><coref ref="C2" min="long terminal repeat (LTR)" type="IDENT" id="C4">The long terminal repeat (LTR) of the type 1 human immunodeficiency virus (HIV-1)</coref> and <coref min="region" id="C5">the 5' regulatory region of the gene encoding <coref id="C6">the interleukin 2 receptor alpha subunit (IL-2R alpha)</coref></coref></coref> share <coref min="elements" id="C7">functional kappa B enhancer elements involved in the regulation of <coref ref="C3" min="transcription units" type="OTHER" id="C8">these inducible transcription units</coref> during <coref min="activation" id="C9">T-cell activation</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C7" min="elements" type="IDENT" id="C10">These kappa B enhancer elements</coref> are recognized by <coref min="family" id="C11">a structurally related family of interactive proteins</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> includes <coref id="C13">p50</coref>, <coref id="C14">p65</coref>, and <coref ref="C1" min="product" type="IDENT" id="C15">the product of <coref id="C16">the c-rel protooncogene (c-Rel)</coref></coref>.</sentence>
+<sentence id="S4">Recent biochemical studies have shown that <coref ref="C14" type="IDENT" id="C17">p65</coref> and <coref ref="C13" type="IDENT" id="C18">p50</coref> form <coref min="complex" id="C19">the prototypical NF-kappa B complex</coref>, <coref ref="C19" type="RELAT" id="C20">which</coref> is rapidly translocated from the cytoplasm to the nucleus during <coref ref="C9" min="activation" type="IDENT" id="C21">T-cell activation</coref>.</sentence>
+<sentence id="S5"><coref ref="C19" min="complex" type="IDENT" id="C22">This intracellular signaling complex</coref> potently stimulates kappa B-directed transcription from either <coref ref="C4" min="LTR" type="IDENT" id="C23">the HIV-1 LTR</coref> or <coref ref="C5" min="promoter" type="OTHER" id="C24">the <coref ref="C6" type="IDENT" id="C25">IL-2R alpha</coref> promoter</coref> via the strong transactivation domain present in <coref ref="C17" type="IDENT" id="C26">p65</coref>.</sentence>
+<sentence id="S6">We now demonstrate that <coref min="expression" id="C27">nuclear expression of <coref ref="C16" min="c-Rel" type="OTHER" id="C28">human c-Rel</coref></coref>, <coref ref="C27" type="RELAT" id="C29">which</coref> is induced by either phorbol ester or tumor necrosis factor alpha with delayed kinetics relative to <coref ref="C26" type="IDENT" id="C30">p65</coref>, markedly represses p65-mediated activation of <coref ref="C8" min="transcription units" type="IDENT" id="C31">these transcription units</coref>.</sentence>
+<sentence id="S7">These inhibitory effects of <coref ref="C28" type="OTHER" id="C32">c-Rel</coref> correlate with <coref ref="C32" type="PRON" id="C33">its</coref> DNA-binding activity but not with <coref ref="C32" type="PRON" id="C34">its</coref> ability to heterodimerize with <coref ref="C18" type="IDENT" id="C35">p50</coref>, suggesting that <coref ref="C32" type="IDENT" id="C36">c-Rel</coref> inhibition involves competition with <coref ref="C35" type="IDENT" id="C37">p50</coref>/<coref ref="C30" type="IDENT" id="C38">p65</coref> for occupancy of <coref ref="C10" min="element" type="OTHER" id="C39">the kappa B enhancer element</coref>.</sentence>
+<sentence id="S8">Together, these findings suggest that one function of <coref ref="C36" type="IDENT" id="C40">c-Rel</coref> is as a physiologic repressor of the <coref ref="C23" min="LTR" type="IDENT" id="C41">HIV-1 LTR</coref> and <coref ref="C24" min="promoters" type="IDENT" id="C42"><coref ref="C25" type="IDENT" id="C43">IL-2R alpha</coref> promoters</coref>, serving to efficiently counter the strong transcriptional activating effects of <coref ref="C38" type="IDENT" id="C44">p65</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8756622">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8756622</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interaction of <coref min="transactivator" id="C1">the human T-cell lymphotropic virus type 1 tax transactivator</coref> with <coref id="C37">transcription factor IIA</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="protein" type="IDENT" id="C2">The Tax protein of <coref id="C38">human T-cell lymphotropic virus type 1 (HTLV-1)</coref></coref> is <coref min="transactivator" id="C3">a 40-kDa transcriptional activator</coref> <coref ref="C3" type="RELAT" id="C4">which</coref> is critical for HTLV-1 gene regulation and virus-induced cellular transformation.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C5">Tax</coref> is localized to the DNA through <coref ref="C5" type="PRON" id="C6">its</coref> interaction with the site-specific activators cyclic AMP-responsive element-binding protein, NF-kappaB, and serum response factor.</sentence>
+<sentence id="S4">It has been suggested that the recruitment of <coref ref="C5" type="IDENT" id="C7">Tax</coref> to the DNA positions <coref ref="C7" type="IDENT" id="C8">Tax</coref> for interaction with the basal transcriptional machinery.</sentence>
+<sentence id="S5">On the basis of several independent assays, we now report a physical and functional interaction between <coref ref="C8" type="IDENT" id="C9">Tax</coref> and <coref ref="C37" type="IDENT" id="C10">the transcription factor</coref>, <coref ref="C10" type="APPOS" id="C11">TFIIA</coref>.</sentence>
+<sentence id="S6">First, <coref ref="C9" type="IDENT" id="C12">Tax</coref> was found to interact with the 35-kDa (alpha) subunit of <coref ref="C11" type="IDENT" id="C13">TFIIA</coref> in <coref min="system" id="C20">the yeast two-hybrid interaction system</coref>.</sentence>
+<sentence id="S7">Importantly, <coref min="mutants" id="C15">two previously characterized mutants with point mutations in <coref ref="C12" type="IDENT" id="C14">Tax</coref></coref>, <coref ref="C15" type="APPOS" id="C16">M32 (Y196A, K197S) and M41 (H287A, P288S)</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> were shown to be defective in <coref ref="C12" min="transcription" type="IDENT" id="C18"><coref id="C28">Tax-</coref>activated transcription</coref> were unable to interact with <coref ref="C13" type="IDENT" id="C19">TFIIA</coref> in <coref ref="C20" type="IDENT" id="C21">this assay</coref>.</sentence>
+<sentence id="S8">Second, a glutathione-S-transferase (GST) affinity-binding assay showed that <coref id="C22">the interaction</coref> of holo-TFIIA with GST-Tax was 20-fold higher than <coref ref="C22" type="IDENT" id="C23">that</coref> observed with either the GST-Tax M32 activation mutant or the GST control.</sentence>
+<sentence id="S9">Third, a coimmunoprecipitation assay showed that in <coref ref="C38" type="IDENT" id="C39">HTLV-1-</coref>infected human T lymphocytes, <coref ref="C18" type="IDENT" id="C24">Tax</coref> and <coref ref="C19" type="IDENT" id="C25">TFIIA</coref> were associated.</sentence>
+<sentence id="S10">Finally, <coref ref="C25" type="IDENT" id="C26">TFIIA</coref> facilitates Tax transactivation in vitro and in vivo.</sentence>
+<sentence id="S11">In vitro transcription studies showed reduced levels of <coref ref="C24" min="transcription" type="IDENT" id="C27"><coref ref="C28" type="IDENT" id="C29">Tax-</coref>activated transcription</coref> in cell extracts depleted of <coref ref="C26" type="IDENT" id="C30">TFIIA</coref>.</sentence>
+<sentence id="S12">In addition, transfection of human T lymphocytes with TFIIA expression vectors enhanced <coref ref="C27" min="transcription" type="IDENT" id="C31"><coref ref="C29" type="IDENT" id="C32">Tax-</coref>activated transcription</coref> of an HTLV-1 long terminal repeat-chloramphenicol acetyltransferase reporter construct.</sentence>
+<sentence id="S13">Our study suggests that the interaction of <coref ref="C31" type="IDENT" id="C33">Tax</coref> with <coref ref="C30" type="IDENT" id="C35">the transcription factor TFIIA</coref> may play a role in <coref ref="C33" type="IDENT" id="C36">Tax-</coref>mediated transcriptional activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

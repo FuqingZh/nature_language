@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9880240">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9880240</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="patterns" id="C1">X chromosome inactivation patterns</coref> in <coref min="females" id="C2">normal females</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Since <coref min="chromosomes" id="C3">one of the two X chromosomes</coref> is randomly inactivated at an early stage of female embryonic development, X-linked markers have been used to study the origin and development of various neoplastic disorders in affected heterozygous women; clonality assays have provided a useful tool to the understanding of the mechanisms underlying the development of neoplasia.</sentence>
+<sentence id="S3">Recently, <coref min="technique" id="C4">a technique of clonal analysis</coref> has been devised <coref ref="C4" type="RELAT" id="C5">that</coref> takes advantage of a highly polymorphic short tandem repeat within the X-linked human androgen receptor (AR) gene, resulting in a heterozygosity rate approaching 90%.</sentence>
+<sentence id="S4">The rapid expansion of the number of women now suitable for X inactivation analysis has however given rise to <coref min="controversies" id="C6">new controversies</coref>, <coref ref="C6" min="one" type="IDENT" id="C7">one of the more troublesome</coref> being the possibility of a modification of the pattern of <coref ref="C1" min="pattern" type="IDENT" id="C8">X- chromosome inactivation pattern</coref> in blood cells of elderly women.</sentence>
+<sentence id="S5">In the present study we analyze with the AR assay <coref min="group" id="C9">a group of 166 healthy females aged between 8 and 94 years</coref>, with no history of genetic or neoplastic familial disorders.</sentence>
+<sentence id="S6">We failed to find any correlation between age and <coref ref="C8" min="pattern" type="IDENT" id="C10">X- chromosome inactivation pattern</coref> (r = 0.17), even subdividing <coref ref="C9" type="IDENT" id="C11">the subjects</coref> in different age groups according to the criteria used by other researchers, and therefore reaffirm that, when tested for with well-standardized and accurate criteria, extremely unbalanced inactivation of <coref ref="C3" min="chromosome" type="IDENT" id="C12">the X chromosome</coref> is a truly uncommon phenomenon in <coref ref="C2" min="women" type="IDENT" id="C13">normal women</coref>.</sentence>
+<sentence id="S7">Copyright 1998 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

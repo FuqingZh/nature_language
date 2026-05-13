@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9277450">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9277450</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Surfactant protein A</coref> activates <coref min="nf-kappa b" id="C2">NF-kappa B in <coref min="cell line" id="C3">the THP-1 monocytic cell line</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of <coref min="genes" id="C4">many genes</coref> for <coref ref="C4" type="RELAT" id="C5">which</coref> products are involved in <coref id="C6">inflammation</coref> is controlled by <coref min="regulator" id="C7">the transcriptional regulator nuclear factor (NF)-kappa B</coref>.</sentence>
+<sentence id="S3">Because <coref ref="C1" type="IDENT" id="C8">surfactant protein (SP) A</coref> is involved in local host defense in <coref id="C9">the lung</coref> and alters immune cell function by modulating the expression of proinflammatory cytokines as well as surface proteins involved in <coref ref="C6" type="IDENT" id="C10">inflammation</coref>, we hypothesized that <coref ref="C8" type="IDENT" id="C11">SP-A</coref> exerts <coref ref="C11" type="PRON" id="C12">its</coref> action, at least in part, via activation of <coref ref="C7" type="IDENT" id="C13">NF-kappa B</coref>.</sentence>
+<sentence id="S4">We used gel shift assays to determine whether <coref ref="C11" type="IDENT" id="C14">SP-A</coref> activated <coref ref="C2" min="nf-kappa b" type="IDENT" id="C15">NF-kappa B in <coref ref="C3" min="cell line" type="IDENT" id="C16"><coref min="cell line" type="IDENT" id="C17">the THP-1 cell line</coref></coref>, <coref ref="C17" min="cell line" type="APPOS" id="C18">a human monocytic cell line</coref></coref>.</sentence>
+<sentence id="S5"><coref min="activation" id="C19">Activation of NF-kappa B in THP-1 cells by SP-A doses as low as 1 microgram/ml</coref> occurred within 30 min of SP-A treatment, peaked at 60 min, and then declined.</sentence>
+<sentence id="S6"><coref ref="C19" min="activation" type="IDENT" id="C20">This activation</coref> is inhibited by <coref min="inhibitors" id="C21">known inhibitors of <coref ref="C13" type="IDENT" id="C22">NF-kappa B</coref></coref> or by simultaneous treatment of the cells with surfactant lipids.</sentence>
+<sentence id="S7">Moreover, <coref ref="C21" min="inhibitors" type="IDENT" id="C23">the NF-kappa B inhibitors</coref> blocked SP-A-dependent increases in tumor necrosis factor-alpha mRNA levels.</sentence>
+<sentence id="S8">These observations suggest <coref id="C24">a mechanism</coref> by <coref ref="C24" type="RELAT" id="C25">which</coref> <coref ref="C14" type="IDENT" id="C26">SP-A</coref> plays a role in the pathogenesis of some lung conditions and point to <coref min="measures" id="C27">potential therapeutic measures</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> could be used to prevent SP-A induced inflammation in <coref ref="C9" type="IDENT" id="C29">the lung</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

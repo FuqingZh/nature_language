@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8383323">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8383323</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="complex" id="C1">The interleukin 2 CD28-responsive complex</coref> contains at least <coref min="members" id="C2">three members of the NF kappa B family</coref>: <coref ref="C2" type="APPOS" id="C3"><coref id="C4">c-Rel</coref>, p50, and p65</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Optimal activation of <coref id="C5">T cells</coref> requires at least <coref min="signals" id="C6">two signals</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" min="signal" type="OTHER" id="C7">One signal</coref> can be delivered by the antigen-specific T-cell receptor, and <coref ref="C6" min="signal" type="OTHER" id="C8">the second signal</coref> is provided by the costimulatory molecule(s) delivered by the antigen-presenting cell.</sentence>
+<sentence id="S4"><coref id="C9">CD28</coref> is a T-cell surface molecule and stimulation through <coref ref="C9" min="protein" type="IDENT" id="C10">this protein</coref> plays an important role in delivering <coref ref="C8" min="signal" type="IDENT" id="C11">the second activation signal</coref>.</sentence>
+<sentence id="S5">In this report, we show that in <coref ref="C5" min="T cells" type="OTHER" id="C12">human peripheral blood T cells</coref>, CD28-mediated signal transduction involves <coref ref="C3" min="proteins" type="OTHER" id="C13">the rel family proteins</coref>--<coref ref="C13" type="APPOS" id="C14"><coref ref="C4" type="IDENT" id="C15">c-Rel</coref>, p50, and p65</coref>.</sentence>
+<sentence id="S6">Treatment of <coref ref="C12" min="T cells" type="IDENT" id="C16">peripheral blood T cells</coref> with phorbol 12-myristate 13-acetate (PMA) and anti-CD28 monoclonal antibody (mAb) results in <coref min="augmentation" id="C17">augmentation of <coref ref="C14" type="OTHER" id="C18">nuclear <coref ref="C15" type="OTHER" id="C19">c-Rel</coref>, p50, and p65</coref></coref>, and <coref ref="C17" min="augmentation" type="IDENT" id="C20">this augmentation</coref> can occur in the presence of the immunosuppressant cyclosporin A.</sentence>
+<sentence id="S7">It is also shown in this report that, in response to PMA/anti-CD28 mAb or anti-CD3/anti-CD28 mAb, <coref ref="C18" type="OTHER" id="C21"><coref ref="C19" type="IDENT" id="C22">c-Rel</coref>, p50, and p65</coref> are associated with <coref ref="C1" min="element" type="OTHER" id="C23">CD28-responsive element present in the promoter of the human interleukin 2 gene</coref>.</sentence>
+<sentence id="S8">The functional significance of <coref ref="C22" type="IDENT" id="C24">c-Rel</coref> involvement in <coref ref="C23" min="complex" type="OTHER" id="C25">the CD28-responsive complex</coref> is demonstrated by <coref min="analysis" id="C26">transient transfection analysis</coref>, <coref ref="C26" type="RELAT" id="C27">where</coref> cotransfection of <coref ref="C24" type="IDENT" id="C28">c-Rel</coref> augments the level of expression of a chloramphenicol acetyltransferase reporter gene linked to <coref ref="C23" min="complex" type="IDENT" id="C29">the CD28-responsive element</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

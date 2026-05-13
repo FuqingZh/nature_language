@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1315834">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1315834</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interferon-gamma</coref> potentiates the <coref min="activity" id="C2">antiviral activity</coref> and the expression of <coref min="genes" id="C3">interferon-stimulated genes</coref> induced by <coref id="C4">interferon-alpha</coref> in <coref id="C5">U937 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Binding of <coref ref="C4" type="OTHER" id="C6">type I interferon (IFN-alpha/beta)</coref> to specific receptors results in the rapid transcriptional activation, independent of protein synthesis, of <coref ref="C3" min="genes" type="OTHER" id="C7">IFN-alpha-stimulated genes (ISGs)</coref> in human fibroblasts and HeLa and Daudi cell lines.</sentence>
+<sentence id="S3">The binding of <coref id="C8">ISGF3 (IFN-stimulated gene factor 3)</coref> to <coref id="C9">the conserved IFN-stimulated response element (ISRE)</coref> results in transcriptional activation.</sentence>
+<sentence id="S4">This factor is composed of <coref id="C10">a DNA-binding protein (ISGF3 gamma)</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> normally is present in the cytoplasm, and <coref min="proteins" id="C12"><coref min="proteins" id="C13">other IFN-alpha-activated proteins</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> preexist as latent cytoplasmic precursors (ISGF3 alpha)</coref>.</sentence>
+<sentence id="S5">We have found that <coref id="C15">ISG expression</coref> in <coref ref="C5" min="cell line" type="OTHER" id="C16">the monocytic U937 cell line</coref> differs from most cell lines previously examined.</sentence>
+<sentence id="S6"><coref ref="C16" type="OTHER" id="C17">U937 cells</coref> express both type I and type II IFN receptors, but only <coref ref="C6" type="OTHER" id="C18">IFN-alpha</coref> is capable of inducing <coref min="protection" id="C19">antiviral protection</coref> in <coref ref="C17" min="cells" type="IDENT" id="C20">these cells</coref>.</sentence>
+<sentence id="S7"><coref min="pretreatment" id="C21">Pretreatment with <coref ref="C1" type="OTHER" id="C22">IFN-gamma</coref></coref> potentiates <coref ref="C19" min="protection" type="OTHER" id="C23">the IFN-alpha-induced protection</coref>, but <coref ref="C22" type="IDENT" id="C24">IFN-gamma</coref> alone does not have any <coref ref="C2" min="activity" type="IDENT" id="C25">antiviral activity</coref>.</sentence>
+<sentence id="S8">ISG15 mRNA accumulation in <coref ref="C17" type="IDENT" id="C26">U937 cells</coref> is not detectable before 6 h of <coref ref="C18" type="IDENT" id="C27">IFN-alpha</coref> treatment, peaks at 24 h, and requires protein synthesis.</sentence>
+<sentence id="S9">Although <coref ref="C24" type="IDENT" id="C28">IFN-gamma</coref> alone does not induce <coref ref="C15" type="IDENT" id="C29">ISG expression</coref>, <coref ref="C21" min="pretreatment" type="IDENT" id="C30"><coref ref="C28" type="IDENT" id="C31">IFN-gamma</coref> pretreatment</coref> markedly increases and hastens <coref ref="C29" type="IDENT" id="C32">ISG expression</coref> and transcriptional induction.</sentence>
+<sentence id="S10">Nuclear extracts assayed for the presence of <coref ref="C9" type="IDENT" id="C33">ISRE</coref> binding factors by electrophoretic mobility shift assays show that <coref ref="C8" type="IDENT" id="C34">ISGF3</coref> is induced by <coref ref="C27" type="IDENT" id="C35">IFN-alpha</coref> within 6 h from undetectable basal levels in untreated U937 cells.</sentence>
+<sentence id="S11">Activation of <coref ref="C12" type="IDENT" id="C36">ISGF3 alpha</coref>, <coref ref="C36" min="component" type="APPOS" id="C37">the latent component of <coref ref="C34" type="IDENT" id="C38">ISGF3</coref></coref>, occurs rapidly.</sentence>
+<sentence id="S12">However, the increase in <coref ref="C38" type="IDENT" id="C39">ISGF3</coref> activity ultimately correlates with the accumulation of <coref ref="C10" min="ISGF3 gamma" type="OTHER" id="C40">ISGF3 gamma induced by <coref ref="C35" type="IDENT" id="C41">IFN-alpha</coref> or <coref ref="C31" type="IDENT" id="C42">IFN-gamma</coref></coref>.</sentence>
+<sentence id="S13">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

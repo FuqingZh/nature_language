@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10380915">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10380915</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Tyrphostin AG-490</coref> inhibits cytokine-mediated JAK3/STAT5a/b signal transduction and cellular proliferation of antigen-activated human T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Janus kinase 3 (JAK3)</coref> is a cytoplasmic tyrosine kinase required for T cell development and activated by <coref id="C3">cytokines</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> utilize <coref min="chain" id="C5">the interleukin-2 (IL-2) receptor common gamma chain (gamma(c))</coref>.</sentence>
+<sentence id="S3">Genetic inactivation of <coref ref="C2" type="IDENT" id="C6">JAK3</coref> is manifested as severe combined immunodeficiency disease (SCID) in humans and mice.</sentence>
+<sentence id="S4">These findings have suggested that <coref ref="C6" type="IDENT" id="C7">JAK3</coref> represents a pharmacological target to control certain lymphoid-derived diseases.</sentence>
+<sentence id="S5">Here we provide <coref min="evidence" id="C8">novel evidence</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> <coref ref="C1" type="IDENT" id="C10">AG-490</coref> potently inhibits the autokinase activity of <coref ref="C7" type="IDENT" id="C11">JAK3</coref> and tyrosine phosphorylation and DNA binding of signal transducer and activator of transcription 5a and 5b (STAT5a/b).</sentence>
+<sentence id="S6">Similar inhibitory effects were observed with <coref min="cytokines" id="C12">other cytokines</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> use <coref ref="C5" type="IDENT" id="C14">gamma(c)</coref>.</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C15">AG-490</coref> also inhibited IL-2-mediated proliferative growth in <coref min="cells" id="C16">human T cells</coref> with <coref id="C17">an IC50) = 25 microM</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> was partially recoverable.</sentence>
+<sentence id="S8">Moreover, we demonstrate that <coref ref="C15" min="inhibitor" type="IDENT" id="C19">this inhibitor</coref> prevented tetanus toxoid antigen-specific T cell proliferation and expansion but failed to block activation of Zap70 or p56Lck after anti-CD3 stimulation of <coref ref="C16" min="cells" type="IDENT" id="C20">human T cells</coref>.</sentence>
+<sentence id="S9">Taken together, these findings suggest that <coref ref="C19" type="IDENT" id="C21">AG-490</coref> inhibits the JAK3-mediated Type II signaling pathway but not the T cell receptor-derived Type I pathway and possesses therapeutic potential for T cell-derived pathologies such as graft-versus-host disease, allergy, and autoimmune disorders.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

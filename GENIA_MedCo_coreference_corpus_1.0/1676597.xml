@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1676597">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1676597</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning of <coref min="homeobox gene" id="C1">a human homeobox gene</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> resembles <coref ref="C1" min="homeobox gene" type="OTHER" id="C3">a diverged Drosophila homeobox gene</coref> and is expressed in activated lymphocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" min="homeobox gene" type="APPOS" id="C4">A new homeobox gene</coref>, <coref id="C5">HB24</coref>, has been isolated from a human B-lymphocyte cDNA library.</sentence>
+<sentence id="S3">Northern blot analysis of polyadenylated RNA purified from activated human B cells revealed a single mRNA transcript of approximately 2.3 kb.</sentence>
+<sentence id="S4">Two cDNA clones were sequenced and provided 2,250 nucleotides (nt) of DNA sequence information.</sentence>
+<sentence id="S5">There is a single methionine codon-initiated open reading frame of 1,458 nt in frame with a homeobox and a CAX repeat, and the open reading frame is predicted to encode a protein of 51,659 daltons.</sentence>
+<sentence id="S6">When <coref ref="C4" min="homeodomain" type="OTHER" id="C6">the homeodomain from <coref ref="C5" type="IDENT" id="C7">HB24</coref></coref> was compared to known mammalian and <coref ref="C9" type="IDENT" id="C8">Drosophila homeodomains</coref> it was found to be only moderately conserved, but when it was compared to <coref ref="C10" min="homeodomain" type="APPOS" id="C9">a highly diverged Drosophila homeodomain</coref>, <coref id="C10">H2.0</coref>, it was found to be 80% identical.</sentence>
+<sentence id="S7"><coref id="C11">The <coref ref="C7" type="IDENT" id="C12">HB24</coref> mRNA</coref> was absent or present at low levels in normal B and T lymphocytes; however, with the appropriate activation signal <coref ref="C11" type="IDENT" id="C13"><coref ref="C12" type="IDENT" id="C14">HB24</coref> mRNA</coref> was induced within several hours even in the presence of cycloheximide.</sentence>
+<sentence id="S8">Characterization of <coref ref="C14" min="expression" type="OTHER" id="C15">HB24 expression</coref> in lymphoid and select developing tissues was performed by in situ hybridization.</sentence>
+<sentence id="S9">Positive hybridization was found in thymus, tonsil, bone marrow, developing vessels, and in fetal brain.</sentence>
+<sentence id="S10"><coref ref="C14" type="IDENT" id="C16">HB24</coref> is likely to have an important role in lymphocytes as well as in certain developing tissues.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

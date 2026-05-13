@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1966869">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1966869</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">In vivo and in vitro effects of <coref id="C1">glucocorticoids</coref> on lymphocyte proliferation in man: relationship to glucocorticoid receptors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Interrelations between the hypothalamic-pituitary-adrenal system (HPA) and the immune system</coref> represent a well-documented biological phenomenon.</sentence>
+<sentence id="S3">While in vitro administration of <coref ref="C1" type="IDENT" id="C3">glucocorticoids</coref> may inhibit concanavalin A (Con A)- and phytohemagglutinin (PHA)-induced T-cell proliferation, <coref min="mitogenesis" id="C4">pokeweed mitogen (PWM)-driven B-cell mitogenesis</coref> is relatively resistant to <coref ref="C3" type="IDENT" id="C5">glucocorticoids</coref>.</sentence>
+<sentence id="S4">To further explore <coref ref="C2" type="IDENT" id="C6">the link between the HPA and the immune system</coref> in relation to <coref min="function" id="C7">glucocorticoid receptor function</coref>, dose-response curves were obtained for Con A- and PHA-induced T-cell mitogenesis, <coref ref="C4" min="mitogenesis" type="IDENT" id="C8">PWM-generated B-cell mitogenesis</coref> and <coref min="proliferation" id="C9">spontaneous lymphocyte proliferation</coref> in 13 healthy controls.</sentence>
+<sentence id="S5">Glucocorticoid effects were assessed in vivo by depletion of endogenous glucocorticoids after oral administration of <coref id="C10">1.5 g metyrapone (MET)</coref> and subsequent glucocorticoid replacement, and in vitro by incubation of the cells with different doses of <coref id="C11">dexamethasone (DEX)</coref>.</sentence>
+<sentence id="S6">There was a significant decrease in <coref ref="C8" min="mitogenesis" type="IDENT" id="C12">PWM-induced B-cell mitogenesis</coref> and a more pronounced effect of <coref ref="C11" type="IDENT" id="C13">DEX</coref> administered in vitro on <coref ref="C9" min="proliferation" type="IDENT" id="C14">spontaneous lymphocyte proliferation</coref> after MET treatment when compared with the DEX plus MET pretreated condition in vivo.</sentence>
+<sentence id="S7">These data suggest that the inhibition of <coref ref="C14" min="proliferation" type="IDENT" id="C15">spontaneous lymphocyte proliferation</coref> by <coref ref="C5" type="IDENT" id="C16">glucocorticoids</coref> in vitro is related to <coref ref="C7" min="function" type="IDENT" id="C17">glucocorticoid receptor function</coref>.</sentence>
+<sentence id="S8">The decrease in PWM-generated B-cell proliferation following cortisol depletion by <coref ref="C10" type="IDENT" id="C18">MET</coref> may be seen in connection with impaired glucocorticoid-mediated induction of interleukin-1 receptor synthesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

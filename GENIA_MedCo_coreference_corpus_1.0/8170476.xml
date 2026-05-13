@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8170476">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8170476</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Patterns of Pan expression and role of <coref id="C1">Pan proteins</coref> in endocrine cell type-specific complex formation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The Pan gene encodes <coref min="transcripts" id="C2">at least two distinct transcripts</coref>, <coref ref="C2" type="APPOS" id="C3">Pan-1 and Pan-2 (also known as E47 and E12, respectively)</coref>, by the mechanism of alternative RNA splicing.</sentence>
+<sentence id="S3">Northern blot analyses performed on rat and mouse tissues have detected <coref ref="C2" min="Pan transcripts" type="OTHER" id="C4">ubiquitously expressed Pan transcripts</coref>, but the abundance, distribution, and form of <coref ref="C1" type="IDENT" id="C5">Pan proteins</coref> have not been clearly defined.</sentence>
+<sentence id="S4">Studies of cell lines representing endocrine, fibroblast, and lymphoid lineages using <coref id="C6">polyclonal antisera</coref> to detect <coref id="C7">E2A proteins</coref> have suggested that <coref min="expression" id="C8">significant <coref ref="C7" type="IDENT" id="C9">E2A protein</coref> expression</coref> is restricted to <coref id="C10">B-lymphocytes</coref>.</sentence>
+<sentence id="S5">We have developed <coref min="antibody" id="C11">a monoclonal antibody</coref>, <coref ref="C11" type="APPOS" id="C12">Yae</coref>, <coref ref="C11" type="RELAT" id="C13">which</coref> is specific for <coref ref="C7" min="proteins" type="OTHER" id="C14">Pan/E2A proteins</coref>, and have used <coref ref="C12" type="IDENT" id="C15">the Yae antibody</coref> to examine a variety of endocrine and nonendocrine cell lineages for differences in <coref ref="C8" min="expression" type="OTHER" id="C16"><coref ref="C14" min="protein" type="IDENT" id="C17">Pan/E2A protein</coref> expression</coref>, subcellular localization, and heteromeric complex formation.</sentence>
+<sentence id="S6">In contrast to previous results obtained using <coref ref="C6" type="IDENT" id="C18">polyclonal antiseras</coref> to detect <coref ref="C17" min="proteins" type="IDENT" id="C19">Pan/E2A proteins</coref>, we report comparable levels of <coref ref="C5" type="IDENT" id="C20">Pan proteins</coref> in GH/PRL- and insulin-producing, <coref ref="C10" min="cells" type="OTHER" id="C21">B- and T-lymphocyte cells</coref>.</sentence>
+<sentence id="S7"><coref id="C22">IEF-1</coref>, <coref ref="C22" type="APPOS" id="C23">a pancreatic beta-cell type-specific complex believed to regulate insulin expression</coref>, is demonstrated to consist of <coref min="species" id="C24">at least two distinct species</coref>, one of <coref ref="C24" type="RELAT" id="C25">which</coref> does not contain Pan molecules.</sentence>
+<sentence id="S8">Although it has been postulated that <coref min="cells" id="C26">pituitary endocrine cells and pancreatic endocrine beta-cells</coref> share identical Pan/E2A complexes, native-Western analyses of <coref ref="C26" min="cells" type="OTHER" id="C27">pituitary and endocrine beta-cells</coref> detect <coref ref="C20" type="IDENT" id="C28">Pan proteins</coref> in distinct cell type-specific complexes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

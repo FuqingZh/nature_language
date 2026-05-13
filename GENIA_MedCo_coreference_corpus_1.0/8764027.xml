@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8764027">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8764027</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Chronic human immunodeficiency virus type 1 infection of myeloid cells disrupts the autoregulatory control of the NF-kappaB/Rel pathway via enhanced IkappaBalpha degradation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Productive human immunodeficiency virus type 1 (HIV-1) infection causes sustained NF-kappaB DNA-binding activity in chronically infected monocytic cells.</sentence>
+<sentence id="S3">A direct temporal correlation exists between HIV infection and the appearance of NF-kappaB DNA-binding activity in myelomonoblastic PLB-985 cells.</sentence>
+<sentence id="S4">To examine the molecular basis of constitutive NF-kappaB DNA-binding activity in <coref min="cells" id="C10">HIV1 -infected cells</coref>, we analyzed the phosphorylation and <coref min="turnover" id="C1">turnover of IkappaBalpha protein</coref>, the activity of the double-stranded RNA-dependent protein kinase (PKR) and the intracellular levels of NF-kappaB subunits in the PLB-985 and U937 myeloid cell models.</sentence>
+<sentence id="S5">HIV-1 infection resulted in constitutive, low-level expression of type 1 interferon (IFN) at the mRNA level.</sentence>
+<sentence id="S6">Constitutive PKR activity was also detected in <coref ref="C10" min="cells" type="IDENT" id="C3">HIV-1-infected cells</coref> as a result of low-level IFN production, since the addition of anti-IFN-alpha/beta antibody to the cells decreased PKR expression.</sentence>
+<sentence id="S7">Furthermore, the analysis of <coref ref="C1" min="turnover" type="IDENT" id="C2">IkappaBalpha turnover</coref> demonstrated <coref min="degradation" id="C5">an increased degradation of IkappaBalpha in <coref ref="C3" min="cells" type="IDENT" id="C4">HIV-1-infected cells</coref></coref> <coref ref="C5" type="RELAT" id="C6">that</coref> may account for the constitutive DNA binding activity.</sentence>
+<sentence id="S8">A dramatic increase in the intracellular levels of NF-kappaB subunits c-Rel and NF-kappaB2 p100 and a moderate increase in NF-kappaB2 p52 and RelA(p65) were detected in <coref ref="C4" min="cells" type="IDENT" id="C7">HIV-1-infected cells</coref>, whereas NF-kappaB1 p105/p50 levels were not altered relative to the levels in uninfected cells.</sentence>
+<sentence id="S9">We suggest that HIV-1 infection of myeloid cells induces <coref id="C8">IFN production and PKR activity</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> in turn contribute to enhanced IkappaBalpha phosphorylation and subsequent degradation.</sentence>
+<sentence id="S10">Nuclear translocation of NF-kappaB subunits may ultimately increase the intracellular pool of NF-kappaB/IkappaBalpha by an autoregulatory mechanism.</sentence>
+<sentence id="S11">Enhanced turnover of IkappaBalpha and the accumulation of NF-kappaB/Rel proteins may contribute to the chronically activated state of <coref ref="C7" min="cells" type="IDENT" id="C11">HIV-1-infected cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

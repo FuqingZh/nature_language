@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10426279">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10426279</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Peptide binding affinity and pH variation establish functional thresholds for activation of HLA-DQ-restricted T cell recognition.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Peptides derived from the HSV-2 VP16 protein were utilized for studies of peptide binding to <coref min="molecules" id="C1">DQ0302 molecules</coref> and T cell activation at <coref min="ph" id="C12">both neutral and acidic pH</coref>.</sentence>
+<sentence id="S3"><coref min="peptide" id="C3">The native peptide VP16 430-444</coref> contains an Asp at <coref id="C8">position 442</coref>, binds to <coref ref="C1" type="IDENT" id="C2">DQ0302</coref> strongly, with a Kd value of 50nM at <coref ref="C12" min="ph" type="PART-WHOLE" id="C13">acidic pH</coref> and very weakly, with a Kd value of greater than 10 microM at <coref ref="C12" min="ph" type="PART-WHOLE" id="C14">neutral pH</coref>.</sentence>
+<sentence id="S4"><coref min="version" id="C5">A truncated version of <coref ref="C3" type="IDENT" id="C4">430-444</coref></coref>, i.e., <coref ref="C5" type="IDENT" id="C6">VP16 433-442</coref>, binds with an affinity 10-fold lower compared to <coref ref="C4" type="IDENT" id="C7">430-444</coref> at <coref ref="C13" min="ph" type="IDENT" id="C15">acidic pH</coref>, and binding at <coref ref="C14" min="ph" type="IDENT" id="C16">neutral pH</coref> was barely detectable.</sentence>
+<sentence id="S5">The homologous peptide 430-444,442A has an Asp to Ala substitution at <coref ref="C8" type="IDENT" id="C9">position 442</coref> and binds to <coref ref="C2" type="IDENT" id="C10">DQ0302</coref> with a Kd similar to <coref ref="C7" type="IDENT" id="C11">433-442</coref>.</sentence>
+<sentence id="S6">The short truncated analog 433-442A binds very poorly at <coref ref="C12" min="ph" type="IDENT" id="C17">both acidic and neutral pH</coref>.</sentence>
+<sentence id="S7">Both the wild type 430-444 and 433-442 peptides stimulated <coref min="clone" id="C22">a HSV-specific T cell clone</coref> after a brief incubation with antigen presenting cells (APC) expressing <coref ref="C10" type="IDENT" id="C18">DQ0302</coref> at <coref ref="C15" min="ph" type="IDENT" id="C19">acidic pH</coref>.</sentence>
+<sentence id="S8">Much higher concentrations of wild type peptides were needed to activate T cells at <coref ref="C16" min="ph" type="IDENT" id="C20">neutral pH</coref>.</sentence>
+<sentence id="S9">In contrast, APC pulsed with Ala-substituted peptides 430-444,442A or 433-442A at <coref ref="C20" min="ph" type="IDENT" id="C21">neutral pH</coref> failed to stimulate <coref ref="C22" min="clone" type="IDENT" id="C23">the T cell clone</coref>, while APC pulsed at <coref ref="C19" min="ph" type="IDENT" id="C24">acidic pH</coref> and subsequently washed led to successful T cell activation.</sentence>
+<sentence id="S10"><coref min="peptide" id="C27">The Ala-substituted peptide</coref> was recognized by <coref ref="C23" min="clone" type="IDENT" id="C25">the T cell clone</coref> at <coref ref="C21" min="ph" type="IDENT" id="C26">neutral pH</coref> only when <coref ref="C27" type="PRON" id="C28">it</coref> was present in the APC culture throughout the stimulation process.</sentence>
+<sentence id="S11">While the MHC-peptide complexes formed with the native peptide are stable, complexes formed with <coref ref="C27" min="peptide" type="IDENT" id="C29">the Ala-substituted peptide</coref> had a functional t1/2 of less than 4 hr at <coref ref="C21" min="ph" type="IDENT" id="C30">neutral pH</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

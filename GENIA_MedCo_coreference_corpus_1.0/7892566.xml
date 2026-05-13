@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7892566">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7892566</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Regulation of transcription of <coref id="C1">the interleukin-2 gene</coref> in B-lymphocytes]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Since <coref id="C2">most B cell clones immortalized with EBV virus</coref> can be induced to produce <coref ref="C1" type="IDENT" id="C3">interleukin-2</coref>, <coref ref="C3" type="APPOS" id="C4">a typical T cell cytokine</coref>, we studied the role of different elements of the IL-2 promoter in <coref ref="C2" min="clones" type="IDENT" id="C5">such clones</coref> by transfection.</sentence>
+<sentence id="S3">It was found, in particular, that <coref id="C6">the element TCEd</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> binds the transcription factor NF-kB, is very active in all three B clones tested.</sentence>
+<sentence id="S4"><coref ref="C6" min="element" type="IDENT" id="C8">This element</coref> has no activity in <coref id="C9">T cells</coref> of the Jurkat line.</sentence>
+<sentence id="S5"><coref id="C10">The NFATd element</coref>, <coref ref="C10" type="RELAT" id="C11">which</coref> binds the transcription factor NFAT-1 and is very active in <coref ref="C9" min="cells" type="IDENT" id="C12">T cells</coref>, is only weakly active in one B clone and not at all in another.</sentence>
+<sentence id="S6">Different elements thus contribute to IL-2 promoter activity in different cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

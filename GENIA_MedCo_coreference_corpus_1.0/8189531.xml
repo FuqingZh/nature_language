@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8189531">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8189531</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Central nervous system-derived cells express <coref id="C1">a kappa B-binding activity</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> enhances <coref id="C3">human immunodeficiency virus type 1 transcription</coref> in vitro and facilitates <coref id="C4">TAR-independent transactivation by <coref id="C5">Tat</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" type="IDENT" id="C6">The Tat protein of human immunodeficiency virus type 1 (HIV-1)</coref> is a potent activator of <coref id="C7">long terminal repeat-directed transcription</coref>.</sentence>
+<sentence id="S3">While in most cell types, activation requires interaction of <coref ref="C5" type="IDENT" id="C8">Tat</coref> with the unusual transcription element TAR, astrocytic glial cells support <coref ref="C4" min="transactivation" type="IDENT" id="C9">TAR-independent transactivation of <coref ref="C3" min="transcription" type="IDENT" id="C10">HIV-1 transcription</coref> by <coref ref="C8" type="IDENT" id="C11">Tat</coref></coref>.</sentence>
+<sentence id="S4">This alternative pathway of Tat activation is mediated by <coref id="C12">the viral enhancer</coref>, <coref ref="C12" type="APPOS" id="C13">a kappa B domain capable of binding the prototypical form of the transcription factor nuclear factor kappa B (NF-kappa B) present in many cell types</coref>, including T lymphocytes.</sentence>
+<sentence id="S5">Tat transactivation mediated by <coref id="C14">the kappa B domain</coref> is sufficient to allow replication of TAR-deleted mutant HIV-1 in astrocytes.</sentence>
+<sentence id="S6">The present study demonstrates the existence of kappa B-specific binding factors present in <coref id="C15">human glial astrocytes</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> differ from <coref id="C17">prototypical NF-kappa B</coref>.</sentence>
+<sentence id="S7">The novel astrocyte-derived kappa B-binding activity is retained on an HIV-1 Tat affinity column, while <coref ref="C17" type="IDENT" id="C18">prototypical NF-kappa B</coref> from Jurkat T cells is not.</sentence>
+<sentence id="S8">In vitro transcription studies demonstrate that astrocyte-derived kappa B-binding factors activate <coref ref="C7" min="transcription" type="IDENT" id="C19">transcription of the HIV-1 long terminal repeat</coref> and that this activation is dependent on <coref ref="C14" min="domain" type="IDENT" id="C20">the kappa B domain</coref>.</sentence>
+<sentence id="S9">Moreover, <coref ref="C9" min="transactivation" type="IDENT" id="C21">TAR-independent transactivation of HIV-1 transcription</coref> is reproduced in vitro in <coref id="C22">an astrocyte factor-dependent manner</coref> <coref ref="C22" type="RELAT" id="C23">which</coref> correlates with kappa B-binding activity.</sentence>
+<sentence id="S10">The importance of the central nervous system-enriched kappa B transcription factor in the regulation of HIV-1 expression is discussed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

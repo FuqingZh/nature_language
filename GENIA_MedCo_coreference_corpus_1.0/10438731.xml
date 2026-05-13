@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10438731">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10438731</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">C/EBPbeta</coref> and <coref id="C2">GATA-1</coref> synergistically regulate activity of the eosinophil granule major basic protein promoter: implication for C/EBPbeta activity in eosinophil gene expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Eosinophil granule major basic protein (MBP) is expressed exclusively in eosinophils and basophils in hematopoietic cells.</sentence>
+<sentence id="S3">In our previous study, we demonstrated a major positive regulatory role for <coref ref="C2" type="IDENT" id="C3">GATA-1</coref> and a negative regulatory role for GATA-2 in MBP gene transcription.</sentence>
+<sentence id="S4">Further analysis of the MBP promoter region identified a C/EBP (CCAAT/enhancer-binding protein) consensus binding site 6 bp upstream of the functional GATA-binding site in the MBP gene.</sentence>
+<sentence id="S5">In <coref min="cell line" id="C4">the cell line HT93A</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> is capable of differentiating towards both the eosinophil and neutrophil lineages in response to retinoic acid (RA), C/EBPalpha mRNA expression decreased significantly concomitant with eosinophilic and neutrophilic differentiation, whereas C/EBPbeta expression was markedly increased.</sentence>
+<sentence id="S6">Electrophoretic mobility shift assays (EMSAs) showed that recombinant C/EBPbeta protein could bind to the potential C/EBP-binding site (bp -90 to -82) in <coref min="promoter" id="C9">the MBP promoter</coref>.</sentence>
+<sentence id="S7">Furthermore, we have demonstrated that both <coref ref="C1" type="IDENT" id="C6">C/EBPbeta</coref> and <coref ref="C2" type="IDENT" id="C7">GATA-1</coref> can bind simultaneously to <coref min="sites" id="C11">the C/EBP- and GATA-binding sites</coref> in <coref ref="C9" min="promoter" type="IDENT" id="C10">the MBP promoter</coref>.</sentence>
+<sentence id="S8">To determine the functionality of <coref ref="C11" min="sites" type="IDENT" id="C12">both the C/EBP- and GATA- binding sites</coref>, we analyzed whether <coref ref="C6" type="IDENT" id="C13">C/EBPbeta</coref> and <coref ref="C7" type="IDENT" id="C14">GATA-1</coref> can stimulate <coref ref="C10" min="promoter" type="IDENT" id="C15">the MBP promoter</coref> in the C/EBPbeta and GATA-1 negative Jurkat T-cell line.</sentence>
+<sentence id="S9">Cotransfection with <coref min="vectors" id="C16">C/EBPbeta and GATA-1 expression vectors</coref> produced a 5-fold increase compared with cotransfection with <coref ref="C16" min="vectors" type="IDENT" id="C17">the C/EBPbeta or GATA-1 expression vectors</coref> individually.</sentence>
+<sentence id="S10">In addition, GST pull-down experiments demonstrated a physical interaction between <coref ref="C14" type="IDENT" id="C18">human GATA-1</coref> and <coref ref="C13" type="IDENT" id="C19">C/EBPbeta</coref>.</sentence>
+<sentence id="S11">Expression of <coref id="C21">FOG (riend ATA)</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> binds to <coref ref="C18" type="IDENT" id="C23">GATA-1</coref> and acts as a cofactor for GATA-binding proteins, decreased transactivation activity of <coref ref="C23" type="IDENT" id="C24">GATA-1</coref> for <coref ref="C15" min="promoter" type="IDENT" id="C25">the MBP promoter</coref> in a dose-dependent manner.</sentence>
+<sentence id="S12">Our results provide <coref min="evidence" id="C26">the first evidence</coref> <coref ref="C26" type="RELAT" id="C27">that</coref> both <coref ref="C24" type="IDENT" id="C28">GATA-1</coref> and <coref ref="C19" type="IDENT" id="C29">C/EBPbeta</coref> synergistically transactivate the promoter of an eosinophil-specific granule protein gene and <coref ref="C26" type="RELAT" id="C30">that</coref> <coref ref="C21" type="IDENT" id="C31">FOG</coref> may act as a negative cofactor for the eosinophil lineage, unlike <coref ref="C31" type="PRON" id="C32">its</coref> positively regulatory function for the erythroid and megakaryocyte lineages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

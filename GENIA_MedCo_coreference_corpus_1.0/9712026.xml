@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9712026">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9712026</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A CD28-associated signaling pathway leading to cytokine gene transcription and T cell proliferation without TCR engagement.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of <coref min="cells" id="C1">resting human T cells</coref> with <coref id="C2">the CD28-specific mAb BW 828</coref> induces proliferation and cytokine synthesis without further requirement for TCR coengagement.</sentence>
+<sentence id="S3">This observation prompted us to postulate that signal 2 (costimulatory signal) alone without signal 1 (TCR signal) can activate <coref id="C3">T cells</coref>.</sentence>
+<sentence id="S4">To test whether this putative function of <coref id="C4">CD28</coref> is mediated via a particular signaling pathway, we compared early signaling events initiated in <coref ref="C1" min="cells" type="IDENT" id="C5">resting T cells</coref> by <coref ref="C2" type="IDENT" id="C6">the stimulatory mAb BW 828</coref> with signals triggered by <coref id="C7">the nonstimulating CD28 mAb 9.3</coref>.</sentence>
+<sentence id="S5">Stimulation of <coref ref="C3" type="IDENT" id="C8">T cells</coref> with <coref ref="C6" type="IDENT" id="C9">BW 828</coref> induced an increase in <coref id="C10">intracellular Ca2+</coref>, but did not lead to <coref min="activation" id="C11">detectable activation of the protein kinases p56(lck) and c-Raf-1</coref>.</sentence>
+<sentence id="S6">This pathway resulted in the induction of the transcription factors NF-kappa B, NF-AT, and proteins binding to the CD28 response element of <coref min="promoter" id="C12">the IL-2 promoter</coref>.</sentence>
+<sentence id="S7">On the other hand, stimulation of <coref ref="C8" type="IDENT" id="C13">T cells</coref> with <coref ref="C7" type="IDENT" id="C14">mAb 9.3</coref> increased the level of <coref ref="C10" type="IDENT" id="C15">intracellular Ca2+</coref> and triggered <coref ref="C11" min="activation" type="IDENT" id="C16">the activation of p56(lck) and c-Raf-1</coref>, but was unable to induce the binding of transcription factors to <coref ref="C12" min="promoter" type="IDENT" id="C17">the IL-2 promoter</coref>.</sentence>
+<sentence id="S8">In contrast to the differential signaling of <coref id="C18">BW 828 and 9.3 in <coref ref="C5" min="cells" type="IDENT" id="C19">resting T cells</coref></coref>, <coref ref="C18" min="mabs" type="IDENT" id="C20">the two mAbs</coref> exhibited a similar pattern of early signaling events in activated T cells and Jurkat cells (p56(lck) activation, association of phosphatidylinositol 3-kinase with CD28), indicating that the signaling capacity of <coref ref="C4" type="IDENT" id="C21">CD28</coref> changes with activation.</sentence>
+<sentence id="S9">These data support the view that stimulation through <coref ref="C21" type="IDENT" id="C22">CD28</coref> can induce some effector functions in <coref ref="C13" type="IDENT" id="C23">T cells</coref> and suggest that this capacity is associated with a particular pattern of early signaling events.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

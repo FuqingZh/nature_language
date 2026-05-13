@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8943365">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8943365</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Association of <coref id="C4">TRAF1</coref>, <coref id="C8">TRAF2</coref>, and <coref id="C6">TRAF3</coref> with an Epstein-Barr virus LMP1 domain important for B-lymphocyte transformation: role in <coref min="activation" id="C57">NF-kappaB activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">The Epstein-Barr virus (EBV) transforming protein LMP1</coref> appears to be a constitutively activated tumor necrosis factor receptor (TNFR) on the basis of an intrinsic ability to aggregate in the plasma membrane and an association of <coref ref="C1" type="PRON" id="C3">its</coref> cytoplasmic carboxyl terminus (CT) with <coref id="C2"><coref id="C23">TNFR-</coref>associated factors (TRAFs)</coref>.</sentence>
+<sentence id="S3">We now show that in <coref type="IDENT" id="C52"><coref min="b lymphocytes" id="C55">EBV-</coref>transformed B lymphocytes</coref> most of <coref ref="C4" type="IDENT" id="C7">TRAF1</coref> or <coref ref="C6" type="IDENT" id="C9">TRAF3</coref> and 5% of <coref ref="C8" type="IDENT" id="C10">TRAF2</coref> are associated with <coref ref="C1" type="IDENT" id="C11">LMP1</coref> and that most of <coref ref="C11" type="IDENT" id="C12">LMP1</coref> is associated with <coref ref="C7" type="IDENT" id="C13">TRAF1</coref> or <coref ref="C9" type="IDENT" id="C14">TRAF3</coref>.</sentence>
+<sentence id="S4"><coref ref="C13" type="IDENT" id="C15">TRAF1</coref>, <coref ref="C10" type="IDENT" id="C16">TRAF2</coref>, and <coref ref="C14" type="IDENT" id="C17">TRAF3</coref> bind to a single site in the LMP1 CT corresponding to amino acids (aa) 199 to 214, within <coref id="C18">a domain</coref> <coref ref="C18" type="RELAT" id="C19">which</coref> is important for B-lymphocyte growth transformation (aa 187 to 231).</sentence>
+<sentence id="S5">Further deletional and alanine mutagenesis analyses and comparison with TRAF binding sequences in CD40, in CD30, and in <coref ref="C12" type="IDENT" id="C20">the LMP1</coref> of other lymphycryptoviruses provide <coref min="evidence" id="C21">the first evidence</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> PXQXT/S is a core TRAF binding motif.</sentence>
+<sentence id="S6">The negative effects of point mutations in the LMP1(1-231) core TRAF binding motif on TRAF binding and <coref ref="C57" min="activation" type="IDENT" id="C53">NF-kappaB activation</coref> genetically link <coref ref="C23" type="IDENT" id="C24">the TRAFs</coref> to <coref ref="C20" type="OTHER" id="C25"><coref min="activation" id="C26">LMP1(1-231)-</coref>mediated NF-kappaB activation</coref>.</sentence>
+<sentence id="S7"><coref ref="C26" min="activation" type="IDENT" id="C27">NF-kappaB activation by <coref ref="C25" type="IDENT" id="C31">LMP1(1-231)</coref></coref> is likely to be mediated by TRAF1/TRAF2 heteroaggregates since <coref ref="C15" type="IDENT" id="C28">TRAF1</coref> is unique among <coref ref="C24" type="IDENT" id="C29">the TRAFs</coref> in coactivating NF-kappaB with <coref ref="C31" type="IDENT" id="C30">LMP1(1-231)</coref>, <coref ref="C30" min="mutant" type="APPOS" id="C32">a TRAF2 dominant-negative mutant</coref> can block <coref ref="C30" type="IDENT" id="C33"><coref ref="C31" min="activation" type="IDENT" id="C34">LMP1(1-231)-</coref>mediated NF-kappaB activation</coref> as well as TRAF1 coactivation, and 30% of <coref ref="C16" type="IDENT" id="C35">TRAF2</coref> is associated with <coref ref="C28" type="IDENT" id="C36">TRAF1</coref> in <coref ref="C52" type="IDENT" id="C54"><coref ref="C55" min="b cells" type="IDENT" id="C56">EBV-</coref>transformed B cells</coref>.</sentence>
+<sentence id="S8"><coref ref="C17" type="IDENT" id="C37">TRAF3</coref> is a negative modulator of <coref ref="C33" type="IDENT" id="C38"><coref ref="C34" min="activation" type="IDENT" id="C39">LMP1(1-231)-</coref>mediated NF-kappaB activation</coref>.</sentence>
+<sentence id="S9">Surprisingly, <coref ref="C36" type="IDENT" id="C40">TRAF1</coref>, <coref ref="C35" type="IDENT" id="C41">-2</coref>, or <coref ref="C37" type="IDENT" id="C42">-3</coref> does not interact with <coref min="lmp1 ct aa 333 to 386" id="C43">the terminal LMP1 CT aa 333 to 386</coref> <coref ref="C43" type="RELAT" id="C44">which</coref> can independently mediate <coref ref="C53" min="activation" type="IDENT" id="C50">NF-kappaB activation</coref>.</sentence>
+<sentence id="S10"><coref min="association" id="C48">The constitutive association of <coref ref="C24" type="IDENT" id="C45">TRAFs</coref> with <coref ref="C20" type="IDENT" id="C46">LMP1</coref> through the aa 187 to 231 domain</coref> <coref ref="C48" type="RELAT" id="C49">which</coref> is important in <coref ref="C50" min="activation" type="IDENT" id="C51">NF-kappaB activation</coref> and primary B-lymphocyte growth transformation implicates TRAF aggregation in LMP1 signaling.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

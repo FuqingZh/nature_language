@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10192446">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10192446</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Erythroid gene expression is differentially regulated by <coref id="C1">erythropoietin</coref>, <coref id="C2">haemin</coref> and <coref min="acid" id="C3">delta-aminolaevulinic acid</coref> in <coref min="cells" id="C4">UT-7 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C5">Erythropoietin (Epo)</coref> is essential for the later stages of erythropoiesis, acting to promote cell survival and proliferation, but <coref ref="C5" type="PRON" id="C6">its</coref> role in differentiation remains to be defined.</sentence>
+<sentence id="S3">The UT-7 cell line exhibits both erythroid and megakaryocytic characteristics and can be induced to differentiate along the erythroid pathway by <coref ref="C5" type="IDENT" id="C7">Epo</coref> or the megakaryocytic pathway by phorbol myristic acetate.</sentence>
+<sentence id="S4">We have compared the effects of <coref ref="C7" type="IDENT" id="C8">Epo</coref> and the chemical inducers, <coref id="C9"><coref ref="C3" min="acid" type="IDENT" id="C10">delta-aminolaevulinic acid (delta-ALA)</coref> and <coref ref="C2" type="IDENT" id="C11">haemin</coref></coref> on the differentiation capacity of <coref ref="C4" min="cells" type="IDENT" id="C12">UT-7 cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" min="epo" type="IDENT" id="C13">Epo alone</coref> promoted relatively early events in erythroid maturation, without significant changes in <coref min="production" id="C14">haemoglobin production</coref> or morphology.</sentence>
+<sentence id="S6"><coref id="C15">GATA-2</coref> and c-myb were down-regulated by <coref ref="C13" type="IDENT" id="C16">Epo</coref>, and <coref ref="C15" type="IDENT" id="C17">GATA-2</coref> was further down-modulated by the inducers.</sentence>
+<sentence id="S7">Conversely, SCL expression was up-regulated by <coref ref="C16" type="IDENT" id="C18">Epo</coref> and further increased by <coref ref="C9" type="IDENT" id="C19"><coref ref="C11" type="IDENT" id="C20">haemin</coref> and <coref ref="C10" type="IDENT" id="C21">delta-ALA</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C18" type="IDENT" id="C22">Epo</coref> caused an increase in the proportion of cells expressing cell surface glycophorin A (GPA) and up-regulated beta- and gamma-globin by several fold.</sentence>
+<sentence id="S9"><coref ref="C19" type="IDENT" id="C23">Both haemin and delta-ALA</coref> caused a de novo increase in alpha-globin expression as well as enhancing Epo-induced beta-globin expression, leading to a marked increase in <coref ref="C14" min="production" type="IDENT" id="C24">haemoglobin production</coref>.</sentence>
+<sentence id="S10">These results suggest that haemoglobin production in <coref ref="C12" min="cells" type="IDENT" id="C25">UT-7 cells</coref> is limited by a deficiency of erythroid-specific aminolaevulinic acid synthase (ALAS-E) activity or globin synthesis as a consequence of <coref ref="C25" type="PRON" id="C26">their</coref> immaturity as a multipotential cell line.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

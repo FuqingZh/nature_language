@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1736549">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1736549</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1"><coref id="C2">Glucocorticoid</coref> receptor</coref> and inhibition of <coref min="uptake" id="C3"><coref id="C4">3-O-methyl-D-glucose</coref> uptake</coref> by <coref ref="C2" type="IDENT" id="C5">glucocorticoids</coref> in <coref min="blood leukocytes" id="C6">peripheral blood leukocytes</coref> from normal humans: correlation between <coref min="receptor level" id="C7"><coref ref="C1" min="receptor" type="IDENT" id="C8">receptor</coref> level</coref> and hormone effect in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have measured the glucocorticoid receptor concentration in <coref min="leukocytes" id="C9">mononuclear and polymorphonuclear leukocytes</coref>, both of <coref ref="C9" type="RELAT" id="C10">which</coref> were isolated from peripheral blood from <coref min="volunteers" id="C11">ten healthy male volunteers</coref>.</sentence>
+<sentence id="S3">In parallel, the inhibitory effect of <coref id="C12">dexamethasone</coref> on <coref ref="C3" min="uptake" type="IDENT" id="C13"><coref ref="C4" type="IDENT" id="C14">3-O-methyl-D-glucose</coref> uptake</coref> was assayed in <coref ref="C9" min="mononuclear leukocytes" type="OTHER" id="C15">the corresponding mononuclear leukocytes</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" min="receptor level" type="IDENT" id="C16">The <coref ref="C8" min="receptor" type="IDENT" id="C17"><coref ref="C5" type="IDENT" id="C18">glucocorticoid</coref> receptor</coref> levels</coref> in <coref ref="C15" min="leukocytes" type="IDENT" id="C19">mononuclear leukocytes</coref> correlated with <coref ref="C16" type="PRON" id="C20">those</coref> in <coref ref="C9" min="leukocytes" type="OTHER" id="C21">polymorphonuclear leukocytes</coref>, and there was a linear relationship between <coref ref="C16" min="receptor levels" type="IDENT" id="C22">the cellular <coref ref="C17" min="receptor" type="IDENT" id="C23"><coref ref="C18" type="IDENT" id="C24">glucocorticoid</coref> receptor</coref> levels</coref> and glucocorticoid-mediated inhibition of <coref ref="C13" min="uptake" type="IDENT" id="C25">the uptake of <coref ref="C14" type="IDENT" id="C26">3-O-methyl-D-glucose</coref></coref> in <coref ref="C19" min="leukocytes" type="IDENT" id="C27">mononuclear leukocytes</coref>.</sentence>
+<sentence id="S5">When <coref ref="C27" min="leukocytes" type="IDENT" id="C28">mononuclear leukocytes</coref> were incubated in the presence of 8-bromo-cAMP, <coref ref="C22" min="receptor levels" type="IDENT" id="C29">cellular <coref ref="C23" min="receptor" type="IDENT" id="C30"><coref ref="C24" type="IDENT" id="C31">glucocorticoid</coref> receptor</coref> levels</coref> increased and a more pronounced inhibitory effect of <coref ref="C12" type="IDENT" id="C32">dexamethasone</coref> was observed on the transport of <coref ref="C26" type="IDENT" id="C33">3-O-methyl-D-glucose</coref>.</sentence>
+<sentence id="S6">We conclude that <coref ref="C29" min="receptor levels" type="IDENT" id="C34">the cellular <coref ref="C30" min="receptor" type="IDENT" id="C35"><coref ref="C31" type="IDENT" id="C36">glucocorticoid</coref> receptor</coref> levels</coref> in <coref ref="C6" min="blood leukocytes" type="IDENT" id="C37">peripheral blood leukocytes</coref> reflect in vitro responsiveness to <coref ref="C36" type="IDENT" id="C38">glucocorticoids</coref> in <coref ref="C28" min="leukocytes" type="IDENT" id="C39">mononuclear leukocytes</coref> from <coref ref="C11" min="males" type="IDENT" id="C40">healthy males</coref>, and that the individual responsiveness may alter upon changes in <coref ref="C34" min="levels" type="IDENT" id="C41">the cellular levels of <coref ref="C35" min="receptor" type="IDENT" id="C42"><coref ref="C38" type="IDENT" id="C43">glucocorticoid</coref> receptor</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

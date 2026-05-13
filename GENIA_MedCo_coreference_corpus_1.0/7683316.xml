@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7683316">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7683316</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref type="IDENT" id="C2">Adenovirus</coref> <coref id="C3">E1A</coref></coref> inhibits <coref id="C4">IFN-</coref>induced resistance to cytolysis by natural killer cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Infection of target cells with cytopathic viruses inhibits <coref ref="C4" type="IDENT" id="C5">IFN</coref> induction of cytolytic resistance to <coref id="C6">NK cell-mediated cytolysis [IFN-mediated cytoprotection (IFN-MCP)]</coref>.</sentence>
+<sentence id="S3">It has been thought that the virally induced inhibition of <coref ref="C6" type="IDENT" id="C7">IFN-MCP</coref> is secondary to the shutdown of <coref id="C8">cellular macromolecular synthesis</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> accompanies cytopathic virus infections.</sentence>
+<sentence id="S4">Group C, <coref id="C10">adenovirus serotype 5 (Ad5)</coref> infection inhibits both <coref ref="C7" type="IDENT" id="C11">IFN-MCP</coref> and cellular protein synthesis.</sentence>
+<sentence id="S5">This study determined if the <coref ref="C10" type="IDENT" id="C12">Ad5-induced</coref> inhibition of <coref ref="C11" type="IDENT" id="C13">IFN-MCP</coref> was independent of <coref ref="C1" type="OTHER" id="C14">adenovirus (Ad)</coref> infection and secondary only to the expression of the <coref ref="C14" type="IDENT" id="C15"><coref ref="C2" type="IDENT" id="C16">Ad</coref> <coref ref="C3" type="IDENT" id="C17">early region 1A gene (E1A)</coref></coref>.</sentence>
+<sentence id="S6">To test this hypothesis, 4-h NK cytolysis assays were performed on IFN-gamma-treated human cells infected with <coref id="C18">an <coref id="C19">Ad5 E1A</coref> deletion mutant</coref>, <coref ref="C18" type="APPOS" id="C20">dl343</coref>, or transfected with <coref ref="C19" type="IDENT" id="C21">the Ad5 E1A gene</coref>.</sentence>
+<sentence id="S7"><coref ref="C13" type="IDENT" id="C22">IFN-MCP</coref> was not inhibited by infection with <coref ref="C20" type="IDENT" id="C23">dl343</coref>, despite the production of large amounts of both early (E1B, p55) and late (hexon) Ad proteins.</sentence>
+<sentence id="S8">In contrast to E1A-negative, parental cell lines, <coref ref="C22" type="IDENT" id="C24">IFN-MCP</coref> was blocked in <coref ref="C21" type="IDENT" id="C25">Ad5 E1A-</coref>transfected epithelial and fibroblastic cell lines.</sentence>
+<sentence id="S9">Genetic mapping studies within <coref ref="C17" type="IDENT" id="C26">the E1A gene</coref> demonstrated that expression of only <coref min="exon" id="C27">the first exon of <coref ref="C26" type="IDENT" id="C28">E1A</coref></coref> was sufficient to inhibit <coref ref="C24" type="IDENT" id="C29">IFN-MCP</coref>.</sentence>
+<sentence id="S10">DNA sequence homology of E1A genes between different <coref ref="C14" type="IDENT" id="C30">Ad</coref> groups (group A, Ad12; group C, Ad5) is limited almost entirely to three conserved regions located within <coref ref="C27" min="exon" type="IDENT" id="C31">the first exon of <coref ref="C26" type="IDENT" id="C32">E1A</coref></coref>.</sentence>
+<sentence id="S11">Because <coref ref="C29" type="IDENT" id="C33">IFN-MCP</coref> was also blocked in Ad12 E1A-transfected cell lines, expression of one or more of the <coref ref="C26" type="IDENT" id="C34">E1A-</coref>conserved regions may be necessary to inhibit <coref ref="C33" type="IDENT" id="C35">IFN-MCP</coref>.</sentence>
+<sentence id="S12">In summary, the expression of <coref ref="C26" type="IDENT" id="C36">E1A gene</coref> products inhibited <coref ref="C35" type="IDENT" id="C37">IFN-MCP</coref> independently of virus infection.</sentence>
+<sentence id="S13"><coref ref="C36" type="IDENT" id="C38">E1A's</coref> inhibition of <coref ref="C37" type="IDENT" id="C39">IFN-MCP</coref> has the net effect of promoting the selective NK cell-mediated clearance of <coref ref="C14" type="IDENT" id="C40">Ad-</coref>infected or <coref ref="C40" type="IDENT" id="C41">Ad-</coref>transformed human cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

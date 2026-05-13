@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10438758">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10438758</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="gene" id="C2">The Legionella pneumophila rpoS gene</coref> is required for growth within Acanthamoeba castellanii.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To investigate regulatory networks in <coref id="C20">Legionella pneumophila</coref>, <coref ref="C2" min="gene" type="IDENT" id="C3">the gene encoding the homolog of the Escherichia coli stress and stationary-phase sigma factor RpoS</coref> was identified by complementation of an E. coli rpoS mutation.</sentence>
+<sentence id="S3"><coref min="frame" id="C4">An open reading frame</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> is approximately 60% identical to the E. coli rpoS gene was identified.</sentence>
+<sentence id="S4">Western blot analysis showed that the level of <coref min="rpos" id="C12">L. pneumophila RpoS</coref> increased in <coref min="phase" id="C10">stationary phase</coref>.</sentence>
+<sentence id="S5">An insertion mutation was constructed in <coref ref="C2" type="IDENT" id="C6">the rpoS gene</coref> on the chromosome of L. pneumophila, and the ability of <coref min="strain" id="C8">this mutant strain</coref> to survive various stress conditions was assayed and compared with results for <coref min="strain" id="C7">the wild-type strain</coref>.</sentence>
+<sentence id="S6"><coref ref="C7 C8" min="strains" type="WHOLE-PART" id="C9">Both the mutant and wild-type strains</coref> were more resistant to stress when in <coref ref="C10" min="phase" type="IDENT" id="C11">stationary phase</coref> than when in the logarithmic phase of growth.</sentence>
+<sentence id="S7">This finding indicates that <coref ref="C12" min="rpos" type="IDENT" id="C13">L. pneumophila RpoS</coref> is not required for a <coref ref="C11" type="IDENT" id="C14">stationary-phase-</coref>dependent resistance to stress.</sentence>
+<sentence id="S8">Although <coref ref="C8" min="strain" type="IDENT" id="C15">the mutant strain</coref> was able to kill HL-60- and THP-1-derived macrophages, <coref ref="C15" type="PRON" id="C16">it</coref> could not replicate within <coref min="host" id="C17">a protozoan host</coref>, <coref ref="C17" type="APPOS" id="C18">Acanthamoeba castellanii</coref>.</sentence>
+<sentence id="S9">These data suggest that <coref ref="C20" type="IDENT" id="C19">L. pneumophila</coref> possesses <coref min="resistance" id="C21">a growth phase-dependent resistance to stress</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> is independent of RpoS control and that <coref id="C25">RpoS</coref> likely regulates <coref id="C23">genes</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> enable <coref ref="C25" type="PRON" id="C26">it</coref> to survive in the environment within protozoa.</sentence>
+<sentence id="S10">Our data indicate that the role of <coref ref="C25" type="IDENT" id="C27">rpoS</coref> in <coref ref="C19" type="IDENT" id="C28">L. pneumophila</coref> is very different from what has previously been reported for E. coli rpoS.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

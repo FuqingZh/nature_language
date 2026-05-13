@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1987353">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1987353</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The <coref id="C1">NF kappa B</coref> independent cis-acting sequences in <coref id="C2">HIV-1 LTR</coref> responsive to T-cell activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The rate of transcription initiation directed by <coref ref="C2" type="OTHER" id="C3">the long terminal repeat (LTR) of HIV-1</coref> increases in response to <coref min="stimuli" id="C4">mitogenic stimuli of T cells</coref>.</sentence>
+<sentence id="S3">Here we show that the response of <coref ref="C3" type="IDENT" id="C5">the HIV-1 LTR</coref> may be governed by <coref min="sequences" id="C6">two independent sequences located 5' to the site of <coref min="sequences" id="C7">transcription initiation sequences</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> bind either <coref id="C9">NFAT-1</coref> or <coref ref="C1" type="IDENT" id="C10">NF kappa B</coref></coref>.</sentence>
+<sentence id="S4">The rate of LTR-directed gene expression increased in response to treatment with either a <coref id="C11">phorbol ester</coref> or tumor necrosis factor alpha if either the <coref ref="C9" type="IDENT" id="C12">NFAT-1</coref> or <coref ref="C10" type="IDENT" id="C13">NF kappa B</coref> binding sites were deleted, but failed to respond to <coref ref="C4" min="stimuli" type="OTHER" id="C14">these mitogenic stimuli</coref> if <coref ref="C6" min="sequences" type="IDENT" id="C15">both sequences</coref> were absent.</sentence>
+<sentence id="S5">The HIV-1 mutant virus containing both <coref ref="C13" type="IDENT" id="C16">NF kappa B</coref> and <coref min="deletion" id="C17">NFAT-1 deletion</coref> was able to replicate although at a much decreased growth rate, while <coref ref="C17" min="deletion" type="OTHER" id="C18">the deletion of <coref ref="C9" type="IDENT" id="C19">NFAT-1</coref></coref> alone increased the viral growth rate in Jurkat cells.</sentence>
+<sentence id="S6">Neither deletion of <coref ref="C16" type="IDENT" id="C20">NF kappa B</coref> nor <coref ref="C18" min="deletion" type="OTHER" id="C21">deletion of <coref ref="C9" type="IDENT" id="C22">NFAT-1</coref></coref> decreased activation of viral replication by <coref ref="C11" type="IDENT" id="C23">phorbol ester</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

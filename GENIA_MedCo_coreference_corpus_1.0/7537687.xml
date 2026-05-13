@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7537687">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7537687</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Growth regulation and cellular changes during differentiation of <coref id="C1">human prostatic cancer LNCaP cells</coref> as induced by T lymphocyte-conditioned medium.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="cells" type="IDENT" id="C2">Human prostatic epithelial cells from an androgen-dependent LNCaP cell line</coref> were examined in response to <coref id="C3">conditioned medium (CM) derived from phytohemagglutinin (PHA)-stimulated lymphocytes</coref>.</sentence>
+<sentence id="S3">Addition of <coref ref="C3" type="IDENT" id="C4">CM</coref> caused a greater than 70% reduction of <coref min="proliferation" id="C5">cell proliferation</coref> by cell counting and cell cycle.</sentence>
+<sentence id="S4"><coref ref="C2" min="cells" type="IDENT" id="C6">These cells</coref> showed G1 phase arrest and the clonogenicity was reduced.</sentence>
+<sentence id="S5">The growth-modulating effect was dose-dependent and not due to cell lysis or apoptosis.</sentence>
+<sentence id="S6"><coref min="binding" id="C7">The binding of androgen to androgen receptor on <coref ref="C6" type="IDENT" id="C8">these cells</coref></coref> showed approximately 50% reduction, underlining a proliferation reduction mechanism.</sentence>
+<sentence id="S7">The prostate-specific antigen (PSA) was downregulated to approximately 75% during <coref ref="C7" type="IDENT" id="C9">the process</coref>.</sentence>
+<sentence id="S8">Cell morphology showed dendritic processes extending from cytoplasm and other neuroendocrine cell characteristics.</sentence>
+<sentence id="S9">The expression of <coref id="C10">several cytoskeleton and intracellular proteins</coref> increased as determined by immunostaining on slides and by ELISA procedures.</sentence>
+<sentence id="S10"><coref ref="C10" type="PRON" id="C11">These</coref> included vimentin, correlating to cell shape changes, cytokeratins 8 and 18, associated with differentiated cell types of prostate epithelia, and neuron-specific enolase and serotonin, associated with neuroendocrine cells.</sentence>
+<sentence id="S11">From these cellular changes, we can infer that <coref ref="C5" min="growth" type="IDENT" id="C12">the cell growth</coref> was modulated along with induction of terminal differentiation.</sentence>
+<sentence id="S12">Activated T cells were demonstrated to be important in providing <coref id="C13">the modulating activity</coref>.</sentence>
+<sentence id="S13">This growth modulator was semipurified and had an estimated molecular weight 13,000 to 24,000 Da.</sentence>
+<sentence id="S14"><coref ref="C13" min="activity" type="IDENT" id="C14">The activity</coref> was determined to be distinct from TGF, TNF, and some commonly known lymphokines.</sentence>
+<sentence id="S15">The interaction between lymphoid and prostatic cells in growth and development is described.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

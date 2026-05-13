@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1796314">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1796314</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Regulatory effect of <coref id="C1">insulin</coref> on <coref id="C2">glucocorticoid receptor</coref> in <coref min="leukocytes" id="C3">human peripheral leukocytes</coref>]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The regulatory effect of <coref ref="C1" type="IDENT" id="C4">insulin</coref> on <coref min="binding power" id="C5">the specific binding power of <coref ref="C2" type="IDENT" id="C6">glucocorticoid receptor (GR)</coref></coref> of <coref ref="C3" min="leukocytes" type="IDENT" id="C7">human leukocytes</coref> was assessed by the unoccupied receptor sites capable of combining with [3H] labelled dexamethasone measured at 3 and 24 h after <coref id="C8">incubation</coref> with various concentrations of <coref ref="C4" type="IDENT" id="C9">insulin</coref> added to <coref id="C10">the medium</coref>.</sentence>
+<sentence id="S3">After 3 h <coref ref="C8" type="IDENT" id="C11">incubation</coref> the specific binding power with [3H] Dex was decreased by 23.3 +/- 10.0, 32.2 +/- 13.2 and 54.3 +/- 9.2% (P greater than 0.05, P greater than 0.05 and P less than 0.01 as compared with the control value of 100 in the absence of <coref ref="C9" type="IDENT" id="C12">insulin</coref>) respectively in the presence of 20 mU/L (physiological testing concentration), 200 mU/L (physiological upper limit) and 2,000 mU/L (pharmacological concentration) <coref ref="C12" type="IDENT" id="C13">insulin</coref> in <coref ref="C10" min="medium" type="IDENT" id="C14">the <coref ref="C11" type="IDENT" id="C15">incubation</coref> medium</coref>.</sentence>
+<sentence id="S4">After 24 h <coref ref="C15" type="IDENT" id="C16">incubation</coref> the decrease of these values increased respectively to 43.5 +/- 19.0, 56.1 +/- 20.7 and 80.2 +/- 15.5 (P less than 0.05, P less than 0.01 and P less than 0.01 compared with control).</sentence>
+<sentence id="S5">Thus the inhibitory effect of <coref ref="C13" type="IDENT" id="C17">insulin</coref> on <coref ref="C5" min="binding power" type="IDENT" id="C18">the <coref ref="C6" type="IDENT" id="C19">GR</coref> binding power</coref> is <coref id="C20">both dose- and time-dependent</coref>, <coref ref="C20" type="RELAT" id="C21">which</coref> strongly suggests that <coref ref="C19" type="IDENT" id="C22">GR</coref> is tonically controlled by insulin concentration change under physiological conditions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

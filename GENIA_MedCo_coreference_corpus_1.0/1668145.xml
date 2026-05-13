@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1668145">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1668145</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="enhancer" id="C1">Every enhancer</coref> works with <coref min="promoter" id="C2">every promoter</coref> for <coref min="combinations" id="C3">all the combinations tested</coref>: could new regulatory pathways evolve by <coref id="C4">enhancer shuffling</coref>?</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="OTHER" id="C5">The promoters</coref> and <coref ref="C1" type="OTHER" id="C6">enhancers of cell type-specific genes</coref> are often conserved in evolution, and hence one might expect that <coref ref="C6" min="enhancer" type="OTHER" id="C7">a given enhancer</coref> has evolved to work best with <coref ref="C5" min="promoter" type="OTHER" id="C8"><coref ref="C7" type="PRON" id="C9">its</coref> own promoter</coref>.</sentence>
+<sentence id="S3">While <coref min="expectation" id="C10">this expectation</coref> may be realized in some cases, we have not found evidence for <coref ref="C10" type="PRON" id="C11">it</coref>.</sentence>
+<sentence id="S4"><coref ref="C3" min="total" type="IDENT" id="C12">A total of 27 combinations of <coref ref="C5" min="promoters" type="OTHER" id="C13">different promoters</coref> and <coref ref="C6" type="OTHER" id="C14">enhancers</coref></coref> were tested by transfection into cultured cells.</sentence>
+<sentence id="S5">We found that the relative efficiency of <coref ref="C14" type="IDENT" id="C15">the enhancers</coref> is approximately the same, irrespective of the type of <coref ref="C13" type="OTHER" id="C16">promoter</coref> used, i.e., there was no strong preference for <coref ref="C12" min="combination" type="OTHER" id="C17">any given enhancer/promoter combination</coref>.</sentence>
+<sentence id="S6">Notably, we do not see particularly strong transcription when the immunoglobulin kappa enhancer (or the immunoglobulin heavy chain enhancer) is used to activate a kappa gene promoter.</sentence>
+<sentence id="S7">We propose that a generally permissive enhancer/promoter interaction is of evolutionary benefit for higher eukaryotes: by <coref ref="C4" type="IDENT" id="C18">enhancer shuffling</coref>, genes could be easily brought under a new type of inducibility/cell type specificity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

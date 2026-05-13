@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9733716">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9733716</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Phosphatidylinositides bind to <coref id="C1">plasma membrane CD14</coref> and can prevent monocyte activation by <coref id="C2">bacterial lipopolysaccharide</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although <coref ref="C2" type="IDENT" id="C3">bacterial lipopolysaccharides (LPS)</coref> and several other microbial agonists can bind to <coref ref="C1" type="IDENT" id="C4">mCD14 (membrane CD14)</coref>, <coref ref="C4" min="receptor" type="APPOS" id="C5">a cell-surface receptor found principally on <coref id="C6">monocytes</coref> and neutrophils</coref>, host-derived mCD14 ligands are poorly defined.</sentence>
+<sentence id="S3">We report here that <coref id="C7">phosphatidylinositol (PtdIns)</coref>, phosphatidylinositol-4-phosphate, and other phosphatidylinositides can bind to <coref ref="C4" type="IDENT" id="C8">mCD14</coref>.</sentence>
+<sentence id="S4"><coref id="C9">Phosphatidylserine (PS)</coref>, <coref ref="C9" min="glycerophospholipid" type="APPOS" id="C10">another anionic glycerophospholipid</coref>, binds to <coref ref="C8" type="IDENT" id="C11">mCD14</coref> with lower apparent affinity than does <coref ref="C7" type="IDENT" id="C12">PtdIns</coref>.</sentence>
+<sentence id="S5"><coref min="protein" id="C13">LPS-binding protein</coref>, <coref ref="C13" min="protein" type="APPOS" id="C14">a lipid transfer protein found in serum</coref>, facilitates both PS- and PtdIns-mCD14 binding.</sentence>
+<sentence id="S6">PtdIns binding to <coref ref="C11" type="IDENT" id="C15">mCD14</coref> can be blocked by <coref min="antibodies" id="C16">anti-CD14 monoclonal antibodies</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> inhibit LPS-mCD14 binding, and <coref ref="C12" type="IDENT" id="C18">PtdIns</coref> can inhibit both LPS-mCD14 binding and LPS-induced responses in <coref ref="C6" type="IDENT" id="C19">monocytes</coref>.</sentence>
+<sentence id="S7">Serum-equilibrated PtdIns also binds to mCD14-expressing cells, raising <coref id="C20">the possibility</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> endogenous PtdIns may modulate cellular responses to <coref ref="C3" type="IDENT" id="C22">LPS</coref> and other mCD14 ligands in vivo.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

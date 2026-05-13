@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10072068">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10072068</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">RFX-B</coref> is the gene responsible for the most common cause of <coref min="syndrome" id="C2">the bare lymphocyte syndrome</coref>, <coref ref="C2" min="immunodeficiency" type="APPOS" id="C3">an MHC class II immunodeficiency</coref> [published erratum appears in Immunity 1999 Mar;10(3):399]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="syndrome" type="IDENT" id="C4">The bare lymphocyte syndrome (BLS)</coref> is characterized by the absence of MHC class II transcription and humoral- and cellular-mediated immune responses to foreign antigens.</sentence>
+<sentence id="S3">Three of the four BLS genetic complementation groups have defects in the activity of the MHC class II transcription factor RFX.</sentence>
+<sentence id="S4">We have purified <coref min="complex" id="C5">the RFX complex</coref> and sequenced <coref ref="C5" type="PRON" id="C6">its</coref> three subunits.</sentence>
+<sentence id="S5">The sequence of the smallest subunit describes <coref ref="C1" min="gene" type="IDENT" id="C7">a novel gene</coref>, termed <coref ref="C7" type="IDENT" id="C8">RFX-B</coref>.</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C9">RFX-B</coref> complements <coref id="C10">the predominant BLS complementation group (group B)</coref> and was found to be mutant in cell lines from <coref ref="C10" min="group" type="IDENT" id="C11">this BLS group</coref>.</sentence>
+<sentence id="S7">The protein has no known DNA-binding domain but does contain <coref min="repeats" id="C12">three ankyrin repeats</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> are likely to be important in protein-protein interactions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

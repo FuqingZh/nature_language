@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8839844">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8839844</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">E3</coref>, <coref ref="C1" type="APPOS" id="C2">a hematopoietic-specific transcript directly regulated by <coref id="C3">the <coref id="C4">retinoic acid</coref> receptor alpha</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" type="IDENT" id="C5">Retinoic acid (RA)</coref>-induced maturation mediated by <coref ref="C3" type="IDENT" id="C6">the <coref ref="C5" type="IDENT" id="C7">retinoic acid</coref> receptor alpha (RAR alpha)</coref> has been implicated in myeloid development.</sentence>
+<sentence id="S3">We have used differential hybridization analysis of a cDNA library constructed from the murine RA-inducible MPRO promyelocyte cell line to identify immediate-early genes induced by <coref ref="C5" type="IDENT" id="C8">RA</coref> during granulocytic differentiation.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C9">E3</coref>, <coref ref="C9" type="APPOS" id="C10">one of nine sequences identified</coref>, was upregulated in an immediate-early manner, with transcript levels peaking after 60 minutes exposure to <coref ref="C8" type="IDENT" id="C11">RA</coref>.</sentence>
+<sentence id="S5"><coref min="transcripts" id="C12"><coref ref="C9" type="IDENT" id="C13">E3</coref> transcripts</coref> were RA-inducible in HL60 cells, but not in <coref min="subclone" id="C14">an RA-resistant subclone</coref>, <coref ref="C14" type="APPOS" id="C15">HL60R</coref>, <coref ref="C14" type="RELAT" id="C16">that</coref> harbors <coref min="gene" id="C17">a mutated <coref ref="C6" type="IDENT" id="C18">RAR alpha</coref> gene</coref>.</sentence>
+<sentence id="S6">However, when <coref ref="C15" type="IDENT" id="C19">HL60R cells</coref> were transduced with a functional copy of <coref ref="C17" min="gene" type="IDENT" id="C20">the <coref ref="C18" type="IDENT" id="C21">RAR alpha</coref> gene</coref>, <coref ref="C11" type="IDENT" id="C22">RA</coref> induced a 10-fold increase in <coref ref="C13" type="IDENT" id="C23">E3</coref> mRNA levels.</sentence>
+<sentence id="S7"><coref ref="C12" min="transcripts" type="IDENT" id="C24"><coref ref="C23" type="IDENT" id="C25">E3</coref> transcripts</coref> are present in the myeloid, B-lymphoid, and erythroid lineages, absent in nonhematopoietic cells, and encode a highly hydrophobic, potentially phosphorylated polypeptide of unknown function with significant homology to a putative protein expressed in myeloid cells.</sentence>
+<sentence id="S8">The murine <coref ref="C25" type="IDENT" id="C26">E3</coref> promoter harbors <coref min="element" id="C27">a single bipartite retinoic acid response element</coref> <coref ref="C27" type="RELAT" id="C28">which</coref> in transient transfection assays conferred <coref ref="C22" type="IDENT" id="C29">RA</coref> sensitivity.</sentence>
+<sentence id="S9">These results indicate that <coref ref="C26" type="IDENT" id="C30">E3</coref> is <coref min="gene" id="C31">a hematopoietic-specific gene</coref> <coref ref="C31" type="RELAT" id="C32">that</coref> is an immediate target for <coref ref="C21" min="RAR alpha" type="OTHER" id="C33">the activated RAR alpha</coref> during myelopoiesis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

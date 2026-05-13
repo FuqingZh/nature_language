@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8158122">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8158122</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Activation of <coref id="C2">nuclear factor kappa B</coref></coref> in <coref id="C3">human neuroblastoma cell lines</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">The nuclear factor kappa B (NF-kappa B)</coref> is a eukaryotic transcription factor.</sentence>
+<sentence id="S3">In B cells and macrophages <coref ref="C4" type="PRON" id="C5">it</coref> is constitutively present in cell nuclei, whereas in many other cell types, <coref ref="C4" type="IDENT" id="C6">NF-kappa B</coref> translocates from <coref id="C7">cytosol</coref> to <coref id="C8">nucleus</coref> as a result of transduction by <coref id="C9">tumor necrosis factor alpha (TNF alpha)</coref>, phorbol ester, and other polyclonal signals.</sentence>
+<sentence id="S4">Using <coref ref="C3" type="IDENT" id="C10">neuroblastoma cell lines</coref> as models, we have shown that in neural cells <coref ref="C6" type="IDENT" id="C11">NF-kappa B</coref> was present in <coref ref="C7" type="IDENT" id="C12">the cytosol</coref> and translocated into <coref ref="C8" type="IDENT" id="C13">nuclei</coref> as a result of TNF alpha treatment.</sentence>
+<sentence id="S5">The TNF alpha-activated NF-kappa B was transcriptionally functional.</sentence>
+<sentence id="S6"><coref ref="C1" min="activation" type="IDENT" id="C14">NF-kappa B activation</coref> by <coref ref="C9" type="IDENT" id="C15">TNF alpha</coref> was not correlated with cell differentiation or proliferation.</sentence>
+<sentence id="S7">However, <coref id="C16">reagents</coref> such as nerve growth factor (NGF) and the phorbol ester phorbol 12-myristate 13-acetate (PMA), <coref ref="C16" type="RELAT" id="C17">which</coref> induce phenotypical differentiation of <coref id="C18">the SH-SY5Y neuroblastoma cell line</coref>, activated <coref ref="C11" type="IDENT" id="C19">NF-kappa B</coref>, but only in <coref ref="C18" min="cell line" type="IDENT" id="C20">that particular cell line</coref>.</sentence>
+<sentence id="S8">In <coref id="C21">a NGF-responsive rat pheochromocytoma cell line</coref>, <coref ref="C21" type="APPOS" id="C22">PC12</coref>, PMA activated <coref ref="C19" type="IDENT" id="C23">NF-kappa B</coref>, whereas NGF did not.</sentence>
+<sentence id="S9">In other neuroblastoma cell lines, such as <coref id="C24">SK-N-Be(2)</coref>, the lack of PMA induction of differentiation was correlated with the lack of <coref ref="C14" min="activation" type="IDENT" id="C25">NF-kappa B activation</coref>.</sentence>
+<sentence id="S10">We found, moreover, that in <coref ref="C24" type="IDENT" id="C26">SK-N-Be(2) cells</coref> <coref id="C27">protein kinase C (PKC) enzymatic activity</coref> was much lower compared with <coref ref="C27" type="PRON" id="C28">that</coref> in a control cell line and that the low PKC enzymatic activity was due to low PKC protein expression.</sentence>
+<sentence id="S11"><coref ref="C23" type="IDENT" id="C29">NF-kappa B</coref> was not activated by <coref id="C30">retinoic acid</coref>, <coref ref="C30" type="RELAT" id="C31">which</coref> induced morphological differentiation of all the neuroblastoma cell lines used in the present study.</sentence>
+<sentence id="S12">Thus, <coref ref="C25" min="activation" type="IDENT" id="C32">NF-kappa B activation</coref> was not required for neuroblastoma cell differentiation.</sentence>
+<sentence id="S13">Furthermore, the results obtained with <coref ref="C15" type="IDENT" id="C33">TNF alpha</coref> proved that <coref ref="C32" min="activation" type="IDENT" id="C34">NF-kappa B activation</coref> was not sufficient for induction of neuroblastoma differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

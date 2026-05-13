@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9751748">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9751748</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">BCL-6 mutations in normal germinal center B cells: evidence of somatic hypermutation acting outside <coref min="loci" id="C1">Ig loci</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="mechanism" id="C2">The molecular mechanism involved in the process of antigen-driven somatic hypermutation of Ig genes</coref> is unknown, but it is commonly believed that <coref ref="C2" min="mechanism" type="IDENT" id="C3">this mechanism</coref> is restricted to <coref ref="C1" min="loci" type="IDENT" id="C4">the Ig loci</coref>.</sentence>
+<sentence id="S3">B cell lymphomas commonly display multiple somatic mutations clustering in the 5'-regulatory region of <coref id="C5">BCL-6</coref>, <coref ref="C5" min="proto-oncogene" type="APPOS" id="C6">a proto-oncogene encoding for a POZ/Zinc finger transcriptional repressor expressed in <coref min="cells" id="C7">germinal center (GC) B cells</coref> and required for GC formation</coref>.</sentence>
+<sentence id="S4">To determine whether <coref min="mutations" id="C8">BCL-6 mutations</coref> represent a tumor-associated phenomenon or reflect a physiologic mechanism, we screened single human tonsillar GC B cells for mutations occurring in the BCL-6 5'-noncoding region and in the Ig variable heavy chain sequences.</sentence>
+<sentence id="S5">Thirty percent of <coref ref="C7" min="cells" type="IDENT" id="C9">GC B cells</coref>, but not naive B cells, displayed mutations in the 742 bp region analyzed within the first intron of <coref ref="C5" type="IDENT" id="C10">BCL-6</coref> (overall frequency: 5 x 10(-4)/bp).</sentence>
+<sentence id="S6">Accordingly, an expanded survey in lymphoid malignancies showed that <coref ref="C8" min="mutations" type="IDENT" id="C11">BCL-6 mutations</coref> are restricted to B cell tumors displaying GC or post-GC phenotype and carrying mutated Ig variable heavy chain sequences.</sentence>
+<sentence id="S7">These results indicate that the somatic hypermutation mechanism active in <coref ref="C9" min="cells" type="IDENT" id="C12">GC B cells</coref> physiologically targets non-Ig sequences.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9794389">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9794389</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">IL-7</coref> reconstitutes multiple aspects of v-Abl-mediated signaling.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">The mechanism</coref> by <coref ref="C2" type="RELAT" id="C3">which</coref> early lymphoid cells are selectively transformed by <coref id="C4">v-Abl</coref> is currently unknown.</sentence>
+<sentence id="S3">Previous studies have shown constitutive activation of <coref min="pathways" id="C5">IL-4 and IL-7 signaling pathways</coref>, as measured by activation of Janus protein kinase (JAK)1, JAK3, STAT5, and STAT6, in pre-B cells transformed by <coref ref="C4" type="IDENT" id="C6">v-Abl</coref>.</sentence>
+<sentence id="S4">To determine whether activation of <coref ref="C5" min="pathways" type="IDENT" id="C7">these cytokine signaling pathways</coref> by <coref ref="C6" type="IDENT" id="C8">v-Abl</coref> is important in the cellular events induced by the Abelson murine leukemia virus, the effects of <coref id="C9">IL-4</coref> and <coref ref="C1" type="IDENT" id="C10">IL-7</coref> on <coref min="cells" id="C11">pre-B cells transformed with a temperature-sensitive v-Abl mutant</coref> were examined.</sentence>
+<sentence id="S5">Whereas <coref ref="C9" type="IDENT" id="C12">IL-4</coref> had little or no effect, <coref ref="C10" type="IDENT" id="C13">IL-7</coref> delayed <coref id="C14">both the apoptosis and cell cycle arrest</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> occur upon v-Abl kinase inactivation.</sentence>
+<sentence id="S6"><coref ref="C13" type="IDENT" id="C16">IL-7</coref> also delayed the decreases in <coref min="levels" id="C17">the levels of c-Myc, Bcl-2, and Bcl-xL</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> occur upon loss of v-Abl kinase activity.</sentence>
+<sentence id="S7"><coref ref="C16" type="IDENT" id="C19">IL-7</coref> did not maintain v-Abl-mediated differentiation arrest of the pre-B cells, as activation of NF-kappaB and RAG gene transcription was unaffected by <coref ref="C19" type="IDENT" id="C20">IL-7</coref>.</sentence>
+<sentence id="S8">These results identify a potential role for IL-7 signaling pathways in transformation by <coref ref="C8" type="IDENT" id="C21">v-Abl</coref> while demonstrating that a combination of IL-4 and IL-7 signaling cannot substitute for an active v-Abl kinase in <coref ref="C11" min="cells" type="IDENT" id="C22">transformed pre-B cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

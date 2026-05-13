@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10022882">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10022882</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Reactive oxygen intermediate-dependent NF-kappaB activation by <coref id="C1">interleukin-1beta</coref> requires <coref id="C2">5-lipoxygenase</coref> or <coref min="activity" id="C3">NADPH oxidase activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We previously reported that the role of <coref id="C4">reactive oxygen intermediates (ROIs)</coref> in NF-kappaB activation by proinflammatory cytokines was cell specific.</sentence>
+<sentence id="S3">However, the sources for <coref ref="C4" type="IDENT" id="C5">ROIs</coref> in various cell types are yet to be determined and might include <coref ref="C2" type="IDENT" id="C6">5-lipoxygenase (5-LOX)</coref> and <coref min="oxidase" id="C7">NADPH oxidase</coref>.</sentence>
+<sentence id="S4"><coref ref="C6" type="IDENT" id="C8">5-LOX</coref> and 5-LOX activating protein (FLAP) are coexpressed in <coref min="cells" id="C9">lymphoid cells</coref> but not in monocytic or epithelial cells.</sentence>
+<sentence id="S5">Stimulation of <coref ref="C9" min="cells" type="IDENT" id="C10">lymphoid cells</coref> with <coref ref="C1" type="IDENT" id="C11">interleukin-1beta (IL-1beta)</coref> led to <coref id="C12"><coref min="production" id="C13">ROI production</coref> and NF-kappaB activation</coref>, <coref ref="C12" type="RELAT" id="C14">which</coref> could <coref ref="C12" type="PRON" id="C15">both</coref> be blocked by antioxidants or FLAP inhibitors, confirming that <coref ref="C8" type="IDENT" id="C16">5-LOX</coref> was the source of <coref ref="C5" type="IDENT" id="C17">ROIs</coref> and was required for NF-kappaB activation in <coref ref="C10" min="cells" type="IDENT" id="C18">these cells</coref>.</sentence>
+<sentence id="S6">IL-1beta stimulation of <coref min="cells" id="C19">epithelial cells</coref> did not generate any ROIs and NF-kappaB induction was not influenced by 5-LOX inhibitors.</sentence>
+<sentence id="S7">However, reintroduction of a functional 5-LOX system in <coref ref="C19" min="cells" type="IDENT" id="C20">these cells</coref> allowed <coref ref="C13" min="production" type="IDENT" id="C21">ROI production</coref> and 5-LOX-dependent NF-kappaB activation.</sentence>
+<sentence id="S8">In <coref min="cells" id="C22">monocytic cells</coref>, IL-1beta treatment led to <coref min="production" id="C23">a production of <coref ref="C17" type="IDENT" id="C24">ROIs</coref></coref> <coref ref="C23" type="RELAT" id="C25">which</coref> is independent of the 5-LOX enzyme but requires <coref ref="C3" min="activity" type="IDENT" id="C26">the NADPH oxidase activity</coref>.</sentence>
+<sentence id="S9">This pathway involves <coref id="C27">the Rac1 and Cdc42 GTPases</coref>, <coref ref="C27" type="APPOS" id="C28"><coref min="enzymes" id="C29">two enzymes</coref> <coref ref="C29" type="RELAT" id="C30">which</coref> are not required for NF-kappaB activation by <coref ref="C11" type="IDENT" id="C31">IL-1beta</coref> in <coref ref="C19" min="cells" type="IDENT" id="C32">epithelial cells</coref></coref>.</sentence>
+<sentence id="S10">In conclusion, three different cell-specific pathways lead to NF-kappaB activation by <coref ref="C31" type="IDENT" id="C33">IL-1beta</coref>: a pathway dependent on ROI production by <coref ref="C16" type="IDENT" id="C34">5-LOX</coref> in <coref ref="C18" min="cells" type="IDENT" id="C35">lymphoid cells</coref>, an ROI- and 5-LOX-independent pathway in <coref ref="C32" min="cells" type="IDENT" id="C36">epithelial cells</coref>, and a pathway requiring ROI production by <coref ref="C7" min="oxidase" type="IDENT" id="C37">NADPH oxidase</coref> in <coref ref="C22" min="cells" type="IDENT" id="C38">monocytic cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

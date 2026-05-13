@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7935451">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7935451</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Human T-cell leukemia virus type I Tax activation of NF-kappa B/Rel involves <coref id="C1">phosphorylation and degradation of I kappa B alpha</coref> and RelA (p65)-mediated induction of <coref id="C2">the c-rel gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The tax gene product of human T-cell leukemia virus type I (HTLV-I)</coref> is <coref id="C4">a potent transcriptional activator</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> both stimulates viral gene expression and activates an array of cellular genes involved in T-cell growth.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C6">Tax</coref> acts indirectly by inducing or modifying the action of various host transcription factors, including members of the NF-kappa B/Rel family of enhancer-binding proteins.</sentence>
+<sentence id="S4">In resting T cells, many of these NF-kappa B/Rel factors are sequestered in the cytoplasm by various ankyrin-rich inhibitory proteins, including <coref id="C7">I kappa B alpha</coref>.</sentence>
+<sentence id="S5"><coref id="C8">HTLV-I Tax expression</coref> leads to the constitutive nuclear expression of biologically active NF-kappa B and c-Rel complexes; however, the biochemical mechanism(s) underlying this response remains poorly understood.</sentence>
+<sentence id="S6">In this study, we demonstrate that <coref ref="C8" min="expression" type="IDENT" id="C9">Tax-stimulated nuclear expression of NF-kappa B</coref> in both HTLV-I-infected and Tax-transfected human T cells is associated with <coref ref="C1" type="IDENT" id="C10">the phosphorylation and rapid proteolytic degradation of <coref ref="C7" type="IDENT" id="C11">I kappa B alpha</coref></coref>.</sentence>
+<sentence id="S7">In contrast to prior in vitro studies, at least a fraction of the phosphorylated form of <coref ref="C11" type="IDENT" id="C12">I kappa B alpha</coref> remains physically associated with the NF-kappa B complex in vivo but is subject to rapid degradation, thereby promoting the nuclear translocation of the active NF-kappa B complex.</sentence>
+<sentence id="S8">We further demonstrate that Tax induction of nuclear c-Rel expression is activated by <coref id="C13">the RelA (p65) subunit of NF-kappa B</coref>, <coref ref="C13" type="RELAT" id="C14">which</coref> activates transcription of <coref ref="C2" min="gene" type="IDENT" id="C15">the c-rel gene</coref> through an intrinsic kappa B enhancer element.</sentence>
+<sentence id="S9">In normal cells, the subsequent accumulation of <coref ref="C15" type="IDENT" id="C16">nuclear c-Rel</coref> acts to inhibit <coref ref="C16" type="PRON" id="C17">its</coref> own continued production, indicating the presence of an autoregulatory loop.</sentence>
+<sentence id="S10">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8675228">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8675228</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1"><coref min="expression" id="C25">Interleukin 10</coref> induced <coref min="expression" id="C7">c-fos expression</coref> in <coref id="C4">human B cells</coref></coref> by activation of divergent protein kinases.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">IL-10</coref> is a potent mediator of human B cell growth and plasma cell formation.</sentence>
+<sentence id="S3">However, signal transduction of <coref ref="C2" type="IDENT" id="C3">IL-10</coref> in <coref ref="C4" type="IDENT" id="C5">B cells</coref> is poorly understood.</sentence>
+<sentence id="S4">In this study <coref min="effect" id="C17">the effect of <coref ref="C3" type="IDENT" id="C6">IL-10</coref> on <coref ref="C7" min="expression" type="IDENT" id="C8">the expression of the protooncogene c-fos</coref></coref> was investigated, because Fos plays a potential role in the regulation of B cell proliferation and differentiation.</sentence>
+<sentence id="S5"><coref ref="C5" type="IDENT" id="C9">B cells</coref> were purified from buffy coat preparations of healthy blood donors by positive selection using an anti CD20 monoclonal antibody and a MiniMACS separation unit.</sentence>
+<sentence id="S6"><coref ref="C9" type="IDENT" id="C10">B cells</coref> were prestimulated with SAC for 48 hrs.</sentence>
+<sentence id="S7">Then, cells were incubated with medium or <coref ref="C6" type="IDENT" id="C11">IL-10</coref> (100 ng/ml) for 10 to 120 min.</sentence>
+<sentence id="S8">RNA was extracted by phenol/chloroform and <coref ref="C7" min="expression" type="IDENT" id="C12">c-fos expression</coref> was analyzed by PCR assisted mRNA assay.</sentence>
+<sentence id="S9">A significant 2-4 fold increase of <coref ref="C12" min="expression" type="IDENT" id="C13">c-fos expression</coref> was observed within 30 min of stimulation with <coref ref="C11" type="IDENT" id="C14">IL-10</coref> (p &lt; 0.01).</sentence>
+<sentence id="S10">After 2 hrs <coref ref="C13" type="IDENT" id="C15">c-fos expression</coref> declined to basal levels.</sentence>
+<sentence id="S11"><coref ref="C17" min="effect" type="IDENT" id="C18">The effect of <coref ref="C14" type="IDENT" id="C16">IL-10</coref></coref> was dose-dependent with a maximum stimulation using 100 ng/ml of <coref ref="C16" type="IDENT" id="C19">IL-10</coref>.</sentence>
+<sentence id="S12"><coref ref="C18" min="effect" type="IDENT" id="C21">The IL-10 effect on <coref ref="C15" type="IDENT" id="C20">c-fos expression</coref></coref> was not blocked by polymyxin B.</sentence>
+<sentence id="S13">Using the tyrosine kinase inhibitor genistein (10 microM) a complete inhibition of <coref ref="C25" min="expression" type="IDENT" id="C24">IL-10 induced c-fos expression</coref> was observed.</sentence>
+<sentence id="S14">In addition, <coref id="C26">H-7 (10 microM)</coref>, <coref ref="C26" min="inhibitor" type="APPOS" id="C27">a specific inhibitor of serine/threonine kinases</coref>, significantly blocked <coref ref="C24" min="expression" type="IDENT" id="C28">IL-10 mediated c-fos expression</coref> (p &lt; 0.05).</sentence>
+<sentence id="S15">In conclusion, these data show that <coref ref="C19" type="IDENT" id="C29">IL-10</coref> induces <coref ref="C20" min="expression" type="IDENT" id="C31">c-fos expression in <coref ref="C10" type="IDENT" id="C30">human B-cells</coref></coref> by activation of tyrosine and serine/threonine kinases.</sentence>
+<sentence id="S16">Since this is the first report on IL-10 induced signal transduction, these data may help to identify <coref min="mechanisms" id="C32">the intracellular mechanisms</coref> by <coref ref="C32" type="RELAT" id="C33">which</coref> <coref ref="C29" type="IDENT" id="C34">IL-10</coref> stimulates <coref ref="C30" type="IDENT" id="C35">human B-cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8691123">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8691123</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation protein 1-dependent transcriptional activation of interleukin 2 gene by <coref id="C1">Ca2+/calmodulin kinase type IV/Gr</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">The Ca2+/calmodulin-dependent protein kinase (CaMK) type IV/Gr</coref> is selectively expressed in <coref min="lymphocytes" id="C3">T lymphocytes</coref> and is activated after signaling via the T cell antigen receptor (TCR), indicating that <coref ref="C2" type="PRON" id="C4">it</coref> mediates some of <coref min="events" id="C5">the Ca(2+)-dependent transcriptional events</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> follow TCR engagement.</sentence>
+<sentence id="S3">Here we show that <coref ref="C2" type="IDENT" id="C7">CaMKIV/Gr</coref> induces <coref id="C8">the transcription factor activation protein 1 (AP-1)</coref> alone or in synergy with T cell mitogens and with <coref min="oncoprotein" id="C9">the p21ras oncoprotein</coref>.</sentence>
+<sentence id="S4">CaMKIV/ Gr signaling is associated with transcriptional activation of c-fos but is independent of <coref ref="C9" type="IDENT" id="C10">p21ras</coref> or calcineurin.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C11">AP-1</coref> is an integral component of <coref min="complex" id="C12">the nuclear factor of activated T cells (NFAT) transcriptional complex</coref>, <coref ref="C12" type="RELAT" id="C13">which</coref> is required for interleukin 2 gene expression in T cells.</sentence>
+<sentence id="S6">We demonstrate that <coref ref="C7" type="IDENT" id="C14">CaMKIV/Gr</coref> reconstitutes the capacity of the cytosolic component of NFAT to direct transcription from NFAT sites in non-T cells.</sentence>
+<sentence id="S7">These results reveal a central role for <coref ref="C14" type="IDENT" id="C15">CaMKIV/Gr</coref> as a Ca(2+)-regulated activator of gene transcription in <coref ref="C3" min="lymphocytes" type="IDENT" id="C16">T lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

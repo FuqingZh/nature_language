@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10479651">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10479651</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C42">9-cis retinoic acid</coref> induces <coref min="secretion" id="C49">monocyte chemoattractant protein-1 secretion</coref> in <coref min="cells" id="C6">human monocytic THP-1 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Monocyte migration and activation are regulated by <coref id="C1">monocyte chemoattractant protein-1 (MCP-1)</coref>.</sentence>
+<sentence id="S3">Prior studies have shown <coref min="expression" id="C44">MCP-1 expression</coref> is modulated by <coref min="ligands" id="C40">a variety of ligands</coref> <coref ref="C40" type="RELAT" id="C41">that</coref> act through extracellular receptors.</sentence>
+<sentence id="S4">In the current study, we show <coref ref="C42" id="C8">9-cis retinoic acid (RA)</coref>, <coref ref="C8" min="ligand" type="APPOS" id="C43">a ligand for <coref min="rxr" id="C12">the nuclear hormone receptor retinoid X receptor (RXR)</coref> and retinoic acid receptor (RAR)</coref>, markedly induces <coref ref="C44" min="expression" type="IDENT" id="C45">the expression of <coref ref="C1" type="IDENT" id="C4">MCP-1</coref></coref>.</sentence>
+<sentence id="S5">In <coref ref="C6" min="cells" type="IDENT" id="C46">human THP-1 monocytic leukemia cells cultured with <coref ref="C8" min="ra" type="IDENT" id="C9">RA</coref> (0.05 to 500 nmol/L)</coref>, <coref ref="C45" min="expression" type="IDENT" id="C5">MCP-1 expression</coref> was induced rapidly, significantly, and dose-dependently by as much as 165-fold.</sentence>
+<sentence id="S6">MCP-1 RNA level was also increased in <coref ref="C9" type="OTHER" id="C11">RA-</coref>treated cells.</sentence>
+<sentence id="S7">Expression of <coref id="C16">PPARgamma</coref>, <coref ref="C16" min="heterodimer" type="APPOS" id="C47">a heterodimer partner of <coref ref="C12" min="rxr" type="IDENT" id="C13">RXR</coref></coref>, is also markedly induced by <coref ref="C11" type="IDENT" id="C14">RA</coref> in <coref ref="C6" type="IDENT" id="C15">THP-1 cells</coref>.</sentence>
+<sentence id="S8">However, <coref id="C22">BRL49653</coref>, <coref ref="C22" min="ligand" type="APPOS" id="C48">a PPARgamma ligand</coref>, failed to induce <coref ref="C49" min="secretion" type="IDENT" id="C18">MCP-1 secretion</coref> either alone or to modify the expression level induced by <coref ref="C14" type="IDENT" id="C21">RA</coref>.</sentence>
+<sentence id="S9">In contrast, <coref ref="C22" type="IDENT" id="C23">BRL49653</coref> significantly increased MCP-1 (biotinylated MCP-1) binding to <coref ref="C15" min="cells" type="IDENT" id="C25">THP-1 cells</coref>, whereas <coref ref="C14" type="IDENT" id="C26">RA</coref> had no effect.</sentence>
+<sentence id="S10">Other peroxisome proliferator activated receptor (PPAR) ligands, 15d-PGJ(2) and troglitazone (PPARgamma) , Wy14,643 (PPARalpha), and PD195599 (PPARbeta) inhibited the induction of <coref ref="C1" type="IDENT" id="C28">MCP-1</coref> by <coref ref="C26" type="IDENT" id="C29">RA</coref>.</sentence>
+<sentence id="S11"><coref ref="C29" type="IDENT" id="C30"><coref min="effect" id="C51">RA's</coref> effect on <coref ref="C5" min="expression" type="IDENT" id="C31">MCP-1 expression</coref></coref> in human elutriated monocytes were similar to <coref ref="C51" type="PRON" id="C50">that</coref> observed in <coref ref="C25" min="cells" type="IDENT" id="C35">the THP-1 cells</coref>.</sentence>
+<sentence id="S12">These studies identify <coref ref="C30" type="IDENT" id="C36">RA</coref> as a nuclear signal for MCP-1 induction in undifferentiated human monocytic cells.</sentence>
+<sentence id="S13">These studies also suggest <coref ref="C31" min="expression" type="OTHER" id="C38">monocyte MCP-1 expression induced through <coref ref="C36" type="IDENT" id="C39">RA</coref></coref> may modulate cell migration.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

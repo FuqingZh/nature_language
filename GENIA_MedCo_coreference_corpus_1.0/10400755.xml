@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10400755">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10400755</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Escape of <coref id="C1">human cytomegalovirus</coref> from HLA-DR-restricted CD4(+) T-cell response is mediated by repression of gamma interferon-induced class II transactivator expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Human cytomegalovirus (HCMV)</coref>, <coref ref="C2" type="APPOS" id="C3">a betaherpesvirus</coref>, is <coref id="C4">a pathogen</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> escapes immune recognition through various mechanisms.</sentence>
+<sentence id="S3">In this paper, we show that <coref ref="C2" type="IDENT" id="C6">HCMV</coref> down regulates gamma interferon (IFN-gamma)-induced HLA-DR expression in <coref min="cells" id="C7">U373 MG astrocytoma cells</coref> due to a defect downstream of STAT1 phosphorylation and nuclear translocation.</sentence>
+<sentence id="S4">Repression of class II transactivator (CIITA) mRNA expression is detected within the first hours of IFN-gamma-HCMV coincubation and results in the absence of HLA-DR synthesis.</sentence>
+<sentence id="S5">This defect leads to the absence of presentation of the major immediate-early protein IE1 to specific CD4(+) T-cell clones when <coref ref="C7" min="cells" type="IDENT" id="C8">U373 MG cells</coref>, used as antigen-presenting cells, are treated with IFN-gamma plus <coref ref="C6" type="IDENT" id="C9">HCMV</coref>.</sentence>
+<sentence id="S6">However, presentation of endogenously synthesized IE1 can be restored when <coref ref="C8" min="cells" type="IDENT" id="C10">U373 MG cells</coref> are transfected with <coref id="C11">CIITA</coref> prior to infection with <coref ref="C9" type="IDENT" id="C12">HCMV</coref>.</sentence>
+<sentence id="S7">Altogether, the data indicate that the defect induced by <coref ref="C12" type="IDENT" id="C13">HCMV</coref> resides in the activation of the IFN-gamma-responsive promoter of <coref ref="C11" type="IDENT" id="C14">CIITA</coref>.</sentence>
+<sentence id="S8">This is the first demonstration of a viral inhibition of CIITA expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

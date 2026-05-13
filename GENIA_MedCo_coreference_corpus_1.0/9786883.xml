@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9786883">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9786883</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Downstream activation of a TATA-less promoter by <coref id="C1">Oct-2</coref>, <coref id="C2">Bob1</coref>, and NF-kappaB directs <coref min="expression" id="C3">expression of <coref id="C4">the homing receptor BLR1</coref></coref> to mature B cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" min="receptor" type="IDENT" id="C5">The chemokine receptor</coref>, <coref ref="C5" type="APPOS" id="C6">BLR1</coref>, is a major regulator of the microenvironmental homing of B cells in lymphoid organs.</sentence>
+<sentence id="S3">In vitro studies identify <coref min="elements" id="C7"><coref min="elements" id="C8">three essential elements of the TATA-less blr1 core promoter</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> confer cell type- and differentiation-specific expression in the B cells of both humans and mice</coref>, <coref ref="C7" type="APPOS" id="C10">a functional promoter region (-36 with respect to the transcription start site), a NF-kappaB motif (+44), and a noncanonical octamer motif (+157)</coref>.</sentence>
+<sentence id="S4">The importance of <coref ref="C10" min="sites" type="IDENT" id="C11">these sites</coref> was confirmed by in vivo studies in <coref min="mice" id="C12">gene-targeted mice deficient of either <coref ref="C1" type="IDENT" id="C13">Oct-2</coref>, <coref ref="C2" type="IDENT" id="C14">Bob1</coref>, or both NF-kappaB subunits p50 and p52</coref>.</sentence>
+<sentence id="S5">In all of <coref ref="C12" min="animals" type="IDENT" id="C15">these animals</coref>, <coref ref="C3" min="expression" type="IDENT" id="C16">the expression of <coref ref="C5" type="IDENT" id="C17">BLR1</coref></coref> was reduced or absent.</sentence>
+<sentence id="S6">In mice deficient only of p52/NF-kappaB, <coref ref="C16" min="expression" type="IDENT" id="C18">BLR1 expression</coref> was unaffected.</sentence>
+<sentence id="S7">Thus our data demonstrate that <coref ref="C17" type="IDENT" id="C19">BLR1</coref> is a target gene for <coref id="C20"><coref ref="C13" type="IDENT" id="C21">Oct-2</coref>, <coref ref="C14" type="IDENT" id="C22">Bob1</coref>, and members of the NF-kappaB/Rel family</coref> and provides a link to the impaired B cell functions in mice deficient for <coref ref="C20" min="factors" type="IDENT" id="C23">these factors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

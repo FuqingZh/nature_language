@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8709637">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8709637</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interleukin-7 signaling in human B cell precursor acute lymphoblastic leukemia cells and murine BAF3 cells involves activation of <coref id="C1">STAT1</coref> and <coref id="C2">STAT5</coref> mediated via <coref min="chain" id="C3">the interleukin-7 receptor alpha chain</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Interleukin-7 (IL-7)</coref> stimulates the proliferation of normal and leukemic B and T cell precursors and T lymphocytes.</sentence>
+<sentence id="S3">Activation of <coref min="pathway" id="C5">the JAK/STAT pathway</coref> has been implicated in IL-7R signaling.</sentence>
+<sentence id="S4">We investigated which STAT complexes are formed upon stimulation of <coref min="cells" id="C6">B cell precursor acute lymphoblastic leukemia (BCP-ALL) cells</coref> with <coref ref="C4" type="IDENT" id="C7">IL-7</coref>.</sentence>
+<sentence id="S5">Gel retardation assays with STAT-binding oligonucleotides showed that <coref ref="C7" type="IDENT" id="C8">IL-7</coref> induces the formation of <coref min="complexes" id="C9">two major STAT complexes</coref> in <coref ref="C6" min="cells" type="IDENT" id="C10">BCP-ALL cells</coref>.</sentence>
+<sentence id="S6">Supershifts with anti-STAT antibodies identified <coref ref="C9" type="PRON" id="C11">these</coref> as <coref ref="C9" min="complexes" type="IDENT" id="C12">STAT1 and STAT5 complexes</coref>.</sentence>
+<sentence id="S7">This pattern of STAT activation was seen in <coref min="cases" id="C13">all BCP-ALL cases</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> respond to <coref ref="C8" type="IDENT" id="C15">IL-7</coref> in proliferation assays.</sentence>
+<sentence id="S8"><coref ref="C15" type="IDENT" id="C16">IL-7</coref> also induced STAT/DNA binding in <coref min="cases" id="C17">BCP-ALL cases</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> failed to proliferate in response to <coref ref="C16" type="IDENT" id="C19">IL-7</coref>, suggesting that the ability of IL-7R to activate <coref ref="C5" min="pathway" type="IDENT" id="C20">the JAK/STAT pathway</coref> per se is not sufficient for proliferation induction.</sentence>
+<sentence id="S9">To determine the contribution of the cytoplasmic domain of <coref ref="C3" min="chain" type="IDENT" id="C21">the IL-7 receptor alpha chain (IL-7R alpha)</coref> to activation of STAT proteins, <coref min="transfectants" id="C22">transfectants of the murine pro-B cell line BAF3</coref> were made <coref ref="C22" type="RELAT" id="C23">that</coref> express chimeric receptors consisting of the extracellular domain of human granulocyte colony-stimulating factor receptor (G-CSF-R) and the transmembrane and intracellular domains of <coref ref="C21" type="IDENT" id="C24">human IL-7R alpha</coref>.</sentence>
+<sentence id="S10">Activation of <coref id="C25">the chimeric G-CSF-R/IL-7R alpha</coref> with G-CSF resulted in a full proliferative response and induced the phosphorylation of JAK1 but not JAK2.</sentence>
+<sentence id="S11">Major STAT complexes activated by <coref ref="C25" type="IDENT" id="C26">G-CSF-R/IL-7R alpha</coref> contained <coref ref="C1" type="IDENT" id="C27">STAT1</coref> or <coref ref="C2" type="IDENT" id="C28">STAT5</coref>, while some formation of STAT3-containing complexes was also seen.</sentence>
+<sentence id="S12">These findings establish that <coref ref="C27" type="IDENT" id="C29">STAT1</coref> and <coref ref="C28" type="IDENT" id="C30">STAT5</coref>, and possibly STAT3, are activated upon stimulation of <coref min="cells" id="C31">precursor B cells</coref> with <coref ref="C19" type="IDENT" id="C32">IL-7</coref>.</sentence>
+<sentence id="S13">The data further indicate that the <coref ref="C24" min="chains" type="IDENT" id="C33">IL-7R alpha chains</coref> are directly involved in the activation of JAKs and STATs and have a major role in proliferative signaling in <coref ref="C31" min="cells" type="IDENT" id="C34">precursor B cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7706273">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7706273</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcriptional regulation of the vacuolar H(+)-ATPase B2 subunit gene in differentiating <coref id="C1">THP-1 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="differentiation" id="C2">Monocyte-macrophage differentiation</coref> was used as a model system for studying gene regulation of the human vacuolar H(+)-ATPase (V-ATPase).</sentence>
+<sentence id="S3">We examined mRNA levels of various V-ATPase subunits during differentiation of both native monocytes and the cell line THP-1, and found that transcriptional and post-transcriptional mechanisms could account for increases in cell V-ATPase content.</sentence>
+<sentence id="S4">From nuclear runoff experiments, we found that <coref min="subunit" id="C3">one subunit</coref> in particular, <coref ref="C3" min="isoform" type="IDENT" id="C4">the B2 isoform (Mr = 56,000)</coref>, was amplified primarily by transcriptional means.</sentence>
+<sentence id="S5">We have begun to examine the structure of the B2 subunit promoter region.</sentence>
+<sentence id="S6">Isolation and sequencing of the first exon and 5'-flanking region of <coref ref="C4" min="gene" type="IDENT" id="C5">this gene</coref> reveal a TATA-less promoter with a high G + C content.</sentence>
+<sentence id="S7">Primer extension and ribonuclease protection analyses indicate a single major transcriptional start site.</sentence>
+<sentence id="S8">We transfected promoter-luciferase reporter plasmids into <coref ref="C1" min="cells" type="IDENT" id="C6">THP-1 cells</coref> to define <coref id="C7">sequences</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> mediate transcriptional control during <coref ref="C2" min="differentiation" type="IDENT" id="C9">monocyte differentiation</coref>.</sentence>
+<sentence id="S9">We found that sequences downstream from the transcriptional start site were sufficient to confer increased expression during THP-1 differentiation.</sentence>
+<sentence id="S10">DNase I footprinting and sequence analysis revealed the existence of multiple AP2 and Sp1 binding sites in the 5'-untranslated and proximal coding regions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

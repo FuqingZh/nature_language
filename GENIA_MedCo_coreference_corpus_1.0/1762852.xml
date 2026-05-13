@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1762852">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1762852</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Endocrine status changes in children with bronchial asthma]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A study was made of adrenocortical function by measuring blood plasma cortisol concentration and amount of glucocorticoid receptors in lymphocytes as well as thyroid function by measuring blood plasma triidothyronine and thyroxine concentration in 58 bronchial asthma children aged 1 to 14 years.</sentence>
+<sentence id="S3">The authors revealed alterations in the functional activity of the indicated endocrine glands depending on the intensity of bronchial patency disorders and the nature of the therapeutic measures carried out.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2161813">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2161813</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Heterogeneity of antigen molecules recognized by <coref id="C1">anti-tax1 monoclonal antibody Lt-4</coref> in <coref min="cell lines" id="C2">cell lines bearing <coref id="C3">human T cell leukemia virus type I</coref> and <coref min="retroviruses" id="C4">related retroviruses</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Using <coref ref="C1" min="antibody" type="IDENT" id="C5">a monoclonal antibody</coref>, <coref ref="C5" type="APPOS" id="C6">Lt-4</coref>, directed against human T cell leukemia virus type I (HTLV-I) trans-activator (tax1) antigen, we examined the expression of tax1 and related antigens in <coref ref="C2" min="variety" type="IDENT" id="C7">a variety of T cell lines bearing <coref ref="C3" type="IDENT" id="C8">HTLV-I</coref> and <coref ref="C4" min="retroviruses" type="IDENT" id="C9">related retroviruses</coref>, <coref ref="C9" type="APPOS" id="C10">simian T cell leukemia virus type I (STLV-I) and HTLV-II</coref></coref>, by immunofluorescence and immunoblot assays.</sentence>
+<sentence id="S3"><coref ref="C5" type="IDENT" id="C11">Lt-4</coref> reacted with all HTLV-I-bearing cell lines tested and <coref min="five" id="C12">five out of eight simian cell lines bearing STLV-I</coref>, but not with an HTLV-II-bearing cell line.</sentence>
+<sentence id="S4"><coref ref="C11" type="IDENT" id="C13">Lt-4</coref> detected 40 kd tax1 antigen molecules in most HTLV-I-bearing cell lines except <coref min="cell line" id="C14">one cell line</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> expressed 39 kd tax1 antigen.</sentence>
+<sentence id="S5">In <coref ref="C12" min="T cell lines" type="IDENT" id="C16">the STLV-I-bearing T cell lines</coref>, tax1-related antigen molecules detected by <coref ref="C13" type="IDENT" id="C17">Lt-4</coref> were heterogeneous, having molecular weights in the range of 36-41 kd.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

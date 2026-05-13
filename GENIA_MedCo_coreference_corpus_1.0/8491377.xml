@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8491377">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8491377</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning and functional characterization of <coref id="C1">early B-cell factor</coref>, <coref ref="C1" type="APPOS" id="C2">a regulator of lymphocyte-specific gene expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Early B-cell factor (EBF)</coref> was identified previously as <coref id="C4">a tissue-specific and differentiation stage-specific DNA-binding protein</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> participates in the regulation of the pre-B and B lymphocyte-specific mb-1 gene.</sentence>
+<sentence id="S3">Partial amino acid sequences obtained from purified EBF were used to isolate <coref min="clones" id="C6">cDNA clones</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> by multiple criteria encode <coref ref="C3" type="IDENT" id="C8">EBF</coref>.</sentence>
+<sentence id="S4">The recombinant polypeptide formed sequence-specific complexes with the <coref ref="C8" type="IDENT" id="C9">EBF-</coref>binding site in the mb-1 promoter.</sentence>
+<sentence id="S5">The cDNA hybridized to multiple transcripts in pre-B and B-cell lines, but transcripts were not detected at significant levels in plasmacytoma, T-cell, and nonlymphoid cell lines.</sentence>
+<sentence id="S6">Expression of recombinant EBF in transfected nonlymphoid cells strongly activated transcription from reporter plasmids containing functional <coref ref="C9" type="IDENT" id="C10">EBF-</coref>binding sites.</sentence>
+<sentence id="S7">Analysis of <coref id="C11">DNA binding</coref> by deletion mutants of <coref ref="C9" type="IDENT" id="C12">EBF</coref> identified an amino-terminal cysteine-rich DNA-binding domain lacking obvious sequence similarity to known transcription factors.</sentence>
+<sentence id="S8"><coref ref="C11" type="IDENT" id="C13">DNA-binding</coref> assays with cotranslated wild-type and truncated forms of <coref ref="C12" type="IDENT" id="C14">EBF</coref> indicated that <coref id="C15">the protein</coref> interacts with <coref ref="C15" type="PRON" id="C16">its</coref> site as a homodimer.</sentence>
+<sentence id="S9">Deletions delineated a carboxy-terminal dimerization region containing <coref min="repeats" id="C17">two repeats of 15 amino acids</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> show similarity with the dimerization domains of basic-helix-loop-helix proteins.</sentence>
+<sentence id="S10">Together, these data suggest that <coref ref="C14" type="IDENT" id="C19">EBF</coref> represents <coref ref="C2" type="OTHER" id="C20">a novel regulator of B lymphocyte-specific gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

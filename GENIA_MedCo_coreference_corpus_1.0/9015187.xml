@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9015187">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9015187</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Impaired induction of <coref min="genes" id="C1">c-fos/c-jun genes</coref> and of transcriptional regulatory proteins binding distinct c-fos/c-jun promoter elements in activated human T cells during aging.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The activation of transcriptional factor c-Fos/c-Jun AP-1 is essential for normal T cell responsiveness and is often impaired in T cells during aging.</sentence>
+<sentence id="S3">In the present study, we investigated whether aberrancies in the regulation of c-fos/c-jun at the mRNA or protein level might underlie the age-associated impairments of AP-1 in human T cells.</sentence>
+<sentence id="S4">Whereas <coref min="cells" id="C2">T cells from <coref min="subjects" id="C3">young subjects</coref> stimulated with cross-linked anti-CD3epsilon mAb OKT3 plus PMA or with the lectin PHA plus PMA</coref> demonstrated considerable increases in c-Fos protein expression, the expression of c-Fos but not c-Jun was markedly reduced in stimulated T cells from <coref min="subjects" id="C4">certain elderly subjects</coref>.</sentence>
+<sentence id="S5">In addition, RNase protection assays revealed that anti-CD3/PMA-stimulated T cells from a substantial proportion of <coref ref="C4" min="subjects" type="IDENT" id="C5">elderly subjects</coref> exhibited decreased levels of c-fos and/or c-jun mRNA compared to <coref ref="C2" min="cells" type="IDENT" id="C6">T cells from <coref ref="C3" min="subjects" type="IDENT" id="C7">young subjects</coref></coref>.</sentence>
+<sentence id="S6">Using electrophoretic mobility shift assays, the levels of <coref min="proteins" id="C8">nuclear regulatory proteins</coref> recognizing <coref min="proteins" id="C9">the AP-1 consensus TRE motif, the proximal c-jun TRE-like promoter element, and the c-fos serum response element (SRE)</coref> were determined in resting and stimulated T cells.</sentence>
+<sentence id="S7">Although the stimulation of <coref ref="C6" min="cells" type="IDENT" id="C10">T cells from <coref ref="C7" min="subjects" type="IDENT" id="C11">young subjects</coref></coref> resulted in coordinated increases of <coref min="complexes" id="C12">nuclear protein complexes</coref> binding <coref ref="C9" min="motifs" type="IDENT" id="C13">the AP-1 TRE, c-jun TRE, and c-fos SRE DNA sequence motifs</coref>, age-related reductions in the activation of AP-1 were accompanied by decreased levels of c-jun TRE and c-fos SRE binding complexes.</sentence>
+<sentence id="S8">Furthermore, <coref ref="C12" min="complexes" type="IDENT" id="C14">the nuclear protein complexes</coref> binding the SRE motif induced in activated T cells of young and elderly subjects contained serum response factor and Elk-1 pointing toward age-related defects in the activation of transcriptional regulatory proteins distinct from c-jun/AP-1.</sentence>
+<sentence id="S9">These results suggest that underlying aberrancies in the induction of <coref ref="C1" type="IDENT" id="C15">c-fos/c-jun</coref> as well as <coref ref="C8" min="proteins" type="IDENT" id="C16"><coref ref="C15" type="PRON" id="C17">their</coref> nuclear regulatory proteins</coref> may contribute to the age-related impairments of AP-1 activation in human T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092805">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10092805</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential regulation of <coref id="C1"><coref id="C2">4E-BP1</coref> and 4E-BP2</coref>, <coref ref="C1" min="repressors" type="APPOS" id="C3">two repressors of translation initiation</coref>, during <coref min="differentiation" id="C4">human myeloid cell differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C4" min="differentiation" type="IDENT" id="C5">Human myeloid differentiation</coref> is accompanied by a decrease in <coref min="proliferation" id="C6">cell proliferation</coref>.</sentence>
+<sentence id="S3">Because <coref min="rate" id="C7">the translation rate</coref> is an important determinant of <coref ref="C6" min="proliferation" type="IDENT" id="C8">cell proliferation</coref>, we have investigated translation initiation during <coref ref="C5" min="differentiation" type="IDENT" id="C9">human myeloid cell differentiation</coref> using the HL-60 promyelocytic leukemia cell line and the U-937 monoblastic cell line.</sentence>
+<sentence id="S4">A decrease in <coref ref="C7" min="rate" type="IDENT" id="C10">the translation rate</coref> is observed when the cells are induced to differentiate along <coref min="pathway" id="C11">the monocytic/macrophage pathway</coref> or along <coref min="pathway" id="C12">the granulocytic pathway</coref>.</sentence>
+<sentence id="S5">The inhibition in protein synthesis correlates with specific regulation of <coref ref="C1" min="repressors" type="IDENT" id="C13">two repressors of translation initiation</coref>, <coref ref="C13" type="APPOS" id="C14"><coref ref="C2" type="IDENT" id="C15">4E-BP1</coref> and 4E-BP2</coref>.</sentence>
+<sentence id="S6">Induction of HL-60 and U-937 cell differentiation into <coref id="C16">monocytes/macrophages</coref> by IFN-gamma or PMA results in a dephosphorylation and consequent activation of <coref ref="C15" type="IDENT" id="C17">4E-BP1</coref>.</sentence>
+<sentence id="S7">Dephosphorylation of <coref ref="C17" type="IDENT" id="C18">4E-BP1</coref> was also observed when U-937 cells were induced to differentiate into <coref ref="C16" type="IDENT" id="C19">monocytes/macrophages</coref> following treatment with <coref id="C20">retinoic acid or DMSO</coref>.</sentence>
+<sentence id="S8">In contrast, <coref min="treatment" id="C21">treatment of <coref min="cells" id="C22">HL-60 cells</coref> with <coref ref="C20" type="IDENT" id="C23">retinoic acid or DMSO</coref></coref>, <coref ref="C21" type="RELAT" id="C24">which</coref> results in a granulocytic differentiation of <coref ref="C22" min="cells" type="IDENT" id="C25">these cells</coref>, decreases 4E-BP1 amount without affecting <coref ref="C18" type="PRON" id="C26">its</coref> phosphorylation and strongly increases 4E-BP2 amount.</sentence>
+<sentence id="S9">Taken together, these data provide evidence for differential regulation of the translational machinery during <coref ref="C9" min="differentiation" type="IDENT" id="C27">human myeloid differentiation</coref>, specific to <coref ref="C11" min="pathway" type="IDENT" id="C28">the monocytic/macrophage pathway</coref> or to <coref ref="C12" min="pathway" type="IDENT" id="C29">the granulocytic pathway</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

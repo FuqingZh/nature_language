@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8970984">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8970984</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Synergistic interactions between overlapping binding sites for <coref id="C4">the serum response factor</coref> and ELK-1 proteins mediate both basal enhancement and phorbol ester responsiveness of primate cytomegalovirus major immediate-early promoters in monocyte and T-lymphocyte cell types.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Cytomegalovirus (CMV) infection is nonpermissive or persistent in many lymphoid and myeloid cell types but can be activated in differentiated macrophages.</sentence>
+<sentence id="S3">We have shown elsewhere that both the major immediate-early gene (MIE) and lytic cycle infectious progeny virus expression can be induced in otherwise nonpermissive monocyte-like U-937 cell cultures infected with either <coref id="C8">human CMV (HCMV)</coref> or simian CMV (SCMV) by treatment with <coref id="C22">the phorbol ester 12-O-tetradecanoylphorbol-13-acetate (TPA)</coref>.</sentence>
+<sentence id="S4"><coref min="motifs" id="C1">Two multicopy basal enhancer motifs within the SCMV MIE enhancer</coref>, namely, <coref ref="C1" type="IDENT" id="C2">11 copies of the 16-bp cyclic AMP response element (CRE) and 3 copies of novel 17-bp serum response factor (SRF) binding sites referred to as the SNE (SRF/NFkappaB-like element), as well as four classical NFkappaB sites within the HCMV version</coref>, contribute to <coref id="C6">TPA responsiveness</coref> in transient assays in monocyte and T-cell types.</sentence>
+<sentence id="S5">The SCMV SNE sites contain potential overlapping core recognition binding motifs for <coref ref="C4" type="IDENT" id="C5">SRF</coref>, Rel/NFkappaB, ETS, and YY1 class transcription factors but fail to respond to either serum or tumor necrosis factor alpha.</sentence>
+<sentence id="S6">Therefore, to evaluate the mechanism of <coref ref="C6" type="IDENT" id="C7">TPA responsiveness</coref> of the SNE motifs and of a related 16-bp SEE (SRF/ETS element) motif found in <coref ref="C8" type="IDENT" id="C9">the HCMV</coref> and chimpanzee CMV MIE enhancers, we have examined the functional responses and protein binding properties of multimerized wild-type and mutant elements added upstream to the SCMV MIE or simian virus 40 minimal promoter regions in <coref id="C15">the U-937</coref>, <coref id="C17">K-562</coref>, <coref id="C19">HL-60</coref>, THP-1, and Jurkat cell lines.</sentence>
+<sentence id="S7">Unlike classical NFkappaB sites, neither the SNE nor the SEE motif responded to phosphatase inhibition by okadaic acid.</sentence>
+<sentence id="S8">However, <coref ref="C7" type="IDENT" id="C10">the TPA responsiveness</coref> of both CMV elements proved to involve synergistic interactions between <coref min="binding site" id="C24">the core SRF binding site (CCATATATGG)</coref> and <coref min="adjacent" id="C11">the adjacent inverted ETS binding motifs (TTCC)</coref>, <coref ref="C11" type="RELAT" id="C12">which</coref> correlated directly with formation of <coref min="complex" id="C13">a bound tripartite complex containing both the cellular SRF and ELK-1 proteins</coref>.</sentence>
+<sentence id="S9"><coref ref="C13" type="IDENT" id="C14">This protein complex</coref> was more abundant in <coref ref="C15" type="IDENT" id="C16">U-937</coref>, <coref ref="C17" type="IDENT" id="C18">K-562</coref>, and HeLa cell extracts than in Raji, HF, BALB/c 3T3, or <coref ref="C19" type="IDENT" id="C20">HL-60 cells</coref>, but the binding activity was altered only twofold after TPA treatment.</sentence>
+<sentence id="S10">A 40-fold stimulation of chloramphenicol acetyltransferase activity mediated by four tandem repeats of the SNE could be induced within 2 h (and up to 250-fold within 6 h) after addition of <coref ref="C22" type="IDENT" id="C23">TPA</coref> in DNA-transfected U-937 cells, indicating that the stimulation appeared likely to be a true protein kinase C-mediated signal transduction event rather than a differentiation response.</sentence>
+<sentence id="S11">Slight differences in <coref id="C26">the sequence</coref> of <coref ref="C24" min="binding site" type="IDENT" id="C25">the core SRF binding site</coref> compared with <coref ref="C26" type="PRON" id="C27">that</coref> of the classical c-Fos promoter serum response element, together with differences in the spacing between the SRF and ETS motifs, appear to account for the inability of the SCMV SNEs to respond to serum induction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

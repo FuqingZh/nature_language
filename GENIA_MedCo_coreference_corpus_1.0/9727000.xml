@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9727000">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9727000</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Two-site interaction of <coref id="C1">nuclear factor of activated T cells</coref> with <coref min="calcineurin" id="C2">activated calcineurin</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Transcription factors belonging to the nuclear factor of activated T cells (NFAT) family regulate the expression of cytokine genes and other inducible genes during the immune response.</sentence>
+<sentence id="S3">The functions of NFAT proteins are directly controlled by the calcium- and calmodulin- dependent phosphatase calcineurin.</sentence>
+<sentence id="S4">Here we show that the binding of <coref id="C3">calcineurin</coref> to <coref ref="C1" type="IDENT" id="C4">NFAT</coref> is substantially increased when <coref ref="C3" type="IDENT" id="C5">calcineurin</coref> is activated with calmodulin and calcium.</sentence>
+<sentence id="S5"><coref min="complexes" id="C6">FK506.FKBP12 drug-immunophilin complexes</coref> inhibited the interaction of <coref ref="C4" type="IDENT" id="C7">NFAT</coref> with <coref ref="C2" min="calcineurin" type="IDENT" id="C8">activated calcineurin</coref> much more effectively than <coref ref="C6" type="PRON" id="C9">they</coref> inhibited the interaction with inactive calcineurin, suggesting that part of the interaction with <coref ref="C8" min="calcineurin" type="IDENT" id="C10">activated calcineurin</coref> involved the enzyme active site.</sentence>
+<sentence id="S6">We have previously shown that <coref ref="C7" type="IDENT" id="C11">NFAT</coref> is targeted to inactive calcineurin at <coref min="region" id="C12">a region distinct from <coref min="site" id="C13">the calcineurin active site</coref></coref> (Aramburu, J., Garcia-Cozar, F. J., Raghavan, A., Okamura, H., Rao, A., and Hogan, P. G. (1998) Mol. Cell 1, 627-637); <coref ref="C12" min="region" type="IDENT" id="C14">this region</coref> is also involved in NFAT binding to <coref ref="C10" min="calcineurin" type="IDENT" id="C15">activated calcineurin</coref>, since binding is inhibited by an NFAT peptide spanning the calcineurin docking site on <coref ref="C11" type="IDENT" id="C16">NFAT</coref>.</sentence>
+<sentence id="S7">The interacting surfaces are located on the catalytic domain of the calcineurin A chain and on an 86-amino acid fragment of the NFAT regulatory domain.</sentence>
+<sentence id="S8">NFAT binding to <coref min="domain" id="C17">the calcineurin catalytic domain</coref> was inhibited by <coref id="C18"><coref min="domain" id="C19">the calcineurin autoinhibitory domain</coref> and the RII substrate peptide</coref>, <coref ref="C18" type="RELAT" id="C20">which</coref> bind in <coref ref="C13" min="site" type="IDENT" id="C21">the calcineurin active site</coref>, as well as by <coref min="peptide" id="C22">the NFAT docking site peptide</coref>, <coref ref="C22" type="RELAT" id="C23">which</coref> binds to <coref ref="C14" min="region" type="IDENT" id="C24">a region of calcineurin distinct from <coref ref="C21" min="site" type="IDENT" id="C25">the active site</coref></coref>.</sentence>
+<sentence id="S9">We propose that, in resting cells, <coref ref="C16" type="IDENT" id="C26">NFAT</coref> is targeted to <coref min="region" id="C27">a region of <coref ref="C17" min="domain" type="IDENT" id="C28">the calcineurin catalytic domain</coref></coref> <coref ref="C27" type="RELAT" id="C29">that</coref> does not overlap <coref ref="C25" min="site" type="IDENT" id="C30">the calcineurin active site</coref>.</sentence>
+<sentence id="S10">Upon cell activation, displacement of <coref ref="C19" min="domain" type="IDENT" id="C31">the autoinhibitory domain</coref> by calmodulin binding allows <coref ref="C26" type="IDENT" id="C32">NFAT</coref> to bind additionally to <coref ref="C30" min="site" type="IDENT" id="C33">the calcineurin active site</coref>, thus positioning <coref ref="C32" type="IDENT" id="C34">NFAT</coref> for immediate dephosphorylation at functional phosphoserine residues.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9746758">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9746758</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression status of <coref id="C1">BCL-6</coref> and syndecan-1 identifies distinct histogenetic subtypes of <coref min="disease" id="C2">Hodgkin's disease</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C3">The tumor cells in most cases of <coref ref="C2" min="disease" type="IDENT" id="C4">Hodgkin's disease (HD)</coref></coref> have been recently recognized to originate from the B-cell lineage, but <coref ref="C3" type="PRON" id="C5">their</coref> precise differentiation stage is not fully clarified.</sentence>
+<sentence id="S3">Recently, we have reported that the histogenesis of B-cell lymphomas may be assessed by monitoring the expression pattern of <coref id="C6"><coref ref="C1" type="IDENT" id="C7">BCL-6</coref>, <coref ref="C7" min="transcription factor" type="APPOS" id="C8">a transcription factor expressed in <coref min="cells" id="C9">germinal center (GC) B cells</coref></coref>, and <coref id="C10">CD138/syndecan-1 (syn-1)</coref>, <coref ref="C10" min="proteoglycan" type="APPOS" id="C11">a proteoglycan associated with post-GC, terminal B-cell differentiation</coref></coref>.</sentence>
+<sentence id="S4">In this study, we have applied <coref ref="C6" min="markers" type="IDENT" id="C12">these two markers</coref> to the study of HD histogenesis.</sentence>
+<sentence id="S5">We have found that <coref min="cells" id="C13">in nodular lymphocyte predominance HD (NLPHD) tumor cells</coref> consistently display <coref min="phenotype" id="C14">the BCL-6(+)/syn-1(-) phenotype</coref>, indicating <coref ref="C13" type="PRON" id="C15">their</coref> derivation from <coref ref="C9" min="cells" type="IDENT" id="C16">GC B cells</coref>.</sentence>
+<sentence id="S6">Conversely, <coref min="hd" id="C17">classic HD (CHD)</coref> is heterogeneous because the tumor cells of a fraction of <coref ref="C17" type="IDENT" id="C18">CHD</coref> display the BCL-6(-)/syn-1(+) phenotype of post-GC B-cells, whereas another fraction of <coref ref="C18" type="IDENT" id="C19">CHD</coref> is constituted by a mixture of tumor cells reflecting the GC (BCL-6(+)/syn-1(-)) or post-GC (BCL-6(-)/syn-1(+)) phenotypes.</sentence>
+<sentence id="S7">BCL-6(-)/syn-1(+) tumor cells of <coref ref="C19" type="IDENT" id="C20">CHD</coref> are mostly found surrounded by T cells expressing CD40L, consistent with <coref id="C21">the observation</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> CD40 signaling downregulates BCL-6 expression.</sentence>
+<sentence id="S8">These data indicate that <coref ref="C13" min="cells" type="IDENT" id="C23">tumor cells of NLPHD</coref> uniformly display <coref ref="C14" min="phenotype" type="IDENT" id="C24">a GC B-cell phenotype</coref>, whereas the phenotype of tumor cells of <coref ref="C20" type="IDENT" id="C25">CHD</coref> appears to be modulated by the surrounding cellular background, particularly CD40L+ reactive T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10102791">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10102791</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">PGG-glucan</coref>, <coref ref="C1" min="beta-(1,3)-glucan" type="APPOS" id="C2">a soluble beta-(1,3)-glucan</coref>, enhances the oxidative burst response, microbicidal activity, and activates an <coref min="factor" id="C3">NF-kappa B-like factor</coref> in human PMN: evidence for a glycosphingolipid beta-(1,3)-glucan receptor.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">PGG-Glucan</coref>, <coref ref="C4" min="homopolymer" type="APPOS" id="C5">a soluble beta-(1,6)-branched beta-(1,3)-linked glucose homopolymer derived from the cell wall of the yeast Saccharomyces cerevisiae</coref>, is <coref id="C6">an immunomodulator</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> enhances leukocyte anti-infective activity and enhances myeloid and megakaryocyte progenitor proliferation.</sentence>
+<sentence id="S3">Incubation of human whole blood with <coref ref="C4" type="IDENT" id="C8">PGG-Glucan</coref> significantly enhanced the oxidative burst response of subsequently isolated blood leukocytes to both soluble and particulate activators in a dose-dependent manner, and increased leukocyte microbicidal activity.</sentence>
+<sentence id="S4">No evidence for inflammatory cytokine production was obtained under these conditions.</sentence>
+<sentence id="S5">Electrophoretic mobility shift assays demonstrated that <coref ref="C8" type="IDENT" id="C9">PGG-Glucan</coref> induced the activation of an NF-kappaB-like nuclear transcription factor in purified human neutrophils.</sentence>
+<sentence id="S6">The binding of 3H-PGG-Glucan to human leukocyte membranes was specific, concentration-dependent, saturable, and high affinity (Kd approximately 6 nM).</sentence>
+<sentence id="S7">A monoclonal antibody specific to the glycosphingolipid lactosylceramide was able to inhibit activation of <coref ref="C3" min="factor" type="IDENT" id="C10">the NF-kappaB-like factor</coref> by <coref ref="C9" type="IDENT" id="C11">PGG-Glucan</coref>, and ligand binding data, including polysaccharide specificity, suggested that the PGG-Glucan binding moiety was lactosylceramide.</sentence>
+<sentence id="S8">These results indicate that <coref ref="C11" type="IDENT" id="C12">PGG-Glucan</coref> enhances neutrophil anti-microbial functions and that interaction between <coref ref="C12" min="beta-glucan" type="IDENT" id="C13">this beta-glucan</coref> and human neutrophils is mediated by the glycosphingolipid lactosylceramide present at the cell surface.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1956769">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1956769</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="proteins" id="C1">transcriptional suppressor proteins</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> bind to <coref min="regulatory element" id="C3"><coref min="regulatory element" id="C4">the negative regulatory element</coref> of the human immunodeficiency virus type 1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C5">Two different proteins</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> independently bound to neighboring sequences within <coref ref="C3" min="regulatory element" type="IDENT" id="C7"><coref ref="C4" min="regulatory element" type="IDENT" id="C8">the negative regulatory element (NRE)</coref> of human immunodeficiency virus type 1 (HIV-1)</coref> were detected in the nuclear extract of a virus-infected human T cell line.</sentence>
+<sentence id="S3"><coref min="One" id="C9">One of the factors</coref> bound to <coref min="symmetrical sequence" id="C10">a novel dyad symmetrical sequence</coref>.</sentence>
+<sentence id="S4"><coref ref="C10" type="IDENT" id="C11">This sequence</coref> is well conserved in various HIV-1 isolates and partial homology was found with the promoter region of the human retinoblastoma gene.</sentence>
+<sentence id="S5">Similar DNA binding activity was detected in a variety of virus-uninfected human T cell lines and HeLa cells by means of a gel mobility shift assay.</sentence>
+<sentence id="S6"><coref min="factor" id="C12">The other factor</coref> bound to a putative AP-1 recognition sequence predicted for <coref ref="C7" type="IDENT" id="C13">the HIV-1 <coref ref="C8" type="IDENT" id="C14">NRE</coref></coref>.</sentence>
+<sentence id="S7">However, <coref ref="C12" type="IDENT" id="C15">this factor</coref> did not bind to a typical AP-1 site.</sentence>
+<sentence id="S8">The insertion of multiple copies of the binding site for <coref ref="C9" type="IDENT" id="C16">the former</coref> or <coref ref="C15" min="factor" type="IDENT" id="C17">latter factor</coref> into a heterologous promoter reduced the promoter activity to one-tenth or one-third, respectively.</sentence>
+<sentence id="S9">Thus, each factor may function as <coref ref="C14" min="negative regulator" type="IDENT" id="C18">a novel negative regulator</coref> of transcription.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

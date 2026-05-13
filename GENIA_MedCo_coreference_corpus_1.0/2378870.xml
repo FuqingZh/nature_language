@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2378870">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2378870</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="protein" id="C1">The 56-59-kilodalton protein identified in untransformed steroid receptor complexes</coref> is <coref min="protein" id="C2">a unique protein</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> exists in <coref id="C4">cytosol</coref> in a complex with <coref min="proteins" id="C5">both the 70- and 90-kilodalton heat shock proteins</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">It has previously been shown that <coref min="complexes" id="C6">9S, untransformed progestin, estrogen, androgen, and glucocorticoid receptor complexes</coref> in rabbit uterine and liver cytosols contain <coref min="protein" id="C7">a 59-kDa protein</coref> [Tai, P.K., Maeda, Y., Nakao, K., Wakim, N.G., Duhring, J.L., &amp; Faber, L.E.(1986) Biochemistry 25, 5269-5275].</sentence>
+<sentence id="S3">In this work we show that <coref id="C8">the monoclonal antibody KN 382/EC1</coref> raised against <coref ref="C7" min="protein" type="IDENT" id="C9">the rabbit 59-kDa protein</coref> reacts with <coref ref="C6" min="complexes" type="IDENT" id="C10">9S, untransformed glucocorticoid receptor complexes</coref> in <coref ref="C4" type="IDENT" id="C11">cytosol</coref> prepared from human IM-9 lymphocytes but not with 4S salt-transformed receptors.</sentence>
+<sentence id="S4"><coref ref="C1" min="protein" type="IDENT" id="C12">The human protein recognized by <coref ref="C8" min="antibody" type="IDENT" id="C13">the EC1 antibody</coref></coref> is <coref id="C14">a 56-kDa protein (p56)</coref> of moderate abundance located predominantly in the cytoplasm by indirect immunofluorescence.</sentence>
+<sentence id="S5">There are at least six isomorphs of <coref ref="C14" type="IDENT" id="C15">p56</coref> by two-dimensional gel analysis.</sentence>
+<sentence id="S6">N-Terminal sequencing (20 amino acids) shows that <coref ref="C15" type="IDENT" id="C16">p56</coref> is a unique human protein.</sentence>
+<sentence id="S7">When <coref ref="C16" type="IDENT" id="C17">p56</coref> is immunoadsorbed from IM-9 cell cytosol, <coref ref="C5" min="proteins" type="IDENT" id="C18">both the 70- and 90-kDa heat shock proteins</coref> are coadsorbed in an immune-specific manner.</sentence>
+<sentence id="S8">Neither heat shock protein reacts directly with <coref ref="C13" min="antibody" type="IDENT" id="C19">the EC1 antibody</coref>.</sentence>
+<sentence id="S9">We conclude that <coref ref="C17" type="IDENT" id="C20">p56</coref> exists in <coref ref="C11" type="IDENT" id="C21">cytosol</coref> in a higher order complex containing <coref ref="C18" type="IDENT" id="C22">hsp70 and hsp90</coref>, <coref ref="C22" type="PRON" id="C23">both</coref> of <coref ref="C22" type="RELAT" id="C24">which</coref> in turn have been found to be associated with untransformed steroid receptors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

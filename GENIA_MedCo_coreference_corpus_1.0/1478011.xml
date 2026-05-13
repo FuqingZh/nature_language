@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1478011">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1478011</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The use of <coref id="C1">interferon-gamma-treated U937 cells</coref> in <coref min="assays" id="C2"><coref id="C3">chemiluminescence</coref> assays</coref> to detect <coref id="C4">red cell, platelet and granulocyte antibodies of potential clinical significance</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="response" id="C5">The <coref ref="C3" type="IDENT" id="C6">chemiluminescent (CL)</coref> response of <coref ref="C1" type="IDENT" id="C7">interferon-gamma-treated U937 (IFN-U937) cells</coref> to sensitized target cells</coref> has been used to detect <coref ref="C4" type="OTHER" id="C8">red cell, platelet and granulocyte antibodies</coref>.</sentence>
+<sentence id="S3"><coref min="clone" id="C9">A clone of U937 cells</coref> was selected <coref ref="C9" type="RELAT" id="C10">which</coref> expressed Fc receptor I (Fc gamma RI) and <coref ref="C9" type="RELAT" id="C11">which</coref>, after incubation with IFN-gamma for 72 h, was capable of generating high levels of <coref ref="C6" min="CL" type="OTHER" id="C12">lucigenin-enhanced CL</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" min="responses" type="OTHER" id="C13">The CL responses of <coref ref="C7" type="IDENT" id="C14">IFN-U937 cells</coref> and <coref min="monocytes" id="C15">peripheral blood human monocytes</coref> to <coref id="C16">sensitized red cells, platelets or granulocytes</coref></coref> were then compared.</sentence>
+<sentence id="S5">Assays using <coref ref="C15" type="IDENT" id="C17">monocytes</coref> or <coref ref="C14" type="IDENT" id="C18">IFN-U937 cells</coref> were of comparable sensitivity for detection of antibodies against <coref ref="C16" min="types" type="OTHER" id="C19">all three types of target cell</coref>.</sentence>
+<sentence id="S6">In addition, the use of <coref ref="C18" type="IDENT" id="C20">IFN-U937 cells</coref> reduced interassay variation and simplified assay performance.</sentence>
+<sentence id="S7">The potential clinical usefulness of <coref ref="C2" min="assays" type="IDENT" id="C21">these CL assays</coref> was suggested by the ability of both <coref ref="C17" type="IDENT" id="C22">monocytes</coref> and <coref ref="C20" type="IDENT" id="C23">IFN-U937 cells</coref> to respond to <coref ref="C16" type="IDENT" id="C24">red cells, platelets or granulocytes sensitized with sera from <coref id="C25">pregnant women</coref> <coref ref="C25" type="RELAT" id="C26">whose</coref> babies had either <coref id="C27">haemolytic disease of the newborn (HDN)</coref>, alloimmune thrombocytopenia or alloimmune neutropenia respectively</coref>.</sentence>
+<sentence id="S8">In addition, <coref ref="C22" type="IDENT" id="C28">monocytes</coref> and <coref ref="C23" type="IDENT" id="C29">IFN-U937 cells</coref> both responded to red cells sensitized with antibodies against a variety of specificities of assumed (although not documented) clinical significance for blood transfusion recipients.</sentence>
+<sentence id="S9">In contrast, <coref ref="C28" type="IDENT" id="C30">monocytes</coref> and <coref ref="C29" type="IDENT" id="C31">IFN-U937 cells</coref> responded only weakly to red cells sensitized with either anti-D in sera from mothers of babies unaffected by <coref ref="C27" type="IDENT" id="C32">HDN</coref>, or with antisera containing high titre antibodies with specificities not normally associated with significantly reduced red cell survival.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

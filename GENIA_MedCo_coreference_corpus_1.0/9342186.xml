@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9342186">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9342186</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Monocytic differentiation of <coref min="cells" id="C1">HL-60 promyelocytic leukemia cells</coref> correlates with the induction of <coref id="C2">Bcl-xL</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Treatment of <coref ref="C1" min="cells" type="IDENT" id="C3">human promyelocytic leukemia HL-60 cells</coref> with <coref id="C4">phorbol esters</coref> ultimately induces the differentiation of <coref ref="C3" min="cells" type="IDENT" id="C5">these cells</coref> along <coref min="lineage" id="C6">the monocyte/macrophage lineage</coref>, whereas treatment with retinoic acid or <coref id="C7">DMSO</coref> induces granulocytic/neutrophillic differentiation.</sentence>
+<sentence id="S3">In this study, we demonstrate the disparate fates of HL-60 cells treated with <coref id="C8">the phorbol ester 12,13-phorbol dibutyric acid (PDBu)</coref> or <coref ref="C7" type="IDENT" id="C9">DMSO</coref>.</sentence>
+<sentence id="S4">After <coref min="treatment" id="C10">DMSO treatment</coref>, <coref ref="C5" min="cells" type="IDENT" id="C11">HL-60 cells</coref> eventually died via <coref id="C12">apoptosis</coref>, whereas the viability of <coref min="cells" id="C13">PDBu-treated cells</coref> was not affected during the same interval.</sentence>
+<sentence id="S5">The levels of the apoptosis effector proteins Bak and Bad were enhanced, whereas there was a slight down-regulation of the apoptosis suppressor protein Bcl-2 after treatment of <coref ref="C11" type="IDENT" id="C14">the cells</coref> with <coref ref="C8" type="IDENT" id="C15">PDBu</coref> and <coref ref="C9" type="IDENT" id="C16">DMSO</coref>.</sentence>
+<sentence id="S6"><coref ref="C10" min="treatment" type="IDENT" id="C17">Treatment with <coref ref="C16" type="IDENT" id="C18">DMSO</coref></coref> resulted in the elevation of <coref id="C19">the apoptosis effector Bax</coref>, whereas <coref min="treatment" id="C20">treatment with <coref ref="C15" type="IDENT" id="C21">PDBu</coref></coref> did not significantly alter the levels of <coref ref="C19" min="protein" type="IDENT" id="C22">this protein</coref>.</sentence>
+<sentence id="S7">However, <coref ref="C20" min="treatment" type="IDENT" id="C23">treatment of <coref ref="C14" min="cells" type="IDENT" id="C24">HL-60 cells</coref> with <coref ref="C21" type="IDENT" id="C25">PDBu</coref></coref> induced the rapid expression of <coref ref="C2" type="IDENT" id="C26">the apoptosis suppressor protein Bcl-xL</coref>, whereas <coref min="expression" id="C27">the expression of <coref ref="C26" min="protein" type="IDENT" id="C28">this protein</coref></coref> remained unaltered in DMSO-treated cells.</sentence>
+<sentence id="S8">The generality of this finding was confirmed by the induction of <coref ref="C28" type="IDENT" id="C29">Bcl-xL</coref> in human myeloid U-937 cells, human peripheral blood monocytes exposed to <coref ref="C4" type="IDENT" id="C30">phorbol ester</coref>, and mouse thioglycollate-activated and resident peritoneal macrophages.</sentence>
+<sentence id="S9"><coref ref="C13" min="cells" type="IDENT" id="C31">PDBu-treated HL-60 cells</coref> remained viable for 7 days and thereafter began to die via <coref ref="C12" type="IDENT" id="C32">apoptosis</coref>, with a concomitant down-regulation of <coref ref="C29" type="IDENT" id="C33">Bcl-xL</coref>.</sentence>
+<sentence id="S10">In conclusion, we propose that <coref ref="C27" min="expression" type="IDENT" id="C34">Bcl-xL expression</coref> is associated with differentiation and survival of hematopoietic cells along <coref ref="C6" min="lineage" type="IDENT" id="C35">the monocyte/macrophage lineage</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

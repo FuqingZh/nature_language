@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2157089">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2157089</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of <coref id="C1">aldosterone</coref> on intralymphocytic sodium and potassium in <coref min="patients" id="C2">patients with essential hypertension</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In vitro binding of aldosterone to mineralocorticoid receptors on human mononuclear leukocytes (HML) and its effects on the intracellular sodium and potassium concentrations of HML have already been described.</sentence>
+<sentence id="S3">In the present paper this easily accessible human cell model was investigated in <coref ref="C2" min="patients" type="IDENT" id="C3">13 patients with essential hypertension</coref>.</sentence>
+<sentence id="S4">In only four patients sodium in HML without incubation was elevated compared with the range for <coref min="persons" id="C4">normal persons</coref>.</sentence>
+<sentence id="S5">A decrease of intracellular sodium or potassium occurred during incubation without <coref ref="C1" type="IDENT" id="C5">aldosterone</coref> (P less than 0.02).</sentence>
+<sentence id="S6">The addition of 1.4 nM aldosterone did not prevent this loss of electrolytes as observed in <coref ref="C4" min="persons" type="IDENT" id="C6">normal persons</coref>.</sentence>
+<sentence id="S7">Plasma renin activity and <coref ref="C5" type="IDENT" id="C7">aldosterone</coref> were not correlated with the electrolyte response and were within the normal limits.</sentence>
+<sentence id="S8">The number of mineralocorticoid receptors/cell were within or close to the normal range (n = 9).</sentence>
+<sentence id="S9">The independence of intracellular electrolytes from <coref ref="C7" type="IDENT" id="C8">aldosterone</coref> despite a normal number of mineralocorticoid receptors may reflect an impairment of the mineralocorticoid effector mechanism in the HML of <coref ref="C2" min="patients" type="IDENT" id="C9">patients with essential hypertension</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

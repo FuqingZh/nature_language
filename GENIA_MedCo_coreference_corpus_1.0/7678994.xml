@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7678994">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7678994</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">tal-1</coref> and GATA-binding proteins during human hematopoiesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Tal-1</coref> rearrangements are associated with nearly 30% of human T acute lymphoblastic leukemia.</sentence>
+<sentence id="S3"><coref min="gene" id="C3"><coref ref="C2" type="IDENT" id="C4">Tal-1</coref> gene</coref> encodes a putative transcription factor with a basic helix-loop-helix domain and is known to be predominantly expressed in <coref min="cells" id="C5">hematopoietic cells</coref>.</sentence>
+<sentence id="S4">We investigated the pattern of <coref ref="C4" type="IDENT" id="C6">tal-1</coref> expression in <coref ref="C5" min="cells" type="OTHER" id="C7">purified human hematopoietic cells</coref> by <coref id="C8">in situ hybridization and reverse transcriptase polymerase chain reaction analysis</coref>.</sentence>
+<sentence id="S5"><coref ref="C8" type="IDENT" id="C9">Both methods</coref> demonstrated that <coref ref="C3" min="gene" type="IDENT" id="C10">the <coref ref="C6" type="IDENT" id="C11">tal-1</coref> gene</coref> is expressed in <coref id="C12">megakaryocytes and erythroblasts as well as in basophilic granulocytes</coref>.</sentence>
+<sentence id="S6">In addition, our results indicate that <coref min="promoter" id="C13">the <coref ref="C11" type="IDENT" id="C14">tal-1</coref> 1A promoter</coref>, <coref ref="C13" type="RELAT" id="C15">which</coref> contains two consensus GATA-binding sites, is active mainly in <coref ref="C12" min="lineages" type="OTHER" id="C16">these lineages</coref>.</sentence>
+<sentence id="S7">Because the <coref id="C17">GATA-1</coref> gene is known to transactivate several genes specific for <coref ref="C16" min="lineages" type="OTHER" id="C18">the erythroid, megakaryocytic, and mastocytic/basophilic lineages</coref>, we studied <coref ref="C17" type="IDENT" id="C19">GATA-1</coref> expression in <coref ref="C7" min="cells" type="IDENT" id="C20">these purified hematopoietic cells</coref>.</sentence>
+<sentence id="S8">We found that <coref min="genes" id="C21"><coref ref="C19" type="IDENT" id="C22">GATA-1</coref> and <coref ref="C14" type="IDENT" id="C23">tal-1</coref> genes</coref> are coexpressed in <coref ref="C18" min="lineages" type="IDENT" id="C24">these three lineages</coref>.</sentence>
+<sentence id="S9">Remarkably, the expression of <coref ref="C21" min="genes" type="IDENT" id="C25">both genes</coref> is downmodulated during erythroid and megakaryocytic terminal maturation.</sentence>
+<sentence id="S10">In <coref ref="C5" min="cells" type="OTHER" id="C26">immature hematopoietic cells</coref>, <coref ref="C25" min="genes" type="IDENT" id="C27"><coref ref="C23" type="IDENT" id="C28">tal-1</coref> and <coref ref="C22" type="IDENT" id="C29">GATA-1</coref> genes</coref> are coexpressed in committed progenitors cells (CD34+/CD38(2+)), whereas <coref ref="C27" type="PRON" id="C30">they</coref> are not detectable in the most primitive cells (CD34(2+)/CD38-).</sentence>
+<sentence id="S11">In contrast, GATA-2 is strongly expressed in both most primitive and committed progenitors cells, whereas GATA-3 is mostly detected in most primitive ones.</sentence>
+<sentence id="S12">Altogether our results strongly suggest that <coref ref="C29" type="IDENT" id="C31">GATA-1</coref> modulates the transcription of <coref ref="C28" type="IDENT" id="C32">tal-1</coref> during the differentiation of <coref ref="C24" min="lineages" type="IDENT" id="C33">the erythroid, megakaryocytic, and basosophilic lineages</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

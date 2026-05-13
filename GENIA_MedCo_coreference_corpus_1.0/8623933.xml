@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8623933">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8623933</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human T lymphotropic virus-I infection of <coref id="C2">human T lymphocytes</coref></coref> induces expression of <coref id="C3">the beta-galactoside-binding lectin</coref>, <coref ref="C3" type="APPOS" id="C4">galectin-3</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="lectins" id="C5">Animal lectins</coref> play important roles in a variety of biological processes via <coref ref="C5" type="PRON" id="C6">their</coref> recognition of glycoconjugates.</sentence>
+<sentence id="S3"><coref ref="C4" type="IDENT" id="C7">Galectin-3</coref> is <coref ref="C3" type="IDENT" id="C8">a beta-galactoside-binding lectin</coref> previously designated as <coref ref="C7" type="IDENT" id="C9">epsilon BP (IgE-binding protein)</coref>, <coref ref="C7" type="IDENT" id="C10">CBP35</coref>, <coref ref="C7" type="IDENT" id="C11">Mac-2</coref>, <coref ref="C7" type="IDENT" id="C12">L-29</coref>, and <coref ref="C7" type="IDENT" id="C13">L-34</coref>, and <coref ref="C7" type="IDENT" id="C14">its</coref> expression has been associated with various physiological and pathological processes, including cell growth, tumor transformation, and metastasis.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C15">Galectin-3</coref> is widely distributed in various tissues and cell types and is expressed in many leukocytes, with the notable exception of B and <coref ref="C2" type="IDENT" id="C16">T lymphocytes</coref>.</sentence>
+<sentence id="S5">We now report that <coref ref="C15" type="IDENT" id="C17">galectin-3</coref> is abundantly expressed in <coref ref="C1" min="cell lines" type="IDENT" id="C18">a number of human T lymphotropic virus (HTLV)-I-infected human T cell lines</coref>, including F6T, HUT 102, K3T, MT-2, and SLB-I, but is not expressed in non-HTLV-I-infected T cell lines such as Jurkat, CEM, and MOLT-4.</sentence>
+<sentence id="S6">In addition, the galectin-3 level was markedly increased in human thymocytes after infection with <coref id="C19">HTLV-I</coref> as compared with uninfected thymocytes.</sentence>
+<sentence id="S7">The up-regulation of <coref id="C20">galectin-3 expression</coref> appeared to correlate well with HTLV-I gene expression, as undetectable or very low levels of <coref ref="C17" type="IDENT" id="C21">galectin-3</coref> were found in <coref min="cell lines" id="C22">the S1T and ATL-1K cell lines</coref>, <coref ref="C22" type="RELAT" id="C23">which</coref> are nonproductively infected with <coref ref="C19" type="IDENT" id="C24">HTLV-I</coref>.</sentence>
+<sentence id="S8">In co-transfection experiments, the galectin-3 promoter was significantly up-regulated by expression vectors encoding <coref min="protein" id="C25">the 40-kd Tax protein</coref>, <coref ref="C25" min="transactivator" type="APPOS" id="C26">a potent transactivator in <coref ref="C24" type="IDENT" id="C27">HTLV-I</coref></coref>.</sentence>
+<sentence id="S9">Analysis of various Tax mutants suggested that galectin-3 promoter induction is dependent on activation of the cyclic-AMP-responsive element binding protein/activation transcription factor family of transcription factors and, to a lesser extent, nuclear factor-kappa B/Rel induction.</sentence>
+<sentence id="S10">Transfection of <coref id="C28">human promonocytic U-937 cells</coref> with an HTLV-I Tax expression vector induced <coref ref="C20" type="IDENT" id="C29">galectin-3 expression</coref> in <coref ref="C28" type="IDENT" id="C30">this cell line</coref>.</sentence>
+<sentence id="S11">Functionally, <coref ref="C21" type="IDENT" id="C31">galectin-3</coref> was shown to activate interleukin-2 production in <coref id="C32">Jurkat T cells</coref>.</sentence>
+<sentence id="S12">Together, these findings raise <coref id="C33">the possibility</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> HTLV-I Tax production induces the transcription and subsequent synthesis and secretion of <coref ref="C31" type="IDENT" id="C35">galectin-3</coref>, <coref ref="C35" type="RELAT" id="C36">which</coref> in turn may further activate <coref ref="C32" type="IDENT" id="C37">these T cells</coref> and contribute to the altered properties of cell growth found in adult T cell leukemia induced by <coref ref="C27" type="IDENT" id="C38">HTLV-I</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

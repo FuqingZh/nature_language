@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8871061">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8871061</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular mechanisms of steroid action: a novel type of cross-talk between <coref id="C1">glucocorticoids</coref> and <coref min="transcription factors" id="C10">NF-kappa B transcription factors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Despite the widespread use of <coref ref="C1" type="IDENT" id="C2">glucocorticoids</coref> in the treatment of diseases characterized by <coref id="C5">inflammation</coref>, <coref min="mechanism(s)" id="C3">the molecular mechanism(s)</coref> by <coref ref="C3" type="RELAT" id="C4">which</coref> these hormones exert this beneficial effect in patients with asthma remains to be elucidated.</sentence>
+<sentence id="S3">Therefore, we have studied the transcriptional regulation of intercellular adhesion molecule-1 (ICAM-1) as adhesion molecules are likely to play a causal role in <coref ref="C5" type="IDENT" id="C6">inflammation</coref> in promoting cell-cell and cell-matrix interactions.</sentence>
+<sentence id="S4">We observed that in a monocytic (U937) and a bronchial epithelial (H292) cell-line dexamethasone strongly suppressed basal and induced ICAM-1 expression.</sentence>
+<sentence id="S5">Subsequent analysis of the human ICAM-1 promoter has revealed that both 12-O-tetradecanoylphorbol 13-acetate (TPA) and tumour necrosis factor-alpha (TNF-alpha) upregulate ICAM-1 expression through the presence of <coref min="sequence" id="C8">a nuclear factor (NF-kappa B) target sequence (TGGAAATTCC)</coref>.</sentence>
+<sentence id="S6">No glucocorticoid recognition sequences are present in this promoter region and dexamethasone is still able to repress transcription when <coref ref="C8" min="sequence" type="IDENT" id="C9">the multimerized NF-kappa B sequence</coref> is transactivated by TNF-alpha upon transfection in 293 cells.</sentence>
+<sentence id="S7">We propose that direct interaction between the glucocorticoid receptor and <coref ref="C10" min="factors" type="IDENT" id="C11">nuclear factor-kappa B factors</coref> is at least a partial explanation for the effects of this hormone in inflammatory diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

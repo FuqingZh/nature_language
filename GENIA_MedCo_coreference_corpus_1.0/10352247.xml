@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10352247">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10352247</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Selection and long-term persistence of reactive CTL clones during an EBV chronic response are determined by avidity, CD8 variable contribution compensating for differences in <coref min="affinities" id="C1">TCR affinities</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent studies have suggested that the diversity of <coref min="repertoire" id="C2">TCR repertoire</coref> after primary immunization is conserved in memory T cells and that a progressive narrowing of <coref ref="C2" min="repertoire" type="IDENT" id="C3">this repertoire</coref> may take place during recall infections.</sentence>
+<sentence id="S3">It now remains to be investigated which parameters determine <coref min="repertoire" id="C4">the repertoire of the memory response</coref> and possibly restrict <coref ref="C4" type="PRON" id="C5">its</coref> diversity after subsequent antigenic challenges.</sentence>
+<sentence id="S4">To address this question, we took advantage of <coref min="panel" id="C6">a panel of CD8+ T cell clones from the joint of a rheumatoid arthritis patient</coref> and selected for <coref ref="C6" type="PRON" id="C7">their</coref> reactivity against a single MHC/peptide complex.</sentence>
+<sentence id="S5">Characterization of both TCR chains documented a great diversity among <coref ref="C6" min="clones" type="IDENT" id="C8">those clones</coref> and the persistence of clonotypes over a 2-yr period.</sentence>
+<sentence id="S6">Strikingly, despite the observed repertoire heterogeneity, <coref ref="C8" min="clones" type="IDENT" id="C9">all clones</coref> displayed a narrow range of MHC/peptide density requirements in cytotoxicity assays (ED50 between 9 and 36 nM).</sentence>
+<sentence id="S7"><coref ref="C1" min="affinities" type="IDENT" id="C10">TCR affinities</coref> were then indirectly estimated by blocking CD8 interaction with an anti-CD8 mAb.</sentence>
+<sentence id="S8">We found a wide range of <coref ref="C10" min="affinities" type="IDENT" id="C11">TCR affinities</coref> among <coref min="clonotypes" id="C12">the different clonotypes</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> segregated with Vbeta usage.</sentence>
+<sentence id="S9">We thus propose that during an in vivo chronic response, a narrow range of avidity of the TCR-CD8 complex conditions long-term clonotype persistence, and that the level of CD8 contribution is adjusted to keep clonotypes with variable TCR affinities within this avidity window.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

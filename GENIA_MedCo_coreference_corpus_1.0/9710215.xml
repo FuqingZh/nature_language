@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9710215">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9710215</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A regulatory element in <coref min="promoter" id="C1">the CD95 (APO-1/Fas) ligand promoter</coref> is essential for responsiveness to TCR-mediated activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Expression of <coref id="C2">the CD95 (APO-1/Fas) ligand (CD95L)</coref> in activated T cells is a major cause of T cell activation-induced apoptosis.</sentence>
+<sentence id="S3">To study the molecular mechanisms of transcriptional control of CD95L expression in <coref id="C3">T cells</coref>, we investigated the human CD95L promoter in <coref ref="C3" type="IDENT" id="C4">Jurkat T cells</coref>.</sentence>
+<sentence id="S4">Deletion studies revealed that the CD95L proximal promoter sequence from -220 to the transcription start site is essential for T cell stimulation-induced expression of <coref ref="C2" type="IDENT" id="C5">CD95L</coref>.</sentence>
+<sentence id="S5">In this study, we discovered <coref min="element" id="C6"><coref min="element" id="C7">a novel regulatory element located at <coref min="-120" id="C8">-120 of <coref ref="C1" min="promoter" type="IDENT" id="C9">the CD95L promoter</coref></coref></coref> <coref ref="C7" type="RELAT" id="C10">which</coref> contains DNA binding sites for SP-1 and <coref min="factor" id="C11">a yet unknown inducible factor</coref></coref>.</sentence>
+<sentence id="S6">Mutation analysis demonstrated that binding of <coref ref="C11" min="factor" type="IDENT" id="C12">the inducible factor</coref> to <coref ref="C8" min="region" type="IDENT" id="C13">the -120 region</coref> is crucial for the biological function of <coref ref="C9" min="promoter" type="IDENT" id="C14">the CD95L promoter</coref> upon T cell stimulation.</sentence>
+<sentence id="S7">The DNA sequence at <coref ref="C13" type="IDENT" id="C15">-120</coref> also contains two DNA motifs homologous to the binding site for <coref id="C16">NF-AT</coref>.</sentence>
+<sentence id="S8"><coref ref="C16" type="IDENT" id="C17">NF-AT</coref> does not directly bind to <coref ref="C6" min="element" type="IDENT" id="C18">this element</coref>.</sentence>
+<sentence id="S9">However, cotransfection studies with an NF-AT expression vector showed that <coref ref="C17" type="IDENT" id="C19">NF-AT</coref> may confer a strong inducible activity to <coref ref="C14" min="promoter" type="IDENT" id="C20">the CD95L promoter</coref> at <coref ref="C15" min="region" type="IDENT" id="C21">this regulatory region</coref>.</sentence>
+<sentence id="S10">Our data also show that the immunosuppressive agent cyclosporin A down-regulates CD95L transcription by inhibiting the function of <coref ref="C18" min="element" type="IDENT" id="C22">this positive regulatory element</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

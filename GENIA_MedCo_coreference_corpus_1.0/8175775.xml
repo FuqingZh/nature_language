@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8175775">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8175775</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="block" id="C1">Functional block</coref> for <coref min="regulation" id="C2">1 alpha,25-dihydroxyvitamin D3-mediated gene regulation</coref> in <coref min="lymphocytes" id="C3">human B lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Elements necessary for <coref min="hormone" id="C4">the steroid hormone 1 alpha,25-dihydroxyvitamin D3 (1 alpha,25-(OH)2D3)</coref> to induce a biological response include <coref min="presence" id="C5">the presence of specific intracellular receptors (vitamin D3 receptors (VDR)) and modulation of gene expression via hormone-activated receptor binding to regulatory regions of target genes</coref>.</sentence>
+<sentence id="S3"><coref ref="C5" min="parameters" type="IDENT" id="C6">These parameters</coref> were examined in normal and Epstein-Barr virus-immortalized human B cells and compared with 1 alpha,25-(OH)2D3-responsive cells of the T and monocytic lineages.</sentence>
+<sentence id="S4">Although resting <coref min="cells" id="C7">tonsillar B cells</coref> did not express <coref id="C8">VDR mRNA</coref>, activation of <coref ref="C7" min="cells" type="IDENT" id="C9">these cells</coref> with interleukin-4 induced VDR in the absence of exogenously supplemented 1 alpha,25-(OH)2D3.</sentence>
+<sentence id="S5">As indicators of hormone-mediated gene regulation we analyzed modulation of <coref id="C10">CD23</coref>, <coref ref="C10" type="APPOS" id="C11">a common B cell/monocyte surface antigen, and 24-hydroxylase</coref>.</sentence>
+<sentence id="S6"><coref ref="C4" type="IDENT" id="C12">1 alpha,25-(OH)2D3</coref> inhibited <coref min="expression" id="C13">CD23 expression</coref> in U937 cells, yet failed to modulate <coref ref="C13" min="expression" type="IDENT" id="C14">CD23 expression</coref> in <coref ref="C3" min="cells" type="IDENT" id="C15">B cells</coref>.</sentence>
+<sentence id="S7">Furthermore, <coref ref="C12" type="IDENT" id="C16">1 alpha,25-(OH)2D3</coref> induced <coref min="expression" id="C17">24-hydroxylase mRNA expression</coref> and <coref min="activity" id="C18">metabolic activity</coref> in both U937 cells and lectin-activated T cells, yet failed to induce <coref ref="C17" type="IDENT" id="C19">24-hydroxylase mRNA</coref> or <coref ref="C18" min="activity" type="IDENT" id="C20"><coref ref="C16" type="PRON" id="C21">its</coref> metabolic activity</coref> in <coref ref="C15" min="cells" type="IDENT" id="C22">B cells</coref>.</sentence>
+<sentence id="S8">These findings suggest that although <coref ref="C22" min="lymphocytes" type="IDENT" id="C23">human B lymphocytes</coref> can express <coref ref="C8" type="IDENT" id="C24">VDR mRNA</coref> and protein, <coref ref="C23" type="PRON" id="C25">they</coref> exhibit <coref ref="C1" min="block" type="IDENT" id="C26">a functional block</coref> for <coref ref="C2" min="regulation" type="IDENT" id="C27">vitamin D-dependent gene regulation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

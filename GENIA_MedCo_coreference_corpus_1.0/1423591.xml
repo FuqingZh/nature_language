@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1423591">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1423591</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="coactivator" id="C1">A novel B cell-derived coactivator</coref> potentiates <coref min="activation" id="C2">the activation of <coref min="promoters" id="C3">immunoglobulin promoters</coref> by octamer-binding transcription factors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="activity" id="C4">A novel B cell-restricted activity</coref>, required for high levels of <coref min="transcription" id="C5">octamer/Oct-dependent transcription from <coref ref="C3" min="promoter" type="OTHER" id="C6">an immunoglobulin heavy chain (IgH) promoter</coref></coref>, was detected in an in vitro system consisting of HeLa cell-derived extracts complemented with fractionated B cell nuclear proteins.</sentence>
+<sentence id="S3">The factor responsible for <coref ref="C4" min="activity" type="IDENT" id="C7">this activity</coref> was designated <coref ref="C1" type="IDENT" id="C8">Oct coactivator from B cells (OCA-B)</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C9">OCA-B</coref> stimulates <coref ref="C5" min="transcription" type="IDENT" id="C10">the transcription from <coref ref="C6" min="promoter" type="IDENT" id="C11">an IgH promoter</coref></coref> in conjunction with either Oct-1 or Oct-2 but shows no significant effect on the octamer/Oct-dependent transcription of the ubiquitously expressed histone H2B promoter and the transcription of USF- and Sp1-regulated promoters.</sentence>
+<sentence id="S5">Taken together, our results suggest that <coref ref="C9" type="IDENT" id="C12">OCA-B</coref> is a tissue-, promoter-, and factor-specific coactivator and that <coref ref="C12" type="IDENT" id="C13">OCA-B</coref> may be a major determinant for <coref ref="C2" min="activation" type="OTHER" id="C14">B cell-specific activation of immunoglobulin promoters</coref>.</sentence>
+<sentence id="S6">In light of the evidence showing physical and functional interactions between Oct factors and <coref ref="C13" type="IDENT" id="C15">OCA-B</coref>, we propose a mechanism of action for <coref ref="C15" type="IDENT" id="C16">OCA-B</coref> and discuss the implications of <coref ref="C16" type="IDENT" id="C17">OCA-B</coref> for the transcriptional regulation of other tissue-specific promoters.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

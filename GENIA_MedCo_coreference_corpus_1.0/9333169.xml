@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9333169">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9333169</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Dominant cytotoxic T lymphocyte response to <coref min="protein" id="C1">the immediate-early trans-activator protein</coref>, <coref ref="C1" type="APPOS" id="C2">BZLF1</coref>, in persistent type A or B Epstein-Barr virus infection.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="carriers" id="C3">Five healthy human leukocyte antigen-B8 (HLA-B8)-positive virus carriers</coref> were studied to investigate the CD8+ cytotoxic T lymphocyte (CTL) response to <coref min="peptide" id="C4">an HLA-B8-restricted peptide</coref>, <coref ref="C4" type="APPOS" id="C5">RAKFKQLLQ</coref>, located in <coref ref="C1" min="protein" type="IDENT" id="C6">the Epstein-Barr virus (EBV) immediate-early trans-activator protein</coref>, <coref ref="C6" type="APPOS" id="C7">BZLF1</coref>.</sentence>
+<sentence id="S3">Of <coref ref="C3" min="carriers" type="IDENT" id="C8">the 5 virus carriers</coref>, 4 were infected with type A and 1 with type B EBV.</sentence>
+<sentence id="S4">Using limiting-dilution analysis of peripheral blood mononuclear cells, a high RAKFKQLLQ-specific CTL precursor frequency was demonstrated after specific peptide or autologous lymphoblastoid cell line stimulation in both type A and type B EBV carriers.</sentence>
+<sentence id="S5">The RAKFKQLLQ-specific CTL precursor frequencies in <coref ref="C8" min="persons" type="IDENT" id="C9">all 5 persons</coref> were at least as dominant as those observed with <coref min="epitopes" id="C10">two other EBV-associated, HLA-B8-restricted latent epitopes</coref>, <coref ref="C10" type="APPOS" id="C11">FLRGRAYGL and QAKWRLQTL</coref>.</sentence>
+<sentence id="S6">These findings show that healthy virus carriers maintain a high frequency of BZLF1-specific memory T cells, potentially to control virus spread from lytically infected cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

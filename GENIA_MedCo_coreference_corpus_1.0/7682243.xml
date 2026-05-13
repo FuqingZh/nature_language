@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7682243">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7682243</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="antagonism" id="C1">Functional antagonism between <coref id="C2">vitamin D3</coref> and <coref id="C3">retinoic acid</coref></coref> in the regulation of <coref min="expression" id="C4"><coref id="C5">CD14</coref> and <coref min="expression" id="C6"><coref id="C7">CD23</coref> expression</coref></coref> during monocytic differentiation of <coref min="cells" id="C8">U-937 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="OTHER" id="C9">1,25 alpha-Dihydroxicholecalciferol (VitD3)</coref> and <coref ref="C3" type="IDENT" id="C10">retinoic acid (RA)</coref> are important regulators of the proliferation and differentiation of several cell types.</sentence>
+<sentence id="S3">This paper describes how the expression of the monocyte-macrophage Ag, <coref ref="C5" type="IDENT" id="C11">CD14</coref>, and the low affinity Fc receptor for IgE, <coref ref="C7" type="IDENT" id="C12">CD23</coref>, were inversely regulated during <coref ref="C2" type="IDENT" id="C13">VitD3-</coref> and <coref ref="C10" type="IDENT" id="C14">RA-</coref>induced monocytic differentiation of human U-937 monoblasts.</sentence>
+<sentence id="S4"><coref id="C15">PMA</coref> induced the expression of both <coref ref="C11" type="IDENT" id="C16">CD14</coref> and CD23 mRNA and protein.</sentence>
+<sentence id="S5">Exposure to <coref ref="C13" type="IDENT" id="C17">VitD3</coref> rapidly induced the de novo expression of CD14 mRNA and protein.</sentence>
+<sentence id="S6">The addition of cycloheximide completely blocked the VitD3 induction of CD14 mRNA expression, indicating that the induction was dependent on ongoing protein synthesis.</sentence>
+<sentence id="S7">While inducing <coref min="expression" id="C18">CD14 expression</coref>, <coref ref="C17" type="IDENT" id="C19">VitD3</coref> concomitantly suppressed the basal, <coref ref="C15" type="IDENT" id="C20">PMA-</coref>, and <coref ref="C10" type="IDENT" id="C21">RA-</coref>inducible CD23 expression in a dose-dependent manner.</sentence>
+<sentence id="S8">In contrast, <coref ref="C8" min="cells" type="OTHER" id="C22">U-937 cells induced by <coref ref="C21" type="IDENT" id="C23">RA</coref></coref> strongly increased <coref ref="C22" type="PRON" id="C24">their</coref> expression of <coref ref="C34" type="IDENT" id="C25">CD23 mRNA and protein</coref>, whereas <coref ref="C23" type="PRON" id="C26">they</coref> completely lacked detectable CD14 cell surface or mRNA expression.</sentence>
+<sentence id="S9">Furthermore, the <coref ref="C19" type="IDENT" id="C27">VitD3-</coref> and <coref ref="C23" min="expression" type="OTHER" id="C28">the <coref ref="C20" type="IDENT" id="C29">PMA-</coref>induced CD14 expression</coref> was inhibited as a temporal consequence of the <coref ref="C23" type="IDENT" id="C30">RA-</coref>induced differentiation.</sentence>
+<sentence id="S10">The results suggest that there exists <coref ref="C1" min="antagonism" type="IDENT" id="C31">a functional antagonism between VitD3 and RA</coref> that may have important implications for the regulation of <coref min="responses" id="C32">certain immune and inflammatory responses</coref> through <coref ref="C32" type="PRON" id="C33">their</coref> inverse effects on <coref ref="C4" min="expression" type="IDENT" id="C34"><coref ref="C16" type="IDENT" id="C35">CD14</coref> and <coref ref="C6" min="expression" type="IDENT" id="C36">CD23 gene expression</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

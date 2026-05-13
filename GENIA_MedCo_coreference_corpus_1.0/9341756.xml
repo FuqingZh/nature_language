@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9341756">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9341756</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of endothelial cell surface adhesion molecules by <coref id="C1">tumor necrosis factor</coref> is blocked by <coref min="inhibitors" id="C2">protein tyrosine phosphatase inhibitors</coref>: role of <coref id="C3">the nuclear transcription factor NF-kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent studies from our laboratory have indicated that <coref ref="C2" min="inhibitors" type="IDENT" id="C4">protein tyrosine phosphatase (PTPase) inhibitors</coref> can down-modulate the tumor necrosis factor (TNF)-mediated activation of <coref ref="C3" type="IDENT" id="C5">the nuclear transcription factor NF-kappa B</coref> in <coref id="C6">ML-1a</coref>, <coref ref="C6" min="cell line" type="APPOS" id="C7">a monocytic cell line</coref> (Singh and Aggarwal, J. Biol. Chem. 1995: 270: 10631).</sentence>
+<sentence id="S3">Since <coref ref="C1" type="IDENT" id="C8">TNF</coref> is one of the major inducers of <coref min="molecules" id="C9">various adhesion molecules in human endothelial cells</coref> and <coref ref="C9" type="PRON" id="C10">their</coref> expression is known to require the activation of <coref ref="C5" type="IDENT" id="C11">NF-kappa B</coref>, we examined the effect of <coref ref="C4" min="inhibitors" type="IDENT" id="C12">PTPase inhibitors</coref> on the TNF-mediated induction of <coref id="C13">intracellular adhesion molecule (ICAM)-1, vascular cell adhesion molecule (VCAM)-1 and endothelial leukocyte adhesion molecule (ELAM)-1</coref>.</sentence>
+<sentence id="S4">Like <coref ref="C6" type="IDENT" id="C14">ML-1a</coref>, human dermal microvessel endothelial cells (MVEC) treated with <coref ref="C8" type="IDENT" id="C15">TNF</coref> rapidly activated (within 30 min) <coref ref="C11" type="IDENT" id="C16">NF-kappa B;</coref> this effect was completely abolished by co-treatment with <coref id="C17">phenylarsine oxide (PAO)</coref>, <coref ref="C17" min="inhibitor" type="APPOS" id="C18">a specific inhibitor of <coref type="IDENT" id="C19">PTPase</coref></coref>.</sentence>
+<sentence id="S5">The induction of <coref ref="C13" type="IDENT" id="C20">ICAM-1, VCAM-1, and ELAM-1</coref> by TNF in <coref id="C21">MVEC</coref> occurred within 6 h and was also completely down-regulated by <coref ref="C17" type="IDENT" id="C22">PAO</coref> in a dose-dependent manner.</sentence>
+<sentence id="S6"><coref ref="C22" type="IDENT" id="C23">PAO</coref> was found to be effective even when added 3 h after <coref ref="C15" type="IDENT" id="C24">TNF</coref>, suggesting a rapid mode of action of <coref ref="C23" min="inhibitor" type="IDENT" id="C25">this inhibitor</coref>.</sentence>
+<sentence id="S7">Besides <coref ref="C25" type="IDENT" id="C26">PAO</coref>, other inhibitors of <coref ref="C19" type="IDENT" id="C27">PTPase</coref>, including pervanadate and diamide, also blocked TNF-dependent NF-kappa B activation and induction of <coref ref="C20" min="proteins" type="IDENT" id="C28">all the three adhesion proteins</coref>.</sentence>
+<sentence id="S8">Consistent with these results, the attachment of monocytes to <coref ref="C21" type="IDENT" id="C29">MVEC</coref> was also blocked by <coref ref="C12" min="inhibitors" type="IDENT" id="C30">the PTPase inhibitors</coref>.</sentence>
+<sentence id="S9">Thus, overall, our results demonstrate that <coref ref="C27" type="IDENT" id="C31">a PTPase</coref> is involved either directly or indirectly in the pathway leading to the induction of endothelial cell adhesion molecules by <coref ref="C24" type="IDENT" id="C32">TNF</coref>.</sentence>
+<sentence id="S10">Because of <coref ref="C31" type="PRON" id="C33">their</coref> role in cell adhesion, <coref ref="C31" type="IDENT" id="C34">PTPase</coref> may provide a novel target of drug development for treatment of inflammation, atherogenesis, and tumor metastasis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

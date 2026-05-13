@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9099800">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9099800</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factors" id="C1">Transcription factors</coref> required for lymphoid lineage commitment.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Intimate interactions between <coref min="cells" id="C2">multipotential hemopoietic stem cells</coref> and <coref min="microenvironment" id="C3"><coref ref="C2" type="PRON" id="C4">their</coref> microenvironment</coref> work towards redefining the identity and the differentiative fate of <coref ref="C2" min="cells" type="IDENT" id="C5">these primitive cells</coref>.</sentence>
+<sentence id="S3"><coref min="cues" id="C6">Molecular cues delivered by <coref ref="C3" type="IDENT" id="C7">the microenvironment</coref></coref> frequently act in an instructive fashion by initiating <coref min="pathways" id="C8">intracellular signaling pathways</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> ultimately target <coref ref="C1" min="transcription factors" type="IDENT" id="C10">a select group of transcription factors</coref>.</sentence>
+<sentence id="S4"><coref ref="C6" min="regulators" type="IDENT" id="C11">These transcriptional regulators</coref> in turn trigger <coref min="changes" id="C12">a cascade of genetic changes</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> ultimately determine the course of <coref ref="C5" type="IDENT" id="C14">the cells</coref> during differentiation.</sentence>
+<sentence id="S5">Gene inactivation studies on <coref min="genes" id="C15">the PU.1, Ikaros and GATA-3 genes</coref> have revealed that <coref ref="C15" type="PRON" id="C16">their</coref> encoded factors are essential for the earliest commitment step into the B and T lymphoid lineages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

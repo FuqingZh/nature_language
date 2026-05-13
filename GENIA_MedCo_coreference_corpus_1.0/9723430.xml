@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9723430">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9723430</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Calcineurin and the biological effect of cyclosporine and tacrolimus.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The mechanism of the immunosuppressive effect of <coref id="C1"><coref id="C2">CyA</coref> and <coref id="C3">FK 506</coref></coref> can be monitored in vivo in humans.</sentence>
+<sentence id="S3">The picture emerging is of a close relationship between drug concentrations and <coref min="inhibition" id="C4">CN inhibition</coref>.</sentence>
+<sentence id="S4">But many puzzles of <coref ref="C1" type="IDENT" id="C5">the drugs</coref> remain.</sentence>
+<sentence id="S5">What is the role of <coref ref="C2" type="IDENT" id="C6">CyA</coref> in the activation of transforming growth factor-beta (TGF-beta), particularly in relationship to nephrotoxicity and fibrogenesis?</sentence>
+<sentence id="S6">How important are <coref min="effects" id="C7">the anti-inflammatory (non T) effects of <coref ref="C6" type="IDENT" id="C8">CyA</coref></coref>, and which cells do <coref ref="C7" type="PRON" id="C9">they</coref> operate in?</sentence>
+<sentence id="S7">Are there effects of <coref ref="C5" type="IDENT" id="C10"><coref ref="C8" type="IDENT" id="C11">CyA</coref> and <coref ref="C3" type="IDENT" id="C12">FK 506</coref></coref> all attributable to <coref ref="C4" min="inhibition" type="IDENT" id="C13">CN inhibition</coref>, and how much of <coref ref="C10" type="PRON" id="C14">them</coref> are mediated through the NFATC family of transcription factors?</sentence>
+<sentence id="S8">Finally, it would be useful to know what the inhibitory effects of <coref ref="C11" type="IDENT" id="C15">CyA</coref> are on tolerance and negative regulatory events.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

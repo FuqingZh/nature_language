@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9218843">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9218843</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Rescue by cytokines of <coref min="death" id="C1">apoptotic cell death induced by IL-2 deprivation of <coref min="clones" id="C2">human antigen-specific T cell clones</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The control of cell survival and <coref ref="C1" min="death" type="IDENT" id="C3">cell death</coref> is of central importance in tissues with high cell turnover such as the lymphoid system.</sentence>
+<sentence id="S3">We have examined the effect of cytokines on <coref min="apoptosis" type="IDENT" id="C4">IL-2 deprivation-induced apoptosis of human antigen-specific T helper clones</coref> with different cytokine production profiles.</sentence>
+<sentence id="S4">We found that <coref id="C5">IL-2</coref>, interferon-alpha (IFN-alpha), and IFN-beta inhibited <coref ref="C4" min="apoptosis" type="IDENT" id="C6">IL-2 deprivation apoptosis</coref> in Th0, Th1, and Th2 clones.</sentence>
+<sentence id="S5">We also found that <coref ref="C5" type="IDENT" id="C7">IL-2</coref> protects <coref ref="C2" min="clones" type="IDENT" id="C8">T cell clones</coref> from <coref ref="C6" min="apoptosis" type="IDENT" id="C9">IL-2 deprivation apoptosis</coref> accompanying active proliferation and enhanced expression of P53, Rb and Bcl-xL proteins.</sentence>
+<sentence id="S6">In contrast, IFN-alpha/beta rescued <coref ref="C8" min="clones" type="IDENT" id="C10">T cell clones</coref> from <coref ref="C9" type="IDENT" id="C11">apoptosis</coref> without active proliferation, and expression of apoptosis-associated proteins tested so far was unaffected.</sentence>
+<sentence id="S7">This may be due to <coref id="C12">the fact</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> T cells treated with <coref ref="C7" type="IDENT" id="C14">IL-2</coref> contained <coref ref="C10" type="PRON" id="C15">those</coref> located in S + G2/M phases of the cell cycle, whereas the vast majority of T cells treated with IFN-alpha/beta were located in G0/G1 phase.</sentence>
+<sentence id="S8">IFN-alpha/beta specifically induced tyrosine phosphorylation and translocation into nucleus of signal transducers and activators of transcription (STAT) 2 protein in <coref ref="C10" min="clones" type="IDENT" id="C16">the T cell clones</coref>.</sentence>
+<sentence id="S9">In addition, over-expression of STAT2 by transfection of the cDNA prevented <coref ref="C11" min="apoptosis" type="IDENT" id="C17">apoptosis of <coref ref="C16" min="clones" type="IDENT" id="C18">the T cell clones</coref></coref>.</sentence>
+<sentence id="S10">Our present study shows that IFN-alpha and -beta mediate anti-apoptotic effect through <coref min="pathways" id="C19">other pathways</coref> than <coref ref="C19" type="PRON" id="C20">that</coref> of <coref ref="C14" type="IDENT" id="C21">IL-2</coref> in growth factor deprivation apoptosis.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

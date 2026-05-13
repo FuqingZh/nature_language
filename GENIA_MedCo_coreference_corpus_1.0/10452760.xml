@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10452760">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10452760</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Signal transduction pathways triggered by <coref id="C6">the FcepsilonRIIb receptor (CD23)</coref> in <coref min="monocytes" id="C9">human monocytes</coref> lead to nuclear factor-kappaB activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref min="macrophages" id="C1">Alveolar macrophages</coref> play a key role in the initiation of the inflammatory reaction of allergic asthma.</sentence>
+<sentence id="S3"><coref ref="C1" min="macrophages" type="IDENT" id="C2">Alveolar macrophages</coref> and peripheral blood monocytes are activated when IgE/allergen immune complexes bind to <coref ref="C6" type="IDENT" id="C7">the CD23 receptor</coref>, <coref ref="C7" type="RELAT" id="C32">which</coref> leads to the production of inflammatory cytokines.</sentence>
+<sentence id="S4">OBJECTIVE: We sought to investigate the molecular mechanisms regulating this early inflammatory response.</sentence>
+<sentence id="S5">We have focused on the study of the signal transduction pathways triggered by <coref ref="C7" type="IDENT" id="C8">CD23</coref> in <coref ref="C9" min="monocytes" type="IDENT" id="C10">human monocytes</coref> and <coref min="cell line" id="C4">the promonocytic cell line U937</coref>.</sentence>
+<sentence id="S6">METHODS: <coref ref="C8" type="IDENT" id="C12">CD23</coref> was cross-linked in <coref ref="C10" min="monocytes" type="IDENT" id="C11">human monocytes</coref> and <coref ref="C4" type="IDENT" id="C5">U937 cells</coref> with IgE immune complexes.</sentence>
+<sentence id="S7">Surface expression of <coref ref="C12" type="IDENT" id="C13">CD23</coref> was determined by FACS analysis.</sentence>
+<sentence id="S8">Transcription factor activation and gene transcription were studied by gel-shift assays and Northern blot analysis, respectively.</sentence>
+<sentence id="S9">IkappaBalpha phosphorylation and degradation was analyzed by Western blot.</sentence>
+<sentence id="S10">RESULTS: Nuclear factor (NF)-kappaB is the main transcription factor involved in <coref min="activation" id="C33">the gene activation</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> follows CD23 cross-linking in <coref ref="C11" type="IDENT" id="C30">monocytes</coref>.</sentence>
+<sentence id="S11"><coref ref="C13" type="OTHER" id="C17">CD23-</coref>induced NF-kappaB is a heterodimer composed of p65/p50 subunits.</sentence>
+<sentence id="S12"><coref min="translocation" id="C37">NF-kappaB nuclear translocation</coref> is secondary to the phosphorylation and subsequent degradation of <coref min="nuclear" id="C19">the NF-kappaB inhibitory molecule IkappaBalpha</coref>.</sentence>
+<sentence id="S13">Tyrosine kinase-dependent, and not protein kinase C-dependent, pathways mediate <coref ref="C17" type="IDENT" id="C35">CD23-</coref>triggered NF-kappaB activation but do not participate in the direct phosphorylation of <coref ref="C19" type="IDENT" id="C26">IkappaBalpha</coref>.</sentence>
+<sentence id="S14"><coref ref="C26" type="IDENT" id="C22">IkappaBalpha</coref> degradation and <coref ref="C37" min="translocation" type="IDENT" id="C23">NF-kappaB nuclear translocation</coref> correlate with transcriptional activation of the inflammatory cytokines TNF-alpha and IL-1beta.</sentence>
+<sentence id="S15">CONCLUSIONS: NF-kappaB is the main transcription factor involved in the signal transduction pathway of <coref ref="C35" type="IDENT" id="C25">CD23</coref> in <coref ref="C30" type="IDENT" id="C31">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

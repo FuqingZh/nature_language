@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7499266">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7499266</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="kinase" id="C1">an I kappa B alpha-associated protein kinase</coref> in <coref min="cell line" id="C2">a human monocytic cell line</coref> and determination of <coref min="sites" id="C3"><coref ref="C1" type="PRON" id="C4">its</coref> phosphorylation sites on <coref id="C5">I kappa B alpha</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">Nuclear factor kappa B (NF-kappa B)</coref> is stored in the cytoplasm as an inactive form through interaction with I kappa B.</sentence>
+<sentence id="S3">Stimulation of cells leads to <coref min="phosphorylation" id="C7">a rapid phosphorylation of <coref ref="C5" type="IDENT" id="C8">I kappa B alpha</coref></coref>, <coref ref="C7" type="RELAT" id="C9">which</coref> is presumed to be important for the subsequent degradation.</sentence>
+<sentence id="S4">We have recently reported the establishment of a lipopolysaccharide (LPS)-dependent cell-free activation system of <coref ref="C6" type="IDENT" id="C10">NF-kappa B</coref> in association with the induction of I kappa B alpha phosphorylation.</sentence>
+<sentence id="S5">In this study, we have identified <coref ref="C1" min="kinase" type="IDENT" id="C11"><coref id="C12">a kinase</coref> in cell extracts from <coref ref="C2" min="cell line" type="IDENT" id="C13">the LPS-stimulated human monocytic cell line</coref>, <coref ref="C13" type="APPOS" id="C14">THP-1</coref>, <coref ref="C12" type="RELAT" id="C15">that</coref> specifically binds and phosphorylates <coref ref="C8" type="IDENT" id="C16">I kappa B alpha</coref></coref>.</sentence>
+<sentence id="S6">LPS stimulation transiently enhanced the I kappa B alpha-bound kinase activity in <coref ref="C13" min="cells" type="IDENT" id="C17">THP-1 cells</coref>.</sentence>
+<sentence id="S7">Mutational analyses of <coref ref="C16" type="IDENT" id="C18">I kappa B alpha</coref> and competition experiments with the synthetic peptides identified <coref ref="C3" min="sites" type="IDENT" id="C19">major phosphorylation sites by <coref min="kinase" id="C20">the bound kinase</coref></coref> as Ser and Thr residues in <coref min="domain" id="C21">the C-terminal acidic domain of <coref ref="C18" type="IDENT" id="C22">I kappa B alpha</coref></coref>.</sentence>
+<sentence id="S8">Moreover, we show that the peptide, corresponding to <coref ref="C21" min="domain" type="IDENT" id="C23">the C-terminal acidic domain of <coref ref="C22" type="IDENT" id="C24">I kappa B alpha</coref></coref>, blocked the LPS-induced NF-kappa B activation as well as inducible phosphorylation of endogenous I kappa B alpha in a cell-free system using <coref ref="C17" min="cells" type="IDENT" id="C25">THP-1 cells</coref>.</sentence>
+<sentence id="S9">These results suggested that <coref ref="C20" min="kinase" type="IDENT" id="C26">the bound kinase</coref> is involved in the signaling pathway of LPS by inducing the phosphorylation of <coref ref="C23" min="domain" type="IDENT" id="C27">the C-terminal region of <coref ref="C24" type="IDENT" id="C28">I kappa B alpha</coref></coref> and subsequent dissociation of the NF-kappa B.I kappa B alpha complex.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

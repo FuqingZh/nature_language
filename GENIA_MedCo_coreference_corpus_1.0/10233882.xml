@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10233882">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10233882</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An essential role for <coref id="C1">NF-kappaB</coref> in human CD34(+) bone marrow cell survival.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">The transcription factor</coref>, <coref ref="C2" type="APPOS" id="C3">NF-kappaB</coref>, is important for T-cell activation, B-cell maturation, and human immunodeficiency virus transcription and plays a role in alternatively mediating and protecting against apoptosis in a variety of cell types.</sentence>
+<sentence id="S3">However, a role for <coref ref="C2" type="IDENT" id="C4">NF-kappaB</coref> in <coref min="cells" id="C5">human CD34(+) bone marrow cells</coref> has not been described.</sentence>
+<sentence id="S4">We provide <coref id="C6">evidence</coref> here <coref ref="C6" type="RELAT" id="C7">that</coref> virtually <coref ref="C5" min="cells" type="IDENT" id="C8">all human CD34(+) bone marrow cells</coref> express <coref id="C9">NF-kappaB</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> can be activated by exposure to phorbol 12-myristate 13-acetate and a variety of cytokines, eg, tumor necrosis factor alpha, interleukin-3, and granulocyte-macrophage colony-stimulating factor.</sentence>
+<sentence id="S5">In addition, we demonstrate that <coref ref="C4" type="IDENT" id="C11">NF-kappaB</coref> may be required for human CD34(+) bone marrow cell clonogenic function and survival.</sentence>
+<sentence id="S6">These results offer insight into a new role for <coref ref="C11" type="IDENT" id="C12">NF-kappaB</coref> in maintaining survival and function in hematopoietic stem and progenitor cells and suggest that proposed strategies involving inhibition of NF-kappaB activation as an adjunct to cancer chemotherapy should be approached with caution.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

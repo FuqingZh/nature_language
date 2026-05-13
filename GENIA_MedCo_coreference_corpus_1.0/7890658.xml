@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7890658">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7890658</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of <coref min="element" id="C1">human TR2 orphan receptor response element</coref> in the transcriptional initiation site of the simian virus 40 major late promoter [published erratum appears in J Biol Chem 1995 Nov 3;270(44):26721]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="element" type="IDENT" id="C2">A DNA response element (TR2RE-SV40) for <coref min="receptor" id="C3">the TR2 orphan receptor</coref></coref>, <coref ref="C3" min="member" type="APPOS" id="C4">a member of the steroid-thyroid hormone receptor superfamily</coref>, has been identified in the simian virus 40 (SV40) +55 region (nucleotide numbers 368-389, 5'-GTTAAGGTTCGTAGGTCATGGA-3').</sentence>
+<sentence id="S3">Electrophoretic mobility shift assay, using in vitro translated TR2 orphan receptor with a molecular mass of 67 kilodaltons, showed a specific binding with high affinity (dissociation constant = 9 nM) for this DNA sequence.</sentence>
+<sentence id="S4">DNA-swap experiments using chloramphenicol acetyl-transferase assay demonstrated that androgen can suppress the transcriptional activities of SV40 early promoter via the interaction between <coref ref="C2" type="IDENT" id="C5">this TR2RE-SV40</coref> and the chimeric receptor AR/TR2/AR with the DNA-binding domain of <coref ref="C3" min="receptor" type="IDENT" id="C6">the TR2 orphan receptor</coref> flanked by the N-terminal and androgen-binding domains of the androgen receptor.</sentence>
+<sentence id="S5">In addition, <coref ref="C5" type="IDENT" id="C7">this TR2RE-SV40</coref> can function as a repressor to suppress the transcriptional activities of both SV40 early and late promoters.</sentence>
+<sentence id="S6">Together, these data suggest <coref ref="C7" type="IDENT" id="C8">the TR2RE-SV40</coref> may represent <coref ref="C2" min="element" type="IDENT" id="C9">the first identified natural DNA response element for <coref ref="C6" min="receptor" type="IDENT" id="C10">the TR2 orphan receptor</coref></coref> <coref ref="C9" type="RELAT" id="C11">that</coref> may function as a repressor for the SV40 gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

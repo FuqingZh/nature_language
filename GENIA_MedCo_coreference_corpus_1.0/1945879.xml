@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1945879">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1945879</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">One base pair change abolishes <coref min="activity" id="C1">the T cell-restricted activity</coref> of a kB-like proto-enhancer element from the interleukin 2 promoter.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The inducible, T cell-specific enhancers of <coref min="genes" id="C2">murine and human Interleukin 2 (Il-2) genes</coref> contain <coref id="C3">the kB-like sequence GGGATTTCACC</coref> as an essential cis-acting enhancer motif.</sentence>
+<sentence id="S3">When cloned in multiple copies this so-called <coref id="C4">TCEd (distal T cell element)</coref> acts as an inducible proto-enhancer element in <coref min="cells" id="C5">E14 T lymphoma cells</coref>, but not in <coref min="cells" id="C6">HeLa cells</coref>.</sentence>
+<sentence id="S4">In extracts of induced, <coref ref="C2" type="IDENT" id="C7">Il-2</coref> secreting <coref ref="C5" min="cells" type="IDENT" id="C8">El4 cells</coref> three individual protein factors bind to <coref min="DNA" id="C9"><coref ref="C4" type="IDENT" id="C10">TCEd</coref> DNA</coref>.</sentence>
+<sentence id="S5">The binding of <coref ref="C12" min="factor" type="APPOS" id="C11">the most prominent factor</coref>, named <coref id="C12">TCF-1 (T cell factor 1)</coref>, is correlated with the proto-enhancer activity of <coref ref="C10" type="IDENT" id="C13">TCEd</coref>.</sentence>
+<sentence id="S6"><coref ref="C12" type="IDENT" id="C14">TCF-1</coref> consists of <coref min="polypeptides" id="C15">two polypeptides of about 50 kD and 105 kD</coref>; <coref ref="C15" type="OTHER" id="C16">the former</coref> seems to be related to the 50 kD polypeptide of <coref id="C17">NF-kB</coref>.</sentence>
+<sentence id="S7"><coref ref="C17" type="OTHER" id="C18">Purified NF-kB</coref> is also able to bind to <coref ref="C13" type="IDENT" id="C19">the TCEd</coref>, but <coref ref="C14" type="IDENT" id="C20">TCF-1</coref> binds stronger than <coref ref="C17" type="IDENT" id="C21">NF-kB</coref> to <coref ref="C9" min="DNA" type="IDENT" id="C22"><coref ref="C19" type="IDENT" id="C23">TCEd</coref> DNA</coref>.</sentence>
+<sentence id="S8">The conversion of <coref ref="C23" type="IDENT" id="C24">the TCEd</coref> to a 'perfect' NF-kB binding site leads to a tighter binding of <coref ref="C21" type="IDENT" id="C25">NF-kB</coref> to <coref ref="C22" min="DNA" type="IDENT" id="C26"><coref ref="C24" type="IDENT" id="C27">TCEd</coref> DNA</coref> and, as a functional consequence, to the activity of the 'converted' TCEd motifs in <coref ref="C6" min="cells" type="IDENT" id="C28">HeLa cells</coref>.</sentence>
+<sentence id="S9">Thus, the substitution of the underlined A residue to a C within <coref ref="C3" min="motif" type="IDENT" id="C29">the GGGATTTCACC motif</coref> abolishes <coref ref="C29" type="PRON" id="C30">its</coref> <coref ref="C1" min="activity" type="IDENT" id="C31">T cell-restricted activity</coref> and leads to <coref ref="C29" type="PRON" id="C32">its</coref> functioning in both <coref ref="C8" min="cells" type="IDENT" id="C33">El4 cells</coref> and <coref ref="C28" min="cells" type="IDENT" id="C34">HeLa cells</coref>.</sentence>
+<sentence id="S10">These results indicate that lymphocyte-specific factors binding to <coref ref="C27" type="IDENT" id="C35">the TCEd</coref> are involved in the control of T cell specific-transcription of <coref ref="C7" min="gene" type="IDENT" id="C36">the Il-2 gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

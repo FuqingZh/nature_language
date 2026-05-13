@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1375324">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1375324</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="promoter" id="C1">The promoter of <coref id="C2">the CD19 gene</coref></coref> is a target for <coref id="C3">the B-cell-specific transcription factor BSAP</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The CD19 protein is expressed on the surface of all B-lymphoid cells with the exception of terminally differentiated plasma cells and has been implicated as a signal-transducing receptor in the control of proliferation and differentiation.</sentence>
+<sentence id="S3">Here we demonstrate complete correlation between the expression pattern of <coref ref="C2" type="IDENT" id="C4">the CD19 gene</coref> and <coref ref="C3" type="IDENT" id="C5">the B-cell-specific transcription factor BSAP</coref> in a large panel of B-lymphoid cell lines.</sentence>
+<sentence id="S4"><coref ref="C4" min="CD19 gene" type="OTHER" id="C6">The human CD19 gene</coref> has been cloned, and <coref min="sites" id="C7">several BSAP-binding sites</coref> have been mapped by in vitro protein-DNA binding studies.</sentence>
+<sentence id="S5">In particular, <coref ref="C7" min="site" type="OTHER" id="C8">a high-affinity BSAP-binding site</coref> instead of a TATA sequence is located in the -30 promoter region upstream of a cluster of heterogeneous transcription start sites.</sentence>
+<sentence id="S6">Moreover, <coref ref="C8" min="site" type="IDENT" id="C9">this site</coref> is occupied by <coref ref="C5" type="IDENT" id="C10">BSAP</coref> in vivo in a CD19-expressing B-cell line but not in plasma or HeLa cells.</sentence>
+<sentence id="S7"><coref ref="C9" min="site" type="IDENT" id="C11">This high-affinity site</coref> has been conserved in <coref ref="C1" min="promoters" type="OTHER" id="C12">the promoters of <coref ref="C4" min="CD19 genes" type="OTHER" id="C13">both human and mouse CD19 genes</coref></coref> and was furthermore shown to confer B-cell specificity to a beta-globin reporter gene in transient transfection experiments.</sentence>
+<sentence id="S8">In addition, <coref ref="C10" type="IDENT" id="C14">BSAP</coref> was found to be <coref min="DNA-binding activity" id="C15">the only abundant DNA-binding activity of B-cell nuclear extracts</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> interacts with <coref ref="C1" min="promoter" type="IDENT" id="C17">the CD19 promoter</coref>.</sentence>
+<sentence id="S9">Together, this evidence strongly implicates <coref ref="C14" type="IDENT" id="C18">BSAP</coref> in the regulation of <coref ref="C4" type="IDENT" id="C19">the CD19 gene</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

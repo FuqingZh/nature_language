@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7873876">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7873876</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Deleted chromosome 20 from <coref id="C2">a patient with <coref id="C3">Alagille syndrome</coref></coref></coref> isolated in a cell hybrid through leucine transport selection: study of three candidate genes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="syndrome" type="IDENT" id="C4">Alagille syndrome (AGS)</coref> is a well-defined genetic entity assigned to <coref id="C5">the short arm of Chromosome (Chr) 20</coref> by a series of observations of AGS patients associated with microdeletions in this region.</sentence>
+<sentence id="S3">By fusing <coref id="C6">lymphoblastoid cells of <coref ref="C2" min="patient" type="IDENT" id="C7">an AGS patient</coref></coref> <coref ref="C6" type="RELAT" id="C8">that</coref> exhibited a microdeletion in <coref ref="C5" min="arm" type="IDENT" id="C9">the short arm of Chr 20</coref> encompassing bands p11.23 to p12.3 with rodent thermosensitive mutant cells (CHOtsH1-1) deficient in-leucyl-tRNA synthetase, we isolated <coref id="C10">a somatic cell hybrid</coref> segregating <coref ref="C1" type="IDENT" id="C11">the deleted human Chr 20</coref>.</sentence>
+<sentence id="S4"><coref ref="C10" type="IDENT" id="C12">This hybrid clone</coref>, <coref ref="C12" type="APPOS" id="C13">designated NR2</coref>, was characterized by several methods, including PCR, with <coref id="C14">eight pairs of oligonucleotides mapped to Chr 20</coref>: <coref ref="C14" type="IDENT" id="C15">D20S5, D20S41, D20S42, D20S56, D20S57, D20S58, adenosine deaminase (ADA), and Prion protein (PRIP)</coref>; Restriction Fragment Length Polymorphism (RFLP) analyses with four genomic anonymous probes (D20S5, cD3H12, D20S17, D20S18); and fluorescent in situ hybridization (FISH) with total human DNA and <coref id="C16">D20Z1</coref>, <coref ref="C16" type="APPOS" id="C17">a sequence specific to the human Chr 20 centromere</coref>, as probes.</sentence>
+<sentence id="S5"><coref ref="C12" type="IDENT" id="C18">The NR2 hybrid</coref> allowed us to exclude <coref id="C19">three candidate genes for <coref ref="C4" type="IDENT" id="C20">AGS</coref></coref>: <coref ref="C19" type="IDENT" id="C21">hepatic nuclear factor 3 beta (HNF3 beta), paired box 1 (PAX1), and cystatin C (CST3)</coref> as shown by <coref ref="C21" type="PRON" id="C22">their</coref> localization outside of the deletion.</sentence>
+<sentence id="S6"><coref ref="C18" min="hydrid" type="IDENT" id="C23">The NR2 hybrid</coref> is a powerful tool for the mapping of new probes of <coref id="C24">this region</coref>, as well as for obtaining new informative probes specific for the deletion by subtractive cloning of <coref ref="C24" min="region" type="IDENT" id="C25">the region</coref>.</sentence>
+<sentence id="S7">Such markers will be useful for linkage analysis and screening of cDNA libraries.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

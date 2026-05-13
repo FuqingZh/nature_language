@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10209041">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10209041</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">GrpL</coref>, <coref ref="C1" min="protein" type="APPOS" id="C2">a Grb2-related adaptor protein</coref>, interacts with <coref id="C3">SLP-76</coref> to regulate nuclear factor of activated T cell activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Propagation of signals from the T cell antigen receptor (TCR) involves a number of adaptor molecules.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C4">SH2 domain-containing protein 76 (SLP-76)</coref> interacts with the guanine nucleotide exchange factor Vav to activate <coref id="C5">the nuclear factor of activated cells (NF-AT)</coref>, and <coref ref="C5" type="PRON" id="C6">its</coref> expression is required for normal T cell development.</sentence>
+<sentence id="S4">We report the cloning and characterization of <coref ref="C1" type="IDENT" id="C7">a novel Grb2-like adaptor molecule designated as Grb2-related protein of the lymphoid system (GrpL)</coref>.</sentence>
+<sentence id="S5">Expression of <coref ref="C7" type="IDENT" id="C8">GrpL</coref> is restricted to hematopoietic tissues, and <coref ref="C8" type="PRON" id="C9">it</coref> is distinguished from <coref id="C10">Grb2</coref> by having a proline-rich region.</sentence>
+<sentence id="S6"><coref ref="C8" type="IDENT" id="C11">GrpL</coref> can be coimmunoprecipitated with <coref ref="C4" type="IDENT" id="C12">SLP-76</coref> but not with Sos1 or Sos2 from Jurkat cell lysates.</sentence>
+<sentence id="S7">In contrast, <coref ref="C10" type="IDENT" id="C13">Grb2</coref> can be coimmunoprecipitated with Sos1 and Sos2 but not with <coref ref="C12" type="IDENT" id="C14">SLP-76</coref>.</sentence>
+<sentence id="S8">Moreover, tyrosine-phosphorylated LAT/pp36/38 in detergent lysates prepared from anti-CD3 stimulated T cells associated with <coref ref="C13" type="IDENT" id="C15">Grb2</coref> but not GrpL.</sentence>
+<sentence id="S9">These data reveal the presence of distinct complexes involving GrpL and Grb2 in <coref min="cells" id="C16">T cells</coref>.</sentence>
+<sentence id="S10">A functional role of the GrpL-SLP-76 complex is suggested by the ability of <coref ref="C11" type="IDENT" id="C17">GrpL</coref> to act alone or in concert with <coref ref="C14" type="IDENT" id="C18">SLP-76</coref> to augment NF-AT activation in <coref ref="C16" min="cells" type="IDENT" id="C19">Jurkat T cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

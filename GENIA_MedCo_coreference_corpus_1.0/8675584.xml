@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8675584">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8675584</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C3">Glucocorticoids</coref> and <coref id="C6">interferon-alpha</coref> in <coref id="C2">the acquired immunodeficiency syndrome</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Some patients with <coref ref="C2" type="IDENT" id="C1">acquired immunodeficiency syndrome (AIDS)</coref> develop glucocorticoid resistance characterized by low receptor affinity (Kd) for <coref ref="C3" type="IDENT" id="C4">glucocorticoids</coref> in mononuclear, cells and high values of <coref id="C16">ACTH</coref> and <coref id="C13">cortisol</coref>.</sentence>
+<sentence id="S3">As <coref ref="C4" type="IDENT" id="C5">glucocorticoids</coref> regulate <coref min="production" id="C10">interferon-alpha (IFN alpha) production</coref>, we hypothesized that <coref ref="C6" type="IDENT" id="C7">IFN alpha</coref>, <coref ref="C7" min="cytokine" type="APPOS" id="C8">a cytokine produced predominantly by <coref id="C43">monocytes</coref> in <coref ref="C1" type="IDENT" id="C9">AIDS</coref></coref>, should be increased in <coref ref="C13" type="IDENT" id="C15">cortisol-</coref>resistant AIDS, attributing the lack of cortisol inhibition to <coref ref="C10" min="production" type="IDENT" id="C11">IFN alpha production</coref>.</sentence>
+<sentence id="S4">Therefore, we examined glucocorticoid receptor characteristics on monocytes by [3H]dexamethasone binding and measured <coref ref="C7" type="IDENT" id="C12">IFN alpha</coref>, <coref ref="C15" type="IDENT" id="C14">cortisol</coref>, and <coref ref="C16" type="IDENT" id="C17">ACTH</coref> in <coref min="patients" id="C18">AIDS patients with (AIDS-GR)</coref> or <coref id="C41">without glucocorticoid resistance (AIDS-C)</coref> and <coref id="C42">controls (C)</coref>.</sentence>
+<sentence id="S5">Monocytes of <coref ref="C18" min="patients" type="IDENT" id="C19">AIDS-GR patients</coref> had <coref min="receptor" id="C20">a receptor Kd of 10.5 +/- 4.2 nmol/L</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> was higher than <coref ref="C20" type="PRON" id="C22">that</coref> in <coref ref="C41" min="group" type="IDENT" id="C24">the AIDS-C group</coref> (2.9 +/- 0.8 nmol/L) and normal subjects (2.0 +/- 0.8 nmol/L; P &lt; 0.01).</sentence>
+<sentence id="S6">IFN alpha levels were increased in <coref ref="C19" min="group" type="IDENT" id="C25">the AIDS-GR group</coref> (17 +/- 6 vs. 4 +/- 1 U/mL in <coref ref="C24" min="group" type="IDENT" id="C26">the AIDS-C group</coref> and 2 +/- 0.5 U/mL in <coref ref="C42" min="group" type="IDENT" id="C31">the C group;</coref> P &lt; 0.01).</sentence>
+<sentence id="S7">Correlations were found between plasma IFN alpha and receptor Kd on <coref ref="C43" type="IDENT" id="C40">monocytes</coref> of <coref ref="C26" type="IDENT" id="C27">AIDS-GR</coref> (r = 0.77) and between <coref ref="C12" type="IDENT" id="C28">IFN alpha</coref> and plasma cortisol in <coref ref="C27" type="IDENT" id="C29">the same group</coref> (r = 0.74).</sentence>
+<sentence id="S8">The poly(I)-poly(C)-induced IFN alpha production by <coref ref="C40" type="IDENT" id="C38">monocytes</coref> was inhibited by <coref ref="C5" type="IDENT" id="C30">glucocorticoids</coref> in <coref ref="C26 C31" min="groups" type="WHOLE-PART" id="C32">the C and AIDS-C groups</coref> (approximately 80% inhibition in both groups); the effect was reversed by the receptor antagonist RU-38486.</sentence>
+<sentence id="S9">By contrast, <coref ref="C30" type="IDENT" id="C33">glucocorticoids</coref> failed to inhibit <coref ref="C11" min="production" type="IDENT" id="C34">IFNalpha production</coref> from AIDS-GR monocytes (approximately 20% inhibition).</sentence>
+<sentence id="S10">In conclusion, elevated IFN alpha levels in <coref ref="C27" type="IDENT" id="C35">AIDS-GR</coref> may be due to the lack of inhibitory effect of <coref ref="C14" type="IDENT" id="C36">cortisol</coref> on <coref ref="C34" min="production" type="IDENT" id="C37">IFN alpha production</coref> due to cortisol resistance in <coref ref="C38" type="IDENT" id="C39">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

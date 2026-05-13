@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7903907">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7903907</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Increased <coref min="activity" id="C1">natural killer cell activity</coref> correlates with <coref min="expression" id="C2">low or negative expression of <coref min="oncogene" id="C3">the HER-2/neu oncogene in <coref min="patients" id="C4">patients with breast cancer</coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND.</sentence>
+<sentence id="S3">Increased expression of <coref ref="C3" min="oncogene" type="IDENT" id="C5">the HER-2/neu oncogene in breast cancer</coref> correlates with decreased estrogen receptor concentration and seems to be an important prognostic factor.</sentence>
+<sentence id="S4">The authors investigated whether there is a correlation between <coref ref="C2" min="expression" type="OTHER" id="C6">HER-2/neu expression</coref> and immunologic parameters representing tumor defense in <coref ref="C4" min="patients" type="IDENT" id="C7">patients with breast cancer</coref>.</sentence>
+<sentence id="S5">METHOD.</sentence>
+<sentence id="S6">A Western blot analysis was used to investigate <coref ref="C6" min="expression" type="IDENT" id="C8">HER-2/neu expression</coref>, whereas a chromium-release assay using the K562 cell line as target was used to measure <coref ref="C1" min="activity" type="IDENT" id="C9">natural killer (NK) cell activity</coref>.</sentence>
+<sentence id="S7">RESULTS.</sentence>
+<sentence id="S8">In <coref ref="C7" min="patients" type="IDENT" id="C10">patients with breast cancer</coref>, <coref ref="C9" min="activity" type="IDENT" id="C11">NK cell activity</coref> was significantly higher compared with patients with benign tumors (P = 0.006) or healthy control subjects (P = 0.002).</sentence>
+<sentence id="S9">Moreover, <coref ref="C10" min="patients" type="PART-WHOLE" id="C12">23.3% of patients with breast cancer</coref> showed <coref min="overexpression" id="C13">an overexpression of HER-2/neu protein</coref>.</sentence>
+<sentence id="S10">Within <coref ref="C12" min="group" type="IDENT" id="C14">this group of patients</coref>, <coref ref="C11" type="IDENT" id="C15">NK cell activity</coref> was significantly lower (45.6 +/- 16.1%) compared with the group with no HER-2/neu overexpression (57.3 +/- 11.0%).</sentence>
+<sentence id="S11"><coref ref="C15" type="IDENT" id="C16">NK cell activity</coref> did not increase in <coref ref="C12" min="patients" type="IDENT" id="C17">patients with <coref ref="C13" min="overexpression" type="IDENT" id="C18">HER-2/neu overexpression</coref></coref>.</sentence>
+<sentence id="S12">Thus, there was a statistically significant correlation of cytolytic effector cell function with <coref ref="C6" min="expression" type="IDENT" id="C19">HER-2/neu expression</coref> of the tumor (P = 0.003), and <coref min="overexpression" type="IDENT" id="C20">HER-2/neu overexpression</coref> correlated with a negative estrogen receptor status (P = 0.005).</sentence>
+<sentence id="S13">CONCLUSION.</sentence>
+<sentence id="S14">These data add further evidence to <coref min="observations" id="C21">previous observations from the authors' laboratory</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> certain tumor characteristics may be associated with reactions of <coref ref="C10" min="host" type="IDENT" id="C23">the host with breast cancer</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7859743">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7859743</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">HIV-1 Tat</coref> potentiates <coref id="C2">TNF-induced NF-kappa B activation and cytotoxicity</coref> by altering <coref id="C3">the cellular redox state</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">This study demonstrates that <coref id="C4">human immunodeficiency virus type 1 (HIV-1) Tat protein</coref> amplifies the activity of <coref id="C5">tumor necrosis factor (TNF)</coref>, <coref ref="C5" type="APPOS" id="C6">a <coref id="C7">cytokine</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> stimulates HIV-1 replication through activation of NF-kappa B</coref>.</sentence>
+<sentence id="S3">In HeLa cells stably transfected with <coref ref="C1" type="IDENT" id="C9">the HIV-1 tat gene (HeLa-tat cells)</coref>, expression of <coref ref="C4" min="protein" type="IDENT" id="C10">the Tat protein</coref> enhanced <coref ref="C2" type="IDENT" id="C11">both TNF-induced activation of NF-kappa B and <coref id="C12">TNF-mediated cytotoxicity</coref></coref>.</sentence>
+<sentence id="S4">A similar potentiation of TNF effects was observed in <coref id="C13">Jurkat T cells and HeLa cells</coref> treated with soluble Tat protein.</sentence>
+<sentence id="S5"><coref ref="C11" type="IDENT" id="C14">TNF-mediated activation of NF-kappa B and cytotoxicity</coref> involves the intracellular formation of reactive oxygen intermediates.</sentence>
+<sentence id="S6">Therefore, Tat-mediated effects on <coref ref="C3" min="state" type="IDENT" id="C15">the cellular redox state</coref> were analyzed.</sentence>
+<sentence id="S7">In <coref ref="C13" min="cells" type="IDENT" id="C16">both T cells and HeLa cells</coref> <coref ref="C9" type="IDENT" id="C17">HIV-1 Tat</coref> suppressed <coref id="C18">the expression of <coref id="C19">Mn-dependent superoxide dismutase (Mn-SOD)</coref></coref>, <coref ref="C19" type="APPOS" id="C20"><coref id="C21">a mitochondrial enzyme</coref> <coref ref="C21" type="RELAT" id="C22">that</coref> is part of the cellular defense system against oxidative stress</coref>.</sentence>
+<sentence id="S8">Thus, Mn-SOD RNA protein levels and activity were markedly reduced in the presence of <coref ref="C10" type="IDENT" id="C23">Tat</coref>.</sentence>
+<sentence id="S9">Decreased Mn-SOD expression was associated with decreased levels of glutathione and a lower ratio of reduced:oxidized glutathione.</sentence>
+<sentence id="S10"><coref id="C24">A truncated Tat protein (Tat1-72)</coref>, <coref ref="C24" type="APPOS" id="C25">known to transactivate the HIV-1 long terminal repeat (LTR)</coref>, no longer affected <coref ref="C18" min="expression" type="IDENT" id="C26">Mn-SOD expression</coref>, <coref ref="C15" min="state" type="IDENT" id="C27">the cellular redox state</coref> or <coref ref="C12" min="cytotoxicity" type="IDENT" id="C28">TNF-mediated cytotoxicity</coref>.</sentence>
+<sentence id="S11">Thus, our experiments demonstrate that the C-terminal region of <coref ref="C9" type="IDENT" id="C29">HIV-1 Tat</coref> is required to suppress <coref ref="C26" min="expression" type="IDENT" id="C30">Mn-SOD expression</coref> and to induce pro-oxidative conditions reflected by a drop in reduced glutathione (GSH) and the GSH:oxidized GSH (GSSG) ratio.</sentence>
+<sentence id="S12">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

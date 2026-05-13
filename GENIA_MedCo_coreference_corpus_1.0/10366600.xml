@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10366600">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10366600</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Monocyte adhesion and spreading on <coref min="cells" id="C1">human endothelial cells</coref> is dependent on Rho-regulated receptor clustering.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The GTPase Rho is known to mediate the assembly of integrin-containing focal adhesions and actin stress fibers.</sentence>
+<sentence id="S3">Here, we investigate the role of <coref id="C2">Rho</coref> in regulating the distribution of <coref id="C3">the monocyte-binding receptors E-selectin, ICAM-1, and VCAM-1</coref> in <coref ref="C1" min="cells" type="IDENT" id="C4">human endothelial cells</coref>.</sentence>
+<sentence id="S4">Inhibition of Rho activity with <coref min="transferase" id="C5">C3 transferase</coref> or <coref id="C6">N19RhoA</coref>, <coref ref="C6" min="mutant" type="APPOS" id="C7">a dominant negative RhoA mutant</coref>, reduced the adhesion of <coref id="C8">monocytes</coref> to activated endothelial cells and inhibited <coref ref="C8" type="PRON" id="C9">their</coref> spreading.</sentence>
+<sentence id="S5">Similar effects were observed after pretreatment of <coref ref="C4" min="cells" type="IDENT" id="C10">endothelial cells</coref> with <coref id="C11">cytochalasin D</coref>.</sentence>
+<sentence id="S6">In contrast, dominant negative Rac and Cdc42 proteins did not affect monocyte adhesion or spreading.</sentence>
+<sentence id="S7"><coref ref="C5" min="transferase" type="IDENT" id="C12">C3 transferase</coref> and <coref ref="C11" type="IDENT" id="C13">cytochalasin D</coref> did not alter the expression levels of <coref ref="C3" min="receptors" type="IDENT" id="C14">monocyte-binding receptors</coref> on <coref ref="C10" min="cells" type="IDENT" id="C15">endothelial cells</coref>, but did inhibit clustering of <coref ref="C14" type="IDENT" id="C16">E-selectin, ICAM-1, and VCAM-1</coref> on the cell surface induced by <coref min="adhesion" type="IDENT" id="C17">monocyte adhesion</coref> or cross-linking antibodies.</sentence>
+<sentence id="S8">Similarly, <coref ref="C6" type="IDENT" id="C18">N19RhoA</coref> inhibited <coref min="clustering" id="C19">receptor clustering</coref>.</sentence>
+<sentence id="S9"><coref ref="C17" min="adhesion" type="IDENT" id="C20">Monocyte adhesion</coref> and receptor cross-linking induced stress fiber assembly, and inhibitors of myosin light chain kinase prevented this response but did not affect <coref ref="C19" min="clustering" type="IDENT" id="C21">receptor clustering</coref>.</sentence>
+<sentence id="S10">Finally, receptor clusters colocalized with ezrin/moesin/radixin proteins.</sentence>
+<sentence id="S11">These results suggest that <coref ref="C2" type="IDENT" id="C22">Rho</coref> is required in <coref ref="C15" min="cells" type="IDENT" id="C23">endothelial cells</coref> for the assembly of stable adhesions with <coref ref="C8" type="IDENT" id="C24">monocytes</coref> via <coref ref="C21" min="clustering" type="IDENT" id="C25">the clustering of <coref ref="C16" min="receptors" type="IDENT" id="C26">monocyte-binding receptors</coref></coref> and <coref ref="C26" type="PRON" id="C27">their</coref> association with the actin cytoskeleton, independent of stress fiber formation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

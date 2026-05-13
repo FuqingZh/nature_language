@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092825">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10092825</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Glucocorticoids</coref> promote nonphlogistic phagocytosis of <coref min="leukocytes" id="C2">apoptotic leukocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Phagocyte recognition, uptake, and nonphlogistic degradation of neutrophils and other leukocytes undergoing apoptosis promote the resolution of inflammation.</sentence>
+<sentence id="S3">This study assessed the effects of anti-inflammatory glucocorticoids on this leukocyte clearance mechanism.</sentence>
+<sentence id="S4">Pretreatment of "semimature" 5-day human monocyte-derived macrophages (M phi) for 24 h with <coref id="C3">methylprednisolone</coref>, dexamethasone, and hydrocortisone, but not the nonglucocorticoid steroids aldosterone, estradiol, and progesterone, potentiated phagocytosis of <coref min="neutrophils" id="C4">apoptotic neutrophils</coref>.</sentence>
+<sentence id="S5">These effects were specific in that the potentiated phagocytosis of <coref ref="C4" min="neutrophils" type="IDENT" id="C5">apoptotic neutrophils</coref> was completely blocked by the glucocorticoid receptor antagonist RU38486, and <coref ref="C1" type="IDENT" id="C6">glucocorticoids</coref> did not promote 5-day M phi ingestion of opsonized erythrocytes.</sentence>
+<sentence id="S6">Similar glucocorticoid-mediated potentiation was observed with 5-day M phi uptake of alternative apoptotic "targets" (eosinophils and Jurkat T cells) and in uptake of <coref ref="C5" min="neutrophils" type="IDENT" id="C7">apoptotic neutrophils</coref> by alternative phagocytes (human glomerular mesangial cells and murine M phi elicited into the peritoneum or derived from bone marrow).</sentence>
+<sentence id="S7">Importantly, methylprednisolone-mediated enhancement of the uptake of <coref ref="C7" min="neutrophils" type="IDENT" id="C8">apoptotic neutrophils</coref> did not trigger the release of the chemokines IL-8 and monocyte chemoattractant protein-1.</sentence>
+<sentence id="S8">Furthermore, longer-term potentiation by <coref ref="C3" type="IDENT" id="C9">methylprednisolone</coref> was observed in maturing human monocyte-derived M phi, with greater increases in 5-day M phi uptake of apoptotic cells being observed the earlier glucocorticoids were added during monocyte maturation into M phi.</sentence>
+<sentence id="S9">We conclude that potentiation of nonphlogistic clearance of <coref ref="C2" min="leukocytes" type="IDENT" id="C10">apoptotic leukocytes</coref> by phagocytes is <coref min="property" id="C11">a hitherto unrecognized property of <coref ref="C6" type="IDENT" id="C12">glucocorticoids</coref></coref> <coref ref="C11" type="RELAT" id="C13">that</coref> has potential implications for therapies aimed at promoting the resolution of inflammatory diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9826539">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9826539</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Spi-1/PU.1 proto-oncogene induces opposite effects on monocytic and erythroid differentiation of <coref min="cells" id="C1">K562 cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Spi-1/PU.1 is a hematopoietic transcription factor of the Ets family.</sentence>
+<sentence id="S3">To analyze the effects of ectopic expression of <coref id="C2">spi-1</coref> on the proliferation/differentiation of <coref min="cells" id="C3">human myeloid leukemia cells</coref>, <coref ref="C1" min="cells" type="IDENT" id="C4">K562 cells</coref> were stably transfected with a spi-1 expression vector.</sentence>
+<sentence id="S4">The transfected cell lines expressed elevated levels of spi-1 mRNA and protein and high Spi-1-DNA binding activity.</sentence>
+<sentence id="S5">The spi-1 transfected cells showed reduced growth rates and reduced clonogenic cell growth.</sentence>
+<sentence id="S6">When the erythroid and monocytic differentiation markers were analyzed, <coref min="overexpression" id="C5">spi-1 overexpression</coref> resulted in opposite effects: erythroid differentiation was significantly inhibited in spi-1 transfectants, while <coref ref="C5" min="overexpression" type="IDENT" id="C6">spi-1 overexpression</coref> increased the monocytic differentiation of <coref ref="C4" type="IDENT" id="C7">cells</coref>.</sentence>
+<sentence id="S7">These results indicate a differential role of <coref ref="C2" type="IDENT" id="C8">Spi-1</coref> on the differentiation of <coref ref="C3" min="cells" type="IDENT" id="C9">human myeloid leukemia cells</coref>.</sentence>
+<sentence id="S8">Copyright 1998 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

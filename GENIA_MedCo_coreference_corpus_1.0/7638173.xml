@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7638173">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7638173</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Sp1</coref> functions in a chromatin-dependent manner to augment <coref min="activity" id="C2">human alpha-globin promoter activity</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="region" id="C3">The 5' flanking region of the human alpha-globin gene</coref> is highly G + C rich and contains multiple copies of the consensus sequence for the Sp1 binding site.</sentence>
+<sentence id="S3">We investigated the role of <coref ref="C3" min="region" type="IDENT" id="C4">this G + C-rich region</coref> in augmenting <coref ref="C2" min="activity" type="IDENT" id="C5">alpha-globin promoter activity</coref> in the presence of <coref min="enhancer" id="C6">the far-upstream alpha-globin enhancer</coref>, <coref ref="C6" type="APPOS" id="C7">HS-40</coref>.</sentence>
+<sentence id="S4">We show that in transiently transfected erythroid cells, deletion of <coref ref="C4" min="region" type="IDENT" id="C8">the alpha-globin G + C-rich 5' flanking region</coref> has no effect on <coref ref="C5" min="activity" type="IDENT" id="C9">alpha-globin promoter activity</coref>.</sentence>
+<sentence id="S5">However, upon stable integration into chromatin, deletion of <coref ref="C8" min="region" type="IDENT" id="C10">this region</coref> causes a nearly 90% decrease in <coref ref="C9" min="activity" type="IDENT" id="C11">promoter activity</coref> compared with expression from an alpha-globin promoter retaining <coref ref="C10" min="region" type="IDENT" id="C12">this region</coref>.</sentence>
+<sentence id="S6">These results suggest that <coref ref="C12" min="region" type="IDENT" id="C13">the alpha-globin G + C-rich 5' flanking region</coref> augments <coref ref="C11" min="activity" type="IDENT" id="C14">alpha-globin promoter activity</coref> in a chromatin-dependent manner.</sentence>
+<sentence id="S7">We further show that <coref ref="C13" min="region" type="IDENT" id="C15">this G + C-rich region</coref> is required for the activation of alpha-globin gene expression during erythroid differentiation.</sentence>
+<sentence id="S8">Finally, we show by both footprint analysis and functional assays that the ability of <coref ref="C15" min="region" type="IDENT" id="C16">the G + C-rich region</coref> to increase <coref ref="C14" min="activity" type="IDENT" id="C17">alpha-globin promoter activity</coref> from a stably integrated alpha-globin gene is mediated by <coref ref="C16" type="PRON" id="C18">its</coref> multiple binding sites for <coref ref="C1" type="IDENT" id="C19">the transcription factor Sp1</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7739562">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7739562</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Coupling of <coref min="domain" id="C1">a signal response domain in <coref id="C2">I kappa B alpha</coref></coref> to multiple pathways for NF-kappa B activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">The eukaryotic transcription factor NF-kappa B</coref> plays a central role in the induced expression of human immunodeficiency virus type 1 and in many aspects of the genetic program mediating normal T-cell activation and growth.</sentence>
+<sentence id="S3">The nuclear activity of <coref ref="C3" type="IDENT" id="C4">NF-kappa B</coref> is tightly regulated from the cytoplasmic compartment by <coref ref="C2" min="subunit" type="IDENT" id="C5">an inhibitory subunit</coref> called <coref ref="C5" type="IDENT" id="C6">I kappa B alpha</coref>.</sentence>
+<sentence id="S4"><coref ref="C6" min="inhibitor" type="IDENT" id="C7">This cytoplasmic inhibitor</coref> is rapidly phosphorylated and degraded in response to <coref min="set" id="C8">a diverse set of NF-kappa B-inducing agents</coref>, including T-cell mitogens, proinflammatory cytokines, and viral transactivators such as the Tax protein of human T-cell leukemia virus type 1.</sentence>
+<sentence id="S5">To explore <coref ref="C8" min="mechanisms" type="IDENT" id="C9">these I kappa B alpha-dependent mechanisms for NF-kappa B induction</coref>, we identified <coref min="mutants" id="C10">novel mutants of <coref ref="C7" type="IDENT" id="C11">I kappa B alpha</coref></coref> <coref ref="C10" type="RELAT" id="C12">that</coref> uncouple <coref ref="C11" type="PRON" id="C13">its</coref> inhibitory and signal-transducing functions in human T lymphocytes.</sentence>
+<sentence id="S6">Specifically, <coref min="removal" id="C14">removal of the N-terminal 36 amino acids of <coref ref="C11" type="IDENT" id="C15">I kappa B alpha</coref></coref> failed to disrupt <coref ref="C15" type="PRON" id="C16">its</coref> ability to form latent complexes with <coref ref="C4" type="IDENT" id="C17">NF-kappa B</coref> in the cytoplasm.</sentence>
+<sentence id="S7">However, <coref ref="C14" min="mutation" type="IDENT" id="C18">this deletion mutation</coref> prevented the induced phosphorylation, degradative loss, and functional release of <coref ref="C15" type="IDENT" id="C19">I kappa B alpha</coref> from <coref ref="C17" type="IDENT" id="C20">NF-kappa B</coref> in Tax-expressing cells.</sentence>
+<sentence id="S8">Alanine substitutions introduced at two serine residues positioned within this N-terminal regulatory region of <coref ref="C19" type="IDENT" id="C21">I kappa B alpha</coref> also yielded <coref min="repressors" id="C22">constitutive repressors</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> escaped from Tax-induced turnover and <coref ref="C22" type="RELAT" id="C24">that</coref> potently inhibited immune activation pathways for NF-kappa B induction, including those initiated from antigen and cytokine receptors.</sentence>
+<sentence id="S9">In contrast, introduction of a phosphoserine mimetic at these sites rectified this functional defect, a finding consistent with a causal linkage between the phosphorylation status and proteolytic stability of <coref ref="C21" min="inhibitor" type="IDENT" id="C25">this cytoplasmic inhibitor</coref>.</sentence>
+<sentence id="S10">Together, these in vivo studies define <coref ref="C1" min="domain" type="IDENT" id="C26">a critical signal response domain in <coref ref="C25" type="IDENT" id="C27">I kappa B alpha</coref></coref> <coref ref="C26" type="RELAT" id="C28">that</coref> coordinately controls the biologic activities of <coref ref="C27" type="IDENT" id="C29">I kappa B alpha</coref> and <coref ref="C20" type="IDENT" id="C30">NF-kappa B</coref> in response to viral and immune stimuli.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

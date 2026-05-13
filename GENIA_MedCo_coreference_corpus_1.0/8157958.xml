@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8157958">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8157958</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of <coref min="kinase" id="C1"><coref min="kinase" id="C2">a novel serine/threonine kinase</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> phosphorylates c-Fos</coref> upon stimulation of <coref min="lymphocytes" id="C4">T and B lymphocytes</coref> via antigen and cytokine receptors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="ligation" id="C5">Ligation of Ag receptors in <coref ref="C4" min="lymphocytes" type="IDENT" id="C6">T and B lymphocytes</coref></coref> initiates <coref min="cascades" id="C7">signal transduction cascades</coref> <coref ref="C7" type="RELAT" id="C8">which</coref> alter <coref min="expression" id="C9">the expression of genes</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> regulate cellular proliferation and differentiation.</sentence>
+<sentence id="S3">The transmission of signals from the membrane to the nucleus is mediated principally through the action of protein tyrosine and <coref ref="C2" min="kinases" type="IDENT" id="C11">serine/threonine kinases</coref>.</sentence>
+<sentence id="S4">We have identified and characterized <coref ref="C1" min="kinase" type="IDENT" id="C12"><coref ref="C11" min="kinase" type="IDENT" id="C13">a novel serine/threonine kinase</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> phosphorylated <coref min="product" id="C15">the proto-oncogene product</coref>, <coref ref="C15" type="APPOS" id="C16">c-Fos</coref></coref>, and is termed <coref ref="C12" min="kinase" type="IDENT" id="C17">Fos kinase</coref>.</sentence>
+<sentence id="S5"><coref ref="C17" type="IDENT" id="C18">Fos kinase</coref> was rapidly activated after <coref ref="C5" min="ligation" type="OTHER" id="C19">ligation of the CD3 and CD2 receptors in Jurkat and normal human T lymphocytes</coref> and in response to IL-6 and anti-IgM in the human B cell lines AF10 and Ramos, respectively.</sentence>
+<sentence id="S6"><coref id="C20">The phorbol ester</coref>, <coref ref="C20" type="APPOS" id="C21">PMA</coref>, was also a potent inducer of Fos kinase activity in all of the above populations, suggesting that PKC plays a role in the regulation of <coref ref="C17" min="enzyme" type="IDENT" id="C22">this enzyme</coref>.</sentence>
+<sentence id="S7"><coref ref="C22" min="kinase" type="IDENT" id="C23">Fos kinase</coref> phosphorylates <coref ref="C16" type="IDENT" id="C24">c-Fos</coref> at <coref min="site" id="C25">a site near the C-terminus</coref>, as well as a peptide derived from this region (residues 359-370, RKGSSSNEPSSD), and Fos peptide competitively inhibited c-Fos phosphorylation.</sentence>
+<sentence id="S8"><coref ref="C23" min="kinase" type="IDENT" id="C26">Fos kinase</coref> was shown to be distinct from other identified serine/threonine kinases, including protein kinase A, protein kinase C, casein kinase II, MAP kinases, p70S6K and p90RSK.</sentence>
+<sentence id="S9"><coref ref="C26" min="kinase" type="IDENT" id="C27">Fos kinase</coref> was purified by anion exchange chromatography and exhibited an apparent M(r) = 65,000 and isoelectric point = 6.1.</sentence>
+<sentence id="S10"><coref ref="C27" min="kinase" type="IDENT" id="C28">Fos kinase</coref> may play a role in transcriptional regulation through <coref ref="C28" type="PRON" id="C29">its</coref> capacity to phosphorylate <coref ref="C24" type="IDENT" id="C30">c-Fos</coref> at <coref ref="C25" min="site" type="IDENT" id="C31">a site required for expression of the transcriptional transrepressive activity of this molecule</coref>.</sentence>
+<sentence id="S11">Moreover, <coref ref="C28" type="PRON" id="C32">its</coref> rapid activation suggests <coref ref="C28" type="PRON" id="C33">it</coref> may have a wider role within <coref ref="C7" type="IDENT" id="C34">signal transduction cascades in lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

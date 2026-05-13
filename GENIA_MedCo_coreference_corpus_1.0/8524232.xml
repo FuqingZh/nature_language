@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8524232">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8524232</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Initiation binding repressor</coref>, <coref ref="C1" min="factor" type="APPOS" id="C2"><coref id="C3">a factor</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> binds to <coref min="site" id="C5">the transcription initiation site of <coref min="gene" id="C6">the histone h5 gene</coref></coref></coref>, is a glycosylated member of a family of cell growth regulators [corrected] [published erratum appears in Mol Cell Biol 1996 Feb;16(2):735]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C7">Initiation binding repressor [corrected] (IBR)</coref> is <coref min="factor" id="C8">a chicken erythrocyte factor</coref> (apparent molecular mass, 70 to 73 kDa) <coref ref="C8" type="RELAT" id="C9">that</coref> binds to the sequences spanning <coref ref="C5" min="site" type="IDENT" id="C10">the transcription initiation site of <coref ref="C6" min="gene" type="IDENT" id="C11">the histone h5 gene</coref></coref>, repressing <coref ref="C11" type="PRON" id="C12">its</coref> transcription.</sentence>
+<sentence id="S3">A variety of other cells, including transformed erythroid precursors, do not have <coref ref="C7" type="IDENT" id="C13">IBR</coref> but <coref id="C14">a factor</coref> referred to as <coref ref="C14" type="IDENT" id="C15">IBF</coref> (68 to 70 kDa) <coref ref="C14" type="RELAT" id="C16">that</coref> recognizes the same IBR sites.</sentence>
+<sentence id="S4">We have cloned the IBR cDNA and studied the relationship of <coref ref="C13" type="IDENT" id="C17">IBR</coref> and <coref ref="C15" type="IDENT" id="C18">IBF</coref>.</sentence>
+<sentence id="S5"><coref ref="C17" type="IDENT" id="C19">IBR</coref> is <coref min="protein" id="C20">a 503-amino-acid-long acidic protein</coref> <coref ref="C20" type="RELAT" id="C21">which</coref> is 99.0% identical to the recently reported human NRF-1/alpha-Pal factor and highly related to the invertebrate transcription factors P3A2 and erected wing gene product (EWG).</sentence>
+<sentence id="S6">We present <coref id="C22">evidence</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> <coref id="C24">IBR and IBF</coref> are most likely identical proteins, differing in <coref ref="C24" type="PRON" id="C25">their</coref> degree of glycosylation.</sentence>
+<sentence id="S7">We have analyzed several molecular aspects of <coref ref="C19" type="IDENT" id="C26">IBR/F</coref> and shown that <coref ref="C26" type="IDENT" id="C27">the factor</coref> associates as stable homodimers and that the dimer is the relevant DNA-binding species.</sentence>
+<sentence id="S8">The evolutionarily conserved N-terminal half of <coref ref="C27" type="IDENT" id="C28">IBR/F</coref> harbors the DNA-binding/dimerization domain (outer limits, 127 to 283), one or several casein kinase II sites (37 to 67), and <coref min="signal" id="C29">a bipartite nuclear localization signal (89 to 106)</coref> <coref ref="C29" type="RELAT" id="C30">which</coref> appears to be necessary for nuclear targeting.</sentence>
+<sentence id="S9">Binding site selection revealed that the alternating RCGCRYGCGY consensus constitutes high-affinity IBR/F binding sites and that the direct-repeat palindrome TGCGCATGCGCA is the optimal site.</sentence>
+<sentence id="S10">A survey of genes potentially regulated by this family of factors primarily revealed genes involved in growth-related metabolism.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

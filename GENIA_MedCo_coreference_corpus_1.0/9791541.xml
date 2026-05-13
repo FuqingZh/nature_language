@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9791541">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9791541</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref id="C1">caspases</coref> in T cell development and the control of immune responses.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Apoptosis</coref> is responsible for the removal of potentially autoreactive or useless T cells during thymic selection and activated T cells in the periphery.</sentence>
+<sentence id="S3"><coref ref="C1" min="families" type="IDENT" id="C3">Specific families of receptors, kinases, transcription factors, and cysteine proteases</coref>, termed <coref ref="C3" type="IDENT" id="C4">caspases</coref>, are involved in <coref min="cascade" id="C5">the apoptotic cascade</coref> leading to proteolysis of specific substrates and to morphological changes associated with <coref ref="C2" min="death" type="IDENT" id="C6">programmed cell death</coref>.</sentence>
+<sentence id="S4">Although common members of <coref ref="C5" min="cascade" type="IDENT" id="C7">the apoptotic cascade</coref> are shared between different cell types, it appears that cell-specific factors can influence the response to a given apoptotic stimuli.</sentence>
+<sentence id="S5">Characterization and understanding of the basic mechanisms involved in the different pathways protecting or leading to <coref ref="C6" min="death" type="IDENT" id="C8">cell death</coref> may provide novel ways to control inappropriate apoptosis involved in several diseases.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

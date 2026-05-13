@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8095167">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8095167</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="CD4 lymphocytes" id="C1">Human CD4 lymphocytes</coref> specifically recognize <coref min="peptide" id="C2">a peptide representing <coref min="fusion region" id="C3">the fusion region of <coref id="C4">the hybrid protein pml/RAR alpha present in <coref min="cells" id="C5">acute promyelocytic leukemia cells</coref></coref></coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Fusion proteins present in <coref ref="C5" type="OTHER" id="C6">leukemic cells</coref> frequently contain a new amino acid at the fusion point.</sentence>
+<sentence id="S3">We tested whether <coref ref="C2" min="peptide" type="IDENT" id="C7">a peptide (BCR1/25) encompassing <coref ref="C3" min="fusion region" type="IDENT" id="C8">the fusion region of <coref ref="C4" type="OTHER" id="C9">the hybrid molecule pml/RAR alpha</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> is selectively expressed by <coref ref="C5" min="cells" type="IDENT" id="C11">acute promyelocytic leukemia (APL) cells</coref></coref></coref>, can be recognized by human T lymphocytes in vitro.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C12">CD4+ lymphocytes</coref>, at both polyclonal and clonal level, recognized <coref ref="C7" type="IDENT" id="C13">peptide BCR1/25</coref> in an HLA-DR--restricted fashion on presentation by <coref id="C14">autologous antigen-presenting cell (APC)</coref> or by <coref ref="C14" min="APC" type="OTHER" id="C15">APC expressing the HLA-DR11 restricting molecule</coref>.</sentence>
+<sentence id="S5">Control peptides corresponding to the normal pml and RAR alpha proteins were not recognized.</sentence>
+<sentence id="S6">One clone (DEG5) also exerted a high and specific cytotoxicity against <coref ref="C14" min="cells" type="OTHER" id="C16">autologous cells</coref> pulsed with <coref ref="C13" type="IDENT" id="C17">BCR1/25</coref>.</sentence>
+<sentence id="S7">The autologous DE LCL containing a transduced <coref ref="C9" type="IDENT" id="C18">pml/RAR alpha</coref> fusion gene and expressing <coref min="type" id="C19">a bcr1 type of <coref ref="C4" type="IDENT" id="C20">the pml/RAR alpha hybrid protein</coref></coref> induced the proliferation of DE anti-BCR1/25 T cell clones.</sentence>
+<sentence id="S8">It is concluded that <coref ref="C19" min="protein" type="IDENT" id="C21">the bcr1 type-pml/RAR alpha fusion protein of <coref ref="C11" type="IDENT" id="C22">APL</coref></coref> contains an antigenic site, absent from the normal parent molecules and recognized by <coref ref="C12" min="CD4+ lymphocytes" type="IDENT" id="C23">human CD4+ lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

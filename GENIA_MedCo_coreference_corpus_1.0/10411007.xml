@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10411007">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10411007</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factors" id="C18">ETS transcription factors</coref> regulate an enhancer activity in <coref min="intron" id="C3">the third intron of <coref type="IDENT" id="C1">TNF-alpha</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We describe an enhancer site in <coref ref="C3" min="intron" type="IDENT" id="C4">the third intron of <coref ref="C1" type="IDENT" id="C2">tumor necrosis factor alpha (TNF-alpha)</coref></coref>.</sentence>
+<sentence id="S3"><coref min="construct" id="C8">A reporter construct containing the 5'-flanking region of the mouse TNF-alpha gene</coref> displayed weak activity when transfected into <coref min="cells" id="C14">RAW264.7 macrophage-like cells</coref>.</sentence>
+<sentence id="S4">The addition of <coref ref="C4" min="intron" type="IDENT" id="C6">the third intron of <coref ref="C2" type="IDENT" id="C5">TNF-alpha</coref></coref> to <coref ref="C8" type="IDENT" id="C9">this construct</coref> resulted in an enhancement of CAT protein.</sentence>
+<sentence id="S5">This enhancement was eliminated if a conserved 20-bp sequence was removed from <coref ref="C6" type="IDENT" id="C7">the intron</coref> or if a dominant-negative ets-binding factor was co-transfected with the reporter gene.</sentence>
+<sentence id="S6"><coref min="mutations" id="C10">Mutations of this site</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> destroyed potential ets transcription factor binding sites had reduced transcriptional activity.</sentence>
+<sentence id="S7"><coref min="transcription factor" id="C12">The major transcription factor</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> bound to the oligonucleotide was confirmed to be GABP by supershift and competition analysis.</sentence>
+<sentence id="S8">In <coref ref="C14" min="cells" type="IDENT" id="C15">RAW264.7 cells</coref>, the binding was constitutive, however, in bone marrow-derived macrophages binding activity was shown to be interferon-gamma inducible.</sentence>
+<sentence id="S9">This may imply a role for <coref ref="C18" min="factors" type="IDENT" id="C17">ets transcription factors</coref> in the production of <coref ref="C5" type="IDENT" id="C16">TNF-alpha</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

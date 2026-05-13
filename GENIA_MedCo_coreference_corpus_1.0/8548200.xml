@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8548200">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8548200</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="number" id="C1">The number of <coref min="receptors" id="C2">glucocorticoid receptors</coref></coref> in peripheral human lymphocytes is elevated by a zinc containing trace element preparation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="preparation" id="C3">A trace element preparation (Beres Drops Plus, BDP)</coref> elevates <coref ref="C1" min="number" type="IDENT" id="C4">the number of <coref ref="C2" min="receptors" type="IDENT" id="C5">glucocorticoid receptors (gcR)</coref></coref> in <coref min="lymphocytes" id="C6">peripheral lymphocytes isolated both from healthy blood donors and rheumatoid arthritis patients</coref>.</sentence>
+<sentence id="S3">This enhancement by <coref ref="C3" type="IDENT" id="C7">BDP</coref> was found either for constitutive expression of <coref ref="C5" type="IDENT" id="C8">gcRs</coref> or in experiments when <coref ref="C6" min="lymphocytes" type="IDENT" id="C9">the lymphocytes</coref> were stimulated by interleukin (IL)-6.</sentence>
+<sentence id="S4">There was no significant effect of <coref ref="C7" type="IDENT" id="C10">BDP</coref> on IL-1 and tumour necrosis factor alpha (TNF alpha)-induced changes of <coref ref="C8" type="IDENT" id="C11">gcRs</coref>.</sentence>
+<sentence id="S5">The effect of <coref ref="C10" type="IDENT" id="C12">BDP</coref> was greatly dependent on the presence of Zn++ ions in the preparation, since the augmenting effect was abolished if <coref ref="C12" type="IDENT" id="C13">BDP</coref> did not contain zinc.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

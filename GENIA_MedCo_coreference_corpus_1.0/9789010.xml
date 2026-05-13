@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9789010">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9789010</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of RNA polymerase II transcription in <coref min="cells" id="C1">human cells</coref> by synthetic DNA-binding ligands [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="molecules" id="C2">Sequence-specific DNA-binding small molecules</coref> <coref ref="C2" type="RELAT" id="C3">that</coref> can permeate <coref ref="C1" min="cells" type="IDENT" id="C4">human cells</coref> potentially could regulate transcription of specific genes.</sentence>
+<sentence id="S3">Multiple cellular DNA-binding transcription factors are required by HIV type 1 for RNA synthesis.</sentence>
+<sentence id="S4"><coref min="polymides" id="C5">Two pyrrole-imidazole polyamides</coref> were designed to bind DNA sequences immediately adjacent to binding sites for the transcription factors Ets-1, lymphoid-enhancer binding factor 1, and TATA-box binding protein.</sentence>
+<sentence id="S5">These synthetic ligands specifically inhibit DNA-binding of each transcription factor and HIV type 1 transcription in cell-free assays.</sentence>
+<sentence id="S6">When used in combination, <coref ref="C5" type="IDENT" id="C6">the polyamides</coref> inhibit <coref min="replication" id="C7">virus replication</coref> by &gt;99% in isolated human peripheral blood lymphocytes, with no detectable cell toxicity.</sentence>
+<sentence id="S7">The ability of small molecules to target predetermined DNA sequences located within RNA polymerase II promoters suggests a general approach for regulation of gene expression, as well as a mechanism for the inhibition of <coref ref="C7" min="replication" type="IDENT" id="C8">viral replication</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

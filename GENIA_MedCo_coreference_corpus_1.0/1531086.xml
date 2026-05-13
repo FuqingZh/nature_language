@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1531086">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1531086</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A novel mitogen-inducible gene product related to <coref id="C1"><coref id="C2">p50</coref>/p105-NF-kappa B</coref> participates in transactivation through <coref min="site" id="C3">a kappa B site</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A Rel-related, mitogen-inducible, kappa B-binding protein has been cloned as an immediate-early activation gene of human peripheral blood T cells.</sentence>
+<sentence id="S3">The cDNA has an open reading frame of <coref min="amino acids" id="C4">900 amino acids</coref> capable of encoding <coref min="protein" id="C5">a 97-kDa protein</coref>.</sentence>
+<sentence id="S4"><coref ref="C5" type="IDENT" id="C6">This protein</coref> is most similar to <coref min="precursor polypeptide" id="C7">the 105-kDa precursor polypeptide</coref> of <coref ref="C1" type="OTHER" id="C8">p50-NF-kappa B</coref>.</sentence>
+<sentence id="S5">Like <coref ref="C7" min="precursor" type="IDENT" id="C9">the 105-kDa precursor</coref>, <coref ref="C6" type="PRON" id="C10">it</coref> contains <coref min="domain" id="C11">an amino-terminal Rel-related domain</coref> of about <coref ref="C4" min="amino acids" type="OTHER" id="C12">300 amino acids</coref> and a carboxy-terminal domain containing six full cell cycle or <coref min="repeats" id="C13">ankyrin repeats</coref>.</sentence>
+<sentence id="S6">In vitro-translated proteins, truncated downstream of <coref ref="C11" min="domain" type="IDENT" id="C14">the Rel domain</coref> and excluding <coref ref="C13" type="IDENT" id="C15">the repeats</coref>, bind <coref ref="C3" min="sites" type="IDENT" id="C16">kappa B sites</coref>.</sentence>
+<sentence id="S7">We refer to the kappa B-binding, truncated protein as <coref id="C17">p50B</coref> by analogy with <coref ref="C8" type="IDENT" id="C18">p50-NF-kappa B</coref> and to the full-length protein as p97.</sentence>
+<sentence id="S8"><coref ref="C17" type="IDENT" id="C19">p50B</coref> is able to form heteromeric kappa B-binding complexes with <coref id="C20">RelB</coref>, as well as with <coref id="C21"><coref id="C22">p65</coref> and <coref ref="C2" type="IDENT" id="C23">p50</coref></coref>, <coref ref="C21" min="subunits" type="APPOS" id="C24">the two subunits of NF-kappa B</coref>.</sentence>
+<sentence id="S9">Transient-transfection experiments in embryonal carcinoma cells demonstrate a functional cooperation between <coref ref="C19" type="IDENT" id="C25">p50B</coref> and <coref ref="C20" type="IDENT" id="C26">RelB</coref> or <coref ref="C22" type="IDENT" id="C27">p65</coref> in transactivation of a reporter plasmid dependent on <coref ref="C16" min="site" type="IDENT" id="C28">a kappa B site</coref>.</sentence>
+<sentence id="S10">The data imply the existence of a complex family of NF-kappa B-like transcription factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

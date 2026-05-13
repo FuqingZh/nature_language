@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9415639">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9415639</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">T cell reactivity to <coref id="C1">Sjogren's syndrome related antigen La(SSB)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE.</sentence>
+<sentence id="S3">Many patients with primary Sjogren's syndrome (SS) make high titer IgG autoantibodies to <coref ref="C1" min="antigen" type="IDENT" id="C2">the La(SSB) antigen</coref>, suggesting antigen specific T cell-B cell interactions.</sentence>
+<sentence id="S4">T cell responses to some nuclear antigens, particularly U1RNP, have been detected in patients with systemic lupus erythematosus (SLE) and in healthy subjects.</sentence>
+<sentence id="S5">We investigated T cell reactivity to the autoantigen SSB in <coref id="C3"><coref min="patients" id="C4">patients with <coref id="C5">SS</coref></coref> and <coref min="controls" type="IDENT" id="C6">healthy controls</coref></coref>.</sentence>
+<sentence id="S6">METHODS.</sentence>
+<sentence id="S7">Using the [3H]thymidine proliferation assay, we determined reactivity to purified recombinant SSB (rSSB) in <coref ref="C3" type="IDENT" id="C7"><coref ref="C4" min="patients" type="IDENT" id="C8">20 patients with <coref ref="C5" type="IDENT" id="C9">SS</coref></coref> and <coref ref="C6" min="controls" type="IDENT" id="C10">19 controls</coref></coref>.</sentence>
+<sentence id="S8">Specificity was determined using <coref id="C11">tetanus toxoid</coref>, endotoxin, and 3 other autoantigens (PBC.M2, Sc170, and GAD).</sentence>
+<sentence id="S9">Precursor frequency was calculated by limiting dilution analysis.</sentence>
+<sentence id="S10">HLA Class II dependency was investigated using anti-Class II monoclonal antibodies.</sentence>
+<sentence id="S11">HLA-DR typing was by polymerase chain reaction and sequence specific oligonucleotide typing.</sentence>
+<sentence id="S12">RESULTS.</sentence>
+<sentence id="S13">Six of <coref ref="C8" min="patients" type="IDENT" id="C12">20 patients with <coref ref="C9" type="IDENT" id="C13">SS</coref></coref> and 10/19 controls proliferated to La(rSSB).</sentence>
+<sentence id="S14">Precursor frequency of anti-SSB T cells was 1:77,040 and 1:115,000 in 2 healthy subjects and 1:230,250 and 1:103,034 in two patients with <coref ref="C13" type="IDENT" id="C14">SS</coref>.</sentence>
+<sentence id="S15">Anti-HLA-DR abrogated proliferation to SSB and <coref ref="C11" type="IDENT" id="C15">tetanus toxoid</coref>.</sentence>
+<sentence id="S16">Thirteen of 15 patients with <coref ref="C14" type="IDENT" id="C16">SS</coref> and 4/17 controls were HLA-DR3 positive, with no apparent association of HLA-DR3 with SSB reactivity in controls.</sentence>
+<sentence id="S17">CONCLUSION.</sentence>
+<sentence id="S18">Anti-La(SSB) specific T cells occur in a significant proportion of <coref ref="C10" type="IDENT" id="C17">controls</coref> and in some patients with <coref ref="C16" type="IDENT" id="C18">SS</coref>.</sentence>
+<sentence id="S19">The function of <coref min="cells" id="C19">SSB T cells in controls</coref> remains to be defined.</sentence>
+<sentence id="S20"><coref ref="C19" type="PRON" id="C20">They</coref> may represent immunoregulatory cells, and further analysis of <coref ref="C19" min="cells" type="IDENT" id="C21">these cells</coref>, and a comparison to those found in patients with <coref ref="C18" type="IDENT" id="C22">SS</coref>, may elucidate normal immunoregulation and <coref id="C23">the derangements</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> lead to <coref ref="C22" type="IDENT" id="C25">Sjogren's syndrome</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

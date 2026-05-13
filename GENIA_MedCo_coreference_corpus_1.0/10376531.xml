@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10376531">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10376531</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression and role of <coref min="gene" id="C1">PML gene</coref> in normal adult hematopoiesis: functional interaction between <coref min="proteins" id="C2">PML and Rb proteins</coref> in erythropoiesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The expression of <coref ref="C1" min="gene" type="IDENT" id="C3">the PML gene</coref> was investigated in purified early hematopoietic progenitor cells (HPCs) induced to unilineage erythroid or granulocytic differentiation.</sentence>
+<sentence id="S3">PML mRNA and protein, while barely detectable in quiescent HPCs, are consistently induced by growth factor stimulation through the erythroid or granulocytic lineage.</sentence>
+<sentence id="S4">Thereafter, <coref id="C4">PML</coref> is downmodulated in late granulocytic maturation, whereas <coref ref="C4" type="PRON" id="C5">it</coref> is sustainably expressed through the erythroid pathway.</sentence>
+<sentence id="S5">In functional studies, <coref min="expression" id="C6">PML expression</coref> was inhibited by addition of antisense oligomers targeting <coref id="C7">PML mRNA (alpha-PML)</coref>.</sentence>
+<sentence id="S6">Interestingly, early treatment (day 0 HPCs) with <coref ref="C7" type="IDENT" id="C8">alpha-PML</coref> reduced the number of both erythroid and granulocytic colonies, whereas late treatment (day 5 culture) reduced erythroid, but not granulocytic, clonogenesis.</sentence>
+<sentence id="S7">These findings suggest that <coref ref="C4" type="IDENT" id="C9">PML</coref> is required for early hematopoiesis and erythroid, but not granulocytic maturation.</sentence>
+<sentence id="S8"><coref id="C10">The pattern</coref> of <coref ref="C6" min="expression" type="IDENT" id="C11">PML expression</coref> in normal hematopoiesis mimics <coref ref="C10" type="PRON" id="C12">that</coref> of <coref id="C13">retinoblastoma pRb 105</coref>.</sentence>
+<sentence id="S9">Combined treatment of HPCs with alpha-PML and alpha-Rb oligomers inhibited both PML and Rb protein expression and completely blocked erythroid colony development.</sentence>
+<sentence id="S10">Furthermore, <coref ref="C2" type="IDENT" id="C14"><coref ref="C9" type="IDENT" id="C15">PML</coref> and <coref ref="C13" type="IDENT" id="C16">pRb 105</coref></coref> were co-immunoprecipitated in cellular lysates derived from erythroid precursors indicating that this functional interaction may have a biochemical basis.</sentence>
+<sentence id="S11">These results suggest a key functional role of <coref ref="C15" type="IDENT" id="C17">PML</coref> in early hematopoiesis and <coref min="erythropoiesis" id="C18">late erythropoiesis</coref>: <coref ref="C18" min="phenomenon" type="IDENT" id="C19">the latter phenomenon</coref> may be related to the molecular and functional interaction of <coref ref="C17" type="IDENT" id="C20">PML</coref> with <coref ref="C16" type="IDENT" id="C21">pRb 105</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

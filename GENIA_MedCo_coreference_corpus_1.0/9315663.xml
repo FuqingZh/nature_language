@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9315663">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9315663</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tissue transglutaminase-dependent posttranslational modification of <coref min="product" id="C1">the retinoblastoma gene product</coref> in promonocytic cells undergoing <coref id="C2">apoptosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="product" type="IDENT" id="C3">The retinoblastoma gene product (pRB)</coref> plays an important role in controlling both cell release from the G1 phase and <coref ref="C2" type="IDENT" id="C4">apoptosis</coref>.</sentence>
+<sentence id="S3">We show here that in the early phases of <coref ref="C4" type="IDENT" id="C5">apoptosis</coref>, <coref ref="C3" type="IDENT" id="C6">pRB</coref> is posttranslationally modified by a tissue transglutaminase (tTG)-catalyzed reaction.</sentence>
+<sentence id="S4">In fact, by employing <coref min="substrate" id="C7">a novel haptenized lysis synthetic substrate</coref> <coref ref="C7" type="RELAT" id="C8">which</coref> allows the isolation of glutaminyl-tTG substrates in vivo, we identified <coref ref="C6" type="IDENT" id="C9">pRB</coref> as a potential tTG substrate in U937 cells undergoing <coref ref="C5" type="IDENT" id="C10">apoptosis</coref>.</sentence>
+<sentence id="S5">In keeping with this finding, we showed that apoptosis of <coref min="cells" id="C11">U937 cells</coref> is characterized by the rapid disappearance of the 105,000- to 110,000-molecular-weight pRB forms concomitantly with the appearance of a smear of immunoreactive products with a molecular weight of greater than 250,000.</sentence>
+<sentence id="S6">The shift in pRB molecular weight was reproduced by adding exogenous purified tTG to extracts obtained from viable U937 cells and was prevented by <coref id="C12">dansylcadaverine</coref>, <coref ref="C12" min="inhibitor" type="APPOS" id="C13">a potent enzyme inhibitor</coref>.</sentence>
+<sentence id="S7">The effect of the pRB posttranslational modification during <coref ref="C10" type="IDENT" id="C14">apoptosis</coref> was investigated by determining the E2F-1 levels and by isolating and characterizing <coref min="clones" id="C15">pRB-null clones</coref> from <coref ref="C11" min="cells" type="IDENT" id="C16">U937 cells</coref>.</sentence>
+<sentence id="S8">Notably, the lack of <coref ref="C9" type="IDENT" id="C17">pRB</coref> in <coref ref="C15" min="clones" type="IDENT" id="C18">these U937-derived clones</coref> renders <coref ref="C18" min="cells" type="IDENT" id="C19">these p53-null cells</coref> highly resistant to apoptosis induced by serum withdrawal, calphostin C, and ceramide.</sentence>
+<sentence id="S9">Taken together, these data suggest that tTG, acting on <coref ref="C17" min="protein" type="IDENT" id="C20">the pRB protein</coref>, might play an important role in the cell progression through <coref ref="C14" min="program" type="IDENT" id="C21">the death program</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

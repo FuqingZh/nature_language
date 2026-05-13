@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9619918">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9619918</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">IL-2-induced growth of <coref min="cells" id="C1">CD8+ T cell prolymphocytic leukemia cells</coref> mediated by NF-kappaB induction and <coref min="expression" id="C2">IL-2 receptor alpha expression</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The binding of <coref id="C3">interleukin-2 (IL-2)</coref> to <coref ref="C3" type="PRON" id="C4">its</coref> receptor on normal T cells induces <coref min="expression" id="C5">nuclear expression of nuclear factor kappaB (NF-kappaB)</coref>, activation of the IL-2 receptor (IL-2R) alpha chain gene, and cell proliferation.</sentence>
+<sentence id="S3">In the present study, the role of IL-2R signaling in the growth of <coref ref="C1" min="cells" type="IDENT" id="C6">CD8+ T cell prolymphocytic leukemia (T-PLL) cells</coref> has been investigated.</sentence>
+<sentence id="S4">Flow cytometry revealed that <coref min="cells" id="C7">primary leukemia cells from a patient with CD8+ T-PLL</coref> expressed IL-2Ralpha and beta chains, and <coref ref="C7" type="IDENT" id="C8">the cells</coref> showed a proliferative response and an increase in <coref ref="C2" min="expression" type="IDENT" id="C9">IL-2Ralpha expression</coref> on culture with exogeneous IL-2.</sentence>
+<sentence id="S5"><coref min="analysis" id="C10">Northern blot analysis</coref> failed to detect IL-2 mRNA, suggesting that <coref ref="C3" type="IDENT" id="C11">IL-2</coref> may act in a paracrine manner in vivo.</sentence>
+<sentence id="S6">Electrophoretic mobility-shift assays revealed that recombinant IL-2 increased NF-kappaB binding activity in nuclear extracts of <coref ref="C8" min="cells" type="IDENT" id="C12">the leukemia cells</coref>, and <coref ref="C10" min="analysis" type="IDENT" id="C13">Northern blot analysis</coref> showed that <coref ref="C11" type="IDENT" id="C14">IL-2</coref> increased the abundance of mRNAs encoding the NF-kappaB components c-Rel and KBF1 in <coref ref="C12" min="cells" type="IDENT" id="C15">these cells</coref>.</sentence>
+<sentence id="S7">IL-2 binding analysis demonstrated that <coref ref="C14" type="IDENT" id="C16">IL-2</coref> markedly increased the number of low affinity IL-2Rs on <coref ref="C15" min="cells" type="IDENT" id="C17">the leukemia cells</coref>, without an effect on the number of high-affinity IL-2Rs.</sentence>
+<sentence id="S8">These results show that <coref ref="C16" type="IDENT" id="C18">IL-2</coref> is capable of inducing <coref ref="C5" min="expression" type="IDENT" id="C19">the nuclear expression of NF-kappaB</coref> in <coref ref="C6" min="cells" type="IDENT" id="C20">primary CD8+ T-PLL cells</coref>, and that this effect is mediated, at least in part, at a pretranslational level.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9060666">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9060666</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="alteration" id="C1">Alteration of <coref min="serine" id="C2">a single serine</coref> in the basic domain of <coref min="protein" id="C3">the Epstein-Barr virus ZEBRA protein</coref></coref> separates <coref ref="C3" type="PRON" id="C4">its</coref> functions of transcriptional activation and <coref min="disruption" id="C5">disruption of latency</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" min="protein" type="IDENT" id="C6">The ZEBRA protein from <coref id="C7">Epstein-Barr virus (EBV)</coref></coref> activates a switch from the latent to the lytic expression program of <coref ref="C7" type="IDENT" id="C8">the virus</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C9">ZEBRA</coref>, <coref ref="C9" min="member" type="APPOS" id="C10">a member of the bZIP family of DNA-binding proteins</coref>, is a transcriptional activator capable of inducing expression from <coref min="promoters" id="C11">viral lytic cycle promoters</coref>.</sentence>
+<sentence id="S4">It had previously been thought that <coref ref="C9" type="IDENT" id="C12">ZEBRA</coref>'s capacity to disrupt <coref min="latency" id="C13">EBV latency</coref> resided primarily in <coref ref="C12" type="PRON" id="C14">its</coref> ability to activate transcription of <coref id="C15">genes</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> encode products required for lytic replication.</sentence>
+<sentence id="S5">We generated <coref min="mutant" id="C17">a point mutant of <coref ref="C12" type="IDENT" id="C18">ZEBRA</coref></coref>, <coref ref="C17" type="APPOS" id="C19">Z(S186A)</coref>, <coref ref="C17" type="RELAT" id="C20">that</coref> was not impaired in <coref ref="C17" type="PRON" id="C21">its</coref> ability to activate transcription; however, this mutation abolished <coref ref="C17" type="PRON" id="C22">its</coref> ability to initiate the viral lytic cascade.</sentence>
+<sentence id="S6"><coref ref="C17" type="IDENT" id="C23">The mutant</coref>, containing a serine-to-alanine substitution in the DNA-binding domain of <coref ref="C18" type="IDENT" id="C24">the protein</coref>, bound to several known ZEBRA-binding sites and activated transcription from reporters bearing known ZEBRA-responsive promoters but did not disrupt <coref ref="C13" type="IDENT" id="C25">latency</coref> in EBV-infected cell lines.</sentence>
+<sentence id="S7">Therefore, <coref min="initiation" id="C26">initiation of the EBV lytic cycle</coref> by <coref ref="C24" min="protein" type="IDENT" id="C27">the ZEBRA protein</coref> requires <coref min="function" id="C28">a function in addition to transcriptional activation</coref>; <coref ref="C1" min="change" type="IDENT" id="C29">a change of <coref ref="C2" type="IDENT" id="C30">serine 186</coref> to alanine in the DNA-binding domain of <coref ref="C27" type="IDENT" id="C31">ZEBRA</coref></coref> abolished <coref ref="C28" min="function" type="IDENT" id="C32">this additional function</coref> and uncovered a new role for <coref ref="C31" min="protein" type="IDENT" id="C33">the ZEBRA protein</coref> in <coref ref="C5" min="disruption" type="IDENT" id="C34">disruption of <coref ref="C13" min="latency" type="IDENT" id="C35">EBV latency</coref></coref>.</sentence>
+<sentence id="S8"><coref ref="C32" min="function" type="IDENT" id="C36"><coref min="function" id="C37">The additional function</coref> <coref ref="C37" type="RELAT" id="C38">that</coref> is required for <coref ref="C26" min="initiation" type="IDENT" id="C39">initiation of the lytic viral life cycle</coref></coref> is likely to require <coref min="phosphorylation" id="C40">phosphorylation of <coref ref="C30" min="serine 186" type="IDENT" id="C41">serine 186 of <coref ref="C33" min="protein" type="IDENT" id="C42">the ZEBRA protein</coref></coref></coref>, <coref ref="C40" type="RELAT" id="C43">which</coref> may influence either DNA recognition or transcriptional activation of <coref ref="C11" min="promoters" type="IDENT" id="C44">lytic viral promoters</coref> in a chromatinized viral episome.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

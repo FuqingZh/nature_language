@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9712721">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9712721</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Stimulation of B and T cells activates expression of transcription and differentiation factors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">During B and T cell differentiation and proliferation many genes are induced or repressed while certain genes are constitutively expressed.</sentence>
+<sentence id="S3">To investigate processes related to B and T cell activation, the gene expression of stimulated and nonstimulated Ramos and Jurkat cells was studied using cDNA microarray technology.</sentence>
+<sentence id="S4">Simultaneous analysis of <coref min="genes" id="C1">close to 600 genes</coref> indicated highest increase in the expression of certain transcription, differentiation and proliferation factors.</sentence>
+<sentence id="S5">Many of <coref ref="C1" min="genes" type="IDENT" id="C2">these genes</coref> have not previously been shown to funcion in the stimulated lymphocytes.</sentence>
+<sentence id="S6">Also genes encoding proteins involved in DNA replication, binding, transcription and translation were induced.</sentence>
+<sentence id="S7">Large part of the activated genes were under very stringent regulation being expressed only after stimulation.</sentence>
+<sentence id="S8">The mechanism and function of the expressed genes during lymphocyte differentiation and in disorders is discussed.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1454801">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1454801</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcription of <coref id="C1">the hypersensitive site HS2 enhancer</coref> in <coref id="C2">erythroid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In the human genome, <coref ref="C1" type="IDENT" id="C3">the erythroid-specific hypersensitive site HS2 enhancer</coref> regulates the transcription of the downstream beta-like globin genes 10-50 kilobases away.</sentence>
+<sentence id="S3">The mechanism of <coref ref="C3" type="IDENT" id="C4">HS2 enhancer</coref> function is not known.</sentence>
+<sentence id="S4">The present study employs RNA protection assays to analyze the transcriptional status of <coref ref="C4" type="IDENT" id="C5">the HS2 enhancer</coref> in transfected recombinant <coref id="C6">chloramphenicol acetyltransferase (CAT)</coref> plasmids.</sentence>
+<sentence id="S5">In <coref ref="C2" type="OTHER" id="C7">erythroid K562 cells</coref> in <coref ref="C7" type="RELAT" id="C8">which</coref> <coref ref="C5" type="IDENT" id="C9">the HS2 enhancer</coref> is active, the HS2 sequence directs the synthesis of <coref id="C10">long enhancer transcripts</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> are initiated apparently from within <coref ref="C9" type="IDENT" id="C12">the enhancer</coref> and elongated through the intervening DNA into <coref min="CAT gene" id="C13">the cis-linked <coref ref="C6" type="IDENT" id="C14">CAT</coref> gene</coref>.</sentence>
+<sentence id="S6">In <coref id="C15">nonerythroid HL-60 cells</coref> in <coref ref="C15" type="RELAT" id="C16">which</coref> <coref ref="C12" type="IDENT" id="C17">the HS2 enhancer</coref> is inactive, <coref ref="C10" type="OTHER" id="C18">long enhancer transcripts</coref> are not detectable.</sentence>
+<sentence id="S7">Splitting <coref ref="C17" type="IDENT" id="C19">the HS2 enhancer</coref> between two tandem Ap1 sites abolishes the synthesis of a group of <coref ref="C18" type="IDENT" id="C20">long enhancer transcripts</coref> and results in loss of enhancer function and transcriptional silencing of <coref ref="C13" min="CAT gene" type="IDENT" id="C21">the cis-linked <coref ref="C14" type="IDENT" id="C22">CAT</coref> gene</coref>.</sentence>
+<sentence id="S8">In directing the synthesis of RNA through the intervening DNA and the gene by a tracking and transcription mechanism, <coref ref="C19" type="IDENT" id="C23">the HS2 enhancer</coref> may (i) open up the chromatin structure of a gene domain and (ii) deliver <coref min="proteins" id="C24">enhancer binding proteins</coref> to <coref id="C25">the promoter sequence</coref> <coref ref="C25" type="RELAT" id="C26">where</coref> <coref ref="C24" type="PRON" id="C27">they</coref> may stimulate the transcription of the gene at the cap site.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

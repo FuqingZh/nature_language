@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9277499">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9277499</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Distinct mechanisms for N-acetylcysteine inhibition of cytokine-induced E-selectin and VCAM-1 expression.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have examined the effects of <coref id="C1">N-acetyl-L-cysteine (NAC)</coref>, <coref ref="C1" min="antioxidant" type="APPOS" id="C2">a well-characterized, thiol-containing antioxidant</coref>, on <coref min="adhesion" id="C3">agonist-induced monocytic cell adhesion to <coref id="C4">endothelial cells (EC)</coref></coref>.</sentence>
+<sentence id="S3"><coref ref="C1" type="IDENT" id="C5">NAC</coref> inhibited interleukin-1 (IL-1 beta)-induced, but not basal, adhesion with 50% inhibition at approximately 20 mM.</sentence>
+<sentence id="S4">Monocytic cell adhesion to <coref ref="C4" type="IDENT" id="C6">EC</coref> in response to tumor necrosis factor-alpha (TNF-alpha), lipopolysaccharide (LPS), alpha-thrombin, or phorbol 12-myristate 13-acetate (PMA) was similarly inhibited by <coref ref="C5" type="IDENT" id="C7">NAC</coref>.</sentence>
+<sentence id="S5">Unlike published studies with <coref id="C8">pyrrolidinedithiocarbamate</coref>, <coref ref="C8" type="RELAT" id="C9">which</coref> specifically inhibited <coref id="C10">vascular cell adhesion molecule 1 (VCAM-1)</coref>, <coref ref="C7" type="IDENT" id="C11">NAC</coref> inhibited IL-1 beta-induced mRNA and cell surface expression of both E-selectin and <coref ref="C10" type="IDENT" id="C12">VCAM-1</coref>.</sentence>
+<sentence id="S6"><coref ref="C11" type="IDENT" id="C13">NAC</coref> had no effect on the half-life of E-selectin or VCAM-1 mRNA.</sentence>
+<sentence id="S7">Although <coref ref="C13" type="IDENT" id="C14">NAC</coref> reduced nuclear factor-kappa B (NF-kappa B) activation in <coref ref="C6" type="IDENT" id="C15">EC</coref> as measured by gel-shift assays using an oligonucleotide probe corresponding to the consensus NF-kappa B binding sites of the VCAM-1 gene (VCAM-NF-kappa B), <coref ref="C14" type="IDENT" id="C16">the antioxidant</coref> had no appreciable effect when an oligomer corresponding to the consensus NF-kappa B binding site of the E-selectin gene (E-selectin-NF-kappa B) was used.</sentence>
+<sentence id="S8">Because <coref id="C17">NF-kappa B</coref> has been reported to be redox sensitive, we studied the effects of <coref ref="C16" type="IDENT" id="C18">NAC</coref> on the EC redox environment.</sentence>
+<sentence id="S9"><coref ref="C18" type="IDENT" id="C19">NAC</coref> caused an expected dramatic increase in the reduced glutathione (GSH) levels in <coref ref="C15" type="IDENT" id="C20">EC</coref>.</sentence>
+<sentence id="S10">In vitro studies demonstrated that whereas the binding affinity of <coref ref="C17" type="IDENT" id="C21">NF-kappa B</coref> to the VCAM-NF-kappa B oligomer peaked at a GSH-to-oxidized glutathione (GSSG) ratio of approximately 200 and decreased at higher ratios, the binding to the E-selectin-NF-kappa B oligomer appeared relatively unaffected even at <coref min="ratios" id="C22">ratios &gt; 400</coref>, i.e., <coref ref="C22" type="PRON" id="C23">those</coref> achieved in EC treated with 40 mM NAC.</sentence>
+<sentence id="S11">These results suggest that <coref id="C24">NF-kappa B</coref> binding to <coref ref="C24" type="PRON" id="C25">its</coref> consensus sequences in the VCAM-1 and E-selectin gene exhibits marked differences in redox sensitivity, allowing for differential gene expression regulated by the same transcription factor.</sentence>
+<sentence id="S12">Our data also demonstrate that <coref ref="C19" type="IDENT" id="C26">NAC</coref> increases the GSH-to-GSSG ratio within the <coref ref="C20" type="IDENT" id="C27">EC</coref> suggesting <coref min="mechanism" id="C28">one possible mechanism</coref> through <coref ref="C28" type="RELAT" id="C29">which</coref> <coref ref="C26" min="antioxidant" type="IDENT" id="C30">this antioxidant</coref> inhibits <coref ref="C3" min="adhesion" type="IDENT" id="C31">agonist-induced monocyte adhesion to <coref ref="C27" type="IDENT" id="C32">EC</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

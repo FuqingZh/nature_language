@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1972702"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>1972702</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Increased glucocorticoid responsiveness of <coref min="lines" id="C1">CD4+ T-cell clonal lines</coref> grown in <coref min="media" id="C2">serum-free media</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">CEM-C7</coref>, <coref ref="C3" min="cell line" type="APPOS" id="C4">a human leukemic CD4+ T-lymphocyte cell line</coref> and <coref ref="C1" min="three" type="IDENT" id="C5">three of <coref ref="C3" type="PRON" id="C6">its</coref> subclones</coref>, <coref ref="C5" type="APPOS" id="C7">CEM-4R4, CEM-3R43, and ICR-27</coref>, previously cultured in <coref min="medium" id="C8">a medium supplemented with 5 to 10% fetal bovine serum</coref>, have been adapted to <coref ref="C2" min="media" type="IDENT" id="C9">serum-free media</coref>.</sentence>
+<sentence id="S3">The best medium of <coref ref="C8" type="PRON" id="C10">those</coref> tested was RPMI 1640 supplemented with 5 micrograms/ml each transferrin and insulin + 5 ng/ml sodium selenite +/- 0.1% bovine serum albumin.</sentence>
+<sentence id="S4">While growing either with or without albumin, <coref ref="C7" min="lines" type="IDENT" id="C11">the several clonal lines of CEM cells</coref> displayed growth similar to serum-supplemented cultures.</sentence>
+<sentence id="S5">Cell proliferation of <coref min="cells" id="C12">CEM-C7 cells</coref> cultured in <coref ref="C9" min="media" type="IDENT" id="C13">both serum-free media</coref> has been sustained for 3 mo. with culture doubling times of about 25 h for both serum-supplemented and serum-free cultures (viability greater than or equal to 90%).</sentence>
+<sentence id="S6">Cell morphology remained essentially the same in serum-free or serum containing media.</sentence>
+<sentence id="S7"><coref min="expression" id="C14">The expression of CD4</coref>, <coref ref="C14" min="marker" type="APPOS" id="C15">a marker for T-derived lymphoid cells</coref>, was not significantly different in <coref min="medium" id="C16">serum-free medium</coref>.</sentence>
+<sentence id="S8">When grown in <coref ref="C16" min="medium" type="IDENT" id="C17">serum-free medium</coref>, <coref ref="C12" min="cells" type="IDENT" id="C18">CEM-C7 cells</coref> exhibited increased steroid responsiveness as evidenced by increased glucocorticoid receptor binding sites, increased induction of glutamine synthetase, and cell lysis at lower concentrations of steroid.</sentence>
+<sentence id="S9"><coref min="subclones" id="C19">Receptor mutant subclones of <coref ref="C18" type="IDENT" id="C20">CEM-C7</coref></coref>, <coref ref="C19" type="RELAT" id="C21">which</coref> are proven to be completely unresponsive to micromolar concentrations of <coref id="C22">dexamethasone</coref> when grown in serum-supplemented medium, become partially sensitive to the hormone after growth in defined medium.</sentence>
+<sentence id="S10">The increased sensitivity of <coref ref="C20" min="cells" type="IDENT" id="C23">CEM-C7 cells</coref> and <coref ref="C23" type="PRON" id="C24">its</coref> subclones to <coref ref="C22" type="IDENT" id="C25">dexamethasone</coref> in <coref ref="C17" min="medium" type="IDENT" id="C26">serum-free medium</coref> returned to previous levels when <coref ref="C23" min="cells" type="IDENT" id="C27">these cells</coref> were recultured in serum-containing medium.</sentence>
+<sentence id="S11">Our results suggest that substances in serum influence steroid effects on <coref ref="C27" min="cells" type="IDENT" id="C28">these cells</coref> and that the molecular details of glucocorticoid hormone action may be pursued more precisely in a clearly defined culture medium.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

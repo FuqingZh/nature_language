@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8015552">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8015552</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Multiple prolactin-responsive elements mediate G1 and S phase expression of <coref id="C1">the interferon regulatory factor-1 gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">The interferon regulatory factor-1 (IRF-1) gene</coref> is both an immediate-early G1 phase gene and an S phase gene inducible by <coref id="C3">PRL</coref> in <coref min="lymphocytes" id="C4">rat Nb2 T lymphocytes</coref>.</sentence>
+<sentence id="S3">To understand <coref id="C5">the mechanism</coref> by <coref ref="C5" type="RELAT" id="C6">which</coref> <coref ref="C3" type="IDENT" id="C7">PRL</coref> regulates the biphasic expression of <coref ref="C2" type="IDENT" id="C8">IRF-1</coref>, we cloned <coref ref="C8" type="IDENT" id="C9">the rat IRF-1 gene</coref> and functionally characterized the IRF-1 promoter.</sentence>
+<sentence id="S4">Upon transfection into <coref ref="C4" min="cells" type="IDENT" id="C10">Nb2 T cells</coref>, 1.7 kilobases (kb) of IRF-1 5'-flanking DNA linked to a chloramphenicol acetyl transferase (CAT) reporter gene mediated a 30-fold induction of CAT enzyme activity in response to 24 h of <coref id="C11">PRL stimulation</coref>.</sentence>
+<sentence id="S5">Deletion mutants containing 1.3, 0.6, and 0.2 kb 5'-flanking DNA were incrementally less transcriptionally active, although 0.2 kb still mediated a 12-fold induction by <coref ref="C7" type="IDENT" id="C12">PRL</coref>.</sentence>
+<sentence id="S6">The sequence between -1.7 and -0.2 kb linked to a heterologous thymidine kinase promoter failed to respond to <coref ref="C11" type="IDENT" id="C13">PRL stimulation</coref>, suggesting that the activity of upstream PRL response elements may require an interaction with promoter-proximal elements.</sentence>
+<sentence id="S7">By assaying CAT enzyme activity across a 24-h PRL induction time course, we were able to assign G1 vs. S phase PRL responses of <coref ref="C9" type="IDENT" id="C14">the IRF-1 gene</coref> to different regions of the IRF-1 5'-flanking and promoter DNA.</sentence>
+<sentence id="S8">The 0.2-kb IRF-CAT construct was induced by <coref ref="C13" type="IDENT" id="C15">PRL stimulation</coref> during the G1 phase of <coref id="C16">the cell cycle</coref>.</sentence>
+<sentence id="S9">In contrast, the 1.7-kb IRF-CAT construct was inducible by <coref ref="C12" type="IDENT" id="C17">PRL</coref> during both G1 and S phase of <coref ref="C16" type="IDENT" id="C18">the cell cycle</coref>.</sentence>
+<sentence id="S10">Hence, the <coref ref="C17" type="IDENT" id="C19">PRL-</coref>induced biphasic expression of <coref ref="C14" type="IDENT" id="C20">the IRF-1 gene</coref> appears to be controlled by separate <coref ref="C19" type="IDENT" id="C21">PRL-</coref>responsive elements: elements in the first 0.2 kb of the IRF-1 promoter region act during early activation, and elements between 0.2 and 1.7 kb act in concert with the proximal 0.2-kb region during S phase progression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8621538">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8621538</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Interactions of <coref min="activator" id="C1">a transcriptional activator in <coref min="gene" id="C2">the env gene of the mouse mammary tumor virus</coref></coref> with activation-dependent, T cell-specific transacting factors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="gene" type="IDENT" id="C3">The mouse mammary tumor virus env gene</coref> contains <coref ref="C1" min="activator" type="IDENT" id="C4">a transcriptional activator (META)</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> can control transcription of the adjacent long terminal repeat region.</sentence>
+<sentence id="S3"><coref min="control" id="C6">Transcriptional control</coref> by <coref ref="C4" type="IDENT" id="C7">META</coref> parallels <coref ref="C6" type="PRON" id="C8">that</coref> of <coref min="genes" id="C9">several lymphokine genes</coref>, being specific to T cells, dependent on <coref ref="C9" type="PRON" id="C10">their</coref> activation, and inhibited by <coref id="C11">the immunosuppressive drug cyclosporine (CsA)</coref>.</sentence>
+<sentence id="S4">DNase I footprinting indicated that nuclear factors from activated T lymphocytes bound <coref min="site" id="C12">a promoter-proximal site</coref>, <coref ref="C12" type="APPOS" id="C13">META(P)</coref>, and <coref min="site" id="C14">a promoter-distal site</coref>, <coref ref="C14" type="APPOS" id="C15">META(D+)</coref>, within the 400-base pair META region.</sentence>
+<sentence id="S5">Nuclear factors from unstimulated, but not from activated cells, bound <coref id="C16">a site</coref>, <coref ref="C16" type="APPOS" id="C17">META(D-)</coref>, adjacent to <coref ref="C15" type="IDENT" id="C18">META(D+)</coref>.</sentence>
+<sentence id="S6"><coref ref="C18" type="IDENT" id="C19">META(D+)</coref> directed transcription of a linked luciferase gene, and gel shift analysis revealed binding of inducible, <coref ref="C11" type="IDENT" id="C20">CsA-</coref>sensitive T cell factors, in parallel with transfection results.</sentence>
+<sentence id="S7">Authentic NFAT and NF-kappaB targets did not compete for <coref min="factors" id="C21">the META(D+) binding factor(s)</coref>.</sentence>
+<sentence id="S8">The SV40 core sequence competed for <coref ref="C21" min="factors" type="IDENT" id="C22">META(D+) binding factors</coref>, but <coref ref="C19" type="IDENT" id="C23">META(D+)</coref> failed to compete for the complexes obtained with the SV40 probe.</sentence>
+<sentence id="S9">Our results, taken together, indicate that <coref ref="C23" type="IDENT" id="C24">META(D+)</coref> is <coref min="element" id="C25">a novel transcriptional enhancer element</coref> <coref ref="C25" type="RELAT" id="C26">that</coref> is similar in <coref ref="C24" type="PRON" id="C27">its</coref> cell-type specificity, activation dependence, and CsA sensitivity to the NFAT element.</sentence>
+<sentence id="S10">It may be relevant to the role of MMTV in expression of Mls antigens or the induction of T cell lymphomas.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

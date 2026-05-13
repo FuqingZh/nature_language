@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1335418">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1335418</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C1">Activation of <coref id="C2">protein kinase C</coref></coref> and elevation of <coref id="C3">cAMP</coref> interact synergistically to raise <coref id="C4">c-Fos</coref> and <coref min="activity" id="C5"><coref id="C6">AP-1</coref> activity</coref> in <coref id="C7">Jurkat cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have earlier found that in <coref ref="C7" type="IDENT" id="C8">Jurkat cells</coref> <coref ref="C1" min="activation" type="IDENT" id="C9">activation of <coref ref="C2" type="IDENT" id="C10">protein kinase C (PKC)</coref></coref> enhances the <coref ref="C3" type="IDENT" id="C11">cyclic adenosine monophosphate (cAMP)</coref> accumulation induced by adenosine receptor stimulation or activation of Gs.</sentence>
+<sentence id="S3">Here we have therefore examined the effect of <coref id="C12">the phorbol ester PMA (phorbol 12-myristate 13-acetate)</coref> <coref ref="C12" type="RELAT" id="C13">which</coref> stimulates <coref ref="C10" type="IDENT" id="C14">PKC</coref> and <coref min="combination" id="C15">a combination of the adenosine receptor agonist NECA (5'-(N-ethyl)-carboxamido adenosine) and forskolin</coref> to raise <coref ref="C11" type="IDENT" id="C16">cAMP</coref>, on the levels of <coref ref="C4" type="IDENT" id="C17">c-Fos</coref> and <coref id="C18">Jun</coref> and on the binding and <coref ref="C5" min="transcriptional activity" type="OTHER" id="C19">transcriptional activity of <coref ref="C6" type="OTHER" id="C20">the transcription factor</coref>, <coref ref="C20" type="APPOS" id="C21">activator protein-1 (AP-1)</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C12" type="IDENT" id="C22">PMA</coref> treatment caused a concentration- and time-dependent increase in both <coref ref="C17" type="IDENT" id="C23">c-Fos</coref> and <coref ref="C18" type="IDENT" id="C24">Jun</coref> immunoreactivity in contrast to <coref min="elevation" id="C25"><coref ref="C16" type="IDENT" id="C26">cAMP</coref> elevation</coref> <coref ref="C25" type="RELAT" id="C27">that</coref> had only a slight effect.</sentence>
+<sentence id="S5">Both <coref ref="C22" type="IDENT" id="C28">PMA</coref> and <coref ref="C15" min="combination" type="IDENT" id="C29">the combination of NECA and forskolin</coref> acted together either to increase (<coref ref="C23" type="IDENT" id="C30">c-Fos</coref>) or decrease (<coref ref="C24" type="IDENT" id="C31">Jun</coref>) protein levels as well as increasing <coref ref="C21" type="IDENT" id="C32">AP-1</coref> binding, as judged by gel-shift assay, and <coref ref="C19" min="transcriptional activity" type="IDENT" id="C33"><coref ref="C32" type="IDENT" id="C34">AP-1</coref> transcriptional activity</coref>.</sentence>
+<sentence id="S6">Furthermore there was a clear-cut synergy between the PKC stimulator and the cAMP elevating agents.</sentence>
+<sentence id="S7">The results demonstrate that the simultaneous activation of <coref ref="C14" type="IDENT" id="C35">PKC</coref> and <coref ref="C25" min="elevation" type="IDENT" id="C36">elevation of <coref ref="C26" type="IDENT" id="C37">cAMP</coref></coref> leads to <coref ref="C33" min="transcriptional activity" type="OTHER" id="C38">an enhanced AP-1 transcriptional activity</coref> in a T-leukemia cell line, suggesting that the previously observed interaction between the parallel signal transduction pathways may have functional consequences at the level of gene transcription.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8995243">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8995243</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Ras-dependent, Ca2+-stimulated activation of <coref min="factor" id="C1">nuclear factor of activated T cells</coref> by <coref min="mutant" id="C2">a constitutively active Cbl mutant</coref> in T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">T cell receptor (TCR) stimulation induces rapid tyrosine phosphorylation of cellular proteins, including <coref id="C3">Cbl</coref>, <coref ref="C3" min="product" type="APPOS" id="C4"><coref min="product" id="C5">a protooncogene product</coref> <coref ref="C5" type="RELAT" id="C6">whose</coref> function remains unclear</coref>.</sentence>
+<sentence id="S3">As a first step toward elucidating the function of <coref ref="C3" type="IDENT" id="C7">Cbl</coref> in TCR-initiated signaling, we evaluated the ability of wild-type Cbl or <coref ref="C2" min="mutant" type="IDENT" id="C8">a transforming Cbl mutant (70Z/3)</coref> to induce transcriptional activation of a nuclear factor of activated T cells (NFAT) element derived from the interleukin 2 (IL2) promoter in transiently cotransfected Jurkat-TAg T cells.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C9">70Z/3</coref>, but not <coref ref="C7" type="IDENT" id="C10">Cbl</coref>, caused <coref min="activation" id="C11">NFAT activation</coref> <coref ref="C11" type="RELAT" id="C12">which</coref> was significantly enhanced by stimulation with calcium ionophore, and was drastically reduced by cyclosporin A pretreatment.</sentence>
+<sentence id="S5">A point mutation of a potential phosphatidylinositol 3-kinase (PI3-K) binding site (Y731EAM to Y731EAC) in <coref ref="C9" type="IDENT" id="C13">70Z/3</coref> disrupted the association of <coref id="C14">PI3-K</coref> with <coref ref="C13" type="IDENT" id="C15">70Z/3</coref>, but did not reduce the induction of <coref min="activity" id="C16">NFAT activity</coref>, suggesting that the interaction between <coref ref="C10" type="IDENT" id="C17">Cbl</coref> and <coref ref="C14" type="IDENT" id="C18">PI3-K</coref> is not required in the 70Z/3-mediated induction of <coref ref="C1" type="IDENT" id="C19">NFAT</coref>.</sentence>
+<sentence id="S6">Additional mapping studies indicated that defined deletions of C-terminal 70Z/3 sequences affected to a variable degree <coref ref="C15" type="PRON" id="C20">its</coref> ability to stimulate <coref ref="C16" min="activity" type="IDENT" id="C21">NFAT activity</coref>.</sentence>
+<sentence id="S7">Strikingly, deletion of 346 C-terminal residues augmented <coref ref="C21" min="activity" type="IDENT" id="C22">this activity</coref>, whereas removal of 20 additional residues abolished <coref ref="C22" type="PRON" id="C23">it</coref>.</sentence>
+<sentence id="S8">Coexpression of dominant negative Ras abrogated <coref min="activation" id="C24">the basal or ionomycin-stimulated, 70Z/3-mediated NFAT activation</coref>, suggesting a functional Ras is required for <coref ref="C24" min="activation" type="IDENT" id="C25">this activation</coref>.</sentence>
+<sentence id="S9">These results implicate <coref ref="C17" type="IDENT" id="C26">Cbl</coref> in <coref min="pathways" id="C27">Ras-dependent signaling pathways</coref> <coref ref="C27" type="RELAT" id="C28">which</coref> lead to NFAT activation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

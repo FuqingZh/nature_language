@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10327064">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10327064</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">c-Myc and E1A</coref> induced cellular sensitivity to activated NK cells involves cytotoxic granules as death effectors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The contact of <coref min="cells" id="C2">natural killer (NK) cells</coref> with <coref min="cells" id="C3">foreign cells</coref> and with certain virus-infected or tumor cells triggers the cytolytic machinery of <coref ref="C2" min="cells" type="IDENT" id="C4">NK cells</coref>.</sentence>
+<sentence id="S3">This triggering leads to exocytosis of the cytotoxic NK cell granules.</sentence>
+<sentence id="S4"><coref ref="C1" type="IDENT" id="C5">The oncoproteins c-Myc and E1A</coref> render cells vulnerable to NK cell mediated cytolysis yet the mechanisms of sensitization are not well understood.</sentence>
+<sentence id="S5">In <coref id="C6">a model</coref> <coref ref="C6" type="RELAT" id="C7">where</coref> <coref ref="C3" min="cells" type="IDENT" id="C8">foreign cells (rat fibroblasts)</coref> were cocultured with human IL-2 activated NK cells, we observed that <coref ref="C4" min="cells" type="IDENT" id="C9">NK cells</coref> were capable of efficiently killing <coref ref="C9" type="PRON" id="C10">their</coref> targets only if the cells overexpressed the oncogene c-Myc or E1A.</sentence>
+<sentence id="S6">Both the parental and the oncogene expressing fibroblasts similarly triggered phosphoinositide hydrolysis in the bound NK cells, demonstrating that <coref ref="C9" min="cells" type="IDENT" id="C11">NK cells</coref> were cytolytically activated in contact with both resistant parental and oncogene expressing sensitive target fibroblasts.</sentence>
+<sentence id="S7">The cell death was independent of wild-type p53 and was not inhibited by an anti-apoptotic protein EIB19K.</sentence>
+<sentence id="S8">These results provided <coref id="C12">evidence</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> <coref ref="C5" type="IDENT" id="C14">c-Myc and E1A</coref> activated the NK cell induced cytolysis at a post-triggering stage of NK cell-target cell interaction.</sentence>
+<sentence id="S9">In consistence, the c-Myc and E1A overexpressing fibroblasts were more sensitive to the cytolytic effects of isolated NK cell-derived granules than parental cells.</sentence>
+<sentence id="S10">The data indicate that oncogenes activate the cytotoxicity of NK cell granules.</sentence>
+<sentence id="S11">This mechanism can have a role in directing the cytolytic action of <coref ref="C11" min="cells" type="IDENT" id="C15">NK cells</coref> towards the virus-infected and cancer cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

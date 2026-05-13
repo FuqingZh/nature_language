@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10349513">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10349513</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Targeted remodeling of <coref min="structure" id="C1">human beta-globin promoter chromatin structure</coref> produces increased expression and decreased silencing.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The chromatin structure of the human beta-globin gene locus assumes a transcriptionally-active conformation in erythroid cells.</sentence>
+<sentence id="S3">One feature of <coref min="reorganization" id="C2">this chromatin reorganization</coref> is the formation of DNase 1 hypersensitive sites in the regions of active globin gene promoters.</sentence>
+<sentence id="S4"><coref ref="C2" min="reorganization" type="IDENT" id="C3">This reorganization</coref> requires the globin locus control region and is associated with normal expression of the beta-like globin genes.</sentence>
+<sentence id="S5">To determine whether it is possible to artificially enhance the opening of the chromatin structure of a minimal beta-globin promoter, we placed <coref min="element" id="C4">a 101bp, erythroid-specific DNase 1 hypersensitive site-forming element (HSFE)</coref> immediately upstream of the beta-globin promoter and gene.</sentence>
+<sentence id="S6"><coref ref="C4" min="element" type="IDENT" id="C5">This element</coref> includes binding sites for NF-E2, AP-1, GATA-1 and Sp-1.</sentence>
+<sentence id="S7">Constructs were stably transfected into murine erythroleukemia cells and <coref ref="C1" min="structure" type="IDENT" id="C6">promoter chromatin structure</coref> and gene expression were analyzed.</sentence>
+<sentence id="S8"><coref ref="C5" type="IDENT" id="C7">The HSFE</coref> induced an area of enhanced DNase 1 hypersensitivity extending from the transcriptional start site to -300bp of the artificial promoter and significantly increased the proportion of beta-globin promoters in an open chromatin configuration.</sentence>
+<sentence id="S9">This remodeling of <coref ref="C6" min="structure" type="IDENT" id="C8">promoter chromatin structure</coref> resulted in 3-fold increases in beta-globin gene transcription and induction, and inhibited long-term beta-globin gene silencing.</sentence>
+<sentence id="S10">These results indicate that a relatively small cis-acting element is able to enhance remodeling of <coref ref="C8" min="structure" type="IDENT" id="C9">promoter chromatin structure</coref> resulting in increased beta-globin gene expression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

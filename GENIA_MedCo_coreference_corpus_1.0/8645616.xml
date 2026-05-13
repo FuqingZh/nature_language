@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8645616">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8645616</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="domain" id="C1">Putative steroid binding domain of <coref min="receptor" id="C2">the human mineralocorticoid receptor</coref></coref>, expressed in <coref id="C3">E. coli</coref> in the presence of <coref min="proteins" id="C4">heat shock proteins</coref> shows typical native receptor characteristics.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="domain" type="IDENT" id="C5">Domain E</coref>, considered as <coref ref="C5" min="domain" type="IDENT" id="C6">the putative hormone binding domain (HBD) of <coref ref="C2" min="receptor" type="IDENT" id="C7">the human mineralocorticoid receptor (hMR)</coref></coref> was expressed in <coref ref="C3" type="IDENT" id="C8">Escherichia coli</coref> as a fusion protein with either maltose binding protein (MBP) or glutathione S-transferase (GST).</sentence>
+<sentence id="S3">These bacterially-produced MR constructs had no steroid binding activity per se.</sentence>
+<sentence id="S4">In fact, heat shock protein association (hsp) is required for high affinity ligand-binding of the MR.</sentence>
+<sentence id="S5">After incubation of purified MBP- or GST-HBD with <coref min="lysate" id="C9">rabbit reticulocyte lysate</coref>, known to be rich in <coref ref="C4" min="proteins" type="IDENT" id="C10">heat shock proteins</coref>, we obtained saturable binding of [3H]aldosterone.</sentence>
+<sentence id="S6">The Kd value for aldosterone was 0.3 nM and the Bmax = 32 pmol/mg.</sentence>
+<sentence id="S7">Hormone binding specificity was assessed by competition studies with various steroid ligands.</sentence>
+<sentence id="S8">Sucrose gradient assays performed with [3H]aldosterone-MBP-HBD revealed complex sedimenting at 8.3S and 4.9S with [3H]progesterone-MBP-HBD.</sentence>
+<sentence id="S9">Western-blot analysis of the sedimentation peak showed the concomitant presence of MBP-HBD by a monoclonal anti-MBP antibody, and <coref id="C11">hsp90</coref> by a monoclonal anti-hsp antibody.</sentence>
+<sentence id="S10">Moreover, following incubation with the anti-rabbit hsp90 monoclonal antibody the sedimenting gradient showed a 10.4S sedimenting complex.</sentence>
+<sentence id="S11">These analyses demonstrated that the [3H]aldosterone-MBP-HBD complex is at least associated with <coref ref="C11" type="IDENT" id="C12">hsp90</coref> in <coref ref="C9" min="lysate" type="IDENT" id="C13">reticulocyte lysate</coref> and that <coref ref="C6" min="hbd" type="IDENT" id="C14">the HBD of <coref ref="C7" type="IDENT" id="C15">hMR</coref></coref> is sufficient to bind <coref ref="C12" type="IDENT" id="C16">hsp90</coref>.</sentence>
+<sentence id="S12">Deletions of a relatively short amino- (729-766) or carboxy- terminal (940-984) region of the HBD fragment eliminated all steroid-binding properties.</sentence>
+<sentence id="S13">Overall, these results indicate that the integrity of <coref ref="C5" min="domain" type="IDENT" id="C17">domain E</coref> is necessary and sufficient to bind steroid ligands, agonists or antagonists, with characteristics similar to the entire native MR.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1952426">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1952426</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="resistance" id="C1"><coref id="C2">Glucocorticoid</coref> resistance</coref> in <coref id="C3">chronic asthma</coref>.</sentence>
+<sentence id="S2">Glucocorticoid pharmacokinetics, glucocorticoid receptor characteristics, and inhibition of <coref min="proliferation" id="C4">peripheral blood <coref id="C5">T cell</coref> proliferation</coref> by <coref ref="C2" type="IDENT" id="C6">glucocorticoids</coref> in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref min="patients" id="C7">A total of 37 chronic, severe, nonsmoking asthmatic patients</coref> with documented reversible airways obstruction were classified as glucocorticoid-sensitive or -resistant on the basis of changes in FEV1, FVC, and peak expiratory flow (PEF) after <coref id="C8">oral prednisolone</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" min="patients" type="OTHER" id="C9">The resistant patients</coref> showed no significant improvements in airflow limitation.</sentence>
+<sentence id="S5"><coref ref="C4" min="proliferation" type="OTHER" id="C10">Phytohemagglutinin (PHA)-induced proliferation of peripheral blood <coref ref="C5" type="IDENT" id="C11">T lymphocytes</coref></coref> from the sensitive but not <coref ref="C9" min="patients" type="IDENT" id="C12">the resistant asthmatic patients</coref> was significantly (p less than 0.01) inhibited by <coref id="C13">dexamethasone (10(-7) mol/L)</coref>, reflecting a shift of the dose-response curve.</sentence>
+<sentence id="S6">When <coref ref="C9" min="patients" type="IDENT" id="C14">all the asthmatic patients</coref> were analyzed together, there was a significant correlation between the degree of sensitivity of <coref ref="C11" type="IDENT" id="C15">T cells</coref> to <coref ref="C13" type="IDENT" id="C16">dexamethasone</coref> and the clinical responsiveness to <coref ref="C8" type="OTHER" id="C17">prednisolone (p less than 0.01)</coref>.</sentence>
+<sentence id="S7">No differences were observed between <coref ref="C14" min="patients" type="OTHER" id="C18">six of the sensitive and resistant patients</coref> in the clearance of plasma prednisolone derived from <coref ref="C8" min="prednisone" type="IDENT" id="C19">orally administered prednisone</coref>.</sentence>
+<sentence id="S8"><coref min="receptors" id="C20">Peripheral blood mononuclear cell <coref ref="C6" type="IDENT" id="C21">glucocorticoid</coref> receptors</coref> were also characterized in <coref ref="C14" min="patients" type="OTHER" id="C22">five sensitive and seven resistant patients</coref>.</sentence>
+<sentence id="S9">The numbers and binding affinities of <coref ref="C20" type="IDENT" id="C23">these receptors</coref> could not account for the observed difference in the susceptibility of these cells to functional inhibition by <coref ref="C16" type="IDENT" id="C24">dexamethasone</coref> in vitro.</sentence>
+<sentence id="S10">These results suggest that <coref ref="C1" min="resistance" type="OTHER" id="C25">clinical <coref ref="C21" type="IDENT" id="C26">glucocorticoid</coref> resistance</coref> in <coref ref="C3" type="IDENT" id="C27">chronic asthma</coref> does not reflect abnormal glucocorticoid clearance but may be due at least partly to a relative insensitivity of <coref ref="C15" type="IDENT" id="C28">T lymphocytes</coref> to <coref ref="C26" type="IDENT" id="C29">glucocorticoids</coref>.</sentence>
+<sentence id="S11">This lack of sensitivity is unexplained but is not attributable to abnormalities of <coref ref="C23" min="receptors" type="IDENT" id="C30">cellular <coref ref="C29" type="IDENT" id="C31">glucocorticoid</coref> receptors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

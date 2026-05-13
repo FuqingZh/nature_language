@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7713868">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7713868</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Platelet-activating factor</coref> stimulates transcription of <coref id="C2">the heparin-binding epidermal growth factor-like growth factor</coref> in <coref id="C3">monocytes</coref>.</sentence>
+<sentence id="S2">Correlation with an increased kappa B binding activity.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Human peripheral blood monocytes responded to stimulation of <coref ref="C1" min="factor" type="IDENT" id="C4">platelet-activating factor (PAF)</coref> with up-regulation of the transcript for <coref ref="C2" min="factor" type="IDENT" id="C5">heparin-binding epidermal growth factor-like growth factor (HB-EGF)</coref>, <coref ref="C5" type="APPOS" id="C6">a potent mitogen for vascular smooth muscle cells</coref>.</sentence>
+<sentence id="S4">This function of <coref ref="C4" type="IDENT" id="C7">PAF</coref> was observed at nanomolar concentrations of the ligand, starting at 30 min after stimulation.</sentence>
+<sentence id="S5"><coref ref="C7" type="IDENT" id="C8">The PAF-</coref>induced <coref id="C9">up-regulation of <coref ref="C5" type="IDENT" id="C10">HB-EGF mRNA</coref></coref> was accompanied by an increase in <coref id="C11">kappa B binding activity</coref>.</sentence>
+<sentence id="S6">These functions of <coref ref="C8" type="IDENT" id="C12">PAF</coref> appeared to be mediated through the cell surface PAF receptors, as <coref id="C13">two PAF receptor antagonists</coref>, <coref ref="C13" type="APPOS" id="C14">WEB 2086 and L-659,989</coref>, blocked both <coref ref="C9" min="up-regulation" type="IDENT" id="C15">the up-regulation of <coref ref="C10" type="IDENT" id="C16">HB-EGF mRNA</coref></coref> and <coref ref="C11" min="activity" type="IDENT" id="C17">kappa B binding activity</coref> induced by <coref ref="C12" type="IDENT" id="C18">PAF</coref>.</sentence>
+<sentence id="S7">The antagonists, however, had no effect on phorbol ester-induced <coref ref="C15" min="up-regulation" type="IDENT" id="C19">up-regulation of <coref ref="C16" type="IDENT" id="C20">HB-EGF mRNA</coref></coref> and <coref ref="C17" min="activity" type="IDENT" id="C21">kappa B binding activity</coref>.</sentence>
+<sentence id="S8">Pretreatment of <coref ref="C3" type="IDENT" id="C22">monocytes</coref> with pertussis toxin inhibited these functions of <coref ref="C18" type="IDENT" id="C23">PAF</coref>, whereas cholera toxin had no inhibitory effect.</sentence>
+<sentence id="S9"><coref id="C24">Pyrrolidine dithiocarbamate</coref>, <coref ref="C24" type="APPOS" id="C25">an inhibitor for NF-kappa B activation</coref>, markedly reduced PAF-stimulated kappa B binding activity as well as <coref ref="C19" min="up-regulation" type="IDENT" id="C26">up-regulation of <coref ref="C20" type="IDENT" id="C27">HB-EGF mRNA</coref></coref>.</sentence>
+<sentence id="S10">These results suggest a potential role of <coref ref="C23" type="IDENT" id="C28">PAF</coref> in HB-EGF expression and provide evidence that this stimulation may occur through increased kappa B binding activity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

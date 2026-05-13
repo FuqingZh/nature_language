@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7641319">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7641319</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref min="end" id="C1">5' end of <coref min="gene" id="C2">human thromboxane receptor gene</coref></coref>.</sentence>
+<sentence id="S2">Organizational analysis and mapping of <coref id="C3">protein kinase C</coref>--responsive elements regulating expression in platelets.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref min="receptors" id="C4">Platelet thromboxane receptors</coref> are acutely and reversibly upregulated after <coref id="C5">acute myocardial infarction</coref>.</sentence>
+<sentence id="S4">To determine if <coref ref="C4" min="receptors" type="IDENT" id="C6">platelet thromboxane receptors</coref> are under transcriptional control, we isolated and characterized <coref min="clones" id="C7">human genomic DNA clones containing <coref ref="C1" min="region" type="IDENT" id="C8">the 5' flanking region of <coref ref="C2" min="gene" type="IDENT" id="C9">the thromboxane receptor gene</coref></coref></coref>.</sentence>
+<sentence id="S5">The exon-intron structure of <coref ref="C8" min="portion" type="IDENT" id="C10">the 5' portion of <coref ref="C9" min="gene" type="IDENT" id="C11">the thromboxane receptor gene</coref></coref> was determined initially by comparing <coref min="sequence" id="C12">the nucleotide sequence</coref> of <coref ref="C7" min="clone" type="IDENT" id="C13">the 5' flanking genomic clone</coref> with <coref ref="C12" type="PRON" id="C14">that</coref> of <coref min="cdna" id="C15">a novel human uterine thromboxane receptor cDNA</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> extended the mRNA 141 bp further upstream than the previously identified human placental cDNA.</sentence>
+<sentence id="S6"><coref min="site" id="C17">A major transcription initiation site</coref> was located in three human tissues approximately 560 bp upstream from the translation initiation codon and 380 bp upstream from any previously identified transcription initiation site.</sentence>
+<sentence id="S7"><coref ref="C11" min="gene" type="IDENT" id="C18">The thromboxane receptor gene</coref> has neither a TATA nor a CAAT consensus site.</sentence>
+<sentence id="S8">Promoter function of <coref ref="C10" min="region" type="IDENT" id="C19">the 5' flanking region of <coref ref="C18" min="gene" type="IDENT" id="C20">the thromboxane receptor gene</coref></coref> was evaluated by transfection of thromboxane receptor gene promoter/chloramphenicol acetyltransferase (CAT) chimera plasmids into platelet-like K562 cells.</sentence>
+<sentence id="S9">Thromboxane receptor promoter activity, as assessed by CAT expression, was relatively weak but was significantly enhanced by phorbol ester treatment.</sentence>
+<sentence id="S10">Functional analysis of 5' deletion constructs in transfected K562 cells and gel mobility shift localized the major phorbol ester-responsive motifs in the thromboxane receptor gene promoter to a cluster of activator protein-2 (AP-2) binding consensus sites located approximately 1.8 kb 5' from <coref ref="C17" min="site" type="IDENT" id="C21">the transcription initiation site</coref>.</sentence>
+<sentence id="S11">These studies are the first to determine the structure and organization of <coref ref="C19" min="end" type="IDENT" id="C22">the 5' end of <coref ref="C20" min="gene" type="IDENT" id="C23">the thromboxane receptor gene</coref></coref> and demonstrate that thromboxane receptor gene expression can be regulated by activation of <coref ref="C3" type="IDENT" id="C24">protein kinase C</coref> via induction of an AP-2-like nuclear factor binding to upstream promoter elements.</sentence>
+<sentence id="S12">These findings strongly suggest that the mechanism for previously described upregulation of <coref ref="C6" min="receptors" type="IDENT" id="C25">platelet thromboxane receptors</coref> after <coref ref="C5" type="IDENT" id="C26">acute myocardial infarction</coref> is increased thromboxane receptor gene transcription in platelet-progenitor cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

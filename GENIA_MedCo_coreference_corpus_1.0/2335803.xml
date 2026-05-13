@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2335803">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2335803</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Quantitative immunohistochemical analysis of mononuclear infiltrates in breast carcinomas--correlation with <coref id="C1">tumour differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="infiltrates" id="C2">Inflammatory infiltrates</coref> were analysed in tissue sections of 76 breast carcinomas by counting the percentage of macrophages, IgA+ and IgG+ plasma cells, <coref id="C3">T cells</coref> with <coref ref="C3" type="PRON" id="C4">their</coref> subpopulations, and natural killer cells, and by measuring <coref id="C5">postcapillary venules (PCVs, found in 12 cases)</coref> within <coref ref="C2" type="IDENT" id="C6">the infiltrates</coref>.</sentence>
+<sentence id="S3">These parameters were correlated with <coref id="C7">nuclear grade and biochemically determined hormone receptor status</coref>, <coref ref="C7" min="markers" type="APPOS" id="C8">known markers of <coref ref="C1" type="IDENT" id="C9">tumour differentiation</coref></coref>.</sentence>
+<sentence id="S4">A direct correlation was found between the extent of <coref id="C10">inflammation</coref> and nuclear grade (P less than 0.0001), and an inverse correlation between <coref ref="C10" type="IDENT" id="C11">inflammation</coref> and oestrogen receptor (OR) positivity (P less than 0.05) as well as <coref ref="C11" type="IDENT" id="C12">inflammation</coref> and progesterone receptor (PR) positivity (P less than 0.05).</sentence>
+<sentence id="S5">The percentage of <coref id="C13">the OKT8+ suppressor/cytotoxic T cells</coref> increased when <coref ref="C11" type="IDENT" id="C14">the inflammation</coref> expanded from scanty to moderate (P less than 0.02).</sentence>
+<sentence id="S6"><coref min="diameter" id="C15">The diameter of <coref ref="C5" type="IDENT" id="C16">the PCVs</coref></coref> also increased with increasing inflammatory infiltrate (P less than 0.02).</sentence>
+<sentence id="S7">In addition, a direct correlation exists between <coref ref="C15" min="diameter" type="IDENT" id="C17">the diameter of <coref ref="C16" type="IDENT" id="C18">the PCVs</coref></coref> and both the percentage of <coref ref="C13" min="cells" type="IDENT" id="C19">the OKT8+ T cells</coref> (P less than 0.04) and the Leu-7+ natural killer cells (P less than 0.03).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

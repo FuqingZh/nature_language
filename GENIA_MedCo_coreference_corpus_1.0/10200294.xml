@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10200294">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10200294</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A novel lipopolysaccharide-induced transcription factor regulating <coref min="expression" id="C1">tumor necrosis factor alpha gene expression</coref>: molecular cloning, sequencing, characterization, and chromosomal assignment.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Lipopolysaccharide (LPS)</coref> is a potent stimulator of monocytes and macrophages, causing secretion of <coref id="C3">tumor necrosis factor alpha (TNF-alpha)</coref> and other inflammatory mediators.</sentence>
+<sentence id="S3">Given the deleterious effects to the host of <coref ref="C3" type="IDENT" id="C4">TNF-alpha</coref>, it has been postulated that <coref ref="C1" min="expression" type="IDENT" id="C5">TNF-alpha gene expression</coref> must be tightly regulated.</sentence>
+<sentence id="S4">The nature of <coref id="C6">the nuclear factor(s)</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> control TNF-alpha gene transcription in humans remains obscure, although NF-kappaB has been suggested.</sentence>
+<sentence id="S5">Our previous studies pertaining to macrophage response to <coref ref="C2" type="IDENT" id="C8">LPS</coref> identified <coref min="domain" id="C9">a novel DNA-binding domain located from -550 to -487 in <coref min="promoter" id="C10">the human TNF-alpha promoter</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> contains transcriptional activity, but lacks any known NF-kappaB-binding sites</coref>.</sentence>
+<sentence id="S6">We have used <coref ref="C9" min="fragment" type="IDENT" id="C12">this DNA fragment</coref> to isolate and purify a 60-kDa protein binding to <coref ref="C12" min="fragment" type="IDENT" id="C13">this fragment</coref> and obtained <coref min="sequence" id="C14"><coref ref="C13" type="PRON" id="C15">its</coref> amino-terminal sequence</coref>, <coref ref="C14" type="RELAT" id="C16">which</coref> was used to design degenerate probes to screen a cDNA library from <coref min="cells" id="C17">THP-1 cells</coref>.</sentence>
+<sentence id="S7"><coref min="clone" id="C18">A novel cDNA clone (1.8 kb)</coref> was isolated and fully sequenced.</sentence>
+<sentence id="S8">Characterization of <coref ref="C18" min="clone" type="IDENT" id="C19">this cDNA clone</coref> revealed that <coref ref="C19" type="PRON" id="C20">its</coref> induction was dependent on LPS activation of <coref ref="C17" min="cells" type="IDENT" id="C21">THP-1 cells;</coref> hence, <coref min="name" id="C22">the name LPS-induced TNF-alpha factor (LITAF)</coref>.</sentence>
+<sentence id="S9">Inhibition of LITAF mRNA expression in <coref ref="C21" min="cells" type="IDENT" id="C23">THP-1 cells</coref> resulted in a reduction of TNF-alpha transcripts.</sentence>
+<sentence id="S10">In addition, high level of expression of LITAF mRNA was observed predominantly in the placenta, peripheral blood leukocytes, lymph nodes, and the spleen.</sentence>
+<sentence id="S11">Finally, chromosomal localization using fluorescence in situ hybridization revealed that <coref ref="C22" type="IDENT" id="C24">LITAF</coref> mapped to chromosome 16p12-16p13.3.</sentence>
+<sentence id="S12">Together, these findings suggest that <coref ref="C24" type="IDENT" id="C25">LITAF</coref> plays an important role in the activation of the human TNF-alpha gene and proposes a new mechanism to control <coref ref="C5" min="expression" type="IDENT" id="C26">TNF-alpha gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

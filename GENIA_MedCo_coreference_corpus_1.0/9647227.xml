@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9647227">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9647227</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential regulation of the Janus kinase-STAT pathway and biologic function of <coref id="C1">IL-13</coref> in <coref min="cells" id="C2">primary human NK and T cells</coref>: a comparative study with <coref id="C3">IL-4</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C4">IL-13</coref>, <coref ref="C4" type="APPOS" id="C5">a cytokine similar to <coref ref="C3" type="IDENT" id="C6">IL-4</coref></coref>, is a regulator of human B cell and monocyte functions.</sentence>
+<sentence id="S3">Biologic effects of <coref ref="C4" type="IDENT" id="C7">IL-13</coref> on <coref ref="C2" min="cells" type="IDENT" id="C8">primary human NK and T cells</coref> have not been well defined.</sentence>
+<sentence id="S4">We demonstrate that, in <coref min="cells" id="C9">primary NK cells</coref>, <coref ref="C7" type="IDENT" id="C10">IL-13</coref>, but not <coref ref="C6" type="IDENT" id="C11">IL-4</coref>, may induce low levels of IFN-gamma secretion.</sentence>
+<sentence id="S5">When <coref ref="C9" min="cells" type="IDENT" id="C12">NK cells</coref> were costimulated with <coref ref="C10" type="IDENT" id="C13">IL-13</coref> and <coref id="C14">IL-2</coref>, <coref ref="C13" type="IDENT" id="C15">IL-13</coref> generally resulted in two types of reactivity: <coref ref="C15" type="IDENT" id="C16">IL-13</coref> synergized with <coref ref="C14" type="IDENT" id="C17">IL-2</coref> to stimulate IFN-gamma production or <coref ref="C16" type="PRON" id="C18">it</coref> modestly inhibited <coref min="production" id="C19">IL-2-mediated IFN-gamma production</coref>.</sentence>
+<sentence id="S6">In both types of donors, the effect of <coref ref="C16" type="IDENT" id="C20">IL-13</coref> on <coref ref="C19" min="production" type="IDENT" id="C21">IL-2-induced IFN-gamma production</coref> was in marked contrast to the strong inhibition seen with <coref id="C22">IL-4</coref> in <coref ref="C12" min="cells" type="IDENT" id="C23">NK cells</coref>.</sentence>
+<sentence id="S7">Additionally, <coref ref="C20" type="IDENT" id="C24">IL-13</coref> suppresses IL-2-induced NK cytolytic and proliferative activities although less efficiently than <coref ref="C22" type="IDENT" id="C25">IL-4</coref>.</sentence>
+<sentence id="S8">In <coref min="cells" id="C26">T cells</coref>, <coref ref="C24" type="IDENT" id="C27">IL-13</coref> inhibits anti-CD3 mAb/IL-2- or PHA-mediated IFN-gamma production and enhances cytolytic potential.</sentence>
+<sentence id="S9">Furthermore, we demonstrate that <coref ref="C27" type="IDENT" id="C28">IL-13</coref>, like <coref ref="C25" type="IDENT" id="C29">IL-4</coref>, induces distinct STAT6-DNA binding complexes and tyrosine phosphorylation of <coref id="C30">STAT6</coref> and <coref id="C31">Janus kinase 3 (JAK3)</coref> in <coref ref="C8" min="cells" type="IDENT" id="C32">NK and T cells</coref>.</sentence>
+<sentence id="S10">We observed that Abs directed against unique domains of <coref ref="C30" type="IDENT" id="C33">STAT6</coref> have differential effects on complexes in <coref ref="C26" min="cells" type="IDENT" id="C34">T cells</coref> but not in <coref ref="C23" min="cells" type="IDENT" id="C35">NK cells</coref>, suggesting <coref ref="C33" min="isoforms" type="IDENT" id="C36">different STAT6 isoforms</coref>.</sentence>
+<sentence id="S11">These findings show that <coref ref="C28" type="IDENT" id="C37">IL-13</coref> and <coref ref="C29" type="IDENT" id="C38">IL-4</coref> have the ability to regulate NK and T cell activation and that <coref ref="C37" type="IDENT" id="C39">IL-13</coref> is a potent regulator of <coref ref="C36" type="IDENT" id="C40">STAT6</coref> and <coref ref="C31" type="IDENT" id="C41">JAK3</coref> in <coref ref="C32" min="types" type="IDENT" id="C42">these cell types</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9116279">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9116279</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Lineage- and stage-specific expression of runt box polypeptides in primitive and definitive hematopoiesis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Translocations involving the human CBFA2 locus have been associated with leukemia.</sentence>
+<sentence id="S3"><coref min="gene" id="C1">This gene</coref>, originally named <coref ref="C1" type="IDENT" id="C2">AML1</coref>, is <coref min="homologue" id="C3">a human homologue of the Drosophila gene runt</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> controls early events in fly embryogenesis.</sentence>
+<sentence id="S4">To clarify the role of <coref min="products" id="C5">mammalian runt products</coref> in normal and leukemic hematopoiesis, we have studied <coref ref="C5" type="PRON" id="C6">their</coref> pattern of expression in mouse hematopoietic tissues in the adult and during ontogeny using an anti-runt box antiserum.</sentence>
+<sentence id="S5">In the adult bone marrow, we found expression of runt polypeptides in differentiating myeloid cells and in B lymphocytes.</sentence>
+<sentence id="S6">Within the erythroid lineage, runt expression is biphasic, clearly present in the erythroblasts of early blood islands and of the fetal liver, but absent in the adult.</sentence>
+<sentence id="S7">Biochemical analysis by Western blotting of fetal and adult hematopoietic populations shows <coref min="isoforms" id="C7">several runt isoforms</coref>.</sentence>
+<sentence id="S8">At least one of <coref ref="C7" type="PRON" id="C8">them</coref> appears to be myeloid specific.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

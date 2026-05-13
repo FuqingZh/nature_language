@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8642268">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8642268</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">HLA-DQB1 codon 57 is critical for peptide binding and recognition.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The association of specific HLA-DQ alleles with autoimmunity is correlated with <coref min="polymorphisms" id="C1">discrete polymorphisms in the HLA-DQ sequence</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> are localized within sites suitable for peptide recognition.</sentence>
+<sentence id="S3"><coref min="polymorphism" id="C3">The polymorphism at <coref type="IDENT" id="C4">residue 57</coref> of the DQB1 polypeptide</coref> is of particular interest since <coref ref="C3" type="PRON" id="C5">it</coref> may play a major structural role in the formation of a salt bridge structure at one end of the peptide-binding cleft of the DQ molecules.</sentence>
+<sentence id="S4"><coref ref="C3" min="polymorphism" type="IDENT" id="C6">This polymorphism at <coref ref="C4" id="C7">residue 57</coref></coref> is a recurrent feature of <coref id="C8">HLA-DQ evolution</coref>, occurring in multiple distinct allelic families, <coref ref="C8" type="RELAT" id="C9">which</coref> implies a functional selection for maintaining variation at this position in the class II molecule.</sentence>
+<sentence id="S5">We directly tested the amino acid polymorphism at this site as a determinant for peptide binding and for antigen-specific T cell stimulation.</sentence>
+<sentence id="S6">We found that a single Ala--&gt;Asp amino acid 57 substitution in an HLA-DQ3.2 molecule regulated <coref min="binding" id="C10">binding of <coref min="peptide" id="C11">an HSV-2 VP-16-derived peptide</coref></coref>.</sentence>
+<sentence id="S7">A complementary single-residue substitution in <coref ref="C11" type="IDENT" id="C12">the peptide</coref> abolished <coref ref="C12" type="PRON" id="C13"><coref ref="C10" type="IDENT" id="C14">its</coref> binding</coref> to <coref id="C15">DQ3.2</coref> and converted <coref ref="C12" type="PRON" id="C16">it</coref> to <coref id="C17">a peptide</coref> <coref ref="C17" type="RELAT" id="C18">that</coref> can bind to DQ3.1 and DQ3.3 Asp-57-positive MHC molecules.</sentence>
+<sentence id="S8">These binding studies were paralleled by specific T cell recognition of <coref min="complex" id="C19">the class II-peptide complex</coref>, in <coref ref="C19" type="RELAT" id="C20">which</coref> the substituted peptide abolished <coref min="reactivity" id="C21">T cell reactivity</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> was directed to the DQ3.2-peptide complex, whereas the same T cell clone recognized the substituted peptide presented by <coref id="C23">DQ3.3</coref>, <coref ref="C23" min="element" type="APPOS" id="C24">a class II restriction element differing from <coref ref="C15" type="IDENT" id="C25">DQ3.2</coref> only at <coref ref="C7" type="IDENT" id="C26">residue 57</coref></coref>.</sentence>
+<sentence id="S9">This structural and functional complementarity for <coref ref="C26" type="IDENT" id="C27">residue 57</coref> and a specific peptide residue identifies this interaction as a key controlling determinant of restricted recognition in HLA-DQ-specific immune response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

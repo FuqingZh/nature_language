@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9787185">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9787185</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential regulation of <coref min="gene" id="C1">coproporphyrinogen oxidase gene</coref> between <coref min="cells" id="C2">erythroid and nonerythroid cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="oxidase" id="C3">Coproporphyrinogen oxidase (CPO)</coref> catalyzes the sixth step of the heme biosynthetic pathway.</sentence>
+<sentence id="S3">To assess the tissue-specific regulation of <coref min="promoter" id="C4">the CPO gene promoter</coref>, mouse genomic DNA clones for <coref ref="C3" type="IDENT" id="C5">CPO</coref> were isolated.</sentence>
+<sentence id="S4">Structural analysis demonstrated that <coref min="gene" id="C6">the mouse CPO gene</coref> spans approximately 11 kb and consists of seven exons, just like <coref ref="C6" type="PRON" id="C7">its</coref> human counterpart.</sentence>
+<sentence id="S5">Functional analysis of <coref ref="C4" type="IDENT" id="C8">the promoter</coref> by transient transfection assays indicated that synergistic action between <coref min="element" id="C9">an SP-1-like element at -21/-12</coref>, <coref min="site" id="C10">a GATA site at -59/-54</coref>, and <coref min="element" id="C11">a novel regulatory element</coref>, <coref ref="C11" min="cpre" type="APPOS" id="C12">CPRE (-GGACTACAG-) at -49/-41</coref>, is essential for the promoter activity in murine erythroleukemia (MEL) cells.</sentence>
+<sentence id="S6">In nonerythroid NIH3T3 cells, however, <coref ref="C10" min="site" type="IDENT" id="C13">the GATA site</coref> is not required.</sentence>
+<sentence id="S7">Gel mobility shift assays demonstrated that specific DNA-protein complexes can be formed with each element, and that there are cell-specific differences in <coref id="C14">factors</coref>, <coref ref="C14" type="RELAT" id="C15">which</coref> bind to <coref ref="C9" min="element" type="IDENT" id="C16">the SP-1-like element</coref> between MEL and NIH3T3 cells.</sentence>
+<sentence id="S8">These results provide evidence for differential regulation of the promoter function of <coref ref="C1" min="gene" type="IDENT" id="C17">CPO gene</coref> between <coref ref="C2" min="cells" type="IDENT" id="C18">erythroid and nonerythroid cells</coref>.</sentence>
+<sentence id="S9">Copyright 1998 by The American Society of Hematology</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9122233">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9122233</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transgene" id="C1">A PMLRARalpha transgene</coref> initiates murine acute promyelocytic leukemia.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The malignant cells of <coref id="C2">acute promyelocytic leukemia (APL)</coref> contain <coref min="translocation" id="C3">a reciprocal chromosomal translocation</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> fuses the promyelocytic leukemia gene (PML) with the retinoic acid receptor alpha gene (RAR alpha).</sentence>
+<sentence id="S3">To test <coref id="C5">the hypothesis</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> <coref ref="C1" min="pmlrar alpha" type="IDENT" id="C7">the chimera PMLRAR alpha</coref> plays a role in leukemogenesis, we expressed a PMLRAR alpha cDNA in myeloid cells of transgenic mice.</sentence>
+<sentence id="S4"><coref min="mice" id="C8">PMLRAR alpha transgenic mice</coref> exhibited <coref min="maturation" id="C9">impaired neutrophil maturation</coref> early in life, <coref ref="C9" type="RELAT" id="C10">which</coref> progressed at a low frequency over the course of several months to <coref min="apl" id="C11">overt APL</coref>.</sentence>
+<sentence id="S5">Both <coref min="state" id="C12">the preleukemic state</coref> and <coref ref="C11" type="IDENT" id="C13">the leukemia</coref> could be transplanted to nontransgenic mice, and the transplanted preleukemia could progress to <coref ref="C2" type="IDENT" id="C14">APL</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" type="IDENT" id="C15">The APL</coref> recapitulated features of <coref min="disease" id="C16">the human disease</coref>, including a response to <coref min="acid" id="C17">retinoic acid</coref>.</sentence>
+<sentence id="S7"><coref ref="C17" min="acid" type="IDENT" id="C18">Retinoic acid</coref> caused the leukemic cells to differentiate in vitro and in vivo, eliciting remissions of both <coref ref="C12" min="state" type="IDENT" id="C19">the preleukemic state</coref> and <coref ref="C15" type="IDENT" id="C20">APL</coref> in mice.</sentence>
+<sentence id="S8">Our results demonstrate that <coref ref="C7" type="IDENT" id="C21">PMLRAR alpha</coref> impairs neutrophil differentiation and initiates the development of <coref ref="C20" type="IDENT" id="C22">APL</coref>.</sentence>
+<sentence id="S9"><coref ref="C8" min="mice" type="IDENT" id="C23">The transgenic mice described here</coref> provide <coref min="model" id="C24"><coref min="model" id="C25">an apparently accurate model for <coref ref="C16" min="apl" type="IDENT" id="C26">human APL</coref></coref> <coref ref="C25" type="RELAT" id="C27">that</coref> includes clear evidence of tumor progression</coref>.</sentence>
+<sentence id="S10"><coref ref="C24" type="IDENT" id="C28">The model</coref> should be useful for exploring the molecular pathogenesis of <coref ref="C22" type="IDENT" id="C29">APL</coref> and the mechanisms of the therapeutic response to <coref ref="C18" min="acid" type="IDENT" id="C30">retinoic acid</coref>, as well as for preclinical studies of therapeutic regimens.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

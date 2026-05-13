@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9802971">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9802971</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A nongenomic mechanism for progesterone-mediated immunosuppression: inhibition of <coref min="channels" id="C1">K+ channels</coref>, <coref min="signaling" id="C2">Ca2+ signaling</coref>, and <coref min="expression" id="C3">gene expression</coref> in <coref id="C4">T lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C5">The mechanism</coref> by <coref ref="C5" type="RELAT" id="C6">which</coref> <coref id="C7">progesterone</coref> causes localized suppression of the immune response during pregnancy has remained elusive.</sentence>
+<sentence id="S3">Using <coref ref="C4" min="t lymphocytes" type="IDENT" id="C8">human T lymphocytes</coref> and <coref id="C9">T cell lines</coref>, we show that <coref ref="C7" type="IDENT" id="C10">progesterone</coref>, at concentrations found in the placenta, rapidly and reversibly blocks <coref min="channels" id="C11">voltage-gated and calcium-activated K+ channels (KV and KCa, respectively)</coref>, resulting in depolarization of the membrane potential.</sentence>
+<sentence id="S4">As a result, <coref ref="C2" min="signaling" type="IDENT" id="C12">Ca2+ signaling</coref> and <coref ref="C3" min="expression" type="IDENT" id="C13">nuclear factor of activated T cells (NF-AT)-driven gene expression</coref> are inhibited.</sentence>
+<sentence id="S5"><coref ref="C10" type="IDENT" id="C14">Progesterone</coref> acts distally to the initial steps of T cell receptor (TCR)-mediated signal transduction, since <coref ref="C14" type="PRON" id="C15">it</coref> blocks sustained Ca2+ signals after thapsigargin stimulation, as well as oscillatory Ca2+ signals, but not the Ca2+ transient after TCR stimulation.</sentence>
+<sentence id="S6">K+ channel blockade by <coref ref="C14" type="IDENT" id="C16">progesterone</coref> is specific; other steroid hormones had little or no effect, although the progesterone antagonist RU 486 also blocked <coref ref="C11" min="channels" type="IDENT" id="C17">KV and KCa channels</coref>.</sentence>
+<sentence id="S7"><coref ref="C16" type="IDENT" id="C18">Progesterone</coref> effectively blocked a broad spectrum of <coref ref="C1" min="channels" type="IDENT" id="C19">K+ channels</coref>, reducing both Kv1.3 and charybdotoxin-resistant components of KV current and KCa current in <coref ref="C8" type="IDENT" id="C20">T cells</coref>, as well as blocking several cloned KV channels expressed in <coref ref="C9" type="IDENT" id="C21">cell lines</coref>.</sentence>
+<sentence id="S8"><coref ref="C18" type="IDENT" id="C22">Progesterone</coref> had little or no effect on a cloned voltage-gated Na+ channel, an inward rectifier K+ channel, or on lymphocyte Ca2+ and Cl- channels.</sentence>
+<sentence id="S9">We propose that direct inhibition of <coref ref="C19" min="channels" type="IDENT" id="C23">K+ channels</coref> in <coref ref="C20" type="IDENT" id="C24">T cells</coref> by <coref ref="C22" type="IDENT" id="C25">progesterone</coref> contributes to progesterone-induced immunosuppression.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

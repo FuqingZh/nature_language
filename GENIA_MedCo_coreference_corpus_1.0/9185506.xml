@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9185506">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9185506</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glucocorticoid-mediated repression of cytokine gene transcription in human arteritis-SCID chimeras.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="arteritis" id="C1">Giant cell arteritis (GCA)</coref> is <coref ref="C1" min="syndrome" type="IDENT" id="C2">a vasculitic syndrome <coref ref="C1" type="RELAT" id="C3">that</coref> preferentially affects medium and large-sized arteries</coref>.</sentence>
+<sentence id="S3"><coref min="therapy" id="C4">Glucocorticoid therapy</coref> resolves clinical symptoms within hours to days, but <coref ref="C4" type="IDENT" id="C5">therapy</coref> has to be continued over several years to prevent disease relapses.</sentence>
+<sentence id="S4">It is not known whether and how glucocorticoids affect the function of the inflammatory infiltrate or why <coref ref="C2" type="IDENT" id="C6">the disease</coref> persists subclinically despite chronic treatment.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C7">GCA</coref> is self-sustained in temporal arteries engrafted into SCID mice, providing <coref id="C8">a model</coref> in <coref ref="C8" type="RELAT" id="C9">which</coref> the mechanisms of action and limitations of <coref ref="C5" min="therapy" type="IDENT" id="C10">glucocorticoid therapy</coref> can be examined in vivo.</sentence>
+<sentence id="S6">Administration of dexamethasone to temporal artery-SCID chimeras for 1 wk induced a partial suppression of T cell and macrophage function as indicated by the reduced tissue concentrations of IL-2, IL-1beta, and IL-6 mRNA, and by the diminished expression of inducible NO synthase.</sentence>
+<sentence id="S7">In contrast, synthesis of IFN-gamma mRNA was only slightly decreased, and expression of TGF-beta1 was unaffected.</sentence>
+<sentence id="S8">These findings correlated with activation of the IkappaBalpha gene and blockade of the nuclear translocation of NFkappaB in the xenotransplanted tissue.</sentence>
+<sentence id="S9">Dose-response experiments suggested that steroid doses currently used in clinical medicine are suboptimal in repressing NFkappaB-mediated cytokine production in the inflammatory lesions.</sentence>
+<sentence id="S10">Chronic steroid therapy was able to deplete the T cell products IL-2 and IFN-gamma, whereas the activation of tissue-infiltrating macrophages was only partially affected.</sentence>
+<sentence id="S11">IL-1beta transcription was abrogated; in contrast, TGF-beta1 mRNA synthesis was steroid resistant.</sentence>
+<sentence id="S12">The persistence of TGF-beta1-transcribing macrophages, despite paralysis of T cell function, may provide an explanation for the chronicity of <coref ref="C7" type="IDENT" id="C11">the disease</coref>, and may identify a novel therapeutic target in <coref ref="C11" min="vasculopathy" type="IDENT" id="C12">this inflammatory vasculopathy</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

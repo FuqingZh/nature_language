@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9087160">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9087160</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Response to <coref min="fluticasone propionate" id="C1">intranasal fluticasone propionate</coref> in <coref min="rhinitis" id="C2">perennial allergic rhinitis</coref> not associated with <coref min="characteristics" id="C3">glucocorticoid receptor characteristics</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: The reduction of symptoms due to treatment with <coref id="C4">corticosteroids</coref> varies among <coref min="patients" id="C5">patients with <coref ref="C2" min="rhinitis" type="IDENT" id="C6">perennial rhinitis</coref></coref>.</sentence>
+<sentence id="S3">Most patients will respond but a few patients respond less to <coref ref="C4" min="drugs" type="IDENT" id="C7">these drugs</coref>.</sentence>
+<sentence id="S4">OBJECTIVE: To investigate the association in reduction of symptoms due to glucocorticoids and <coref ref="C3" min="characteristics" type="IDENT" id="C8">glucocorticoid receptor characteristics</coref> in <coref ref="C5" min="patients" type="IDENT" id="C9">patients with <coref ref="C6" min="rhinitis" type="IDENT" id="C10">perennial allergic rhinitis</coref></coref>, in vitro glucocorticoid receptor binding studies were performed with <coref min="cells" id="C11">peripheral blood mononuclear cells</coref> using <coref id="C12">dexamethasone</coref> and in vitro production of mediators were measured.</sentence>
+<sentence id="S5">METHODS: During a double-blind placebo-controlled crossover study, 200 micrograms fluticasone propionate aqueous nasal spray (in the active treatment period) and placebo (in the placebo treatment period) were administered twice daily for 2 weeks to <coref min="patients" id="C13">22 patients allergic to house dust mite</coref>.</sentence>
+<sentence id="S6">At the end of both treatment periods symptoms were scored after <coref min="provocation" id="C14">allergen provocation</coref> (100, 1000, 10000 BU/mL) and during the 9.5 hours after <coref ref="C14" min="challenge" type="IDENT" id="C15">this challenge</coref>.</sentence>
+<sentence id="S7">Receptor binding studies with <coref ref="C12" type="IDENT" id="C16">dexamethasone</coref> were performed with <coref ref="C11" min="cells" type="IDENT" id="C17">peripheral blood mononuclear cells</coref>.</sentence>
+<sentence id="S8">Leukotriene B4 produced by monocytes in vitro and soluble interleukin-2 receptor released by lymphocytes in vitro and cortisol levels in plasma were determined.</sentence>
+<sentence id="S9">RESULTS: No significant partial correlations of the number of <coref min="receptors" id="C18">the peripheral blood mononuclear cell glucocorticoid receptors</coref> (6821 +/- 5669 binding sites per cell) and the affinity (Kd: 16.5 +/- 13.51 nmol/L) for <coref ref="C18" min="receptors" type="IDENT" id="C19">the glucocorticoid receptors</coref> with the symptom score (placebo: 4.3 +/- 2.45 pts; fluticasone: 2.4 +/- 1.55 pts) after active treatment were found.</sentence>
+<sentence id="S10">Also no significant partial correlations of the levels of leukotriene B4 (45.6 +/- 105.3 ng/10(6) cells) produced by monocytes in vitro, soluble interleukin-2 receptor (734 +/- 237 ng/10(6) cells) released by lymphocytes in vitro and cortisol levels (571 +/- 236 ng/mL) in plasma with the symptom score after active treatment were found.</sentence>
+<sentence id="S11">CONCLUSIONS: The reduction of symptoms due to <coref ref="C1" min="fluticasone propionate" type="IDENT" id="C20">topical fluticasone propionate</coref> in <coref ref="C13" min="patients" type="IDENT" id="C21">patients with rhinitis and allergy to house dust mite</coref> is not correlated with <coref ref="C8" min="characteristics" type="IDENT" id="C22">the characteristics of the glucocorticoid receptor</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

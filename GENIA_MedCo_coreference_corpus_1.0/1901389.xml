@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1901389">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1901389</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">A study on <coref min="circadian rhythm" id="C1">the circadian rhythm of <coref id="C2">glucocorticoid receptor</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="circadian rhythm" type="IDENT" id="C3">Circadian rhythm in <coref ref="C2" type="IDENT" id="C4">glucocorticoid receptor (GR)</coref></coref> was studied in the rat liver and <coref min="leukocytes" id="C5">human peripheral leukocytes</coref>.</sentence>
+<sentence id="S3">For rats exposed to a natural environmental photic cycle or a 12L:12D artificial light regime, <coref min="peak values" id="C6">peak values of <coref id="C7">hepatic <coref ref="C4" type="IDENT" id="C8">GR</coref></coref></coref> were detected between 23:00 and 02:00 h.</sentence>
+<sentence id="S4">Except for a 4-hour advancement of <coref ref="C6" type="OTHER" id="C9">the peak</coref>, a similar circadian rhythm of <coref ref="C7" type="IDENT" id="C10">hepatic <coref ref="C8" type="IDENT" id="C11">GR</coref></coref> was detected in rats reared under a reversed lighting regimen (12D:12L; lights on between 18:30 and 06:30 h).</sentence>
+<sentence id="S5">In <coref ref="C5" min="leukocytes" type="IDENT" id="C12">human leukocytes</coref>, <coref min="peak value" id="C13">the peak value</coref> of <coref ref="C11" type="IDENT" id="C14">GR</coref> was found to parallel <coref ref="C13" type="PRON" id="C15">that</coref> of <coref min="plasma cortisol" id="C16">plasma cortisol</coref> with high and low values detected at 04:00-08:00 h and 23:00-24:00 h, respectively.</sentence>
+<sentence id="S6">In patients suffering from Cushing's syndrome, <coref id="C17">the circadian rhythm</coref> of <coref ref="C16" min="plasma cortisol" type="IDENT" id="C18">plasma cortisol</coref> either disappeared or was inverted while <coref ref="C17" type="PRON" id="C19">that</coref> of <coref ref="C14" type="IDENT" id="C20">GR</coref> did not significantly deviate from the normal subjects.</sentence>
+<sentence id="S7">For apoplexic patients with lesions localized to <coref min="base" id="C21">the base of the brain</coref> as indicated by computerized tomography, the diurnal variation of <coref ref="C20" type="IDENT" id="C22">GR</coref> was abolished.</sentence>
+<sentence id="S8">Conversely, diurnal rhythmicity persisted in apoplexy patients whose lesions were in the cerebral cortex.</sentence>
+<sentence id="S9">Thus, we postulated that the circadian modification of <coref ref="C22" type="IDENT" id="C23">GR</coref> was independent of the diurnal fluctuations in <coref ref="C18" type="IDENT" id="C24">plasma cortisol</coref> level or the circadian variations in environmental lighting and that the rhythmicity might be regulated by the 'circadian pacemaker' located in <coref ref="C21" min="brain" type="OTHER" id="C25">the human basal brain</coref>.</sentence>
+<sentence id="S10">These diurnal variations in <coref ref="C23" type="IDENT" id="C26">GR</coref> might serve to coordinate the reactivity of the target cells to <coref ref="C24" type="OTHER" id="C27">cortisol</coref> because <coref min="diurnal rhythms" id="C28"><coref min="diurnal rhythms" id="C29">the diurnal rhythms</coref> of a GR-mediated response</coref>, <coref ref="C28" min="fractional inhibition" type="APPOS" id="C30">the fractional inhibition of chemotactic migration rate of polymorphonuclear leukocytes by <coref ref="C27" type="IDENT" id="C31">cortisol</coref></coref>, were found to be synchronous with <coref ref="C29" type="PRON" id="C32">those</coref> of <coref ref="C26" type="IDENT" id="C33">GR</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

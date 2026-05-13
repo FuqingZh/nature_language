@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7479924">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7479924</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="enterotoxins" id="C1">Staphylococcal enterotoxins</coref> modulate <coref min="expression" id="C2">interleukin 2 receptor expression</coref> and <coref min="phosphorylation" id="C3">ligand-induced tyrosine phosphorylation of <coref id="C4">the Janus protein-tyrosine kinase 3 (Jak3)</coref> and <coref id="C5">signal transducers and activators of transcription (Stat proteins)</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="enterotoxins" type="IDENT" id="C6">Staphylococcal enterotoxins (SE)</coref> stimulate T cells expressing the appropriate variable region beta chain of (V beta) T-cell receptors and have been implicated in the pathogenesis of several autoimmune diseases.</sentence>
+<sentence id="S3">Depending on costimulatory signals, <coref ref="C6" type="IDENT" id="C7">SE</coref> induce either proliferation or anergy in T cells.</sentence>
+<sentence id="S4">In addition, <coref ref="C7" type="IDENT" id="C8">SE</coref> can induce an interleukin-2 (IL-2) nonresponsive state and apoptosis.</sentence>
+<sentence id="S5">Here, we show that <coref ref="C8" type="IDENT" id="C9">SE</coref> induce dynamic changes in the expression of and signal transduction through <coref min="receptor" id="C10">the IL-2 receptor (IL-2R) beta</coref> and gamma chains (IL-2R beta and IL-2R gamma) in human antigen-specific CD4+ T-cell lines.</sentence>
+<sentence id="S6">Thus, after 4 hr of exposure to SEA and SEB, <coref min="expression" id="C11">the expression of <coref ref="C10" type="IDENT" id="C12">IL-2R beta</coref></coref> was down-regulated, <coref id="C13">IL-2R gamma</coref> was slightly up-regulated, while <coref id="C14">IL-2R alpha</coref> remained largely unaffected.</sentence>
+<sentence id="S7">The changes in the composition of IL-2Rs were accompanied by inhibition of IL-2-induced tyrosine phosphorylation of <coref ref="C4" type="IDENT" id="C15">the Janus protein-tyrosine kinase 3 (Jak3)</coref> and <coref ref="C5" type="IDENT" id="C16">signal transducers and activators of transcription called Stat3 and Stat5</coref>.</sentence>
+<sentence id="S8">In parallel experiments, <coref min="proliferation" id="C17">IL-2-driven proliferation</coref> was inhibited significantly.</sentence>
+<sentence id="S9">After 16 hr of exposure to <coref ref="C9" type="IDENT" id="C18">SE</coref>, <coref ref="C11" min="expression" type="IDENT" id="C19"><coref id="C20">the expression</coref> of <coref ref="C12" type="IDENT" id="C21">IL-2R beta</coref></coref> remained low, while <coref ref="C20" type="PRON" id="C22">that</coref> of <coref ref="C14" type="IDENT" id="C23">IL2R alpha</coref> and <coref ref="C13" type="IDENT" id="C24">IL2R gamma</coref> was further up-regulated, and <coref ref="C3" min="phosphorylation" type="IDENT" id="C25">ligand-induced tyrosine phosphorylation of <coref ref="C15" type="IDENT" id="C26">Jak3</coref> and <coref ref="C16" min="proteins" type="IDENT" id="C27">Stat proteins</coref></coref> was partly normalized.</sentence>
+<sentence id="S10">Yet, <coref ref="C17" min="proliferation" type="IDENT" id="C28">IL-2-driven proliferation</coref> remained profoundly inhibited, suggesting that signaling events other than Jak3/Stat activation had also been changed following SE stimulation.</sentence>
+<sentence id="S11">In conclusion, our data suggest that <coref ref="C18" type="IDENT" id="C29">SE</coref> can modulate <coref ref="C2" min="expression" type="IDENT" id="C30">IL-2R expression</coref> and signal transduction involving the Jak/Stat pathway in CD4+ T-cell lines.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

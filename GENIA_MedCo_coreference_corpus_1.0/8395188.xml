@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8395188">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8395188</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tumor necrosis factor receptor expression and signal transduction in HIV-1-infected cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: To examine the inter-relationship between <coref min="infection" id="C1">HIV-1 infection</coref> and the cell surface receptors for <coref id="C2">tumor necrosis factor (TNF)-alpha</coref>, <coref id="C3"><coref ref="C2" type="APPOS" id="C4">an immunoregulatory cytokine</coref> <coref ref="C3" type="RELAT" id="C5">that</coref> can enhance HIV-1 replication</coref>.</sentence>
+<sentence id="S3">DESIGN: <coref min="cells" id="C6">Infected promyelocytic and promonocytic cells</coref> were examined because <coref ref="C6" type="PRON" id="C7">they</coref> normally express both types of <coref id="C8">TNF receptors</coref>.</sentence>
+<sentence id="S4">METHODS: <coref id="C9">TNF receptor surface expression</coref> was determined by specific monoclonal antibody recognition and flow cytometry, and signal transduction was detected by gel shift analysis.</sentence>
+<sentence id="S5">HIV-1 activation and expression was quantitated by reverse transcriptase assay.</sentence>
+<sentence id="S6">RESULTS: In the OM-10.1 promyelocytic model of chronic infection, <coref id="C10"><coref ref="C2" type="IDENT" id="C11">TNF-alpha-</coref>induced HIV-1 expression</coref> also resulted in a substantial increase in <coref id="C12">75 kd TNF receptor (TR75) expression</coref> although 55 kD TNF receptor (TR55) levels were not dramatically altered.</sentence>
+<sentence id="S7">A series of uninfected parental HL-60 subclones all reduced TR75 surface expression in response to TNF-alpha treatment.</sentence>
+<sentence id="S8">Enhanced TR75 expression on OM-10.1 cells followed the same <coref ref="C11" type="IDENT" id="C13">TNF-alpha-</coref>dose dependency as that observed for HIV-1 production.</sentence>
+<sentence id="S9">An increase in <coref ref="C12" type="OTHER" id="C14">TR75 expression</coref> was also evident during the peak of an acute HIV-1 infection of HL-60 promyelocytes.</sentence>
+<sentence id="S10">Although <coref ref="C14" type="IDENT" id="C15">TR55 expression</coref> was unaltered during <coref ref="C13" type="IDENT" id="C16">TNF-alpha-</coref>induced HIV activation, <coref ref="C15" type="IDENT" id="C17">this receptor</coref> was still involved in the viral activation process.</sentence>
+<sentence id="S11">Antibody cross-linking of TR55, in the absence of exogenous <coref ref="C16" type="IDENT" id="C18">TNF-alpha</coref>, induced <coref min="expression" id="C19">maximal HIV-1 expression</coref>, <coref ref="C19" min="up-modulation" type="APPOS" id="C20">an up-modulation of surface TR75</coref>, and nuclear NF-kappa B activity in OM-10.1 cultures.</sentence>
+<sentence id="S12">Surprisingly, this was the case even when an antagonistic anti-TR55 antibody was used.</sentence>
+<sentence id="S13">Anti-TR55 antibody cross-linking in chronically infected U1 promonocytic cultures could only partially substitute for <coref ref="C10" type="IDENT" id="C21"><coref ref="C18" type="IDENT" id="C22">TNF-alpha-</coref>induced HIV-1 expression</coref>.</sentence>
+<sentence id="S14">CONCLUSIONS: Our results demonstrated that <coref ref="C1" min="infection" type="IDENT" id="C23">HIV-1 infection</coref> can selectively influence <coref ref="C9" type="IDENT" id="C24">the surface expression of <coref ref="C8" type="IDENT" id="C25">TNF receptors</coref></coref>, potentially influencing <coref ref="C23" type="PRON" id="C26">its</coref> own expression and altering normal immunoregulatory signal transduction.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7768941">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7768941</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">The transcription factor</coref>, <coref ref="C1" type="APPOS" id="C2">Nm23H2</coref>, binds to and activates <coref min="allele" id="C3">the translocated c-myc allele in Burkitt's lymphoma</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have identified an in vivo footprint over <coref min="site" id="C4">the PuF site</coref> on <coref ref="C3" min="allele" type="IDENT" id="C5">the translocated c-myc allele in Burkitt's lymphoma cells</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" min="site" type="IDENT" id="C6">The PuF site</coref> on <coref min="allele" id="C7">the silent normal c-myc allele</coref> was unoccupied.</sentence>
+<sentence id="S4">We demonstrated by electrophoretic mobility shift assay, electrophoretic mobility shift assay with antibody, UV cross-linking followed by SDS-gel electrophoresis, and Western analysis that <coref ref="C2" type="IDENT" id="C8">Nm23H2</coref> in B cell nuclear extracts bound to <coref ref="C6" min="site" type="IDENT" id="C9">the c-myc PuF site</coref>.</sentence>
+<sentence id="S5">Transfection experiments with c-myc promoter constructs in both DHL-9 and Raji cells revealed that <coref ref="C9" min="site" type="IDENT" id="C10">the PuF site</coref> functioned as a positive regulatory element in B cells with a drop in activity with mutation of <coref ref="C10" min="site" type="IDENT" id="C11">this site</coref>.</sentence>
+<sentence id="S6">Access to <coref ref="C11" min="site" type="IDENT" id="C12">this site</coref> is blocked in <coref ref="C7" min="allele" type="IDENT" id="C13">the normal silent c-myc allele</coref>; these data suggest that the Nm23H2 protein is involved in deregulation of <coref ref="C5" min="allele" type="IDENT" id="C14">the translocated c-myc allele in Burkitt's lymphoma cells</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

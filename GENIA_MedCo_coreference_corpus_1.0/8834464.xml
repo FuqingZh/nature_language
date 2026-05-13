@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8834464">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8834464</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Suppression of <coref id="C5">the human immunodeficiency virus long terminal repeat</coref> by <coref id="C1">CD8+ T cells</coref> is dependent on the NFAT-1 element.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">CD8+ T lymphocytes</coref> of HIV-1 infected individuals produce <coref min="factor" id="C3">a soluble factor</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> efficiently suppresses HIV-1 replication at the transcriptional level.</sentence>
+<sentence id="S3">We show here that the response of <coref ref="C5" type="IDENT" id="C6">the HIV-1 long terminal repeat (LTR)</coref> to mitogenic or Tat-mediated activation is sensitive to the suppressive action of a Herpesvirus saimiri (HVS)-transformed CD8+ T cell clone from an HIV-infected individual and <coref min="supernatants" id="C9">supernatants from <coref ref="C2" type="IDENT" id="C7">CD8+ T cells</coref></coref> of HIV-1-infected asymptomatic subjects (CD4+ &gt; 350/microliters).</sentence>
+<sentence id="S4">Mutagenesis of NF kappa B or Sp-1 elements within <coref ref="C6" type="IDENT" id="C8">the LTR</coref> resulted in no change in the ability of <coref ref="C9" min="supernatants" type="IDENT" id="C10">CD8+ T cell supernatants</coref> to inhibit Tat- or mitogen-mediated LTR transcription.</sentence>
+<sentence id="S5">However, the response to HIV-1 Tat by <coref id="C11">a LTR</coref> in <coref ref="C11" type="RELAT" id="C12">which</coref> the interleukin (IL)-2 homology NFAT-1 region was mutated resulted in almost complete elimination of suppression by <coref ref="C7" type="IDENT" id="C13">CD8+ T cells</coref>.</sentence>
+<sentence id="S6">This was not observed when the NFAT-1 mutant LTR was activated by mitogen.</sentence>
+<sentence id="S7">We have previously shown that gene expression directed by the HIV-1 NF kappa B elements is inhibited by <coref ref="C10" min="supernatants" type="IDENT" id="C15">CD8+ cell-derived supernatants (Copeland et al., AIDS Res Hum Retroviruses, 1995;11:1321-1326)</coref>.</sentence>
+<sentence id="S8">Taken together, these observations suggest that mitogenic activation, mediated primarily through the NF kappa B enhancer, is susceptible to CD8-mediated inhibition, however, inhibition of Tat-mediated activation may rely upon <coref min="pathway" id="C16">a different pathway</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> is NFAT-1 dependent.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

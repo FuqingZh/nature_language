@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9886419">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9886419</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of IL-6 synthesis in human peripheral blood mononuclear cells by <coref id="C1"><coref id="C2">C3a</coref> and <coref id="C3">C3a(desArg)</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">The anaphylatoxin C3a</coref> has been reported to have <coref min="effects" id="C5">immunomodulatory effects</coref> on a number of different cell types.</sentence>
+<sentence id="S3">In this study we investigated the effects of <coref ref="C1" type="IDENT" id="C6"><coref ref="C4" type="IDENT" id="C7">C3a</coref> and <coref ref="C3" type="IDENT" id="C8">C3a(desArg)</coref></coref> on gene expression and protein secretion of <coref id="C9">IL-6</coref> in <coref min="pbmcs" id="C10">human PBMCs</coref>, either alone or in combination with <coref id="C11">LPS or IL-1beta</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C12">C3a</coref> or <coref ref="C8" type="IDENT" id="C13">C3a(desArg)</coref> alone exhibited no effect on the expression or secretion of <coref ref="C9" type="IDENT" id="C14">IL-6</coref>.</sentence>
+<sentence id="S5">However, when <coref ref="C10" type="IDENT" id="C15">PBMC</coref> were stimulated with <coref ref="C11" type="IDENT" id="C16">LPS or IL-1beta</coref>, <coref ref="C6" type="IDENT" id="C17">both <coref ref="C12" type="IDENT" id="C18">C3a</coref> and <coref ref="C13" type="IDENT" id="C19">C3a(desArg)</coref></coref> were found to enhance IL-6 release by <coref ref="C15" type="IDENT" id="C20">PBMC</coref> in a dose-dependent manner.</sentence>
+<sentence id="S6">Since <coref ref="C18" type="IDENT" id="C21">C3a</coref> has been shown to induce PGE2 production by <coref id="C22">monocytes</coref>, and <coref id="C23">PGE2</coref> has been shown to influence cytokine production, we investigated the potential role of <coref ref="C23" type="IDENT" id="C24">PGE2</coref> in C3a-mediated enhancement of <coref min="production" id="C25">LPS- and IL-1beta-induced IL-6 production</coref>.</sentence>
+<sentence id="S7">Indomethacin blocked PGE2 release, but had no influence on the observed effects of <coref ref="C21" type="IDENT" id="C26">C3a</coref>, suggesting that the effects of <coref ref="C26" type="IDENT" id="C27">C3a</coref> on <coref ref="C25" min="production" type="IDENT" id="C28">IL-6 production</coref> are independent of PGE2 formation by <coref ref="C22" type="IDENT" id="C29">monocytes</coref>.</sentence>
+<sentence id="S8">Northern blot analysis showed that <coref ref="C27" type="IDENT" id="C30">C3a</coref> as well as <coref ref="C19" type="IDENT" id="C31">C3a(desArg)</coref> enhanced LPS-induced mRNA levels for <coref ref="C14" type="IDENT" id="C32">IL-6</coref>.</sentence>
+<sentence id="S9">Pretreatment of <coref ref="C20" type="IDENT" id="C33">PBMCs</coref> with pertussis toxin blocked the functions of <coref ref="C17" type="IDENT" id="C34"><coref ref="C30" type="IDENT" id="C35">C3a</coref> and <coref ref="C31" type="IDENT" id="C36">C3a(desArg)</coref></coref>, indicating that the actions of <coref ref="C34" min="molecules" type="IDENT" id="C37">these two molecules</coref> are mediated by a G protein-coupled pathway.</sentence>
+<sentence id="S10">Furthermore, we investigated the effects of <coref ref="C37" type="IDENT" id="C38"><coref ref="C35" type="IDENT" id="C39">C3a</coref> and <coref ref="C36" type="IDENT" id="C40">C3a(desArg)</coref></coref> on induction of NF-kappaB and activating protein-1 binding.</sentence>
+<sentence id="S11"><coref ref="C38" min="molecules" type="PRON" id="C41">Both molecules</coref> enhanced LPS-induced NF-kappaB and activating protein-1 binding activity.</sentence>
+<sentence id="S12">These results demonstrate the capacity of <coref id="C42">intact C3a</coref> and <coref ref="C40" min="form" type="IDENT" id="C43"><coref ref="C42" type="PRON" id="C44">its</coref> circulating des-Arg form</coref> to exert <coref ref="C5" min="effects" type="IDENT" id="C45">immunmodulatory effects</coref> in vitro.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

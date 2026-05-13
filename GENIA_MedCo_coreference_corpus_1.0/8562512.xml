@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8562512">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8562512</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="linking" id="C1">Cross-linking of <coref min="receptors" id="C2">Fc gamma receptors</coref></coref> activates <coref min="transcription" id="C3">HIV-1 long terminal repeat-driven transcription</coref> in human monocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Elevation of the levels of circulating immune complexes frequently accompanies <coref min="infection" id="C4">HIV-1 infection</coref> and is a prognostic indicator of clinical progression from asymptomatic infection to AIDS.</sentence>
+<sentence id="S3">Here we report that <coref ref="C1" min="linking" type="IDENT" id="C5">cross-linking of Fc gamma RI or Fc gamma RII</coref> by adherent human IgG or by specific anti-Fc gamma R mAb activates HIV-1 gene expression in the human monocytic cell line BF24 and increased HIV RNA expression in monocytes from HIV infected patients as assayed by reverse transcription-PCR.</sentence>
+<sentence id="S4">In THP-1 cells, <coref ref="C5" min="linking" type="IDENT" id="C6">Fc gamma R cross-linking</coref> induced <coref id="C7">NF-kappa B</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> is known to bind to the regulatory region of the long terminal repeat (LTR) of HIV-1 and to activate HIV-1 transcription.</sentence>
+<sentence id="S5">Anti-TNF-alpha antibody but not anti-IL-1 beta antibody strongly inhibited both the induction of <coref ref="C3" min="transcription" type="IDENT" id="C9">HIV-1-LTR-driven transcription</coref> and the induction of <coref ref="C7" type="IDENT" id="C10">NF-kappa B</coref> by <coref ref="C6" min="linking" type="IDENT" id="C11">Fc gamma R cross-linking</coref>.</sentence>
+<sentence id="S6">These results indicate that <coref ref="C2" type="IDENT" id="C12">Fc gamma R</coref> can mediate a TNF-alpha-dependent induction of HIV-1 gene transcription and suggest that immune complexes may contribute to the pathophysiology of <coref ref="C4" min="infection" type="IDENT" id="C13">HIV-1 infection</coref> by augmenting viral replication in monocytes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

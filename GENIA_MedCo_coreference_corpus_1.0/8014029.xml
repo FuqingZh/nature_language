@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8014029">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8014029</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription" id="C1">Increased interleukin 2 transcription in <coref id="C2">murine lymphocytes</coref> by <coref id="C3">ciprofloxacin</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C4">The fluoroquinolone antibiotic</coref>, <coref ref="C4" type="APPOS" id="C5">ciprofloxacin (cipro)</coref>, induces hyperproduction of interleukin 2 (IL-2) and interferon-gamma (IFN-gamma) in stimulated human peripheral blood lymphocytes.</sentence>
+<sentence id="S3">In this investigation an enhanced and prolonged IL-2 and IL-2 mRNA response was also detected in both stimulated (T cell mitogens or alloantigens) murine splenocytes and in the stimulated murine T cell line EL-4 in the presence of ciprofloxacin (5-80 micrograms/ml) as compared to <coref min="cells" id="C6">control cells without antibiotics</coref>.</sentence>
+<sentence id="S4">However, in contrast to human lymphocytes, IFN-gamma production was inhibited and IFN-gamma mRNA levels were unaffected at 24 h and only slightly upregulated at 48 and 72 h of culture in murine splenocytes incubated with <coref ref="C5" type="IDENT" id="C7">cipro</coref> (20 micrograms/ml).</sentence>
+<sentence id="S5"><coref id="C8">EL-4 cells</coref> were transfected with a plasmid containing the IL-2 promoter and enhancer region linked to the chloramphenicol acetyltransferase (CAT) reporter gene.</sentence>
+<sentence id="S6">Analysis of CAT activity revealed that <coref ref="C7" type="IDENT" id="C9">cipro</coref> enhanced IL-2 gene induction.</sentence>
+<sentence id="S7">In addition, <coref ref="C8" type="IDENT" id="C10">EL-4 cells</coref> incubated with ciprofloxacin showed an early peak and more activated nuclear factor of activated T cells (NFAT-1) as compared to <coref ref="C6" min="cells" type="IDENT" id="C11">control cells without antibiotics</coref>.</sentence>
+<sentence id="S8"><coref ref="C9" type="IDENT" id="C12">Cipro</coref> did not affect the nuclear transcription factors AP-1 or NFIL-2A.</sentence>
+<sentence id="S9">Taken together, <coref ref="C12" type="IDENT" id="C13">cipro</coref> inhibited IFN-gamma synthesis, but enhanced IL-2 production in <coref ref="C2" type="IDENT" id="C14">murine lymphocytes</coref> by means of influencing NFAT-1 and causing <coref ref="C1" min="transcription" type="IDENT" id="C15">an increased IL-2 transcription</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

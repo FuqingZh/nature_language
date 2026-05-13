@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8751937">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8751937</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of human monocytic cells by <coref min="lipoproteins" id="C5">Treponema pallidum and Borrelia burgdorferi lipoproteins</coref> and synthetic lipopeptides proceeds via <coref id="C1">a pathway</coref> distinct from <coref ref="C1" type="PRON" id="C2">that</coref> of <coref id="C7">lipopolysaccharide</coref> but involves <coref id="C17">the transcriptional activator NF-kappa B</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">There is <coref min="evidence" id="C3">increasing evidence</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref ref="C5" min="lipoproteins" type="IDENT" id="C6">lipoproteins of Treponema pallidum and Borrelia burgdorferi</coref> are key inflammatory mediators during syphilis and Lyme disease.</sentence>
+<sentence id="S3">A principal objective of the present study was to identify more precisely similarities and divergences among <coref ref="C7" type="IDENT" id="C11">lipopolysaccharide (LPS)-</coref> and lipoprotein-lipopeptide-induced immune cell signaling events.</sentence>
+<sentence id="S4">Like <coref ref="C11" type="IDENT" id="C10">LPS</coref>, purified native B. burgdorferi OspA and synthetic analogs of <coref id="C12">OspA</coref>, OspB, and two T. pallidum lipoproteins (Tpp47 and Tpp17) all induced NF-kappa B translocation in THP-1 human monocytoid cells.</sentence>
+<sentence id="S5">Acylation of <coref ref="C12" type="IDENT" id="C13">OspA</coref> and the synthetic peptides was requisite for cell activation.</sentence>
+<sentence id="S6">Polymyxin B abrogated only the response to <coref ref="C10" type="IDENT" id="C14">LPS</coref>.</sentence>
+<sentence id="S7">By using 70Z/3-derived pre-B-cell lines either lacking or expressing human CD14 (the LPS receptor), it was observed that expression of human CD14 imparted responsiveness to <coref ref="C14" type="IDENT" id="C15">LPS</coref> but not to <coref ref="C13" type="IDENT" id="C16">OspA</coref> or spirochetal lipopeptides (assessed by induction of <coref ref="C17" type="IDENT" id="C18">NF-kappa B</coref> and expression of surface immunoglobulin M).</sentence>
+<sentence id="S8">Finally, the biological relevance of <coref id="C20">the observation</coref> <coref ref="C20" type="IDENT" id="C21">that</coref> T. pallidum lipoproteins-lipopeptides induce both <coref ref="C18" type="IDENT" id="C19">NF-kappa B</coref> and cytokine production in monocytes was supported by the ability of the synthetic analogs to promote human immunodeficiency virus replication in chronically infected U1 monocytoid cells; these observations also suggest a potential mechanism whereby a syphilitic chancre can serve as a cofactor for human immunodeficiency virus transmission.</sentence>
+<sentence id="S9">The combined data lend additional support to <coref id="C23">the proposal</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> spirochetal lipoproteins and <coref ref="C15" type="IDENT" id="C25">LPS</coref> initiate monocyte activation via different cell surface events but <coref ref="C23" type="RELAT" id="C26">that</coref> the signaling pathways ultimately converge to produce qualitatively similar cellular responses.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

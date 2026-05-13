@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7554315">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7554315</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Temperature-induced down-regulation of <coref min="receptor" id="C1">the glucocorticoid receptor</coref> in peripheral blood mononuclear leucocyte in <coref min="patients" id="C2">patients with sepsis or septic shock</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: <coref min="activation" id="C3">Activation of the hypothalamic-pituitary-adrenal axis</coref> is of vital importance during critical illness.</sentence>
+<sentence id="S3">We have studied <coref min="mechanisms" id="C4">the adaptive mechanisms</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> occur at the level of <coref ref="C1" min="receptor" type="IDENT" id="C6">the glucocorticoid receptor</coref> in glucocorticoid target tissues in <coref ref="C2" min="patients" type="IDENT" id="C7">patients with sepsis or septic shock</coref>.</sentence>
+<sentence id="S4">DESIGN: The effects of <coref id="C8">hypercortisolaemia</coref>, <coref id="C9">hyperthermia</coref> and <coref min="composition" id="C10">cellular composition</coref> on <coref min="number" id="C11">number of <coref ref="C6" min="receptor" type="IDENT" id="C12">glucocorticoid receptors</coref> per cell</coref> and <coref ref="C12" type="PRON" id="C13">their</coref> affinity were evaluated, both in vitro and in vivo, in peripheral blood mononuclear leucocytes of <coref min="subjects" id="C14">control subjects</coref> and in <coref ref="C7" min="patients" type="IDENT" id="C15">patients with sepsis or septic shock</coref>.</sentence>
+<sentence id="S5">SUBJECTS: <coref min="patients" id="C16"><coref min="patients" id="C17">Fifteen patients (age 25-79) with sepsis or septic shock</coref> <coref ref="C17" type="RELAT" id="C18">who</coref> were admitted to an intensive care unit</coref> were studied.</sentence>
+<sentence id="S6"><coref ref="C14" min="group" type="IDENT" id="C19">The control group</coref> consisted of 24 healthy laboratory employees.</sentence>
+<sentence id="S7">MEASUREMENTS: The binding capacity and affinity of <coref ref="C12" min="receptor" type="IDENT" id="C20">the glucocorticoid receptors</coref> were measured and compared to clinical data and the plasma cortisol concentrations.</sentence>
+<sentence id="S8">RESULTS: <coref ref="C8" type="IDENT" id="C21">Hypercortisolaemia</coref>, in vitro, resulted in a decreased affinity and a decreased binding capacity of <coref ref="C20" min="receptor" type="IDENT" id="C22">the glucocorticoid receptor</coref>.</sentence>
+<sentence id="S9">In vitro, <coref ref="C9" type="IDENT" id="C23">hyperthermia</coref> as well as variations in <coref ref="C10" min="composition" type="IDENT" id="C24">the cellular composition</coref> did not influence <coref ref="C22" min="receptor" type="IDENT" id="C25">the glucocorticoid receptor</coref>.</sentence>
+<sentence id="S10">In vivo, there was no change in <coref ref="C11" min="number" type="IDENT" id="C26">the number of <coref ref="C25" type="IDENT" id="C27">receptors</coref> per cell</coref> in <coref ref="C16" min="patients" type="IDENT" id="C28">patients with sepsis or septic shock</coref> as compared to <coref ref="C19" min="controls" type="IDENT" id="C29">healthy controls</coref>.</sentence>
+<sentence id="S11">However, <coref min="affinity" id="C30">a decreased affinity of <coref ref="C25" min="receptor" type="IDENT" id="C31">the glucocorticoid receptor</coref></coref> was observed.</sentence>
+<sentence id="S12">There was a weak but significant negative correlation between body temperature and <coref ref="C26" min="number" type="IDENT" id="C32">the number of <coref ref="C31" min="receptors" type="IDENT" id="C33">glucocorticoid receptors</coref></coref> in <coref ref="C28" min="group" type="IDENT" id="C34">the patient group</coref>.</sentence>
+<sentence id="S13">There was no relation between circulating cortisol concentrations and <coref min="affinity and number" id="C35">glucocorticoid receptor affinity and number</coref>.</sentence>
+<sentence id="S14">CONCLUSIONS: There is no obvious regulation of <coref ref="C32" min="number" type="IDENT" id="C36">the number of <coref ref="C33" min="receptors" type="IDENT" id="C37">glucocorticoid receptors</coref></coref> by plasma cortisol concentrations in vivo.</sentence>
+<sentence id="S15"><coref ref="C30" min="affinity" type="IDENT" id="C38">The decreased affinity of <coref ref="C37" min="receptor" type="IDENT" id="C39">the glucocorticoid receptor</coref></coref> together with the negative correlation between <coref ref="C23" type="IDENT" id="C40">hyperthermia</coref> and <coref ref="C36" min="number" type="IDENT" id="C41">the number of glucocorticoid receptors</coref> in <coref ref="C34" min="patients" type="IDENT" id="C42">patients with sepsis or septic shock</coref> suggest that <coref ref="C3" min="activation" type="IDENT" id="C43">hypothalamic-pituitary-adrenal axis activation</coref> during critical illness is accompanied by peripheral adaptation in <coref ref="C35" min="number and affinity" type="IDENT" id="C44">glucocorticoid receptor number and affinity</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

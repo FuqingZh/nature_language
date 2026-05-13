@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9047238">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9047238</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">c-Rel</coref> is a target of pentoxifylline-mediated inhibition of T lymphocyte activation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The possible clinical use of <coref min="derivative" id="C2">the methyl xanthine derivative</coref>, <coref ref="C2" type="APPOS" id="C3">pentoxifylline (PF)</coref>, for the treatment of T cell-dependent diseases is being noted with increasing interest.</sentence>
+<sentence id="S3">In this paper, we studied the molecular consequences of PF treatment during lymphocyte activation.</sentence>
+<sentence id="S4">We found that in <coref min="cells" id="C4">T cells</coref>, anti-CD3-induced c-Rel expression was blocked by <coref ref="C2" type="IDENT" id="C5">PF</coref>, whereas the induction of other NF-kappaB family members was not significantly affected.</sentence>
+<sentence id="S5">However, <coref min="induction" id="C6">induction of NF-AT</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> has the same signaling requirements as <coref min="induction" id="C8">c-Rel induction</coref>, was not inhibited by <coref ref="C5" type="IDENT" id="C9">PF</coref>.</sentence>
+<sentence id="S6">Among <coref id="C10">genes</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> respond to these transcription factors, IL-2 mRNA induction was suppressed by <coref ref="C9" type="IDENT" id="C12">PF</coref>, whereas IL-2R(alpha) chain mRNA induction was not affected.</sentence>
+<sentence id="S7">These observations implicated <coref ref="C1" type="IDENT" id="C13">c-Rel</coref> as an IL-2 promoter factor, for <coref ref="C13" type="RELAT" id="C14">which</coref> experimental support was obtained from transient transfection experiments.</sentence>
+<sentence id="S8">In contrast with the observation in <coref ref="C4" min="cells" type="IDENT" id="C15">T cells</coref>, <coref ref="C8" min="induction" type="IDENT" id="C16">c-Rel induction</coref> was not blocked by <coref ref="C12" type="IDENT" id="C17">PF</coref> in B cells.</sentence>
+<sentence id="S9">The greater selectivity of <coref ref="C17" type="IDENT" id="C18">PF</coref>, compared with FK506, at both the molecular and cellular levels may prove advantageous in manipulating T cell responses in vivo.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

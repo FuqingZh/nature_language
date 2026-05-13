@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10201984">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10201984</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="synergy" id="C1">The functional synergy between <coref id="C2">IL-12 and IL-2</coref></coref> involves <coref min="kinase" id="C3">p38 mitogen-activated protein kinase</coref> and is associated with the augmentation of <coref min="phosphorylation" id="C4">STAT serine phosphorylation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C5">IL-12 and IL-2</coref> can stimulate mitogen- or CD3-activated T cells to proliferate, produce IFN-gamma, and kill tumor cells.</sentence>
+<sentence id="S3">The magnitude of these functional responses is greatly augmented when <coref min="cells" id="C6">T cells</coref> are activated by <coref min="combination" id="C7">the combination of <coref ref="C5" type="IDENT" id="C8">IL-12 and IL-2</coref></coref>.</sentence>
+<sentence id="S4">Although peripheral blood T cells are largely unresponsive to <coref ref="C8" min="cytokines" type="IDENT" id="C9">these cytokines</coref> without prior activation, a small subset of CD8+ T cells (CD8+CD18bright) is strongly activated by <coref ref="C7" min="combination" type="IDENT" id="C10">the combination of <coref ref="C9" type="IDENT" id="C11">IL-12 and IL-2</coref></coref>.</sentence>
+<sentence id="S5">In this report we show that the functional synergy between <coref ref="C11" type="IDENT" id="C12">IL-12 and IL-2</coref> in CD8+CD18bright T cells correlates with the activation of <coref min="kinases" id="C13">the stress kinases</coref>, <coref ref="C13" type="APPOS" id="C14"><coref ref="C3" min="kinase" type="IDENT" id="C15">p38 mitogen-activated protein (MAP) kinase</coref> and stress-activated protein kinase (SAPK)/Jun N-terminal kinase</coref>, but not with the activation of the extracellular signal-regulated kinases.</sentence>
+<sentence id="S6"><coref ref="C1" min="synergy" type="IDENT" id="C16">The functional synergy between <coref ref="C12" type="IDENT" id="C17">IL-2 and IL-12</coref></coref> is also associated with a prominent increase in <coref ref="C4" min="phosphorylation" type="IDENT" id="C18">STAT1 and STAT3 serine phosphorylation</coref> over <coref ref="C18" type="PRON" id="C19">that</coref> observed with <coref id="C20">IL-12 or IL-2 alone</coref>.</sentence>
+<sentence id="S7">By contrast, <coref min="phosphorylation" id="C21">STAT tyrosine phosphorylation</coref> is not augmented over <coref ref="C21" type="PRON" id="C22">that</coref> seen with <coref ref="C20" min="cytokine" type="IDENT" id="C23">either cytokine alone</coref>.</sentence>
+<sentence id="S8">A specific inhibitor of <coref ref="C15" min="kinase" type="IDENT" id="C24">p38 MAP kinase</coref> completely inhibits the serine phosphorylation of STAT1 and STAT3 induced by <coref ref="C17" type="IDENT" id="C25">IL-12 and IL-2</coref> and abrogates <coref ref="C16" min="synergy" type="IDENT" id="C26">the functional synergy between <coref ref="C25" type="IDENT" id="C27">IL-12 and IL-2</coref></coref> without affecting <coref ref="C21" min="phosphorylation" type="IDENT" id="C28">STAT tyrosine phosphorylation</coref>.</sentence>
+<sentence id="S9">This suggests that <coref ref="C24" min="kinase" type="IDENT" id="C29">p38 MAP kinase</coref> may play an important role in regulating <coref ref="C18" min="phosphorylation" type="IDENT" id="C30">STAT serine phosphorylation</coref> in response to <coref ref="C10" min="combination" type="IDENT" id="C31">the combination of <coref ref="C27" type="IDENT" id="C32">IL-12 and IL-2</coref></coref>.</sentence>
+<sentence id="S10">Furthermore, these findings indicate that the optimal activation of <coref ref="C6" min="cells" type="IDENT" id="C33">T cells</coref> by <coref ref="C32" type="IDENT" id="C34">IL-12 and IL-2</coref> may depend on an interaction between the p38 MAP kinase and Janus kinase/STAT signaling pathways.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

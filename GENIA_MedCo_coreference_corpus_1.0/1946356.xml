@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1946356">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1946356</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Negative regulation of <coref min="expression" id="C1"><coref id="C2">human immunodeficiency virus type 1</coref> expression</coref> in <coref id="C3">monocytes</coref>: role of <coref min="dimer" id="C4">the 65-kDa plus 50-kDa NF-kappa B dimer</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Although <coref ref="C3" min="cells" type="IDENT" id="C5">monocytic cells</coref> can provide a reservoir for <coref min="production" id="C6">viral production in vivo</coref>, <coref ref="C5" type="PRON" id="C7">their</coref> regulation of <coref ref="C1" min="transcription" type="OTHER" id="C8"><coref ref="C2" type="IDENT" id="C9">human immunodeficiency virus type 1 (HIV-1)</coref> transcription</coref> can be either latent, restricted, or productive.</sentence>
+<sentence id="S3">These differences in gene expression have not been molecularly defined.</sentence>
+<sentence id="S4">In <coref min="cells" id="C10">THP-1 cells with <coref ref="C1" min="expression" type="OTHER" id="C11">restricted <coref ref="C9" type="IDENT" id="C12">HIV</coref> expression</coref></coref>, there is an absence of DNA-protein binding complex formation with <coref min="promoter-enhancer" id="C13">the <coref ref="C12" type="IDENT" id="C14">HIV-1</coref> promoter-enhancer</coref> associated with markedly less <coref ref="C6" min="production" type="OTHER" id="C15">viral RNA production</coref>.</sentence>
+<sentence id="S5">This absence of binding was localized to the NF-kappa B region of <coref ref="C13" min="enhancer" type="IDENT" id="C16">the <coref ref="C14" type="IDENT" id="C17">HIV-1</coref> enhancer</coref>; <coref ref="C4" min="heterodimer" type="IDENT" id="C18">the 65-kDa plus 50-kDa NF-kappa B heterodimer</coref> was preferentially lost.</sentence>
+<sentence id="S6">Adding purified NF-kappa B protein to <coref min="extracts" id="C19">nuclear extracts</coref> from <coref ref="C10" min="cells" type="IDENT" id="C20">cells with restricted expression</coref> overcomes this lack of binding.</sentence>
+<sentence id="S7">In addition, treatment of <coref ref="C19" type="IDENT" id="C21">these nuclear extracts</coref> with sodium deoxycholate restored <coref ref="C21" type="PRON" id="C22">their</coref> ability to form <coref ref="C18" type="IDENT" id="C23">the heterodimer</coref>, suggesting the presence of an inhibitor of <coref min="activity" id="C24">NF-kappa B activity</coref>.</sentence>
+<sentence id="S8">Furthermore, treatment of <coref ref="C21" type="IDENT" id="C25">nuclear extracts</coref> from <coref ref="C20" min="cells" type="IDENT" id="C26"><coref id="C27">these cells</coref> <coref ref="C27" type="RELAT" id="C28">that</coref> had restricted expression</coref> with lipopolysaccharide increased <coref ref="C6" min="production" type="IDENT" id="C29">viral production</coref> and <coref ref="C24" min="activity" type="IDENT" id="C30">NF-kappa B activity</coref>.</sentence>
+<sentence id="S9">Antiserum specific for NF-kappa B binding proteins, but not c-rel-specific antiserum, disrupted heterodimer complex formation.</sentence>
+<sentence id="S10">Thus, both NF-kappa B-binding complexes are needed for optimal viral transcription.</sentence>
+<sentence id="S11">Binding of <coref ref="C23" min="heterodimer" type="IDENT" id="C31">the 65-kDa plus 50-kDa heterodimer</coref> to <coref ref="C16" min="enhancer" type="IDENT" id="C32">the <coref ref="C17" type="IDENT" id="C33">HIV-1</coref> enhancer</coref> can be negatively regulated in <coref ref="C5" type="IDENT" id="C34">monocytes</coref>, providing one mechanism restricting <coref ref="C1" min="expression" type="IDENT" id="C35"><coref ref="C33" type="IDENT" id="C36">HIV-1</coref> gene expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

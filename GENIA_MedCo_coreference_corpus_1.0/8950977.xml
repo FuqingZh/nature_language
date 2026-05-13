@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8950977">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8950977</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref id="C1">Egr-1</coref> correlates with the transformed phenotype and the type of viral latency in EBV genome positive lymphoid cell lines.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this paper we have investigated the role of <coref ref="C1" type="IDENT" id="C2">Egr-1</coref> in B cell growth regulation by examining the gene expression in a panel of B cell lines, including both EBV genome negative and EBV carrying cell lines.</sentence>
+<sentence id="S3"><coref min="expression" id="C3">Egr-1 expression</coref> correlates with the cellular phenotype and the specific pattern of viral latency established within the individual cell lines.</sentence>
+<sentence id="S4">Thus, constitutive activation of Egr-1 gene is invariably associated with unrestricted expression of viral latent genes in all group III EBV genome carrying cell lines.</sentence>
+<sentence id="S5">In contrast, <coref ref="C3" min="expression" type="IDENT" id="C4">Egr-1 expression</coref> is abrogated in group I Burkitt tumor cells, irrespective of the EBV genome carrying status.</sentence>
+<sentence id="S6">Activated viral gene expression associated with phenotypic conversion of group I cell lines in to group II or III restores <coref ref="C4" min="expression" type="IDENT" id="C5">the Egr-1 gene expression</coref>.</sentence>
+<sentence id="S7">Several forms of EGR-1 protein are found within the different groups of cell lines, and the binding activity to DNA consensus sequences was investigated.</sentence>
+<sentence id="S8">Finally, time course analysis of <coref ref="C4" min="expression" type="IDENT" id="C6">Egr-1 expression</coref> during the early steps of EBV infection in vitro demonstrated that <coref ref="C2" type="IDENT" id="C7">Egr-1</coref> is upregulated within minutes from the initial interaction with the B lymphocyte.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7508937">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7508937</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">rel Is rapidly tyrosine-phosphorylated following <coref id="C1">granulocyte-colony stimulating factor</coref> treatment of <coref id="C2">human neutrophils</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Stimulation of <coref ref="C2" type="IDENT" id="C3">neutrophils</coref> with <coref ref="C1" type="IDENT" id="C4">granulocyte-colony stimulating factor (G-CSF)</coref> results in an enhanced respiratory burst, prolonged survival, and increased tumor cell killing.</sentence>
+<sentence id="S3">The effects of <coref ref="C4" type="IDENT" id="C5">G-CSF</coref> are mediated by binding to specific, high affinity receptors.</sentence>
+<sentence id="S4">G-CSF receptors lack intrinsic tyrosine kinase activity, but activation of the receptor results in the rapid induction of tyrosine kinase activity.</sentence>
+<sentence id="S5">Antiphosphotyrosine immunoblots of whole cell lysates prepared from <coref ref="C3" type="IDENT" id="C6">neutrophils</coref> show that <coref ref="C5" type="IDENT" id="C7">the G-CSF</coref> rapidly induces prominent tyrosine phosphorylation of a protein of a relative molecular mass of 80 kDa.</sentence>
+<sentence id="S6">Using monospecific antibodies, the 80-kDa tyrosine-phosphorylated protein has been shown to be <coref id="C8">p80c-rel</coref>, a proto-oncogene belonging to a family of <coref id="C9">transcriptional regulators</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> include NF-kB.</sentence>
+<sentence id="S7">The induction of tyrosine phosphorylation of <coref ref="C8" type="IDENT" id="C11">p80c-rel</coref> was unique to <coref ref="C7" type="IDENT" id="C12">G-CSF</coref> in that <coref min="factor" id="C13">granulocyte-macrophage colony stimulating factor</coref> <coref ref="C13" type="RELAT" id="C14">which</coref> also stimulates <coref ref="C6" type="IDENT" id="C15">neutrophils</coref> and induces tyrosine phosphorylation does not result in <coref id="C16">tyrosine phosphorylation of <coref type="IDENT" id="C17">p80c-rel</coref></coref>.</sentence>
+<sentence id="S8">The consequences of <coref ref="C16" type="IDENT" id="C18">p80c-rel tyrosine phosphorylation</coref> are not yet known; however, tyrosine-phosphorylated p80c-rel is capable of binding to <coref id="C19">DNA</coref>, and G-CSF stimulation results in an increase in the amount of <coref ref="C17" type="IDENT" id="C20">p80c-rel</coref> <coref ref="C20" type="RELAT" id="C21">which</coref> binds to <coref ref="C19" type="IDENT" id="C22">DNA</coref>.</sentence>
+<sentence id="S9">These results demonstrate that <coref min="one" id="C23">one of the first biochemical events</coref> <coref ref="C23" type="RELAT" id="C24">which</coref> occurs in neutrophils following G-CSF stimulation, activation of a tyrosine kinase, leads directly to <coref ref="C18" type="IDENT" id="C25">the tyrosine phosphorylation of <coref ref="C20" type="IDENT" id="C26">p80c-rel</coref></coref>.</sentence>
+<sentence id="S10">Thus, the tyrosine kinase activated by <coref ref="C12" type="IDENT" id="C27">G-CSF</coref> appears to directly transduce a signal to <coref id="C28">a protein</coref> <coref type="RELAT" id="C29">which</coref> functions as a transcriptional regulator.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

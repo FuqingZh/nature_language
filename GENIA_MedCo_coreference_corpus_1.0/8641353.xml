@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8641353">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8641353</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Expression of <coref min="proteins" id="C1">c-fos and c-jun proteins</coref> and AP-1 binding activity during cell cycle progression of <coref id="C2">HL60 cells</coref> and <coref id="C3">phytohemagglutinin-stimulated lymphocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="proteins" type="IDENT" id="C4">The protein products of the c-fos (p62c-fos) and c-jun (p39c-jun) genes</coref> are members of the AP-1 transcription factor family and are thought to play important roles in the regulation of gene expression during <coref id="C5">the cell cycle</coref>.</sentence>
+<sentence id="S3">Most studies on the expression of <coref ref="C4" type="IDENT" id="C6">these proteins</coref> in relation to <coref ref="C5" type="IDENT" id="C7">the cell cycle</coref> have been performed at the mRNA level, and therefore do not give direct information about <coref min="presence" id="C8">the presence of <coref ref="C6" type="IDENT" id="C9">the proteins</coref> during <coref ref="C7" type="IDENT" id="C10">the cell cycle</coref></coref>.</sentence>
+<sentence id="S4">We have used Western blotting to investigate <coref ref="C8" min="presence" type="IDENT" id="C11">the presence of <coref ref="C6" type="IDENT" id="C12">these proteins</coref> during the cell cycles of <coref min="systems" id="C13">two different cellular systems</coref></coref>: <coref ref="C2" type="IDENT" id="C14"><coref ref="C13" type="APPOS" id="C15">a continuously growing myeloid leukemic cell line</coref>, <coref ref="C14" type="APPOS" id="C16">HL60</coref>, and normal cells stimulated into cycle, <coref id="C17"><coref ref="C3" min="pbl" type="IDENT" id="C18">phyto- hemagglutinin (PHA)-</coref><coref id="C19">stimulated normal human peripheral blood lymphocytes (PBL)</coref></coref></coref>.</sentence>
+<sentence id="S5">The binding activity of <coref id="C20">transcription factor AP-1</coref>, <coref ref="C20" type="IDENT" id="C21">which</coref> consists of dimers of Fos and Jun family proteins, was also studied using a gel shift assay.</sentence>
+<sentence id="S6">We found <coref id="C22">nuclear p62c-fos</coref>, <coref id="C23">p39c-jun</coref>, and AP-1 binding activity throughout the cell cycle both in <coref ref="C16" type="IDENT" id="C24">HL60 cells</coref> and in <coref ref="C17" type="IDENT" id="C25"><coref ref="C18" min="pbl" type="IDENT" id="C26">PHA-</coref>stimulated PBL</coref>, and we postulate that <coref ref="C12" type="IDENT" id="C27">these proteins</coref> are required throughout <coref ref="C10" type="IDENT" id="C28">the cell cycle</coref> and not transiently in the G0 to G1 transition as previous mRNA studies have indicated.</sentence>
+<sentence id="S7">We demonstrated an uncoupling of AP-1 binding activity from <coref ref="C22" type="IDENT" id="C29">p62c-fos</coref>, and p39c-jun AP-1 activity was expressed more strongly in the G1- and G2/M-phase enriched samples than in the S-phase enriched samples of <coref ref="C24" type="IDENT" id="C30">HL60 cells</coref>, while levels of <coref ref="C22" type="IDENT" id="C31">nuclear p62c-fos</coref> and <coref ref="C23" type="IDENT" id="C32">p39c-jun</coref> were constant.</sentence>
+<sentence id="S8">Nuclei of <coref min="pbl" id="C33">unstimulated PBL</coref> from different donors expressed <coref ref="C31" type="IDENT" id="C34">p62c-fos</coref> and <coref ref="C32" type="IDENT" id="C35">p39c-jun</coref>, but <coref ref="C20" type="IDENT" id="C36">AP-1</coref> was not detected in the majority of samples.</sentence>
+<sentence id="S9">Following PHA stimulation of <coref ref="C19" type="IDENT" id="C37">PBL</coref>, the increase in AP-1 activity was delayed with respect to the augmentation of p39c-jun expression.</sentence>
+<sentence id="S10">We also observed that <coref id="C38">cytoplasmic p62c-fos and p39c-jun</coref> were present in <coref ref="C30" type="IDENT" id="C39">HL60 cells</coref> and <coref ref="C25" type="IDENT" id="C40"><coref ref="C26" min="pbl" type="IDENT" id="C41">PHA-</coref>stimulated PBL</coref>.</sentence>
+<sentence id="S11">However, no <coref ref="C38" type="PART-WHOLE" id="C42">cytoplasmic p62c-fos</coref> was detected in <coref ref="C33" min="pbl" type="IDENT" id="C43">unstimulated PBL</coref>, although in some cases <coref ref="C38" type="PART-WHOLE" id="C44">cytoplasmic p39c-jun</coref> was detected, suggesting that subcellular compartmentalization of <coref ref="C27" type="IDENT" id="C45">these proteins</coref>may occur under certain circumstances.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

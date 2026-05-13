@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8816424">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8816424</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="regulation" id="C1">Regulation of <coref min="expression" id="C2">sialoadhesin expression</coref></coref> on <coref min="macrophages" id="C3">rat macrophages</coref>.</sentence>
+<sentence id="S2">Induction by <coref id="C4">glucocorticoids</coref> and enhancement by <coref id="C5">IFN-beta, IFN-gamma, IL-4, and lipopolysaccharide</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3"><coref id="C6">Sialoadhesin</coref> is <coref min="member" id="C7">a macrophage-restricted member of the Ig superfamily</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> mediates adhesion with lymphoid and myeloid cells.</sentence>
+<sentence id="S4"><coref ref="C6" type="PRON" id="C9">It</coref> is expressed on a subpopulation of macrophages in lymphoid tissues and in chronic inflammation (e.g., during autoimmune diseases).</sentence>
+<sentence id="S5">We have studied <coref ref="C1" min="regulation" type="IDENT" id="C10">the regulation of <coref ref="C2" min="expression" type="IDENT" id="C11">sialoadhesin expression</coref></coref> in vitro and show that <coref ref="C4" type="IDENT" id="C12">glucocorticoids (GC)</coref> induce <coref ref="C11" min="expression" type="IDENT" id="C13">sialoadhesin expression</coref> on freshly isolated rat macrophages and the rat macrophage cell line R2.</sentence>
+<sentence id="S6"><coref ref="C5" type="IDENT" id="C14">The cytokines IFN-beta, IFN-gamma, IL-4, and LPS</coref>, although unable to induce <coref ref="C13" min="expression" type="IDENT" id="C15">sialoadhesin expression</coref> by <coref ref="C14" type="PRON" id="C16">themselves</coref>, were able to enhance GC-mediated induction of <coref ref="C6" type="IDENT" id="C17">sialoadhesin</coref>.</sentence>
+<sentence id="S7"><coref ref="C15" min="expression" type="IDENT" id="C18">Sialoadhesin expression</coref> was functional as shown by cell adhesion assays with human RBCs.</sentence>
+<sentence id="S8">Northern blotting experiments indicated that <coref ref="C10" type="IDENT" id="C19">regulation</coref> predominantly occurred at the mRNA level.</sentence>
+<sentence id="S9">Comparison of the different combinations of <coref ref="C12" type="IDENT" id="C20">GC</coref> and <coref ref="C14" type="IDENT" id="C21">cytokines/LPS</coref> revealed differences in the level of GC-dependent enhancement of <coref ref="C18" min="expression" type="IDENT" id="C22">sialoadhesin expression</coref>, with <coref id="C23">IFN-beta</coref> and <coref id="C24">IL-4</coref> being more potent than <coref id="C25">IFN-gamma</coref> and <coref id="C26">LPS</coref>.</sentence>
+<sentence id="S10">Moreover, the effects of <coref ref="C25" type="IDENT" id="C27">IFN-gamma</coref> and <coref ref="C26" type="IDENT" id="C28">LPS</coref> could be reproduced by priming, whereas <coref ref="C23" type="IDENT" id="C29">IFN-beta</coref> and <coref ref="C24" type="IDENT" id="C30">IL-4</coref> were required simultaneously with <coref ref="C20" type="IDENT" id="C31">GC</coref>.</sentence>
+<sentence id="S11"><coref ref="C10" min="regulation" type="IDENT" id="C32">The regulation of <coref ref="C22" min="expression" type="IDENT" id="C33">sialoadhesin expression</coref></coref> was mediated by the GC receptor, and not by mineralocorticoid receptor, as shown by inhibition experiments with specific antagonists.</sentence>
+<sentence id="S12">Finally, it is demonstrated that macrophages in <coref min="gland" id="C34">the adrenal gland</coref>, <coref ref="C34" min="site" type="APPOS" id="C35">the major site of endogenous GC production</coref>, express <coref ref="C17" type="IDENT" id="C36">sialoadhesin</coref>.</sentence>
+<sentence id="S13">This study demonstrates that <coref ref="C31" type="IDENT" id="C37">GC</coref> act as a primary inducer of <coref ref="C33" min="expression" type="IDENT" id="C38">sialoadhesin expression</coref> on <coref ref="C3" min="macrophages" type="IDENT" id="C39">rat macrophages</coref>, and that the response can be enhanced by <coref ref="C29" type="IDENT" id="C40">IFN-beta</coref>, T cell-derived cytokines, or <coref ref="C28" type="IDENT" id="C41">LPS</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

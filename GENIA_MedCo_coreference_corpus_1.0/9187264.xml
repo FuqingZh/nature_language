@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9187264">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9187264</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Histamine</coref> modulates <coref min="expression" id="C2">the expression of c-fos</coref> through <coref min="production" id="C3">cyclic AMP production</coref> via <coref min="receptor" id="C4">the H2 receptor</coref> in <coref min="cell line" id="C5">the human promonocytic cell line U937</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We examined the effects of <coref ref="C1" type="IDENT" id="C6">histamine</coref> and <coref ref="C6" type="PRON" id="C7">its</coref> agonists on <coref ref="C2" min="expression" type="IDENT" id="C8">the expression of the c-fos</coref> and <coref min="proto-oncogenes" id="C9">c-myc proto-oncogenes</coref> at the transcriptional and translational levels in <coref ref="C5" min="cell line" type="IDENT" id="C10">the human promonocytic U937 cell line</coref>.</sentence>
+<sentence id="S3"><coref ref="C6" type="IDENT" id="C11">Histamine</coref> transiently increased cAMP and c-fos expression through <coref ref="C4" min="receptors" type="IDENT" id="C12">H2 receptors</coref>.</sentence>
+<sentence id="S4"><coref min="camp" id="C13">Dibutyryl cAMP</coref> also increased c-fos mRNA and protein, and levels remained elevated even after 12 hr of treatment.</sentence>
+<sentence id="S5">Dose-dependence studies using <coref ref="C11" type="IDENT" id="C14">histamine</coref> and <coref id="C15">dimaprit</coref> showed that the EC50 values for <coref ref="C3" min="production" type="IDENT" id="C16">cAMP production</coref> and c-fos increase were similar, suggesting that cAMP might be involved in <coref min="induction" id="C17">c-fos induction</coref> via <coref ref="C12" min="receptors" type="IDENT" id="C18">H2 receptors</coref>.</sentence>
+<sentence id="S6">Furthermore, studies carried out using <coref id="C19">H7</coref>, <coref ref="C19" min="inhibitor" type="APPOS" id="C20">a protein kinase A/protein kinase C inhibitor</coref>, blocked <coref ref="C17" min="induction" type="IDENT" id="C21">c-fos induction</coref>, whereas no effect was observed with <coref id="C22">bisindolylmaleimide</coref>, <coref ref="C22" min="inhibitor" type="APPOS" id="C23">a specific protein kinase C inhibitor</coref>.</sentence>
+<sentence id="S7">No modification of c-myc expression could be detected on treatment with <coref ref="C14" type="IDENT" id="C24">histamine</coref> or <coref ref="C24" type="PRON" id="C25">its</coref> analogues.</sentence>
+<sentence id="S8">Nevertheless, <coref ref="C13" min="camp" type="IDENT" id="C26">dibutyryl cAMP</coref> induced a down-regulation of the levels of <coref ref="C9" min="proto-oncogene" type="IDENT" id="C27">this proto-oncogene</coref>.</sentence>
+<sentence id="S9">In addition, <coref ref="C26" min="camp" type="IDENT" id="C28">dibutyryl cAMP</coref> inhibited cell growth in a dose-dependent manner, whereas <coref ref="C24" type="IDENT" id="C29">histamine</coref> failed to affect proliferation and differentiation of <coref min="cells" type="IDENT" id="C30">U937 cells</coref>.</sentence>
+<sentence id="S10">Cells pretreated with <coref ref="C15" type="IDENT" id="C31">dimaprit</coref> showed a decrease in the cAMP response to subsequent addition of H2 agonists, whereas the cAMP response to prostaglandin E2 remained unaltered.</sentence>
+<sentence id="S11">This homologous mechanism of <coref min="desensitization" id="C32">H2 receptor desensitization</coref> was time dependent.</sentence>
+<sentence id="S12">These results indicate that <coref ref="C29" type="IDENT" id="C33">histamine</coref> activates several mechanisms involved in the induction of differentiation, such as cAMP and c-fos production, but fails to promote differentiation of <coref ref="C30" min="cells" type="IDENT" id="C34">U937 cells</coref>, apparently due to <coref ref="C32" min="desensitization" type="IDENT" id="C35">the rapid desensitization of <coref ref="C18" min="receptors" type="IDENT" id="C36">H2 receptors</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

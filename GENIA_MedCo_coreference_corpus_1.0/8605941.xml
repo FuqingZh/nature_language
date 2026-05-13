@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8605941">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8605941</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Autocrine activation by <coref id="C1">interferon-gamma</coref> of STAT factors following <coref min="activation" id="C2">T cell activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="activation" type="IDENT" id="C3">The activation of T cells</coref> requires engagement of the T cell receptor/CD3 complex and co-stimulatory molecules, and results in the triggering of <coref min="pathways" id="C4">several signaling pathways</coref> <coref ref="C4" type="RELAT" id="C5">which</coref> lead rapidly to the nuclear translocation of several transcription factors, such as nuclear factor (NF)-kappa B and NF-AT.</sentence>
+<sentence id="S3">A result of this activation process is the induction of a number of genes, including those encoding cytokines such as interleukin-2, tumor necrosis factor-alpha, and <coref ref="C1" type="IDENT" id="C6">interferon (IFN)-gamma</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> have important immunoregulatory effects.</sentence>
+<sentence id="S4">We report here that a DNA-binding factor containing <coref id="C8">STAT1</coref> also becomes activated in human peripheral blood T lymphocytes or Jurkat cells, although not until 1-2 h after stimulation.</sentence>
+<sentence id="S5">Activation is delayed a further 1-2 hr when mononuclear cell cultures are stimulated by <coref id="C9">an antigen</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> requires processing.</sentence>
+<sentence id="S6">Appearance of <coref id="C11">the STAT1 factor</coref> is significantly reduced in the presence of cyclosporin A, and blocked by cycloheximide, indicating that <coref ref="C11" type="PRON" id="C12">its</coref> activation is dependent upon a protein(s) synthesized in response to initial signaling events.</sentence>
+<sentence id="S7">Neutralizing antiserum against <coref id="C13">IFN-gamma</coref>, but not other cytokines tested, blocked activation of <coref ref="C11" type="IDENT" id="C14">the factor</coref> almost completely, and <coref ref="C13" type="IDENT" id="C15">IFN-gamma</coref> was found in the culture supernatants of stimulated cells at <coref id="C16">levels</coref> at <coref ref="C16" type="RELAT" id="C17">which</coref> recombinant IFN-gamma could activate <coref ref="C11" min="factor" type="IDENT" id="C18">the factor in naive cells</coref>.</sentence>
+<sentence id="S8">Therefore, a STAT1 transcription factor is activated by <coref ref="C15" min="ifn-gamma" type="IDENT" id="C19">IFN-gamma synthesized and released upon stimulation of T lymphocyte populations</coref>.</sentence>
+<sentence id="S9">While Jurkat cells both secrete and respond to <coref ref="C15" type="IDENT" id="C20">IFN-gamma</coref> in an autocrine loop, it seems likely that the responding cells may differ from those synthesizing <coref ref="C20" type="IDENT" id="C21">this cytokine</coref> in the mononuclear cell cultures in the light of the recent report that Th1 cells lack the IFN-gamma receptor chain necessary for activation of <coref ref="C8" type="IDENT" id="C22">STAT1</coref> (Pernis, A., Gupta, S., Gollob, K.J., Garfein, E., Coffman, R.L., Schindler, C., and Rothman, P., Science 1995. 269:245).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

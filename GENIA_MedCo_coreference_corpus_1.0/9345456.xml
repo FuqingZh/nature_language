@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9345456">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9345456</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="cell lines" id="C1">B-lymphoblastoid cell lines from <coref min="patients" id="C2">multiple sclerosis patients</coref> and <coref min="control" id="C3">a healthy control</coref></coref> producing <coref id="C4">a putative new human retrovirus and Epstein-Barr virus</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">On several occasions we have observed <coref min="particles" id="C5">retrovirus-like particles (RVLPs)</coref> by <coref min="microscopy" id="C6">transmission electron microscopy (EM)</coref> of cultured T cells from a patient with <coref id="C7">MS</coref>.</sentence>
+<sentence id="S3">Later we established <coref min="cell lines" id="C8">spontaneously formed B-lymphoblastoid cell lines (LCLs) from a patient with an MS-like disease and from <coref min="patient" id="C9">another patient with <coref ref="C7" type="IDENT" id="C10">MS</coref></coref> <coref ref="C9" type="RELAT" id="C11">who</coref> had a reactivated Epstein-Barr virus (EBV) infection</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" min="lcls" type="IDENT" id="C12">Both LCLs</coref> were found by <coref ref="C6" type="IDENT" id="C13">EM</coref> to produce <coref id="C14"><coref ref="C5" type="IDENT" id="C15">RVLP</coref> and EBV particles</coref>.</sentence>
+<sentence id="S5">Reverse transcriptase (RT) assays were positive in purified viral material from <coref ref="C12" min="lcls" type="IDENT" id="C16">both LCLs</coref>.</sentence>
+<sentence id="S6">To substantiate <coref min="findings" id="C17">these findings</coref> we initiated an intensified culturing procedure and were able to establish <coref ref="C1" min="lcls" type="IDENT" id="C18">LCLs from <coref ref="C2" min="5" type="IDENT" id="C19">5 out of 21 consecutive MS patients</coref> and <coref ref="C3" min="1" type="IDENT" id="C20">1 out of 13 consecutive healthy controls</coref></coref>.</sentence>
+<sentence id="S7"><coref ref="C18" min="lcls" type="IDENT" id="C21">All LCLs</coref> were found to produce <coref ref="C14" type="IDENT" id="C22">both RVLP and EBV particles</coref> by <coref ref="C13" type="IDENT" id="C23">EM</coref>.</sentence>
+<sentence id="S8">Whether <coref ref="C4" type="IDENT" id="C24">the putative new retrovirus(es) and EBV</coref> have any causal relationship to <coref ref="C10" type="IDENT" id="C25">MS</coref> is still not known, but <coref ref="C17" type="IDENT" id="C26">the findings</coref> support this possibility.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

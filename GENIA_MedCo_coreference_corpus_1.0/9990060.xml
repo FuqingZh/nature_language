@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9990060">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9990060</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="factors" id="C1">GA-binding protein factors</coref>, in concert with <coref min="coactivator" id="C2">the coactivator CREB binding protein/p300</coref>, control <coref min="induction" id="C3">the induction of <coref min="promoter" id="C4">the interleukin 16 promoter</coref> in <coref min="lymphocytes" id="C5">T lymphocytes</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C6">Interleukin 16 (IL-16)</coref> is <coref min="cytokine" id="C7">a chemotactic cytokine</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> binds to the CD4 receptor and affects the activation of <coref ref="C5" min="cells" type="IDENT" id="C9">T cells</coref> and replication of HIV.</sentence>
+<sentence id="S3"><coref ref="C6" type="PRON" id="C10">It</coref> is expressed as <coref min="protein" id="C11">a large 67-kDa precursor protein (pro-IL-16) in lymphocytes, macrophages, and mast cells, as well as in airway epithelial cells from asthmatics</coref> after challenge with allergen.</sentence>
+<sentence id="S4"><coref ref="C11" min="pro-il-16" type="IDENT" id="C12">This pro-IL-16</coref> is subsequently processed to the mature cytokine of 13 kDa.</sentence>
+<sentence id="S5">To study the expression of <coref ref="C6" type="IDENT" id="C13">IL-16</coref> at the transcriptional level, we cloned <coref min="gene" id="C14">the human chromosomal IL-16 gene</coref> and analyzed <coref ref="C4" min="promoter" type="IDENT" id="C15"><coref ref="C13" type="PRON" id="C16">its</coref> promoter</coref>.</sentence>
+<sentence id="S6"><coref ref="C14" min="gene" type="IDENT" id="C17">The human IL-16 gene</coref> consists of seven exons and six introns.</sentence>
+<sentence id="S7">The 5' sequences up to nucleotide -120 of the human and murine IL-16 genes share &gt;84% sequence homology and harbor promoter elements for constitutive and inducible transcription in <coref ref="C9" min="cells" type="IDENT" id="C18">T cells</coref>.</sentence>
+<sentence id="S8">Although <coref min="promoters" id="C19">both promoters</coref> lack any TATA box, <coref ref="C19" type="PRON" id="C20">they</coref> contain two CAAT box-like motifs and three binding sites of <coref ref="C1" min="transcription factors" type="IDENT" id="C21">GA-binding protein (GABP) transcription factors</coref>.</sentence>
+<sentence id="S9">Two of these motifs are part of a highly conserved and inducible dyad symmetry element shown previously to control a remote IL-2 enhancer and the CD18 promoter.</sentence>
+<sentence id="S10">In concert with <coref ref="C2" min="coactivator" type="IDENT" id="C22">the coactivator CREB binding protein/p300</coref>, <coref ref="C22" type="RELAT" id="C23">which</coref> interacts with GABPalpha, the binding of GABPalpha and -beta to the dyad symmetry element controls <coref ref="C3" min="induction" type="IDENT" id="C24">the induction of <coref ref="C15" min="promoter" type="IDENT" id="C25">IL-16 promoter</coref> in <coref ref="C18" min="cells" type="IDENT" id="C26">T cells</coref></coref>.</sentence>
+<sentence id="S11">Supplementing the data on the processing of <coref ref="C12" type="IDENT" id="C27">pro-IL-16</coref>, our results indicate <coref min="complexity" id="C28">the complexity of IL-16 expression</coref>, <coref ref="C28" type="RELAT" id="C29">which</coref> is tightly controlled at the transcriptional and posttranslational levels in <coref ref="C26" min="lymphocytes" type="IDENT" id="C30">T lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

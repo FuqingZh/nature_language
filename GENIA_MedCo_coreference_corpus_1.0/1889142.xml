@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1889142">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1889142</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Glucocorticoid receptors</coref> in <coref id="C2">lymphocytes</coref> in <coref id="C3">anorexia nervosa</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: The aim was to explore the down-regulation of <coref ref="C1" min="receptors" type="IDENT" id="C4">the glucocorticoid receptors</coref> during <coref id="C5">hypercortisolaemia</coref> in <coref ref="C3" type="IDENT" id="C6">anorexia nervosa</coref>.</sentence>
+<sentence id="S3">DESIGN: Urine and plasma samples were obtained for cortisol determination and blood lymphocytes were isolated for receptor binding studies.</sentence>
+<sentence id="S4">PATIENTS: <coref min="patients" id="C7">Sixteen anorexic patients</coref>, <coref ref="C7" type="APPOS" id="C8">aged 16-27 years</coref>, with a mean +/- SEM body mass index of 14.2 +/- 2.0 (ranging from 11.1 to 17.4), and <coref min="women" id="C9">15 normal women</coref> were studied.</sentence>
+<sentence id="S5"><coref ref="C7" min="patients" type="OTHER" id="C10">Six patients</coref> were reinvestigated after a significant weight gain.</sentence>
+<sentence id="S6">MEASUREMENTS: The binding capacity and affinity of <coref ref="C4" min="receptors" type="IDENT" id="C11">the glucocorticoid receptors</coref> were measured with <coref id="C12">dexamethasone</coref> as ligand on <coref ref="C2" type="IDENT" id="C13">lymphocytes</coref>.</sentence>
+<sentence id="S7">RESULTS: In <coref ref="C7" type="IDENT" id="C14">patients</coref>, both total and free plasma cortisol concentrations were higher than in <coref ref="C9" min="women" type="IDENT" id="C15">the normal women</coref>, as was <coref ref="C14" type="PRON" id="C16">their</coref> urinary free cortisol; <coref min="number" id="C17">the number of <coref ref="C11" min="receptors" type="IDENT" id="C18">glucocorticoid receptors</coref> per cell (Ro)</coref> and <coref id="C19">the binding affinity (Kd)</coref> for <coref ref="C12" type="IDENT" id="C20">dexamethasone</coref> were, however, not significantly different (<coref ref="C17" type="IDENT" id="C21">Ro</coref>: 7687 +/- 1750 vs 7347 +/- 1285 sites/cell; <coref ref="C19" type="IDENT" id="C22">Kd</coref>: 7.7 +/- 2.4 vs 7.4 +/- 1.7 nM at 24 degrees C).</sentence>
+<sentence id="S8">After weight gain (14 +/- 2 to 16 +/- 2 kg/m2), <coref min="numbers" id="C23">receptor numbers were 8421 +/- 2126 (pre) and 9011 +/- 500 (post) sites/cell</coref>, <coref ref="C23" type="RELAT" id="C24">which</coref> are not significantly different (P greater than 0.2); <coref ref="C22" type="IDENT" id="C25">the Kd</coref> was unchanged (9.3 +/- 2.6 vs 9.2 +/- 2.4 nM).</sentence>
+<sentence id="S9">CONCLUSIONS <coref ref="C5" type="IDENT" id="C26">Hypercortisolaemia</coref> does not down-regulate the lymphocyte <coref ref="C18" min="receptors" type="IDENT" id="C27">glucocorticoid receptors</coref> in <coref ref="C6" type="IDENT" id="C28">anorexia nervosa</coref> and a post-receptor defect might be involved in peripheral tissue resistance to the effects of glucocorticoid hormones in undernutrition.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

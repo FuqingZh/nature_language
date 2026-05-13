@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9618760">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9618760</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of <coref id="C1">E-proteins</coref> in <coref min="development" id="C2">B- and T-lymphocyte development</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Department of lymphocytes from hematopoietic stem cells is controlled, in part, by the activity of <coref ref="C1" min="proteins" type="IDENT" id="C3">transcriptional regulatory proteins</coref>.</sentence>
+<sentence id="S3">In particular, <coref ref="C3" min="proteins" type="IDENT" id="C4">one class of helix-loop-helix proteins</coref>, termed <coref ref="C4" type="IDENT" id="C5">E-proteins</coref>, have been implicated in the regulation of gene expression during B-cell development.</sentence>
+<sentence id="S4">Recent analysis of gene-targeted mice has allowed a direct assessment of the functional roles of several E-protein family members in hematopoiesis.</sentence>
+<sentence id="S5">In this review we describe the defects in <coref ref="C2" min="development" type="IDENT" id="C6">B- and T- lymphocyte development</coref> in mice carrying targeted mutations in the E-protein genes and discuss our current understanding of the role of <coref ref="C5" min="proteins" type="IDENT" id="C7">these proteins</coref> in lymphoid development.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

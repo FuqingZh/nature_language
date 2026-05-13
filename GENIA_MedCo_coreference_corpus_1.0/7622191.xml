@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7622191">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7622191</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Thapsigargin</coref> induces IL-2 receptor alpha-chain in human peripheral and Jurkat T cells via <coref min="mechanism" id="C2">a protein kinase C-independent mechanism</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Thapsigargin (TG)</coref>, <coref ref="C3" min="inhibitor" type="APPOS" id="C4">an inhibitor of Ca(2+)-ATPase</coref>, depletes intracellular Ca2+ stores and induces a sustained Ca2+ influx without altering phosphatidyl inositol levels.</sentence>
+<sentence id="S3"><coref ref="C3" type="IDENT" id="C5">TG</coref> plus <coref id="C6">phorbol myristate acetate (PMA)</coref> but not <coref ref="C5" type="IDENT" id="C7">TG</coref> alone induced IL-2 in <coref min="cells" id="C8">Jurkat T cells</coref>, suggesting that <coref ref="C7" type="IDENT" id="C9">TG</coref> had no effect on protein kinase C (PKC).</sentence>
+<sentence id="S4">However, <coref ref="C9" type="IDENT" id="C10">TG</coref> induced increases in IL-2R alpha protein as well as IL-2R alpha mRNA in <coref ref="C8" min="cells" type="IDENT" id="C11">Jurkat T cells</coref> in a dose-dependent manner.</sentence>
+<sentence id="S5">A similar increase in <coref id="C12">IL-2R alpha</coref> by <coref ref="C10" type="IDENT" id="C13">TG</coref> was also observed in human peripheral T cells.</sentence>
+<sentence id="S6">Further, like <coref ref="C6" type="IDENT" id="C14">PMA</coref>, <coref ref="C13" type="IDENT" id="C15">TG</coref> markedly induced NF kappa B in <coref ref="C11" min="cells" type="IDENT" id="C16">Jurkat T cells</coref>.</sentence>
+<sentence id="S7">However, <coref ref="C15" type="IDENT" id="C17">TG</coref> and <coref ref="C14" type="IDENT" id="C18">PMA</coref> exhibited a synergistic action on IL-2R alpha expression, suggesting that <coref ref="C17" type="IDENT" id="C19">TG</coref> and <coref ref="C18" type="IDENT" id="C20">PMA</coref> induce <coref ref="C12" type="IDENT" id="C21">IL-2R alpha</coref> through distinct pathways.</sentence>
+<sentence id="S8">PMA- but not TG-induced IL-2R alpha is inhibited by the PKC inhibitor H7, whereas TG- but not PMA-induced IL-2R alpha was inhibited by cholera toxin, forskolin and 1,9-dideoxy forskolin.</sentence>
+<sentence id="S9">In toto, these results suggest that <coref ref="C19" type="IDENT" id="C22">TG</coref> induces <coref ref="C21" type="IDENT" id="C23">IL-2R alpha</coref> in human T cells through <coref ref="C2" min="pathway" type="IDENT" id="C24">a PKC-independent pathway</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

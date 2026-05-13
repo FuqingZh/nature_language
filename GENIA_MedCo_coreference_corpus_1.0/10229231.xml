@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10229231">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10229231</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="regulation" id="C1">Regulation of <coref min="expression" id="C2">Fas ligand expression</coref></coref> and <coref id="C3">cell death</coref> by apoptosis-linked gene 4.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Programmed cell death is a process required for the normal development of an organism.</sentence>
+<sentence id="S3">One of the best understood apoptotic pathways occurs in T lymphocytes and is mediated by <coref min="interaction" id="C4">Fas/Fas ligand (FasL) interaction</coref>.</sentence>
+<sentence id="S4">During studies of apoptosis induced by T cell-receptor engagement, we identified <coref id="C5">ALG-4F</coref>, <coref ref="C5" min="transcript" type="APPOS" id="C6"><coref min="transcript" id="C7">a truncated transcript</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> prevents T cell-receptor-induced FasL upregulation and <coref ref="C3" min="death" type="IDENT" id="C9">cell death</coref></coref>.</sentence>
+<sentence id="S5">Overexpression of full-length ALG-4 induced transcription of FasL and, consequently, apoptosis.</sentence>
+<sentence id="S6">These results indicate that <coref ref="C5" type="IDENT" id="C10">ALG-4</coref> is necessary and sufficient for <coref ref="C2" min="expression" type="IDENT" id="C11">FasL expression</coref>.</sentence>
+<sentence id="S7"><coref ref="C4" min="interaction" type="IDENT" id="C12">Fas/FasL interaction</coref> initiates cell death in many other systems, and <coref ref="C12" type="PRON" id="C13">its</coref> dysregulation is <coref id="C14">a mechanism</coref> by <coref ref="C14" type="RELAT" id="C15">which</coref> several pathologic conditions arise.</sentence>
+<sentence id="S8">Understanding the molecular mechanisms of <coref ref="C1" min="regulation" type="IDENT" id="C16">FasL regulation</coref> could be very useful in elucidating how these diseases develop and in identifying potential therapeutic targets.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

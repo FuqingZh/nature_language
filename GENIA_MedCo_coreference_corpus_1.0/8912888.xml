@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8912888">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8912888</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="lymphocytes" id="C10">Naive (CD45RA+) T lymphocytes</coref> are more sensitive to <coref id="C1">oxidative stress-</coref>induced signals than <coref min="cells" id="C21">memory (CD45RO+) cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Formation of <coref id="C5">reactive oxygen intermediates (ROI)</coref> after <coref ref="C1" type="IDENT" id="C2">oxidative stress</coref> has been shown to be an activation signal for T lymphocytes, e.g., expression of <coref id="C3">IL-2</coref> and <coref ref="C3" type="PRON" id="C4">its</coref> receptor are induced.</sentence>
+<sentence id="S3">These <coref ref="C5" type="IDENT" id="C6">ROI-</coref>induced effects can, to a large extent, be attributed to the activation of the transcription factor NF-kappaB.</sentence>
+<sentence id="S4">Now we have examined whether <coref min="lymphocytes" id="C8">naive and memory T lymphocytes</coref> differ in <coref ref="C8" type="PRON" id="C9">their</coref> sensitivity to <coref min="signals" id="C25"><coref ref="C6" type="IDENT" id="C7">ROI-</coref>mediated signals</coref>.</sentence>
+<sentence id="S5">When <coref ref="C10" type="IDENT" id="C11"><coref type="IDENT" id="C23">CD45RA+ (naive)</coref> and <coref ref="C21" min="lymphocytes" type="IDENT" id="C22">CD45RO+ (memory) T lymphocytes</coref></coref> were directly stimulated with <coref id="C19">H2O2</coref>, <coref min="translocation" id="C12">NF-kappaB nuclear translocation</coref> was stronger in naive cells than in memory cells and <coref ref="C12" type="PRON" id="C13">it</coref> could be induced with lower doses.</sentence>
+<sentence id="S6">The composition of the induced nuclear NF-kappaB (levels of p50 and RelA proteins) was similar in <coref ref="C23" min="types" type="IDENT" id="C14">these cell types</coref>.</sentence>
+<sentence id="S7">The magnitude and kinetics of intracellular ROI were similar, suggesting that there were no differences in <coref ref="C7" type="IDENT" id="C17">ROI-</coref>forming mechanisms or antioxidative capacities.</sentence>
+<sentence id="S8">The probable regulatory point was the cytoplasmic IkappaB inhibitor: in <coref ref="C11" type="IDENT" id="C18">CD45RA+ cells</coref>, <coref ref="C19" type="IDENT" id="C20">H2O2</coref> caused a more profound depression in the levels of IkappaB alpha.</sentence>
+<sentence id="S9">These findings indicate that T cells representing different activation and/or differentiation stages can be differentially responsive to <coref ref="C17" type="IDENT" id="C24"><coref ref="C25" min="signals" type="IDENT" id="C26">ROI-</coref>mediated signals</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

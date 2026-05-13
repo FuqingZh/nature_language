@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8424101"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>8424101</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Transcription factor GATA-1</coref> and <coref min="development" id="C2">erythroid development</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In summary, we derived <coref min="system" id="C3">an experimental system</coref> <coref ref="C3" type="IDENT" id="C4">that</coref> allows us to dissect the function of <coref ref="C1" type="IDENT" id="C5">GATA-1</coref> in <coref ref="C2" min="development" type="OTHER" id="C6">red cell development</coref> at a genetic level.</sentence>
+<sentence id="S3">We have established the essential nature of <coref ref="C5" type="IDENT" id="C7">GATA-1</coref> during both primitive and definitive erythropoiesis.</sentence>
+<sentence id="S4">By ablating the expression of <coref min="gene" id="C8">the endogenous <coref ref="C7" type="IDENT" id="C9">GATA-1</coref> gene</coref>, we are in a position to introduce <coref min="constructs" id="C10">a variety of constructs</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> harbor subtle modifications in flanking or protein-coding sequences.</sentence>
+<sentence id="S5">We can now study regulatory regions and functional domains of the protein in the context of a true erythroid environment, <coref id="C12">experiments</coref> <coref ref="C12" type="RELAT" id="C13">that</coref> have not been possible heretofore.</sentence>
+<sentence id="S6">Although the assay involves the dramatic loss of red cell production, it should be possible to define <coref min="domains" id="C14">important regulatory domains</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> can then be assayed using less stringent systems, such as cell-free extracts for in vitro transcription.</sentence>
+<sentence id="S7">The ideal situation would be analyses conducted in <coref min="cells" id="C16">GATA-1- erythroid cells</coref>.</sentence>
+<sentence id="S8">However, <coref ref="C16" min="cells" type="IDENT" id="C17">these cells</coref> have been impossible to generate given the requirement of <coref ref="C9" type="IDENT" id="C18">GATA-1</coref> for Epo receptor expression and red cell viability (C. Simon and S. Orkin, unpublished observations).</sentence>
+<sentence id="S9">It may be possible to produce <coref ref="C17" min="cells" type="IDENT" id="C19">such cells</coref> by first expressing the Epo receptor under the influence of a constitutive promoter and then targeting <coref ref="C8" min="gene" type="OTHER" id="C20">the <coref ref="C18" type="IDENT" id="C21">GATA-1</coref> gene</coref>.</sentence>
+<sentence id="S10">If <coref ref="C16" min="cells" type="OTHER" id="C22">GATA-1- red cells</coref> were available, the analyses would involve the actual transcription of or chromatin structure surrounding <coref min="genes" id="C23">the globin genes</coref>.</sentence>
+<sentence id="S11">Structure-function studies of the <coref ref="C21" type="IDENT" id="C24">GATA-1</coref> protein could be greatly simplified and a larger number of mutants studied.</sentence>
+<sentence id="S12">However, the ES cell system can be used as an alternative until targeted erythroleukemia cells become available.</sentence>
+<sentence id="S13">Other applications involve the introduction of <coref min="members" id="C25">other GATA-binding protein family members</coref> to determine whether <coref ref="C25" type="PRON" id="C26">they</coref> rescue the mutation.</sentence>
+<sentence id="S14">If <coref ref="C25" type="PRON" id="C27">they</coref> cannot, chimeric proteins can be tested to identify which amino acids distinguish <coref ref="C25" min="members" type="OTHER" id="C28">the different family members</coref>.</sentence>
+<sentence id="S15">We feel that these experiments are vital to understanding the function of <coref ref="C24" type="IDENT" id="C29">GATA-1</coref> during erythroid ontogeny.</sentence>
+<sentence id="S16">How does <coref ref="C29" type="IDENT" id="C30">GATA-1</coref> regulate red cell genes like globin or the Epo receptor?</sentence>
+<sentence id="S17">Once we identify the functional domains of <coref ref="C28" min="proteins" type="OTHER" id="C31">the GATA-binding proteins</coref>, we hope to learn what proteins <coref ref="C30" type="IDENT" id="C32">GATA-1</coref> binds to in the basic transcription machinery or in chromatin.</sentence>
+<sentence id="S18">Is <coref ref="C32" type="IDENT" id="C33">GATA-1</coref> necessary for <coref ref="C23" min="gene" type="IDENT" id="C34">globin gene</coref> switching?</sentence>
+<sentence id="S19"><coref ref="C33" type="IDENT" id="C35">GATA-1</coref> may be modified differently during development so that the locus control region can interact with different globin promoters.</sentence>
+<sentence id="S20">We may find that one region of the protein is required for embryonic expression and another for adult <coref ref="C34" min="gene" type="IDENT" id="C36">globin gene</coref> expression.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

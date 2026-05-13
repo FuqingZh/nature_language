@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10089566">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10089566</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Involvement of <coref id="C1">adenylate cyclase</coref> and <coref min="activation" id="C2">p70(S6)-kinase activation</coref> in IL-10 up-regulation in <coref min="monocytes" id="C3">human monocytes</coref> by <coref min="gp41" id="C4">gp41 envelope protein of human immunodeficiency virus type 1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Our previous results show that <coref id="C5">recombinant gp41 (aa565-647)</coref>, <coref ref="C5" min="domain" type="APPOS" id="C6">the extracellular domain of HIV-1 transmembrane glycoprotein</coref>, stimulates interleukin-10 (IL-10) production in <coref ref="C3" min="monocytes" type="IDENT" id="C7">human monocytes</coref>.</sentence>
+<sentence id="S3">The signal cascade transducing this effect is not yet clear.</sentence>
+<sentence id="S4">In this study, we examined whether gp41-induced IL-10 up-regulation is mediated by the previously described synergistic activation of cAMP and NF-kappaB pathways.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C8">gp41</coref> induced cAMP accumulation in <coref ref="C7" type="IDENT" id="C9">monocytes</coref> in a time- and concentration-dependent manner and the adenylate cyclase inhibitor SQ 22536 suppressed gp41-induced IL-10 production in <coref ref="C9" type="IDENT" id="C10">monocytes</coref>.</sentence>
+<sentence id="S6">In contrast, <coref ref="C8" type="IDENT" id="C11">gp41</coref> failed to stimulate NF-kappaB binding activity in as much as no NF-kappaB bound to the main NF-kappaB-binding site 2 of the IL-10 promoter after addition of <coref ref="C11" type="IDENT" id="C12">gp41</coref>.</sentence>
+<sentence id="S7">We also examined the involvement of other signal transduction pathways.</sentence>
+<sentence id="S8">Specific inhibitors of p70(S6)-kinase (rapamycin), and Gi protein (pertussis toxin), prevented induction of IL-10 production by <coref ref="C12" type="IDENT" id="C13">gp41</coref> in <coref ref="C10" type="IDENT" id="C14">monocytes</coref>, while inhibitors of the phosphatidylinositol 3-kinase (PI 3-kinase) (wortmannin) and mitogen-activated protein kinase (MAPK) pathway (PD 98059) did not.</sentence>
+<sentence id="S9">Thus HIV-1 gp41-induced IL-10 up-regulation in <coref ref="C14" type="IDENT" id="C15">monocytes</coref> may not involve NF-kappaB, MAPK, or PI 3-kinase activation, but rather may operate through activation of <coref ref="C1" type="IDENT" id="C16">adenylate cyclase</coref> and pertussis-toxin-sensitive Gi/Go protein to effect <coref ref="C2" min="activation" type="IDENT" id="C17">p70(S6)-kinase activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

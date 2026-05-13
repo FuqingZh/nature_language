@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8052854">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8052854</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="inhibition" id="C1">Inhibition of <coref id="C2">NF-kappa B</coref> by <coref id="C3">sodium salicylate and aspirin</coref></coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The transcription factor nuclear factor-kappa B (NF-kappa B) is critical for the inducible expression of multiple cellular and viral genes involved in inflammation and infection including interleukin-1 (IL-1), IL-6, and adhesion molecules.</sentence>
+<sentence id="S3"><coref ref="C3" min="drugs" type="IDENT" id="C4">The anti-inflammatory drugs sodium salicylate and aspirin</coref> inhibited <coref min="activation" id="C5">the activation of <coref ref="C2" type="IDENT" id="C6">NF-kappa B</coref></coref>, <coref ref="C5" type="RELAT" id="C7">which</coref> further explains the mechanism of action of <coref ref="C4" min="drugs" type="IDENT" id="C8">these drugs</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" min="inhibition" type="IDENT" id="C9">This inhibition</coref> prevented the degradation of <coref min="inhibitor" id="C10">the NF-kappa B inhibitor</coref>, <coref ref="C10" type="APPOS" id="C11">I kappa B</coref>, and therefore <coref ref="C6" type="IDENT" id="C12">NF-kappa B</coref> was retained in the cytosol.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C13">Sodium salicylate and aspirin</coref> also inhibited NF-kappa B-dependent transcription from the Ig kappa enhancer and the human immunodeficiency virus (HIV) long terminal repeat (LTR) in transfected T cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

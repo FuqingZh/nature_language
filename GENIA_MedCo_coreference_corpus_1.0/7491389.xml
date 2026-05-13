@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7491389">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7491389</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptor" id="C1">Lymphocyte glucocorticoid receptor</coref>: predictor of sertraline response in <coref min="major depressive disorder" id="C2">adolescent major depressive disorder (MDD)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="major depressive disorder" type="IDENT" id="C3">Major depressive disorder (MDD) in adolescents</coref> demonstrates resistance to tricyclic antidepressants and absence of hypercortisolemia.</sentence>
+<sentence id="S3">The efficacy of <coref id="C4">serotonin reuptake inhibitors (SRIs)</coref> is uncertain, and response predictors are unavailable.</sentence>
+<sentence id="S4">Abnormal fast feedback and negative feedback of the hypothalamic-pituitary-adrenal axis implicates a dampened limbic-hippocampal glucocorticoid type II receptor (GCII).</sentence>
+<sentence id="S5">We hypothesized that <coref ref="C1" min="gcii" type="IDENT" id="C5">lymphocyte GCII</coref> is altered in <coref ref="C3" min="mdd" type="IDENT" id="C6">adolescent MDD</coref> and could serve as a marker for response to <coref ref="C4" type="IDENT" id="C7">SRIs</coref>.</sentence>
+<sentence id="S6">In an open-label study, adolescents (n = 20) meeting DSM-III-R criteria for MDD showed baseline lymphocyte GCII sites per cell (sites/cell) values of 793 +/- 106 versus 2,563 +/- 499 (+/- SEM) for matched controls (n = 18) (t = 3.5; df = 36; p &lt; .001).</sentence>
+<sentence id="S7"><coref ref="C5" type="IDENT" id="C8">GCII</coref> was bimodally distributed, with <coref min="responders" id="C9">SRI responders</coref> differing from nonresponders (t = 3.9; df = 14; p &lt; .001).</sentence>
+<sentence id="S8"><coref ref="C8" type="IDENT" id="C10">GCII</coref> accurately classified 90 percent of sertraline responders and 80 percent of nonresponders.</sentence>
+<sentence id="S9">Only <coref ref="C9" min="responders" type="IDENT" id="C11">SRI responders</coref> showed GCII sites/cell upregulated after 6 weeks of treatment (t = 2.1, df = 10; p &lt; .05).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

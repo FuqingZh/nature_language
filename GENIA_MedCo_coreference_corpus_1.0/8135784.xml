@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8135784">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8135784</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of <coref id="C1">NF(P)</coref>, <coref ref="C1" type="APPOS" id="C2"><coref id="C3">the nuclear factor</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> interacts with <coref id="C5">the regulatory P sequence (5'-CGAAAATTTCC-3') of the human interleukin-4 gene</coref></coref>: relationship to <coref id="C6">NF-kappa B and NF-AT</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C5" min="sequence" type="IDENT" id="C7">The P sequence of the human interleukin-4 (IL-4) gene</coref>, <coref ref="C7" type="RELAT" id="C8">which</coref> was defined as a responsive element for phorbol 12-myristate 13-acetate and calcium ionophore (A23187) in <coref id="C9">Jurkat T cells</coref>, shares sequence similarity with the NF-kappa B and the NF-AT binding sites.</sentence>
+<sentence id="S3">We examined whether <coref ref="C1" type="IDENT" id="C10">NF(P)</coref>, <coref ref="C10" type="APPOS" id="C11">a nuclear factor specific for <coref ref="C5" min="sequence" type="IDENT" id="C12">the P sequence</coref></coref>, is related to <coref ref="C6" type="IDENT" id="C13">NF-kappa B and NF-AT</coref>.</sentence>
+<sentence id="S4">NF-kappa B (P65 or P65/P50 heterodimer) bound to <coref ref="C12" min="sequence" type="IDENT" id="C14">the P sequence</coref> in <coref id="C15">electrophoretic mobility shift assays (EMSA)</coref> and activated transcription through <coref ref="C14" min="sequence" type="IDENT" id="C16">the P sequence</coref> when expression plasmids were cotransfected with P sequence-driven reporter plasmids in <coref ref="C9" min="cells" type="IDENT" id="C17">Jurkat T cells</coref>.</sentence>
+<sentence id="S5">In <coref ref="C15" type="IDENT" id="C18">EMSAs</coref>, NF(P) binding was inhibited by the unlabeled NF-AT binding site but not by the unlabeled AP1 binding site and purified NF-AT contained <coref id="C19">an activity</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> bound to <coref ref="C16" min="sequence" type="IDENT" id="C21">the P sequence</coref>.</sentence>
+<sentence id="S6"><coref id="C22">Both mobility shift and sequence specificity</coref> of <coref id="C23">NF-AT</coref> were similar to <coref ref="C22" type="PRON" id="C24">those</coref> of <coref ref="C10" type="IDENT" id="C25">NF(P)</coref> and only a small amount of P65 was detected in <coref id="C26">NF(P) in crude nuclear extracts</coref>.</sentence>
+<sentence id="S7">These results indicate that the component(s) of <coref ref="C23" type="IDENT" id="C27">NF-AT</coref> has the potential to reconstitute <coref ref="C25" type="IDENT" id="C28">NF(P)</coref> whereas NF-kappa B alone cannot account for <coref ref="C26" type="IDENT" id="C29">NF(P) in crude extracts</coref>.</sentence>
+<sentence id="S8">Unlike <coref ref="C27" type="IDENT" id="C30">NF-AT</coref>, <coref ref="C28" type="IDENT" id="C31">NF(P)</coref> does not contain AP1 as <coref ref="C31" type="PRON" id="C32">its</coref> DNA binding component.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

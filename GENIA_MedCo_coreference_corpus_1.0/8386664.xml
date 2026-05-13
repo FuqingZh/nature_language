@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8386664">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8386664</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human CD3-CD16+ natural killer cells</coref> express <coref min="transcription factor" id="C2">the hGATA-3 T cell transcription factor</coref> and an unrearranged 2.3-kb TcR delta transcript.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">In this study we analyzed the T cell receptor(TcR) delta transcripts expressed by <coref ref="C1" type="OTHER" id="C3">CD3-CD16+ cells</coref> and we investigated whether <coref ref="C3" type="IDENT" id="C4">these cells</coref> expressed <coref ref="C2" min="transcription factor" type="IDENT" id="C5">the hGATA-3 T cell transcription factor</coref> and <coref id="C6">the recombination-activating gene (RAG)-1</coref>.</sentence>
+<sentence id="S3">Multiple TcR delta transcripts deriving from <coref min="gene" id="C7">an unrearranged TcR delta gene</coref> were detected in <coref ref="C1" type="OTHER" id="C8">both polyclonal and clonal CD3-CD16+ natural killer(NK) cell lines</coref>.</sentence>
+<sentence id="S4">Two unrearranged TcR delta transcripts had <coref id="C9">a size</coref> similar to <coref ref="C9" type="PRON" id="C10">that</coref> of the functional TcR delta mRNA (2.3 and 1.3 kb) found in TcR gamma/delta+ T lymphocytes.</sentence>
+<sentence id="S5">Sequence analysis of <coref min="clones" id="C11">nine different 2.3-kb cDNA clones obtained from NK-derived polyA+ RNA</coref> confirmed that <coref ref="C11" type="PRON" id="C12">they</coref> corresponded to <coref min="gene" id="C13">an unrearranged TcR delta gene</coref>.</sentence>
+<sentence id="S6"><coref ref="C11" type="IDENT" id="C14">These cDNA</coref> were 2343 bp long and <coref ref="C14" type="PRON" id="C15">their</coref> transcription initiation site was located 814 bp upstream from <coref id="C16">the J delta 1 segment</coref>.</sentence>
+<sentence id="S7">The sequence located upstream of <coref ref="C16" type="IDENT" id="C17">the J delta 1 segment</coref> corresponded to the previously reported germ-line sequence.</sentence>
+<sentence id="S8"><coref ref="C16" type="IDENT" id="C18">The J delta 1 segment</coref> was correctly spliced to C delta; in addition the four C delta exons were found to be already assembled.</sentence>
+<sentence id="S9"><coref min="sites" id="C19">Two polyadenylation sites</coref> were present in the fourth C delta exon.</sentence>
+<sentence id="S10">However, only <coref ref="C19" min="that" type="PART-WHOLE" id="C20">that located at the 3' end</coref> appeared to be utilized in <coref ref="C11" type="OTHER" id="C21">the 2.3-kb cDNA</coref>.</sentence>
+<sentence id="S11">The expression of <coref id="C22">hGATA-3</coref>, <coref ref="C22" min="factor" type="APPOS" id="C23">a T cell-specific factor known to be involved in the regulation of the transcription of TcR delta locus</coref>, was analyzed by Northern blot, in cultured NK cell population and clones (but not in freshly derived cell populations).</sentence>
+<sentence id="S12"><coref id="C24">All NK clones and cell lines studied</coref> were found to express <coref ref="C22" type="IDENT" id="C25">hGATA-3-</coref>specific mRNA, suggesting that <coref ref="C25" type="IDENT" id="C26">hGATA-3</coref> may be involved in the regulation of the unrearranged TcR delta gene expression in NK cells.</sentence>
+<sentence id="S13">Finally, no transcription of <coref ref="C6" type="IDENT" id="C27">the RAG-1 gene</coref> could be detected in <coref ref="C24" type="IDENT" id="C28">all NK cell lines or clones analyzed</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

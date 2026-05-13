@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9199464">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9199464</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="antibody" id="C1"><coref min="antibody" id="C2">Anti-Ehrlichia chaffeensis antibody</coref> complexed with <coref id="C3">E. chaffeensis</coref></coref> induces potent proinflammatory cytokine mRNA expression in <coref min="monocytes" id="C4">human monocytes</coref> through sustained reduction of IkappaB-alpha and <coref min="activation" id="C5">activation of <coref id="C6">NF-kappaB</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C7">Ehrlichia chaffeensis</coref> is <coref ref="C7" min="bacterium" type="IDENT" id="C8"><coref min="bacterium" id="C9">an obligatory intracellular bacterium</coref> <coref ref="C9" type="RELAT" id="C10">that</coref> infects monocytes and macrophages</coref> and is the etiologic agent of human ehrlichiosis in the United States.</sentence>
+<sentence id="S3">Our previous studies showed that the exposure of <coref ref="C4" min="monocytes" type="IDENT" id="C11">human monocytes</coref> to <coref ref="C8" type="IDENT" id="C12">E. chaffeensis</coref> induces the expression of <coref id="C13">interleukin-1beta (IL-1beta)</coref>, IL-8, and IL-10 genes in vitro but not <coref min="expression" id="C14">the expression of tumor necrosis factor alpha (TNF-alpha) and IL-6 mRNAs</coref>.</sentence>
+<sentence id="S4">In this study, the effect of <coref ref="C1" min="antibody" type="IDENT" id="C15">anti-E. chaffeensis antibody complexed with <coref ref="C12" type="IDENT" id="C16">E. chaffeensis</coref></coref> on the expression of <coref min="cytokines" id="C17">major proinflammatory cytokines</coref> in <coref ref="C11" min="monocytes" type="IDENT" id="C18">human monocytes</coref> was examined.</sentence>
+<sentence id="S5">Human monocytic cell line THP-1 was treated with <coref id="C19"><coref ref="C16" type="IDENT" id="C20">E. chaffeensis</coref> <coref ref="C20" type="RELAT" id="C21">which</coref> had been preincubated with human anti-E. chaffeensis serum for 2</coref> h, and the levels of cytokine mRNAs were evaluated by competitive reverse transcription-PCR.</sentence>
+<sentence id="S6"><coref ref="C15" min="antibody" type="IDENT" id="C22">Anti-E. chaffeensis antibody complexed with <coref ref="C19" type="IDENT" id="C23">E. chaffeensis</coref></coref> significantly enhanced mRNA expression of <coref ref="C13" type="IDENT" id="C24">IL-1beta</coref> in THP-1 cells.</sentence>
+<sentence id="S7"><coref ref="C14" min="expression" type="IDENT" id="C25">The expression of TNF-alpha and IL-6 mRNAs</coref> was also induced.</sentence>
+<sentence id="S8"><coref min="levels" id="C26">The levels of <coref id="C27">secreted IL-1beta, TNF-alpha, and IL-6</coref></coref> during 24 h of stimulation were comparable to <coref ref="C26" type="PRON" id="C28">those</coref> induced by Escherichia coli lipopolysaccharide at 1 microg/ml.</sentence>
+<sentence id="S9">Fab fragment of anti-E. chaffeensis immunoglobulin G complexed with <coref ref="C23" type="IDENT" id="C29">E. chaffeensis</coref> did not induce any of <coref ref="C27" min="cytokines" type="IDENT" id="C30">these three cytokines</coref>, indicating that ehrlichial binding is required for IL-1beta mRNA expression and that binding of the immune complex to the Fc gamma receptor is required for TNF-alpha and IL-6 mRNA expression and enhanced IL-1beta mRNA expression.</sentence>
+<sentence id="S10">Furthermore, prolonged degradation of IkappaB-alpha and <coref ref="C5" min="activation" type="IDENT" id="C31">activation of <coref ref="C6" type="IDENT" id="C32">NF-kappaB</coref></coref> were demonstrated in THP-1 cells exposed to anti-E. chaffeensis serum and <coref ref="C29" type="IDENT" id="C33">E. chaffeensis</coref>.</sentence>
+<sentence id="S11">This result implies that development of <coref ref="C2" min="antibody" type="IDENT" id="C34">anti-E. chaffeensis antibody</coref> in patients can result in <coref min="production" id="C35">the production of <coref ref="C17" min="cytokines" type="IDENT" id="C36">major proinflammatory cytokines</coref></coref>, <coref ref="C35" type="RELAT" id="C37">which</coref> may play an important role in the pathophysiology of ehrlichiosis and immune responses to <coref ref="C34" type="PRON" id="C38">it</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

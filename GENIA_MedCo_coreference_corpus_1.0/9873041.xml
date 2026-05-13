@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9873041">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9873041</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of fas-ligand expression during activation-induced cell death in <coref min="lymphocytes" id="C1">T lymphocytes</coref> via <coref id="C2">nuclear factor kappaB</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">T cell receptor engagement activates transcription factors important for cytokine gene regulation.</sentence>
+<sentence id="S3">Additionally, this signaling pathway also leads to <coref min="apoptosis" id="C3">activation-induced apoptosis in <coref ref="C1" min="lymphocytes" type="IDENT" id="C4">T lymphocytes</coref></coref> <coref ref="C3" type="RELAT" id="C5">that</coref> is dependent on FasL transcription and expression.</sentence>
+<sentence id="S4">Here we demonstrate that <coref ref="C2" type="IDENT" id="C6">nuclear factor kappaB (NF-kappaB)</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is involved in the transcriptional regulation of many cytokine genes expressed in activated lymphocytes, also plays a role in <coref min="expression" id="C8">T cell activation-induced FasL expression</coref>.</sentence>
+<sentence id="S5">Inhibition of NF-kappaB activity in a T cell hybridoma leads to decreased FasL expression and apoptosis upon T cell receptor stimulation.</sentence>
+<sentence id="S6">We identified <coref min="site" id="C9">the NF-kappaB site in <coref min="promoter" id="C10">the FasL promoter</coref></coref> <coref ref="C9" type="RELAT" id="C11">that</coref> contributes to such regulation.</sentence>
+<sentence id="S7">Co-expression of <coref id="C12">p65 (Rel A)</coref> with <coref ref="C10" min="promoter" type="IDENT" id="C13">the FasL promoter</coref> enhanced <coref ref="C12" type="PRON" id="C14">its</coref> activity, and co-expression of IkappaB dramatically inhibited the inducible promoter activity.</sentence>
+<sentence id="S8">In contrast, the transcription factor AP-1 is not required for activation-induced FasL promoter activity.</sentence>
+<sentence id="S9">These results define a role for <coref ref="C6" type="IDENT" id="C15">NF-kappaB</coref> in mediating <coref ref="C8" min="expression" type="IDENT" id="C16">FasL expression during T cell activation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

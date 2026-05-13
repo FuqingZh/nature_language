@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9618759">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9618759</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Loss- and gain-of-function mutations reveal an important role of <coref id="C1">BSAP (Pax-5)</coref> at the start and end of <coref min="differentiation" id="C2">B cell differentiation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C3">Pax-5</coref> codes for <coref min="transcription factor" id="C4"><coref ref="C3" min="transcription factor" type="IDENT" id="C5">the transcription factor BSAP</coref> <coref ref="C5" type="RELAT" id="C6">which</coref> is expressed throughout B cell development except in terminally differentiated plasma cells</coref>.</sentence>
+<sentence id="S3">Gene targeting experiments in the mouse revealed a differential dependency of fetal and adult B-lymphopoiesis on <coref ref="C4" min="transcription factor" type="IDENT" id="C7">this transcription factor</coref>.</sentence>
+<sentence id="S4"><coref ref="C7" type="IDENT" id="C8">BSAP</coref> is required for B-lineage commitment in the fetal liver and for progression beyond an early pro-B cell stage in adult bone marrow.</sentence>
+<sentence id="S5">The characterization of Pax-5-deficient pro-B cells demonstrated an important role of <coref ref="C8" type="IDENT" id="C9">BSAP</coref> in the regulation of the CD19, mb-1 (Ig alpha) and N-myc genes as well as in the developmental pathway controlling VH-to-DHJH recombination at <coref min="locus" id="C10">the immunoglobulin heavy-chain (IgH) locus</coref>.</sentence>
+<sentence id="S6">The human PAX-5 gene was recently shown to participate together with <coref ref="C10" min="locus" type="IDENT" id="C11">the IgH locus</coref> in <coref id="C12">the chromosomal translocation t(9;14)(p13;q32)</coref>.</sentence>
+<sentence id="S7"><coref ref="C12" min="translocation" type="IDENT" id="C13">This translocation</coref> is characteristic of a small subset of non-Hodgkin lymphomas exhibiting plasmacytoid differentiation.</sentence>
+<sentence id="S8"><coref min="gene" id="C14">The translocated PAX-5 gene</coref> is deregulated by <coref min="insertion" id="C15">the insertion of IgH regulatory elements</coref> into <coref ref="C14" type="PRON" id="C16">its</coref> 5' region, <coref ref="C15" type="IDENT" id="C17">which</coref> may contribute to tumorigenesis by interfering with the shut-down of PAX-5 transcription and thus with the completion of <coref ref="C2" min="differentiation" type="IDENT" id="C18">plasma cell differentiation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

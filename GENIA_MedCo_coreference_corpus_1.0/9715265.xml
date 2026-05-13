@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9715265">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9715265</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Characterization of cytokine differential induction of STAT complexes in <coref min="cells" id="C1">primary human T and NK cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Cytokines</coref>, <coref ref="C2" type="APPOS" id="C3"><coref id="C4">IL-2</coref>, <coref id="C5">IL-4</coref>, <coref id="C6">IL-6</coref>, IL-7, <coref id="C7">IL-12</coref>, and IL-15</coref> are key regulators of human peripheral blood T and NK cell activation and differentiation but <coref min="mechanisms" id="C8">the precise mechanisms</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> give rise to <coref ref="C2" type="PRON" id="C10">their</coref> differential activities within these cells are not clear.</sentence>
+<sentence id="S3">Recent studies reveal that <coref min="family" id="C11">a family of transcription factors</coref>, <coref ref="C11" type="APPOS" id="C12">signal transducers and activators of transcription (STATs)</coref> directly mediate many cytokine signals.</sentence>
+<sentence id="S4">We analyzed the activation of <coref ref="C11" type="IDENT" id="C13">STATs</coref> in <coref ref="C1" min="cells" type="IDENT" id="C14">primary human T and NK cells</coref> by a variety of specific cytokines.</sentence>
+<sentence id="S5">We demonstrate that <coref ref="C7" type="IDENT" id="C15">IL-12</coref> induces STAT4 only in freshly isolated primary NK cells, but not in primary T cells, consistent with the lack of the IL-12 receptor in resting T cells.</sentence>
+<sentence id="S6">In contrast, <coref ref="C5" type="IDENT" id="C16">IL-4</coref> induces different C epsilon GAS DNA-protein binding complexes in <coref ref="C14" min="cells" type="IDENT" id="C17">both T and NK cells</coref>.</sentence>
+<sentence id="S7">Moreover, IL-4 costimulation with <coref ref="C4" type="IDENT" id="C18">IL-2</coref> or <coref ref="C15" type="IDENT" id="C19">IL-12</coref> does not alter <coref ref="C21" type="PRON" id="C20">their</coref> own preferential GAS-like DNA binding patterns when C epsilon-, Fc gamma RI-, and SIE GAS motif containing oligonucleotide probes are compared, suggesting that induction of GAS-like DNA-protein binding complexes by <coref id="C21"><coref ref="C18" type="IDENT" id="C22">IL-2</coref>, <coref ref="C16" type="IDENT" id="C23">IL-4</coref>, and <coref ref="C19" type="IDENT" id="C24">IL-12</coref></coref> is highly selective and represents one important factor in determining specific gene activation.</sentence>
+<sentence id="S8">In addition, <coref id="C25"><coref ref="C6" type="IDENT" id="C26">IL-6</coref> and <coref ref="C22" type="IDENT" id="C27">IL-2</coref></coref> synergistically induce homo- and heterodimerized STAT1 alpha and STAT3 in <coref ref="C17" min="cells" type="IDENT" id="C28">both NK and T cells</coref>, consistent with <coref ref="C25" type="PRON" id="C29">their</coref> reported synergism in modulating perforin gene expression.</sentence>
+<sentence id="S9">We further demonstrated that IL-2, -7, and -15 induce multiple STAT proteins, including STAT5a, STAT5b, STAT1 alpha, STAT3, and another unidentified Fc gamma RI GAS DNA-binding protein.</sentence>
+<sentence id="S10">Finally, we observed that <coref min="proteins" id="C30">activated STAT5a and STAT5b proteins</coref> form distinct Fc gamma RI GAS binding patterns in <coref ref="C28" min="cells" type="IDENT" id="C31">T and NK cells</coref>, suggesting that <coref ref="C30" type="PRON" id="C32">they</coref> might have different roles in gene regulation.</sentence>
+<sentence id="S11">Our data provide <coref id="C33">evidence</coref> <coref ref="C33" type="RELAT" id="C34">that</coref> the differential responses in gene expression and cell activation seen in <coref ref="C31" min="cells" type="IDENT" id="C35">primary NK and T cells</coref> on direct stimulation with different cytokines may be a direct result of distinct activation of <coref ref="C13" min="transcription factors" type="IDENT" id="C36">STAT transcription factors</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

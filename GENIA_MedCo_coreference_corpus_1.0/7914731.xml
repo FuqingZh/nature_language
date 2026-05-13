@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7914731">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7914731</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="replicative gene expression" id="C1">Epstein-Barr virus (EBV) replicative gene expression in tumour cells of <coref id="C2">AIDS-related non-Hodgkin's lymphoma</coref></coref> in relation to <coref min="number" id="C3">CD4 cell number</coref> and <coref id="C4">antibody titres to EBV</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">OBJECTIVE: To determine whether activation of <coref ref="C1" min="replication" type="IDENT" id="C5">Epstein-Barr virus (EBV) replication in tumour cells of <coref ref="C2" type="IDENT" id="C6">AIDS-related non-Hodgkin's lymphoma (ARNHL)</coref></coref> is correlated with <coref ref="C3" min="counts" type="IDENT" id="C7">CD4+ cell counts</coref> and influences <coref ref="C4" type="IDENT" id="C8">antibody response to EBV <coref id="C9">[anti-Z Epstein-Barr replicative activator (ZEBRA), anti-early antigen (EA), anti-viral capsid antigen (VCA)]</coref></coref>.</sentence>
+<sentence id="S3">DESIGN: Retrospective study based on <coref id="C10">immunohistochemistry</coref> and <coref id="C11">in situ hybridization</coref> to detect <coref id="C12">EBV replicative gene products</coref> in tissue samples from <coref min="patients" id="C13">patients affected by <coref ref="C6" type="IDENT" id="C14">ARNHL</coref></coref> and correlation with <coref ref="C7" min="counts" type="IDENT" id="C15">CD4+ cell counts</coref> and results of <coref id="C16">EBV serology</coref> (including <coref id="C17">anti-ZEBRA activity</coref>) in sera from <coref ref="C13" min="patients" type="IDENT" id="C18">the same patients</coref>.</sentence>
+<sentence id="S4">METHODS: <coref id="C19">Seventeen out of 22 cases of <coref ref="C14" type="IDENT" id="C20">ARNHL</coref></coref> were selected for the presence of EBV [Epstein-Barr early region (EBER) RNA-positive].</sentence>
+<sentence id="S5"><coref ref="C10" type="IDENT" id="C21">Immunohistochemistry</coref> was performed with <coref ref="C9" type="IDENT" id="C22">anti-ZEBRA, anti-EA-restricted, anti-VCA antibodies</coref> and <coref ref="C11" min="hybridization" type="IDENT" id="C23">in situ hybridization</coref> with BHLF1/NotI oligoprobes on tumour samples.</sentence>
+<sentence id="S6"><coref id="C24">Results</coref> were statistically correlated with <coref ref="C24" type="PRON" id="C25">those</coref> of <coref ref="C15" min="counts" type="IDENT" id="C26">CD4+ cell counts</coref> (17 out of 17) and with <coref ref="C4" min="titres" type="IDENT" id="C27">anti-EBV antibody titres</coref> (13 out of 17) assessed using standard immunofluorescence method and enzyme-linked immunosorbent assay procedure using recombinant ZEBRA protein and synthetic peptides as antigens.</sentence>
+<sentence id="S7">RESULTS: BZLF1 (ZEBRA) or early gene products (EA-R and EA-D/BHLF1/NotI) were detected in a small proportion (&lt; 0.01-5%) of <coref id="C28">tumour cells</coref> in eight of <coref ref="C19" min="cases" type="IDENT" id="C29">these 17 cases</coref> by <coref ref="C21" type="IDENT" id="C30">immunohistochemistry</coref> and <coref ref="C23" min="hybridization" type="IDENT" id="C31">in situ hybridization</coref>.</sentence>
+<sentence id="S8">Demonstration of <coref id="C32">replicative gene expression</coref> did not correlate with either low CD4+ cell counts (P &gt; 0.05) or <coref ref="C27" min="titres" type="IDENT" id="C33">anti-EBV antibody titres</coref> (P &gt; 0.05).</sentence>
+<sentence id="S9"><coref ref="C17" min="activity" type="IDENT" id="C34">Anti-ZEBRA activity</coref> was not significantly increased in <coref ref="C18" min="patients" type="IDENT" id="C35">patients affected with <coref ref="C20" type="IDENT" id="C36">ARNHL</coref></coref>, <coref id="C37">the cells</coref> of <coref ref="C37" type="RELAT" id="C38">which</coref> expressed <coref ref="C12" min="products" type="IDENT" id="C39">replicative gene products</coref> (P &gt; 0.05).</sentence>
+<sentence id="S10">CONCLUSION: The degree of immunodeficiency does not clearly enhance <coref ref="C32" min="expression" type="IDENT" id="C40">replicative gene expression</coref> in <coref ref="C28" min="cells" type="IDENT" id="C41">tumour cells</coref> of <coref ref="C36" type="IDENT" id="C42">ARNHL</coref>.</sentence>
+<sentence id="S11"><coref ref="C16" min="serology" type="IDENT" id="C43">EBV serology</coref>, including anti-ZEBRA activity, is not a reliable tool for predicting the occurrence of such proliferations.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

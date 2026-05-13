@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10443228">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10443228</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">[Hormonal metabolic status in breast cancer patients after conservative surgery: comparison with known prognostic criteria]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Body weight, <coref min="mass" id="C13">body mass</coref> index, <coref min="fat" id="C6">body fat</coref>, lean <coref ref="C13" min="mass" type="IDENT" id="C4">body mass</coref>, blood-glucose, cholesterol, HDL-cholesterol, triglyceride, beta-lipoproteins, insulin, gonadotropin, estradiol, testosterone, SHBG, T3, T4 and TSH levels as well as estradiol and progesterone receptor levels in excised tumor were studied in 40 patients with <coref min="cancer" id="C17">breast cancer</coref> prior to conservative treatment.</sentence>
+<sentence id="S3">Said anthropometric, metabolic and hormonal parameters were compared with the index of <coref min="infiltration" id="C1">lymphocytic infiltration</coref> of tumor selected as a prognostic factor.</sentence>
+<sentence id="S4">A significant correlation between high lymphocytic infiltration (2.5 points), low <coref ref="C4" min="mass" type="IDENT" id="C3">body mass</coref> and <coref ref="C6" type="IDENT" id="C5">fat</coref> was identified.</sentence>
+<sentence id="S5">Also, smoking contributed to loss of <coref ref="C3" min="mass" type="IDENT" id="C7">body mass</coref> and <coref ref="C5" min="fat" type="IDENT" id="C8">fat;</coref> however, it caused <coref ref="C1" min="infiltration" type="IDENT" id="C12">lymphocytic infiltration</coref> to rise.</sentence>
+<sentence id="S6">Moderate body mass, relatively low fat level and positive receptor status are among factors of good prognosis in <coref ref="C17" min="cancer" type="IDENT" id="C18">breast cancer</coref> of early stages.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

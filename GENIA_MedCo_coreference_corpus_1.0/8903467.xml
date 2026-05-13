@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8903467">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8903467</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="lymphomas" id="C1">Nasal NK- and T-cell lymphomas</coref> share the same type of Epstein-Barr virus latency as <coref id="C28">nasopharyngeal carcinoma</coref> and <coref id="C26">Hodgkin's disease</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" min="lymphomas" type="IDENT" id="C2">Nasal T/NK-cell lymphomas</coref> can be further separated into <coref min="those" id="C3"><coref ref="C2" type="PRON" id="C7">those</coref> of natural killer (NK) cell lineage or of T-cell lineage</coref>, with differences in cellular phenotype, T-cell receptor (TcR) gene rearrangement and TcR transcript expression.</sentence>
+<sentence id="S3"><coref ref="C3" min="subtypes" type="IDENT" id="C6">Both NK- and T-cell subtypes</coref> are closely associated with <coref id="C14">Epstein-Barr virus (EBV)</coref>.</sentence>
+<sentence id="S4">In this study, EBV gene expression was determined in <coref min="cases" id="C11">23 cases of <coref id="C8">nasal lymphoma (NL)</coref></coref> by in situ hybridisation (ISH), reverse transcriptase-polymerase chain reaction (RT-PCR) and <coref id="C9">immunohistochemistry (IH)</coref>.</sentence>
+<sentence id="S5">Of <coref ref="C11" min="cases" type="IDENT" id="C12">the 23 cases</coref>, <coref ref="C12" type="PART-WHOLE" id="C13">19</coref> were classified as NK-cell and 4 as T-cell tumours.</sentence>
+<sentence id="S6">ISH for <coref ref="C14" type="IDENT" id="C15">EBV-</coref>encoded small non-polyadenylated RNAs showed that <coref ref="C12" type="IDENT" id="C16">all cases</coref>, whether NK or T, harboured EBV in virtually all tumour cells.</sentence>
+<sentence id="S7">RT-PCR demonstrated that <coref ref="C8" type="IDENT" id="C18">NL</coref> of <coref ref="C6" type="IDENT" id="C19">both subtypes</coref> expressed EBNAI of the QUK splice pattern, the latent membrane proteins, LMP1 and 2 and the BamHI A rightward transcripts in the absence of EBNA2 mRNAs, compatible with the latency type II pattern.</sentence>
+<sentence id="S8">In addition, analysis of EBV protein expression by <coref ref="C9" type="IDENT" id="C20">IH</coref> revealed a heterogeneous pattern of EBV gene expression at the single-cell level consisting of both LMP1+ and LMP1- tumour cells, suggesting a mixture of latency I and II.</sentence>
+<sentence id="S9">Although <coref min="transcripts" id="C21">2 early lytic transcripts</coref>, <coref ref="C21" type="APPOS" id="C22">BZLF1 and BHRF1</coref>, were also detected in 13 and 10 cases, respectively, the lack of ZEBRA staining in any case indicates that <coref ref="C21" min="transcripts" type="IDENT" id="C23">these lytic transcripts</coref> are most likely expressed by rare cells in the biopsies entering lytic cycle.</sentence>
+<sentence id="S10"><coref min="pattern" id="C24">The viral transcriptional pattern</coref> similar to <coref ref="C24" type="PRON" id="C25">that</coref> of <coref ref="C28" type="IDENT" id="C29">nasopharyngeal carcinoma</coref> and <coref ref="C26" type="IDENT" id="C27">Hodgkin's disease</coref> suggests that <coref ref="C14" type="IDENT" id="C30">EBV</coref> can exploit common regulatory mechanisms for gene transcription in diverse host cell types.</sentence>
+<sentence id="S11">Down-regulation of immunogenic proteins (EBNA2-EBNA6) in <coref ref="C8" type="IDENT" id="C31">nasal lymphoma</coref> may enable tumour cells to evade host cytotoxic T-cell surveillance.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

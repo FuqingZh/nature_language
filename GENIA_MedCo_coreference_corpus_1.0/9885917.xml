@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9885917">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9885917</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Mice lacking <coref min="transcription factor" id="C1">the transcription factor CIITA--a</coref> second look.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have generated a second line of mice lacking <coref ref="C1" min="transcription factor" type="IDENT" id="C2">a transcription factor thought to be a critical regulator of MHC class II gene expression</coref>, <coref ref="C2" type="APPOS" id="C3">CIITA</coref> (for class II transactivator).</sentence>
+<sentence id="S3">Our and the previously published lines differ in <coref id="C4">the deletion</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> was engineered and by <coref id="C6">the fact</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> we removed the neomycin-resistance promoter and structural gene via the cre-loxP recombination system.</sentence>
+<sentence id="S4">Characterization of our line led to two new findings.</sentence>
+<sentence id="S5">First, a substantial number of cells can express class II molecules in the absence of <coref ref="C2" type="IDENT" id="C8">CIITA</coref>, albeit at 5-fold reduced levels, most notably dendritic cells in s.c. lymph nodes; therefore, the CIITA gene cannot be an absolute 'master gene' controlling the expression of class II molecules, as had been thought.</sentence>
+<sentence id="S6">Second, in contrast to recent results on human cell lines, <coref ref="C8" type="IDENT" id="C9">CIITA</coref> is not critically involved in the IFN-gamma-induced up-regulation of MHC class I genes.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

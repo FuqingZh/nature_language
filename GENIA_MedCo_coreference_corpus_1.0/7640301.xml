@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7640301">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7640301</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Transcription factors as <coref min="targets" id="C1">targets for <coref id="C2">oxidative signalling</coref></coref> during <coref min="activation" id="C3">lymphocyte activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We previously have demonstrated a requirement for oxidative events during cell cycle entry in <coref min="lymphocytes" id="C4">T lymphocytes</coref> and have hypothesised that reactive oxygen species may act as intracellular signalling agents during <coref ref="C3" min="activation" type="IDENT" id="C5">lymphocyte activation</coref>.</sentence>
+<sentence id="S3">In the current study, <coref id="C6">cysteamine</coref>, <coref ref="C6" min="compound" type="APPOS" id="C7">an aminothiol compound with antioxidant activity</coref>, has been used to further investigate the role of <coref ref="C2" type="IDENT" id="C8">oxidative signalling</coref> during <coref ref="C5" min="activation" type="IDENT" id="C9">lymphocyte activation</coref>.</sentence>
+<sentence id="S4"><coref min="treatment" id="C10">Treatment of normal human peripheral blood lymphocytes with <coref ref="C6" type="IDENT" id="C11">cysteamine</coref> in vitro</coref> was found to inhibit proliferation in a dose-dependent manner, with essentially complete inhibition occurring at a dose of 400 microM.</sentence>
+<sentence id="S5">This inhibitory effect was limited to the first 2 h after mitogenic activation, localizing the time-frame of action of <coref ref="C11" type="IDENT" id="C12">cysteamine</coref> to within the commitment period.</sentence>
+<sentence id="S6">It therefore was of interest to establish which, if any, commitment events were affected by <coref ref="C8" type="IDENT" id="C13">oxidative signalling</coref> during cell cycle entry.</sentence>
+<sentence id="S7">Taking the IL-2 gene as a candidate, we examined the effect of <coref ref="C10" min="treatment" type="IDENT" id="C14">cysteamine treatment</coref> on early gene expression during <coref ref="C9" min="activation" type="IDENT" id="C15">lymphocyte activation</coref>, and on the activity of <coref id="C16">transcription factors AP-1, NF-kappa B, NF-AT and Oct1</coref>, <coref ref="C16" type="RELAT" id="C17">whose</coref> functions are required for <coref min="expression" id="C18">expression of the IL-2 mRNA</coref>.</sentence>
+<sentence id="S8"><coref ref="C14" min="treatment" type="IDENT" id="C19">Cysteamine treatment</coref> inhibited both <coref ref="C18" min="expression" type="IDENT" id="C20">expression of the IL-2 mRNA</coref> and secretion of IL-2 into the culture medium.</sentence>
+<sentence id="S9">The inhibitory effect of <coref ref="C12" type="IDENT" id="C21">cysteamine</coref> may be mediated at least in part by an effect on transcription factor function, as the DNA binding activities of AP-1 and NF-kappa B extracted from mitogen-stimulated cells were significantly inhibited by <coref ref="C19" min="treatment" type="IDENT" id="C22">cysteamine treatment</coref>.</sentence>
+<sentence id="S10">Interestingly, Oct1 and NF-AT DNA binding activity were not affected by <coref ref="C22" min="treatment" type="IDENT" id="C23">cysteamine treatment</coref>, suggesting that oxidative signalling processes operate in a selective manner.</sentence>
+<sentence id="S11">The identification of regulatory proteins, such as transcription factors, as <coref ref="C1" min="targets" type="IDENT" id="C24">molecular targets for <coref ref="C13" type="IDENT" id="C25">oxidative signalling</coref></coref> provides further evidence to implicate <coref ref="C25" type="IDENT" id="C26">oxidative signalling</coref> as being intimately involved in the G0 to G1 phase transition in <coref ref="C4" min="lymphocytes" type="IDENT" id="C27">T lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

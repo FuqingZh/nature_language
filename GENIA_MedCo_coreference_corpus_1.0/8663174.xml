@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8663174">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8663174</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Multiple transcription factors are required for activation of <coref min="gene" id="C5">human interleukin 9 gene in <coref id="C29">T cells</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The genetic elements and regulatory mechanisms responsible for <coref min="expression" id="C3">human interleukin 9 (IL-9) gene expression</coref> in <coref min="cell line" id="C1">a human T cell leukemia virus type I-transformed human T cell line</coref>, <coref ref="C1" type="APPOS" id="C2">C5MJ2</coref>, were investigated.</sentence>
+<sentence id="S3">We demonstrated that <coref ref="C3" min="expression" type="IDENT" id="C4">IL-9 gene expression</coref> is controlled, at least in part, by transcriptional activation.</sentence>
+<sentence id="S4">Transient expression of the luciferase reporter gene linked to serially deleted sequences of the 5'-flanking region of <coref ref="C5" min="gene" type="IDENT" id="C6">the IL-9 gene</coref> has revealed several positive and negative regulatory elements involved in <coref min="expression" id="C13">the basal and inducible expression of <coref ref="C6" min="gene" type="IDENT" id="C7">the IL-9 gene in <coref ref="C2" type="IDENT" id="C8">C5MJ2 cells</coref></coref></coref>.</sentence>
+<sentence id="S5">An AP-1 site at -146 to -140 was shown to be involved in <coref ref="C4" min="expression" type="IDENT" id="C10">the expression of <coref ref="C7" min="gene" type="IDENT" id="C9">the IL-9 gene</coref></coref>.</sentence>
+<sentence id="S6"><coref min="region" id="C15">A proximal region between -46 and -80</coref> was identified as the minimum sequence for <coref ref="C13" min="expression" type="IDENT" id="C14">the basal and inducible expression of <coref ref="C7" min="gene" type="IDENT" id="C12">the IL-9 gene in <coref ref="C8" type="IDENT" id="C11">C5MJ2 cells</coref></coref></coref>.</sentence>
+<sentence id="S7">Within <coref ref="C15" type="IDENT" id="C16">this region</coref>, <coref min="site" id="C17">an NF-kappaB site at -59 to -50</coref> and <coref min="sequence" id="C20"><coref ref="C17" type="PRON" id="C18">its</coref> adjacent 20-base pair upstream sequence</coref> were demonstrated to play a critical role for <coref min="activity" id="C23">the IL-9 promoter activity</coref>.</sentence>
+<sentence id="S8"><coref id="C25">DNA-protein binding</coref> studies indicated that NF-kappaB, c-Jun, and potentially novel proteins (around 35 kDa) can bind to <coref ref="C20" min="sequence" type="IDENT" id="C21">this important sequence</coref>.</sentence>
+<sentence id="S9">Mutations at different sites within <coref ref="C16" min="region" type="IDENT" id="C22">this proximal promoter region</coref> abolished <coref ref="C23" min="activity" type="IDENT" id="C24">the promoter activity</coref> as well as <coref ref="C25" type="IDENT" id="C26">the DNA binding</coref>.</sentence>
+<sentence id="S10">Taken together, these results suggest that the cooperation of different transcription factors is essential for <coref ref="C10" min="expression" type="IDENT" id="C27">IL-9 gene expression in <coref ref="C29" type="IDENT" id="C28">T cells</coref></coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

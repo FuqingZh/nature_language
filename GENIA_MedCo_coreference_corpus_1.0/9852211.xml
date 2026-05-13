@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9852211">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9852211</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The control of <coref min="replication" id="C1">lytic replication of <coref min="virus" id="C2">Epstein-Barr virus</coref></coref> in <coref min="lymphocytes" id="C3">B lymphocytes</coref> (Review).</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Uncontrolled replication of <coref id="C4">a virus</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> is harmful to <coref id="C6">the host</coref> is also disadvantageous to <coref ref="C4" type="IDENT" id="C7">the virus</coref>.</sentence>
+<sentence id="S3">Most viruses cannot compete with the various immune mechanisms and become eliminated in the course of infection.</sentence>
+<sentence id="S4">Therefore, only the time between infection and eradication remains for <coref ref="C7" min="viruses" type="IDENT" id="C8">these viruses</coref> to proliferate.</sentence>
+<sentence id="S5">A few viruses, like the Herpesviruses or the papillomaviruses, however, have developed a sophisticated strategy for persisting lifelong, usually asymptomatically in <coref ref="C6" type="IDENT" id="C9">the host</coref>, hiding from the immune system and producing infectious progeny at the same time.</sentence>
+<sentence id="S6">This strategy depends on a separation of latency and <coref ref="C1" min="replication" type="IDENT" id="C10">the lytic replication</coref>, either by time due to differentiation-dependent mechanisms or by spatial separation as the result of different host cell types.</sentence>
+<sentence id="S7">Both are true for <coref ref="C2" min="virus" type="IDENT" id="C11">the Epstein-Barr virus (EBV)</coref>.</sentence>
+<sentence id="S8"><coref ref="C3" min="cells" type="IDENT" id="C12">B cells</coref> and <coref min="cells" id="C13">epithelial cells</coref> have a pivotal role in the life cycle of <coref ref="C11" type="IDENT" id="C14">the virus</coref>.</sentence>
+<sentence id="S9"><coref ref="C12" type="IDENT" id="C15">The former</coref> can become latently infected and are thought to be the virus reservoir in vivo, whereas <coref ref="C13" type="IDENT" id="C16">the latter</coref> were shown to be permissive for <coref ref="C10" min="replication" type="IDENT" id="C17">lytic replication</coref>.</sentence>
+<sentence id="S10">However, <coref ref="C17" min="replication" type="IDENT" id="C18">replication of <coref ref="C14" type="IDENT" id="C19">EBV</coref></coref> in vivo is controlled primarily by host immune mechanisms selecting for <coref id="C20">cells</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> are not permissive for viral replication as the result of <coref min="transcription factors" id="C22">a particular set of transcription factors</coref>.</sentence>
+<sentence id="S11"><coref ref="C22" min="factors" type="IDENT" id="C23">These factors</coref> control the activity of the regulatory immediate-early genes and, in addition, lytic and latent cycle regulatory genes negatively interfere with each other and thus link cellular and viral gene regulatory mechanisms.</sentence>
+<sentence id="S12">Disturbance of both the immune surveillance as well as viral gene regulation may result in EBV-associated disease.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

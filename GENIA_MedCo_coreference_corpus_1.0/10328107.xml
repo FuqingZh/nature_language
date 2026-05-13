@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10328107">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10328107</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Apoptosis and growth inhibition in <coref min="lymphocytes" id="C1">malignant lymphocytes</coref> after treatment with <coref id="C2">arsenic trioxide</coref> at <coref min="concentrations" id="C3">clinically achievable concentrations</coref> [see comments]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref ref="C2" type="IDENT" id="C4">Arsenic trioxide (As2O3)</coref> can induce clinical remission in patients with acute promyelocytic leukemia via induction of <coref id="C5">differentiation</coref> and <coref min="cell death" type="IDENT" id="C6">programmed cell death (apoptosis)</coref>.</sentence>
+<sentence id="S3">We investigated the effects of <coref ref="C4" type="IDENT" id="C7">As2O3</coref> on a panel of <coref ref="C1" min="lymphocytes" type="IDENT" id="C8">malignant lymphocytes</coref> to determine whether growth-inhibitory and apoptotic effects of <coref ref="C7" type="IDENT" id="C9">As2O3</coref> can be observed in <coref ref="C8" min="cells" type="IDENT" id="C10">these cells</coref> at <coref ref="C3" min="concentrations" type="IDENT" id="C11">clinically achievable concentrations</coref>.</sentence>
+<sentence id="S4">METHODS: Eight malignant lymphocytic cell lines and primary cultures of lymphocytic leukemia and lymphoma cells were treated with <coref ref="C9" type="IDENT" id="C12">As2O3</coref>, with or without <coref id="C13">dithiothreitol (DTT)</coref> or <coref id="C14">buthionine sulfoximine (BSO) (an inhibitor of glutathione synthesis)</coref>.</sentence>
+<sentence id="S5"><coref ref="C6" type="IDENT" id="C15">Apoptosis</coref> was assessed by cell morphology, <coref id="C16">flow cytometry</coref>, annexin V protein level, and terminal deoxynucleotidyl transferase labeling of DNA fragments.</sentence>
+<sentence id="S6">Cellular proliferation was determined by 5-bromo-2'-deoxyuridine incorporation into DNA and <coref ref="C16" type="IDENT" id="C17">flow cytometry</coref> and by use of a mitotic arrest assay.</sentence>
+<sentence id="S7">Mitochondrial transmembrane potential (delta psi(m)) was measured by means of rhodamine 123 staining and <coref ref="C17" type="IDENT" id="C18">flow cytometry</coref>.</sentence>
+<sentence id="S8">Protein expression was assessed by western blot analysis or immunofluorescence.</sentence>
+<sentence id="S9">RESULTS: Therapeutic concentrations of <coref ref="C12" type="IDENT" id="C19">As2O3</coref> (1-2 microM) had dual effects on <coref ref="C10" min="lymphocytes" type="IDENT" id="C20">malignant lymphocytes</coref>: 1) inhibition of growth through adenosine triphosphate (ATP) depletion and prolongation of cell cycle time and 2) induction of <coref ref="C15" type="IDENT" id="C21">apoptosis</coref>.</sentence>
+<sentence id="S10"><coref min="apoptosis" id="C22">As2O3-induced apoptosis</coref> was preceded by <coref min="collapse" id="C23">delta psi(m) collapse</coref>.</sentence>
+<sentence id="S11"><coref ref="C13" type="IDENT" id="C24">DTT</coref> antagonized and <coref ref="C14" type="IDENT" id="C25">BSO</coref> enhanced As2O3-induced ATP depletion, <coref ref="C23" min="collapse" type="IDENT" id="C26">delta psi(m) collapse</coref>, and <coref ref="C21" type="IDENT" id="C27">apoptosis</coref>.</sentence>
+<sentence id="S12">Caspase-3 activation, usually resulting from <coref ref="C26" min="collapse" type="IDENT" id="C28">delta psi(m) collapse</coref>, was not always associated with <coref ref="C22" min="apoptosis" type="IDENT" id="C29">As2O3-induced apoptosis</coref>.</sentence>
+<sentence id="S13"><coref ref="C19" type="IDENT" id="C30">As2O3</coref> induced PML (promyelocytic leukemia) protein degradation but did not modulate expression of cell cycle-related proteins, including c-myc, retinoblastoma protein, cyclin-dependent kinase 4, cyclin D1, and p53, or expression of differentiation-related antigens.</sentence>
+<sentence id="S14">CONCLUSIONS: Substantial growth inhibition and apoptosis without evidence of <coref ref="C5" type="IDENT" id="C31">differentiation</coref> were induced in most malignant lymphocytic cells treated with 1-2 microM As2O3.</sentence>
+<sentence id="S15"><coref ref="C30" type="IDENT" id="C32">As2O3</coref> may prove useful in the treatment of malignant lymphoproliferative disorders.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

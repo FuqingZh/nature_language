@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7826623">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7826623</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">T-cell functional regions of the human IL-3 proximal promoter.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gene" id="C1">The human interleukin-3 (IL-3) gene</coref> is expressed almost exclusively in activated T cells.</sentence>
+<sentence id="S3"><coref ref="C1" type="PRON" id="C2">Its</coref> expression is regulated at both the transcriptional and post-transcriptional level.</sentence>
+<sentence id="S4">We have previously shown that treatment of Jurkat T cells with <coref id="C3">phytohemaglutinin (PHA) and <coref id="C4">the phorbol ester</coref>, <coref ref="C4" type="APPOS" id="C5">PMA</coref></coref>, activated transcription initiation from <coref ref="C1" min="gene" type="IDENT" id="C6">the IL-3 gene</coref>.</sentence>
+<sentence id="S5">To define the regions of <coref ref="C6" type="IDENT" id="C7">the gene</coref> required for transcription activation, we generated a series of reporter constructs containing different regions of the IL-3 gene 5' and 3' flanking sequences.</sentence>
+<sentence id="S6">Both positive and negative regulatory elements were identified in the proximal 5' flanking region of <coref ref="C6" min="gene" type="IDENT" id="C8">the IL-3 gene</coref>.</sentence>
+<sentence id="S7"><coref min="region" id="C9">The promoter region between -173 and -60</coref> contained the strongest activating elements.</sentence>
+<sentence id="S8">The transcription factor AP-1 could bind to <coref ref="C9" min="region" type="IDENT" id="C10">this positive activator region of the promoter</coref>.</sentence>
+<sentence id="S9">We also examined the function of <coref min="elements" id="C11">the IL-3 CK-1/CK-2 elements</coref> <coref ref="C11" type="RELAT" id="C12">that</coref> are present in many cytokine genes and found that <coref ref="C11" type="PRON" id="C13">they</coref> acted as a repressor of basal level expression when cloned upstream of a heterologous promoter but were also inducible by <coref ref="C3" type="IDENT" id="C14">PMA/PHA</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

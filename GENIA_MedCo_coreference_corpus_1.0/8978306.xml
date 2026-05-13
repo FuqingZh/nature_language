@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8978306">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8978306</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="engagement" id="C1">Engagement of <coref id="C2">the Lewis X antigen (CD15)</coref></coref> results in <coref min="activation" id="C3">monocyte activation</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We previously reported that monocyte adhesion to tumor necrosis factor-alpha (TNF-alpha)-treated endothelial cells increased expression of tissue factor and CD36 on <coref id="C4">monocytes</coref>.</sentence>
+<sentence id="S3">Using immunological cross-linking to mimic receptor engagement by natural ligands, we now show that <coref ref="C2" type="IDENT" id="C5">CD15 (Lewis X)</coref>, <coref ref="C5" min="receptor" type="APPOS" id="C6">a monocyte counter-receptor for endothelial selectins</coref> may participate in this response.</sentence>
+<sentence id="S4">We used cytokine production as a readout for <coref ref="C3" min="activation" type="IDENT" id="C7">monocyte activation</coref> and found that <coref min="cross-linking" id="C8">CD15 cross-linking</coref> induced TNF-alpha release from peripheral blood monocytes and cells from <coref id="C9">the monocytic cell line MM6</coref>.</sentence>
+<sentence id="S5">Quantitative reverse transcriptase-polymerase chain reaction (RT-PCR) showed an increase in steady-state TNF-alpha mRNA after 3 to 4 hours of cross-linking.</sentence>
+<sentence id="S6"><coref ref="C8" min="cross-linking" type="IDENT" id="C10">CD15 cross-linking</coref> also concomitantly increased interleukin-1 beta (IL-1 beta) mRNA, while no apparent change was observed in the levels of beta-actin mRNA, indicating specificity.</sentence>
+<sentence id="S7">To examine transcriptional regulation of cytokine genes by <coref ref="C1" min="engagement" type="IDENT" id="C11">CD15 engagement</coref>, a CAT plasmid reporter construct containing IL-1 beta promoter/enhancer sequences was introduced into <coref ref="C9" type="IDENT" id="C12">MM6</coref>.</sentence>
+<sentence id="S8">Subsequent cross-linking of <coref ref="C5" type="IDENT" id="C13">CD15</coref> increased CAT activity.</sentence>
+<sentence id="S9"><coref ref="C11" min="engagement" type="IDENT" id="C14">CD15 engagement</coref> by monoclonal antibody also attenuated IL-1 beta transcript degradation, demonstrating that signaling via <coref ref="C13" type="IDENT" id="C15">CD15</coref> also had posttranscriptional effects.</sentence>
+<sentence id="S10">Nuclear extracts of anti-CD15 cross-linked cells demonstrated enhanced levels of the transcriptional factor activator protein-1, minimally changed nuclear factor-kappa B, and did not affect SV40 promoter specific protein-1.</sentence>
+<sentence id="S11">We conclude that <coref ref="C14" min="engagement" type="IDENT" id="C16">engagement of <coref ref="C15" type="IDENT" id="C17">CD15</coref></coref> on <coref ref="C4" type="IDENT" id="C18">monocytes</coref> results in <coref ref="C7" min="activation" type="IDENT" id="C19">monocyte activation</coref>.</sentence>
+<sentence id="S12">In addition to <coref ref="C17" type="PRON" id="C20">its</coref> well-recognized adhesive role, <coref ref="C17" type="IDENT" id="C21">CD15</coref> may function as an important signaling molecule capable of initiating proinflammatory events in <coref id="C22">monocytes</coref> <coref ref="C22" type="RELAT" id="C23">that</coref> come into contact with activated endothelium.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10329958">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10329958</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Regulation of low shear flow-induced HAEC VCAM-1 expression and monocyte adhesion.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We recently reported that prolonged exposure of <coref min="cells" id="C1">human aortic endothelial cells (HAEC)</coref> to low shear stress flow patterns is associated with a sustained increase in the activated form of <coref id="C2">the transcriptional regulator nuclear factor-kappaB (NF-kappaB)</coref>.</sentence>
+<sentence id="S3">Here we investigate <coref id="C3">the hypothesis</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> <coref min="activation" id="C5">low shear-induced activation of <coref ref="C2" type="IDENT" id="C6">NF-kappaB</coref></coref> is responsible for enhanced expression of <coref min="molecule" id="C7">vascular cell adhesion molecule (VCAM-1)</coref> resulting in augmented endothelial cell-monocyte (EC-Mn) adhesion and <coref ref="C3" type="RELAT" id="C8">that</coref> <coref ref="C5" min="activation" type="IDENT" id="C9">this activation</coref> is dependent on intracellular oxidant activity.</sentence>
+<sentence id="S4">Before exposure to low shear (2 dyn/cm2) for 6 h, <coref ref="C1" type="IDENT" id="C10">HAEC</coref> were preincubated with or without the antioxidants pyrrolidine dithiocarbamate (PDTC) or N-acetyl-L-cysteine (NAC).</sentence>
+<sentence id="S5">PDTC strongly inhibited low shear-induced activation of <coref ref="C6" type="IDENT" id="C11">NF-kappaB</coref>, expression of <coref ref="C7" type="IDENT" id="C12">VCAM-1</coref>, and EC-Mn adhesion.</sentence>
+<sentence id="S6">Paradoxically, NAC exerted a positive effect on low shear-induced VCAM-1 expression and EC-Mn adhesion and only slightly downregulated NF-kappaB activation.</sentence>
+<sentence id="S7">However, cytokine-induced NF-kappaB activation and VCAM-1 expression are blocked by both PDTC and NAC.</sentence>
+<sentence id="S8">These data suggest that <coref ref="C11" type="IDENT" id="C13">NF-kappaB</coref> plays a key role in low shear-induced VCAM-1 expression and that pathways mediating low shear- and cytokine-induced EC-Mn adhesion may be differentially regulated.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

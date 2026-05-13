@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9712019">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9712019</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Class II transactivator-independent endothelial cell MHC class II gene activation induced by <coref min="adhesion" id="C1">lymphocyte adhesion</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="cells" id="C2">NK cells</coref> induce MHC class II molecules on the surface of allogeneic endothelial cells in an adhesion-dependent, IFN-gamma-independent manner.</sentence>
+<sentence id="S3">Here, we demonstrate that <coref ref="C2" min="cells" type="IDENT" id="C3">NK cells</coref> induce HLA-DR on the surface of <coref min="cell line" id="C4">a mutant cell line</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> is defective in IFN-gamma-induced MHC class II expression.</sentence>
+<sentence id="S4">RNA analysis in these cells and in <coref id="C6">a cell line</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> is defective in <coref id="C8">class II transactivator (CIITA)</coref> demonstrates that NK cell-induced HLA-DR alpha mRNA expression is also CIITA-independent.</sentence>
+<sentence id="S5">The Janus kinase-1-deficient cell line U4A expresses HLA-DR alpha mRNA in response to NK cell activation, and HLA-DR alpha promoter constructs transfected into these cells are induced by <coref ref="C3" min="cells" type="IDENT" id="C9">NK cells</coref> but not IFN-gamma.</sentence>
+<sentence id="S6">These data indicate that the IFN-gamma-independent component of the target cell HLA-DR expression induced by <coref ref="C1" min="adhesion" type="IDENT" id="C10">lymphocyte adhesion</coref> uses <coref min="pathway" id="C11">a signaling pathway</coref> <coref ref="C11" type="IDENT" id="C12">that</coref> is distinct from the IFN-gamma-dependent mechanism and also suggest that <coref ref="C8" type="IDENT" id="C13">CIITA</coref> is not required.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

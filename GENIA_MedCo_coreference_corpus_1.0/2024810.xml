@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2024810">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2024810</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Glucocorticoid receptor characteristics in <coref id="C1">monocytes</coref> of patients with <coref min="asthma" id="C2">corticosteroid-resistant bronchial asthma</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The mechanism of <coref ref="C2" min="asthma" type="IDENT" id="C3">corticosteroid resistance in bronchial asthma</coref> has been studied by determining the rank order of potency for different <coref id="C4">corticosteroids</coref> in inhibiting the generation of a 3 kD molecule from peripheral blood monocytes isolated from <coref min="subjects" id="C5"><coref id="C6">corticosteroid-sensitive (CS)</coref> and <coref id="C7">corticosteroid-resistant (CR)</coref> asthmatic subjects</coref>, <coref ref="C5" type="RELAT" id="C8">which</coref> augments leukotriene B4 (LTB4) generation by human neutrophils (PMN) stimulated by calcium ionophore.</sentence>
+<sentence id="S3">In addition, binding studies with (3H) dexamethasone have been performed to determine <coref id="C9">the dissociation constant (Kd)</coref> and <coref id="C10">receptor numbers (Ro)</coref> in <coref ref="C1" type="OTHER" id="C11">the monocytes</coref> of <coref ref="C5" min="groups" type="IDENT" id="C12">these two groups of subjects</coref>.</sentence>
+<sentence id="S4">The concentration of <coref ref="C4" type="IDENT" id="C13">corticosteroid</coref> producing 50% inhibition (IC50) was 600 nM, 70 nM, and 0.5 nM for hydrocortisone, methylprednisolone, and dexamethasone, respectively, in <coref ref="C11" type="IDENT" id="C14">monocytes</coref> from <coref ref="C6" type="IDENT" id="C15">CS</coref> individuals.</sentence>
+<sentence id="S5">There was only weak inhibition of the generation of enhancing activity by <coref ref="C13" type="IDENT" id="C16">the corticosteroids</coref> in the <coref ref="C7" type="IDENT" id="C17">CR</coref> asthmatic individuals.</sentence>
+<sentence id="S6">The dexamethasone <coref ref="C9" type="IDENT" id="C18">Kd</coref> was 2.45 +/- 0.58 nM (mean +/- SEM, n = 6) in <coref ref="C5" min="group" type="OTHER" id="C19">the <coref ref="C15" type="IDENT" id="C20">CS</coref> group</coref> and 1.6 +/- 0.35 nM (mean +/- SEM, n = 6) in <coref ref="C5" min="group" type="OTHER" id="C21">the <coref ref="C17" type="IDENT" id="C22">CR</coref> group</coref> of patients (p = 0.14).</sentence>
+<sentence id="S7"><coref ref="C10" type="IDENT" id="C23">The Ro</coref> in <coref ref="C19" min="group" type="IDENT" id="C24">the <coref ref="C20" type="IDENT" id="C25">CS</coref> group</coref> was 3,605 +/- 984 binding sites per nucleus (mean +/- SEM, n = 6) and 4,757 +/- 692 binding sites per nucleus (mean +/- SEM, n = 6) in <coref ref="C21" min="group" type="IDENT" id="C26">the <coref ref="C22" type="IDENT" id="C27">CR</coref> group</coref> (p = 0.23).</sentence>
+<sentence id="S8">These findings indicate that <coref ref="C3" min="asthma" type="IDENT" id="C28">corticosteroid resistance in bronchial asthma</coref> cannot be explained by abnormalities in corticosteroid receptor characteristics.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

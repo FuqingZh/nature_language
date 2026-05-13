@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8666816">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8666816</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Opposing effects of <coref id="C8">glucocorticoids</coref> on the rate of <coref id="C3">apoptosis</coref> in <coref min="granulocytes" id="C32">neutrophilic and eosinophilic granulocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C32" id="C6">Eosinophils and neutrophils</coref> are closely related, terminally differentiated <coref id="C1">cells</coref> <coref ref="C1" type="RELAT" id="C2">that</coref> in vitro undergo constitutive cell death by <coref ref="C3" type="IDENT" id="C4">apoptosis</coref>.</sentence>
+<sentence id="S3">The onset of <coref ref="C4" type="IDENT" id="C5">apoptosis</coref> in <coref ref="C6" min="types" type="IDENT" id="C7">both cell types</coref> can be delayed by <coref id="C10">hemopoietins</coref> and inflammatory mediators.</sentence>
+<sentence id="S4">Although there have been a number of reports demonstrating that <coref ref="C8" type="IDENT" id="C9">glucocorticoids</coref> (in particular dexamethasone) antagonize the eosinophil life-prolonging effects of <coref ref="C10" type="IDENT" id="C11">hemopoietins</coref>, direct effects of dexamethasone on <coref min="apoptosis" id="C12">eosinophil apoptosis</coref> have not been documented.</sentence>
+<sentence id="S5">In this study we examined the direct effects of <coref ref="C9" type="IDENT" id="C13">glucocorticoids</coref> on <coref ref="C12" min="apoptosis" type="WHOLE-PART" id="C14">eosinophil and neutrophil apoptosis</coref> in light of <coref ref="C14" type="PRON" id="C15">their</coref> common therapeutic use as anti-inflammatory and anti-allergic/hypereosinophilic agents.</sentence>
+<sentence id="S6">We found that treatment with <coref id="C16">dexamethasone</coref> induced <coref ref="C14" min="apoptosis" type="PART-WHOLE" id="C33">eosinophil apoptosis</coref>.</sentence>
+<sentence id="S7">In contrast, <coref ref="C16" type="IDENT" id="C17">dexamethasone</coref> was a potent inhibitor of <coref ref="C14" min="apoptosis" type="PART-WHOLE" id="C18">neutrophil apoptosis</coref>.</sentence>
+<sentence id="S8"><coref min="effect" id="C23">The effect of <coref ref="C17" type="IDENT" id="C19">dexamethasone</coref> on <coref ref="C6" min="types" type="IDENT" id="C20">both cell types</coref></coref> was mediated through <coref id="C22">the glucocorticoid receptor</coref>, i.e., <coref ref="C23" type="PRON" id="C24">it</coref> was abolished by <coref ref="C22" type="IDENT" id="C21">the glucocorticoid receptor antagonist RU38486</coref>.</sentence>
+<sentence id="S9">This is the first description of <coref id="C25">an agent</coref> <coref ref="C25" type="RELAT" id="C26">that</coref> promotes <coref ref="C12" min="apoptosis" type="IDENT" id="C27">eosinophil apoptosis</coref> while inhibiting <coref ref="C18" min="apoptosis" type="IDENT" id="C28">neutrophil apoptosis</coref>, and thus presents a novel approach to the study of control of <coref ref="C5" type="IDENT" id="C29">apoptosis</coref> in <coref ref="C6" min="types" type="IDENT" id="C30">these closely related cell types</coref> as well as increases our understanding of the clinical action of <coref ref="C13" type="IDENT" id="C31">glucocorticoids</coref> in inflammation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

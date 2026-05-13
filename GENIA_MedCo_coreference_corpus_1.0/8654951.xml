@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8654951">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8654951</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">An element upstream from the human delta-globin-encoding gene specifically enhances beta-globin reporter gene expression in murine erythroleukemia cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously shown that <coref min="factor" id="C1">a DNA-binding factor specific to adult hematopoietic cells (polypryrimidine-binding factor, PYBF)</coref> binds to a pyrimidine-rich region 1 kb upstream from <coref id="C2">the human delta-globin-encoding gene (HBD)</coref>.</sentence>
+<sentence id="S3">The developmental stage-specificity of <coref ref="C1" type="IDENT" id="C3">PYBF</coref> and the location of <coref min="site" id="C4"><coref ref="C3" type="PRON" id="C5">its</coref> binding site between the fetal and adult beta-globin (HBB)-like genes</coref> suggest that <coref ref="C3" type="IDENT" id="C6">PBYF</coref> and <coref ref="C4" min="site" type="IDENT" id="C7"><coref ref="C6" type="PRON" id="C8">its</coref> binding site</coref> may function in fetal-to-adult globin gene switching.</sentence>
+<sentence id="S4">Here, we describe the effect of <coref id="C9">383-bp (delta383)</coref> and <coref id="C10">99-bp (delta99) sequences</coref> containing <coref ref="C7" min="site" type="IDENT" id="C11">the <coref ref="C6" type="IDENT" id="C12">PYBF-</coref>binding site</coref> on transcription from various globin and non-globin promoters, using a transient assay with the cat reporter gene in <coref min="cells" id="C13">murine erythroleukemia (MEL) cells</coref>, <coref ref="C13" min="cell line" type="APPOS" id="C14">a cell line with abundant PYBF activity</coref>.</sentence>
+<sentence id="S5">We show that both <coref ref="C9" type="IDENT" id="C15">delta383</coref> and <coref ref="C10" type="IDENT" id="C16">delta99</coref> specifically enhance expression of cat for plasmids containing a human adult globin (HBB) promoter, whereas expression of similar constructs using human fetal (A gamma-) globin (HBG1) or simian virus 40 (SV40) promoters is not enhanced.</sentence>
+<sentence id="S6">The results suggest that <coref ref="C12" type="IDENT" id="C17">PYBF</coref> and the pyrimidine-rich region upstream from <coref ref="C2" type="IDENT" id="C18">HBD</coref> can specifically enhance HBB transcription in adult erythroid cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

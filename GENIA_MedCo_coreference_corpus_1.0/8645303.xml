@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8645303">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8645303</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C1">Expression of <coref id="C2">Retinoid X Receptor alpha</coref></coref> is increased upon monocytic cell differentiation.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C3">1 alpha, 25-Dihydroxyvitamin D3 (VD)</coref> is a potent inducer of monocytic differentiation of both normal and leukemic cells.</sentence>
+<sentence id="S3"><coref ref="C3" type="PRON" id="C4">Its</coref> effects are mediated by <coref ref="C3" type="IDENT" id="C5"><coref id="C6">its</coref> nuclear receptor (VDR)</coref>.</sentence>
+<sentence id="S4">Efficient gene activation requires the heterodimerization of <coref ref="C6" type="IDENT" id="C7">VDR</coref> with Retinoid X Receptors (RXR).</sentence>
+<sentence id="S5">In the present study using specific antibodies, we analyzed the expression of <coref ref="C2" type="IDENT" id="C8">the RXR alpha protein</coref> in blood mononuclear cells from acute myeloid patients (AML) (10 cases) and from myelomonocytic cell lines arrested at different stages of differentiation.</sentence>
+<sentence id="S6">We observed that <coref ref="C1" min="expression" type="IDENT" id="C9">the RXR alpha expression</coref> increased during myelomonocytic differentiation, since the highest levels were found in AML samples and in myelomonocytic cell lines having the highest amounts of monocytic precursors.</sentence>
+<sentence id="S7">We also demonstrated that <coref min="cells" id="C10">fresh leukemic cells</coref>, whatever <coref ref="C10" type="IDENT" id="C11">their</coref> stage of differentiation, as well as myelomonocytic cell lines, respond to <coref ref="C3" type="IDENT" id="C12">VD</coref> by an increase in RXR alpha levels.</sentence>
+<sentence id="S8">Combinations of all-trans retinoic acid (RA) and <coref ref="C12" type="IDENT" id="C13">VD</coref>, in some cases, increased this effect.</sentence>
+<sentence id="S9">This response suggests the involvement of <coref ref="C2" type="IDENT" id="C14">RXR alpha</coref> in monocytic differentiation upon VD treatment.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

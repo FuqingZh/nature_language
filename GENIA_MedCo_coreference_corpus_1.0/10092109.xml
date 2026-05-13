@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10092109">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10092109</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Interferon-beta</coref> mediates stromal cell rescue of T cells from <coref id="C2">apoptosis</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The resolution of immune responses is characterized by extensive apoptosis of activated T cells.</sentence>
+<sentence id="S3">However, to generate and maintain <coref min="memory" id="C3">immunological memory</coref>, some antigen-specific T cells must survive and revert to <coref min="state" id="C4">a resting G0/G1 state</coref>.</sentence>
+<sentence id="S4"><coref id="C5">Cytokines</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> bind to the common gamma chain of the IL-2 receptor promote the survival of T cell blasts, but also induce proliferation.</sentence>
+<sentence id="S5">In contrast, soluble factors secreted by <coref min="cells" id="C7">stromal cells</coref> induce Tcell survival in <coref ref="C4" min="state" type="IDENT" id="C8">a resting G0/G1 state</coref>.</sentence>
+<sentence id="S6">We now report that <coref ref="C1" type="IDENT" id="C9">interferon-beta</coref> is the principal mediator of stromal cell-mediated Tcell rescue from <coref ref="C2" type="IDENT" id="C10">apoptosis</coref>.</sentence>
+<sentence id="S7">Interferon-alpha and -beta promote the reversion of blast Tcells to a resting G0/G1 configuration with all the characteristic features of stromal cell rescue; such as high Bcl-XL expression and low Bcl-2.</sentence>
+<sentence id="S8">Type I interferons and <coref ref="C7" min="cells" type="IDENT" id="C11">stromal cells</coref> stimulate apparently identical signaling pathways, leading to STAT-1 activation.</sentence>
+<sentence id="S9">We also show that this mechanism may play a fundamental role in the persistence of T cells at sites of <coref min="inflammation" id="C12">chronic inflammation;</coref> suggesting that <coref ref="C12" min="inflammation" type="IDENT" id="C13">chronic inflammation</coref> is an aberrant consequence of <coref ref="C3" min="memory" type="IDENT" id="C14">immunological memory</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

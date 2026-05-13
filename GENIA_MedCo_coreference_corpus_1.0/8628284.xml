@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8628284">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8628284</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Genetic characterization of transactivation of the human T-cell leukemia virus type 1 promoter: Binding of <coref id="C1">Tax</coref> to <coref id="C2">Tax-responsive element 1</coref> is mediated by the cyclic AMP-responsive members of <coref min="family" id="C3">the CREB/ATF family of transcription factors</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To achieve a better understanding of the mechanism of transactivation by <coref ref="C1" type="IDENT" id="C4">Tax of <coref ref="C2" type="IDENT" id="C5">human T-cell leukemia virus type 1 Tax-responsive element 1 (TRE-1)</coref></coref>, we developed a genetic approach with Saccharomyces cerevisiae.</sentence>
+<sentence id="S3">We constructed <coref min="strain" id="C6">a yeast reporter strain containing the lacZ gene under the control of the CYC1 promoter associated with three copies of <coref ref="C5" type="IDENT" id="C7">TRE-1</coref></coref>.</sentence>
+<sentence id="S4">Expression of either <coref id="C8">the cyclic AMP response element-binding protein (CREB)</coref> or CREB fused to <coref id="C9">the GAL4 activation domain (GAD)</coref> in <coref ref="C6" type="IDENT" id="C10">this strain</coref> did not modify the expression of <coref id="C11">the reporter gene</coref>.</sentence>
+<sentence id="S5"><coref ref="C4" type="IDENT" id="C12">Tax</coref> alone was also inactive.</sentence>
+<sentence id="S6">However, expression of <coref ref="C11" type="IDENT" id="C13">the reporter gene</coref> was induced by coexpression of <coref ref="C12" type="IDENT" id="C14">Tax</coref> and <coref ref="C8" type="IDENT" id="C15">CREB</coref>.</sentence>
+<sentence id="S7">This effect was stronger with the GAD-CREB fusion protein.</sentence>
+<sentence id="S8">Analysis of different CREB mutants with this genetic system indicated that <coref min="residues" id="C16">the C-terminal 92 amino acid residues</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> include the basic domain and the leucine zipper, are necessary and sufficient to mediate transactivation by <coref ref="C14" type="IDENT" id="C18">Tax</coref>.</sentence>
+<sentence id="S9">To identify cellular proteins binding to <coref ref="C7" type="IDENT" id="C19">TRE-1</coref> in a <coref ref="C14" type="IDENT" id="C20">Tax-</coref>dependent manner, <coref ref="C10" type="IDENT" id="C21">this strain</coref> was also used to screen a library of human cDNAs fused to <coref ref="C9" type="IDENT" id="C22">GAD</coref>.</sentence>
+<sentence id="S10">Of five positive clones isolated from 0.75 x 10(6) yeast colonies, four were members of the CREB/activating transcription factor (ATF) family: <coref ref="C15" type="IDENT" id="C23">CREB</coref>, two isoforms of <coref id="C24">the cyclic AMP-responsive element modulator (CREM)</coref>, and <coref id="C25">ATF-1</coref>.</sentence>
+<sentence id="S11">Interestingly, these three proteins can be phosphorylated by protein kinase A and thus form a particular subgroup within <coref ref="C3" min="family" type="IDENT" id="C26">the CREB/ATF family</coref>.</sentence>
+<sentence id="S12">Expression of ATF-2 in S. cerevisiae did not activate <coref ref="C19" type="IDENT" id="C27">TRE-1</coref> in the presence of <coref ref="C20" type="IDENT" id="C28">Tax</coref>.</sentence>
+<sentence id="S13">This shows that in a eukaryotic nucleus, <coref ref="C28" type="IDENT" id="C29">Tax</coref> specifically interacts with the basic domain-leucine zipper region of <coref ref="C25" type="IDENT" id="C30">ATF-1</coref>, <coref ref="C23" type="IDENT" id="C31">CREB</coref>, and <coref ref="C24" type="IDENT" id="C32">CREM</coref>.</sentence>
+<sentence id="S14">The fifth clone identified in this screening corresponded to the Ku autoantigen p70 subunit.</sentence>
+<sentence id="S15">When fused to <coref ref="C22" type="IDENT" id="C33">GAD</coref>, the C-terminal region of Ku was able to activate transcription via <coref ref="C27" type="IDENT" id="C34">TRE-1</coref> but this activation was not dependent on <coref ref="C29" type="IDENT" id="C35">Tax</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

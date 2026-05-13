@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10359894">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10359894</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Effects of diesel organic extracts on chemokine production by peripheral blood mononuclear cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">BACKGROUND: <coref id="C1">Polyaromatic hydrocarbons (PAHs) associated with diesel exhaust particles (DEPs)</coref> are found in the atmospheric urban pollution.</sentence>
+<sentence id="S3"><coref ref="C1" min="compounds" type="IDENT" id="C2">Such compounds</coref> have been shown to favor IgE production, bronchial hyperresponsiveness, and airway inflammation.</sentence>
+<sentence id="S4">Chemokines are a group of chemotactic cytokines involved in the recruitment of inflammatory cells.</sentence>
+<sentence id="S5">OBJECTIVE: We investigated the effect of <coref ref="C2" type="IDENT" id="C3">DEP-PAHs</coref> on the release and mRNA expression of <coref id="C4"><coref id="C5">IL-8</coref>, <coref id="C6">MCP-1</coref>, and <coref id="C7">RANTES</coref></coref> by PBMCs obtained from healthy subjects.</sentence>
+<sentence id="S6">METHODS: Protein production in supernatants was assessed by ELISA, and mRNA expression was evaluated by semiquantitative RT-PCR.</sentence>
+<sentence id="S7">RESULTS: Secretion of <coref id="C8"><coref ref="C5" type="IDENT" id="C9">IL-8</coref> and <coref ref="C7" type="IDENT" id="C10">RANTES</coref></coref> increased in <coref min="manner" id="C11">a dose-dependent manner</coref> with increasing concentrations of <coref ref="C3" type="IDENT" id="C12">DEP-PAHs</coref> (range, 0.5 ng to 50 ng/mL).</sentence>
+<sentence id="S8">On the contrary, the release of <coref ref="C6" type="IDENT" id="C13">MCP-1</coref> was significantly inhibited, also in <coref ref="C11" min="manner" type="IDENT" id="C14">a dose-dependent manner</coref>.</sentence>
+<sentence id="S9">Messenger RNA production coding for <coref ref="C4" type="IDENT" id="C15"><coref ref="C9" type="IDENT" id="C16">IL-8</coref>, <coref ref="C10" type="IDENT" id="C17">RANTES</coref>, and <coref ref="C13" type="IDENT" id="C18">MCP-1</coref></coref> showed parallel variations to the production of the correspondent proteins.</sentence>
+<sentence id="S10">Effects of <coref ref="C12" type="IDENT" id="C19">DEP-PAHs</coref> became significant at 7 hours and up to 48 hours time culture for <coref ref="C18" type="IDENT" id="C20">MCP-1</coref>, and up to 24 hours time culture for <coref ref="C8" type="IDENT" id="C21"><coref ref="C16" type="IDENT" id="C22">IL-8</coref> and <coref ref="C17" type="IDENT" id="C23">RANTES</coref></coref>.</sentence>
+<sentence id="S11">Moreover, <coref id="C24">supernatants</coref> from DEP-PAH-activated cells, compared with <coref ref="C24" type="PRON" id="C25">those</coref> of controls, exhibited <coref min="activity" id="C26">a significantly enhanced chemotactic activity for neutrophils and eosinophils</coref>, <coref ref="C26" type="RELAT" id="C27">which</coref> was significantly inhibited by pretreatment with anti-IL-8 and anti-RANTES neutralizing antibodies, respectively.</sentence>
+<sentence id="S12">CONCLUSION: These findings suggest that the chemokine pathways are modulated by <coref ref="C19" type="IDENT" id="C28">DEP-PAHs</coref> at the transcriptional level, reinforcing <coref id="C29">the idea</coref> <coref ref="C29" type="RELAT" id="C30">that</coref> the development of inflammatory reactions might be affected by diesel exhaust emission.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

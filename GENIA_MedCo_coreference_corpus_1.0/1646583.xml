@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1646583">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1646583</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Expression of <coref min="receptors" id="C2"><coref id="C3">1,25(OH)2D3</coref> receptors</coref></coref> on alveolar lymphocytes from <coref min="patients" id="C4">patients with <coref id="C5">pulmonary granulomatous diseases</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C3" type="IDENT" id="C6">1,25(OH)2D3</coref> is known to be produced at sites of granulomatous reactions.</sentence>
+<sentence id="S3">In order to characterize the cell types that are targets for this immunoregulatory hormone, we have evaluated <coref ref="C1" type="IDENT" id="C7">the expression of <coref ref="C2" min="receptors" type="IDENT" id="C8"><coref ref="C6" type="IDENT" id="C9">1,25(OH)2D3</coref> receptors</coref></coref> on <coref id="C10">peripheral blood T-lymphocytes</coref> and those recovered from the lung by bronchoalveolar lavage from <coref ref="C4" min="patients" type="IDENT" id="C11">patients with <coref ref="C5" type="IDENT" id="C12">pulmonary granulomatous diseases</coref> (<coref ref="C12" type="OTHER" id="C13">tuberculosis</coref> and <coref ref="C12" type="OTHER" id="C14">sarcoidosis</coref>)</coref> and from normal control subjects using combined autoradiographic and immunohistochemical techniques.</sentence>
+<sentence id="S4"><coref id="C15">Lavage T-lymphocytes</coref> from <coref ref="C11" min="patients" type="IDENT" id="C16">patients with <coref ref="C13" type="IDENT" id="C17">tuberculosis</coref> or with <coref ref="C14" type="IDENT" id="C18">sarcoidosis</coref></coref>, but not those from normal control subjects, expressed <coref ref="C8" min="receptors" type="IDENT" id="C19"><coref ref="C9" type="IDENT" id="C20">1,25(OH)2D3</coref> receptors</coref> as demonstrated by <coref id="C21">binding of [3H]1,25(OH)2D3</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> was inhibited by the presence of <coref ref="C19" type="OTHER" id="C23">excess unlabeled <coref ref="C20" type="IDENT" id="C24">1,25(OH)2D3</coref></coref>, but not by the presence of unlabeled 25(OH)D3 (receptor-positive lymphocytes: <coref ref="C18" type="IDENT" id="C25">sarcoidosis</coref>, 20 +/- 12%; <coref ref="C17" type="IDENT" id="C26">tuberculosis</coref>, 31 +/- 17%).</sentence>
+<sentence id="S5">In contrast, <coref ref="C10" type="IDENT" id="C27">blood lymphocytes</coref> from <coref ref="C16" min="patients" type="IDENT" id="C28">patients with <coref ref="C12" type="IDENT" id="C29">granulomatous diseases</coref></coref> did not express detectable <coref ref="C19" min="receptors" type="IDENT" id="C30"><coref ref="C24" type="IDENT" id="C31">1,25(OH)2D3</coref> receptors</coref>.</sentence>
+<sentence id="S6">The percentage of <coref ref="C15" type="IDENT" id="C32">lavage T-lymphocytes</coref> expressing <coref ref="C30" min="receptors" type="IDENT" id="C33"><coref ref="C31" type="IDENT" id="C34">1,25(OH)2D3</coref> receptors</coref> was significantly greater for <coref ref="C28" min="patients" type="OTHER" id="C35">patients with <coref ref="C26" type="IDENT" id="C36">tuberculosis</coref></coref> presenting with isolated hilar adenopathy than for <coref ref="C28" min="patients" type="OTHER" id="C37">patients with pulmonary infiltrates and/or cavities</coref>.</sentence>
+<sentence id="S7"><coref ref="C33" min="receptors" type="IDENT" id="C38"><coref ref="C34" type="IDENT" id="C39">1,25(OH)2D3</coref> receptors</coref> were expressed to a greater extent on <coref id="C40">CD8+ T-lymphocytes</coref> than on CD4+ T-lymphocytes in <coref ref="C25" type="IDENT" id="C41">sarcoidosis</coref>, whereas a greater proportion of CD4+ than of <coref ref="C40" type="IDENT" id="C42">CD8+ T-lymphocytes</coref> from <coref ref="C35" min="patients" type="IDENT" id="C43">patients with <coref ref="C36" type="IDENT" id="C44">tuberculosis</coref></coref> were receptor-positive.</sentence>
+<sentence id="S8">These findings support the conclusion that the interaction of <coref ref="C38" min="receptor" type="IDENT" id="C45"><coref ref="C39" type="IDENT" id="C46">1,25(OH)2D3</coref> with <coref ref="C45" type="PRON" id="C47">its</coref> receptor</coref> on T-lymphocytes may play an important role in the regulation of granulomatous reactions, but because <coref ref="C45" min="receptors" type="IDENT" id="C48">these receptors</coref> are expressed on different lymphocyte populations, the net effect of this potent immunoregulatory molecule is likely different in <coref ref="C41" type="IDENT" id="C49">sarcoidosis</coref> and <coref ref="C44" type="IDENT" id="C50">tuberculosis</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

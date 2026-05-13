@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7983717">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7983717</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transactivation" id="C1">Epstein-Barr virus nuclear protein 2 transactivation of the latent membrane protein 1 promoter</coref> is mediated by <coref id="C2">J kappa</coref> and <coref id="C3">PU.1</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Expression of the Epstein-Barr virus (EBV) latent membrane protein 1 (LMP-1) oncogene is regulated by the EBV nuclear protein 2 (EBNA-2) transactivator.</sentence>
+<sentence id="S3">EBNA-2 is known to interact with <coref ref="C2" min="protein" type="IDENT" id="C4">the cellular DNA-binding protein J kappa</coref> and is recruited to promoters containing the GTGGGAA J kappa recognition sequence.</sentence>
+<sentence id="S4">The minimal EBNA-2-responsive LMP-1 promoter includes <coref min="site" id="C5">one J kappa-binding site</coref>, and we now show that mutation of <coref ref="C5" min="site" type="IDENT" id="C6">that site</coref>, such that <coref ref="C4" type="IDENT" id="C7">J kappa</coref> cannot bind, reduces <coref min="responsiveness" id="C8">EBNA-2 responsiveness</coref> by 60%.</sentence>
+<sentence id="S5">To identify <coref min="factors" id="C9">other factors</coref> <coref ref="C9" type="RELAT" id="C10">which</coref> interact with <coref min="element" id="C11">the LMP-1 EBNA-2 response element (E2RE)</coref>, a -236/-145 minimal E2RE was used as a probe in an electrophoretic mobility shift assay.</sentence>
+<sentence id="S6">The previously characterized factors <coref ref="C7" type="IDENT" id="C12">J kappa</coref>, <coref ref="C3" type="IDENT" id="C13">PU.1</coref>, and AML1 bind to <coref ref="C11" type="IDENT" id="C14">the LMP-1 E2RE</coref>, along with six other unidentified factors (LBF2 to LBF7).</sentence>
+<sentence id="S7">Binding sites were mapped for each factor.</sentence>
+<sentence id="S8"><coref id="C15">LBF4</coref> is B- and T-cell specific and recognizes the PU.1 GGAA core sequence as shown by methylation interference.</sentence>
+<sentence id="S9"><coref ref="C15" type="IDENT" id="C16">LBF4</coref> has a molecular mass of 105 kDa and is probably unrelated to <coref ref="C13" type="IDENT" id="C17">PU.1</coref>.</sentence>
+<sentence id="S10">LBF2 was found only in epithelial cell lines, whereas <coref id="C18">LBF3, LBF5, LBF6, and LBF7</coref> were not cell type specific.</sentence>
+<sentence id="S11">Mutations of the AML1- or LBF4-binding sites had no effect on EBNA-2 transactivation, whereas mutation of the PU.1-binding site completely eliminated EBNA-2 responses.</sentence>
+<sentence id="S12">A gst-EBNA-2 fusion protein specifically depleted <coref ref="C17" type="IDENT" id="C19">PU.1</coref> from nuclear extracts and bound in vitro translated PU.1, providing biochemical evidence for a direct EBNA-2-PU.1 interaction.</sentence>
+<sentence id="S13">Thus, <coref ref="C1" min="transactivation" type="IDENT" id="C20">EBNA-2 transactivation of the LMP-1 promoter</coref> is dependent on interaction with <coref min="proteins" id="C21">at least two distinct sequence-specific DNA-binding proteins</coref>, <coref ref="C21" type="APPOS" id="C22">J kappa and PU.1</coref>.</sentence>
+<sentence id="S14"><coref ref="C18" type="IDENT" id="C23">LBF3, LBF5, LBF6, or LBF7</coref> may also be involved, since <coref ref="C23" type="PRON" id="C24">their</coref> binding sites also contribute to <coref ref="C8" min="responsiveness" type="IDENT" id="C25">EBNA-2 responsiveness</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

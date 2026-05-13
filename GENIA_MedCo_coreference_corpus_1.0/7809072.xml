@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7809072">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7809072</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Identification of the TCL1 gene involved in T-cell malignancies.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The TCL1 locus on chromosome 14q32.1 is frequently involved in chromosomal translocations and inversions with one of the T-cell receptor loci in human T-cell leukemias and lymphomas.</sentence>
+<sentence id="S3"><coref min="region" id="C1">The chromosome 14 region</coref> translocated or rearranged involves approximately 350 kb of DNA at chromosome band 14q32.1.</sentence>
+<sentence id="S4">Within <coref ref="C1" min="region" type="IDENT" id="C2">this region</coref> we have identified a gene coding for a 1.3-kb transcript, expressed only in restricted subsets of cells within the lymphoid lineage and expressed at high levels in leukemic cells carrying a t(14;14)(q11;q32) chromosome translocation or a inv(14)(q11;q32) chromosome inversion.</sentence>
+<sentence id="S5">The cognate cDNA sequence reveals an open reading frame of 342 nt encoding a protein of 14 kDa.</sentence>
+<sentence id="S6"><coref min="sequence" id="C3">The TCL1 gene sequence</coref>, <coref ref="C3" type="RELAT" id="C4">which</coref>, to our knowledge, shows no sequence homology with other human genes, is preferentially expressed early in T- and B-lymphocyte differentiation.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

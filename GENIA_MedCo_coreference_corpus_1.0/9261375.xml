@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9261375">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9261375</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation domain requirements for disruption of <coref min="latency" id="C1">Epstein-Barr virus latency</coref> by <coref id="C2">ZEBRA</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Latent infection of B lymphocytes by Epstein-Barr virus (EBV) can be disrupted by expression of the EBV ZEBRA protein.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C3">ZEBRA</coref>, <coref ref="C3" min="activator" type="APPOS" id="C4">a transcriptional activator</coref>, initiates the EBV lytic cascade by activating viral gene expression.</sentence>
+<sentence id="S4"><coref ref="C3" type="IDENT" id="C5">ZEBRA</coref> is also indispensable for viral replication and binds directly to the EBV lytic origin of replication.</sentence>
+<sentence id="S5">The studies described herein demonstrate that the activation domain.</sentence>
+<sentence id="S6">ZEBRA activation can be replaced by a heterologous acidic, proline-rich, or glutamine-rich activation domain.</sentence>
+<sentence id="S7">ZEBRA activation domain swap constructs retain ZEBRA's native abilities to activate specific EBV promoters, to disrupt <coref ref="C1" min="latency" type="IDENT" id="C6">EBV latency</coref>, and to stimulate replication at the EBV lytic origin.</sentence>
+<sentence id="S8"><coref min="work" id="C7">Additional work</coref>, <coref ref="C7" min="deletions" type="IDENT" id="C8">employing sequential and internal deletions of <coref min="domain" id="C9">ZEBRA's N-terminal activation domain</coref></coref>, indicates that <coref ref="C9" type="PRON" id="C10">its</coref> separate activities are not attributable to specific subdomains but are spread throughout <coref ref="C9" type="PRON" id="C11">its</coref> N terminus and therefore cannot be inactivated by deleting localized regions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

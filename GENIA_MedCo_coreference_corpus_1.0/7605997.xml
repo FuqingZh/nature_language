@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7605997">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7605997</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Does activation of <coref min="gene" id="C1">the TAL1 gene</coref> occur in <coref min="majority" id="C2">a majority of <coref min="patients" id="C3">patients with <coref id="C4">T-cell acute lymphoblastic leukemia</coref></coref></coref>?</sentence>
+<sentence id="S2">A pediatric oncology group study.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">Almost 25% of <coref ref="C3" min="patients" type="IDENT" id="C5">patients with <coref ref="C4" type="IDENT" id="C6">T-cell acute lymphoblastic leukemia (T-ALL)</coref></coref> have tumor-specific rearrangements of <coref ref="C1" min="gene" type="IDENT" id="C7">the TAL1 gene</coref>.</sentence>
+<sentence id="S4">Although TAL1 expression has not been observed in normal lymphocytes, TAL1 gene products are readily detected in <coref min="cells" id="C8">leukemic cells</coref> <coref ref="C8" type="RELAT" id="C9">that</coref> harbor a rearranged TAL1 allele.</sentence>
+<sentence id="S5">Hence, it has been proposed that ectopic expression of <coref ref="C7" type="IDENT" id="C10">TAL1</coref> promotes the development of <coref ref="C6" type="IDENT" id="C11">T-ALL</coref>.</sentence>
+<sentence id="S6">In this report, we show that <coref ref="C10" type="IDENT" id="C12">TAL1</coref> is expressed in the leukemic cells of <coref ref="C2" min="patients" type="IDENT" id="C13">most patients with <coref ref="C11" type="IDENT" id="C14">T-ALL</coref></coref>, including <coref id="C15">many</coref> <coref ref="C15" type="RELAT" id="C16">that</coref> do not display an apparent TAL1 gene alteration.</sentence>
+<sentence id="S7">A polymorphic dinucleotide repeat in the transcribed sequences of <coref ref="C12" type="IDENT" id="C17">TAL1</coref> was used to determine the allele specificity of <coref min="transcription" id="C18">TAL1 transcription</coref> in primary T-ALL cells.</sentence>
+<sentence id="S8">Monoallelic expression of <coref ref="C17" type="IDENT" id="C19">TAL1</coref> was observed in the leukemic cells of all patients (8 of 8) bearing a TAL1 gene rearrangement.</sentence>
+<sentence id="S9">In the leukemic cells of <coref min="patients" id="C20">patients without detectable TAL1 rearrangements</coref>, <coref ref="C18" min="transcription" type="IDENT" id="C21">TAL1 transcription</coref> occurred in either a monoallelic (3 of 7 patients) or a biallelic (4 of 7 patients) fashion.</sentence>
+<sentence id="S10">Thus, TAL1 activation in <coref ref="C20" min="patients" type="IDENT" id="C22">these patients</coref> may result from subtle alterations in cis-acting regulatory sequences (affecting expression of a single TAL1 allele) or changes in <coref min="factors" id="C23">trans-acting factors</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> control <coref ref="C21" min="transcription" type="IDENT" id="C25">TAL1 transcription</coref> (affecting expression of both TAL1 alleles).</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

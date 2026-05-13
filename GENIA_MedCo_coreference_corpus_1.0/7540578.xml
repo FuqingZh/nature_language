@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7540578">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7540578</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Danazol</coref> decreases transcription of <coref min="gene" id="C2">estrogen receptor gene</coref> in <coref min="monocytes" id="C3">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">1. Administration of <coref ref="C1" type="IDENT" id="C4">danazol</coref> for over one month reduced the levels of <coref id="C5">estrogen receptor (ER)</coref> and <coref min="mrna" id="C6"><coref ref="C5" type="PRON" id="C7">its</coref> mRNA</coref> to approximately 50 and 20%, respectively in <coref ref="C3" type="IDENT" id="C8">monocytes</coref>.</sentence>
+<sentence id="S3">2. <coref ref="C4" type="IDENT" id="C9">Danazol</coref> did not alter the degradation rate of <coref ref="C6" min="mrna" type="IDENT" id="C10">ER mRNA</coref> in <coref ref="C8" type="IDENT" id="C11">monocytes</coref>.</sentence>
+<sentence id="S4">3. <coref ref="C9" type="IDENT" id="C12">Danazol</coref> decreased the transcription rate of <coref ref="C2" min="gene" type="IDENT" id="C13">ER gene</coref> to approximately 50% in <coref ref="C11" type="IDENT" id="C14">monocytes</coref> in a run-on assay.</sentence>
+<sentence id="S5">4. <coref ref="C12" type="IDENT" id="C15">Danazol</coref> may release estrogen predominance via <coref min="reduction" id="C16">the reduction of transcription for <coref ref="C13" min="gene" type="IDENT" id="C17">ER gene</coref></coref>, <coref ref="C16" type="RELAT" id="C18">which</coref> leads to the reduction of ER mRNA and ER expressions in <coref ref="C11" type="IDENT" id="C19">monocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

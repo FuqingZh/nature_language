@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8955000">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8955000</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref type="IDENT" id="C10"><coref min="activity" id="C14">HIV-1 LTR activity</coref> in <coref min="b lymphocytes" id="C3">human <coref id="C1">CD40-</coref>activated B lymphocytes</coref></coref> is dependent on <coref id="C19">NF-kappaB</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2"><coref ref="C3" min="b lymphocytes" type="IDENT" id="C4">CD40-</coref>stimulated human B lymphocytes</coref> are highly permissive to a productive infection by <coref id="C8">the human immunodeficiency virus type 1</coref>.</sentence>
+<sentence id="S3">In <coref ref="C4" type="IDENT" id="C5">these cells</coref>, nuclear factors involved in activation of <coref id="C6">the HIV-1 LTR</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> contains the transcriptional control elements of <coref ref="C8" type="IDENT" id="C9">the virus</coref>, are unknown.</sentence>
+<sentence id="S4">Transient expression assays with plasmids containing deleted parts of the LTR region linked to a reporter gene showed that the NF-kappaB binding site was essential for <coref ref="C14" min="activity" type="IDENT" id="C13">HIV-1 LTR activity in <coref ref="C2" type="IDENT" id="C11"><coref ref="C4" min="b lymphocytes" type="IDENT" id="C12">CD40-</coref>stimulated B lymphocytes</coref></coref>.</sentence>
+<sentence id="S5">In addition, electrophoretic mobility shift and supershift assays revealed that important NF-kappaB binding activity composed of at least p50, p65, and c-Rel NF-kappaB subunits was present in nuclei of <coref ref="C11" type="IDENT" id="C15"><coref ref="C12" min="b cells" type="IDENT" id="C16">CD40-</coref>stimulated B cells</coref>.</sentence>
+<sentence id="S6">These results confirm at a molecular level the ability of <coref ref="C8" type="IDENT" id="C17">HIV-1</coref> to replicate in B cells and that <coref ref="C13" type="IDENT" id="C18">this activity</coref> is strongly associated with <coref ref="C19" type="IDENT" id="C20">NF-kappaB</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

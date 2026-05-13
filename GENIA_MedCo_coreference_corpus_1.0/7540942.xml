@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7540942">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7540942</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="cross-linking" id="C1">Cross-linking of <coref id="C2">CD30</coref></coref> induces <coref min="expression" id="C3">HIV expression</coref> in chronically infected T cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" type="IDENT" id="C4">CD30</coref>, <coref ref="C4" min="member" type="APPOS" id="C5">a member of the tumor necrosis factor (TNF) receptor family</coref>, is expressed constitutively on the surface of <coref id="C6">the human T cell line ACH-2</coref>, <coref ref="C6" type="RELAT" id="C7">which</coref> is chronically infected with human immunodeficiency virus type-1 (HIV)-1.</sentence>
+<sentence id="S3">We demonstrate that cross-linking <coref ref="C4" type="IDENT" id="C8">CD30</coref> with <coref min="antibody" id="C9">an anti-CD30-specific monoclonal antibody</coref>, <coref ref="C9" type="RELAT" id="C10">which</coref> mimics the described biological activities of the CD30 ligand (CD30L), results in <coref ref="C3" min="expression" type="IDENT" id="C11">HIV expression</coref>.</sentence>
+<sentence id="S4"><coref ref="C1" min="cross-linking" type="IDENT" id="C12">CD30 cross-linking</coref> does not alter proliferation of ACH-2 cells and <coref min="induction" id="C13">the induction of <coref ref="C11" min="expression" type="IDENT" id="C14">HIV expression</coref></coref> is not mediated by endogenous TNF alpha/beta.</sentence>
+<sentence id="S5">Furthermore, <coref ref="C12" min="cross-linking" type="IDENT" id="C15">cross-linking of <coref ref="C8" type="IDENT" id="C16">CD30</coref></coref> leads to NF-kappa B activation and enhanced HIV transcription.</sentence>
+<sentence id="S6">Thus, CD30-CD30L interactions mediate <coref ref="C13" min="induction" type="IDENT" id="C17">the induction of <coref ref="C14" min="expression" type="IDENT" id="C18">HIV expression</coref></coref> by <coref min="pathway" id="C19">a kappa B-dependent pathway</coref> <coref ref="C19" type="RELAT" id="C20">that</coref> is independent of TNF.</sentence>
+<sentence id="S7">This mechanism may be important in the activation of <coref ref="C18" min="expression" type="IDENT" id="C21">HIV expression</coref> from latently infected CD4+ T cells, especially in <coref min="organs" id="C22">lymphoid organs</coref> <coref ref="C22" type="RELAT" id="C23">where</coref> cell to cell contact is conducive to receptor-ligand interactions.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

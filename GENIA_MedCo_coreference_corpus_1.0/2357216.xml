@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2357216">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2357216</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Protein kinase inhibitor H-7</coref> blocks <coref id="C2">accumulation of unspliced mRNA</coref> of <coref id="C3">human T-cell leukemia virus type I (HTLV-I)</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C4">Rex</coref>, <coref ref="C4" type="APPOS" id="C5">the post-transcriptional regulator of <coref ref="C3" type="IDENT" id="C6">human T-cell leukemia virus type I (HTLV-I)</coref></coref>, is known to induce <coref ref="C2" min="accumulation" type="IDENT" id="C7">accumulation of the unspliced viral gag-pol mRNA</coref>.</sentence>
+<sentence id="S3"><coref ref="C4" type="IDENT" id="C8">Rex</coref> is <coref id="C9">a phosphoprotein</coref> found in the cell nucleolus, <coref ref="C9" type="RELAT" id="C10">whose</coref> function may be regulated by <coref ref="C9" type="PRON" id="C11">its</coref> localization and <coref id="C12">phosphorylation</coref>.</sentence>
+<sentence id="S4">We have examined the role of <coref ref="C12" min="phosphorylation" type="IDENT" id="C13">phosphorylation on Rex function</coref> by using <coref ref="C1" min="inhibitor" type="IDENT" id="C14">a protein kinase inhibitor</coref>, <coref ref="C14" type="APPOS" id="C15">H-7 [1-(5-isoquinolinyl-sulfonyl)-2-methylpiperazine]</coref>.</sentence>
+<sentence id="S5">Treatment of an HTLV-I infected human T-cell line with <coref ref="C15" type="IDENT" id="C16">H-7</coref> blocked specifically <coref ref="C7" min="accumulation" type="IDENT" id="C17">accumulation of the unspliced gag-pol mRNA</coref>, resulting in <coref id="C18">the decreased Gag protein synthesis</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> corresponds with the decreased in vivo <coref ref="C13" min="phosphorylation" type="IDENT" id="C20">phosphorylation of <coref ref="C8" type="IDENT" id="C21">Rex</coref></coref>.</sentence>
+<sentence id="S6">In contrast, other viral and cellular products have not been influenced by the level of <coref ref="C16" type="IDENT" id="C22">H-7</coref> used.</sentence>
+<sentence id="S7">Therefore, <coref ref="C20" min="phosphorylation" type="IDENT" id="C23">the phosphorylation of <coref ref="C21" type="IDENT" id="C24">Rex</coref></coref> is required for the viral RNA partition of <coref ref="C6" type="IDENT" id="C25">HTLV-I</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

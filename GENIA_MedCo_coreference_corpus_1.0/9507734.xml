@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9507734">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9507734</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="serum" id="C1">Xenogeneic human serum</coref> promotes <coref min="adhesion" id="C2">leukocyte adhesion</coref> to porcine endothelium under flow conditions, possibly through <coref min="activation" id="C3">the activation of <coref id="C4">the transcription factor NF-kappa B</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="activation" id="C5">Endothelial cell activation</coref> and leukocyte infiltration are a consistent feature of discordant xenograft rejection.</sentence>
+<sentence id="S3">Here we evaluated whether <coref ref="C1" min="serum" type="IDENT" id="C6">xenogeneic serum</coref>, as a source of xenoreactive natural antibodies and complement, induced <coref ref="C5" min="activation" type="IDENT" id="C7">endothelial cell activation</coref> with consequent <coref ref="C2" min="adhesion" type="IDENT" id="C8">leukocyte adhesion</coref> under flow conditions.</sentence>
+<sentence id="S4">Porcine aortic endothelial cells (PAEC) were incubated for 1 hr 30 min or 5 hr with <coref min="serum" id="C9">10% homologous porcine serum (control)</coref> or <coref ref="C6" min="serum" type="IDENT" id="C10">10% xenogeneic human serum</coref> and then perfused with total human leukocytes in a parallel plate flow chamber under laminar flow (1.5 dynes/cm2).</sentence>
+<sentence id="S5">Adherent cells were counted by digital image analysis.</sentence>
+<sentence id="S6"><coref ref="C10" min="serum" type="IDENT" id="C11">Xenogeneic human serum</coref> significantly (P &lt; 0.01) increased the number of adherent leukocytes as compared with <coref ref="C9" min="serum" type="IDENT" id="C12">porcine serum</coref>.</sentence>
+<sentence id="S7">A similar adhesive response was elicited by <coref id="C13">TNF alpha (100 U/ml)</coref>, <coref ref="C13" min="inducers" type="APPOS" id="C14">one of the most potent inducers of endothelial cell adhesive properties</coref>, here used as positive control.</sentence>
+<sentence id="S8">In order to elucidate possible mechanisms underlying <coref ref="C7" min="activation" type="IDENT" id="C15">endothelial cell activation by <coref ref="C11" min="serum" type="IDENT" id="C16">xenogeneic serum</coref></coref>, we focussed on <coref ref="C4" type="IDENT" id="C17">transcription factor NF-kappa B</coref>, <coref ref="C17" min="regulator" type="APPOS" id="C18">a central regulator for the induction of different genes</coref>, including adhesive molecules and chemoattractants.</sentence>
+<sentence id="S9">By confocal fluorescence microscopy, we observed <coref min="staining" id="C19"><coref min="staining" id="C20">a positive staining for NF-kappa B (p65 subunit)</coref> in the nuclei of <coref min="paec" type="IDENT" id="C21">PAEC exposed for 1 hr 30 min to <coref ref="C16" min="serum" type="IDENT" id="C22">human serum</coref></coref></coref>, <coref ref="C20" type="RELAT" id="C23">which</coref> indicated <coref ref="C3" min="activation" type="IDENT" id="C24">NF-kappa B activation</coref> in <coref ref="C19" min="setting" type="IDENT" id="C25">this setting</coref>.</sentence>
+<sentence id="S10">At variance, in PAEC incubated with the homologous serum, <coref ref="C17" type="IDENT" id="C26">NF-kappa B</coref> was strictly localized in the cell cytoplasm.</sentence>
+<sentence id="S11">Treatment of <coref ref="C21" min="paec" type="IDENT" id="C27">PAEC exposed to <coref ref="C22" min="serum" type="IDENT" id="C28">xenogeneic serum</coref></coref> with the NF-kappa B inhibitors pyrrolidinedithiocarbamate (PDTC, 25 microM) and tosyl-phechloromethylketone (TPCK, 25 microM) significantly (P &lt; 0.01) reduced <coref ref="C8" min="adhesion" type="IDENT" id="C29">leukocyte adhesion</coref> in respect to <coref ref="C27" min="paec" type="IDENT" id="C30">PAEC treated with <coref ref="C28" min="serum" type="IDENT" id="C31">human serum</coref> alone</coref>.</sentence>
+<sentence id="S12"><coref id="C32">Findings</coref> <coref ref="C32" type="RELAT" id="C33">that</coref> <coref ref="C31" min="serum" type="IDENT" id="C34">xenogeneic serum</coref> promotes leukocyte-endothelium interaction possibly through <coref ref="C24" min="activation" type="IDENT" id="C35">NF-kappa B activation</coref> might be relevant for designing future therapeutic strategies aimed at prolonging xenograft survival.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

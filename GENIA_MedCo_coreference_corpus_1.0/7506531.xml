@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7506531">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7506531</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Induction of <coref id="C1">tyrosine phosphorylation</coref> and T-cell activation by <coref id="C2">vanadate peroxide</coref>, <coref ref="C2" min="inhibator" type="APPOS" id="C3">an inhibitor of protein tyrosine phosphatases</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Rapid tyrosine phosphorylation of key cellular proteins is a crucial event in the transduction of activation signals to T-lymphocytes.</sentence>
+<sentence id="S3">The regulatory role of <coref ref="C1" type="IDENT" id="C4">protein tyrosine phosphatases (PTPases)</coref> in this process was explored by studying the effects of a powerful PTPase inhibitor, <coref ref="C2" type="IDENT" id="C5">vanadate peroxide (pervanadate)</coref>, on the activation cascade of Jurkat human leukaemic T-cells.</sentence>
+<sentence id="S4"><coref id="C6">Pervanadate</coref> induced activation of the tyrosine kinases lck and fyn (4- and 3-fold respectively) and a dramatic increase in <coref ref="C4" type="IDENT" id="C7">tyrosine phosphorylation</coref> of cellular proteins, notably phospholipase C gamma 1.</sentence>
+<sentence id="S5">After this event, we observed a rise in intracellular Ca2+ concentration, corresponding to an influx.</sentence>
+<sentence id="S6">This effect required surface expression of the CD45 PTPase and was not observed in CD45-deficient variants of Jurkat cells.</sentence>
+<sentence id="S7">In the CD45-negative variant, the effect of pervanadate on <coref ref="C7" type="IDENT" id="C8">tyrosine phosphorylation</coref> was globally decreased and some phosphorylated substrates were specifically missing.</sentence>
+<sentence id="S8"><coref ref="C6" type="IDENT" id="C9">Pervanadate</coref> also stimulated transcription of <coref id="C10">the c-fos gene</coref> and accumulation of <coref ref="C10" type="PRON" id="C11">its</coref> mRNA as well as several other hallmarks of T-lymphocyte activation such as surface expression of the CD69 antigen and the interleukin 2 receptor alpha-chain (CD25).</sentence>
+<sentence id="S9"><coref ref="C9" type="IDENT" id="C12">Pervanadate</coref> synergized with signals delivered by T-cell antigen receptor engagement or by a phorbol ester to induce interleukin 2 production.</sentence>
+<sentence id="S10"><coref ref="C12" type="IDENT" id="C13">Pervanadate</coref> activated <coref id="C14">NF-kappa B</coref>, as shown by an increase in DNA-binding activity of <coref ref="C14" type="IDENT" id="C15">this transcription factor</coref>.</sentence>
+<sentence id="S11">We thus conclude that <coref ref="C4" type="IDENT" id="C16">PTPases</coref> play a crucial role in the negative regulation of signal transduction culminating in T-lymphocyte activation.</sentence>
+<sentence id="S12">Moreover, induction of <coref ref="C8" type="IDENT" id="C17">tyrosine phosphorylation</coref> appears sufficient per se to initiate a complete activation programme.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

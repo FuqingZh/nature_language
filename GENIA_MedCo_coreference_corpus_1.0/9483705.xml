@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9483705">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9483705</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="receptors" id="C1">Glucocorticoid receptors</coref>, <coref id="C2">fibromyalgia</coref> and low back pain.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recently, <coref ref="C2" type="IDENT" id="C3">fibromyalgia (FMS)</coref> was shown to be a disorder associated with an altered functioning of the stress response system.</sentence>
+<sentence id="S3"><coref min="patients" id="C4">FMS patients</coref> display a hyperreactive pituitary adrenocorticotropic hormone (ACTH) release in response to corticotropin-releasing hormone (CRH) and to insulin-induced hypoglycemia.</sentence>
+<sentence id="S4">We suggested that negative feedback of cortisol could be deranged.</sentence>
+<sentence id="S5">Therefore we investigated the properties and function of <coref ref="C1" min="receptors" type="IDENT" id="C5">the glucocorticoid receptors (GR)</coref> in <coref ref="C4" min="patients" type="IDENT" id="C6">FMS patients</coref> and compared <coref id="C7">the results</coref> with <coref ref="C7" type="PRON" id="C8">those</coref> of <coref min="persons" id="C9">healthy persons</coref> and <coref min="patients" id="C10">patients with chronic low back pain (LBP a localized pain condition)</coref>.</sentence>
+<sentence id="S6"><coref id="C11"><coref ref="C6" min="patients" type="IDENT" id="C12">Forty primary FMS patients</coref> (F:M = 36:4), <coref ref="C10" min="patients" type="IDENT" id="C13">28 LBP patients</coref> (25:3) and <coref ref="C9" min="persons" type="IDENT" id="C14">14 (12:2) healthy, sedentary control persons</coref></coref> were recruited for the study.</sentence>
+<sentence id="S7">Urinary free cortisol excretion in FMS and LBP patients was lower compared to <coref ref="C14" type="IDENT" id="C15">controls</coref>.</sentence>
+<sentence id="S8">Only <coref ref="C12" min="patients" type="IDENT" id="C16">FMS patients</coref> displayed lower CBG and basal serum cortisol concentrations when compared to <coref ref="C15" type="IDENT" id="C17">controls</coref>.</sentence>
+<sentence id="S9">However, plasma free cortisol concentrations were similar in <coref ref="C11" min="groups" type="IDENT" id="C18">the three groups</coref>.</sentence>
+<sentence id="S10">There was no difference in the number of <coref ref="C5" type="IDENT" id="C19">GR</coref> per cell among <coref ref="C18" min="groups" type="IDENT" id="C20">the three groups</coref> (FMS: 6498 +/- 252, LBP: 6625 +/- 284, controls: 6576 +/- 304), but <coref id="C21">the dissociation constant (Kd)</coref> of the FMS (14.5 +/- 0.9 nmol/l) and LBP (14.7 +/- 1.3 nmol/l) subjects was significantly higher than <coref ref="C21" type="PRON" id="C22">that</coref> of <coref ref="C17" type="IDENT" id="C23">the controls</coref> (10.9 +/- 0.8 nmol/l) (p &lt; .05).</sentence>
+<sentence id="S11">The maximal stimulation of the lymphocytes, as measured by the maximal thymidine incorporation (in the absence of cortisol) in <coref ref="C16" min="group" type="IDENT" id="C24">the FMS group</coref> was approximately 1.5 times higher (p &lt; .05) than in <coref ref="C23" type="IDENT" id="C25">the control</coref> or <coref ref="C13" min="group" type="IDENT" id="C26">LBP group</coref>.</sentence>
+<sentence id="S12">The ED50 (the cortisol concentration giving 50% inhibition of the thymidine incorporation), however, was identical in <coref ref="C20" min="groups" type="IDENT" id="C27">all three groups</coref>.</sentence>
+<sentence id="S13">We conclude that <coref ref="C24" min="patients" type="IDENT" id="C28">FMS patients</coref> have a mild hypocortisolemia, increased cortisol feedback resistance in combination probably with a reduced CRH synthesis or release in the hypothalamus.</sentence>
+<sentence id="S14">The role of <coref ref="C19" type="IDENT" id="C29">the GR</coref> and mineralocorticoid receptor (MR) in the CRH regulation in <coref ref="C28" min="patients" type="IDENT" id="C30">the FMS patients</coref> remains to be solved.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

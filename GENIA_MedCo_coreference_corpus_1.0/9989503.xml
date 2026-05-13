@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9989503">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9989503</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Functional association of <coref id="C1">Nmi</coref> with <coref id="C2">Stat5 and Stat1</coref> in IL-2- and IFNgamma-mediated signaling.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Using the coiled-coil region of Stat5b as the bait in a yeast two-hybrid screen, we identified the association of <coref ref="C1" type="IDENT" id="C3">Nmi</coref>, <coref ref="C3" min="protein" type="APPOS" id="C4">a protein of unknown function previously reported as an N-Myc interactor</coref>.</sentence>
+<sentence id="S3">We further show that <coref ref="C3" type="IDENT" id="C5">Nmi</coref> interacts with all STATs except Stat2.</sentence>
+<sentence id="S4">We evaluated <coref min="systems" id="C6">two cytokine systems</coref>, <coref ref="C6" type="APPOS" id="C7">IL-2 and IFNgamma</coref>, and demonstrate that <coref ref="C5" type="IDENT" id="C8">Nmi</coref> augments STAT-mediated transcription in response to <coref ref="C6" min="cytokines" type="IDENT" id="C9">these cytokines</coref>.</sentence>
+<sentence id="S5">Interestingly, <coref ref="C8" type="IDENT" id="C10">Nmi</coref> lacks an intrinsic transcriptional activation domain; instead, <coref ref="C10" type="IDENT" id="C11">Nmi</coref> enhances the association of <coref min="proteins" id="C12">CBP/p300 coactivator proteins</coref> with <coref ref="C2" type="IDENT" id="C13">Stat1 and Stat5</coref>, and together with <coref ref="C12" type="IDENT" id="C14">CBP/p300</coref> can augment IL-2- and IFNgamma-dependent transcription.</sentence>
+<sentence id="S6">Therefore, our data not only reveal that <coref ref="C11" type="IDENT" id="C15">Nmi</coref> can potentiate STAT-dependent transcription, but also suggest that <coref ref="C15" type="PRON" id="C16">it</coref> can augment coactivator protein recruitment to at least some members of a group of sequence-specific transcription factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

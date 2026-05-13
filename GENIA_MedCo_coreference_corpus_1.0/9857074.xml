@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9857074">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9857074</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Down-regulation of human granzyme B expression by glucocorticoids.</sentence>
+<sentence id="S2"><coref id="C1">Dexamethasone</coref> inhibits binding to the Ikaros and AP-1 regulatory elements of <coref min="promoter" id="C2">the granzyme B promoter</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">The serine protease granzyme B is an essential component of the granule exocytosis pathway, a major apoptotic mechanism used by cytotoxic T lymphocytes and natural killer cells to induce target cell apoptosis.</sentence>
+<sentence id="S4">Granzyme B gene transcription is induced in activated lymphocytes upon antigenic stimulation, and several regulatory regions including CBF, AP-1, and Ikaros binding sites have been shown to be essential in the control of granzyme B promoter activation.</sentence>
+<sentence id="S5"><coref ref="C1" type="IDENT" id="C3">Dexamethasone</coref>, <coref ref="C3" min="glucocorticoid" type="APPOS" id="C4"><coref id="C5">a glucocorticoid</coref> <coref ref="C5" type="RELAT" id="C6">that</coref> is widely used as an immunomodulatory and anti-inflammatory agent</coref>, inhibits granzyme B mRNA transcript in phytohemagglutinin-activated peripheral blood mononuclear cells.</sentence>
+<sentence id="S6">Transfection of a reporter construct containing <coref min="region" id="C7">the -148 to +60 region of <coref ref="C2" min="promoter" type="IDENT" id="C8">the human granzyme B promoter</coref></coref> demonstrated that <coref ref="C7" min="region" type="IDENT" id="C9">this region</coref> was the target for dexamethasone repression.</sentence>
+<sentence id="S7">Mutation of <coref min="sites" id="C10">Ikaros or AP-1 binding sites</coref> in the context of <coref ref="C8" min="promoter" type="IDENT" id="C11">the granzyme B promoter</coref> demonstrated that <coref ref="C10" min="sites" type="IDENT" id="C12">both sites</coref> participate in dexamethasone-mediated inhibition of the granzyme B promoter activity.</sentence>
+<sentence id="S8">Electromobility shift assay revealed that <coref ref="C3" type="IDENT" id="C13">dexamethasone</coref> abolished the binding of nuclear transcription factors to the Ikaros binding site and reduced AP-1 binding activity.</sentence>
+<sentence id="S9">These results indicate that <coref ref="C13" type="IDENT" id="C14">dexamethasone</coref> is able to abrogate the transcriptional activity of <coref ref="C11" min="promoter" type="IDENT" id="C15">the human granzyme B gene promoter</coref> by inhibiting the binding of nuclear factors at the AP-1 and Ikaros sites.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

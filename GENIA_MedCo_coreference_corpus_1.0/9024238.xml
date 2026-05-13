@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9024238">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9024238</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Cloning and expression of <coref min="receptor" id="C1">the glucocorticoid receptor</coref> from <coref min="monkey" id="C2">the squirrel monkey (Saimiri boliviensis boliviensis)</coref>, <coref ref="C2" min="primate" type="APPOS" id="C3">a glucocorticoid-resistant primate</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="primates" id="C4">New World primates</coref> such as <coref ref="C2" type="IDENT" id="C5">the squirrel monkey</coref> have elevated cortisol levels and glucocorticoid resistance.</sentence>
+<sentence id="S3">We have shown that <coref min="affinity" id="C6">the apparent binding affinity of <coref ref="C1" min="receptor" type="IDENT" id="C7">the glucocorticoid receptor</coref></coref> in squirrel monkey lymphocytes is 5-fold lower than <coref ref="C6" type="PRON" id="C8">that</coref> in <coref min="lymphocytes" id="C9">human lymphocytes</coref> (apparent Kd, 20.9 +/- 1.8 and 4.3 +/- 0.2 nmol/L, respectively; n = 3), consistent with previous studies in mononuclear leukocytes isolated from the two species.</sentence>
+<sentence id="S4">As a first step in understanding the mechanism of decreased binding affinity in <coref ref="C4" min="primates" type="IDENT" id="C10">New World primates</coref>, we used reverse transcription-PCR to clone <coref min="receptor" id="C11">the glucocorticoid receptor from squirrel monkey liver</coref> and have compared the sequence to receptor sequences obtained from owl monkey liver, cotton-top tamarin B95-8 cells, and <coref ref="C9" min="lymphocytes" type="IDENT" id="C12">human lymphocytes</coref>.</sentence>
+<sentence id="S5"><coref ref="C11" min="receptor" type="IDENT" id="C13">The squirrel monkey glucocorticoid receptor</coref> is approximately 97% identical in nucleotide and amino acid sequence to the human receptor.</sentence>
+<sentence id="S6"><coref min="domain" id="C14">The ligand-binding domain (amino acids 528-777) of <coref ref="C13" min="receptor" type="IDENT" id="C15">the squirrel monkey glucocorticoid receptor</coref></coref> contains <coref min="differences" id="C16">four amino acid differences (Ser551 to Thr, Ser616 to Ala, Ala618 to Ser, and Ile761 to Leu)</coref>, <coref ref="C16" type="IDENT" id="C17">all of <coref ref="C16" type="RELAT" id="C18">which</coref></coref> are present in owl monkey and cotton-top tamarin receptors.</sentence>
+<sentence id="S7">The DNA-binding domain (amino acids 421-486) is completely conserved among human, squirrel monkey, owl monkey, and cotton-top tamarin receptors.</sentence>
+<sentence id="S8">Twenty-two differences from the human sequence were found in the N-terminal region (amino acids 1-421) of <coref ref="C15" min="receptor" type="IDENT" id="C19">the squirrel monkey receptor</coref>.</sentence>
+<sentence id="S9">None of <coref min="substitutions" id="C20">the substitutions in <coref ref="C14" min="domain" type="IDENT" id="C21">the ligand-binding domain</coref></coref> matched mutations known to influence binding affinity in other species.</sentence>
+<sentence id="S10">To determine whether <coref ref="C20" min="substitutions" type="IDENT" id="C22">the substitutions</coref> per se were responsible for decreased affinity, <coref min="receptors" id="C23">squirrel monkey and human glucocorticoid receptors</coref> were expressed in <coref min="system" id="C24">the TNT Coupled Reticulocyte Lysate System</coref>.</sentence>
+<sentence id="S11">Expressions of <coref ref="C23" min="receptors" type="IDENT" id="C25">human and squirrel monkey glucocorticoid receptors</coref> and <coref min="receptor" id="C26"><coref min="receptor" id="C27">a squirrel monkey receptor</coref> in <coref ref="C27" type="RELAT" id="C28">which</coref> Phe774 was mutated to Leu (F774L)</coref> were similar.</sentence>
+<sentence id="S12">When expressed in <coref ref="C24" min="system" type="IDENT" id="C29">the TNT System</coref>, <coref ref="C25" min="receptors" type="IDENT" id="C30">squirrel monkey and human glucocorticoid receptors</coref> had similar, high affinity binding for dexamethasone (apparent Kd, 5.9 +/- 1.2 and 4.3 +/- 0.5 nmol/L, respectively; n = 3), whereas <coref ref="C26" min="receptor" type="IDENT" id="C31">the squirrel monkey F774L receptor</coref> had lower affinity binding (apparent Kd, 20.4 +/- 2.0 nmol/L; n = 3).</sentence>
+<sentence id="S13">Thus, <coref ref="C22" min="substitutions" type="IDENT" id="C32">substitutions within <coref ref="C14" min="domain" type="IDENT" id="C33">the ligand-binding domain of <coref ref="C19" min="receptor" type="IDENT" id="C34">the squirrel monkey glucocorticoid receptor</coref></coref></coref> cannot account for the decreased binding affinity of <coref ref="C34" min="receptors" type="IDENT" id="C35">these receptors</coref> in squirrel monkey cells.</sentence>
+<sentence id="S14">Rather, the binding affinity is probably influenced by the expression of <coref min="factors" id="C36">cytosolic factors</coref> <coref ref="C36" type="RELAT" id="C37">that</coref> affect glucocorticoid receptor function.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

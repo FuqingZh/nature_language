@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10208867">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10208867</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Angiotensin II</coref> activates the proinflammatory transcription factor nuclear factor-kappaB in <coref min="monocytes" id="C2">human monocytes</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The renin-angiotensin system may contribute to the pathogenesis of <coref id="C3">atherosclerosis</coref>.</sentence>
+<sentence id="S3">A common feature of all stages of <coref ref="C3" type="IDENT" id="C4">atherosclerosis</coref> is inflammation of the vessel wall.</sentence>
+<sentence id="S4"><coref min="transcription factor" id="C5">The transcription factor nuclear factor-kappaB (NF-kappaB)</coref> participates in most signaling pathways involved in inflammation.</sentence>
+<sentence id="S5">This study therefore examined <coref min="effect" id="C6">the effect of <coref ref="C1" type="IDENT" id="C7">angiotensin (ANG) II</coref> on NF-kappaB activation in monocytic cells, <coref ref="C7" min="component" type="APPOS" id="C8">a major cellular component of human atheroma</coref></coref>, by electrophoretic mobility shift assay.</sentence>
+<sentence id="S6"><coref ref="C7" type="IDENT" id="C9">ANG II</coref>, like TNFalpha, caused rapid activation of <coref ref="C5" type="IDENT" id="C10">NF-kappaB</coref> in human mononuclear cells isolated from peripheral blood by Ficoll density gradient.</sentence>
+<sentence id="S7"><coref ref="C6" min="effect" type="IDENT" id="C11">This ANG II effect</coref> was blocked by the angiotensin AT1 receptor antagonist losartan.</sentence>
+<sentence id="S8">Specificity of ANG II-induced NF-kappaB activation was ascertained by supershift and competition experiments.</sentence>
+<sentence id="S9">Moreover, <coref ref="C9" type="IDENT" id="C12">ANG II</coref> stimulated NF-kappaB activation in <coref ref="C2" min="monocytes" type="IDENT" id="C13">human monocytes</coref>, but not in lymphocytes from the same preparation.</sentence>
+<sentence id="S10">Together, the data demonstrate the ability of <coref ref="C12" type="IDENT" id="C14">the vasoactive peptide ANG II</coref> to activate inflammatory pathways in <coref ref="C13" min="monocytes" type="IDENT" id="C15">human monocytes</coref>.</sentence>
+<sentence id="S11">Copyright 1999 Academic Press.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

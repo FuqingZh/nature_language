@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9007200">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9007200</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">V3 loop of <coref id="C1">human immunodeficiency virus type 1</coref> suppresses <coref min="growth" id="C2">interleukin 2-induced T cell growth</coref> [published erratum appears in AIDS Res Hum Retroviruses 1997 May 1;13(7):633]</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We tested the effect of three linear or two loop peptides derived from the V3 region of the HTLV-III BH10 clone or the SF2 strain of <coref ref="C1" type="IDENT" id="C3">human immunodeficiency virus type 1</coref> on <coref ref="C2" min="proliferation" type="IDENT" id="C4">IL-2-driven T cell proliferation</coref>.</sentence>
+<sentence id="S3"><coref id="C5">V3-BH10</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> consists of 42 amino acids and has a loop structure, suppressed IL-2-driven proliferation of all IL-2-dependent cells [Kit225, ED-40515(+), KT-3, 7-day PHA-blasts, and fresh peripheral blood mononuclear cells] tested, whereas <coref ref="C5" type="PRON" id="C7">it</coref> did not suppress the cell growth of IL-2-independent cell lines (Hut102, Molt-4, and Jurkat).</sentence>
+<sentence id="S4"><coref min="effect" id="C8">This suppressive effect</coref> was also seen in IL-2-driven cell growth of <coref min="lymphocytes" id="C9">CD8-positive lymphocytes purified from 7-day PHA-blasts</coref>, indicating that CD4 molecules were not required for the suppression.</sentence>
+<sentence id="S5">The treatment with anti-V3 loop monoclonal antibody (902 antibody) completely abolished <coref ref="C8" min="effect" type="IDENT" id="C10">the suppressive effect of <coref ref="C5" type="IDENT" id="C11">V3-BH10</coref></coref>.</sentence>
+<sentence id="S6">In addition, <coref ref="C11" type="IDENT" id="C12">V3-BH10</coref> generated the arrest of Kit225 cells and also <coref ref="C9" min="lymphocytes" type="IDENT" id="C13">purified CD8-positive lymphocytes</coref> in G1 phase in the presence of <coref id="C14">IL-2</coref>.</sentence>
+<sentence id="S7">Neither chromatin condensation nor DNA fragmentation was detected in Kit225 cells cultured with <coref ref="C12" type="IDENT" id="C15">V3-BH10</coref> and <coref ref="C14" type="IDENT" id="C16">IL-2</coref>.</sentence>
+<sentence id="S8"><coref ref="C15" type="IDENT" id="C17">V3-BH10</coref> neither blocked radiolabeled IL-2 binding to IL-2 receptors nor affected <coref min="phosphorylation" id="C18">tyrosyl phosphorylation of several cellular proteins (p120, p98, p96, p54, and p38)</coref>, <coref ref="C18" type="RELAT" id="C19">which</coref> is immediately induced by IL-2 stimulation.</sentence>
+<sentence id="S9">However, <coref ref="C17" type="IDENT" id="C20">V3-BH10</coref> enhanced IL-2-induced mRNA expression of c-fos but not c-myc or junB.</sentence>
+<sentence id="S10">Thus, the binding of V3 loop of gp120 to the cell surface molecule(s) appears to affect <coref min="signaling" id="C21">intracellular IL-2 signaling</coref>, <coref ref="C21" type="RELAT" id="C22">which</coref> leads to the suppression of <coref ref="C2" min="growth" type="IDENT" id="C23">IL-2-induced T cell growth</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

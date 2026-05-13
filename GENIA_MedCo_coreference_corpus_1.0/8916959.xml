@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8916959">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8916959</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C20">Interferon</coref> augments <coref id="C23">PML</coref> and <coref id="C24">PML/RAR alpha expression</coref> in normal myeloid and acute promyelocytic cells and cooperates with <coref id="C14">all-trans retinoic acid</coref> to induce maturation of a retinoid-resistant promyelocytic cell line.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C23" type="IDENT" id="C2">The PML gene</coref> is fused to the retinoic acid receptor alpha gene (RAR alpha) in the acute promyelocytic leukemia (APL) 15; 17 translocation.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C1">PML</coref> is expressed in diverse tissues and cell lines and localized in the nucleus with a typical speckled pattern.</sentence>
+<sentence id="S4">In the bone marrow, <coref ref="C1" type="PRON" id="C3">it</coref> is preferentially expressed in <coref id="C9">myeloid cells</coref>.</sentence>
+<sentence id="S5"><coref ref="C1" type="IDENT" id="C4">PML</coref> appears to be transcriptionally regulated by <coref min="interferons" id="C5">class I and II interferons</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> raises <coref id="C7">the possibility</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> <coref id="C12">interferons</coref> modulate the function and growth and differentiation potential of <coref ref="C9" type="IDENT" id="C10">normal myeloid cells</coref> and precursors by activating <coref ref="C4" type="IDENT" id="C11">PML-</coref>dependent pathways.</sentence>
+<sentence id="S6">Similarly, <coref ref="C12" type="IDENT" id="C13">interferons</coref> could act on APL cells, alone or in combination with <coref ref="C14" type="IDENT" id="C15">all-trans retinoic acid (RA)</coref>, especially if <coref min="transcript" id="C16">the PML/RAR alpha fusion transcript</coref> <coref ref="C16" type="RELAT" id="C17">that</coref> results from <coref id="C29">the t(15; 17)</coref> is induced by <coref ref="C20" type="IDENT" id="C19">interferon</coref>.</sentence>
+<sentence id="S7">We report here that <coref ref="C11" type="IDENT" id="C18">PML</coref> is expressed at low levels or not expressed in normal circulating human monocytes, lymphocytes, and polymorphonucleate cells, but is markedly induced by <coref ref="C19" type="IDENT" id="C21">interferon;</coref> that <coref ref="C18" type="IDENT" id="C22">PML</coref> and <coref ref="C24" type="IDENT" id="C25">PML/RAR alpha expression</coref> is augmented by <coref ref="C21" min="interferon" type="OTHER" id="C27">interferon in the NB4 APL cell line</coref>, <coref ref="C27" type="RELAT" id="C28">which</coref> carries <coref ref="C29" type="IDENT" id="C30">the t(15; 17)</coref>, and in APL blasts from patients; that <coref ref="C21" type="IDENT" id="C31">interferon</coref> inhibits growth and survival of NB4 APL cells in cooperation with <coref ref="C15" type="IDENT" id="C32">RA;</coref> that <coref ref="C13" type="IDENT" id="C33">interferons</coref> alone have minimal maturation effect on <coref id="C34">NB4 cells;</coref> and, finally, that interferon gamma, but not alpha or beta, induces maturation and growth suppression of <coref ref="C34" type="IDENT" id="C35">NB4 cells</coref> with de novo retinoid resistance, and partially restores RA response.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

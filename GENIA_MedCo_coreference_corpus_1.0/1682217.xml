@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1682217">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1682217</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="overexpression" id="C1"><coref id="C2">v-erbA</coref> overexpression</coref> is required to extinguish c-erbA function in erythroid cell differentiation and regulation of <coref id="C3">the erbA target gene CAII</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="oncoprotein" id="C4">The <coref ref="C2" type="IDENT" id="C5">v-erbA</coref> <coref id="C6">oncoprotein</coref></coref> represents a retrovirus-transduced oncogenic version of <coref min="receptor" id="C7">the thyroid hormone (<coref id="C8">T3</coref>/T4) receptor <coref id="C9">c-erbA</coref> (type alpha)</coref>.</sentence>
+<sentence id="S3"><coref ref="C7" type="PRON" id="C10">It</coref> contributes to virus-induced erythroleukemia by efficiently arresting differentiation of red cell progenitors and by suppressing transcription of erythrocyte-specific genes.</sentence>
+<sentence id="S4">Here, we show that <coref ref="C5" type="IDENT" id="C11">v-erbA</coref> and <coref ref="C9" type="IDENT" id="C12">c-erbA</coref> bind directly to sequences within the promoter of <coref ref="C3" type="IDENT" id="C13">the erythrocyte-specific carbonic anhydrase II (CAII)</coref>, <coref ref="C13" type="APPOS" id="C14">a gene</coref> <coref ref="C14" type="RELAT" id="C15">whose</coref> transcription is efficiently suppressed by <coref ref="C11" type="IDENT" id="C16">v-erbA</coref>.</sentence>
+<sentence id="S5">This erbA-binding site confers thyroid hormone responsiveness to a heterologous promoter in transient expression experiments and is a target for efficient down-regulation of <coref min="transcription" id="C17"><coref ref="C13" type="IDENT" id="C18">CAII</coref> transcription</coref> by <coref ref="C4" min="oncoprotein" type="IDENT" id="C19">the <coref ref="C16" type="IDENT" id="C20">v-erbA</coref> <coref ref="C6" type="IDENT" id="C21">oncoprotein</coref></coref>.</sentence>
+<sentence id="S6">In stably transformed erythroblasts coexpressing <coref ref="C19" min="oncoprotein" type="IDENT" id="C22">the <coref ref="C20" type="IDENT" id="C23">v-erbA</coref> <coref ref="C21" type="IDENT" id="C24">oncoprotein</coref></coref> and <coref ref="C7" min="receptor" type="IDENT" id="C25">the <coref ref="C12" type="IDENT" id="C26">c-erbA</coref>/<coref ref="C8" type="IDENT" id="C27">T3</coref> receptor</coref> at an approximately equimolar ratio, c-erbA activity is dominant over <coref ref="C23" type="IDENT" id="C28">v-erbA</coref>.</sentence>
+<sentence id="S7"><coref ref="C27" type="IDENT" id="C29">T3</coref> efficiently induced erythroid differentiation in these cells, thus overcoming the v-erbA-mediated differentiation arrest.</sentence>
+<sentence id="S8">Likewise, <coref ref="C17" min="transcription" type="OTHER" id="C30"><coref ref="C29" type="IDENT" id="C31">T3</coref> activated <coref ref="C18" type="IDENT" id="C32">CAII</coref> transcription</coref> as well as transient expression of <coref min="reporter gene" id="C33">a <coref ref="C31" type="IDENT" id="C34">T3</coref>-responsive reporter gene</coref> containing the CAII-specific erbA-binding site.</sentence>
+<sentence id="S9">The c-erbA-dependent activation of <coref ref="C33" min="reporter construct" type="IDENT" id="C35">this <coref ref="C32" type="IDENT" id="C36">CAII</coref> reporter construct</coref> could only be suppressed by very high amounts of <coref ref="C28" type="IDENT" id="C37">v-erbA</coref>.</sentence>
+<sentence id="S10">Our results suggest that <coref ref="C1" min="overexpression" type="IDENT" id="C38">overexpression of <coref ref="C37" type="IDENT" id="C39">v-erbA</coref></coref> is required for <coref ref="C39" type="PRON" id="C40">its</coref> function as <coref ref="C24" type="IDENT" id="C41">an oncoprotein</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

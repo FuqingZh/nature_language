@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8262477"><PubmedArticleSet><PubmedArticle><MedlineCitation>
+<PMID>8262477</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Transient pseudohypoaldosteronism</coref> in <coref min="DISEASE" id="C2">obstructive renal disease</coref> with <coref min="REDUCTION" id="C3">transient reduction of <coref id="C4">lymphocytic aldosterone receptors</coref></coref>.</sentence>
+<sentence id="S2">Results in <coref min="INFANTS" id="C5">two affected infants</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S3">We report <coref ref="C5" min="PATIENTS" type="IDENT" id="C6">two patients with <coref ref="C1" type="IDENT" id="C7">transient pseudohypoaldosteronism</coref> due to <coref ref="C2" min="DISEASE" type="IDENT" id="C8">obstructive renal disease</coref></coref>.</sentence>
+<sentence id="S4"><coref ref="C6" min="PATIENTS" type="IDENT" id="C9">Both patients</coref> presented with a salt-losing episode simulating adrenal insufficiency.</sentence>
+<sentence id="S5">In <coref ref="C9" min="PATIENT" type="PART-WHOLE" id="C10">one patient</coref>, <coref ref="C3" min="REDUCTION" type="IDENT" id="C11">transient reduction of <coref ref="C4" type="IDENT" id="C12">aldosterone receptors</coref></coref> could be documented, while in <coref ref="C9" min="PATIENT" type="PART-WHOLE" id="C13">the second patient</coref> the clinical and biochemical parameters were consistent with <coref ref="C7" type="IDENT" id="C14">transient pseudohypoaldosteronism</coref>.</sentence>
+<sentence id="S6"><coref ref="C12" type="IDENT" id="C15">Aldosterone receptors</coref> were normal in <coref ref="C9" min="PATIENT" type="IDENT" id="C16">both patients</coref> when studied after the surgical correction of the obstruction.</sentence>
+</AbstractText>
+</Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet></Annotation>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8580378">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8580378</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="activation" id="C1">Activation of <coref id="C2">JAK3</coref></coref>, but not <coref id="C3">JAK1</coref>, is critical for IL-2-induced proliferation and <coref min="recruitment" id="C4">STAT5 recruitment</coref> by <coref min="region" id="C5">a COOH-terminal region of the IL-2 receptor beta-chain</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">A number of cytokines and growth factors use the JAK-STAT pathway to signal from the cell membrane to the nucleus.</sentence>
+<sentence id="S3">While homodimerizing cytokine receptors may transmit signal via a single form of JAK (i.e. growth hormone receptors), several multicomponent cytokine receptors have been shown to require simultaneous activation of pairs of different JAK kinases (i.e. interferon receptors).</sentence>
+<sentence id="S4">Recent evidence for a preferential coupling of <coref ref="C2" type="IDENT" id="C6">JAK3</coref> to <coref id="C7">interleukin-2 receptor-gamma (IL-2R gamma)</coref> and <coref ref="C3" type="IDENT" id="C8">JAK1</coref> to <coref id="C9">IL-2R beta</coref> supports the concept of heterotrans-activation of <coref ref="C8" type="IDENT" id="C10">JAK1</coref> and <coref ref="C6" type="IDENT" id="C11">JAK3</coref> caused by IL-2-induced heterodimerization of <coref ref="C10 C11" type="PRON" id="C12">their</coref> receptor partners.</sentence>
+<sentence id="S5">The present study verified the ability of <coref id="C13">IL-2</coref> to cause tyrosine phosphorylation and activation of <coref ref="C8" type="IDENT" id="C14">JAK1</coref> and <coref ref="C6" type="IDENT" id="C15">JAK3</coref>, but demonstrated that <coref ref="C13" type="IDENT" id="C16">IL-2</coref> stimulated <coref ref="C15" type="IDENT" id="C17">JAK3</coref> to a significantly larger extent than <coref ref="C14" type="IDENT" id="C18">JAK1</coref> in human T lymphocytes and the YT cell line.</sentence>
+<sentence id="S6">This conclusion was based upon several independent criteria, including more vigorous tyrosine phosphorylation of <coref ref="C17" type="IDENT" id="C19">JAK3</coref>, more marked enzymatic activation of <coref ref="C19" type="IDENT" id="C20">JAK3</coref> as well as higher abundance of <coref ref="C20" type="IDENT" id="C21">JAK3</coref> in <coref min="complexes" id="C22">activated IL-2 receptor complexes</coref>.</sentence>
+<sentence id="S7">Furthermore, when <coref min="il-2r beta" id="C23">human IL-2R beta</coref> was stably expressed in murine BA/F3 cells, robust IL-2-induced proliferation and <coref ref="C1" min="activation" type="IDENT" id="C24">JAK3 activation</coref> occurred without detectable involvement of either <coref ref="C18" type="IDENT" id="C25">JAK1</coref>, JAK2 or TYK2.</sentence>
+<sentence id="S8">We therefore propose that IL-2 receptor signal transduction does not depend on equimolar heterodimerization of <coref ref="C25" type="IDENT" id="C26">JAK1</coref> and <coref ref="C21" type="IDENT" id="C27">JAK3</coref> following IL-2-induced heterodimerization of <coref ref="C9" type="IDENT" id="C28">IL-2R beta</coref> and <coref ref="C7" type="IDENT" id="C29">IL-2R gamma</coref>.</sentence>
+<sentence id="S9">Nonetheless, a membrane-proximal region of <coref ref="C23" min="il-2r beta" type="IDENT" id="C30">human IL-2R beta</coref> (Asn240-Leu335) was critical for <coref ref="C24" min="activation" type="IDENT" id="C31">JAK3 activation</coref>, and the amount of <coref ref="C27" type="IDENT" id="C32">JAK3</coref> present in <coref ref="C22" min="complexes" type="IDENT" id="C33">activated IL-2 receptor complexes</coref> increased with time, suggesting that stabilization of <coref ref="C32" type="IDENT" id="C34">JAK3</coref> binding to the receptor complex relies on both <coref ref="C28" type="IDENT" id="C35">IL-2R beta</coref> and <coref ref="C29" type="IDENT" id="C36">IL-2R gamma</coref>.</sentence>
+<sentence id="S10">Moreover, STAT5 was found to be the predominant STAT transcription factor used by <coref ref="C16" type="IDENT" id="C37">IL-2</coref> in human T cells, and specifically required <coref ref="C5" min="region" type="IDENT" id="C38">a COOH-terminal region of <coref ref="C35" type="IDENT" id="C39">IL-2R beta</coref> (Ser386-Val525)</coref>, while <coref ref="C4" min="recruitment" type="IDENT" id="C40">STAT5 recruitment</coref> was not correlated to activation of <coref ref="C36" type="IDENT" id="C41">IL-2R gamma</coref> or <coref ref="C34" type="IDENT" id="C42">JAK3</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

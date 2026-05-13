@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9414129">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9414129</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="subunits" id="C1">c-Rel and p65 subunits</coref> bind to an upstream NF-kappaB site in human granulocyte macrophage-colony stimulating factor promoter involved in phorbol ester response in 5637 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">To further clarify the complex transcriptional regulation of <coref min="gene" id="C2">the human GM-CSF gene</coref>, <coref ref="C2" type="RELAT" id="C3">which</coref> was extensively investigated in activated T cells, we have studied the role of an upstream NF-kappaB like site in <coref min="cell line" id="C4">the 5637 non-lymphoid cell line</coref>, <coref ref="C4" type="RELAT" id="C5">which</coref> derives from a bladder carcinoma and constitutively produces GM-CSF.</sentence>
+<sentence id="S3">This sequence, named the A element, has an active role on GM-CSF transcription and is responsive to the tumor promoter PMA in transient transfection experiments.</sentence>
+<sentence id="S4">We describe here <coref ref="C1" min="complex" type="IDENT" id="C6">a heterodimeric binding complex of NF-kappaB subunits (c-Rel and p65)</coref> <coref ref="C6" type="RELAT" id="C7">which</coref> is identical to the one obtained using the HIV-LTR-kappaB site as recognition sequence and different from the one (c-Rel and p50) observed with nuclear extracts from Mo T-lymphoid HTLV-II infected cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

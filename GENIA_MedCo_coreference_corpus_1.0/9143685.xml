@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9143685">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9143685</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">The role of the Ikaros gene in lymphocyte development and homeostasis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="gene" id="C1">The Ikaros gene</coref>, <coref ref="C1" type="RELAT" id="C2">which</coref> encodes a family of hemopoietic-specific zinc finger proteins, is described as a central regulator of lymphocyte differentiation.</sentence>
+<sentence id="S3">During fetal development, <coref ref="C1" type="PRON" id="C3">it</coref> is required at the earliest stage of T cell and B cell specification.</sentence>
+<sentence id="S4">In the adult, however, <coref min="lineages" id="C4">lymphoid lineages</coref> rely on <coref ref="C1" type="IDENT" id="C5">Ikaros</coref> at distinct phases of <coref ref="C4" type="PRON" id="C6">their</coref> development.</sentence>
+<sentence id="S5"><coref ref="C5" type="PRON" id="C7">Its</coref> activity is essential for the generation of B cell but not of <coref min="precursors" id="C8">T cell precursors</coref>, although the differentiation of <coref ref="C8" type="IDENT" id="C9">the latter</coref> is not normal.</sentence>
+<sentence id="S6">A significant increase in <coref min="thymocytes" id="C10">CD4 thymocytes</coref> and <coref ref="C10" type="PRON" id="C11">their</coref> immediate precursors is detected, and because <coref ref="C10" min="cells" type="IDENT" id="C12">these cells</coref> lack <coref id="C13">markers</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> correlate with positive selection, a deregulation in <coref ref="C12" type="PRON" id="C15">their</coref> maturation process is suggested.</sentence>
+<sentence id="S7">Furthermore, <coref min="thymocytes" id="C16">Ikaros-null thymocytes</coref> hyperproliferate in response to T cell receptor (TCR) signaling; within days after <coref ref="C16" type="PRON" id="C17">their</coref> appearance in the thymus, clonally expanding populations are detected.</sentence>
+<sentence id="S8">Deregulated TCR-mediated responses and the fast kinetics of tumor development in these mutant thymocytes implicate <coref ref="C5" type="IDENT" id="C18">Ikaros</coref> as a central tumor suppressor gene for the T cell lineage.</sentence>
+<sentence id="S9">In addition, lack of natural killer cells and selective defects in gamma delta T cells and dendritic antigen-presenting cells point to <coref ref="C18" type="IDENT" id="C19">Ikaros</coref> as an essential factor for the establishment of early branchpoints of the T cell pathway.</sentence>
+<sentence id="S10">The dominant interference activity of <coref min="isoforms" id="C20">Ikaros isoforms</coref> unable to bind DNA and <coref ref="C20" type="PRON" id="C21">their</coref> effects in lymphocyte development suggest that <coref ref="C19" type="IDENT" id="C22">Ikaros</coref> works in concert with other factors.</sentence>
+<sentence id="S11">The role of <coref id="C23">Aiolos</coref>, <coref ref="C23" min="gene" type="APPOS" id="C24">a lymphoid-restricted and structurally related gene</coref>, in lymphoid differentiation is discussed.</sentence>
+<sentence id="S12"><coref id="C25">A model</coref> is proposed <coref ref="C25" type="RELAT" id="C26">that</coref> defines <coref ref="C22" type="IDENT" id="C27">Ikaros</coref> as the backbone of <coref min="network" id="C28"><coref min="network" id="C29">a complex regulatory protein network</coref> <coref ref="C29" type="RELAT" id="C30">that</coref> controls cell fate decisions and regulates homeostasis in the hemo-lymphoid system</coref>.</sentence>
+<sentence id="S13">Changes in <coref ref="C28" min="network" type="IDENT" id="C31">this regulatory network</coref> may reflect differentiation and proliferation adjustments made in <coref id="C32">hemo-lymphoid progenitors and precursors</coref> as <coref ref="C32" type="PRON" id="C33">they</coref> give rise to the cells of our immune system.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

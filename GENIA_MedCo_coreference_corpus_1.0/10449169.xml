@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10449169">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10449169</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C20">Dendritic cells</coref> and the pathogenesis of rheumatoid arthritis.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C24">Rheumatoid arthritis (RA)</coref> is <coref min="disease" id="C21">a chronic autoimmune inflammatory disease</coref> in <coref ref="C21" type="RELAT" id="C22">which</coref> unknown arthrogenic autoantigen is presented to CD4+ T cells.</sentence>
+<sentence id="S3">The strong association of <coref ref="C24" type="IDENT" id="C23">the disease</coref> with an epitope within the HLA-DR chain shared between various alleles of HLA-DR4 and DR1 emphasizes the importance of antigen presentation.</sentence>
+<sentence id="S4">This immune response predominantly occurs in <coref min="tissue" id="C26">the synovial tissue</coref> and fluid of the joints and autoreactive T cells are readily demonstrable in both the synovial compartment and blood.</sentence>
+<sentence id="S5"><coref ref="C20" min="cells" type="OTHER" id="C5">Circulating dendritic cells (DC)</coref> are phenotypically and functionally identical with <coref ref="C5" min="dc" type="IDENT" id="C30">normal peripheral blood (PB) DC</coref>.</sentence>
+<sentence id="S6">In <coref ref="C26" min="tissue" type="IDENT" id="C27">the synovial tissue</coref>, <coref min="dc" id="C11">fully differentiated perivascular DC</coref> are found in close association with T cells and with B cell follicles, sometimes containing follicular DC.</sentence>
+<sentence id="S7"><coref ref="C11" min="dc" type="IDENT" id="C10">These perivascular DC</coref> migrate across the activated endothelium from blood and receive differentiative signals within the joint from monocyte-derived cytokines and CD40-ligand+ T cells.</sentence>
+<sentence id="S8">In the SF, <coref ref="C20" type="IDENT" id="C13">DC</coref> manifest <coref min="phenotype" id="C28">an intermediate phenotype</coref>, similar to <coref ref="C28" type="PRON" id="C29">that</coref> of monocyte-derived DC in vitro.</sentence>
+<sentence id="S9">Like a delayed-type hypersensitivity response, the rheumatoid synovium represents an effector site.</sentence>
+<sentence id="S10"><coref ref="C13" type="IDENT" id="C18">DC</coref> at many effector sites have a characteristic pattern of infiltration and differentiation.</sentence>
+<sentence id="S11">It is important to note that the effector response is not self-limiting in RA autoimmune inflammation.</sentence>
+<sentence id="S12">In this article, we argue that the presentation of self-antigen by <coref ref="C18" min="dc" type="IDENT" id="C19">DC</coref> and by autoantibody-producing B cells is critical for the perpetuation of the autoimmune response.</sentence>
+<sentence id="S13">Permanently arresting this ongoing immune response with either pharmaceutical agents or immunotherapy is a major challenge for immunology.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9843840">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9843840</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Activation of human macrophages by mechanical ventilation in vitro.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Positive-pressure mechanical ventilation supports gas exchange in patients with respiratory failure but is also responsible for significant lung injury.</sentence>
+<sentence id="S3">In this study, we have developed <coref min="model" id="C1">an in vitro model</coref> in <coref ref="C1" type="RELAT" id="C2">which</coref> isolated lung cells can be submitted to a prolonged cyclic pressure-stretching strain resembling that of conventional mechanical ventilation.</sentence>
+<sentence id="S4">In <coref ref="C1" min="model" type="IDENT" id="C3">this model</coref>, <coref min="cells" id="C4">cells cultured on a Silastic membrane</coref> were elongated up to 7% of <coref ref="C4" type="PRON" id="C5">their</coref> initial diameter, corresponding to a 12% increase in cell surface.</sentence>
+<sentence id="S5">The lung macrophage was identified as the main cellular source for <coref min="mediators" id="C6">critical inflammatory mediators such as tumor necrosis factor-alpha, the chemokines interleukin (IL)-8 and -6, and matrix metalloproteinase-9</coref> in this model system of <coref min="ventilation" id="C7">mechanical ventilation</coref>.</sentence>
+<sentence id="S6"><coref ref="C6" min="mediators" type="IDENT" id="C8">These mediators</coref> were measured in supernatants from ventilated alveolar macrophages, monocyte-derived macrophages, and promonocytic THP-1 cells.</sentence>
+<sentence id="S7">Nuclear factor-kappaB was found to be activated in <coref min="macrophages" id="C9">ventilated macrophages</coref>.</sentence>
+<sentence id="S8">Synergistic proinflammatory effects of mechanical stress and molecules such as bacterial endotoxin were observed, suggesting that <coref ref="C7" min="ventilation" type="IDENT" id="C10">mechanical ventilation</coref> might be particularly deleterious in preinjured or infected lungs.</sentence>
+<sentence id="S9">Dexamethasone prevented IL-8 and tumor necrosis factor-alpha secretion in <coref ref="C9" min="macrophages" type="IDENT" id="C11">ventilated macrophages</coref>.</sentence>
+<sentence id="S10"><coref ref="C10" min="ventilation" type="IDENT" id="C12">Mechanical ventilation</coref> induced low levels of IL-8 secretion by alveolar type II-like cells.</sentence>
+<sentence id="S11">Other lung cell types such as endothelial cells, bronchial cells, and fibroblasts failed to produce IL-8 in response to a prolonged cyclic pressure-stretching load.</sentence>
+<sentence id="S12"><coref ref="C3" min="model" type="IDENT" id="C13">This model</coref> is of particular value for exploring physical stress-induced signaling pathways, as well as for testing the effects of novel ventilatory strategies or adjunctive substances aimed at modulating cell activation induced by <coref ref="C12" min="ventilation" type="IDENT" id="C14">mechanical ventilation</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

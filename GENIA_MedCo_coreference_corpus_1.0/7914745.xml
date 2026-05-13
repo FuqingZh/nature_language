@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=7914745">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>7914745</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="structures" id="C1">Solution structure of a POU-specific homeodomain</coref>: 3D-NMR studies of <coref min="factor" id="C2">human B-cell transcription factor Oct-2</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="motif" id="C3">The POU DNA-binding motif</coref> defines a conserved family of eukaryotic transcription factors involved in regulation of gene expression.</sentence>
+<sentence id="S3"><coref ref="C3" min="motif" type="IDENT" id="C4">This bipartite motif</coref> consists of <coref min="domain" id="C5">an N-terminal POU-specific domain (POUs)</coref>, a flexible linker, and <coref min="homeodomain" id="C6">a C-terminal POU-specific homeodomain (POUHD)</coref>.</sentence>
+<sentence id="S4">Here we describe <coref ref="C1" min="structure" type="IDENT" id="C7">the solution structure of a POU-specific homeodomain</coref>.</sentence>
+<sentence id="S5">An NMR model is obtained from <coref ref="C2" type="IDENT" id="C8">Oct-2</coref>, <coref ref="C8" min="factor" type="APPOS" id="C9"><coref min="factor" id="C10">a human B-cell specific transcription factor</coref> <coref ref="C10" type="RELAT" id="C11">which</coref> participates in the regulation of immunoglobulin genes</coref>.</sentence>
+<sentence id="S6">A fragment of <coref ref="C8" type="IDENT" id="C12">Oct-2</coref> containing <coref ref="C6" type="IDENT" id="C13">POUHD</coref> and an adjoining linker was expressed in Escherichia coli and characterized by three-dimensional nuclear magnetic resonance (3D-NMR) spectroscopy.</sentence>
+<sentence id="S7">Complete 1H and 15N resonance assignment of the POUHD moiety is presented.</sentence>
+<sentence id="S8"><coref ref="C7" min="structure" type="IDENT" id="C14">The POUHD solution structure</coref>, as calculated by distance geometry and simulated annealing (DG/SA), is similar to <coref ref="C14" type="PRON" id="C15">that</coref> of canonical homeodomains.</sentence>
+<sentence id="S9">A salient difference between solution and crystal structures is observed in <coref id="C16">the C-terminal segment of alpha-helix 3 (the HTH recognition helix)</coref>, <coref ref="C16" type="RELAT" id="C17">which</coref> is not well ordered in solution.</sentence>
+<sentence id="S10">Because this segment presumably folds upon <coref min="binding" id="C18">specific DNA binding</coref>, <coref ref="C18" type="PRON" id="C19">its</coref> flexibility in solution may reduce the intrinsic DNA affinity of <coref ref="C13" type="IDENT" id="C20">POUHD</coref> in the absence of <coref ref="C5" type="IDENT" id="C21">POUs</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

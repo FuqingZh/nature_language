@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8283032">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8283032</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Increased proliferation, <coref id="C1">cytotoxicity</coref>, and gene expression after stimulation of <coref min="t lymphocytes" id="C2">human peripheral blood T lymphocytes</coref> through <coref id="C3">a surface ganglioside (GD3) [published erratum appears in J Immunol 1994 Jul 15;153(2):910]</coref></sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Previous studies have suggested that <coref id="C4">gangliosides</coref> have an important role in <coref id="C5">cell signaling and recognition</coref>.</sentence>
+<sentence id="S3">However, <coref ref="C4" type="PRON" id="C6">their</coref> specific function in <coref ref="C5" type="IDENT" id="C7">these processes</coref> has not been clearly defined.</sentence>
+<sentence id="S4"><coref id="C8">A mAb</coref>, <coref ref="C8" type="APPOS" id="C9">R24</coref>, <coref ref="C9" type="RELAT" id="C10">that</coref> reacts specifically with <coref ref="C3" type="IDENT" id="C11">a cell surface ganglioside (GD3)</coref> has been demonstrated to stimulate proliferation of <coref ref="C2" min="t cells" type="IDENT" id="C12">T cells derived from human peripheral blood</coref>.</sentence>
+<sentence id="S5">In this study, we have investigated <coref id="C13">the mechanisms</coref> by <coref ref="C13" type="RELAT" id="C14">which</coref> <coref ref="C8" type="IDENT" id="C15">the R24 mAb</coref> affects T cell functions.</sentence>
+<sentence id="S6">We have observed that <coref ref="C15" type="IDENT" id="C16">the R24 mAb</coref> stimulates GD3+ T cell proliferation, cytotoxicity, and surface marker expression of IL-2R alpha-chain, IL-2R beta-chain, HLA-DR, CD11a, and CD11c.</sentence>
+<sentence id="S7">Additionally, IFN-gamma activity but not IL-1, IL-2, or IL-4 activity was present in culture supernatants 72 h after R24 stimulation.</sentence>
+<sentence id="S8">In some donors, increased IL-6 and TNF-alpha activity also was detected after <coref id="C17">R24 treatment</coref>.</sentence>
+<sentence id="S9">Furthermore, <coref ref="C17" type="IDENT" id="C18">R24 treatment</coref> resulted in translocation of <coref id="C19">c-rel</coref>, but little or no NF kappa B p50 or p65, from the cytoplasm to the nucleus and an increase of NF kappa B binding complexes containing <coref ref="C19" type="IDENT" id="C20">c-rel</coref> and p50.</sentence>
+<sentence id="S10"><coref ref="C18" type="IDENT" id="C21">This treatment</coref> also caused increased tyrosine phosphorylation of specific protein substrates.</sentence>
+<sentence id="S11"><coref ref="C16" type="IDENT" id="C22">R24-</coref>stimulated increases in proliferation, <coref ref="C1" type="IDENT" id="C23">cytotoxicity</coref>, and cell surface protein expression could be blocked by cyclosporin and staurosporin, indicating that cyclophilin/calcineurin and protein kinase C may be involved in the R24 signaling pathway.</sentence>
+<sentence id="S12">Additionally, <coref id="C24">herbimycin A</coref>, <coref type="APPOS" id="C25">a tyrosine kinase inhibitor</coref>, blocked the R24-stimulated increase in proliferation but not <coref ref="C23" type="IDENT" id="C26">cytotoxicity</coref> at concentrations consistent with specificity for tyrosine kinases.</sentence>
+<sentence id="S13">These results suggest that multiple biochemical pathways are involved in the activation of human T cells by <coref ref="C22" type="IDENT" id="C27">R24</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

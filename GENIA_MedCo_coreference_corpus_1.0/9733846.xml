@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9733846">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9733846</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Molecular and cellular analysis of <coref min="apoptosis" id="C1">human immunodeficiency virus-induced apoptosis</coref> in lymphoblastoid T-cell-line-expressing wild-type and mutated CD4 receptors.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">We have previously shown that the presence of <coref min="tail" id="C2">the CD4 cytoplasmic tail</coref> is critical for <coref ref="C1" min="apoptosis" type="IDENT" id="C3">human immunodeficiency virus (HIV)-induced apoptosis</coref> (J.Corbeil, M.Tremblay, and D.D.Richman, J.Exp.Med.183:39-48, 1996).</sentence>
+<sentence id="S3">We have pursued <coref min="investigation" id="C4">our investigation of the role of the CD4 transduction pathway in <coref ref="C3" min="apoptosis" type="IDENT" id="C5">HIV-induced apoptosis</coref></coref>.</sentence>
+<sentence id="S4">To do <coref ref="C4" type="PRON" id="C6">this</coref>, wild-type and mutant forms of <coref ref="C2" min="tail" type="IDENT" id="C7">the CD4 cytoplasmic tail</coref> were stably expressed in the lymphoblastoid T-cell line A2.01.</sentence>
+<sentence id="S5"><coref id="C8">Apoptosis</coref> was prevented when <coref id="C9">CD4</coref> truncated at residue 402 was expressed; however, <coref min="cells" id="C10">cells expressing mutated receptors</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> do not associate with p56(lck) (mutated at the dicysteine motif and truncated at residue 418) but <coref ref="C10" type="RELAT" id="C12">which</coref> conserved proximal domains of <coref ref="C7" min="tail" type="IDENT" id="C13">the cytoplasmic tail</coref> underwent <coref ref="C8" type="IDENT" id="C14">apoptosis</coref> like wild- type CD4.</sentence>
+<sentence id="S6">The differences between wild-type and mutated receptors in the induction of <coref ref="C14" type="IDENT" id="C15">apoptosis</coref> were not related to levels of p56(lck) or NF- kappaB activation.</sentence>
+<sentence id="S7">Initial signaling through <coref ref="C9" min="receptor" type="IDENT" id="C16">the CD4 receptor</coref> played a major role in the sensitization of HIV-infected T cells to undergo <coref ref="C15" type="IDENT" id="C17">apoptosis</coref>.</sentence>
+<sentence id="S8">Incubation of <coref min="cells" type="IDENT" id="C18">HIV-infected cells</coref> with <coref id="C19">monoclonal antibody (MAb) 13B8-2</coref>, <coref ref="C19" type="RELAT" id="C20">which</coref> binds to <coref ref="C16" type="IDENT" id="C21">CD4</coref> in a region critical for <coref min="dimerization" id="C22">dimerization of <coref ref="C21" type="IDENT" id="C23">the receptor</coref></coref>, prevented <coref ref="C17" type="IDENT" id="C24">apoptosis</coref> without inhibiting HIV replication.</sentence>
+<sentence id="S9">Moreover, the apoptotic process was not related to <coref min="interaction" id="C25">Fas-Fas ligand interaction;</coref> however, an antagonistic anti-Fas MAb (ZB-4) enhanced <coref ref="C24" type="IDENT" id="C26">apoptosis</coref> in <coref ref="C18" min="cells" type="IDENT" id="C27">HIV-infected cells</coref> without inducing <coref ref="C26" type="IDENT" id="C28">apoptosis</coref> in uninfected cells.</sentence>
+<sentence id="S10">These observations demonstrate that CD4 signaling mediates <coref ref="C5" min="apoptosis" type="IDENT" id="C29">HIV-induced apoptosis</coref> by a mechanism independent of <coref ref="C25" min="interaction" type="IDENT" id="C30">Fas-Fas ligand interaction</coref>, does not require p56(lck) signaling, and may involve a critical region for <coref ref="C22" min="dimerization" type="IDENT" id="C31">CD4 dimerization</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

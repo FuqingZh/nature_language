@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8809472">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8809472</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C3">Mechanisms</coref> <coref ref="C3" type="RELAT" id="C4">that</coref> contribute to the development of <coref min="malignancies" id="C16">lymphoid malignancies</coref>: roles for <coref min="alternations" id="C1">genetic alterations</coref> and cytokine production.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Recent studies have defined <coref ref="C1" min="alternations" type="IDENT" id="C2">genetic alterations</coref> commonly associated with transformed lymphocytes.</sentence>
+<sentence id="S3">This review suggests roles for <coref ref="C2" type="IDENT" id="C5">these alterations</coref> in <coref min="development" id="C12">the development of <coref min="neoplasms" id="C10">lymphoid neoplasms</coref></coref>.</sentence>
+<sentence id="S4">Damage to <coref min="genes" id="C7">the genes encoding proteins</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> function in intracellular signaling, transcription, or regulation of the cell cycle has been identified and linked at varying degrees to the progression of <coref ref="C16" min="malignancies" type="PART-WHOLE" id="C18">certain lymphoid malignancies</coref>.</sentence>
+<sentence id="S5">An understanding of the mechanistic consequences following <coref ref="C5" min="alternations" type="IDENT" id="C9">such genetic alterations</coref> is essential to an understanding of <coref ref="C12" min="development" type="IDENT" id="C13">the development of <coref ref="C10" min="neoplasms" type="IDENT" id="C11">these lymphoid neoplasms</coref></coref>.</sentence>
+<sentence id="S6">In contrast, it is also becoming clear that the dysregulated expression of <coref id="C14">proteins</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> are not genetically altered can also contribute to the progression of <coref ref="C16" min="malignancies" type="IDENT" id="C17">lymphoid malignancies</coref>.</sentence>
+<sentence id="S7">One such example is the excessive expression of <coref min="lymphokines" id="C19">"normal" lymphokines of cytokines</coref> <coref ref="C19" type="RELAT" id="C20">which</coref> accompanies <coref min="diseases" id="C21">many lymphoproliferative diseases</coref>.</sentence>
+<sentence id="S8"><coref min="expression" id="C27">The dysregulated expression of cytokines during malignancy</coref> can result in the augmentation of growth of transformed lymphocytes, as well as an alteration of the anti-tumor immune response.</sentence>
+<sentence id="S9">The latter mechanism is especially important because evasion of the impending immune response is a prerequisite for the progression of <coref ref="C21" min="diseases" type="WHOLE-PART" id="C22">lymphoproliferative diseases</coref>.</sentence>
+<sentence id="S10">Taken together, this review supports <coref id="C23">the notion</coref> <coref ref="C23" type="RELAT" id="C24">that</coref> the development of <coref ref="C17" min="malignancies" type="IDENT" id="C25">lymphoid malignancies</coref> is multifactorial, involving <coref ref="C1" min="alternations" type="IDENT" id="C26">genetic alterations</coref> as well as <coref ref="C27" min="expression" type="IDENT" id="C28">dysregulated cytokine expression</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

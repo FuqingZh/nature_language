@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=10415609">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>10415609</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Possible differences in the mechanism(s) of action of <coref min="compounds" id="C23">different glucocorticoid hormone compounds</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C23" type="OTHER" id="C1">Different glucocorticoid hormones (GCH)</coref> show differences in the intensity and in the kinetics of <coref ref="C1" type="PRON" id="C2">their</coref> immunomodulating activity.</sentence>
+<sentence id="S3"><coref min="mechanisms" id="C4">The mechanism(s) of action of <coref ref="C1" type="IDENT" id="C3">GCH</coref></coref> is under investigation, but is has been noted that <coref ref="C4" type="PRON" id="C5">they</coref> exert immune activity via the genomic pathway.</sentence>
+<sentence id="S4">We have studied the effects of <coref type="IDENT" id="C18"><coref id="C6">prednisone (PDN)</coref>, <coref id="C17">deflazacort (DFC)</coref>, and <coref id="C15">dexamethasone (DXM)</coref></coref> on <coref min="production" id="C8">the production of <coref id="C10">cytokines (IL-2, IL-6, TNF-alpha, IL-10)</coref> by peripheral T lymphocytes</coref>, and the effects on the inhibition of NF-kB DNA binding activity by activated Jurkat cell line.</sentence>
+<sentence id="S5">The data obtained show that <coref ref="C6" min="molecules" type="IDENT" id="C7">the three GCH molecules</coref> exert an immunosuppression on <coref ref="C8" min="production" type="IDENT" id="C9">cytokine production by T lymphocytes</coref> and a strong decrease in the nuclear translocation of <coref id="C13">NF-kB</coref> in Jurkat cells; moreover, (a) not <coref ref="C10" type="IDENT" id="C11">all the cytokines investigated</coref> were affected, and not with the same intensity, by <coref ref="C7" type="IDENT" id="C12">the three GCH</coref> and (b) <coref ref="C15" type="IDENT" id="C16">DXM</coref> inhibited <coref min="activity" id="C20">the binding activity</coref> of <coref ref="C13" type="IDENT" id="C14">NF-kB</coref> less than <coref ref="C20" type="PRON" id="C19">that</coref> of <coref ref="C17" type="IDENT" id="C21">DFC</coref> and <coref ref="C18" type="IDENT" id="C22">PDN</coref>.</sentence>
+<sentence id="S6">These data are in agreement with the concept that <coref ref="C23" min="compounds" type="OTHER" id="C24">different GCH compounds</coref> might differ in <coref ref="C24" type="PRON" id="C25">their</coref> binding and affinity properties, tissue-specific metabolism, and interaction with transcription factor.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

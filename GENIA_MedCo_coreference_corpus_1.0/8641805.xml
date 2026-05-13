@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8641805">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8641805</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="effects" id="C1">Effects of <coref id="C2">interleukin-10</coref> on <coref id="C3">human peripheral blood mononuclear cell</coref></coref> responses to <coref id="C4">Cryptococcus neoformans</coref>, <coref id="C5">Candida albicans</coref>, and <coref id="C6">lipopolysaccharide</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Deactivation of mononuclear phagocytes is critical to limit the inflammatory response but can be detrimental in the face of progressive infection.</sentence>
+<sentence id="S3">We compared <coref ref="C1" min="effects" type="IDENT" id="C7">the effects of <coref ref="C2" type="IDENT" id="C8">the deactivating cytokine interleukin 10 (IL-10)</coref> on <coref ref="C3" type="IDENT" id="C9">human peripheral blood mononuclear cell (PBMC)</coref></coref> responses to <coref ref="C6" type="IDENT" id="C10">lipopolysaccharide (LPS)</coref>, <coref ref="C4" type="IDENT" id="C11">Cryptococcus neoformans</coref>, and <coref ref="C5" type="IDENT" id="C12">Candida albicans</coref>.</sentence>
+<sentence id="S4"><coref ref="C8" type="IDENT" id="C13">IL-10</coref> effected dose-dependent inhibition of <coref id="C14">tumor necrosis factor alpha (TNF-alpha) release</coref> in <coref ref="C9" min="pbmc" type="OTHER" id="C15">PBMC stimulated by <coref ref="C10" type="IDENT" id="C16">LPS</coref> and <coref ref="C11" type="IDENT" id="C17">C. neoformans</coref></coref>, with significant inhibition seen with <coref id="C18">0.1 U/ml</coref> and greater than 90% inhibition noted with <coref id="C19">10 U/ml</coref>.</sentence>
+<sentence id="S5">In contrast, even at doses as high as <coref id="C20">100 U/ml</coref>, <coref ref="C13" type="IDENT" id="C21">IL-10</coref> inhibited <coref ref="C14" type="IDENT" id="C22">TNF-alpha release</coref> in response to <coref id="C23">C. albicans</coref> by only 50%.</sentence>
+<sentence id="S6"><coref ref="C21" type="IDENT" id="C24">IL-10</coref> profoundly inhibited release of <coref id="C25">IL-1beta</coref> from <coref ref="C15" min="pbmc" type="OTHER" id="C26">PBMC stimulated by <coref ref="C21 C22 C23" min="stimuli" type="WHOLE-PART" id="C27">all three stimuli</coref></coref>.</sentence>
+<sentence id="S7">TNF-alpha mRNA and release was inhibited even if <coref ref="C24" type="IDENT" id="C28">IL-10</coref> was added up to 8 h after <coref id="C29">cryptococcal stimulation</coref>.</sentence>
+<sentence id="S8">In contrast, inhibition of IL-1 beta mRNA was of lesser magnitude and occurred only when <coref ref="C28" type="IDENT" id="C30">IL-10</coref> was added within 2 h of <coref ref="C29" type="IDENT" id="C31">cryptococcal stimulation</coref>.</sentence>
+<sentence id="S9"><coref ref="C30" type="IDENT" id="C32">IL-10</coref> inhibited translocation of NF-kappaB in response to <coref ref="C16" type="IDENT" id="C33">LPS</coref> but not the fungal stimuli.</sentence>
+<sentence id="S10"><coref ref="C27" min="stimuli" type="IDENT" id="C34">All three stimuli</coref> induced IL-10 production in <coref ref="C9" type="IDENT" id="C35">PBMC</coref>, although over 10-fold less IL-10 was released in response to <coref ref="C17" type="IDENT" id="C36">C. neoformans</coref> compared with <coref ref="C33" type="IDENT" id="C37">LPS</coref> and <coref ref="C23" type="IDENT" id="C38">C. albicans</coref>.</sentence>
+<sentence id="S11">Thus, while <coref ref="C32" type="IDENT" id="C39">IL-10</coref> has deactivating effects on PBMC responses to <coref ref="C34" min="stimuli" type="IDENT" id="C40">all three stimuli</coref>, disparate stimulus- and response-specific patterns of deactivation are seen.</sentence>
+<sentence id="S12">Inhibition by <coref ref="C39" type="IDENT" id="C41">IL-10</coref> of proinflammatory cytokine release appears to occur at the level of gene transcription for TNF-alpha and both transcriptionally and posttranscriptionally for <coref ref="C25" type="IDENT" id="C42">IL-1beta</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

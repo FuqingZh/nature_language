@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9467376">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9467376</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Inhibition of nuclear factor kappa B subunit p65 mRNA accumulation in <coref id="C1">lipopolysaccharide-</coref>stimulated human monocytic cells treated with sodium salicylate.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C1" type="IDENT" id="C2">Lipopolysaccharide</coref> is one of the most potent trigger substances for <coref id="C6">monocytes</coref> and macrophages causing secretion of <coref min="mediators" id="C4">inflammatory mediators such as tumor necrosis factor and interleukin-1</coref>.</sentence>
+<sentence id="S3">The nature of the nuclear factors involved in regulation of these cytokine genes is still unknown.</sentence>
+<sentence id="S4"><coref id="C3">Nuclear factor kappa B (NF-kappa B; heterodimer of p50 and p65) proteins</coref> have been suggested to play an important role in gene transcription of <coref ref="C4" min="mediators" type="IDENT" id="C5">inflammatory mediators</coref> when <coref ref="C6" type="IDENT" id="C7">monocytes</coref> are stimulated with <coref ref="C2" type="IDENT" id="C8">lipopolysaccharide</coref>.</sentence>
+<sentence id="S5">Nonsteroidal anti-inflammatory drugs such as salicylates have been used to treat symptoms of inflammation, and a new mechanism of drug action was suggested recently.</sentence>
+<sentence id="S6"><coref id="C13">Salicylates</coref> have been shown to inhibit <coref ref="C8" type="IDENT" id="C9">lipopolysaccharide-</coref>induced gene transcription via inhibition of NF-kappa B activation by preventing the degradation of NF-kappa B inhibitor "I kappa B", blocking the translocation of <coref ref="C3" type="IDENT" id="C10">NF-kappa B</coref> into the nuclear compartment.</sentence>
+<sentence id="S7">However, the nature of the subunit involved in this mechanism has not been defined.</sentence>
+<sentence id="S8">To examine <coref id="C11">the mechanisms</coref> by <coref ref="C11" type="RELAT" id="C12">which</coref> <coref ref="C13" type="IDENT" id="C14">salicylates</coref> affect cytokine gene transcription, the amount of active and inactive NF-kappa B and NF-kappa B mRNA, in Porphyromonas gingivalis <coref ref="C9" type="IDENT" id="C15">lipopolysaccharide</coref>-stimulated human monocytic cells was assessed.</sentence>
+<sentence id="S9">High doses of sodium salicylate suppressed NF-kappa B p65 mRNA accumulation, resulting in suppression of total NF-kappa B, p50 on tissue oligonucleotide had no effects on <coref ref="C15" type="IDENT" id="C17">lipopolysaccharide-</coref>induced NF-kappa B activation.</sentence>
+<sentence id="S10">The data demonstrate that the p65 subunit of <coref ref="C10" type="IDENT" id="C18">NF-kappa B</coref> is inhibited by salicylate treatment and highlight the role of salicylate in the control of gene expression of <coref ref="C5" min="mediators" type="IDENT" id="C19">inflammatory mediators</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8906805">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8906805</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Lack of <coref id="C16">IL-12 signaling</coref> in human allergen-specific Th2 cells.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C1">IL-12</coref> is a powerful skewer of CD4+ T cell responses toward the Th1 phenotype by inducing <coref min="production" id="C7">IFN-gamma production</coref> in naive Th cells.</sentence>
+<sentence id="S3">In the present study we addressed the question of whether <coref ref="C1" type="IDENT" id="C2">IL-12</coref> can reverse established Th2 responses into Th1/Th0 responses by inducing <coref ref="C7" min="production" type="IDENT" id="C27">IFN-gamma production</coref> in memory Th2 cells.</sentence>
+<sentence id="S4">To this aim, <coref id="C3">allergen-specific CD4+ T cell clones (TCC)</coref> were generated from the peripheral blood of three atopic patients, and <coref ref="C3" type="IDENT" id="C4">their</coref> cytokine profiles were analyzed.</sentence>
+<sentence id="S5"><coref ref="C3" min="majority" type="PART-WHOLE" id="C6">The majority of <coref ref="C3" type="IDENT" id="C5">these TCC</coref></coref> exhibited a strongly polarized Th2 cytokine profile, and <coref ref="C27" min="production" type="IDENT" id="C8">the production of <coref id="C26">IFN-gamma</coref></coref> could not be induced by exogenous IL-12.</sentence>
+<sentence id="S6"><coref ref="C3" min="tcc" type="PART-WHOLE" id="C24">Only those TCC with low IFN-gamma levels in the absence of <coref ref="C2" type="IDENT" id="C9">IL-12</coref></coref> responded to <coref ref="C9" type="IDENT" id="C10">IL-12</coref> by additional enhancement of <coref ref="C8" min="production" type="IDENT" id="C11">IFN-gamma production</coref>.</sentence>
+<sentence id="S7">The IL-12 nonresponsiveness of <coref min="clones" id="C21">the Th2 clones</coref> was further evident by the total lack of <coref ref="C10" type="IDENT" id="C12">IL-12-</coref>induced phosphorylation of <coref id="C13">STAT4 (signal transducer and activator of transcription-4)</coref>, <coref id="C14"><coref ref="C13" min="transcription factor" type="APPOS" id="C18">a transcription factor</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> is typically involved in <coref ref="C16" type="IDENT" id="C17">IL-12 signaling</coref></coref>.</sentence>
+<sentence id="S8">Consequently, <coref ref="C12" type="IDENT" id="C19">IL-12</coref> also failed to induce the DNA-binding activity of <coref ref="C13" type="IDENT" id="C20">STAT4-</coref>containing complexes in the nuclei of <coref ref="C21" min="clones" type="IDENT" id="C22">these Th2 clones</coref>.</sentence>
+<sentence id="S9"><coref ref="C3" type="IDENT" id="C23">All TCC</coref> expressed equal levels of the low-affinity IL-12R beta1 subunit.</sentence>
+<sentence id="S10">Our results indicate that human allergen-specific Th cells with strongly polarized Th2 cytokine profiles do not respond to <coref ref="C19" type="IDENT" id="C25">IL-12</coref> and, therefore, cannot be induced to produce <coref ref="C26" type="IDENT" id="C28">IFN-gamma</coref>.</sentence>
+<sentence id="S11">The apparent high frequency of <coref ref="C25" type="IDENT" id="C30">IL-12-</coref>nonresponsive Th cells within the allergen-specific populations in atopic patients predicts a limited skewing potential of <coref ref="C30" type="IDENT" id="C29">IL-12</coref> in the case of established Th2 responses, but only affecting newly recruited naive Th cells.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

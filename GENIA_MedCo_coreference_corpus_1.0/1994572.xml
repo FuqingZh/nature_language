@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=1994572">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>1994572</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="HIV-1 isolate" id="C1">A novel <coref id="C2">HIV-1</coref> isolate containing alterations affecting the NF-kappa B element</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Three molecular clones of <coref ref="C2" type="IDENT" id="C3">HIV-1</coref>, derived from <coref ref="C1" min="isolate" type="IDENT" id="C4">a single isolate (AL1)</coref>, exhibited distinct replicative and cytopathic properties during propagation in a human T cell line.</sentence>
+<sentence id="S3">The phenotypic differences observed were attributable, in large part, to changes affecting the viral LTR.</sentence>
+<sentence id="S4">Nucleotide sequence and PCR analyses demonstrated the presence of novel duplications or deletions involving the NF-kappa B motif.</sentence>
+<sentence id="S5">These changes in the enhancer element were identified in the original <coref ref="C4" type="IDENT" id="C5">AL1</coref> virus stock.</sentence>
+<sentence id="S6">Subcloning of the variant NF-kappa B segments into LTR-driven CAT expression vectors confirmed a correlation between promoter activity and replicative/cytopathic capacity.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

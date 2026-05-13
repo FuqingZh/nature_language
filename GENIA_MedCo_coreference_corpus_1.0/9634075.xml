@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9634075">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9634075</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Mycobacterium tuberculosis mannose-capped lipoarabinomannan</coref> can induce NF-kappaB-dependent activation of <coref min="repeat" id="C2">human immunodeficiency virus type 1 long terminal repeat</coref> in <coref min="cells" id="C3">T cells</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Tuberculosis has emerged as an epidemic, extended by the large number of individuals infected with <coref min="virus" id="C4">human immunodeficiency virus type 1 (HIV-1)</coref>.</sentence>
+<sentence id="S3">The major goal of this study was to determine whether <coref min="component" type="IDENT" id="C5">the mycobacterial cell wall component mannose-capped lipoarabinomannan (ManLAM) of <coref min="tuberculosis" type="IDENT" id="C6">Mycobacterium tuberculosis (M. tuberculosis)</coref></coref> could activate transcription of <coref ref="C4" type="IDENT" id="C7">HIV-1</coref> in <coref ref="C3" min="cells" type="IDENT" id="C8">T cells</coref> with the use of an in vitro cell culture system.</sentence>
+<sentence id="S4">These experiments are of prime importance considering that CD4-expressing T lymphocytes represent the major virus reservoir in the peripheral blood of infected individuals.</sentence>
+<sentence id="S5">Using the 1G5 cell line harbouring the luciferase reporter gene under the control of <coref ref="C2" min="ltr" type="IDENT" id="C9">the HIV-1 LTR</coref>, it was first found that culture protein filtrates (CFP) from <coref ref="C6" type="IDENT" id="C10">M. tuberculosis</coref> or purified ManLAM could activate HIV-1 LTR-dependent gene expression unlike similarly prepared CFP extracts devoid of <coref ref="C5" type="IDENT" id="C11">ManLAM</coref>.</sentence>
+<sentence id="S6">The implication of protein tyrosine kinase(s), protein kinase A and/or protein kinase C was highlighted by the abrogation of the ManLAM-mediated activation of HIV-1 LTR-driven gene expression using herbimycin A and H7.</sentence>
+<sentence id="S7">It was also determined, using electrophoresis mobility shift assays, that <coref ref="C1" min="manlam" type="IDENT" id="C12">M. tuberculosis ManLAM</coref> led to the nuclear translocation of the transcription factor NF-kappaB.</sentence>
+<sentence id="S8"><coref ref="C12" min="manlam" type="IDENT" id="C13">M. tuberculosis ManLAM</coref> resulted in clear induction of the luciferase gene placed under the control of the wild-type, but not the kappaB-mutated, HIV-1 LTR region.</sentence>
+<sentence id="S9">Finally, the ManLAM-mediated activation of HIV-1 LTR transcription was found to be independent of the autocrine or paracrine action of endogenous TNF-alpha.</sentence>
+<sentence id="S10">The results suggest that <coref ref="C10" type="IDENT" id="C14">M. tuberculosis</coref> can upregulate HIV-1 expression in <coref ref="C8" min="cells" type="IDENT" id="C15">T cells</coref> and could thus have the potential to influence the pathogenesis of HIV-1 infection.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

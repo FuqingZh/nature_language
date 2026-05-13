@@ -1,0 +1,452 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{url}
+\usepackage{enumerate}
+\usepackage{graphicx}
+\usepackage[a4paper,hmargin=0.75in,vmargin=1in]{geometry}
+\usepackage{color}
+\usepackage{verbatim}
+\usepackage{enumerate}
+\usepackage{subfigure}
+\usepackage{graphicx}
+\usepackage{comment}
+\newtheorem{thm}{Theorem}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{setspace}
+\usepackage{bigints}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{amsfonts}
+\usepackage{listings} %插入代码
+\usepackage{xcolor} %代码高亮
+\lstset{basicstyle=\footnotesize, %\tiny or \small or \footnotesize etc.
+        numbers=left, %设置行号位置
+        numberstyle=\tiny, %设置行号大小
+        keywordstyle=\color{blue}, %设置关键字颜色
+        commentstyle=\color[cmyk]{1,0,1,0}, %设置注释颜色
+        frame=single, %设置边框格式
+        escapeinside=``, %逃逸字符(1左面的键)，用于显示中文
+        breaklines, %自动折行
+        extendedchars=false, %解决代码跨页时，章节标题，页眉等汉字不显示的问题
+        xleftmargin=0.5em,xrightmargin=0.5em, aboveskip=0.1em, %设置边距
+        tabsize=2, %设置tab空格数
+        showspaces=false %不显示空格
+       }
+
+%Use Chinese
+\usepackage[UTF8]{ctex}
+
+
+\title{老年痴呆症科学文献的核心词汇、语法和依存路径分析}% Force line breaks with \\
+
+\author{张富卿$^{1}$, 李佳桐$^{2}$}
+
+\date{
+\textsuperscript{1}华中农业大学信息学院，2018317220101，武汉，湖北，中国\\
+\textsuperscript{2}华中农业大学信息学院，2018317220105，武汉，湖北，中国}
+
+
+
+\begin{document}
+\maketitle
+
+
+\begin{abstract}
+
+
+
+Abstract goes here. \par
+课程论文不同于一般的学术论文，并不强调突出Novelty或者Contribution，而是{\bf 强调反映学生在课堂所学所思，强调原创，
+鼓励观点和经验上的“主观性”}。 \par
+同时，课程论文也对撰写的章节安排有硬性要求，{\bf 在使用此模版进行论文撰写时，请删除说明部分，但务必请保留本模板中的所有section和subsection设置，并按照每个章节的撰写要求进行撰写。\par
+第\ref{ch:algorithm}和第\ref{ch:supp}章（即第\ref{ch:algorithm}、\ref{ch:supp}个section）视情况需要可以整体删除，\ref{ch:codes}, \ref{ch:bioinfo}, \ref{ch:team}这些subsection可以依情况删除；除此之外，其余section及其subsection一律必须保留；
+仅允许在第\ref{ch:experiment}章自由增加subsection；
+允许在任意subsection中适量增加subsubsection}。\par
+所选择标题必须与分配的论文标题一致，可以在后面增加小标题。课程论文依据任务要求进行。因为不同的题目在代码要求上有一定的差异，代码原创性较多的论文，可以详述其算法部分的理解，略介绍其后的生物信息实验；代码份额较少的论文，则可在后期生物信息实验和知识挖掘上多下一些功夫。\par
+请务必使用中文撰写！！！\par
+不鼓励粘贴过多代码\par
+非常鼓励将代码和项目完整地上传到GitHub，并在论文中提供访问链接。\par
+除参考文献外，论文页码在4-7页之间。严格控制版面。请使用默认的页边距、行距和字号。\par
+
+
+
+
+{\bf 关键词: XXX, XXX}
+\end{abstract}
+
+
+\maketitle
+
+\section{课题概况}
+
+%请用简短的篇幅介绍选修课程的目的、选取当前课程论文题目的原因、本文的立意、以及计划取得的结论。一至两个自然段为宜。
+华中农业大学的选课系统其实一直比较模糊，又因为本专业的信息在网上很难找到，所以选课的时候只能通过课程名、任课老师、学分三项进行选择。
+之所以选这门课其一是因为学分合适，其二就是因为是夏静波老师任教，毕竟之前也上过老师的课，对老师的讲课方式和形式比较熟悉。
+之所以选当前的课程论文题目，其实也是因为在刚开课的时候，对于所提供的课程论文题目的具体内容也是一头雾水，不知道它们究竟要如何操作、
+如何实验，所以所有不太熟悉的内容中选择一个相对看得懂的题目。\par
+
+就本篇文章来说，我们认为只能算是照猫画虎，是对于课程内容的熟悉、学习、练习，通过实践的方式加强对于所学知识的理解。只敢说是亦步亦趋地
+遵循课程内容进行实验。也是表现我们对于本次分析流程的浅显理解，从某种角度上来说也是自曝其短了。
+
+\section{数据}
+
+%介绍数据收集的方式、方法；介绍数据的格式，规模。问题
+
+使用Elasticsearch的esearch功能从Pubmed数据库中检索有关阿兹海默症疾病的相关文章
+
+Elasticsearch是一种分布式可扩展的、建立在全文搜索引擎Apache Lucene(TM)基础上的实时搜索和分析引擎，主要有四种功能：
+\begin{enumerate}
+    \item 全文搜索
+    \item 分布式实时文件储存，并将每一个字段都编入索引，以便其可以被搜索
+    \item 实时分析的分布式搜索引擎
+    \item 可以扩展到上百台服务器，处理PB级别的结构化或非结构化数据
+\end{enumerate}
+    
+Elasticsearch使用倒排索引，相比于关系型数据库的B-Tree索引，其查找速度更快。\par
+    
+传统的B-Tree为了提高查询的效率，减少磁盘寻道次数，将多个值作为一个数组通过连续区间存放，一次寻道读取多个数据，同时也降低树的高度，即Term Dictionary。\par
+
+Elasticsearch为了能快速找到某个term，将所有的term排个序，二分法查找term，logN的查找效率。类似于B-Tree通过减少磁盘寻道次数来提高查询性能，Elasticsearch直接通过内存查找term，不读磁盘，
+但如果term太多，庞大的【Term dictionary】也不适于放于内存中，于是采用【Term Index】，类似字典里的索引页。
+【Term index】不需要存下所有term，而只是他们的一些前缀与【Term  Dictionary】的block之间的映射关系，再结合FST(Finite State Transducers)的压缩技术，可以使term  index缓存到内存中。
+从term index查到对应的term dictionary的block位置之后，再去磁盘上找term，大大减少了磁盘随机读的次数。
+FST以字节的方式存储所有的term，这种压缩方式可以有效的缩减存储空间，使得term index足以放进内存，但这种方式也会导致查找时需要更多的CPU资源。
+Elasticsearch要求posting list是有序的，这样做的一个好处是方便压缩，原理就是通过增量，将原来的大数变成小数仅存储增量值，再按照bit排序，最后通过字节存储。\par
+
+其索引思路就是将硬盘里的数据尽量转移到内存中，减少磁盘随机读取次数，同时利用磁盘顺序读取特性，最大可能的利用内存。\par
+
+在使用Elasticsearch进行索引时有3点注意事项：
+
+\begin{enumerate}
+    \item 不需要索引的字段，要明确定义出来，因为默认是自动索引的。
+    \item 对于String类型的字段，不需要analysis的也需要明确定义出来，因为默认也是会analysis的。
+    \item 选择有规律的ID很重要，随机性太大的ID(比如java的UUID)不利于查询。
+\end{enumerate}
+
+\section{研究方法}
+
+%如课程论文无代码实践部分，此部分则需要加强撰写，突出算法学习和理解。
+
+\subsection{研究方法的算法背景，与其他方法的联系与区别}
+
+在本次实验中，我们主要采取了pubtator摘取文章，spacy进行信息的比对、查找关联，networkx进行网络图绘制。
+进行最短依存树分析以及最短路径分析。
+
+\begin{comment}
+
+请详述。
+
+未给定来源的图片视为抄袭。
+
+如何引用图片？ “{\it 图 \ref{fig:example} 和  图 \ref{fig:example2}。。。 	}”
+
+如何引用参考文献？ “{\it 这个工作受王等人 \cite{wang2019overview} 2019年工作启发}”。
+
+如何插入页底的附注？ “{\it 一个例子\footnote{希望大家很快学会使用这个模板.}。}”
+
+如何输出表格？
+
+\begin{table*}[ht!]
+\centering
+\caption{Table example}
+\begin{tabular}{ccl}
+\hline
+a & b & sdsadfasfadsdfdsfdsf\\
+\hline
+1 & 2 & ssdf32afdf\\
+1 & 4 & sadfdsfds \\
+\hline
+\end{tabular}
+\label{tab:example}
+\end{table*}
+
+表格引用方式： “{\it 表\ref{tab:example}中罗列了。。。}”
+
+\end{comment}
+
+\subsection{研究方法中的核心思路}
+
+%请详述。  
+我们希望根据有限的几个关键词性从所摘取的文献中获取相应信息的短句，通过主谓宾位置的分类构建依存树以及寻找
+最短路径，从而获得最简洁、直接、强烈的关系脉络，从而找出相关性最强的成分，进而获得有关阿兹海默症的治疗、发病、
+生成原因的情况。
+
+\subsection{本文的方法部分与课堂讲授内容的联系和区别/或补充}
+
+\begin{comment}
+
+如何撰写公式、定理，可参考Latex的数学符号编写的教程，例如 \url{https://www.jianshu.com/p/22117d964baf} 。一些常用的简单公式示例如下，其编写方法可通过查看tex源码获得。
+
+无编号的公式： $x^2 + \sum\limits_{i=1}^N X_i$.
+
+无编号的居中公式：
+$$e^{ \pi i} = -1.$$
+
+带编号的公式： 
+\begin{equation}{\label{eqn:aaa}}
+    \begin{array}{l}
+    X_{dg}\sim 
+    \left\{
+    \begin{array}{cc}
+         Beta(a_d,1),& \textrm{if } \gamma_{dg}=1; \\
+         U(0,1),& \textrm{if } \gamma_{dg}=0. 
+    \end{array}
+    \right.\\ 
+    \end{array}
+\end{equation}
+
+如何引用公式？ “{\it 我们由公式 (\ref{eqn:aaa}) 得到。。。}”
+
+如何给出定理？
+\begin{thm}{\label{thm:1}}
+Bla bla bla, so we have
+
+\begin{equation}{\label{eqn:bb}}
+    \begin{array}{ll}
+    X^2+3\neq 4\\
+    5=7 \log 9
+    \end{array}
+\end{equation}
+\end{thm}
+
+{\bf 证明：} “{\it 定理\ref{thm:1}的证明之前首先我们给出。。。}”
+
+\end{comment}
+
+\section{\label{ch:algorithm}算法实践和代码编写要求（若有）}
+
+%如无算法实践和代码编写，此部分section及其subsection请整体删除。
+
+\subsection{任务描述}
+
+%请详述本任务的主要设计，并解释所设计算法和代码能适应于此任务的原因。
+
+本次实验代码的主要要求就是“摘取信息”，我们使用通过shell命令摘取文章和重要信息语句，通过最短依存树的路径分析寻找关联性最强的信息。
+
+\subsection{实验设计}
+%请详述数据预处理，数据集划分，算法实施，代码运行，软硬件条件等信息。
+
+我们使用的工具主要有两种，Linux Shell系统和Python，最初的文本摘取和定位词汇是在linux系统上
+进行操作，而后续的最短依存树路径分析则是以Python语言写成。
+
+
+\subsection{某些关键代码}
+
+\begin{lstlisting}[language=R]
+代码来源：https://github.com/heucoder/dimensionality_reduction_alo_codes/tree/master/codes/PCA 
+# word cloud plotting
+set.seed(142)   
+library(wordcloud)
+wordcloud(names(freq), freq, min.freq=25) 
+任意未给出出处的代码均视为抄袭。
+
+esearch -db pubmed -query "Alzheimer's disease" | efetch -format medline efilter -mindate 2020 >Pm.txt
+\end{lstlisting} 
+
+
+\section{\label{ch:experiment}主要的生物信息学实验和实验结论}
+
+%如果代码难度较低，此部分为重点阐述部分。
+
+%本章节可以自由增加subsection。
+
+\subsection{下载文章}
+
+下载Elasticsearch version7.12.1:https://github.com/topics/elasticsearch
+(Elasticsearch运行需要java环境)。解压安装在普通用户之下（elasticsearch可以接受用户输入的脚本并且执行，出于系统安全的考虑，其无法在root用户下运行，否则会出现以下报错）.\par
+
+在输入命令的过程中，我们试图对下载文章的范围进行限制，网站上的有关文章有16万余篇，最初的想法是将所选取的文章的年份限制在2021年内，但下载后发现年份限制命令没有起到作用，
+仍为16万篇，所以准备在后续步骤中进行限制。
+
+\paragraph{}
+
+\begin{lstlisting}[language=R]
+    
+esearch -db pubmed -query "Alzheimer's disease" | efetch -format medline efilter -mindate 2020 >Pm.txt
+#未完全起效果的命令
+
+\end{lstlisting}
+
+将所得结果文件保存为"Pm.txt"
+
+\subsection{提取文章PMID}
+
+添加命令，将所提取的PMID限制在10000篇以内。
+
+\paragraph{}
+
+\begin{lstlisting}[language=python]
+i=$[i+1]
+        if [ $i -gt 10000 ];then
+           break
+        #读取10000行
+\end{lstlisting}
+
+将所得结果文件存为"result\_\_Pmid.txt"。
+
+\subsection{使用pubtator，根据PMID从响应文章中抽取词汇}
+
+PubTator是一种基于网络的工具，用于加速手动管理文献。通过使用先进的文本挖掘技术来注释生物实体及其关系)。作为一个一体机的系统，PubTator为注释PubMed引用提供一站式服务。\par
+
+我们计划从文本库中以“cellline”、“chemical”、“disease”、“gene”、“mutation”5个目标范畴为搜索目的，摘取相应词汇以及其在文本中的位置。\par
+
+首先，为了研究阿兹海默症的相应信息，在可能的情况下，我们认为“细胞系”反应了该病的发病位置，也许其病症集中作用在某一个细胞中，也许是多个细胞的集群相互作用；
+“化学药物”可能反应了与该病有关的药物治疗，关键的化学元素和化学反应；而之所以在以阿兹海默症为研究目的的实验中仍以“疾病”为关键词，是想确定与阿兹海默症有关的
+并发症，或是否在阿兹海默症真正发生前，会有一些前置的病症出现；而对于“基因”的分析可能包含着该病的发病位置，和突变的可能原因；“突变”方面，表现阿兹海默症的可能形成
+原因，是否是某种正常细胞或基因变异而导致，或是其发生是否会引起变异。由此，我们选择这五项，从而了解阿兹海默症的相关信息。
+
+%5
+
+\paragraph{}
+
+\begin{lstlisting}[language=python]
+for line in file1_object:
+       k=search(pat,line)
+       if k!= None:
+          list=split(compile('\s+'), line)
+          name=list[3]
+          if dict.get(name,0) ==0:
+             dict[name]=1
+          else:
+             dict[name]+=1
+
+for key in dict.keys():
+    if dict[key] > 10:
+       text=str(key) + '\t' + str(dict[key]) + '\n'
+       file2_object.write(text)
+\end{lstlisting}
+
+同时，在找出含有关键词的句子后，我们需要确定这个句子中出现这个词汇并非孤立偶然的，所以我们进一步筛选至少同时具有两个相关词汇的句子，假如这个句子中只有一个相关词汇，
+那么这个词的出现可能仅仅是偶然的，而两个同时出现的情况下，一方面二者之间可能具有关联，
+例如新的突变可能导致新的并发症的产生，不同细胞位置的突变影响可能不同，不同基因的突变影响可能不同；
+不同的药物可能对于阿兹海默症的治疗效果和作用机理不同，不同的药物可能通过作用于不同的细胞系内、通过不同的路径过程从而对阿兹海默症产生治疗效果。
+当然，这都是我们的猜想，但在最后，也许这些猜想有的可以证明，有的难以实现。
+
+%shai
+
+\subsection{从筛序句子中获取的信息}
+
+在这一步骤中，我们试图从上一步所摘取的含有关键词的句子中寻找联系，例如我们以药物为主体，查找其与其他几个部分的可能联系，同时这几种词的所在位置也必须位于主谓宾的结构位置上，
+这样才能确保所筛选的句子是着重描述这几项的有用语句。
+最后发现其绝大部分都是与基因联系最为密切和频繁，与其相关的细胞器仅有十余个，而有关突变仅有七个。
+在这里我们使用python语言的spacy包来进行分析，spacy是世界上最快的工业级自然语言处理工具，支持多种自然语言处理基本功能，
+主要功能包括分词、词性标注、词干化、命名实体识别、名词短语提取等等。\par
+
+
+然而，当我们筛选之后，我们发现在我们获得正确信息的同时，
+“不速之客”也不请而来。我们发现该网站本身所做的关于成分的分类是较为粗糙的，所以在筛选结果中有很多意料不到的成分混入。例如在该系统中，它会把protein（蛋白质）识别为gene的一种，
+或者是把H20（水分子）归类为化学药物的一种（当然水确实属于化学元素的一种，但可以说和治疗阿兹海默症没有太大关系），从此也可以反映这个摘取的算法和网站的分类还是比较粗糙的，
+无法完全按照需要的要求准确的达到目的，需要在后续分析中进行筛选。\par
+
+%mark
+
+\subsection{绘制网络图}
+
+根据匹配出的相应信息，我们绘制了一张网络图
+%graph
+
+
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{D:/class/Nature\_Language/代码/graph.sif.png}
+    \caption{}
+    \label{fig:example1}
+\end{figure}
+
+\subsection{对成对关系进行依存路径分析}
+
+所谓依存关系，一个中心词与其从属词之间的非对称关系，修饰词为从属词，被修饰词为支配词。将一个句子中所有词的依存关系以有向边的形式表现出来，即是依存句法树。
+依存关系树具有唯一、连通、无环、投射的特性。\par
+
+短语生成依存树的过程是，从叶节点开始，把表示具体单词的结点归结到表示词类的结点上；自底而上，把主词归结到父节点上；把全局的中心名词归结到根节点上。\par
+
+实验初期，我们希望通过择出root结点，即全句中的关键谓语，与关键的主语词、宾语词联系，从而分辨两者的从属关系，但当进行到实验后期我们发现很多文章中的句子结构比较复杂，
+而该算法的择取方式较为机械，所筛出的root结点和叶结点虽然在结构上的联系较为紧密，但在实际的语义中，二者可能不具有相互产生影响的关系。例如，有一些摘取的语句为“研究证明，
+……”，而这个算法所摘取的root结点就是为“证明”，这时因为在语法结构上，有主从句之分，一个句子真正的关键信息可能会放在从句之中，而这是该算法力所不能及的。\par
+
+所以，在这种情况下，我们只能退而求其次，使用python中的networkx包进行分析。net包虽然不能准确地识别句子中的语法结构，
+但它的范围是被限制在我们所寻找几个所选词汇中，
+其通过最短路径的联系，可以找到单词中相互最紧密的路径，这也往往是句子中所要描述表达的关键部分。
+从而可能获取到更为相关的、有用的信息。
+%rode
+
+\subsection{检索固定药物的相关信息}
+
+在这一步中，我们试图根据筛选出来的有关信息的句子和匹配出来的相应信息的关联之间，寻找有关药物的相关信息。
+例如，“memantine:AChE	memantine shown exerted inhibition of ache”，通过这句话，我们可以的得知美金刚胺对疼痛有抑制作用，这可能被用于对病症得缓解。\par
+
+从得上一步中所得到的各关键词间得最短路径关系中，我们选取了三个在目前对阿兹海默症治疗最有效的药物。Donepezil（多奈哌齐）、Rivastigmine（卡巴拉丁）、Memantine（美金刚）。
+
+
+%three——chem
+
+\section{\label{ch:postscript}后记}
+
+%%请用{\color{red}至少一个版面的篇幅}来撰写整个第\ref{ch:postscript}章，介绍课程论文撰写过程中的磕磕绊绊/经验收获/观点洞见。
+
+%请体现“原创性”，体现“主观性”也无妨。
+
+\subsection{课程论文构思和撰写过程}
+
+%请详述。
+
+就本次实验来说，我们的目的是寻找有关阿兹海默症的相关信息，在真正操作之前，一切都是未知的，我们对整个计划只有一个大概的轮廓，不知道过程中会发现什么，
+最后究竟能得出什么结论。根据要求，我们选择“突变”、“细胞”、“疾病”、“细胞”、“基因”五个方面来展示阿兹海默症的部分面貌，像是盲人摸象，
+我们通过不同的不同来摸索对象所能展现的形象。\par
+
+但是整个过程并非顺利，一方面是我们对所用方法的不熟悉，例如；
+
+另一方面，是对于所得的数据的疑惑，如上文所述，pubmed网站对于文章中的词性的分类是粗糙机械的，这导致我们所摘取的词汇中有大量的非目的词汇。
+而在进行依存路径分析的时候，从某种角度上来讲，结果是成功的，我们找到了中心词，找到了与其相关的从属词，找到了它们之间的最短路径，
+理论上我们可以进行关联性的分析，但另一方面，我们也发现，结构上最有关联的、连通性最强的词之间，也许不一定有含义上的紧密关联，
+我们以“疾病”和“药物”为靶点，在语句中选取其作主词和宾语的部分，我们所希望的目的是找到“某药物能治疗某病”的语句，但经过筛选后发现，其中大部分
+是\par
+
+而在绘制出的网络图中，我们也发现，各个词组的联系其实较为分散，并未如想像般的联系紧密，从而能使我们找出中心和重点。
+
+\subsection{所参考主要资源}
+
+%算法的参考来源请在参考文献中列举(例如\cite{Bishop2006Pattern})，并在此指出。
+
+%代码如系参考，请详细给出来源和出处。 如果代码是自己编写，请予以清楚说明，并给出GitHub项目链接。
+
+
+\subsection{\label{ch:codes}代码撰写的构思和体会（如有）}
+
+
+\subsection{\label{ch:bioinfo}生物信息学实验设计的构思和体会（如有）}
+
+\subsection{\label{ch:team}人员分工（如有）}
+
+
+\section{\label{ch:supp}附录（如有）}
+
+%附录罗列方式，可采用enumerate枚举命令。举例如下：
+
+\begin{enumerate}
+    \item[S1.] 2021年课程网页. \url{https://hzaubionlp.com/course-bionlp-and-kd/}
+    \item[S2.] 课程论文可以使用的基础代码，可参考GitHub页面, \url{https://github.com/bionlp-hzau/}
+\end{enumerate}
+
+
+\bibliographystyle{unsrt}
+\bibliography{MyCitation}% Produces the bibliography via BibTeX.
+
+
+
+\begin{thebibliography}{99}  
+
+    \bibitem{ref1}《Elasticsearch－基础介绍及索引原理分析》. 神一样的存在. https://www.cnblogs.com/dreamroute/p/8484457.html
+    \bibitem{ref2}陈香敏,魏伟,吴莹. “文化+人工智能”视阈下文化创意产业融合发展实践及路径研究[A]. 中共沈阳市委、沈阳市人民政府.第十七届沈阳科学学术年会论文集[C].中共沈阳市委、沈阳市人民政府:沈阳市科学技术协会,2020:4.
+    \bibitem{ref3}田晓曦,刘振鹏,彭宝权. 地方高校开展教育人工智能深度融合的路径探究[A]. 中共沈阳市委、沈阳市人民政府.第十七届沈阳科学学术年会论文集[C].中共沈阳市委、沈阳市人民政府:沈阳市科学技术协会,2020:5.
+    \bibitem{ref4}柏卓君,潘勇,李仲余.彩色多普勒超声在早期胚胎停育诊断中的应用[J].影像研究与医学应用,2020,4(18):129-131.
+    \bibitem{ref5}杨芸.我院2018年人血白蛋白临床应用调查与分析[J].上海医药,2020,41(17):34-35+74.
+
+\end{thebibliography}
+
+\end{document}
+

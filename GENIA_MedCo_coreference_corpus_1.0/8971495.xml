@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8971495">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8971495</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Energy substrates, hormone responses and <coref min="binding" id="C1">glucocorticoid binding</coref> in <coref id="C2">lymphocytes</coref> during <coref min="exercise" id="C3">intense physical exercise</coref> in humans following phosphocreatine administration.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">Eight healthy untrained male volunteers pedalled a cycle ergometer according to two exercise protocols: the first involved <coref id="C4">step-wise increasing physical exercise to maximal (MPE);</coref> the second involved <coref id="C5">prolonged (35 min) submaximal physical exercise (PPE) at 70% of the individual's maximal oxygen uptake</coref>.</sentence>
+<sentence id="S3">Each volunteer performed these exercise twice, following either <coref min="injection" id="C6">an intravenous injection of phosphocreatine (PCr)</coref> or <coref min="placebo" id="C7">a placebo of an isotonic NaCl solution</coref>.</sentence>
+<sentence id="S4"><coref id="C8">Anaerobic threshold (AT)</coref> was determined from the point of departure of the ventilatory response from linearity and from the sudden increase in venous blood lactate concentrations during <coref ref="C4" type="IDENT" id="C9">MPE</coref>.</sentence>
+<sentence id="S5">After exercise following placebo administration we observed increases in concentrations of blood substrates, plasma adrenocorticotropin (ACTH), growth hormone and cortisol and in the number of <coref min="receptors" id="C10">glucocorticoid receptors</coref> in <coref ref="C2" type="IDENT" id="C11">lymphocytes</coref> without changes in the dissociation constant.</sentence>
+<sentence id="S6"><coref ref="C6" min="administration" type="IDENT" id="C12">Intravenous administration of PCr</coref> (starting 1 day before exercise) led to an increase in the total workload (on average by 5.8%) and in <coref ref="C8" type="IDENT" id="C13">AT</coref> (on average by 6.8%) during <coref ref="C9" type="IDENT" id="C14">MPE</coref> and to a better tolerance of exercise during <coref ref="C5" type="IDENT" id="C15">PPE</coref>.</sentence>
+<sentence id="S7">Following <coref ref="C12" min="administration" type="IDENT" id="C16">PCr administration</coref> we observed lower blood lactate concentrations and different patterns of some enzyme activities, less pronounced changes in <coref min="concentrations" id="C17">plasma ACTH and cortisol concentrations</coref> and in <coref ref="C1" min="binding" type="IDENT" id="C18">glucocorticoid binding</coref> in <coref ref="C11" type="IDENT" id="C19">lymphocytes</coref>, but no changes in plasma growth hormone concentrations compared to <coref ref="C7" type="IDENT" id="C20">the placebo</coref>.</sentence>
+<sentence id="S8">The results showed that <coref ref="C3" min="exercise" type="IDENT" id="C21">intense physical exercise</coref> led not only to increases in blood hormone concentrations but also to an increase in the density of <coref ref="C10" min="receptors" type="IDENT" id="C22">glucocorticoid receptors</coref> in <coref ref="C19" type="IDENT" id="C23">lymphocytes</coref>.</sentence>
+<sentence id="S9"><coref ref="C16" min="injection" type="IDENT" id="C24">Intravenous PCr injection</coref> led to smaller changes in <coref ref="C17" min="concentrations" type="IDENT" id="C25">ACTH and cortisol concentrations</coref> as well as to a lower activation of <coref ref="C18" min="binding" type="IDENT" id="C26">glucocorticoid binding</coref> in <coref ref="C23" type="IDENT" id="C27">lymphocytes</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

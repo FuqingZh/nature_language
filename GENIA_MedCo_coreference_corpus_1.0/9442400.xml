@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=9442400">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>9442400</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="expression" id="C1">Expression of transcription factor genes</coref> after <coref min="infection" id="C2">influenza A virus infection</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref ref="C2" min="infection" type="IDENT" id="C3">Infection of <coref min="monocytes" id="C4">human monocytes</coref> with influenza A virus</coref> induces a broad range of proinflammatory cytokines and mononuclear cell attracting chemokines before <coref ref="C4" min="cells" type="IDENT" id="C5">the infected cells</coref> undergo <coref id="C6">apoptosis</coref>.</sentence>
+<sentence id="S3"><coref min="mechanisms" id="C7">The underlying mechanisms</coref> by <coref ref="C7" type="RELAT" id="C8">which</coref> the corresponding genes are transcriptionally initiated after <coref ref="C3" min="infection" type="IDENT" id="C9">virus infection</coref> are still poorly understood.</sentence>
+<sentence id="S4">Activation of NF-kappa B seems to play an important role in the regulation of many proinflammatory cytokine genes, but cannot be the only mechanism, since <coref min="genes" id="C10">several cytokine genes</coref> lack respective binding sites in <coref ref="C10" type="PRON" id="C11">their</coref> promoter regions.</sentence>
+<sentence id="S5">Therefore, we additionally investigated other transcription factors of possible importance such as <coref id="C12"><coref id="C13">CREB</coref>, <coref id="C14">CTF</coref>, OTF-1, and <coref id="C15">OTF-2</coref></coref>.</sentence>
+<sentence id="S6">To explore long-term regulatory mechanisms, we investigated <coref min="induction" id="C16">the induction of <coref min="transcription factors" id="C17">transcription factors</coref> on the gene expression level</coref> <coref ref="C16" type="RELAT" id="C18">which</coref> may be important to substitute for metabolized transcription factor proteins after <coref ref="C17" type="PRON" id="C19">their</coref> activation.</sentence>
+<sentence id="S7">We identified a cell-type-specific differential response: <coref ref="C12" type="IDENT" id="C20"><coref ref="C13" type="IDENT" id="C21">CREB</coref>, <coref ref="C14" type="IDENT" id="C22">CTF</coref>, OTF-1, <coref ref="C15" type="IDENT" id="C23">OFT-2</coref></coref>, and NF-kappa B genes were strongly induced 1 to 4 hours after <coref ref="C9" min="infection" type="IDENT" id="C24">influenza A virus infection</coref> in the monocytic cell line Mono Mac 6, while in freshly prepared human monocytes no significant changes were detected.</sentence>
+<sentence id="S8">In <coref ref="C5" min="monocytes" type="IDENT" id="C25">infected monocytes</coref>, <coref ref="C25" type="RELAT" id="C26">which</coref> die by <coref ref="C6" type="IDENT" id="C27">apoptosis</coref>, the expression of <coref ref="C21" type="IDENT" id="C28">CREB</coref>, <coref ref="C22" type="IDENT" id="C29">CTF</coref>, and <coref ref="C23" type="IDENT" id="C30">OTF-2</coref> was rather suppressed 8 hours after <coref ref="C24" type="IDENT" id="C31">infection</coref>.</sentence>
+<sentence id="S9">In conclusion, the long-term regulation of <coref ref="C1" min="expression" type="IDENT" id="C32">transcription factor gene expression</coref> in non-proliferating cells seems to be of minor importance after <coref ref="C31" min="infection" type="IDENT" id="C33">influenza infection</coref> since in apoptosisprone cells an immediate availability of transcription factor proteins is required.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

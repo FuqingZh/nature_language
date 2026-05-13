@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8617207">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8617207</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref min="transcription factors" id="C1">GATA transcription factors</coref> associate with <coref min="class" id="C2">a novel class of nuclear bodies</coref> in erythroblasts and megakaryocytes.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">The nuclear distribution of <coref ref="C1" min="transcription factors" type="IDENT" id="C3">GATA transcription factors</coref> in murine haemopoietic cells was examined by indirect immunofluorescence.</sentence>
+<sentence id="S3"><coref min="foci" id="C4">Specific bright foci of GATA-1 fluorescence</coref> were observed in erythroleukaemia cells and primary murine erythroblasts and megakaryocytes, in addition to diffuse nucleoplasmic localization.</sentence>
+<sentence id="S4"><coref ref="C4" min="foci" type="IDENT" id="C5">These foci</coref>, <coref ref="C5" type="RELAT" id="C6">which</coref> were preferentially found adjacent to nucleoli or at the nuclear periphery, did not represent sites of active transcription or binding of GATA-1 to consensus sites in the beta-globin loci.</sentence>
+<sentence id="S5">Immunoelectron microscopy demonstrated the presence of intensely labelled structures likely to represent <coref ref="C5" min="foci" type="IDENT" id="C7">the GATA-1 foci</coref> seen by immunofluorescence.</sentence>
+<sentence id="S6"><coref ref="C2" min="nuclear bodies" type="IDENT" id="C8">The GATA-1 nuclear bodies</coref> differed from previously described nuclear structures and there was no co-localization with nuclear antigens involved in RNA processing or other ubiquitous (Spl, c-Jun and TBP) or haemopoietic (NF-E2) transcription factors.</sentence>
+<sentence id="S7">Interestingly, GATA-2 and GATA-3 proteins also localized to the same nuclear bodies in cell lines co-expressing GATA-1 and -2 or GATA-1 and -3 gene products.</sentence>
+<sentence id="S8">This pattern of distribution is, thus far, unique to <coref ref="C3" min="transcription factors" type="IDENT" id="C9">the GATA transcription factors</coref> and suggests a protein-protein interaction with other components of <coref ref="C8" type="IDENT" id="C10">the nuclear bodies</coref> via the GATA zinc finger domain.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

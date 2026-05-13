@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=2026605">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>2026605</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Tissue-specific expression of the platelet <coref min="gene" id="C1">GPIIb gene</coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2">One of the major objectives in the study of thrombogenesis is to determine the mechanisms by which a hematopoietic progenitor is activated and committed to <coref min="lineage" id="C2">the megakaryocytic lineage</coref>.</sentence>
+<sentence id="S3">Recent development of primary cultures of <coref id="C3">human megakaryocytes</coref> and the molecular cloning of <coref id="C4">genes</coref> <coref ref="C4" type="RELAT" id="C5">that</coref> are specific to <coref ref="C2" type="OTHER" id="C6">this lineage</coref> offer the possibility of getting some insights into <coref min="mechanisms" id="C7">the genetic mechanisms</coref> <coref ref="C7" type="RELAT" id="C8">that</coref> control megakaryocytopoiesis.</sentence>
+<sentence id="S4">One gene of interest is <coref ref="C1" type="IDENT" id="C9">the glycoprotein IIb (GPIIb) gene</coref>; <coref ref="C9" type="IDENT" id="C10">GPIIb</coref>, <coref ref="C10" min="subunit" type="APPOS" id="C11">the alpha subunit of the platelet cytoadhesin GPIIb-IIIa</coref>, is produced in <coref ref="C3" type="OTHER" id="C12">megakaryocytes</coref> at an early stage of the differentiation, whereas the other subunit of this complex, GPIIIa, is expressed in other cells.</sentence>
+<sentence id="S5">For these reasons, the 5'-flanking region of <coref ref="C10" min="gene" type="IDENT" id="C13">the GPIIb gene</coref> was used to identify <coref id="C14">the regions</coref> <coref ref="C14" type="RELAT" id="C15">that</coref> interact with DNA-binding nuclear factors.</sentence>
+<sentence id="S6"><coref min="fragment" id="C16">A fragment extending from -643 to +33</coref> is capable of controlling the tissue-specific expression of the CAT gene in transfection experiments.</sentence>
+<sentence id="S7"><coref ref="C16" min="region" type="IDENT" id="C17">Within this region</coref>, we have identified <coref id="C18">several sequences</coref> <coref ref="C18" type="RELAT" id="C19">that</coref> are implicated in DNA protein interactions as shown in DNAse I footprints and gel mobility shift assays.</sentence>
+<sentence id="S8">One region, centered at -54, is similar to a nuclear factor E1-binding site, and a region located at position -233 contains a CCAAT motif.</sentence>
+<sentence id="S9">Two domains centered at positions -345 and -540, respectively, bind <coref id="C20">proteins</coref> <coref ref="C20" type="RELAT" id="C21">that</coref> are present in <coref min="cells" id="C22">megakaryocytic cells</coref> and nonrelated cells as well.</sentence>
+<sentence id="S10">Finally, <coref min="domains" id="C23">two other domains</coref>, located at positions -460 and -510, interact with <coref id="C24">proteins</coref> <coref ref="C24" type="RELAT" id="C25">that</coref> are only present in <coref ref="C22" min="cells" type="IDENT" id="C26">megakaryocytic cells</coref>.</sentence>
+<sentence id="S11">In addition, deletion of the region containing <coref ref="C23" min="domains" type="IDENT" id="C27">these two domains</coref> results in a significant decrease of the promoter activity.</sentence>
+<sentence id="S12">It is very likely that <coref ref="C27" type="IDENT" id="C28">these domains</coref> bind megakaryocyte-specific nuclear proteins acting as positive transcription factors.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

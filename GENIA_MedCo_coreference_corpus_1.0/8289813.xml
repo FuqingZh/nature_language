@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8289813">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8289813</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1"><coref id="C1">Human T-cell leukemia virus type I Tax</coref> associates with and is negatively regulated by the NF-kappa B2 p100 gene product: implications for viral latency.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref id="C2">Human T-cell leukemia virus type I (HTLV-I)</coref> is <coref ref="C2" min="agent" type="IDENT" id="C3">the etiologic agent of the adult T-cell leukemia</coref>, <coref ref="C3" min="malignancy" type="APPOS" id="C4">an aggressive and often fatal malignancy of activated human CD4 T cells</coref>.</sentence>
+<sentence id="S3"><coref ref="C2" type="IDENT" id="C5">HTLV-I</coref> encodes <coref min="tax" id="C6">an essential 40-kDa protein termed Tax</coref> <coref ref="C6" type="RELAT" id="C7">that</coref> not only transactivates the long terminal repeat of <coref ref="C5" type="IDENT" id="C8">this retrovirus</coref> but also induces an array of cellular genes.</sentence>
+<sentence id="S4"><coref ref="C6" type="OTHER" id="C9">Tax-</coref>mediated transformation of T cells likely involves the deregulated expression of <coref min="genes" id="C10">various cellular genes</coref> <coref ref="C10" type="RELAT" id="C11">that</coref> normally regulate lymphocyte growth produced by altered activity of various endogenous host transcription factors.</sentence>
+<sentence id="S5">In particular, <coref ref="C9" type="IDENT" id="C12">Tax</coref> is capable of modulating the expression or activity of various host transcription factors, including members of the NF-kappa B/Rel and CREB/ATF families, as well as the cellular factors HEB-1 and p67SRF.</sentence>
+<sentence id="S6">An additional distinguishing characteristic of HTLV-I infection is <coref min="state" id="C13">the profound state of viral latency</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> is present in circulating primary leukemic T cells.</sentence>
+<sentence id="S7">In this study, we demonstrate that <coref ref="C1" type="IDENT" id="C15">HTLV-I Tax</coref> can physically associate with <coref id="C16">p100</coref>, <coref ref="C16" type="APPOS" id="C17">the product of the Rel-related NF-kappa B2 gene</coref>, both in transfected cells and in HTLV-I-infected leukemic T-cell lines.</sentence>
+<sentence id="S8">Furthermore, the physical interaction of <coref ref="C12" type="IDENT" id="C18">Tax</coref> with <coref ref="C16" type="IDENT" id="C19">p100</coref> leads to the inhibition of <coref ref="C18" type="IDENT" id="C20">Tax-</coref>induced activation of <coref ref="C2" type="IDENT" id="C21">the HTLV-I</coref> and human immunodeficiency virus type 1 long terminal repeats, reflecting <coref ref="C19" type="IDENT" id="C22">p100-</coref>mediated cytoplasmic sequestration of the normally nuclearly expressed Tax protein.</sentence>
+<sentence id="S9">In contrast, <coref min="mutant" id="C23">a mutant of <coref ref="C18" type="IDENT" id="C24">Tax</coref></coref> <coref ref="C23" type="RELAT" id="C25">that</coref> selectively fails to activate nuclear NF-kappa B expression does not associate with <coref ref="C22" type="IDENT" id="C26">p100</coref>.</sentence>
+<sentence id="S10">(ABSTRACT TRUNCATED AT 250 WORDS)</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>

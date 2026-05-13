@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Annotation PUBLIC "-//GENIA//DTD GENIA ANNOTATION COREF 1.0//EN" "GENIA_coref_10.dtd">
+<?xml-stylesheet type="text/css" href="GENIA_coref_10.css"?>
+<Annotation annotates="http://www.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&amp;amp;retmode=xml&amp;amp;rettype=medline&amp;amp;id=8921937">
+<PubmedArticleSet>
+<PubmedArticle>
+<MedlineCitation>
+<PMID>8921937</PMID>
+<Article>
+<ArticleTitle>
+<sentence id="S1">Differential nuclear localization of <coref id="C1">p50</coref>, <coref id="C2">p52</coref>, and <coref id="C3">RelB</coref> proteins in <coref min="cells" id="C16">human accessory cells of <coref min="response" id="C9">the immune response in situ</coref></coref>.</sentence>
+</ArticleTitle>
+<Abstract>
+<AbstractText>
+<sentence id="S2"><coref min="proteins" id="C7">The Rel/NF-kappa B proteins</coref>, <coref ref="C1" type="IDENT" id="C4"><coref ref="C7" type="APPOS" id="C8">p50</coref>, <coref ref="C2" type="IDENT" id="C5">p52</coref>, p65, c-Rel, and <coref ref="C3" type="IDENT" id="C6">RelB</coref></coref>, constitute a family of transcription factors involved in the positive regulation of a variety of genes during <coref ref="C9" min="response" type="IDENT" id="C10">the immune response</coref>.</sentence>
+<sentence id="S3">Recently, it has been shown that RelB knockout mice have no <coref id="C43">dendritic cells (DC)</coref>.</sentence>
+<sentence id="S4">An overexpression of <coref ref="C4" type="IDENT" id="C12">p50</coref> has been described in <coref id="C23">follicular dendritic cells (FDC)</coref>.</sentence>
+<sentence id="S5">A constitutive NF-kappa B activity has been reported in mature macrophages.</sentence>
+<sentence id="S6">This led to <coref id="C13">the hypothesis</coref> <coref ref="C13" type="RELAT" id="C14">that</coref> some of <coref ref="C7" min="proteins" type="IDENT" id="C18">the Rel/NF-kappa B proteins</coref> were key nuclear factors in functions of <coref ref="C16" min="cells" type="IDENT" id="C17">accessory cells of <coref ref="C10" min="response" type="IDENT" id="C15">the immune response</coref></coref>.</sentence>
+<sentence id="S7">Therefore, we investigated in situ the nuclear localization of <coref ref="C18" min="proteins" type="IDENT" id="C19">Rel/NF-kappa B proteins</coref> in <coref min="cells" id="C36">accessory cells of the immune system</coref> by immunohistochemistry and double labeling by immunofluorescence from five normal human tonsils and five lymph nodes with follicular hyperplasia.</sentence>
+<sentence id="S8">Nuclear p65 and c-Rel proteins were found in all cell types including lymphocytes.</sentence>
+<sentence id="S9">In <coref id="C40">germinal centers GC</coref>, <coref ref="C12" type="IDENT" id="C20">p50</coref>, <coref ref="C5" type="IDENT" id="C21">p52</coref>, and <coref ref="C6" type="IDENT" id="C22">RelB</coref> were found in the nuclei of <coref ref="C23" type="IDENT" id="C24">FDC</coref> only and were not detected in the nuclei of <coref id="C30">CD68+ cells</coref>.</sentence>
+<sentence id="S10">In T cell areas, <coref ref="C20" type="IDENT" id="C25">p50</coref>, <coref ref="C21" type="IDENT" id="C26">p52</coref>, and <coref ref="C22" type="IDENT" id="C27">RelB</coref> were found in the nuclei of HLA-DR+ cells with an antigen-presenting cell (APC) morphology.</sentence>
+<sentence id="S11"><coref ref="C26" type="IDENT" id="C28">p52</coref> and <coref ref="C27" type="IDENT" id="C29">RelB</coref> were detected in <coref min="nuclei" id="C57">the nuclei in both <coref id="C53">CD1a+</coref> and <coref ref="C30" type="IDENT" id="C31">CD68+ cells</coref> from <coref id="C48">the T cell area</coref></coref>, whereas <coref ref="C25" type="IDENT" id="C32">p50</coref> was found only in CD68- and CD1a- cells.</sentence>
+<sentence id="S12">Cells with nuclear p50 were negative for the CD38, CD20 and CD2 markers.</sentence>
+<sentence id="S13">These results show that, physiologically, high levels of nuclear of <coref ref="C32" type="IDENT" id="C33">p50</coref>, <coref ref="C28" type="IDENT" id="C34">p52</coref> and <coref ref="C29" type="IDENT" id="C35">RelB</coref> are restricted to <coref ref="C36" min="cells" type="IDENT" id="C37">accessory cells of the immune system</coref>, <coref ref="C37" type="RELAT" id="C38">which</coref> include <coref ref="C24" type="IDENT" id="C39">FDC</coref> in <coref ref="C40" type="IDENT" id="C41">GC</coref>, and <coref ref="C43" type="IDENT" id="C42">DC</coref> and macrophages in <coref min="zone" id="C49">the T cell zone</coref>, that specialized scavenger macrophages from <coref ref="C41" type="IDENT" id="C44">GC</coref> do not have detectable levels of <coref ref="C34" type="IDENT" id="C45">p52</coref> and <coref ref="C35" type="IDENT" id="C46">RelB</coref>, whereas macrophages from <coref ref="C48" type="IDENT" id="C47">the T cell area</coref>, known to present the antigen to T cells, do have both nuclear p52 and RelB, and that in <coref ref="C49" min="zone" type="IDENT" id="C50">the T cell zone</coref>, <coref ref="C45" type="IDENT" id="C51">p52</coref> and <coref ref="C46" type="IDENT" id="C52">RelB</coref> are located in <coref ref="C57" min="nuclei" type="IDENT" id="C58">nuclei of both <coref ref="C53" type="IDENT" id="C54">CD1a+</coref>, <coref ref="C31" type="IDENT" id="C55">CD68+</coref> or both</coref>, cells APC, whereas <coref ref="C33" type="IDENT" id="C56">p50</coref> is restricted to CD1a- and CD68- APC.</sentence>
+<sentence id="S14"><coref min="patterns" id="C62">The different patterns of p50, p52 and RelB protein nuclear localization</coref> may provide insight into <coref ref="C62" type="PRON" id="C63">their</coref> different roles during <coref ref="C15" min="response" type="IDENT" id="C64">the immune response in vivo</coref>.</sentence>
+</AbstractText>
+</Abstract>
+</Article>
+</MedlineCitation>
+</PubmedArticle>
+</PubmedArticleSet>
+</Annotation>
